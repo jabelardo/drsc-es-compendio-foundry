@@ -1,7 +1,7 @@
 {
   "_nota": "Variants the English compendium splits into separate documents, as 'Name (variant)'. Spanish text of the variant; when it matches the label of an option in the DRSC-ES entry, the document gets only that option's text. An empty value drops the suffix.",
   "Authority/Law/Peace": "Autoridad/Ley/Paz",
-  "Benevolence/Righteousness/Spirit": "Benevolencia/derecho/espíritu",
+  "Benevolence/Righteousness/Spirit": "Benevolencia/Rectitud/Espíritu",
   "Death/Darkness": "Muerte/Oscuridad",
   "Desire/Love/Health": "Deseo/Amor/Salud",
   "Earth/Stone": "Tierra/Piedra",
@@ -10,7 +10,7 @@
   "Protection/Silence": "Protección/Silencio",
   "Sky/Air": "Cielo/Aire",
   "Sun/Light/Fire": "Sol/Luz/Fuego",
-  "Trickery/Greed/Commerce": "Engaño/Grandeza/Comercio",
+  "Trickery/Greed/Commerce": "Engaño/Codicia/Comercio",
   "War": "Guerra",
   "Water/Sea": "Agua/Mar",
   "Cypher Pod": "Cápsula de Cypher",

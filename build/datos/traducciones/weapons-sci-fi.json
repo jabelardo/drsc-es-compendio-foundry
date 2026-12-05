@@ -246,7 +246,7 @@
       "nombre": "Power fist",
       "texto": "<p>Power-assist gauntlet; medium weapon (but inflicts 6 points of damage from power-assist). Level 3.</p>"
     },
-    "nombre": "Puño eléctrico",
+    "nombre": "Puño potenciado",
     "texto": "<p>Guantelete servoasistido; arma media (pero inflige 6 puntos de daño gracias a la servoasistencia). Nivel 3.</p>"
   },
   "xjviCkv7gCoy1ZcV": {
@@ -281,7 +281,7 @@
       "texto": "<p>Nightstick-like form factor; medium weapon (variable setting: 0, 2, 4, or 6 points of damage; if setting is set to 2 or fewer hit points, human-sized target or smaller loses their next turn). Level 3.</p>"
     },
     "nombre": "Bastón aturdidor",
-    "texto": "<p>De forma similar a una porra; arma media (ajuste variable: 0, 2, 4 o 6 puntos de daño; si el ajuste es 2 o menos puntos de Salud, el objetivo de tamaño humano o menor pierde su siguiente turno). Nivel 3.</p>"
+    "texto": "<p>De forma similar a una porra; arma media (ajuste variable: 0, 2, 4 o 6 puntos de daño; si el ajuste es 2 o menos puntos de salud, el objetivo de tamaño humano o menor pierde su siguiente turno). Nivel 3.</p>"
   },
   "RODaeYaM5Sl86jol": {
     "en": {

@@ -13,7 +13,7 @@
   },
   "system": {
     "version": 2,
-    "description": "<p>Reúnes energía disruptiva en la punta de tu dedo y tocas a una criatura. Si el objetivo es un PNJ o una criatura de nivel 3 o inferior, muere. Si el objetivo es un PJ de cualquier rango, desciende un grado en el Registro de Daño. Acción.</p><blockquote><p><strong>Nota del editor:</strong> En el reglamento del Sistema Cypher de 2015, la capacidad @UUID[Compendium.drsc-es-compendio-foundry.abilities.Item.iTxEWRCR8G5Rych2]{Toque mortal} se llama Slay. Las dos capacidades solo se diferencian en los pronombres de la descripción.</p></blockquote>",
+    "description": "<p>Reúnes energía disruptiva en la punta de tu dedo y tocas a una criatura. Si el objetivo es un PNJ o una criatura de nivel 3 o inferior, muere. Si el objetivo es un PJ de cualquier rango, desciende un grado en el registro de daño. Acción.</p><blockquote><p><strong>Nota del editor:</strong> En el reglamento del Sistema Cypher de 2015, la capacidad @UUID[Compendium.drsc-es-compendio-foundry.abilities.Item.iTxEWRCR8G5Rych2]{Toque mortal} se llama Slay. Las dos capacidades solo se diferencian en los pronombres de la descripción.</p></blockquote>",
     "archived": false,
     "favorite": false,
     "settings": {

@@ -9,7 +9,7 @@
   "_id": "7ZAyXJ8gyV4ao0wO",
   "system": {
     "version": 2,
-    "description": "<p><strong>Nivel:</strong> 1d6</p><p><strong>Efecto:</strong> Durante el siguiente minuto, cuando el usuario golpea a un PNJ o criatura del nivel del Cypher o inferior, puede elegir hacer una segunda tirada de ataque. Si la segunda tirada de ataque tiene éxito, el objetivo muere. Si el objetivo es un PJ, el personaje desciende un grado en el Registro de Daño.</p>",
+    "description": "<p><strong>Nivel:</strong> 1d6</p><p><strong>Efecto:</strong> Durante el siguiente minuto, cuando el usuario golpea a un PNJ o criatura del nivel del Cypher o inferior, puede elegir hacer una segunda tirada de ataque. Si la segunda tirada de ataque tiene éxito, el objetivo muere. Si el objetivo es un PJ, el personaje desciende un grado en el registro de daño.</p>",
     "archived": false,
     "favorite": false,
     "basic": {

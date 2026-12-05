@@ -13,7 +13,7 @@
   },
   "system": {
     "version": 2,
-    "description": "<p>Inicias una vibración letal en tu propio cuerpo y la pasas a una criatura que toques con un ataque exitoso. Si el objetivo es de nivel 2 o inferior, muere, explotando en un trueno. Si el objetivo es de nivel 3 o superior, sufre 6 puntos de daño y queda aturdido en su siguiente acción. Si el objetivo es un PJ de cualquier rango, desciende un grado en el Registro de Daño. Además de las opciones normales para usar Esfuerzo, puedes elegir usar Esfuerzo para afectar a un objetivo más poderoso (un nivel de Esfuerzo significa que un objetivo de hasta nivel 3 explota y un objetivo de nivel 4 o superior recibe daño y queda aturdido, y así sucesivamente). Acción.</p>",
+    "description": "<p>Inicias una vibración letal en tu propio cuerpo y la pasas a una criatura que toques con un ataque exitoso. Si el objetivo es de nivel 2 o inferior, muere, explotando en un trueno. Si el objetivo es de nivel 3 o superior, sufre 6 puntos de daño y queda aturdido en su siguiente acción. Si el objetivo es un PJ de cualquier rango, desciende un grado en el registro de daño. Además de las opciones normales para usar Esfuerzo, puedes elegir usar Esfuerzo para afectar a un objetivo más poderoso (un nivel de Esfuerzo significa que un objetivo de hasta nivel 3 explota y un objetivo de nivel 4 o superior recibe daño y queda aturdido, y así sucesivamente). Acción.</p>",
     "archived": false,
     "favorite": false,
     "settings": {

@@ -4,7 +4,7 @@
   "img": "systems/cyphersystem/icons/items/ability.svg",
   "system": {
     "version": 2,
-    "description": "<p>Tu dominio de la energía de la vida y la muerte te permite curarte (incluso de la muerte) siempre que tu cabeza, tu corazón y tus manos permanezcan intactos. Un minuto después de descender un grado en el Registro de Daño, recuperas 2 puntos de Reserva. Sin embargo, si vuelves de la muerte, lo haces con una reducción permanente de 2 puntos en tu Reserva de Intelecto. Capacitador.</p>",
+    "description": "<p>Tu dominio de la energía de la vida y la muerte te permite curarte (incluso de la muerte) siempre que tu cabeza, tu corazón y tus manos permanezcan intactos. Un minuto después de descender un grado en el registro de daño, recuperas 2 puntos de Reserva. Sin embargo, si vuelves de la muerte, lo haces con una reducción permanente de 2 puntos en tu Reserva de Intelecto. Capacitador.</p>",
     "archived": false,
     "favorite": false,
     "settings": {

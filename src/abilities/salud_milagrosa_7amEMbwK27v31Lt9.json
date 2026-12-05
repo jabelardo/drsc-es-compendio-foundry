@@ -13,7 +13,7 @@
   },
   "system": {
     "version": 2,
-    "description": "<p>Cuando desciendas un grado en el Registro de Daño, puedes intentar una tarea de Vigor para resistir, con una dificultad igual al nivel del enemigo o efecto que te haya dañado. Si tienes éxito, no desciendes el grado y recuperas 1 punto en cualquier Reserva que tenga deficiencia de puntos. No puedes volver a utilizar esta capacidad hasta después de tu siguiente descanso de 10 horas. Capacitador.</p>",
+    "description": "<p>Cuando desciendas un grado en el registro de daño, puedes intentar una tarea de Vigor para resistir, con una dificultad igual al nivel del enemigo o efecto que te haya dañado. Si tienes éxito, no desciendes el grado y recuperas 1 punto en cualquier Reserva que tenga deficiencia de puntos. No puedes volver a utilizar esta capacidad hasta después de tu siguiente descanso de 10 horas. Capacitador.</p>",
     "archived": false,
     "favorite": false,
     "settings": {

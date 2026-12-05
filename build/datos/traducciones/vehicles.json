@@ -213,7 +213,7 @@
     "en": {
       "nombre": "Hovercar, luxury"
     },
-    "nombre": "Automóvil volador de lujo"
+    "nombre": "Autodeslizador de lujo"
   },
   "pTEJ1VrxrSVGteKY": {
     "en": {
@@ -536,7 +536,7 @@
       "nombre": "Yacht, hydroplane",
       "texto": "<p>As @UUID[Compendium.cyphersystem-compendium.vehicles.hN3G2oNbOiKRfKMZ]{yacht}, but can cut through the sea at speeds of up to 480 km/h (300 mph) in calm or stormy weather without risk of capsizing.</p>"
     },
-    "nombre": "Yate, hidroavión",
+    "nombre": "Yate, hidroplano",
     "texto": "<p>Como el @UUID[Compendium.cyphersystem-compendium.vehicles.hN3G2oNbOiKRfKMZ]{yate}, pero puede surcar el mar a velocidades de hasta 480 km/h [300 mph] en tiempo tranquilo o tormentoso sin riesgo de zozobrar.</p>"
   },
   "DE711YbOnqEEXNTv": {

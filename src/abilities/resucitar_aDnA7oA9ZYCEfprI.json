@@ -13,7 +13,7 @@
   },
   "system": {
     "version": 2,
-    "description": "<p>Puedes resucitar a un personaje que esté hasta dos grados abajo en el Registro de Daño como tu acción. El objetivo asciende un grado en el Registro de Daño. Si un personaje ha bajado los tres grados en el Registro de Daño (muerto) pero por lo demás está de una pieza y ha pasado menos de un minuto desde que bajó al tercer grado, puedes resucitarlo si tienes éxito en una tarea de curación de nivel 6. Si utilizas esta capacidad en un PNJ que no tiene salud pero que ha estado muerto durante menos de un minuto y que por lo demás está entero, el PNJ es resucitado con 1 salud. Acción.</p>",
+    "description": "<p>Puedes resucitar a un personaje que esté hasta dos grados abajo en el registro de daño como tu acción. El objetivo asciende un grado en el registro de daño. Si un personaje ha bajado los tres grados en el registro de daño (muerto) pero por lo demás está de una pieza y ha pasado menos de un minuto desde que bajó al tercer grado, puedes resucitarlo si tienes éxito en una tarea de curación de nivel 6. Si utilizas esta capacidad en un PNJ que no tiene salud pero que ha estado muerto durante menos de un minuto y que por lo demás está entero, el PNJ es resucitado con 1 salud. Acción.</p>",
     "archived": false,
     "favorite": false,
     "settings": {

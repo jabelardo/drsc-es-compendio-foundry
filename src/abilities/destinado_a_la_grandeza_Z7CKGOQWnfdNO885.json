@@ -13,7 +13,7 @@
   },
   "system": {
     "version": 2,
-    "description": "<p>Disfrutas de una suerte extraña, como si algo te vigilara y te mantuviera alejado del daño. Cuando, de otro modo, descenderías un grado en el Registro de Daño, haz una tirada de Defensa por Intelecto contra la dificultad establecida por el nivel del enemigo o del efecto. Si tienes éxito, no desciendes ese grado. Si el grado se debe a que has caído a 0 puntos en una Reserva, sigues estando a 0 puntos; sólo que no sufres los efectos negativos de estar lesionado o incapacitado. Si de otro modo descenderías el último grado en el Registro de Daño hasta la muerte, una tirada de defensa exitosa te mantiene a 1 punto en una Reserva, y sigues incapacitado. Capacitador.</p>",
+    "description": "<p>Disfrutas de una suerte extraña, como si algo te vigilara y te mantuviera alejado del daño. Cuando, de otro modo, descenderías un grado en el registro de daño, haz una tirada de Defensa por Intelecto contra la dificultad establecida por el nivel del enemigo o del efecto. Si tienes éxito, no desciendes ese grado. Si el grado se debe a que has caído a 0 puntos en una Reserva, sigues estando a 0 puntos; sólo que no sufres los efectos negativos de estar lesionado o incapacitado. Si de otro modo descenderías el último grado en el registro de daño hasta la muerte, una tirada de defensa exitosa te mantiene a 1 punto en una Reserva, y sigues incapacitado. Capacitador.</p>",
     "archived": false,
     "favorite": false,
     "settings": {

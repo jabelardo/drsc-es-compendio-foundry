@@ -9,7 +9,7 @@
   "_id": "DuYwDKUWCozANHfi",
   "system": {
     "version": 2,
-    "description": "<p><strong>Nivel:</strong> 10</p><p><strong>Efecto:</strong> Proyecta un pequeño explosivo físico hasta una larga distancia que explota y crea una singularidad momentánea que desgarra el tejido del universo. Inflige 20 puntos de daño a todos los que se encuentran a corto alcance, atrayéndolos (o a sus restos) a un alcance inmediato (si es posible). Los PJs que estén dentro del radio y fallen una tirada de Defensa por Vigor descienden un grado en el Registro de Daño.</p><blockquote><p>La detonación de la singularidad es un artefacto muy temido, buscado por los interesados en la destrucción verdaderamente horrorosa.</p></blockquote>",
+    "description": "<p><strong>Nivel:</strong> 10</p><p><strong>Efecto:</strong> Proyecta un pequeño explosivo físico hasta una larga distancia que explota y crea una singularidad momentánea que desgarra el tejido del universo. Inflige 20 puntos de daño a todos los que se encuentran a corto alcance, atrayéndolos (o a sus restos) a un alcance inmediato (si es posible). Los PJs que estén dentro del radio y fallen una tirada de Defensa por Vigor descienden un grado en el registro de daño.</p><blockquote><p>La detonación de la singularidad es un artefacto muy temido, buscado por los interesados en la destrucción verdaderamente horrorosa.</p></blockquote>",
     "archived": false,
     "favorite": false,
     "basic": {

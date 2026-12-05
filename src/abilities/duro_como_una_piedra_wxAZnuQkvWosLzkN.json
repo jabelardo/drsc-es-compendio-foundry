@@ -13,7 +13,7 @@
   },
   "system": {
     "version": 2,
-    "description": "<p>Cuando estás lesionado o incapacitado en el Registro de Daño, las tareas basadas en Vigor y las tiradas de defensa que intentas se alivian. Si también tienes @UUID[Compendium.drsc-es-compendio-foundry.abilities.Item.JuOmZXMt1T3tQUZ8]{Ignorar el dolor}, haz una tirada de Defensa por Vigor de dificultad 1 cuando llegues a 0 puntos en tus tres Reservas para recuperar inmediatamente 1 punto de Vigor y evitar morir. Cada vez que intentas salvarte con esta capacidad antes de tu siguiente Tirada de Recuperación de 10 horas, la tarea se ve obstaculizada. Capacitador. (Un personaje no puede aplicar Esfuerzo u otras capacidades a ninguna tarea realizada con @UUID[Compendium.drsc-es-compendio-foundry.abilities.Item.wxAZnuQkvWosLzkN]{Duro como una piedra}).</p>",
+    "description": "<p>Cuando estás lesionado o incapacitado en el registro de daño, las tareas basadas en Vigor y las tiradas de defensa que intentas se alivian. Si también tienes @UUID[Compendium.drsc-es-compendio-foundry.abilities.Item.JuOmZXMt1T3tQUZ8]{Ignorar el dolor}, haz una tirada de Defensa por Vigor de dificultad 1 cuando llegues a 0 puntos en tus tres Reservas para recuperar inmediatamente 1 punto de Vigor y evitar morir. Cada vez que intentas salvarte con esta capacidad antes de tu siguiente Tirada de Recuperación de 10 horas, la tarea se ve obstaculizada. Capacitador. (Un personaje no puede aplicar Esfuerzo u otras capacidades a ninguna tarea realizada con @UUID[Compendium.drsc-es-compendio-foundry.abilities.Item.wxAZnuQkvWosLzkN]{Duro como una piedra}).</p>",
     "archived": false,
     "favorite": false,
     "settings": {

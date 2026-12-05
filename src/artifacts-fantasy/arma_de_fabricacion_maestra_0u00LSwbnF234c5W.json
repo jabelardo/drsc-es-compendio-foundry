@@ -10,7 +10,7 @@
   },
   "system": {
     "version": 2,
-    "description": "<p><strong>Nivel:</strong> 1d6</p><p><strong>Aspecto:</strong> Arma de calidad excepcional</p><p><strong>Efecto:</strong> Esta arma otorga a su portador una ventaja para las tiradas de ataque realizadas con ella.</p><p><strong>Agotamiento:</strong> -</p><p>Dependiendo del mundo de juego, las armas de fabricación maestras pueden ser mágicas, mundanas y de calidad excepcional, o ambas. Para determinar al azar el tipo de arma de fabricación maestra, consulta @UUID[Compendium.drsc-es-compendio-foundry.cypher-journals.JournalEntry.cTUDJ0NHtBbsccEs.JournalEntryPage.yjABF9WG0JASOifr#descripciones-de-armas-de-fantasia]{Descripciones de armas de fantasía}.</p>",
+    "description": "<p><strong>Nivel:</strong> 1d6</p><p><strong>Aspecto:</strong> Arma de calidad excepcional</p><p><strong>Efecto:</strong> Esta arma otorga a su portador una ventaja para las tiradas de ataque realizadas con ella.</p><p><strong>Agotamiento:</strong> -</p><p>Dependiendo del mundo de juego, las armas de fabricación maestra pueden ser mágicas, mundanas y de calidad excepcional, o ambas. Para determinar al azar el tipo de arma de fabricación maestra, consulta @UUID[Compendium.drsc-es-compendio-foundry.cypher-journals.JournalEntry.cTUDJ0NHtBbsccEs.JournalEntryPage.yjABF9WG0JASOifr#descripciones-de-armas-de-fantasia]{Descripciones de armas de fantasía}.</p>",
     "archived": false,
     "favorite": false,
     "basic": {

@@ -13,7 +13,7 @@
   },
   "system": {
     "version": 2,
-    "description": "<p>Cuando haces que un objeto descienda uno o más grados en el Registro de Daño de objetos, ganas 1 punto de Armadura adicional durante un minuto. Capacitador.</p>",
+    "description": "<p>Cuando haces que un objeto descienda uno o más grados en el registro de daño de objetos, ganas 1 punto de Armadura adicional durante un minuto. Capacitador.</p>",
     "archived": false,
     "favorite": false,
     "settings": {

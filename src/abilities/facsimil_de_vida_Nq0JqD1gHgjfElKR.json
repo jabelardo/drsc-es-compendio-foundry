@@ -4,7 +4,7 @@
   "img": "systems/cyphersystem/icons/items/ability.svg",
   "system": {
     "version": 2,
-    "description": "<p>Otorgas a un objeto una movilidad, una consciencia y un intelecto limitados, lo que le permite moverse como si fuera una pequeña mascota. El objeto debe estar a una distancia inmediata y no ser más grande que la mitad de tu tamaño. Mientras está animado, el objeto puede realizar tareas para ti como si fuera una criatura de nivel 1, pero por lo demás se trata como un objeto de su nivel (por ejemplo, usa el Registro de Daño de Objeto en lugar de salud). La animación dura una hora o hasta que tú y el objeto estén al menos a larga distancia, momento en el que el objeto vuelve a quedar inerte. Acción.</p>",
+    "description": "<p>Otorgas a un objeto una movilidad, una consciencia y un intelecto limitados, lo que le permite moverse como si fuera una pequeña mascota. El objeto debe estar a una distancia inmediata y no ser más grande que la mitad de tu tamaño. Mientras está animado, el objeto puede realizar tareas para ti como si fuera una criatura de nivel 1, pero por lo demás se trata como un objeto de su nivel (por ejemplo, usa el registro de daño de objetos en lugar de salud). La animación dura una hora o hasta que tú y el objeto estén al menos a larga distancia, momento en el que el objeto vuelve a quedar inerte. Acción.</p>",
     "archived": false,
     "favorite": false,
     "settings": {

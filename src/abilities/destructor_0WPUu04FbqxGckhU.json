@@ -13,7 +13,7 @@
   },
   "system": {
     "version": 2,
-    "description": "<p>Si tienes éxito en una tarea de Vigor para dañar un objeto, en lugar de descender un grado en el Registro de Daño de Objeto, el objeto desciende los tres grados y es destruido. Acción.</p>",
+    "description": "<p>Si tienes éxito en una tarea de Vigor para dañar un objeto, en lugar de descender un grado en el registro de daño de objetos, el objeto desciende los tres grados y es destruido. Acción.</p>",
     "archived": false,
     "favorite": false,
     "settings": {

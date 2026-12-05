@@ -13,7 +13,7 @@
   },
   "system": {
     "version": 2,
-    "description": "<p>Eres competente en tareas relacionadas con el daño a objetos con el objetivo de romperlos, perforarlos o demolerlos. Esta es una acción de Vigor para dañar un objeto, y en caso de éxito, el objeto desciende un grado en su Registro de Daño. Si la tirada de Vigor supera la dificultad en dos grados, el objeto desciende dos grados en su Registro de Daño. Si la tirada de Vigor excede la dificultad en cuatro grados, el objeto desciende tres grados en su Registro de Daño y queda destruido. Los materiales frágiles reducen el nivel efectivo del objeto, mientras que los materiales duros como la madera o la piedra añaden 1 al nivel efectivo o 2 para objetos muy duros como los de metal. Capacitador.</p>",
+    "description": "<p>Eres competente en tareas relacionadas con el daño a objetos con el objetivo de romperlos, perforarlos o demolerlos. Esta es una acción de Vigor para dañar un objeto, y en caso de éxito, el objeto desciende un grado en su registro de daño. Si la tirada de Vigor supera la dificultad en dos grados, el objeto desciende dos grados en su registro de daño. Si la tirada de Vigor excede la dificultad en cuatro grados, el objeto desciende tres grados en su registro de daño y queda destruido. Los materiales frágiles reducen el nivel efectivo del objeto, mientras que los materiales duros como la madera o la piedra añaden 1 al nivel efectivo o 2 para objetos muy duros como los de metal. Capacitador.</p>",
     "archived": false,
     "favorite": false,
     "settings": {

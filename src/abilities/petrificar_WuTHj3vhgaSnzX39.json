@@ -4,7 +4,7 @@
   "img": "systems/cyphersystem/icons/items/ability.svg",
   "system": {
     "version": 2,
-    "description": "<p>Transformas lentamente en piedra inerte a una criatura a corto alcance. El objetivo debe ser de nivel 2 o inferior. Si tu ataque tiene éxito, la criatura recibe 6 puntos de daño y desciende un grado en el Registro de Daño mientras su carne empieza a mineralizarse. Si la transformación no se interrumpe antes del final de tu siguiente turno, la criatura se convierte por completo en una inofensiva estatua de piedra. Puedes lanzar este hechizo para devolver a un objetivo petrificado a su estado vivo. Además de las opciones normales para usar Esfuerzo, puedes usar Esfuerzo para aumentar el nivel máximo del objetivo. Así, para petrificar a un objetivo de nivel 6 (cuatro niveles por encima del límite normal), debes aplicar cuatro niveles de Esfuerzo. Acción.</p>",
+    "description": "<p>Transformas lentamente en piedra inerte a una criatura a corto alcance. El objetivo debe ser de nivel 2 o inferior. Si tu ataque tiene éxito, la criatura recibe 6 puntos de daño y desciende un grado en el registro de daño mientras su carne empieza a mineralizarse. Si la transformación no se interrumpe antes del final de tu siguiente turno, la criatura se convierte por completo en una inofensiva estatua de piedra. Puedes lanzar este hechizo para devolver a un objetivo petrificado a su estado vivo. Además de las opciones normales para usar Esfuerzo, puedes usar Esfuerzo para aumentar el nivel máximo del objetivo. Así, para petrificar a un objetivo de nivel 6 (cuatro niveles por encima del límite normal), debes aplicar cuatro niveles de Esfuerzo. Acción.</p>",
     "archived": false,
     "favorite": false,
     "settings": {
