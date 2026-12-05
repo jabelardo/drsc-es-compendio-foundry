@@ -1,0 +1,338 @@
+{
+  "Ity1fBKCNsKXtw79": {
+    "en": {
+      "nombre": "Alcohol/drugs",
+      "texto": "<p>Common intoxicants taken in moderation can raise spirits, easing tasks related to social interaction while at the same time hindering tasks related to perception and physical coordination. Excessive amounts cancel out the benefit to social interaction and hinder all tasks by two or more steps, making even routine tasks a challenge. Extended excessive use can lead to addiction, a long-term disease difficult to recover from.</p>\n<p>Other kinds of drugs have a different ease and hinder profile. For example, the dose of caffeine in a cup of coffee can ease tasks related to concentration and motivation but hinder tasks related to resisting anxiety and irritability. On the other hand, addiction to caffeine normally isn&rsquo;t nearly as serious an addiction as alcohol or opioids.</p>"
+    },
+    "nombre": "Alcohol/drogas",
+    "texto": "<p>Los intoxicantes comunes tomados con moderación pueden levantar el ánimo, al aliviar las tareas relacionadas a la interacción social y, al mismo tiempo, obstaculizar las tareas relacionadas a la percepción y la coordinación física. Cantidades excesivas anulan los beneficios para la interacción social y obstaculizan todas las tareas en dos o más grados, convirtiendo incluso las tareas rutinarias en un reto. El consumo prolongado excesivo puede conducir a la adicción, una enfermedad a largo plazo de la que es difícil recuperarse.</p>\n<p>Otras drogas tienen perfiles diferentes de alivio y obstaculización de tareas. Por ejemplo, la cafeína en una taza de café puede aliviar tareas relacionadas a la concentración y la motivación, pero obstaculizar las tareas relacionadas con la resistencia a la ansiedad y la irritabilidad. Por otra parte, la adicción a la cafeína no es tan grave como la del alcohol o los opiáceos.</p>"
+  },
+  "WJLSIhUuGFtYu1k6": {
+    "en": {
+      "nombre": "Analysis apparatus",
+      "texto": "<p>Any one of a number of pieces of lab equipment that takes a few days to set up and calibrate, including chromatography columns, mass spectrometers, calorimetry analyzers, and more. Such a piece of equipment grants two assets to any analysis task where perception could provide additional information, though analysis requires several hours or more.</p>"
+    },
+    "nombre": "Aparato de análisis",
+    "texto": "<p>Cualquiera de una serie de piezas de equipo de laboratorio que se tarda unos días en montar y calibrar, incluidas columnas de cromatografía, espectrómetros de masas, analizadores calorimétricos, etc. Un equipo de este tipo otorga dos recursos a cualquier tarea de análisis en la que la percepción pueda aportar información adicional, aunque el análisis requiera varias horas o más.</p>"
+  },
+  "mbTBZG8Z968IxHq2": {
+    "en": {
+      "nombre": "Backpack",
+      "texto": "<p>A quality, well-packed backpack can carry a surprising amount of gear, including a sleeping bag.</p>"
+    },
+    "nombre": "Mochila",
+    "texto": "<p>Una mochila de calidad y bien cargada puede transportar una cantidad sorprendente de equipo, incluido un saco de dormir.</p>"
+  },
+  "ccm57mnk8bNmPWfQ": {
+    "en": {
+      "nombre": "Bag of heavy tools"
+    },
+    "nombre": "Bolsa de herramientas pesadas"
+  },
+  "VYIqlo7RM9scywV5": {
+    "en": {
+      "nombre": "Bag of light tools"
+    },
+    "nombre": "Bolsa de herramientas ligeras"
+  },
+  "VjpaBgV1XxHEl7U7": {
+    "en": {
+      "nombre": "Binoculars",
+      "texto": "<p>Provides an asset for perception tasks at range.</p>"
+    },
+    "nombre": "Prismáticos",
+    "texto": "<p>Proporciona un recurso para tareas de percepción a distancia.</p>"
+  },
+  "QQCRR8D4rroB36YC": {
+    "en": {
+      "nombre": "Bolt cutters",
+      "texto": "<p>Enables and eases tasks to cut through metal bars.</p>"
+    },
+    "nombre": "Cizallas",
+    "texto": "<p>Permite y alivia las tareas de cortar barras metálicas.</p>"
+  },
+  "dWUThReT0p12hbiU": {
+    "en": {
+      "nombre": "Book",
+      "texto": "<p>Print, digital, or audio; once perused for at least ten minutes, grants an asset to relaxation tasks.</p>"
+    },
+    "nombre": "Libro",
+    "texto": "<p>Impreso, digital o de audio; una vez leído durante al menos diez minutos, otorga un recurso para las tareas de relajación.</p>"
+  },
+  "Am5vYHXpCPsF3lrq": {
+    "en": {
+      "nombre": "Camera, surveillance",
+      "texto": "<p>Wireless transmission to internet node, radio within long range, or flash storage to be picked up physically at a later date; includes microphone and ability to have conversation through camera speakers.</p>"
+    },
+    "nombre": "Cámara de vigilancia",
+    "texto": "<p>Transmisión inalámbrica a nodo de Internet, radio a largo alcance, o almacenamiento en flash para ser recogida físicamente más adelante; incluye micrófono y capacidad para mantener una conversación a través de los altavoces de la cámara.</p>"
+  },
+  "qT9k8JBonyDiKIOt": {
+    "en": {
+      "nombre": "Card/tabletop/digital game",
+      "texto": "<p>Suitable for passing the time and building bonds between friends and strangers alike.</p>"
+    },
+    "nombre": "Juego de cartas/de mesa/digital",
+    "texto": "<p>Adecuado para pasar el rato y estrechar lazos entre amigos y desconocidos.</p>"
+  },
+  "UQalAy7SSl1QGgIk": {
+    "en": {
+      "nombre": "Cell phone"
+    },
+    "nombre": "Teléfono móvil"
+  },
+  "PByrX3tmLVa85NeK": {
+    "en": {
+      "nombre": "Climbing gear",
+      "texto": "<p>Enables and eases tasks to climb buildings or cliffs. Includes 15 m (50 feet) of nylon rope.</p>"
+    },
+    "nombre": "Equipo de escalada",
+    "texto": "<p>Permite y alivia la escalada de edificios o acantilados. Incluye 15 m [50 pies] de cuerda de nailon.</p>"
+  },
+  "f0EYtw06E63173J1": {
+    "en": {
+      "nombre": "Cold weather gear",
+      "texto": "<p>Insulated clothing, including gloves, boots, and facemask, that allows wearer to function in extremely cold environments for several hours at temperatures down to &ndash;90 degrees C (&ndash;130 degrees F).</p>"
+    },
+    "nombre": "Equipo para el frío",
+    "texto": "<p>Ropa aislante, incluidos guantes, botas y mascarilla, que permite al usuario funcionar en entornos extremadamente fríos durante varias horas a temperaturas de hasta –90 grados C (–130 grados F).</p>"
+  },
+  "jTSC7GULpEPkFEzz": {
+    "en": {
+      "nombre": "Computer/Laptop",
+      "texto": "<p>A data processing and data-access tool that enables all sorts of creative and comprehension tasks.</p>"
+    },
+    "nombre": "PC / Laptop",
+    "texto": "<p>Herramienta de procesamiento y acceso a datos que permite realizar todo tipo de tareas creativas y de comprensión.</p>"
+  },
+  "UV1anGyX2QaGd8qX": {
+    "en": {
+      "nombre": "Crowbar",
+      "texto": "<p>Enables and eases tasks to force open stuck or barred doors.</p>"
+    },
+    "nombre": "Palanca",
+    "texto": "<p>Permite y alivia la apertura forzada de puertas atascadas o con barrotes.</p>"
+  },
+  "Kh6bhcajxt4cZDWH": {
+    "en": {
+      "nombre": "Disguise kit",
+      "texto": "<p>Contains hair dye, cosmetics, a few hair pieces, and other small props; using a kit takes a few minutes but grants an asset to tasks related to disguise and impersonation.</p>"
+    },
+    "nombre": "Kit de disfraz",
+    "texto": "<p>Contiene tinte para el cabello, cosméticos, algunos postizos y otros pequeños accesorios; usarlo toma unos cuantos minutos, pero otorga un recurso en las tareas relacionadas con el disfraz y la suplantación de identidad.</p>"
+  },
+  "ss1cft2vMEWx4kJ4": {
+    "en": {
+      "nombre": "Duct tape roll",
+      "texto": "<p>Practical uses range from providing an asset to healing tasks to making temporary shoes, and much more.</p>"
+    },
+    "nombre": "Rollo de cinta aislante",
+    "texto": "<p>Sus usos prácticos van desde servir de recurso en tareas de curación hasta fabricar zapatos provisionales, y mucho más.</p>"
+  },
+  "LuGHnohquvbNoT9d": {
+    "en": {
+      "nombre": "Electric lantern",
+      "texto": "<p>Provides bright light within 9 m (30 feet) for several hours before requiring new batteries/a charge.</p>"
+    },
+    "nombre": "Linterna eléctrica",
+    "texto": "<p>Proporciona luz brillante en un radio de 9 m [30 pies] durante varias horas antes de necesitar pilas nuevas/una carga.</p>"
+  },
+  "z7DWmc192wfrW5X4": {
+    "en": {
+      "nombre": "Electronic assistant",
+      "texto": "<p>Anyone with a smartphone has some kind of built-in electronic assistant, though stand-alone versions can be had. Electronic assistants are voice activated and tie into the internet and any other connected systems, such as lights, door locks, furnaces, music speakers, and more.</p>"
+    },
+    "nombre": "Asistente electrónico",
+    "texto": "<p>Cualquiera con un smartphone tiene algún tipo de asistente electrónico incorporado, aunque también se pueden tener versiones independientes. Los asistentes electrónicos se activan por voz y se conectan a Internet y a cualquier otro sistema conectado, como luces, cerraduras de puertas, hornos, altavoces de música, etc.</p>"
+  },
+  "hBzr0nQkHPVoiydS": {
+    "en": {
+      "nombre": "Elegant clothes",
+      "texto": "<p>Clothing suitable for moving in elite circles; provides an asset to interaction checks in some situations.</p>"
+    },
+    "nombre": "Ropa elegante",
+    "texto": "<p>Ropa adecuada para moverse en círculos de élite; proporciona un recurso a las tiradas de interacción en algunas situaciones.</p>"
+  },
+  "fHdiS7JT9hjtjeb9": {
+    "en": {
+      "nombre": "First aid kit",
+      "texto": "<p>Kit of bandages, antibiotics, and similar supplies; provides an asset to healing tasks.</p>"
+    },
+    "nombre": "Botiquín de primeros auxilios",
+    "texto": "<p>Kit de vendas, antibióticos y suministros similares; constituye un recurso para las tareas de curación.</p>"
+  },
+  "p6V32aB5gkEFqitX": {
+    "en": {
+      "nombre": "Flashlight",
+      "texto": "<p>Provides light where pointed within short range for a few hours before requiring new batteries/a charge.</p>"
+    },
+    "nombre": "Linterna",
+    "texto": "<p>Proporciona luz donde se apunte a corto alcance durante unas horas antes de requerir nuevas pilas/carga.</p>"
+  },
+  "98dhCNOFZ8TYBS1Y": {
+    "en": {
+      "nombre": "Handcuffs",
+      "texto": "<p>Moderately priced non-novelty cuffs restrain targets at the wrists, hindering tasks to break free by two steps.</p>"
+    },
+    "nombre": "Esposas",
+    "texto": "<p>Las esposas ordinarias de precio moderado sujetan a los objetivos por las muñecas, obstaculizando las tareas de liberarse en dos grados.</p>"
+  },
+  "q0xe7LNpaFa1SHxO": {
+    "en": {
+      "nombre": "House robot",
+      "texto": "<p>Any number of small automated devices that can vacuum, mop, or conduct similar routine tasks in a limited area. Includes embodied electronic assistants with some mobility, such as Jibo.</p>"
+    },
+    "nombre": "Robot doméstico",
+    "texto": "<p>Cualquier número de pequeños dispositivos automatizados que pueden aspirar, fregar o realizar tareas rutinarias similares en un área limitada. Incluye asistentes electrónicos incorporados con cierta movilidad, como Jibo.</p>"
+  },
+  "Qx78biPnKfOze7LH": {
+    "en": {
+      "nombre": "Lockpick set",
+      "texto": "<p>Asset to picking mechanical locks.</p>"
+    },
+    "nombre": "Juego de ganzúas",
+    "texto": "<p>Recurso para forzar cerraduras mecánicas.</p>"
+  },
+  "aGOQvKGxdPRVWq2F": {
+    "en": {
+      "nombre": "Microphone designed to be concealed",
+      "texto": "<p>Transmits at long range.</p>\n"
+    },
+    "nombre": "Micrófono diseñado para estar oculto",
+    "texto": "<p>Transmite a largo alcance.</p>\n"
+  },
+  "U8rEVJL4fRFUYL4r": {
+    "en": {
+      "nombre": "Microscope",
+      "texto": "<p>Provides an asset to any research task where small-scale perception could provide additional information, though analysis requires several hours or more.</p>"
+    },
+    "nombre": "Microscopio",
+    "texto": "<p>Proporciona un recurso para cualquier tarea de investigación en la que la percepción a pequeña escala pueda proporcionar información adicional, aunque su análisis requiere varias horas o más.</p>"
+  },
+  "LPwVd44Vo9CRt7O2": {
+    "en": {
+      "nombre": "Military-grade field dressing",
+      "texto": "<p>Bandage with antimicrobial, analgesic, hemostatic, and temporary skin substitute qualities that can raise a victim one step of the damage track if damage was due to a wound.</p>"
+    },
+    "nombre": "Vendaje militar de campaña",
+    "texto": "<p>Vendaje con cualidades antimicrobianas, analgésicas, hemostáticas y de sustituto temporal de la piel que puede elevar a una víctima un grado en el registro de daño si el daño se debió a una herida.</p>"
+  },
+  "1LbD5gLbLwY8QvPL": {
+    "en": {
+      "nombre": "Nightvision goggles",
+      "texto": "<p>Reasonably accurate vision in complete darkness, up to 100 m (330 feet).</p>"
+    },
+    "nombre": "Gafas de visión nocturna",
+    "texto": "<p>Visión razonablemente precisa en completa oscuridad, hasta 100 m [330 pies].</p>"
+  },
+  "p5chNFWiYSPrOb0L": {
+    "en": {
+      "nombre": "PackBot",
+      "texto": "<p>An autonomous mobile robot that moves on treads, which can also be remote controlled. Useful in situations where humans would be endangered, such as bomb disposal, hazmat, search, and reconnaissance. It can climb stairs, drive through mud, and operate in all-weather conditions.</p>"
+    },
+    "nombre": "PackBot",
+    "texto": "<p>Robot móvil autónomo que se desplaza sobre orugas y que también puede controlarse a distancia. Resulta útil en situaciones en las que los humanos estarían en peligro, como la desactivación de bombas, materiales peligrosos, búsqueda y reconocimiento. Puede subir escaleras, atravesar barro y operar en cualquier condición meteorológica.</p>"
+  },
+  "3jJNQk40gldOiD2z": {
+    "en": {
+      "nombre": "Padlock with keys",
+      "texto": "<p>Padlocks aren&rsquo;t too difficult to remove, especially with bolt cutters, but they do slow down would-be thieves.</p>"
+    },
+    "nombre": "Candado con llaves",
+    "texto": "<p>Los candados no son muy difíciles de quitar, sobre todo con una cizalla, pero frenan a los ladrones.</p>"
+  },
+  "nbTOsmjQybad4vml": {
+    "en": {
+      "nombre": "Restraint",
+      "texto": "<p>Moderately priced non-novelty cuffs restrain targets at the wrists, hindering tasks to break free by two steps. Straitjackets wrap a target more securely, hindering tasks to break free by three steps.</p>"
+    },
+    "nombre": "Inmovilizador",
+    "texto": "<p>Las esposas ordinarias de precio moderado sujetan a los objetivos por las muñecas, obstaculizando las tareas de liberarse en dos grados. Las camisas de fuerza envuelven al objetivo de forma más segura, obstaculizando las tareas de liberarse en tres grados.</p>"
+  },
+  "W40tEHGIcevTGDkt": {
+    "en": {
+      "nombre": "Rope",
+      "texto": "<p>Nylon, 50 feet (15 m).</p>\n"
+    },
+    "nombre": "Cuerda",
+    "texto": "<p>Nailon, 15 m [50 pies].</p>\n"
+  },
+  "hgTu27wPLWOd8KEF": {
+    "en": {
+      "nombre": "Satellite phone",
+      "texto": "<p>As @UUID[Compendium.cyphersystem-compendium.equipment-modern.wpJd3cLska66OpcQ]{smartphone} (though far bulkier), but with ability to connect directly to an orbiting satellite communication network, providing planetary range.</p>"
+    },
+    "nombre": "Teléfono satelital",
+    "texto": "<p>Como un @UUID[Compendium.cyphersystem-compendium.equipment-modern.wpJd3cLska66OpcQ]{smartphone} (aunque mucho más voluminoso), pero con capacidad para conectarse directamente a una red de comunicación por satélite en órbita, lo que proporciona un alcance planetario.</p>"
+  },
+  "13woD4sUoJbNy1au": {
+    "en": {
+      "nombre": "SCUBA gear",
+      "texto": "<p>Self-contained underwater breathing apparatus allows wearer to function underwater for about an hour at depths (under normal Earth atmosphere) of up to 40 m (130 feet).</p>"
+    },
+    "nombre": "Equipo de buceo",
+    "texto": "<p>Aparato autónomo de respiración subacuática que permite al usuario funcionar bajo el agua durante aproximadamente una hora a profundidades (bajo atmósfera terrestre normal) de hasta 40 m [130 pies].</p>"
+  },
+  "iBpZVq4fM9mPDIDK": {
+    "en": {
+      "nombre": "Sleeping bag",
+      "texto": "<p>Moderately priced bags are suitable for temperatures down to &ndash;4&deg;C (24&deg;F); expensive down to &ndash;29&deg;C (&ndash;20&deg;F).</p>"
+    },
+    "nombre": "Saco de dormir",
+    "texto": "<p>Los sacos de precio moderado son adecuados para temperaturas de hasta –4 °C (24 °F); los caros hasta –29 °C (–20 °F).</p>"
+  },
+  "wpJd3cLska66OpcQ": {
+    "en": {
+      "nombre": "Smartphone",
+      "texto": "<p>A communication device that performs some of the functions of a computer with a touchscreen interface, internet access, and ability to run multiple apps. Provides an asset to knowledge tasks that can be researched on the internet, and bright light within immediate range. Subject to running out of charge or breaking.</p>"
+    },
+    "nombre": "Smartphone",
+    "texto": "<p>Dispositivo de comunicación que realiza algunas de las funciones de un ordenador con una interfaz de pantalla táctil, acceso a Internet y capacidad para ejecutar varias aplicaciones. Proporciona un recurso para tareas de conocimiento que se pueden investigar en internet, y luz brillante dentro del alcance inmediato. Sujeto a quedarse sin carga o romperse.</p>"
+  },
+  "CCHqv8dyuq7EGVHL": {
+    "en": {
+      "nombre": "Straightjacket",
+      "texto": "<p>Straightjackets wrap a target securely, hindering tasks to break free by three steps.</p>"
+    },
+    "nombre": "Camisa de fuerza",
+    "texto": "<p>Las camisas de fuerza envuelven al objetivo de forma segura, obstaculizando las tareas de liberarse en tres grados.</p>"
+  },
+  "FOyz2EKMIaErmtmI": {
+    "en": {
+      "nombre": "Surveillance drone",
+      "texto": "<p>An autonomous flying robot, which can also be remote controlled. Can record or relay its environment to distant controllers. An upgrade into the priceless category allows one to carry two or more self-guiding missiles that inflict 12 points of damage and drop unprotected targets two steps on the damage track.</p>"
+    },
+    "nombre": "Drone de vigilancia",
+    "texto": "<p>Robot volador autónomo que también puede controlarse a distancia. Puede grabar o transmitir su entorno a controladores remotos. Una mejora de categoría de precio invaluable le permite llevar dos o más misiles autoguiados que infligen 12 puntos de daño y hacen descender a objetivos desprotegidos dos grados en el registro de daño.</p>"
+  },
+  "WOJ75BLfqqViZ57w": {
+    "en": {
+      "nombre": "Tent",
+      "texto": "<p>Moderately priced tents are for one or two people; expensive tents can sleep four to six people.</p>"
+    },
+    "nombre": "Tienda de campaña",
+    "texto": "<p>Las tiendas de precio moderado son para una o dos personas; en las tiendas caras pueden dormir de cuatro a seis personas.</p>"
+  },
+  "6UUN5w7Xm35Mhmzb": {
+    "en": {
+      "nombre": "Tools, general",
+      "texto": "<p>All-purpose tools include a utility knife, tape measure, pliers, small hammer, variable screwdriver, and level.</p>"
+    },
+    "nombre": "Herramientas, general",
+    "texto": "<p>Las herramientas multiuso incluyen una navaja multiusos, cinta métrica, alicates, un martillo pequeño, un destornillador variable y un nivel.</p>"
+  },
+  "GRCXmZsWhYtrYESp": {
+    "en": {
+      "nombre": "Tools, specialized",
+      "texto": "<p>A set of specialized tools are custom-selected for a specific task, such as carpentry, mechanical repair, or electronics. Specialized tools provide an asset to the task they&rsquo;re suited for.</p>"
+    },
+    "nombre": "Herramientas, especializadas",
+    "texto": "<p>Un conjunto de herramientas especializadas se seleccionan a medida para una tarea específica, como carpintería, reparaciones mecánicas o electrónica. Las herramientas especializadas aportan un recurso a la tarea para la que son adecuadas.</p>"
+  },
+  "XFf4M5XhGJb6snrS": {
+    "en": {
+      "nombre": "Trail rations (1 day)"
+    },
+    "nombre": "Raciones de viaje (1 día)"
+  }
+}

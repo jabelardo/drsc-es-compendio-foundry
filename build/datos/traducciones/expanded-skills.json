@@ -1,0 +1,836 @@
+{
+  "Wxgm8KmVMMj8Xjw1": {
+    "en": {
+      "nombre": "Acting"
+    },
+    "nombre": "Actuar"
+  },
+  "nOkdSeD8QEQgi6Lm": {
+    "en": {
+      "nombre": "Alchemy"
+    },
+    "nombre": "Alquimia"
+  },
+  "gmnozVrQsZBTxj9A": {
+    "en": {
+      "nombre": "All interaction rolls with humans"
+    },
+    "nombre": "Todas las tiradas de interacción con los humanos"
+  },
+  "KY4e1Wo5NKh7TEiy": {
+    "en": {
+      "nombre": "All pleasant social interactions with adults"
+    },
+    "nombre": "Todas las interacciones sociales agradables con adultos"
+  },
+  "J08uzxkHA7sn70LX": {
+    "en": {
+      "nombre": "All social interactions"
+    },
+    "nombre": "Todas las interacciones sociales"
+  },
+  "pOXmjRPaSm6QKMKd": {
+    "en": {
+      "nombre": "All social interactions with ghosts"
+    },
+    "nombre": "Todas las interacciones sociales con fantasmas"
+  },
+  "rp8K4XwGwJAHZd9C": {
+    "en": {
+      "nombre": "Armoring"
+    },
+    "nombre": "Fabricación de armaduras"
+  },
+  "fJIDvbxP4SBZcc5i": {
+    "en": {
+      "nombre": "Baking"
+    },
+    "nombre": "Hornear"
+  },
+  "KjmXC7wwXc8DqM82": {
+    "en": {
+      "nombre": "Balance and careful movement"
+    },
+    "nombre": "Equilibrio y movimiento cuidadoso"
+  },
+  "3Ttl1raqJeu6wNaT": {
+    "en": {
+      "nombre": "Balancing and movement"
+    },
+    "nombre": "Equilibrio y movimiento"
+  },
+  "i7q2aMxENuKETot9": {
+    "en": {
+      "nombre": "Balancing, jumping, and swimming"
+    },
+    "nombre": "Equilibrio, saltar y nadar"
+  },
+  "EV1BfmkyVqmFAkzV": {
+    "en": {
+      "nombre": "Bite attacks"
+    },
+    "nombre": "Ataques de mordisco"
+  },
+  "TcATHrTK5H4092Ts": {
+    "en": {
+      "nombre": "Bite attacks"
+    },
+    "nombre": "Ataques de mordisco (arma ligera)"
+  },
+  "jcb9uKyq2VU6t06D": {
+    "en": {
+      "nombre": "Bowyering/fletching"
+    },
+    "nombre": "Flechería/fabricación de arcos"
+  },
+  "0yrwPAkrOBERFQOq": {
+    "en": {
+      "nombre": "Breaking things"
+    },
+    "nombre": "Romper cosas"
+  },
+  "DTkoCfZfnOac9qoV": {
+    "en": {
+      "nombre": "Chemistry"
+    },
+    "nombre": "Química"
+  },
+  "VfqhFibwRtMHhAto": {
+    "en": {
+      "nombre": "Claw attacks"
+    },
+    "nombre": "Ataques de garras"
+  },
+  "DeUU8nDAbG6BIQQg": {
+    "en": {
+      "nombre": "Climbing and balance"
+    },
+    "nombre": "Escalada y equilibrio"
+  },
+  "zOjoCu1WyXeVzqs6": {
+    "en": {
+      "nombre": "Climbing, jumping, running, and swimming"
+    },
+    "nombre": "Escalar, saltar, correr y nadar"
+  },
+  "eQC7vrqlhiKDYlfN": {
+    "en": {
+      "nombre": "Cobbling"
+    },
+    "nombre": "Zapatería"
+  },
+  "94bZ55OMJjZjfXbi": {
+    "en": {
+      "nombre": "Communicating with other ghosts, wraiths, undead, and so on"
+    },
+    "nombre": "Comunicarte con otros fantasmas, espectros, no muertos, etc."
+  },
+  "Lq20krfxQeY7B2qo": {
+    "en": {
+      "nombre": "Composing music"
+    },
+    "nombre": "Componer música"
+  },
+  "fHmBT2eRXI6WQnyZ": {
+    "en": {
+      "nombre": "Computer coding"
+    },
+    "nombre": "Programación informática"
+  },
+  "N2Y64BW1NpebqY23": {
+    "en": {
+      "nombre": "Computer science"
+    },
+    "nombre": "Informática"
+  },
+  "PlTk7YRsnUoMhUwp": {
+    "en": {
+      "nombre": "Cooking"
+    },
+    "nombre": "Cocina"
+  },
+  "SKNSOPcNsoSDk6Xm": {
+    "en": {
+      "nombre": "Creating a narrative"
+    },
+    "nombre": "Creación de una narrativa"
+  },
+  "NLRyCMIYI5s3cPGI": {
+    "en": {
+      "nombre": "Curses"
+    },
+    "nombre": "Maldecir"
+  },
+  "fzRRB6VODQZnxy5e": {
+    "en": {
+      "nombre": "Dancing"
+    },
+    "nombre": "Bailar"
+  },
+  "UjGXxXkkDCQhBxp9": {
+    "en": {
+      "nombre": "Death"
+    },
+    "nombre": "Muerte"
+  },
+  "ks2lNbYe7169G57r": {
+    "en": {
+      "nombre": "Deception, intimidation, and persuasion when interacting with characters experiencing physical or emotional pain"
+    },
+    "nombre": "Engaño, intimidación y persuasión cuando interactúas con personajes que experimentan dolor físico o emocional"
+  },
+  "0phaFXT2ohspul4M": {
+    "en": {
+      "nombre": "Defense against magic, spells, and magical effects"
+    },
+    "nombre": "Defensa contra la magia, los hechizos y los efectos mágicos"
+  },
+  "9h3KdsjGUafXbMD7": {
+    "en": {
+      "nombre": "Detecting deception"
+    },
+    "nombre": "Detectar engaños"
+  },
+  "iUJdgnZi90GZjY9s": {
+    "en": {
+      "nombre": "Discerning people’s true motives or seeing through lies"
+    },
+    "nombre": "Discernir los verdaderos motivos de las personas o ver a través de las mentiras"
+  },
+  "hJHg9c1wuIJsPdtn": {
+    "en": {
+      "nombre": "Discerning the truth, piercing disguises, and recognizing falsehoods and other deceptions"
+    },
+    "nombre": "Discernir la verdad, atravesar los disfraces y detectar falsedades y otros engaños"
+  },
+  "lW5xh0jPpRTp1iB6": {
+    "en": {
+      "nombre": "Disguise and stealth"
+    },
+    "nombre": "Disfraz y sigilo"
+  },
+  "wCrjggZ7oUZYZAMD": {
+    "en": {
+      "nombre": "Drawing"
+    },
+    "nombre": "Dibujar"
+  },
+  "iHCHeNKJ22NO03oS": {
+    "en": {
+      "nombre": "Driving cars or trucks"
+    },
+    "nombre": "Conducir coches o camionetas"
+  },
+  "z6GEeDIvdSCgEewh": {
+    "en": {
+      "nombre": "Driving long-haul trucks"
+    },
+    "nombre": "Conducir camiones de largo recorrido"
+  },
+  "a5Dt2mIwCg134pLY": {
+    "en": {
+      "nombre": "Driving motorcycles"
+    },
+    "nombre": "Conducir motos"
+  },
+  "DaKx4IVn4wSIUr4b": {
+    "en": {
+      "nombre": "Electronics"
+    },
+    "nombre": "Electrónica"
+  },
+  "hP0qyEQnoCJTVXng": {
+    "en": {
+      "nombre": "Engines"
+    },
+    "nombre": "Motores"
+  },
+  "48EDNk0hOv8KvoVs": {
+    "en": {
+      "nombre": "Escape danger, flee from a dangerous situation, or wheedle your way out of trouble"
+    },
+    "nombre": "Escapar del peligro, huir de una situación peligrosa o escabullirte de un problema"
+  },
+  "G2JaXxUq6dfIXVDl": {
+    "en": {
+      "nombre": "Finding or noticing small details"
+    },
+    "nombre": "Encontrar o notar pequeños detalles"
+  },
+  "3IfJDAc8qCJ11NNX": {
+    "en": {
+      "nombre": "Focus or concentration"
+    },
+    "nombre": "Atención o concentración"
+  },
+  "KU2IUPjDKKIbfxkH": {
+    "en": {
+      "nombre": "Foraging, hunting, and finding safe places to rest or hide"
+    },
+    "nombre": "Búsqueda de comida, caza y búsqueda de lugares seguros para descansar o esconderse"
+  },
+  "wLmTVBPG8heO4AFp": {
+    "en": {
+      "nombre": "Genetic engineering"
+    },
+    "nombre": "Ingeniería genética"
+  },
+  "RZkMJad4OfSOU1Pq": {
+    "en": {
+      "nombre": "Geography or history"
+    },
+    "nombre": "Geografía o historia"
+  },
+  "7vk4fCQTJOp9B9zm": {
+    "en": {
+      "nombre": "Glassblowing"
+    },
+    "nombre": "Soplado de vidrio"
+  },
+  "NzSgVecr4JpKbJ22": {
+    "en": {
+      "nombre": "Gunsmithing"
+    },
+    "nombre": "Fabricación de armas de fuego"
+  },
+  "U8Jqq8aQdofoGdzb": {
+    "en": {
+      "nombre": "Handling and riding horses"
+    },
+    "nombre": "Manejar y montar caballos"
+  },
+  "w75G4jKdjjKhS37y": {
+    "en": {
+      "nombre": "Heavy bashing attacks"
+    },
+    "nombre": "Ataques contundentes pesados"
+  },
+  "GzAwJ2fQzBxSnQFA": {
+    "en": {
+      "nombre": "Heavy bladed attacks"
+    },
+    "nombre": "Ataques cortantes pesados"
+  },
+  "5vfJICL97cDc958x": {
+    "en": {
+      "nombre": "Heavy ranged attacks"
+    },
+    "nombre": "Ataques a distancia pesados"
+  },
+  "h4Kwdf1r2b1dzW5c": {
+    "en": {
+      "nombre": "Hematology"
+    },
+    "nombre": "Hematología"
+  },
+  "A9DjSzb8pHTgBCYv": {
+    "en": {
+      "nombre": "Hiding"
+    },
+    "nombre": "Esconderse"
+  },
+  "vVx5J6bhyVaUQe6I": {
+    "en": {
+      "nombre": "Hunting and tracking"
+    },
+    "nombre": "Caza y rastreo"
+  },
+  "EaHHaJvulkIVAxhi": {
+    "en": {
+      "nombre": "Identifying objects or calling to mind a minor detail or bit of trivia"
+    },
+    "nombre": "Identificar objetos o recordar un pequeño detalle o trivialidad"
+  },
+  "8acHBoOvIk3UseOl": {
+    "en": {
+      "nombre": "Identifying or assessing danger, lies, quality, importance, function, or power"
+    },
+    "nombre": "Identificar o evaluar el peligro, las mentiras, la calidad, la importancia, la función o el poder"
+  },
+  "PSeFw2XUjqgOG2xS": {
+    "en": {
+      "nombre": "Identifying or understanding machines"
+    },
+    "nombre": "Identificar o entender las máquinas"
+  },
+  "u2aCexSScRX0FEqH": {
+    "en": {
+      "nombre": "Identifying or understanding the supernatural"
+    },
+    "nombre": "Identificar o comprender lo sobrenatural"
+  },
+  "2Ipdh8f3MeuAMM3R": {
+    "en": {
+      "nombre": "Identifying or using natural plants"
+    },
+    "nombre": "Identificación o uso de plantas naturales"
+  },
+  "CaJb2D2T1EXt9nq0": {
+    "en": {
+      "nombre": "Identifying plants and animals"
+    },
+    "nombre": "Identificar plantas y animales"
+  },
+  "cqT873UxELpJ3Mq2": {
+    "en": {
+      "nombre": "Intellect defense tasks having to do with losing your sanity or equanimity"
+    },
+    "nombre": "Tareas de Defensa por Intelecto que tienen que ver con la pérdida de la cordura o la ecuanimidad"
+  },
+  "wOLQBlCsA3jDifa9": {
+    "en": {
+      "nombre": "Interactions involving lies or trickery"
+    },
+    "nombre": "Interacciones que impliquen mentiras o engaños"
+  },
+  "bjX9wcG3SzUn5q46": {
+    "en": {
+      "nombre": "Intimidation and any other fear-based interactions, if you show your true face"
+    },
+    "nombre": "Intimidación y cualquier otra interacción basada en el miedo, si muestras tu verdadera cara"
+  },
+  "EHVTMle2V7ATJuEo": {
+    "en": {
+      "nombre": "Journalism"
+    },
+    "nombre": "Periodismo"
+  },
+  "x0ZQ2SQeDhk2EFjy": {
+    "en": {
+      "nombre": "Knowledge, figuring out problems, or solving puzzles"
+    },
+    "nombre": "Conocimiento, averiguar cómo resolver problemas o resolver acertijos"
+  },
+  "CL6kBwZ9NLSCxSP3": {
+    "en": {
+      "nombre": "Law"
+    },
+    "nombre": "Derecho"
+  },
+  "pHUz4ZRnWfsBbtQ7": {
+    "en": {
+      "nombre": "Learning something new"
+    },
+    "nombre": "Aprender algo nuevo"
+  },
+  "YlYSOH8OdFUTBwey": {
+    "en": {
+      "nombre": "Lies or trickery"
+    },
+    "nombre": "Mentiras o engaños"
+  },
+  "XtE22BFhipewg2cZ": {
+    "en": {
+      "nombre": "Lifting and throwing things"
+    },
+    "nombre": "Levantar y lanzar objetos"
+  },
+  "z3Fx2HZ1jxXL8Unb": {
+    "en": {
+      "nombre": "Light bashing attacks"
+    },
+    "nombre": "Ataques contundentes ligeros"
+  },
+  "IEUOCguG6tRetDxv": {
+    "en": {
+      "nombre": "Light bladed attacks"
+    },
+    "nombre": "Ataques cortantes ligeros"
+  },
+  "34dDi0PABdSl6BEA": {
+    "en": {
+      "nombre": "Light ranged attacks"
+    },
+    "nombre": "Ataques a distancia ligeros"
+  },
+  "nGusG3xGGk4E4yiV": {
+    "en": {
+      "nombre": "Logistics and planning"
+    },
+    "nombre": "Logística y planificación"
+  },
+  "fM8ssTrZuI9ApSA6": {
+    "en": {
+      "nombre": "Magic"
+    },
+    "nombre": "Magia"
+  },
+  "JW3zwz6IgZcqN0XX": {
+    "en": {
+      "nombre": "Magic lore and lore of the underworld"
+    },
+    "nombre": "Conocimiento mágico y conocimiento del inframundo"
+  },
+  "Fg5PVD5QOsUTiWce": {
+    "en": {
+      "nombre": "Medicine"
+    },
+    "nombre": "Medicina"
+  },
+  "RSWnDMkCx46rdDNs": {
+    "en": {
+      "nombre": "Medium bashing attacks"
+    },
+    "nombre": "Ataques contundentes medios"
+  },
+  "ovcZJAF6C2S7rEsr": {
+    "en": {
+      "nombre": "Medium bladed attacks"
+    },
+    "nombre": "Ataques cortantes medios"
+  },
+  "zdlahgCteqIJtVV0": {
+    "en": {
+      "nombre": "Medium ranged attacks"
+    },
+    "nombre": "Ataques a distancia medios"
+  },
+  "SnJs9pI4yyf7kwiH": {
+    "en": {
+      "nombre": "Mutations"
+    },
+    "nombre": "Mutaciones"
+  },
+  "qgmpdRlkXJLGID1v": {
+    "en": {
+      "nombre": "Neural engineering"
+    },
+    "nombre": "Ingeniería neuronal"
+  },
+  "EO2wba60En9YdlnN": {
+    "en": {
+      "nombre": "Olfactory science"
+    },
+    "nombre": "Ciencia del olfato"
+  },
+  "J9qtYUcvomIXvpEh": {
+    "en": {
+      "nombre": "Overcoming or ignoring the effects of fear or intimidation"
+    },
+    "nombre": "Superar o ignorar los efectos del miedo o la intimidación"
+  },
+  "LVVmRzkp5GwB3NE0": {
+    "en": {
+      "nombre": "Painting"
+    },
+    "nombre": "Pintar"
+  },
+  "eN6FtJAvZyVSuvz8": {
+    "en": {
+      "nombre": "Perception"
+    },
+    "nombre": "Percepción"
+  },
+  "K2S2yAu0BJc7TMEh": {
+    "en": {
+      "nombre": "Physical performing arts"
+    },
+    "nombre": "Artes escénicas físicas"
+  },
+  "b3ZsHPnPIjl59LBd": {
+    "en": {
+      "nombre": "Playing an instrument"
+    },
+    "nombre": "Tocar un instrumento"
+  },
+  "sZjHnpTeXNrJ0F2k": {
+    "en": {
+      "nombre": "Playing physical games"
+    },
+    "nombre": "Juegos físicos"
+  },
+  "6Z7VC4ctwcS0dVoW": {
+    "en": {
+      "nombre": "Pleasant social interaction and discerning the dispositions of others"
+    },
+    "nombre": "Interacción social agradable y discernimiento de las disposiciones de los demás"
+  },
+  "RSdNXeHg25zlTzza": {
+    "en": {
+      "nombre": "Pleasant social interaction, putting other people at ease, and gaining trust"
+    },
+    "nombre": "Interacción social agradable, hacer sentir a otras personas a gusto y ganarte su confianza"
+  },
+  "iLViKiz8EUbAbChF": {
+    "en": {
+      "nombre": "Pleasant social interactions"
+    },
+    "nombre": "Interacciones sociales agradables"
+  },
+  "bvTJ0HZOfXlpr0pc": {
+    "en": {
+      "nombre": "Pleasant social interactions when you express a lighthearted, self-deprecating manner"
+    },
+    "nombre": "Interacciones sociales agradables cuando te expresas de una manera desenfadada y autodespreciativa"
+  },
+  "XJqnjJvrX7sqrRxW": {
+    "en": {
+      "nombre": "Poetry"
+    },
+    "nombre": "Poesía"
+  },
+  "uCJlnmQ0ENoX0tIr": {
+    "en": {
+      "nombre": "Pottery"
+    },
+    "nombre": "Alfarería"
+  },
+  "B8K4ndU92YL69DKu": {
+    "en": {
+      "nombre": "Public speaking"
+    },
+    "nombre": "Hablar en público"
+  },
+  "zz0QUtOoUro9OErB": {
+    "en": {
+      "nombre": "Puzzle-solving"
+    },
+    "nombre": "Resolución de rompecabezas"
+  },
+  "6BdnPcHI18TnzKL2": {
+    "en": {
+      "nombre": "Puzzles"
+    },
+    "nombre": "Enigmas"
+  },
+  "m65HBfM8zSVl4uwk": {
+    "en": {
+      "nombre": "Remembering or memorizing things you experience directly"
+    },
+    "nombre": "Recordar o memorizar cosas que experimentas directamente"
+  },
+  "fmGCPHRwFnbmvB19": {
+    "en": {
+      "nombre": "Resisting interrogation or tricks to get you to talk"
+    },
+    "nombre": "Resistirte a los interrogatorios o a los trucos para hacerte hablar"
+  },
+  "DlnCXfB1v1U859YY": {
+    "en": {
+      "nombre": "Resisting mental effects"
+    },
+    "nombre": "Resistir los efectos mentales"
+  },
+  "OauBSvtfh6HeNzDe": {
+    "en": {
+      "nombre": "Resisting temptation"
+    },
+    "nombre": "Resistir tentaciones"
+  },
+  "lVD5ObN20qBka8RK": {
+    "en": {
+      "nombre": "Riddles"
+    },
+    "nombre": "Acertijos"
+  },
+  "EyD5RQ654NoPJ7MN": {
+    "en": {
+      "nombre": "Running"
+    },
+    "nombre": "Correr"
+  },
+  "6qXRqOrTAYC4gBwD": {
+    "en": {
+      "nombre": "Sailing"
+    },
+    "nombre": "Navegar"
+  },
+  "7w7idEHDE26aVxcO": {
+    "en": {
+      "nombre": "Sculpture"
+    },
+    "nombre": "Esculpir"
+  },
+  "E2q7bbS0LqBwRDFi": {
+    "en": {
+      "nombre": "Seeing through a trick, an illusion, a rhetorical ruse designed to evade the issue, or a lie"
+    },
+    "nombre": "Ver a través de trucos, ilusiones, artimañas retóricas diseñadas para evadir el tema o mentiras"
+  },
+  "hdl4hOKc8YsQI0kv": {
+    "en": {
+      "nombre": "Sensing magic"
+    },
+    "nombre": "Sentir magia"
+  },
+  "H4LHMcUqFB4rMLW1": {
+    "en": {
+      "nombre": "Sensing other emotions, discerning dispositions, and getting a hunch about people around you"
+    },
+    "nombre": "Percibir emociones de otros, discernir disposiciones y tener una corazonada sobre la gente que te rodea"
+  },
+  "L8gHsljQc5Vnzu0V": {
+    "en": {
+      "nombre": "Singing"
+    },
+    "nombre": "Cantar"
+  },
+  "RPU9iHIfLVP3I9UI": {
+    "en": {
+      "nombre": "Smithing"
+    },
+    "nombre": "Herrería"
+  },
+  "5iv3kUKcLQwrTSDH": {
+    "en": {
+      "nombre": "Special abilities involving illusions or trickery"
+    },
+    "nombre": "Capacidades especiales que implican ilusiones o engaños"
+  },
+  "7z0BpLtFZgONRk3Y": {
+    "en": {
+      "nombre": "Spitting Flames"
+    },
+    "nombre": "Escupir llamas"
+  },
+  "FXuy9hOuuAVeiGIc": {
+    "en": {
+      "nombre": "Stealth in areas of natural woodland"
+    },
+    "nombre": "Sigilo en zonas de bosque natural"
+  },
+  "uBvX2CVPg5MNgjwW": {
+    "en": {
+      "nombre": "Supernatural knowledge"
+    },
+    "nombre": "Conocimiento sobrenatural"
+  },
+  "ERRSHt6BLYV4fdnr": {
+    "en": {
+      "nombre": "Talking animals"
+    },
+    "nombre": "Animales parlantes"
+  },
+  "oxR1YGncHwoN9bqo": {
+    "en": {
+      "nombre": "Talking nature"
+    },
+    "nombre": "Naturaleza parlante"
+  },
+  "kOe6eKWNKZ0rlIbt": {
+    "en": {
+      "nombre": "Tasks related to stone, including sensing stonework traps, knowing the history of a particular piece of stonecraft, and knowing your distance beneath the surface"
+    },
+    "nombre": "Tareas relacionadas con la piedra, incluyendo la detección de trampas de cantería, el conocimiento de la historia de una pieza concreta de cantería y el conocimiento de tu distancia bajo la superficie"
+  },
+  "l3HBMnyOMVF6rIk8": {
+    "en": {
+      "nombre": "Tasks that involve some element of chance"
+    },
+    "nombre": "Tareas que implican algún elemento de azar"
+  },
+  "ZPyRyzPue2DuKSw9": {
+    "en": {
+      "nombre": "Tracking a creature that has wronged you"
+    },
+    "nombre": "Rastrear a una criatura que te ha perjudicado"
+  },
+  "53j3Qwt5Im4wqddo": {
+    "en": {
+      "nombre": "Tracking creatures"
+    },
+    "nombre": "Rastrear criaturas"
+  },
+  "UM1uqAFE8B8l4cgp": {
+    "en": {
+      "nombre": "Tracking creatures (if a creature has wronged you, the tracking task is eased)"
+    },
+    "nombre": "Rastrear criaturas (si una criatura te ha hecho daño, la tarea de rastrearla se alivia)"
+  },
+  "lpBwC7PY35rIfBUG": {
+    "en": {
+      "nombre": "Training, riding, or placating natural animals"
+    },
+    "nombre": "Entrenar, montar o aplacar a los animales naturales"
+  },
+  "8NH7UmAkXJzytbE1": {
+    "en": {
+      "nombre": "Trickery"
+    },
+    "nombre": "Engañar"
+  },
+  "XBza3foP98Apv3u6": {
+    "en": {
+      "nombre": "Using axes"
+    },
+    "nombre": "Uso de las hachas"
+  },
+  "ssdHxWzZlPfCCJiK": {
+    "en": {
+      "nombre": "Using hammers"
+    },
+    "nombre": "Uso de martillos"
+  },
+  "nhTWuGsVIhtLa9vk": {
+    "en": {
+      "nombre": "Using javelins and spears"
+    },
+    "nombre": "Uso de jabalinas y lanzas"
+  },
+  "0aNwCJ6Xn5mLC3OO": {
+    "en": {
+      "nombre": "Using magic"
+    },
+    "nombre": "Usar magia"
+  },
+  "DhGWJERxvN9zVYGh": {
+    "en": {
+      "nombre": "Using, repairing, or crafting machines"
+    },
+    "nombre": "Uso, reparación o fabricación de máquinas"
+  },
+  "GB6PefdjeMm43AmT": {
+    "en": {
+      "nombre": "Using special abilities that influence the minds of others"
+    },
+    "nombre": "Usar capacidades especiales que influyen en las mentes de los demás"
+  },
+  "O0bj3SSEEaArxBet": {
+    "en": {
+      "nombre": "Using the tools required to shape and mine stone"
+    },
+    "nombre": "Uso de las herramientas necesarias para dar forma y extraer la piedra"
+  },
+  "C8j0qCM39IMa2Po3": {
+    "en": {
+      "nombre": "Using two-handed swords"
+    },
+    "nombre": "Uso de espadas a dos manos"
+  },
+  "haCFKTIRhmzweFeF": {
+    "en": {
+      "nombre": "Visual perception"
+    },
+    "nombre": "Percepción visual"
+  },
+  "T1H5xCOWNWrIOF6G": {
+    "en": {
+      "nombre": "Weaponsmithing"
+    },
+    "nombre": "Fabricación de armas tradicionales"
+  },
+  "tlmf6hAB8H2ofVu5": {
+    "en": {
+      "nombre": "Weather"
+    },
+    "nombre": "Clima"
+  },
+  "lGhze6lUAXWz6npA": {
+    "en": {
+      "nombre": "Woodcarving"
+    },
+    "nombre": "Talla en madera"
+  },
+  "hIuBdzkItCq77NW6": {
+    "en": {
+      "nombre": "Woodcrafting"
+    },
+    "nombre": "Carpintería"
+  },
+  "eKQYG8hDn7akNxns": {
+    "en": {
+      "nombre": "Writing"
+    },
+    "nombre": "Escribir"
+  }
+}

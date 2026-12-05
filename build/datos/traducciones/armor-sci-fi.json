@@ -1,0 +1,150 @@
+{
+  "BqiPzuCqRfn9yFrR": {
+    "en": {
+      "nombre": "Armored bodysuit",
+      "texto": "<div class=\"page\" title=\"Page 275\">\n<div class=\"section\">\n<div class=\"layoutArea\">\n<div class=\"column\">\n<p>Functions as medium armor (+2 Armor), encumbers as if not wearing any armor. Level 4.</p>\n</div>\n</div>\n</div>\n</div>",
+      "notas": "encumbers as if not wearing any armor"
+    },
+    "nombre": "Traje blindado",
+    "texto": "<div class=\"page\" title=\"Page 275\">\n<div class=\"section\">\n<div class=\"layoutArea\">\n<div class=\"column\">\n<p>Funciona como armadura media (+2 Armadura), estorba como si no llevara armadura. Nivel 4.</p>\n</div>\n</div>\n</div>\n</div>",
+    "notas": "estorba como si no llevara armadura"
+  },
+  "jltPDN1RoCGv2IUB": {
+    "en": {
+      "nombre": "Armored bodysuit (core rules)",
+      "texto": "<div class=\"page\" title=\"Page 275\"><div class=\"section\"><div class=\"layoutArea\"><div class=\"column\"><p></p></div></div></div></div>"
+    },
+    "nombre": "Traje blindado (reglamento básico)",
+    "texto": "<div class=\"page\" title=\"Page 275\"><div class=\"section\"><div class=\"layoutArea\"><div class=\"column\"><p></p></div></div></div></div>"
+  },
+  "CZxnMCkxx3bAemtm": {
+    "en": {
+      "nombre": "Battle armor",
+      "texto": "<p>As @UUID[Compendium.cyphersystem-compendium.armor-sci-fi.Bujb0Cz7cVN6K9H3]{battlesuit}, but grants an additional +3 to Armor in addition to the 3 Armor, and encumbers as light Armor. In addition, the wearer gains +1 to their Might Edge and +5 to their Might Pool.</p>",
+      "notas": "encumbers as light armor"
+    },
+    "nombre": "Armadura de batalla",
+    "texto": "<p>Como el @UUID[Compendium.cyphersystem-compendium.armor-sci-fi.Bujb0Cz7cVN6K9H3]{battlesuit}, pero otorga un +3 adicional a la Armadura además del 3 de Armadura, y estorba como armadura ligera. Además, el portador obtiene +1 a su Ventaja de Vigor y +5 a su Reserva de Vigor.</p>",
+    "notas": "estorba como armadura ligera"
+  },
+  "Bujb0Cz7cVN6K9H3": {
+    "en": {
+      "nombre": "Battlesuit",
+      "texto": "<p>Functions as heavy armor (+3 Armor), also grants the benefit of a @UUID[Compendium.cyphersystem-compendium.equipment-sci-fi.g8xedO3WjADU8fBU]{deluxe space suit}. Level 5.</p>"
+    },
+    "nombre": "Traje de combate",
+    "texto": "<p>Funciona como armadura pesada (+3 Armadura), también otorga el beneficio de un @UUID[Compendium.cyphersystem-compendium.equipment-sci-fi.g8xedO3WjADU8fBU]{traje espacial de lujo}. Nivel 5.</p>"
+  },
+  "xCmeJ6ah78V7Xh4h": {
+    "en": {
+      "nombre": "Battlesuit (core rules)",
+      "texto": "<p>Heavy armor, also <span style=\"font-family: Signika, sans-serif\">works as </span>@UUID[Compendium.cyphersystem-compendium.equipment-sci-fi.MtCq6owCDm7GG8Pw]{Environment suit}</p>"
+    },
+    "nombre": "Traje de combate (reglamento básico)",
+    "texto": "<p>Armadura pesada, también <span style=\"font-family: Signika, sans-serif\">funciona como </span>@UUID[Compendium.cyphersystem-compendium.equipment-sci-fi.MtCq6owCDm7GG8Pw]{Environment suit}</p>"
+  },
+  "loTcQjzr41WJz50X": {
+    "en": {
+      "nombre": "Battlesuit, deluxe",
+      "texto": "<p>As @UUID[Compendium.cyphersystem-compendium.armor-sci-fi.Bujb0Cz7cVN6K9H3]{battlesuit}, but with armor and power assist; the battlesuit grants an additional +1 to Armor in addition to the 3 Armor that heavy armor usually offers, and encumbers as medium armor. Armor rating also applies to damage that often isn’t reduced by typical armor, such as heat or cold damage (but not Intellect damage). Level 6.</p>"
+    },
+    "nombre": "Traje de combate, de lujo",
+    "texto": "<p>Como el @UUID[Compendium.cyphersystem-compendium.armor-sci-fi.Bujb0Cz7cVN6K9H3]{battlesuit}, pero con armadura y asistente de energía; el traje de combate otorga un +1 adicional a la Armadura, además del 3 de Armadura que suele ofrecer la armadura pesada, y estorba como armadura media. El índice de Armadura también se aplica al daño que no suele reducir la armadura típica, como el daño por calor o frío (pero no el daño de Intelecto). Nivel 6.</p>"
+  },
+  "JrN6tyFoTYLtZc6s": {
+    "en": {
+      "nombre": "Body armor, lightweight",
+      "texto": "<div class=\"page\" title=\"Page 275\">\n<div class=\"section\">\n<div class=\"layoutArea\">\n<div class=\"column\">\n<p>Functions as heavy armor (+3 Armor), encumbers as if wearing medium armor. Level 4.</p>\n</div>\n</div>\n</div>\n</div>",
+      "notas": "encumbers as if wearing medium armor"
+    },
+    "nombre": "Armadura corporal ligera",
+    "texto": "<div class=\"page\" title=\"Page 275\">\n<div class=\"section\">\n<div class=\"layoutArea\">\n<div class=\"column\">\n<p>Funciona como armadura pesada (+3 Armadura), estorba como si llevara armadura media. Nivel 4.</p>\n</div>\n</div>\n</div>\n</div>",
+    "notas": "estorba como si llevara armadura media"
+  },
+  "Q7X2LfZyEMoOdzar": {
+    "en": {
+      "nombre": "Body armor, lightweight (core rules)",
+      "texto": "<div class=\"page\" title=\"Page 275\"><div class=\"section\"><div class=\"layoutArea\"><div class=\"column\"><p></p></div></div></div></div>"
+    },
+    "nombre": "Armadura corporal ligera (reglamento básico)",
+    "texto": "<div class=\"page\" title=\"Page 275\"><div class=\"section\"><div class=\"layoutArea\"><div class=\"column\"><p></p></div></div></div></div>"
+  },
+  "lBwKs3quxhWeB2OQ": {
+    "en": {
+      "nombre": "Cloak, impact",
+      "texto": "<p>Fashionable cloak with attached hood. If the wearer is subjected to a physical or energy attack, the garment strategically hardens, functioning as heavy armor (+3 Armor), and encumbering as light armor. Level 5.</p>"
+    },
+    "nombre": "Capa, impacto",
+    "texto": "<p>Capa elegante con capucha. Si el portador sufre un ataque físico o energético, la prenda se endurece estratégicamente, funcionando como armadura pesada (+3 Armadura), y estorbando como armadura ligera. Nivel 5.</p>"
+  },
+  "967recXTrkyx0e1m": {
+    "en": {
+      "nombre": "Cloak, reflective",
+      "texto": "<p>As @UUID[Compendium.cyphersystem-compendium.equipment-sci-fi.WeIB4mBZbd8cqmEY]{chameleon cloak}, but also reflects energy attacks back on attacker if PC succeeds on their defense task. Level 6.</p>"
+    },
+    "nombre": "Capa, reflectante",
+    "texto": "<p>Como la @UUID[Compendium.cyphersystem-compendium.equipment-sci-fi.WeIB4mBZbd8cqmEY]{capa camaleón}, pero también refleja los ataques de energía hacia el atacante si el PJ tiene éxito en su tarea de defensa. Nivel 6.</p>"
+  },
+  "2qnG4MPOINil5ubV": {
+    "en": {
+      "nombre": "Force field (core rules)",
+      "texto": "<p>Not armor, offers +1 to Armor.</p>"
+    },
+    "nombre": "Campo de fuerza (reglamento básico)",
+    "texto": "<p>No es una armadura, ofrece +1 a la Armadura.</p>"
+  },
+  "dKO8NJD49m1Fff9W": {
+    "en": {
+      "nombre": "Force field, omni",
+      "texto": "<p>As @UUID[Compendium.cyphersystem-compendium.armor-sci-fi.LOwyfbM0bAlLrBc0]{quick force field}, but permanent while active, requires no recharge period. In addition, the wearer can tune the field so that it’s hazed and translucent, hiding their identity, or make it fully dark so that it emits no light (though they can see through the field normally). Level 6.</p>"
+    },
+    "nombre": "Campo de fuerza, omni",
+    "texto": "<p>Como el @UUID[Compendium.cyphersystem-compendium.armor-sci-fi.LOwyfbM0bAlLrBc0]{campo de fuerza rápido}, pero permanente mientras está activo, no requiere periodo de recarga. Además, el portador puede ajustar el campo para que sea translúcido y brumoso, ocultando su identidad, o hacerlo totalmente oscuro para que no emita luz (aunque puede ver a través del campo normalmente). Nivel 6.</p>"
+  },
+  "LOwyfbM0bAlLrBc0": {
+    "en": {
+      "nombre": "Force field, quick",
+      "texto": "<p>Not armor; belt generates an almost transparent force field to surround the user for up to one hour, providing +1 Armor. Once used, must be recharged for several hours. Level 4.</p>"
+    },
+    "nombre": "Campo de fuerza, rápido",
+    "texto": "<p>No es una armadura; el cinturón genera un campo de fuerza casi transparente que rodea al usuario durante un máximo de una hora, proporcionando +1 de Armadura. Una vez utilizado, debe recargarse durante varias horas. Nivel 4.</p>"
+  },
+  "SZzV0pkoDcOFcELL": {
+    "en": {
+      "nombre": "Gun armor",
+      "texto": "<p>As @UUID[Compendium.cyphersystem-compendium.armor-sci-fi.CZxnMCkxx3bAemtm]{battle armor}, but armor includes a deployable integrated long-range plasma weapon that inflicts 6 points of damage. It&rsquo;s able to fire autonomously, allowing the wearer to take some other action (though if set to do so, automatic GM intrusions occur on 1&ndash;3 on a d20, and if triggered, result in friendly fire). Level 6.</p>",
+      "notas": "encumbers as light Armor"
+    },
+    "nombre": "Armadura armada",
+    "texto": "<p>Como la @UUID[Compendium.cyphersystem-compendium.armor-sci-fi.CZxnMCkxx3bAemtm]{battle armor}, pero la armadura incluye un arma de plasma de largo alcance integrada desplegable que inflige 6 puntos de daño. Es capaz de disparar de forma autónoma, permitiendo al portador realizar alguna otra acción (aunque si se configura para hacerlo, se producen intromisiones automáticas del DJ con 1&ndash;3 en un d20, y si ocurren, resultan en fuego amigo). Nivel 6.</p>",
+    "notas": "estorba como armadura ligera"
+  },
+  "sjqaxxX6UgIbSyLv": {
+    "en": {
+      "nombre": "Holobit",
+      "texto": "<p>Not armor; wearable device projects an offset hologram of the wearer, providing an asset to Speed defense tasks. Level 5.</p>",
+      "notas": "provides an asset to Speed defense tasks"
+    },
+    "nombre": "Holobit",
+    "texto": "<p>No es una armadura; es un dispositivo portátil que proyecta un holograma desplazado del portador, lo que supone un recurso para las tareas de Defensa por Velocidad. Nivel 5.</p>",
+    "notas": "proporciona un recurso para las tareas de Defensa por Velocidad"
+  },
+  "2xtH7fSJpDFbq18n": {
+    "en": {
+      "nombre": "Kinetic ring",
+      "texto": "<p>Ring reactively projects a powerful energy field to deflect or slow projectiles, easing the wearer&rsquo;s Speed defense roll. If the projectile still hits the wearer, the field grants +1 to Armor against the attack. Level 6.</p>",
+      "notas": "eases Speed defense rolls"
+    },
+    "nombre": "Anillo cinético",
+    "texto": "<p>El anillo proyecta reactivamente un poderoso campo de energía para desviar o ralentizar proyectiles, aliviando la tirada de Defensa por Velocidad del portador. Si el proyectil aún impacta al portador, el campo otorga +1 a Armadura contra el ataque. Nivel 6.</p>",
+    "notas": "alivia las tiradas de Defensa por Velocidad"
+  },
+  "TDM6TaE0OoiB4pvd": {
+    "en": {
+      "nombre": "Paint-on impact armor",
+      "texto": "<p>Not armor; offers +1 to Armor, applied by spraying nanosolution from spray applicator over clothing and skin, lasts ten minutes; each applicator depletes 1 in [[/r 1d10]] uses.</p>"
+    },
+    "nombre": "Armadura de impacto pintada",
+    "texto": "<p>No es una armadura; ofrece +1 a la Armadura, se aplica rociando nanosolución desde un aplicador en espray sobre la ropa y la piel, dura diez minutos; cada aplicador se agota 1 en [[/r 1d10]] usos.</p>"
+  }
+}

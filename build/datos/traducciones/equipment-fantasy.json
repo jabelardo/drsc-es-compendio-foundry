@@ -1,0 +1,376 @@
+{
+  "rB6Ly3y7Gcm1eCkK": {
+    "en": {
+      "nombre": "Acid (flask)",
+      "texto": "<p>A flask of strong acid. Can be thrown up to short range, inflicting acid damage as a light weapon (ignores Armor). If poured carefully, it can damage or destroy a small item or areas made of stone or metal.</p>"
+    },
+    "nombre": "Ácido (frasco)",
+    "texto": "<p>Un frasco de ácido fuerte. Puede lanzarse a corto alcance, infligiendo daño de ácido como arma ligera (ignora Armadura). Si se vierte con cuidado, puede dañar o destruir un objeto pequeño o zonas hechas de piedra o metal.</p>"
+  },
+  "otKOcNgf85MoPzbM": {
+    "en": {
+      "nombre": "Adventuring pack",
+      "texto": "<p>Includes 50 feet (15 m) of rope, three days&rsquo; iron rations, three spikes, small hammer, a set of warm clothes, boots, and three torches.</p>"
+    },
+    "nombre": "Paquete de aventurero",
+    "texto": "<p>Incluye 15 m [50 pies] de cuerda, raciones para tres días, tres púas, un martillo pequeño, un conjunto de ropa de abrigo, botas y tres antorchas.</p>"
+  },
+  "Rfb1D9et9wIqhrfl": {
+    "en": {
+      "nombre": "Alchemist fire (flask)",
+      "texto": "<p>A flask of chemicals that burst into flames upon contact with air. The flames burn out after one round. Can be thrown up to short range, inflicting fire damage as a light weapon (ignores Armor).</p>"
+    },
+    "nombre": "Fuego alquímico (frasco)",
+    "texto": "<p>Un frasco de productos químicos que estallan en llamas al entrar en contacto con el aire. Las llamas se extinguen al cabo de una ronda. Puede lanzarse a corto alcance, infligiendo daño de fuego como arma ligera (ignora Armadura).</p>"
+  },
+  "X94EG6TR0bXcJwcY": {
+    "en": {
+      "nombre": "Alchemist tools",
+      "texto": "<p>A sturdy wooden case with tiny flasks, stirring rods, droppers, and other materials used in alchemy. It grants an asset for identifying potion cyphers and similar mysterious liquids.</p>"
+    },
+    "nombre": "Herramientas de alquimista",
+    "texto": "<p>Un robusto estuche de madera con pequeños frascos, varillas agitadoras, cuentagotas y otros materiales utilizados en alquimia. Concede un recurso para identificar Cyphers de pociones y líquidos misteriosos similares.</p>"
+  },
+  "wgheAyabedTetusr": {
+    "en": {
+      "nombre": "Artisan’s outfit",
+      "texto": "<p>A suitable outfit for a person who performs a trade (blacksmith, cobbler, and so on). Often includes an apron and a belt for holding tools.</p>"
+    },
+    "nombre": "Vestimenta de artesano",
+    "texto": "<p>Atuendo adecuado para una persona que ejerce un oficio (herrero, zapatero, etc.). Suele incluir un delantal y un cinturón para sujetar las herramientas.</p>"
+  },
+  "ONqbarBomx5BqmRA": {
+    "en": {
+      "nombre": "Ascetic’s outfit",
+      "texto": "<p>A simple outfit worn by monks and other people who eschew displays of wealth and status. Specific styles vary by climate and the philosophical tenets of the wearer, but a typical example is a loose shirt, loose breeches, sandals, a cap, and several cloth straps that can serve as a belt, scarf, or simple adornments.</p>"
+    },
+    "nombre": "Vestimenta de asceta",
+    "texto": "<p>Atuendo sencillo que visten los monjes y otras personas que evitan las muestras de riqueza y estatus. Los estilos específicos varían según el clima y los principios filosóficos del portador, pero un ejemplo típico es una camisa holgada, pantalones sueltos, sandalias, una gorra y varias tiras de tela que pueden servir como cinturón, bufanda o adornos sencillos.</p>"
+  },
+  "2uM56Yu3g5OCjLkm": {
+    "en": {
+      "nombre": "Backpack"
+    },
+    "nombre": "Mochila"
+  },
+  "mVwBYBHxYinj4lLx": {
+    "en": {
+      "nombre": "Bag of heavy tools",
+      "texto": "<p>Contains a hammer, six spikes, crowbar, large tongs, chisel, and 10 feet (3 m) of strong rope.</p>"
+    },
+    "nombre": "Bolsa de herramientas pesadas",
+    "texto": "<p>Contiene un martillo, seis púas, una palanca, unas pinzas grandes, un cincel y 3 m [10 pies] de cuerda resistente.</p>"
+  },
+  "XuYDx9q73UxyPN22": {
+    "en": {
+      "nombre": "Bag of light tools",
+      "texto": "<p>Contains a small hammer, small tongs, pliers, small pry bar, awl, lockpicks, 10 feet (3 m) of string, 3 feet (1 m) of metal wire, and a handful of nails.</p>"
+    },
+    "nombre": "Bolsa de herramientas ligeras",
+    "texto": "<p>Contiene un martillo pequeño, pinzas pequeñas, alicates, palanca pequeña, punzón, ganzúas, 3 m [10 pies] de cuerda, 1 m [3 pies] de alambre metálico y un puñado de clavos.</p>"
+  },
+  "YeJ9fP44lMEs25E1": {
+    "en": {
+      "nombre": "Battering ram",
+      "texto": "<p>This sturdy plank is capped with hard metal. It provides an asset for breaking down doors.</p>"
+    },
+    "nombre": "Ariete",
+    "texto": "<p>Este robusto tablón está rematado con metal duro. Proporciona un recurso para derribar puertas.</p>"
+  },
+  "3TAk68d2T0nMXlIG": {
+    "en": {
+      "nombre": "Bedroll"
+    },
+    "nombre": "Saco de dormir"
+  },
+  "5hs93fzcezPz0OSX": {
+    "en": {
+      "nombre": "Book",
+      "texto": "<p>A book with information on a particular topic, such as geography, history, magic, or religion. Provides an asset on appropriate rolls if the character reads or skims the book for at least ten minutes before attempting the task (this assumes the character has already read the book and is looking for relevant information).</p>"
+    },
+    "nombre": "Libro",
+    "texto": "<p>Un libro con información sobre un tema en particular, como geografía, historia, magia o religión. Proporciona un recurso en las tiradas apropiadas si el personaje lee u hojea el libro durante al menos diez minutos antes de intentar la tarea (esto supone que el personaje ya ha leído el libro y está buscando información relevante).</p>"
+  },
+  "2quZ9EVKq7N7XKmc": {
+    "en": {
+      "nombre": "Caltrops, bag",
+      "texto": "<p>A bag of hard things you scatter on the ground to slow or injure anyone walking through an area. One bag covers an immediate area and makes that area count as difficult terrain. A creature can safely move through it as if it were difficult terrain (half speed). If a creature moves through the area at normal speed, they must make a difficulty 2 Speed defense roll or take 2 points of Speed damage (ignores Armor).</p>"
+    },
+    "nombre": "Abrojos, bolsa",
+    "texto": "<p>Una bolsa de cosas duras que esparces por el suelo para ralentizar o herir a cualquiera que camine por una zona. Una bolsa cubre un área inmediata y hace que esa área cuente como terreno difícil. Una criatura puede moverse con seguridad a través de ella como si fuera terreno difícil (mitad de velocidad). Si una criatura se mueve a través del área a velocidad normal, debe hacer una tirada de Defensa por Velocidad de dificultad 2 o recibir 2 puntos de daño de Velocidad (ignora Armadura).</p>"
+  },
+  "ua0XElr4rvEe4C7J": {
+    "en": {
+      "nombre": "Candle",
+      "texto": "<p>A candle burns for one hour and creates dim light in an immediate area.</p>"
+    },
+    "nombre": "Vela",
+    "texto": "<p>Una vela arde durante una hora y crea una luz tenue en un área inmediata.</p>"
+  },
+  "BYccQr3VsYi7PD3t": {
+    "en": {
+      "nombre": "Climbing kit",
+      "texto": "<p>A set of crampons, pitons, ropes, and tools. Provides an asset on climbing tasks.</p>"
+    },
+    "nombre": "Kit de escalada",
+    "texto": "<p>Un conjunto de crampones, pitones, cuerdas y herramientas. Proporciona un recurso en tareas de escalada.</p>"
+  },
+  "j1lfA9PfVLvkZ2Gu": {
+    "en": {
+      "nombre": "Cold-weather outfit",
+      "texto": "<p>A heavier set of clothing for protection against cold weather.</p>"
+    },
+    "nombre": "Vestimenta para el clima frío",
+    "texto": "<p>Conjunto de ropa más pesada para protegerse del frío.</p>"
+  },
+  "ObGbm8EmEBDCotRD": {
+    "en": {
+      "nombre": "Crowbar",
+      "texto": "<p>This bent length of metal grants an asset on tasks to open doors, treasure chests, and similar objects.</p>"
+    },
+    "nombre": "Palanca",
+    "texto": "<p>Este trozo de metal doblado otorga un recurso en tareas de apertura de puertas, cofres del tesoro y objetos similares.</p>"
+  },
+  "cIWeisTbSX9izeaW": {
+    "en": {
+      "nombre": "Disguise kit",
+      "texto": "<p>Makeup, simple prosthetics, and a wig or two, suitable for disguises for a theatrical production. Provides an asset on disguise tasks. Some parts are reusable, but the kit runs out after about five uses.</p>"
+    },
+    "nombre": "Kit de disfraces",
+    "texto": "<p>Maquillaje, prótesis sencillas y una o dos pelucas, adecuadas para disfrazarse en una producción teatral. Proporciona un recurso en las tareas de disfraz. Algunas piezas son reutilizables, pero el kit se agota tras unos cinco usos.</p>"
+  },
+  "pdfr5VwKJmAqeWjc": {
+    "en": {
+      "nombre": "Entertainer’s costume",
+      "texto": "<p>Interesting (and usually colorful) clothing appropriate for an entertainer such as an actor, bard, juggler, or acrobat.</p>"
+    },
+    "nombre": "Vestuario de animador",
+    "texto": "<p>Ropa interesante (y normalmente colorida) apropiada para un artista, como un actor, un bardo, un malabarista o un acróbata.</p>"
+  },
+  "D1uCU7eTp8HZnh8o": {
+    "en": {
+      "nombre": "Explorer’s outfit",
+      "texto": "<p>A set of sturdy clothing for adventurers and experienced travelers who want to be prepared for various activities and environments.</p>"
+    },
+    "nombre": "Vestimenta de explorador",
+    "texto": "<p>Conjunto de ropa resistente para aventureros y viajeros experimentados que desean estar preparados para diversas actividades y entornos.</p>"
+  },
+  "kMUiMR2JrHSSromx": {
+    "en": {
+      "nombre": "Fancy outfit",
+      "texto": "<p>A stylish set of clothes according to the local fashions and customs. Generally the minimum required for meeting with important townsfolk such as a mayor or noble. Higher-status events require outfits that cost up to four times as much.</p>"
+    },
+    "nombre": "Vestimenta elegante",
+    "texto": "<p>Un conjunto de ropa elegante acorde con la moda y las costumbres locales. Suele ser el mínimo necesario para reunirse con gente importante del pueblo, como un alcalde o un noble. Los eventos de mayor categoría requieren atuendos que cuestan hasta cuatro veces más.</p>"
+  },
+  "ZHt8it2kNbwR5B4f": {
+    "en": {
+      "nombre": "Grappling hook"
+    },
+    "nombre": "Gancho de agarre"
+  },
+  "ICgjGDSqGXInN1PP": {
+    "en": {
+      "nombre": "Healing kit",
+      "texto": "<p>A collection of bandages, needles, thread, and basic medicines. Provides an asset on healing tasks. Some parts are reusable, but the kit runs out after about five uses.</p>"
+    },
+    "nombre": "Kit de curación",
+    "texto": "<p>Una colección de vendas, agujas, hilo y medicinas básicas. Proporciona un recurso en las tareas de curación. Algunas piezas son reutilizables, pero el kit se agota tras unos cinco usos.</p>"
+  },
+  "BmQOOToImOypwy7g": {
+    "en": {
+      "nombre": "Hourglass"
+    },
+    "nombre": "Reloj de arena"
+  },
+  "8xMA1v61pJqppGAM": {
+    "en": {
+      "nombre": "Ink (flask)"
+    },
+    "nombre": "Tinta (frasco)"
+  },
+  "BhKrACQ6vIJdduCm": {
+    "en": {
+      "nombre": "Ink pen"
+    },
+    "nombre": "Pluma de escribir"
+  },
+  "VNW4jviGcTTfC2Mu": {
+    "en": {
+      "nombre": "Iron spikes"
+    },
+    "nombre": "Espigas de hierro"
+  },
+  "s3P6wlDAgUELR5ak": {
+    "en": {
+      "nombre": "Ladder (10 ft/3 m)"
+    },
+    "nombre": "Escalera (3 m [10 pies])"
+  },
+  "L6px4Uovp5fVpgIS": {
+    "en": {
+      "nombre": "Lamp",
+      "texto": "<p>A hollow container filled with oil that slowly burns to provide light (often resembling a &ldquo;genie lamp&rdquo;). A lamp creates normal light in an immediate area and dim light out to the short area beyond that. It burns for three to four hours on 1 pint (.5 L) of oil. If dropped, it might spill oil, break, or both.</p>"
+    },
+    "nombre": "Lámpara",
+    "texto": "<p>Recipiente hueco lleno de aceite que arde lentamente para proporcionar luz (a menudo se asemeja a una “lámpara de genio”). Una lámpara crea luz normal en un área inmediata y luz tenue en un área corta. Funciona de tres a cuatro horas con medio litro [1 pinta] de aceite. Si se cae, puede derramar aceite, romperse o ambas cosas.</p>"
+  },
+  "XjU4o9vgaZ4wiBSD": {
+    "en": {
+      "nombre": "Lantern",
+      "texto": "<p>An improved version of a lamp, with a wick that draws oil and glass or metal panes to protect it from wind. A lantern creates normal light in an immediate area and dim light out to the short area beyond that. It burns for three to four hours on 1 pint (.5 L) of oil. If dropped, it is less likely to spill than a lamp.</p>"
+    },
+    "nombre": "Linterna",
+    "texto": "<p>Versión mejorada de una lámpara, con una mecha que extrae el aceite y cristales de vidrio o metal para protegerla del viento. Una linterna crea luz normal en un área inmediata y luz tenue en un área corta. Funciona de tres a cuatro horas con medio litro [1 pinta] de aceite. Si se cae, es menos probable que se derrame que una lámpara.</p>"
+  },
+  "pxPNd1KwLSHRqvps": {
+    "en": {
+      "nombre": "Lockpicks",
+      "texto": "<p>Also known as thieves&rsquo; tools, this set provides everything a skilled person needs to pick locks and disarm traps.</p>"
+    },
+    "nombre": "Ganzúas",
+    "texto": "<p>También conocidas como herramientas de ladrón, este juego proporciona todo lo que una persona experta necesita para forzar cerraduras y desarmar trampas.</p>"
+  },
+  "xdrtd5XmKC656Xa3": {
+    "en": {
+      "nombre": "Manacles",
+      "texto": "<p>Metal or heavy wooden restraints that hold an enemy&rsquo;s wrists or ankles in place and are secured with a pin. A common set of manacles is level 5.</p>"
+    },
+    "nombre": "Grilletes",
+    "texto": "<p>Apresadores metálicos o de madera pesada que sujetan las muñecas o los tobillos de un enemigo y se aseguran con un pasador. Un juego común de grilletes es de nivel 5.</p>"
+  },
+  "orp0yZte6WTdEiB5": {
+    "en": {
+      "nombre": "Mirror"
+    },
+    "nombre": "Espejo"
+  },
+  "2H9cno4UHJndR0Lx": {
+    "en": {
+      "nombre": "Musical instrument"
+    },
+    "nombre": "Instrumento musical"
+  },
+  "qbV2yNIADgDGarcj": {
+    "en": {
+      "nombre": "Oil (flask)",
+      "texto": "<p>A pint (.5 L) of lamp oil in a leather flask. It burns for three to four hours in a lantern or lamp. If prepped with a burning wick, it can be thrown, inflicting fire damage as a light weapon (ignores Armor). If poured on a flat surface, it makes an immediate area slippery. A creature can safely move through the oil slick as if it were difficult terrain (half speed). If a creature moves through the area at normal speed, they must make a difficulty 3 Speed defense roll or slip on the oil and fall prone. Lighting the oil slick makes it burn for one or two rounds and inflicts 1 point of fire damage (ignores Armor) on anyone in or moving through the area.</p>"
+    },
+    "nombre": "Aceite (frasco)",
+    "texto": "<p>Medio litro [1 pinta] de aceite de lámpara en un frasco de cuero. Arde durante tres o cuatro horas en una linterna o lámpara. Si se prepara con una mecha encendida, puede lanzarse, infligiendo daño de fuego como arma ligera (ignora Armadura). Si se vierte sobre una superficie plana, hace resbaladiza un área inmediata. Una criatura puede moverse con seguridad a través de la mancha de aceite como si fuera terreno difícil (mitad de velocidad). Si una criatura se mueve por la zona a velocidad normal, debe realizar una tirada de Defensa por Velocidad de dificultad 3 o resbalará en el aceite y caerá boca abajo. Encender la mancha de aceite hace que arda durante una o dos rondas e inflige 1 punto de daño por fuego (ignora Armadura) a cualquiera que se encuentre o se mueva por la zona.</p>"
+  },
+  "ha48F5Gwl5zB7VDV": {
+    "en": {
+      "nombre": "Peasant’s outfit",
+      "texto": "<p>Very simple clothing for free people of low social status. Includes a kerchief or cap, shirt or blouse, trousers or skirt, and heavy cloth shoes or foot wrappings.</p>"
+    },
+    "nombre": "Vestimenta de campesino",
+    "texto": "<p>Ropa muy sencilla para personas libres de bajo estatus social. Incluye un pañuelo o gorro, camisa o blusa, pantalones o falda, y zapatos de tela gruesa o envolturas para los pies.</p>"
+  },
+  "FPKhLEtLiWC2DbHt": {
+    "en": {
+      "nombre": "Piton"
+    },
+    "nombre": "Pitón"
+  },
+  "oeQz8dDiU392rShR": {
+    "en": {
+      "nombre": "Pole, wooden"
+    },
+    "nombre": "Bastón de madera"
+  },
+  "wdfJMB7hZlXw94vJ": {
+    "en": {
+      "nombre": "Pouch or other small container"
+    },
+    "nombre": "Bolsa u otro recipiente pequeño"
+  },
+  "U8AkeJjz1l93yT44": {
+    "en": {
+      "nombre": "Priestly vestments",
+      "texto": "<p>Garments appropriate for performing ceremonies for a specific religion. A common example is a hat or headdress, long tunic or dress, tabard or stole, and shoes, with the outer pieces marked with appropriate symbols.</p>"
+    },
+    "nombre": "Atuendo sacerdotal",
+    "texto": "<p>Prendas apropiadas para realizar ceremonias de una religión específica. Un ejemplo común es un sombrero o tocado, túnica o vestido largo, tabardo o estola y zapatos, con las piezas exteriores marcadas con símbolos apropiados.</p>"
+  },
+  "UJ5qtx1Dt3ENW2Uh": {
+    "en": {
+      "nombre": "Rations (1 day)"
+    },
+    "nombre": "Raciones (1 día)"
+  },
+  "U20W8jrBZGlWsQu2": {
+    "en": {
+      "nombre": "Rope (50 ft/15 m)",
+      "texto": "<p>Hemp, 50 feet (15 m)</p>\n"
+    },
+    "nombre": "Cuerda (15 m [50 pies])",
+    "texto": "<p>Cáñamo, 15 m [50 pies]</p>\n"
+  },
+  "m5lUbtwYYZDzo0Jx": {
+    "en": {
+      "nombre": "Sack"
+    },
+    "nombre": "Saco"
+  },
+  "hefC97MvxmUn7jfO": {
+    "en": {
+      "nombre": "Saddle"
+    },
+    "nombre": "Silla de montar"
+  },
+  "BQ87g3YjkViIKc7l": {
+    "en": {
+      "nombre": "Signal horn",
+      "texto": "<p>This horn can be heard up to a mile (1.5 km) away.</p>"
+    },
+    "nombre": "Cuerno de señales",
+    "texto": "<p>Este cuerno puede oírse hasta a 1,5 km [una milla] de distancia.</p>"
+  },
+  "7BQwwk2qh7zxU6ih": {
+    "en": {
+      "nombre": "Spyglass",
+      "texto": "<p>This device grants an asset on perception tasks to see things at long range or longer.</p>"
+    },
+    "nombre": "Catalejo",
+    "texto": "<p>Este dispositivo otorga un recurso en las tareas de percepción para ver cosas a largo alcance o más.</p>"
+  },
+  "MEp5TNjz6v9dnuLP": {
+    "en": {
+      "nombre": "Tent",
+      "texto": "<p>This has enough room for two humans or three smaller people.</p>"
+    },
+    "nombre": "Tienda de campaña",
+    "texto": "<p>Tiene espacio suficiente para dos humanos o tres personas más pequeñas.</p>"
+  },
+  "G2HjI5SUADNv0yJ2": {
+    "en": {
+      "nombre": "Torch",
+      "texto": "<p>A wooden stick with some kind of fuel on one end (such as burlap and wax). It burns for one hour, creating normal light in an immediate area and dim light in the short area beyond that. A torch is fragile and usually breaks if used to hit something.</p>"
+    },
+    "nombre": "Antorcha",
+    "texto": "<p>Un palo de madera con algún tipo de combustible en un extremo (como arpillera y cera). Arde durante una hora, creando una luz normal en un área inmediata y una luz tenue en un área corta. La antorcha es frágil y suele romperse si se utiliza para golpear algo.</p>"
+  },
+  "m92s0NXMH5DoxlDq": {
+    "en": {
+      "nombre": "Traveler’s outfit",
+      "texto": "<p>A comfortable set of clothes that includes gloves, a protective hat, a jacket, and a cloak with a hood.</p>"
+    },
+    "nombre": "Vestimenta de viajero",
+    "texto": "<p>Conjunto de ropa cómoda que incluye guantes, un sombrero protector, una chaqueta y una capa con capucha.</p>"
+  },
+  "T9Cmu7Uf7w4aHAac": {
+    "en": {
+      "nombre": "Waterskin"
+    },
+    "nombre": "Odre"
+  },
+  "mj6ntPX4lV7DGqFe": {
+    "en": {
+      "nombre": "Wizard’s outfit",
+      "texto": "<p>Clothing that identifies the wearer as a practitioner of arcane magic. A typical outfit includes an interesting hat or cap, a robe with long sleeves and many pockets, and shoes, often adorned with runes or representations of magical creatures such as dragons. Scholars and sages wear very similar garments that lack the mystical aspects of wizard clothing.</p>"
+    },
+    "nombre": "Vestimenta de mago",
+    "texto": "<p>Ropa que identifica a su portador como practicante de magia arcana. Un atuendo típico incluye un interesante sombrero o gorro, una túnica con mangas largas y muchos bolsillos, y zapatos, a menudo adornados con runas o representaciones de criaturas mágicas como dragones. Los eruditos y los sabios visten prendas muy similares que carecen de los aspectos místicos de la ropa de los magos.</p>"
+  }
+}

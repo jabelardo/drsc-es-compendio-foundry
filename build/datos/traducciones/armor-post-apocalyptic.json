@@ -1,0 +1,62 @@
+{
+  "WnIcqsOLyuyQKSpZ": {
+    "en": {
+      "nombre": "Animal hide",
+      "notas": "smell hinders stealth tasks"
+    },
+    "nombre": "Piel de animal",
+    "notas": "su olor obstaculiza las tareas de sigilo"
+  },
+  "RNZA5zFaUFW9oAzz": {
+    "en": {
+      "nombre": "Crafted from trash cans",
+      "texto": "<p>Variable type.</p>"
+    },
+    "nombre": "Hecha con cubos de basura",
+    "texto": "<p>Tipo variable.</p>"
+  },
+  "Go0eH9QoAQa9W9Al": {
+    "en": {
+      "nombre": "Kevlar vest"
+    },
+    "nombre": "Chaleco de kevlar"
+  },
+  "Ss7iUflpl93hJVKf": {
+    "en": {
+      "nombre": "Leather jacket"
+    },
+    "nombre": "Chaqueta de cuero"
+  },
+  "Hv5mU9dKhfQJA76Q": {
+    "en": {
+      "nombre": "Light armor"
+    },
+    "nombre": "Armadura ligera"
+  },
+  "PitTTZRv9HfVh6Ta": {
+    "en": {
+      "nombre": "Lightweight body armor",
+      "notas": "encumbers as light armor"
+    },
+    "nombre": "Armadura corporal ligera",
+    "notas": "estorba como una armadura ligera"
+  },
+  "F4AAES5vxKyIbtmg": {
+    "en": {
+      "nombre": "Military body armor"
+    },
+    "nombre": "Armadura corporal militar"
+  },
+  "5BP22B2VVjLbQIrH": {
+    "en": {
+      "nombre": "Motorcycle leathers"
+    },
+    "nombre": "Traje de cuero de motorista"
+  },
+  "usZn2af5YPSvnsvk": {
+    "en": {
+      "nombre": "Riot gear"
+    },
+    "nombre": "Equipo antidisturbios"
+  }
+}

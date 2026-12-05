@@ -1,0 +1,170 @@
+{
+  "NWx7yOXYRI7omq27": {
+    "en": {
+      "nombre": "Axe"
+    },
+    "nombre": "Hacha"
+  },
+  "tWuriOk8UMjUxGfN": {
+    "en": {
+      "nombre": "Baseball bat"
+    },
+    "nombre": "Bate de béisbol"
+  },
+  "7KVzYLIjtfss0cOk": {
+    "en": {
+      "nombre": "Baton"
+    },
+    "nombre": "Porra"
+  },
+  "6zmGj0p8Jwvh5kJl": {
+    "en": {
+      "nombre": "Bow"
+    },
+    "nombre": "Arco"
+  },
+  "3vFUEiHWlsPdhnPZ": {
+    "en": {
+      "nombre": "Brass knuckles"
+    },
+    "nombre": "Puño americano"
+  },
+  "B6ASYWfHtM8DiNnS": {
+    "en": {
+      "nombre": "Brass knuckles (cypher)"
+    },
+    "nombre": "Puño americano (Cypher)"
+  },
+  "yq4l4ui5c9iWOwoq": {
+    "en": {
+      "nombre": "Crossbow, heavy"
+    },
+    "nombre": "Ballesta pesada"
+  },
+  "wJI2ODzDq6jPRxKc": {
+    "en": {
+      "nombre": "Crossbow, light"
+    },
+    "nombre": "Ballesta ligera"
+  },
+  "w7wMuv7bgggk8Bwb": {
+    "en": {
+      "nombre": "Hand grenade",
+      "notas": "explosive weapon, immediate radius"
+    },
+    "nombre": "Granada de mano",
+    "notas": "arma explosiva, radio inmediato"
+  },
+  "PasipD1tIBSjGd9h": {
+    "en": {
+      "nombre": "Handaxe"
+    },
+    "nombre": "Hacha de mano"
+  },
+  "FZtpR2emITnIbWpz": {
+    "en": {
+      "nombre": "Handgun, heavy"
+    },
+    "nombre": "Pistola pesada"
+  },
+  "No16yTw3UwboqQIm": {
+    "en": {
+      "nombre": "Handgun, light"
+    },
+    "nombre": "Pistola ligera"
+  },
+  "9bouKeK3gopoC6vv": {
+    "en": {
+      "nombre": "Handgun, medium"
+    },
+    "nombre": "Pistola media"
+  },
+  "7M8uEI7cKT0UztUy": {
+    "en": {
+      "nombre": "Knife",
+      "notas": "rusty and worn"
+    },
+    "nombre": "Cuchillo",
+    "notas": "oxidado y desgastado"
+  },
+  "HgA8ywBjtu9s658p": {
+    "en": {
+      "nombre": "Knife, hunting"
+    },
+    "nombre": "Cuchillo de caza"
+  },
+  "Z2P8uHd0D7sdFFNx": {
+    "en": {
+      "nombre": "Knife, multipurpose",
+      "notas": "asset to minor repair tasks"
+    },
+    "nombre": "Cuchillo multiusos",
+    "notas": "recurso para pequeñas tareas de reparación"
+  },
+  "VJicMhUlVImuwl4N": {
+    "en": {
+      "nombre": "Light weapon, improvised",
+      "notas": "won’t last long"
+    },
+    "nombre": "Arma ligera improvisada",
+    "notas": "no durará mucho"
+  },
+  "SlJ4jdEUCFpjAJyt": {
+    "en": {
+      "nombre": "Pickaxe"
+    },
+    "nombre": "Pico"
+  },
+  "wV9tUHsLKVCNMFOi": {
+    "en": {
+      "nombre": "Rifle"
+    },
+    "nombre": "Rifle"
+  },
+  "P9xqS3GOS9KjwQ97": {
+    "en": {
+      "nombre": "Rifle, assault",
+      "notas": "rapid-fire weapon"
+    },
+    "nombre": "Rifle de asalto",
+    "notas": "arma de disparo rápido"
+  },
+  "vKtqDM9iSwpzLtI2": {
+    "en": {
+      "nombre": "Rifle, heavy"
+    },
+    "nombre": "Rifle pesado"
+  },
+  "VyxZgU7wTZRSA3cU": {
+    "en": {
+      "nombre": "Saber/Machete"
+    },
+    "nombre": "Sable o machete"
+  },
+  "rD0Qx9rOjAsDHNH4": {
+    "en": {
+      "nombre": "Sap/blackjack"
+    },
+    "nombre": "Porra flexible"
+  },
+  "4UrUm1Vi0aR5h9XZ": {
+    "en": {
+      "nombre": "Shotgun"
+    },
+    "nombre": "Escopeta"
+  },
+  "OmTDr2MIRReB3tpl": {
+    "en": {
+      "nombre": "Submachine gun",
+      "notas": "rapid-fire weapon"
+    },
+    "nombre": "Subfusil",
+    "notas": "arma de disparo rápido"
+  },
+  "erpmmOJulN96Afgr": {
+    "en": {
+      "nombre": "Wooden club"
+    },
+    "nombre": "Garrote de madera"
+  }
+}

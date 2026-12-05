@@ -1,0 +1,48 @@
+{
+  "_nota": "Rulebook journals built from DRSC-ES.html. 'partes' and 'capitulos' name the English module's folder or journal entry each DRSC-ES part or chapter replaces (their ids are kept). 'anclas' maps anchors of links to the English journals ('<page id>#<anchor>') to the DRSC-ES anchor that has that text. 'omitir': chapters left out (the alphabetical list of abilities is the abilities pack). 'limite': a section longer than this (characters) gets a page per subsection.",
+  "limite": 60000,
+  "omitir": [
+    "listado-de-capacidades"
+  ],
+  "partes": {
+    "part-1-characters": "Part 1: Characters",
+    "part-2-rules": "Part 2: Rules",
+    "part-3-genres": "Part 3: Genres",
+    "part-4-game-mastering": "Part 4: Game Mastering"
+  },
+  "capitulos": {
+    "licencia": "License",
+    "como-jugar-al-sistema-cypher": "How to Play the Cypher System",
+    "creacion-de-personajes": "Creating Your Character",
+    "seleccionar-tipo": "Type",
+    "seleccionar-aspecto": "Flavor",
+    "descriptores-de-personaje": "Descriptor",
+    "seleccionar-rasgo": "Focus",
+    "seleccionar-capacidad": "Abilities",
+    "seleccionar-equipo": "Equipment",
+    "seleccionar-reglas": "Rules of the Game",
+    "seleccionar-puntos-de-experiencia": "Experience Points",
+    "seleccionar-fantasia": "Fantasy",
+    "seleccionar-moderno": "Modern",
+    "seleccionar-magia-moderna": "Modern Fantasy Rulebook",
+    "seleccionar-ciencia-ficcion": "Science Fiction",
+    "seleccionar-horror": "Horror",
+    "seleccionar-romance": "Romance",
+    "seleccionar-superheroes": "Superheroes",
+    "seleccionar-post-apocaliptico": "Post-Apocalyptic",
+    "seleccionar-cuentos-de-hadas": "Fairy Tale",
+    "seleccionar-historico": "Historical",
+    "seleccionar-criaturas": "Creatures and NPCs",
+    "seleccionar-cyphers": "Cyphers",
+    "seleccionar-dirigir-el-sistema-cypher": "Running the Cypher System",
+    "cypher-cortos": "Cypher Shorts Rulebook",
+    "indice": "Cypher System Rulebook Index"
+  },
+  "anclas": {
+    "radiation-in-the-real-world": "la-radiacion-en-el-mundo-real",
+    "incredible-mutations": "mutaciones-increibles",
+    "powerful-mutations": "mutaciones-poderosas",
+    "beneficial-mutations": "mutaciones-beneficiosas",
+    "suggested-magical-abilities-for-animals": "capacidades-magicas-sugeridas-para-los-animales"
+  }
+}

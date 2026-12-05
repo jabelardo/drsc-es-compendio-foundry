@@ -1,0 +1,358 @@
+{
+  "joycGHgcVSSlr6d7": {
+    "en": {
+      "nombre": "All actions using magic",
+      "texto": "<p>Includes casting spells and using magic objects.</p>"
+    },
+    "nombre": "Todas las acciones que usan magia",
+    "texto": "<p>Incluye lanzar hechizos y usar objetos mágicos.</p>"
+  },
+  "lhu2y0HMmw0xQ3hv": {
+    "en": {
+      "nombre": "All movement-related tasks"
+    },
+    "nombre": "Todas las tareas relacionadas con el movimiento"
+  },
+  "WmhgwviF6ci24PJL": {
+    "en": {
+      "nombre": "All physical attacks"
+    },
+    "nombre": "Todos los ataques físicos"
+  },
+  "tlL5bTqgc9lt5GNz": {
+    "en": {
+      "nombre": "All social interactions"
+    },
+    "nombre": "Todas las interacciones sociales"
+  },
+  "1Jo8JX85AfL1Kx5P": {
+    "en": {
+      "nombre": "Ascertain another character’s motives, feelings, or disposition"
+    },
+    "nombre": "Averiguar los motivos, los sentimientos o la disposición de otro personaje"
+  },
+  "PnQIKfbFkOXRuRTM": {
+    "en": {
+      "nombre": "Attacks using weapons when in water"
+    },
+    "nombre": "Ataques con armas cuando estás en el agua"
+  },
+  "t7exG3KfxnoPKxO2": {
+    "en": {
+      "nombre": "Balance"
+    },
+    "nombre": "Equilibrio"
+  },
+  "veArOrXeYD25sHog": {
+    "en": {
+      "nombre": "Balance, grace, or hand-to-eye coordination"
+    },
+    "nombre": "Equilibrio, gracia o coordinación ojo-mano"
+  },
+  "iP9m2p6htGgd896X": {
+    "en": {
+      "nombre": "Charm, persuasion, etiquette, or deception"
+    },
+    "nombre": "Encanto, persuasión, etiqueta o engaño"
+  },
+  "FKeDN7rJdKpgt4bj": {
+    "en": {
+      "nombre": "Charm, persuasion, or deception"
+    },
+    "nombre": "Encanto, persuasión o engaño"
+  },
+  "UrdbwsMhJOQk44vz": {
+    "en": {
+      "nombre": "Charm, persuasion, or etiquette"
+    },
+    "nombre": "Encanto, persuasión o etiqueta"
+  },
+  "kR3req7hyQazHomU": {
+    "en": {
+      "nombre": "Climbing, running, jumping, and swimming"
+    },
+    "nombre": "Escalar, correr, saltar y nadar"
+  },
+  "fkaGH6sVqaKAOE2D": {
+    "en": {
+      "nombre": "Deception and disguise"
+    },
+    "nombre": "Engaño y disfraz"
+  },
+  "a0eju2Y9hvObXxHC": {
+    "en": {
+      "nombre": "Deception or persuasion"
+    },
+    "nombre": "Engaño o persuasión"
+  },
+  "PeQrx8tfHEDrOlW6": {
+    "en": {
+      "nombre": "Defense rolls against disease or poison"
+    },
+    "nombre": "Tiradas de defensa contra enfermedad o veneno"
+  },
+  "AY8Br5qquBWoGQc0": {
+    "en": {
+      "nombre": "Detecting falsehoods"
+    },
+    "nombre": "Detectar falsedades"
+  },
+  "CmubEJ8BMUsW1oei": {
+    "en": {
+      "nombre": "Figuring out puzzles or problems, memorizing things, or using lore"
+    },
+    "nombre": "Resolver rompecabezas o problemas, memorizar cosas o utilizar la sabiduría"
+  },
+  "veqN70GNrIvluVMq": {
+    "en": {
+      "nombre": "Fine manipulation of any sort"
+    },
+    "nombre": "Manipulación fina de cualquier tipo"
+  },
+  "sRzjg0b8j3XPVrPR": {
+    "en": {
+      "nombre": "Getting people to believe or trust you"
+    },
+    "nombre": "Conseguir que la gente crea o confíe en ti"
+  },
+  "ntN6wx9GAjKwEWfV": {
+    "en": {
+      "nombre": "Hear or notice dangers around you"
+    },
+    "nombre": "Escuchar o notar los peligros a tu alrededor"
+  },
+  "aMGYdfzCgfYqtHuJ": {
+    "en": {
+      "nombre": "Heavy weapons"
+    },
+    "nombre": "Armas pesadas"
+  },
+  "gpHPkjq631isDAjT": {
+    "en": {
+      "nombre": "Initiative"
+    },
+    "nombre": "Iniciativa"
+  },
+  "TmkpqIeOFknKujcO": {
+    "en": {
+      "nombre": "Intellect and Speed tasks while being alone"
+    },
+    "nombre": "Tareas de Intelecto y Velocidad mientras estás solo"
+  },
+  "OHgyIguDuF48QMDD": {
+    "en": {
+      "nombre": "Intellect defense"
+    },
+    "nombre": "Defensa por Intelecto"
+  },
+  "DVjtsx61ByEt6ayZ": {
+    "en": {
+      "nombre": "Interaction tasks"
+    },
+    "nombre": "Tareas de interacción"
+  },
+  "yl3vXIZfzudiVVqs": {
+    "en": {
+      "nombre": "Knowledge"
+    },
+    "nombre": "Conocimiento"
+  },
+  "iic3khiZZCsbjkIg": {
+    "en": {
+      "nombre": "Knowledge or figuring out problems or puzzles"
+    },
+    "nombre": "Conocimiento o resolver problemas o rompecabezas"
+  },
+  "enOIsAq2Wndj9GJY": {
+    "en": {
+      "nombre": "Light weapons"
+    },
+    "nombre": "Armas ligeras"
+  },
+  "kWemIBj5S33u3Vsy": {
+    "en": {
+      "nombre": "Lore, knowledge, or understanding"
+    },
+    "nombre": "Saber, conocimiento o comprensión"
+  },
+  "Zjign4M9GqTvD348": {
+    "en": {
+      "nombre": "Medium weapons"
+    },
+    "nombre": "Armas medias"
+  },
+  "GhWikcOP1CAwpzZQ": {
+    "en": {
+      "nombre": "Might-based tasks"
+    },
+    "nombre": "Tareas basadas en Vigor"
+  },
+  "qRXj5XtPAxa0kTR1": {
+    "en": {
+      "nombre": "Might defense"
+    },
+    "nombre": "Defensa por Vigor"
+  },
+  "U7X7WY5Qk3QIXxAD": {
+    "en": {
+      "nombre": "Moving, bending, or breaking things"
+    },
+    "nombre": "Mover, doblar o romper cosas"
+  },
+  "nnWA4X8oVNNIwC0N": {
+    "en": {
+      "nombre": "Navigation"
+    },
+    "nombre": "Orientación"
+  },
+  "gBUQ2i4VroKkBVQ7": {
+    "en": {
+      "nombre": "Patience, willpower, or discipline"
+    },
+    "nombre": "Paciencia, fuerza de voluntad o disciplina"
+  },
+  "T45NWl9RGEyxFom7": {
+    "en": {
+      "nombre": "Perception in bright light"
+    },
+    "nombre": "Percepción con luz brillante"
+  },
+  "Y5KFPeFocXbvsHEe": {
+    "en": {
+      "nombre": "Perception tasks involving sight"
+    },
+    "nombre": "Tareas de percepción que implican la vista"
+  },
+  "lfVIjOnbi86nUjng": {
+    "en": {
+      "nombre": "Persuade or deceive"
+    },
+    "nombre": "Persuadir o engañar"
+  },
+  "7HkYyPwaYnK7U9rE": {
+    "en": {
+      "nombre": "Persuading non-dragons"
+    },
+    "nombre": "Persuadir a no dragones"
+  },
+  "Lhii2OfmpwG65lw2": {
+    "en": {
+      "nombre": "Picking locks, picking pockets, and other manual dexterity tasks (but not crafting)"
+    },
+    "nombre": "Forzar cerraduras, robar bolsillos y otras tareas de destreza manual (pero no la artesanía)"
+  },
+  "JDEjrsDDDqVcqSZp": {
+    "en": {
+      "nombre": "Pleasant social interactions"
+    },
+    "nombre": "Interacciones sociales agradables"
+  },
+  "MiirPQ9AmHKzEQED": {
+    "en": {
+      "nombre": "Pleasant social interactions (other people who are unusual like you aren’t affected by this)"
+    },
+    "nombre": "Interacciones sociales agradables (a otras personas inusuales como tú no les afecta esto)"
+  },
+  "yCKL5TZuaXcqqeop": {
+    "en": {
+      "nombre": "Positive social interaction"
+    },
+    "nombre": "Interacción social positiva"
+  },
+  "aD6IGiwk9etHQ9bk": {
+    "en": {
+      "nombre": "Positive social interaction tasks with living creatures"
+    },
+    "nombre": "Tareas de interacción social positiva con criaturas vivas"
+  },
+  "HemXXVEtuJ8aCRGf": {
+    "en": {
+      "nombre": "Positive social reactions (villains and other superheroes aren’t affected by this)"
+    },
+    "nombre": "Reacciones sociales positivas (los villanos y otros superhéroes no se ven afectados por esto)"
+  },
+  "zHgQDe14mPF3G95Q": {
+    "en": {
+      "nombre": "Resisting mental attacks"
+    },
+    "nombre": "Resistir ataques mentales"
+  },
+  "I7pKktxfFilMCCi1": {
+    "en": {
+      "nombre": "Seeing through a deception, an illusion, or a trap"
+    },
+    "nombre": "Ver a través de un engaño, una ilusión o una trampa"
+  },
+  "VyGXdv9xEzKsm2YX": {
+    "en": {
+      "nombre": "Seeing through deceptions or determining someone’s secret motive"
+    },
+    "nombre": "Ver a través de engaños o determinar el motivo secreto de alguien"
+  },
+  "MoKSCrQBoxl4PZ0f": {
+    "en": {
+      "nombre": "Sneaking and staying quiet"
+    },
+    "nombre": "Escabullirse y permanecer en silencio"
+  },
+  "OgaoSVBDK6mBvMqG": {
+    "en": {
+      "nombre": "Speed defense below 50°F (10°C)"
+    },
+    "nombre": "Defensa por Velocidad por debajo de 10 °C [50 °F]"
+  },
+  "oGzczZIk8XKBDpZo": {
+    "en": {
+      "nombre": "Stealth"
+    },
+    "nombre": "Sigilo"
+  },
+  "P42u9vKoBQjOtUbE": {
+    "en": {
+      "nombre": "Tasks involving combat"
+    },
+    "nombre": "Tareas que implican combate"
+  },
+  "5addexNxTFrwAqlB": {
+    "en": {
+      "nombre": "Tasks involving computers, pop culture, and recent history"
+    },
+    "nombre": "Tareas relacionadas con ordenadores, cultura popular e historia reciente"
+  },
+  "ksKnekCSU24uBdvD": {
+    "en": {
+      "nombre": "Tasks involving knowledge or lore"
+    },
+    "nombre": "Tareas de conocimiento o saber"
+  },
+  "8mFutngfEtE27jrn": {
+    "en": {
+      "nombre": "Tasks involving using both hands"
+    },
+    "nombre": "Tareas que requieren usar las dos manos"
+  },
+  "DaAjqJIWfLG3vipI": {
+    "en": {
+      "nombre": "Tasks requiring concentration"
+    },
+    "nombre": "Tareas que requieren concentración"
+  },
+  "9TLtkdbKbO5GPRbU": {
+    "en": {
+      "nombre": "Tasks requiring movement"
+    },
+    "nombre": "Tareas que requieren movimiento"
+  },
+  "4raydis9fTWFq8Rc": {
+    "en": {
+      "nombre": "Undertake a potentially dangerous task alone"
+    },
+    "nombre": "Emprender una tarea potencialmente peligrosa en solitario"
+  },
+  "rfQPiUR4GHBdjFtE": {
+    "en": {
+      "nombre": "Verbal communication or relaying information"
+    },
+    "nombre": "Comunicación verbal o transmisión de información"
+  }
+}

@@ -1,0 +1,474 @@
+{
+  "KljryCwaImKGBlv8": {
+    "en": {
+      "nombre": "Apple"
+    },
+    "nombre": "Manzana"
+  },
+  "hktWgbHDjnTlYDX0": {
+    "en": {
+      "nombre": "Ashes (handful)"
+    },
+    "nombre": "Ceniza (puñado)"
+  },
+  "oyAidGXFgmzKKNpE": {
+    "en": {
+      "nombre": "Backpack"
+    },
+    "nombre": "Mochila"
+  },
+  "7jHIOUY90qzngsmJ": {
+    "en": {
+      "nombre": "Bag of heavy tools",
+      "texto": "<p>Contains a hammer, six spikes, crowbar, large tongs, chisel, and 10 feet (3 m) of strong rope.</p>"
+    },
+    "nombre": "Bolsa de herramientas pesadas",
+    "texto": "<p>Contiene un martillo, seis púas, una palanca, unas pinzas grandes, un cincel y 3 m [10 pies] de cuerda resistente.</p>"
+  },
+  "DMCdfwrLdU44wqoE": {
+    "en": {
+      "nombre": "Bag of light tools",
+      "texto": "<p>Contains a small hammer, small tongs, pliers, small pry bar, awl, lockpicks, 10 feet (3 m) of string, 3 feet (1 m) of metal wire, and a handful of nails.</p>"
+    },
+    "nombre": "Bolsa de herramientas ligeras",
+    "texto": "<p>Contiene un martillo pequeño, pinzas pequeñas, alicates, palanca pequeña, punzón, ganzúas, 3 m [10 pies] de cuerda, 1 m [3 pies] de alambre metálico y un puñado de clavos.</p>"
+  },
+  "x3yXGDPrMEIKgOK7": {
+    "en": {
+      "nombre": "Bedroll"
+    },
+    "nombre": "Saco de dormir"
+  },
+  "zDyRjip6Txj1inW9": {
+    "en": {
+      "nombre": "Bird in a cage"
+    },
+    "nombre": "Pájaro en una jaula"
+  },
+  "HTGGSMgRrsevVIdA": {
+    "en": {
+      "nombre": "Book",
+      "texto": "<p>A book with information on a particular topic, such as geography, history, magic, or religion. Provides an asset on appropriate rolls if the character reads or skims the book for at least ten minutes before attempting the task (this assumes the character has already read the book and is looking for relevant information).</p>"
+    },
+    "nombre": "Libro",
+    "texto": "<p>Un libro con información sobre un tema en particular, como geografía, historia, magia o religión. Proporciona un recurso en las tiradas apropiadas si el personaje lee u hojea el libro durante al menos diez minutos antes de intentar la tarea (esto supone que el personaje ya ha leído el libro y está buscando información relevante).</p>"
+  },
+  "hGFV6AZ8SSVhLCEy": {
+    "en": {
+      "nombre": "Box, medium"
+    },
+    "nombre": "Caja mediana"
+  },
+  "LK0EqY6rThXdTAGZ": {
+    "en": {
+      "nombre": "Box, small"
+    },
+    "nombre": "Caja pequeña"
+  },
+  "FsV6Y5UJi1Ds5fUn": {
+    "en": {
+      "nombre": "Breadcrumbs"
+    },
+    "nombre": "Migas de pan"
+  },
+  "oYfTAnUI9ppj6XxQ": {
+    "en": {
+      "nombre": "Butter"
+    },
+    "nombre": "Mantequilla"
+  },
+  "lu6rkU4fXVDzrJ17": {
+    "en": {
+      "nombre": "Candle",
+      "texto": "<p>A candle burns for one hour and creates dim light in an immediate area.</p>"
+    },
+    "nombre": "Vela",
+    "texto": "<p>Una vela arde durante una hora y crea una luz tenue en un área inmediata.</p>"
+  },
+  "U7jTwDraBVIMc1D2": {
+    "en": {
+      "nombre": "Candy"
+    },
+    "nombre": "Caramelo"
+  },
+  "SBBlAED1sOCHtV8Q": {
+    "en": {
+      "nombre": "Chalk"
+    },
+    "nombre": "Tiza"
+  },
+  "sh86TLOhJTps2h4A": {
+    "en": {
+      "nombre": "Charon’s obol",
+      "texto": "<p>Imbued coin. Placed in the mouth of a dead person prior to burial as payment to Charon, the ferryman, for conveying the soul to its proper resting place.</p>"
+    },
+    "nombre": "Óbolo de Caronte",
+    "texto": "<p>Moneda imbuida. Se coloca en la boca de un muerto antes de enterrarlo como pago a Caronte, el barquero, por transportar el alma a su lugar de descanso.</p>"
+  },
+  "5r101uOFs07FSw6C": {
+    "en": {
+      "nombre": "Cloak or coat"
+    },
+    "nombre": "Capa o abrigo"
+  },
+  "1ilPuANxlsHlugKM": {
+    "en": {
+      "nombre": "Cricket in a cage"
+    },
+    "nombre": "Grillo en una jaula"
+  },
+  "dp94KldYKCGdzdWK": {
+    "en": {
+      "nombre": "Cup"
+    },
+    "nombre": "Taza"
+  },
+  "MbURAKT7NZW6WX0q": {
+    "en": {
+      "nombre": "Day’s rations"
+    },
+    "nombre": "Raciones (1 día)"
+  },
+  "7XZ3V36nXcqaBHiJ": {
+    "en": {
+      "nombre": "Deck of cards"
+    },
+    "nombre": "Baraja de cartas"
+  },
+  "tSJ06SaMSl2WT6Pn": {
+    "en": {
+      "nombre": "Disguise kit/potion",
+      "texto": "<p>Provides an asset on disguise tasks.</p>"
+    },
+    "nombre": "Kit/poción de disfraz",
+    "texto": "<p>Proporciona un recurso en las tareas de disfraz.</p>"
+  },
+  "TtGxcjH05LMgu0g9": {
+    "en": {
+      "nombre": "Egg"
+    },
+    "nombre": "Huevo"
+  },
+  "KBJSIgZctNq6ESfM": {
+    "en": {
+      "nombre": "Elegant, bespoke clothing suitable for moving in elite circles",
+      "texto": "<p>Suitable for moving in elite circles. Provides an asset in interaction tasks</p>"
+    },
+    "nombre": "Ropa elegante, hecha a medida, adecuada para moverse en círculos de élite",
+    "texto": "<p>Adecuada para moverse en círculos de élite. Proporciona un recurso en tareas de interacción.</p>"
+  },
+  "0LmUpE9QXm8Np4JX": {
+    "en": {
+      "nombre": "Elegant cloak or coat"
+    },
+    "nombre": "Capa o abrigo elegante"
+  },
+  "RQwo1oLxX0DcP7bK": {
+    "en": {
+      "nombre": "Fabric"
+    },
+    "nombre": "Tela"
+  },
+  "UJNbXNcC1v5iKOVZ": {
+    "en": {
+      "nombre": "Flyswater"
+    },
+    "nombre": "Matamoscas"
+  },
+  "DbgkcbH8p9DBUVVA": {
+    "en": {
+      "nombre": "Game"
+    },
+    "nombre": "Juego"
+  },
+  "XpwHSif4x6OQ63XU": {
+    "en": {
+      "nombre": "Glass jar"
+    },
+    "nombre": "Tarro de cristal"
+  },
+  "aK5enIpVWtfNbZsc": {
+    "en": {
+      "nombre": "Gloves or mittens"
+    },
+    "nombre": "Guantes o manoplas"
+  },
+  "RmvlV52LVUWYYgKH": {
+    "en": {
+      "nombre": "Glue"
+    },
+    "nombre": "Pegamento"
+  },
+  "hQ34fKRwzUfWZ6Mf": {
+    "en": {
+      "nombre": "Hairpin"
+    },
+    "nombre": "Horquilla"
+  },
+  "BvWqdCreqJthssbM": {
+    "en": {
+      "nombre": "Handheld scrying mirror",
+      "texto": "<p>Asset for initiative tasks when held in hand or worn.</p>"
+    },
+    "nombre": "Espejo de adivinación de mano",
+    "texto": "<p>Recurso para tareas de iniciativa cuando se lleva en la mano o puesto.</p>"
+  },
+  "xb1rOWInrnJjMI7q": {
+    "en": {
+      "nombre": "Hat or hood"
+    },
+    "nombre": "Sombrero o capucha"
+  },
+  "qWrpXUx0BX5Ivr9V": {
+    "en": {
+      "nombre": "Healing kit/potion",
+      "texto": "<p>Provides an asset on healing tasks.</p>"
+    },
+    "nombre": "Kit/poción de curación",
+    "texto": "<p>Proporciona un recurso en las tareas de curación.</p>"
+  },
+  "Mpwx2uKcB623hdcd": {
+    "en": {
+      "nombre": "Honey"
+    },
+    "nombre": "Miel"
+  },
+  "QG7pbCGoL8T3Bji5": {
+    "en": {
+      "nombre": "Lantern",
+      "texto": "<p>An improved version of a lamp, with a wick that draws oil and glass or metal panes to protect it from wind. A lantern creates normal light in an immediate area and dim light out to the short area beyond that. It burns for three to four hours on 1 pint (.5 L) of oil. If dropped, it is less likely to spill than a lamp.</p>"
+    },
+    "nombre": "Linterna",
+    "texto": "<p>Versión mejorada de una lámpara, con una mecha que extrae el aceite y cristales de vidrio o metal para protegerla del viento. Una linterna crea luz normal en un área inmediata y luz tenue en un área corta. Funciona de tres a cuatro horas con medio litro [1 pinta] de aceite. Si se cae, es menos probable que se derrame que una lámpara.</p>"
+  },
+  "8WA9SFY5jPAkS8jX": {
+    "en": {
+      "nombre": "Leather"
+    },
+    "nombre": "Cuero"
+  },
+  "gJpaaStwZBAg77Jq": {
+    "en": {
+      "nombre": "Magnets"
+    },
+    "nombre": "Imanes"
+  },
+  "ntsjEB4PKAE3vB3c": {
+    "en": {
+      "nombre": "Marbles"
+    },
+    "nombre": "Canicas"
+  },
+  "nqdctt7AeZl6jkJK": {
+    "en": {
+      "nombre": "Metal file"
+    },
+    "nombre": "Lima metálica"
+  },
+  "YKLTe1IRdxptWHRi": {
+    "en": {
+      "nombre": "Mining pick"
+    },
+    "nombre": "Pico de minería"
+  },
+  "xwMw3xjPX5zY1bHz": {
+    "en": {
+      "nombre": "Mirror, hand"
+    },
+    "nombre": "Espejo de mano"
+  },
+  "JdDsdUhivDZXwmLJ": {
+    "en": {
+      "nombre": "Nails"
+    },
+    "nombre": "Clavos"
+  },
+  "0njeu6RKCOa16Mk2": {
+    "en": {
+      "nombre": "Needle and thread"
+    },
+    "nombre": "Aguja e hilo"
+  },
+  "vZF3v08ViDqv4CLQ": {
+    "en": {
+      "nombre": "Paper"
+    },
+    "nombre": "Papel"
+  },
+  "JKhMkVTtJJeYIXJS": {
+    "en": {
+      "nombre": "Plait of hair"
+    },
+    "nombre": "Trenza de cabello"
+  },
+  "D6hWltLUpfalD1LO": {
+    "en": {
+      "nombre": "Pot of fat"
+    },
+    "nombre": "Pote de grasa"
+  },
+  "CLQKZpYxsQmwjfbC": {
+    "en": {
+      "nombre": "Pot of grease"
+    },
+    "nombre": "Pote de lubricante"
+  },
+  "FlXnZZJJYmsE35sH": {
+    "en": {
+      "nombre": "Protective charm",
+      "texto": "<p>Church bell, four-leaf clover, rabbit’s foot, and so on. Asset on defense rolls against fairies and other fey-like creatures.</p>"
+    },
+    "nombre": "Amuleto protector",
+    "texto": "<p>Campana de iglesia, trébol de cuatro hojas, pata de conejo, etc. Recurso para tiradas de defensa contra hadas y otras criaturas feéricas.</p>"
+  },
+  "uqQwLlpXOxNAW9KF": {
+    "en": {
+      "nombre": "Quill, ink and paper (2 pieces)"
+    },
+    "nombre": "Pluma, tinta y papel (2)"
+  },
+  "v5w2JrK6M5Y7qkcE": {
+    "en": {
+      "nombre": "Ribbon"
+    },
+    "nombre": "Cinta"
+  },
+  "ALYKfIHVwjgcXgbt": {
+    "en": {
+      "nombre": "Rice (handful)"
+    },
+    "nombre": "Arroz (puñado)"
+  },
+  "JYs9dha9unjQMGoM": {
+    "en": {
+      "nombre": "Rope (50 ft/15 m)",
+      "texto": "<p>Hemp, 50 feet (15 m)</p>\n"
+    },
+    "nombre": "Cuerda (15 m [50 pies])",
+    "texto": "<p>Cáñamo, 15 m [50 pies]</p>\n"
+  },
+  "mSimyW7oSc18ozOn": {
+    "en": {
+      "nombre": "Royal ensemble"
+    },
+    "nombre": "Conjunto de realeza"
+  },
+  "RcCfev6K7JGQAIlV": {
+    "en": {
+      "nombre": "Sack"
+    },
+    "nombre": "Saco"
+  },
+  "qv2msYEYdyoT8iRJ": {
+    "en": {
+      "nombre": "Sewing kit"
+    },
+    "nombre": "Kit de costura"
+  },
+  "bHsBA06rDffscCaN": {
+    "en": {
+      "nombre": "Sewing shears"
+    },
+    "nombre": "Tijeras de coser"
+  },
+  "4y784PfTr3ravToZ": {
+    "en": {
+      "nombre": "Sharpening stone"
+    },
+    "nombre": "Piedra de afilar"
+  },
+  "V2uoUUAp49Pqqrzw": {
+    "en": {
+      "nombre": "Specialized outfit"
+    },
+    "nombre": "Traje especializado"
+  },
+  "oS1KbpsxnbUB3wCb": {
+    "en": {
+      "nombre": "Straw"
+    },
+    "nombre": "Paja"
+  },
+  "5QvwwDoiCxvapLfI": {
+    "en": {
+      "nombre": "String or yarn"
+    },
+    "nombre": "Cordel o hilo"
+  },
+  "XZ8BJyiEnBOScyPJ": {
+    "en": {
+      "nombre": "Suit or ballgown"
+    },
+    "nombre": "Traje o vestido de baile"
+  },
+  "KZZJtPC5IJeMX5gk": {
+    "en": {
+      "nombre": "Tacks"
+    },
+    "nombre": "Tachuelas"
+  },
+  "Jxi7XpJYRilUcvCT": {
+    "en": {
+      "nombre": "Tent",
+      "texto": "<p>This has enough room for two humans or three smaller people.</p>"
+    },
+    "nombre": "Tienda de campaña",
+    "texto": "<p>Tiene espacio suficiente para dos humanos o tres personas más pequeñas.</p>"
+  },
+  "6XRyhWKb3QCltaRJ": {
+    "en": {
+      "nombre": "Thimble"
+    },
+    "nombre": "Dedal"
+  },
+  "NZoK1fYqaIL5ISCN": {
+    "en": {
+      "nombre": "Tinder and flint"
+    },
+    "nombre": "Yesca y pedernal"
+  },
+  "UnzFBQAqL4lcrwS5": {
+    "en": {
+      "nombre": "Torch",
+      "texto": "<p>A wooden stick with some kind of fuel on one end (such as burlap and wax). It burns for one hour, creating normal light in an immediate area and dim light in the short area beyond that. A torch is fragile and usually breaks if used to hit something.</p>"
+    },
+    "nombre": "Antorcha",
+    "texto": "<p>Un palo de madera con algún tipo de combustible en un extremo (como arpillera y cera). Arde durante una hora, creando una luz normal en un área inmediata y una luz tenue en un área corta. La antorcha es frágil y suele romperse si se utiliza para golpear algo.</p>"
+  },
+  "wdt4otj6qkJxTyTV": {
+    "en": {
+      "nombre": "Vial"
+    },
+    "nombre": "Frasco"
+  },
+  "bMw9wW95hteMGbE0": {
+    "en": {
+      "nombre": "Wand"
+    },
+    "nombre": "Varita"
+  },
+  "uCybGib8meVvP9lK": {
+    "en": {
+      "nombre": "Waterskin or flask"
+    },
+    "nombre": "Odre o frasco"
+  },
+  "4kaBOJ03Avu6fXrU": {
+    "en": {
+      "nombre": "Wax"
+    },
+    "nombre": "Cera"
+  },
+  "UutCll7zwDTciZfl": {
+    "en": {
+      "nombre": "Wizard or enchanter’s outfit"
+    },
+    "nombre": "Traje de mago o encantador"
+  },
+  "oHyVNkjvteWhXyHR": {
+    "en": {
+      "nombre": "Wool"
+    },
+    "nombre": "Lana"
+  }
+}

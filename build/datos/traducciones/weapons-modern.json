@@ -1,0 +1,160 @@
+{
+  "WRluKrzzdF5wad4V": {
+    "en": {
+      "nombre": "Bow",
+      "texto": "<p>Medium weapon (4 damage), long range. Level 2.</p>"
+    },
+    "nombre": "Arco",
+    "texto": "<p>Arma media (4 de daño), largo alcance. Nivel 2.</p>"
+  },
+  "UsBay2pkFcKeMrwM": {
+    "en": {
+      "nombre": "Broad sword, replica",
+      "texto": "<p>Heavy weapon (6 damage, requires both hands to wield). Level 2.</p>",
+      "notas": "requires both hands to wield"
+    },
+    "nombre": "Espada ancha, réplica",
+    "texto": "<p>Arma pesada (6 de daño, requiere ambas manos para blandirla). Nivel 2.</p>",
+    "notas": "requiere ambas manos para blandirla"
+  },
+  "EOke4Vi9vZv4U16N": {
+    "en": {
+      "nombre": "Hand grenade",
+      "texto": "<p>Single use; can be thrown a short distance; explodes to inflict 6 points of damage in an immediate radius. Level 3.</p>\n<blockquote>\n<p>In modern and nearfuture settings, hand grenades are usually difficult to come by unless a character has a shady connection.</p>\n</blockquote>",
+      "notas": "explosive weapon"
+    },
+    "nombre": "Granada de mano",
+    "texto": "<p>Un solo uso; puede lanzarse a corta distancia; explota para infligir 6 puntos de daño en un radio inmediato. Nivel 3.</p>\n<blockquote>\n<p>En entornos modernos y del futuro cercano, las granadas de mano suelen ser difíciles de conseguir a menos que el personaje tenga una conexión turbia.</p>\n</blockquote>",
+    "notas": "arma explosiva"
+  },
+  "TiBhD7UEqWItJVOc": {
+    "en": {
+      "nombre": "Handgun, heavy",
+      "texto": "<p>Heavy weapon (6 damage, both hands), long range. Level 3.</p>",
+      "notas": "requires both hands"
+    },
+    "nombre": "Pistola, pesada",
+    "texto": "<p>Arma pesada (6 de daño, ambas manos), largo alcance. Nivel 3.</p>",
+    "notas": "requiere ambas manos"
+  },
+  "lbpcftYKyWKpoqoT": {
+    "en": {
+      "nombre": "Handgun, light",
+      "texto": "<p>Light weapon (2 damage, difficulty of attack is eased), short range. Level 2.</p>"
+    },
+    "nombre": "Pistola, ligera",
+    "texto": "<p>Arma ligera (2 de daño, dificultad de ataque aliviada), corto alcance. Nivel 2.</p>"
+  },
+  "i8RP2vxMaoUgCNL1": {
+    "en": {
+      "nombre": "Handgun, medium",
+      "texto": "<p>Medium weapon (4 damage), long range. Level 3.</p>"
+    },
+    "nombre": "Pistola, media",
+    "texto": "<p>Arma media (4 de daño), largo alcance. Nivel 3.</p>"
+  },
+  "DliC4uPK4vnuiN3w": {
+    "en": {
+      "nombre": "Knife, hunting",
+      "texto": "<p>Light weapon (2 damage, difficulty of attack is eased). Level 2.</p>"
+    },
+    "nombre": "Cuchillo, caza",
+    "texto": "<p>Arma ligera (2 de daño, dificultad de ataque aliviada). Nivel 2.</p>"
+  },
+  "ZuWPhhwirVzEtpcS": {
+    "en": {
+      "nombre": "Knife, simple",
+      "texto": "<p>Light weapon (2 damage, difficulty of attack is eased); breaks on attack roll of 1&ndash;2. Level 1.</p>",
+      "notas": "won’t last long"
+    },
+    "nombre": "Cuchillo, simple",
+    "texto": "<p>Arma ligera (2 de daño, dificultad de ataque aliviada); se rompe con una tirada de ataque de 1–2. Nivel 1.</p>",
+    "notas": "no durará mucho tiempo"
+  },
+  "7EItM0gT073fcCyx": {
+    "en": {
+      "nombre": "Machete",
+      "texto": "<p>Medium weapon (4 damage). Level 2.</p>"
+    },
+    "nombre": "Machete",
+    "texto": "<p>Arma media (4 de daño). Nivel 2.</p>"
+  },
+  "B5CSduGis9vKucKp": {
+    "en": {
+      "nombre": "Nightstick",
+      "texto": "<p>Medium weapon (4 damage). Level 2.</p>"
+    },
+    "nombre": "Porra",
+    "texto": "<p>Arma media (4 de daño). Nivel 2.</p>"
+  },
+  "6r112wF81Zs3yeNe": {
+    "en": {
+      "nombre": "Rifle, assault",
+      "texto": "<p>Heavy weapon (6 damage, both hands), long range. This rapid-fire weapon can operate in conjunction with Spray or Arc Spray abilities. Level 3.</p>",
+      "notas": "requires both hands, rapid-fire weapon"
+    },
+    "nombre": "Rifle de asalto",
+    "texto": "<p>Arma pesada (6 de daño, ambas manos), largo alcance. Esta arma de disparo rápido puede funcionar junto con las capacidades Rociada o Ráfaga. Nivel 3.</p>",
+    "notas": "requiere ambas manos, arma de disparo rápido"
+  },
+  "wDV0Rbou4poxCdm1": {
+    "en": {
+      "nombre": "Rifle, heavy",
+      "texto": "<p>Heavy weapon (6 damage, both hands), very long range. Level 3.</p>"
+    },
+    "nombre": "Rifle pesado",
+    "texto": "<p>Arma pesada (6 de daño, ambas manos), muy largo alcance. Nivel 3.</p>"
+  },
+  "VjfTe7tWbXbTWJZ4": {
+    "en": {
+      "nombre": "Rifle, heavy (core rules)"
+    },
+    "nombre": "Rifle pesado (reglamento básico)"
+  },
+  "dvZ57WEEzP575D6m": {
+    "en": {
+      "nombre": "Rifle, low caliber",
+      "texto": "<p>Medium weapon but requires both hands (4 damage), long range. Level 2.</p>",
+      "notas": "requires both hands"
+    },
+    "nombre": "Rifle de bajo calibre",
+    "texto": "<p>Arma media pero requiere ambas manos (4 de daño), largo alcance. Nivel 2.</p>",
+    "notas": "requiere ambas manos"
+  },
+  "w4K2udLKOMjY53z1": {
+    "en": {
+      "nombre": "Shotgun",
+      "texto": "<p>Heavy weapon (6 damage, both hands), immediate range. Level 3.</p>",
+      "notas": "requires both hands"
+    },
+    "nombre": "Escopeta",
+    "texto": "<p>Arma pesada (6 de daño, ambas manos), alcance inmediato. Nivel 3.</p>",
+    "notas": "requiere ambas manos"
+  },
+  "KYX1KkSq3qqGeDGc": {
+    "en": {
+      "nombre": "Stun “gun”",
+      "texto": "<p>Handheld device with two prongs that must contact target; light weapon (2 points of electrical damage, difficulty of attack is eased, and on additional failed Might defense roll, target is dazed 1 round). Level 3.</p>"
+    },
+    "nombre": "\"Pistola\" aturdidora",
+    "texto": "<p>Dispositivo de mano con dos puntas que deben entrar en contacto con el objetivo; arma ligera (2 puntos de daño eléctrico, se alivia la dificultad del ataque y, si se falla una tirada adicional de Defensa por Vigor, el objetivo queda aturdido 1 ronda). Nivel 3.</p>"
+  },
+  "RCmDHR6H1lg9bRoV": {
+    "en": {
+      "nombre": "Submachine gun",
+      "texto": "<p>Medium weapon (4 damage), short range. This rapid-fire weapon can operate in conjunction with Spray or Arc Spray abilities. Level 3.</p>",
+      "notas": "rapid-fire weapon"
+    },
+    "nombre": "Subfusil",
+    "texto": "<p>Arma media (4 de daño), corto alcance. Esta arma de disparo rápido puede funcionar junto con las capacidades Rociada o Ráfaga. Nivel 3.</p>",
+    "notas": "arma de disparo rápido"
+  },
+  "sp0JleUIvj3Ah521": {
+    "en": {
+      "nombre": "Taser",
+      "texto": "<p>Handheld device that fires attached probe at target within 9 m (30 feet); medium weapon (4 points of electrical damage and on a failed Might defense roll, target is stunned for 1 round, losing their next action). Level 3.</p>"
+    },
+    "nombre": "Taser",
+    "texto": "<p>Dispositivo de mano que dispara una sonda conectada al objetivo en un radio de 9 m [30 pies]; arma media (4 puntos de daño eléctrico y en una tirada fallida de Defensa por Vigor, el objetivo queda aturdido durante 1 ronda, perdiendo su siguiente acción). Nivel 3.</p>"
+  }
+}

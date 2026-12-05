@@ -1,0 +1,794 @@
+{
+  "_nota": "Character-creation journals (this module's own packs), built from DRSC-ES.html in the format the Cypher System sheet reads when a journal entry is dropped on it (@type, @descriptor, @focus, @additional, @ability ... @tier N, @might...). 'tipos': stat Pools, Effort and weapon skills of each type (English names of the basic-skills and inabilities documents). 'ids': ids of the 1.x documents by name, kept when the name is the same.",
+  "tipos": {
+    "Warrior": {
+      "might": 10,
+      "speed": 10,
+      "intellect": 8,
+      "effort": 1,
+      "basic-skills": [
+        "Light weapons",
+        "Medium weapons",
+        "Heavy weapons"
+      ],
+      "inabilities": []
+    },
+    "Adept": {
+      "might": 7,
+      "speed": 9,
+      "intellect": 12,
+      "effort": 1,
+      "basic-skills": [
+        "Light weapons"
+      ],
+      "inabilities": [
+        "Medium weapons",
+        "Heavy weapons"
+      ]
+    },
+    "Explorer": {
+      "might": 10,
+      "speed": 9,
+      "intellect": 9,
+      "effort": 1,
+      "basic-skills": [
+        "Light weapons",
+        "Medium weapons"
+      ],
+      "inabilities": [
+        "Heavy weapons"
+      ]
+    },
+    "Speaker": {
+      "might": 8,
+      "speed": 9,
+      "intellect": 11,
+      "effort": 1,
+      "basic-skills": [
+        "Light weapons"
+      ],
+      "inabilities": [
+        "Medium weapons",
+        "Heavy weapons"
+      ]
+    }
+  },
+  "ids": {
+    "types": {
+      "Adepto": [
+        "nhbHexnQvvd7TIcT",
+        "YuWmkQXr8khrxWQ7"
+      ],
+      "Explorador": [
+        "kYp7QGkzmWkK9Lqk",
+        "P0nKFjqLb3gMBTsj"
+      ],
+      "Guerrero": [
+        "ul919blenfKqhYVt",
+        "hx2frqK3nZAljuuK"
+      ],
+      "Orador": [
+        "6DzgXoo1grbM4yfl",
+        "oDUOPKXeA52vdSeN"
+      ]
+    },
+    "flavors": {
+      "Aspecto de Combate": [
+        "cTWvaXkTRvrA9F01",
+        "IPswP8jjBaOhdhGH"
+      ],
+      "Aspecto de Habilidades y Conocimientos": [
+        "5ShtBXmYEJ91ZBhQ",
+        "uziK1IkNFUdOTotr"
+      ],
+      "Aspecto de Magia": [
+        "NRBbG7oVKbXJWG7j",
+        "cDqWgNZR0F6UtLZ6"
+      ],
+      "Aspecto de Sigilo": [
+        "IAYzZopd7CoBX27K",
+        "oIaQDGLqC0bXtVtm"
+      ],
+      "Aspecto de Tecnología": [
+        "dVwQTEl8SX16wxoP",
+        "3Bn024w64fHhwmTH"
+      ]
+    },
+    "descriptors": {
+      "Afortunado": [
+        "7Abhpaov2xTuiSUa",
+        "I0FCsV7GgX4eyTZ9"
+      ],
+      "Amable": [
+        "MtGGymqnIgwbtcQm",
+        "pSyqZj00zJAYNcgx"
+      ],
+      "Arriesgado": [
+        "UjwEdlnSe9RGdFRn",
+        "DjM4c8oFpj5Q6sfW"
+      ],
+      "Artificialmente Inteligente": [
+        "HCnjRTnJQcLlwbuf",
+        "Ls4ox7AoPWOET3qh"
+      ],
+      "Asombroso": [
+        "9fZsvZoxxnX6r4Tv",
+        "CfydSbONYO9HdKxe"
+      ],
+      "Astuto": [
+        "dCLvOukMVAy7WZKy",
+        "eCu3jvPtLGKFFtlZ"
+      ],
+      "Atractivo": [
+        "wlBgqlpSboVfOx8v",
+        "qmFJvFTM1k4rJjMo"
+      ],
+      "Bénefico": [
+        "JsYszumSZlzjP8MR",
+        "xkiT8oArKpM4yNps"
+      ],
+      "Callado": [
+        "iB6eI5nXLT9b7unr",
+        "q4tUBhGKy4HjYstD"
+      ],
+      "Cauto": [
+        "otrMXrtStD86LrXq",
+        "JWV8gY416fhqYVrX"
+      ],
+      "Caótico": [
+        "L9mFlWm1lAVJrKVO",
+        "Q4hHLri5VCmByxed"
+      ],
+      "Cobarde": [
+        "Yc47odndHc4UyBhG",
+        "2HMufAVpckfbjjTT"
+      ],
+      "Creativo": [
+        "utqyEbq6EgUhJmuf",
+        "BJ3yAOZWILiWeqsO"
+      ],
+      "Cruel": [
+        "XOhyBppfCNcdiAUv",
+        "HRXyWSINEq88jrPG"
+      ],
+      "Culto": [
+        "pKwhS9mD1U6hj6bI",
+        "ZUna7y3N8DEZCRaF"
+      ],
+      "Curtido": [
+        "RW2eGGpuERFigOqj",
+        "FVmIrgg39sn9h4FU"
+      ],
+      "Decidido": [
+        "oOrPDZnmlUfgXMBZ",
+        "M7AqZX4sgYN53GYp"
+      ],
+      "Desequilibrado": [
+        "NnQBVPpgxrS7R765",
+        "mM6fdrreDm5FemVX"
+      ],
+      "Deshonroso": [
+        "Szo7bCrsbafA7hd8",
+        "1QqVql0VlVYapnzh"
+      ],
+      "Despiadado": [
+        "PFBBbgn4p0LhniM0",
+        "w8Tm0tmUaGJsyn0N"
+      ],
+      "Draconiano": [
+        "n158UDoQ1QPiivnr",
+        "L6zsR0GNPLrY2aVY"
+      ],
+      "Duro": [
+        "Fy717infL8CWdPiO",
+        "K9t7eWmiLcGj6X2s"
+      ],
+      "Elfo": [
+        "nyvaFWk3a8uZOPMd",
+        "OXfTkE7DPph9RNdb"
+      ],
+      "Empático": [
+        "QnyCTrkWZLtUlhyh",
+        "MpWFYs5I3nVD0fo9"
+      ],
+      "Enano": [
+        "hP67mRlxCWddHCH7",
+        "VZFYGW0Vdz2XzW4R"
+      ],
+      "Encantador": [
+        "WRihF2nnT63cTB3u",
+        "6JnXSVjSNt8oUuXv"
+      ],
+      "Escéptico": [
+        "iDUGs8jaUFtQW9JR",
+        "MpoRle0rfCq8qd8Z"
+      ],
+      "Exiliado": [
+        "9bEy84mRIZfSTkSU",
+        "FcUtWrdzi1fz2l5U"
+      ],
+      "Extraño": [
+        "x1nuy0oihMq2OwHR",
+        "ws9BhrQdBkdVcQAn"
+      ],
+      "Fuerte": [
+        "vmJbYmnpwxbDjYvl",
+        "EYLvG6lczkZ1hGR8"
+      ],
+      "Furtivo": [
+        "SbQz3IoSndrWzsdB",
+        "sXl8oZuFMYWNw3Vv"
+      ],
+      "Félido": [
+        "9kW1UYlfygfzB7kn",
+        "XhV1aERJNviOr2Qm"
+      ],
+      "Gnomo": [
+        "wk73IQnu5SH7Ko6a",
+        "OaV88XwkR6cHyFwe"
+      ],
+      "Grácil": [
+        "iS9Ce6mlDdPQa7Y6",
+        "VMqxH2CZp4mXcrts"
+      ],
+      "Honorable": [
+        "eRd5Nxnz1J1rvc2k",
+        "lom9RK2vVX9fzqmR"
+      ],
+      "Impulsivo": [
+        "fughOgoaxnhCaNGa",
+        "aIs8z9DZlItyS03X"
+      ],
+      "Increíble": [
+        "FdrKxGno4kDBCDzi",
+        "YWjLJjDzMHRbrHBS"
+      ],
+      "Inferniano": [
+        "MgTbJyldGYlFbDC7",
+        "KT7iXeVPllRVNqOR"
+      ],
+      "Ingenuo": [
+        "tIhF2DmJ5VlJosMU",
+        "q3fpqwE8bSwAW2GR"
+      ],
+      "Inquisitivo": [
+        "hZH8vvqaCP0FcnHm",
+        "rCjNFPnYXMAAHe8J"
+      ],
+      "Insólito": [
+        "Q0AgdcmqaEv5DTos",
+        "7Q0xuGHZ4Qbte6RV"
+      ],
+      "Inteligente": [
+        "7pTop3qYdR8oXWBY",
+        "ZV78kmIsjgqmsOD1"
+      ],
+      "Intuitivo": [
+        "iqXCo7pOYfHqlEKi",
+        "IN2O1TbuaDdqifvE"
+      ],
+      "Jovial": [
+        "syIONukMqseKmPKt",
+        "XtfLkd8D1u3Z4jxc"
+      ],
+      "Maldito": [
+        "i5T2chmmo34CA8Tt",
+        "N32hcBhgPeHYXs1U"
+      ],
+      "Mecánico": [
+        "NUrls1oNcTaMRCmX",
+        "1nRjhAHCvn1yiMDT"
+      ],
+      "Mediano": [
+        "dCVWdDnmhTKVZfY8",
+        "TjN1MuEGstSfUF3u"
+      ],
+      "Misterioso": [
+        "eHHTLtnUFFvyyRat",
+        "Er9WJzyNv3zYPyGt"
+      ],
+      "Morlock": [
+        "TfCzNuk5JRehAqtK",
+        "5hR3JAkeRdHQqQCK"
+      ],
+      "Místico": [
+        "B1BiTgoho8pl0hWO",
+        "KiLu8rKzP24j4mDs"
+      ],
+      "Perceptivo": [
+        "O8a2YdqPsSHSCZW0",
+        "wYyuY9LgOYE1L9bS"
+      ],
+      "Perspicaz": [
+        "0XHTUAo2Crfs80CU",
+        "1NNRByq7rg7wzJzR"
+      ],
+      "Poderoso": [
+        "Tic7SunDzactp8MV",
+        "kim3pqjPUmhxGrvv"
+      ],
+      "Quintar": [
+        "8Y2RYRkMymo0Bfws",
+        "KeAEc03NeJ8CM8Ag"
+      ],
+      "Reptiliano": [
+        "AcMfxInDQoFXzCjh",
+        "bBRMjr1OBCesZAYc"
+      ],
+      "Repulsivo": [
+        "0LUod8qatVqcSnS8",
+        "SllUEJpzSaiEWD05"
+      ],
+      "Resiliente": [
+        "orPV5Ds5SwXGaPCF",
+        "iL0TG1hpAJwn7cWT"
+      ],
+      "Roach": [
+        "Oi53qwo4FfRLl4iR",
+        "GbReFypU4G7bhb5c"
+      ],
+      "Rápido": [
+        "2wJDSLpfiYKpGCu5",
+        "xqAEqz5uW1GuoVWL"
+      ],
+      "Semigigante": [
+        "ITFGDGnR7cmgBmHF",
+        "w9gmKXBG4mbX5pyH"
+      ],
+      "Sensacional": [
+        "071mcArfNVx9yrRK",
+        "TqahZKThmJuLuRVC"
+      ],
+      "Temerario": [
+        "dOCNYIl35KDgLVb7",
+        "gVCTtX6jzfcfWS76"
+      ],
+      "Tonto": [
+        "4Z7PAZnA6psO50qB",
+        "kFRUpMx0OJtOlzvT"
+      ],
+      "Torpe": [
+        "VcXvj7nTIOlBzIPJ",
+        "eHVKoKhZAy73gcOH"
+      ],
+      "Tranquilo": [
+        "UcT4lNj3NA4NHXrO",
+        "GHQgSXcmYcVhx5zN"
+      ],
+      "Veloz": [
+        "SrHGVXrvQvDVByGp",
+        "7Ew2pdQIylLLPYZt"
+      ],
+      "Vigoroso": [
+        "0PIWs5oQCcUaoZ0P",
+        "BeZEAmuQawbtwAZj"
+      ],
+      "Virtuoso": [
+        "5BbKidoxOJE0Zvaf",
+        "BaKQmaFgLibLpeRJ"
+      ]
+    },
+    "foci": {
+      "Absorbe energía": [
+        "xnberzsJHjZ1DRAy",
+        "O5Jm0zDJxNplYicf"
+      ],
+      "Adopta forma animal": [
+        "VHrvfFoE9TAlqYxL",
+        "3Lc6BoJp04dhsiJk"
+      ],
+      "Ama el vacío": [
+        "sXeFmJlN1xaVoGyP",
+        "wnEyKkf6qU6ILTym"
+      ],
+      "Aprende rápidamente": [
+        "X5PBFLpoEQlGzBHM",
+        "GL5BLYE5Ljpp0H0Q"
+      ],
+      "Arde con Resplandor": [
+        "GKEIKQp5PxkEsBXp",
+        "yy0V8juisco0oLcl"
+      ],
+      "Asesina": [
+        "tRMrzHpTUWr2TvhC",
+        "YPoq0wgHIrSUUvRO"
+      ],
+      "Ayuda a sus amigos": [
+        "PVMAVTjX8b23NvNL",
+        "R8xUMLC9e97mAGkN"
+      ],
+      "Aúlla a la luna": [
+        "tkJRYglA5MO8VC67",
+        "RU8Bkln1j9VHajNs"
+      ],
+      "Blande dos armas a la vez": [
+        "oJJsKllVGlJVBEQC",
+        "Z4Gpcq0NcLrFtTPs"
+      ],
+      "Blande un arma encantada": [
+        "8HCzTRmnMCfCfWSf",
+        "j5bQ0mY5ET0sYbQF"
+      ],
+      "Blande un escudo exótico": [
+        "hUjwsJm6KfQNwUEQ",
+        "qyclLtPdgSXoUJ4x"
+      ],
+      "Busca problemas": [
+        "A9DORHq78NSzYo5v",
+        "f3uLdpvUkwUVn4eV"
+      ],
+      "Cabalga el relámpago": [
+        "9R2U9sozlaJWOtUa",
+        "qgzehtPIL057cNP6"
+      ],
+      "Calcula lo incalculable": [
+        "n1hUUBqHuoDF0joo",
+        "t5LkreAWmpJhs8Ip"
+      ],
+      "Camina por bosques salvajes": [
+        "JMbmRGm7dsQgmWcN",
+        "UZL6srlfYzmT8ePW"
+      ],
+      "Canaliza bendiciones divinas": [
+        "49snFNjY2s5vEh87",
+        "cChoPbJjUr51ySJC"
+      ],
+      "Carroñea": [
+        "w6AQtflmTwWCuHPJ",
+        "OaZ5U19f2BAwwDuq"
+      ],
+      "Caza": [
+        "u1WC6ukYW0fdvp85",
+        "JgjzImiZrqB8J2s8"
+      ],
+      "Comanda poderes mentales": [
+        "JmA4BkkOJYI7Nu3Q",
+        "pbnmNpzqfi9aSzYH"
+      ],
+      "Conduce como un maníaco": [
+        "YYen8ArdZ4qlvq2n",
+        "ryVVnPDcoXWIqrkv"
+      ],
+      "Construye robots": [
+        "bdPvpwq9qAugY3dW",
+        "6NkTgX6oMjadCQD7"
+      ],
+      "Controla la gravedad": [
+        "HqCYNHo2fiLrffLx",
+        "QW36vtEj0JL2ASmJ"
+      ],
+      "Controla las bestias": [
+        "fPC6SqtphXTBWngA",
+        "fBTZr05Ii9NOb7x5"
+      ],
+      "Convive con los muertos": [
+        "XbpUc8oVKLZR5QUO",
+        "azWi7UBSbFJDTmZq"
+      ],
+      "Copia superpoderes": [
+        "Xg3grGrAZnhyFrX9",
+        "D56cPQlLH6jqXpv2"
+      ],
+      "Crece hasta alturas imponentes": [
+        "4U8mWSm8MOJuqBpS",
+        "3rJAvidWediKlYvW"
+      ],
+      "Danza con la materia oscura": [
+        "zCQuABpr8AKH5Ls8",
+        "Y76PpS2Yv2avNP8A"
+      ],
+      "Defiende a los débiles": [
+        "af17UGpgB0rpBjOa",
+        "64XZstvW2TdzDiHs"
+      ],
+      "Defiende las puertas": [
+        "ezwfhXqIRXJspU1C",
+        "PoUfr2gNWIkU3gwB"
+      ],
+      "Desciende de la nobleza": [
+        "JjZ5j2lWV2AliJ5R",
+        "HKOE61bRe9o6eR8w"
+      ],
+      "Despierta los sueños": [
+        "Hg6y1RpjtDZhyVnm",
+        "EZkRF7YMhghBl4i2"
+      ],
+      "Destroza los muros del mundo": [
+        "DyPHSylJHmLaliXI",
+        "xV2Kmk31p2Bvo6AW"
+      ],
+      "Domina el enjambre": [
+        "P9Zt0Qls86eisB8W",
+        "ODT7ysycVriuDjup"
+      ],
+      "Domina la defensa": [
+        "Zj2rMlrmOqt5W9zN",
+        "4F4Ha7fRCNusIdnW"
+      ],
+      "Domina las armas": [
+        "8tHvkGmqXPVRffBF",
+        "LN9TRe6GyisyFD5Y"
+      ],
+      "Domina los hechizos": [
+        "e0qc89qqZMD07TsS",
+        "W0h05H8r4XeATRSU"
+      ],
+      "Emplea magnetismo": [
+        "aB6BvFq2HQh9OUpc",
+        "7eqKeGM6alVXaEx7"
+      ],
+      "Enfoca mente sobre materia": [
+        "8b1112qsqXlabHtt",
+        "vpS9qc7dFq6NLsZC"
+      ],
+      "Entra en frenesí": [
+        "851ujNpkunjvK1qW",
+        "n7MXtLEqjf5A9qSO"
+      ],
+      "Entretiene": [
+        "xY6YGhmTkzqya5EM",
+        "myFvRsjdqit6g1Ek"
+      ],
+      "Es buscado por la ley": [
+        "lJaTQCkpFRfllcKl",
+        "DKRmn3vG4zP5obZ2"
+      ],
+      "Es idolatrado por millones": [
+        "FqdHpvozb4Z6JUJD",
+        "czVsUFn5IGFLa7jB"
+      ],
+      "Esculpe luz dura": [
+        "XIzAnApFzGjPRLUV",
+        "jZVg0E5P5HUXZeDn"
+      ],
+      "Esgrime fuerzas invisibles": [
+        "kfpJFgni3tdNGE9A",
+        "RIk6AXWlGMjltT2G"
+      ],
+      "Existe en dos lugares a la vez": [
+        "SESWKIl6a19Bmy9b",
+        "ZQQ9LBAlmrskZjH9"
+      ],
+      "Existe parcialmente fuera de fase": [
+        "Fn3KawoUW3ft2hgw",
+        "nxdzWfsS4Rh6BfHb"
+      ],
+      "Explora lugares sombríos": [
+        "5n3cntlDNE7Y2NlF",
+        "C2KivVxHzsSl69Ln"
+      ],
+      "Extrae energía": [
+        "XHs4Hjnp1wyMgQPu",
+        "ew1lAFDeLKvICx0Y"
+      ],
+      "Fabrica objetos únicos": [
+        "Za0cWcqEKTgXSKfP",
+        "e3yqJYh9rFVIbq4d"
+      ],
+      "Forja ilusiones": [
+        "ZrliiNpNCv83PmAI",
+        "fCByzJSgPQ5CkZXS"
+      ],
+      "Fue predicho": [
+        "jNahbVoWRlw72EQs",
+        "t2ypVBYdXx0NIkcn"
+      ],
+      "Fusiona carne y acero": [
+        "JBNGRUpoms890mhe",
+        "VmGKR909NpRGtLRk"
+      ],
+      "Fusiona mente y máquina": [
+        "w0K4GuoUQl645Js4",
+        "IEyhzrfdKfa032hi"
+      ],
+      "Habla con las máquinas": [
+        "B61hqKqJHsIDEkPh",
+        "dZzATy8EW8TkjV0E"
+      ],
+      "Habla por la tierra": [
+        "v5WCT8pGCSaOhUvU",
+        "ai501MKTmAYNc13q"
+      ],
+      "Huye": [
+        "yr0oKilLfD6eRmNF",
+        "A14pqZ4hgxuKNvzS"
+      ],
+      "Ignora las distancias físicas": [
+        "MwBLyZnnXUug4VUh",
+        "RqPXtm3SyyJWjbRI"
+      ],
+      "Imparte justicia": [
+        "o3smzco9qFdM9GLp",
+        "Ech3YW1fXN4pRNdg"
+      ],
+      "Interpreta la ley": [
+        "Rp2uRmlUS6LNOO63",
+        "KCI256Keivj899Gn"
+      ],
+      "Juega demasiados juegos": [
+        "cHIkxnpPUTCw1UbQ",
+        "caXyy9BZlpRm62V0"
+      ],
+      "Lanza con una precisión mortal": [
+        "mBXvaTj1bD4s9m2e",
+        "4SW7WKsXhryuv3JP"
+      ],
+      "Lidera": [
+        "HlJJeCnZDweMF7vr",
+        "QdkVPgSsTftHuQxg"
+      ],
+      "Lucha con estilo": [
+        "KxiJiUnX0XgDlkTb",
+        "j3EfmKTRL9aFcuUe"
+      ],
+      "Lucha contra robots": [
+        "E5dPpSmLc1gQ2O9g",
+        "3GNumQtzbQ0cePER"
+      ],
+      "Mata monstruos": [
+        "PM5hdlpmedyuqVF7",
+        "oIWJmWXLlRfTGRya"
+      ],
+      "Mora en la piedra": [
+        "TjSfWzkyxOmeF0E0",
+        "CQRm0S1L3wKsh2HI"
+      ],
+      "Navegó bajo la Jolly Roger": [
+        "oTGjVDtoSQstZUxr",
+        "AT9nKyyCfciXUbIi"
+      ],
+      "No Hace Mucho": [
+        "xSLYeQqYOeUnJKPB",
+        "pGkPJ9hPmTjJCmuC"
+      ],
+      "No necesita armas": [
+        "aWU1nenHfYQdylA4",
+        "aDCqUwfPcYTHAyCB"
+      ],
+      "Nunca dice morir": [
+        "8iHlvDlnzteiMpmi",
+        "2bMgiT5E6SX8tsTw"
+      ],
+      "Obra milagros": [
+        "ADQKPhpiCLdxHnph",
+        "YkxecJYzfr5XDb0a"
+      ],
+      "Opera de forma encubierta": [
+        "acNhD4ofQj03nebk",
+        "jVUH1yALQog3IULE"
+      ],
+      "Pastorea a la comunidad": [
+        "L5EjaWmCPrayMPee",
+        "x082Qpg6LihmDAoR"
+      ],
+      "Pastorea espíritus": [
+        "VJ74mqoi38rraNbG",
+        "d2mCiMVlHBFDceiB"
+      ],
+      "Pelea sucio": [
+        "lI2EJApJs0JOQ8SX",
+        "RZVNg2XghuOFhA8M"
+      ],
+      "Pilota naves estelares": [
+        "Xp1L1kmhV6jo9sgG",
+        "mxoTzjGAjqyI1wkY"
+      ],
+      "Porta un halo de fuego": [
+        "BBEwlRorjDxxVVNW",
+        "xPDmqrJg7w1PPhcD"
+      ],
+      "Preferiría estar leyendo": [
+        "2yqe0wmxM50hiCKk",
+        "cx1xxp9JI9vzlobW"
+      ],
+      "Realiza ciencia extraña": [
+        "rMwJPSqI9AEyTtZY",
+        "SBSrrhtZODI5ywgQ"
+      ],
+      "Realiza proezas de fuerza": [
+        "SqGQbiozU1TTu2JC",
+        "4S2BE25GsSesPEFi"
+      ],
+      "Resuelve misterios": [
+        "OjQrfUmahC4yurDw",
+        "reIN7gO7cinijtrz"
+      ],
+      "Se encoge a tamaños diminutos": [
+        "n3UP4klgiT5n788u",
+        "NNdage5UGaSzmPwe"
+      ],
+      "Se estira": [
+        "gBdYcgrMDjqRCHgG",
+        "AmJQXKXoDVDGOeD0"
+      ],
+      "Se infiltra": [
+        "x4yppYqra6e52IgD",
+        "QvBz2Un9SIancuGe"
+      ],
+      "Se mueve como el viento": [
+        "4BA3wIkPHip1YzGM",
+        "9glwLcOcj8Ulj3ZI"
+      ],
+      "Se mueve como un gato": [
+        "jLxuvrl1ei7uYWh2",
+        "zdkbp1gZInOwEgZA"
+      ],
+      "Se yergue como un bastión": [
+        "NFOppipot71tkjGW",
+        "sZQns1N08RlQAZrq"
+      ],
+      "Separa la mente del cuerpo": [
+        "4CXO72qxKYWp7wKG",
+        "VM76AH0SUnltj5aw"
+      ],
+      "Surgido del obelisco": [
+        "l5X1furzSVCqvNZf",
+        "oMlBQD4Ww5m4amJ6"
+      ],
+      "Tiene licencia de porte": [
+        "MBLlRsnefaEqNBJX",
+        "iEFUt9Sy4Bpp0jQa"
+      ],
+      "Tiene mil caras": [
+        "77NsTCn6RUShQHUD",
+        "uFQ4aJOT38kBQcdv"
+      ],
+      "Tiene un aliado mágico": [
+        "I5orHooBV08TuWoG",
+        "6dgoKC9wP9TWzIar"
+      ],
+      "Toca el cielo": [
+        "qL9SZ1pcGmaqps0W",
+        "GUqEy2hHJZUsevIw"
+      ],
+      "Trabaja el sistema": [
+        "AJldC3myikSr2bEp",
+        "P0PmdLI6hWA8JMhh"
+      ],
+      "Trabaja los callejones traseros": [
+        "e2pWpNmE0Rwer0JV",
+        "KMPr8wR77jSbCknr"
+      ],
+      "Trabaja para vivir": [
+        "HJqOhWldlkXctsrG",
+        "5cZkJ7dzk2vFMDbe"
+      ],
+      "Truena": [
+        "23ytUyoan2gV95wV",
+        "049kpowiQ5qI1m0J"
+      ],
+      "Usa magia salvaje": [
+        "pujuD1ojoy7Nv4ES",
+        "9w46wK90nC9GApoO"
+      ],
+      "Ve más allá": [
+        "cXh0yOntCz7zehuE",
+        "W7m72DNkyQh2Uk7U"
+      ],
+      "Viaja a través del tiempo": [
+        "uwvMuFockdmKYjgx",
+        "43pC8YLk9I8IFjTJ"
+      ],
+      "Viste una armadura de poder": [
+        "ip5OSfn5S5BLO8sJ",
+        "9gZZMfcGhxA6OZoy"
+      ],
+      "Viste una capa de hielo": [
+        "8eT3ydl0P14YJN8s",
+        "UCtKKuMhEmlJTKp2"
+      ],
+      "Vive en la naturaleza": [
+        "Zkoi5zmJ9LMzOVAy",
+        "eomLpiqdYnOqQIkn"
+      ],
+      "Vuela con alas increíbles": [
+        "el7BxNoAvZ0Ztb66",
+        "8mD09NLcZbnNwpoT"
+      ],
+      "Vuela más rápido que una bala": [
+        "sDIxGKo6xQvxhC0P",
+        "cBECgj8lplR76Ksy"
+      ]
+    }
+  }
+}

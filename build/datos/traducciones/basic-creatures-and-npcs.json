@@ -1,0 +1,1106 @@
+{
+  "kOWjKGtArif3iZqr": {
+    "en": {
+      "nombre": "Angik",
+      "texto": "<p>Reanimated spirits of babies who died, typically due to hard winters, and who now haunt the living. At night, they turn into giant owls and prey on solitary travelers. </p><p>Level 3; talons inflict 4 points of damage</p>"
+    },
+    "nombre": "Angik",
+    "texto": "<p>Espíritus reanimados de bebés que murieron, normalmente debido a inviernos duros, y que ahora persiguen a los vivos. Por la noche, se transforman en búhos gigantes y acechan a los viajeros solitarios. </p><p>Nivel 3; sus garras infligen 4 puntos de daño.</p>"
+  },
+  "JULnmDMPODWwSgyT": {
+    "en": {
+      "nombre": "Angry ants",
+      "texto": "<p>Swarm as a level 1 creature; constantly whisper insults, slurs, and obscenities; those physically attacked must also succeed on a difficulty 3 Might defense task or be stunned and lose their next turn</p>"
+    },
+    "nombre": "Hormigas enfadadas",
+    "texto": "<p>Enjambre como criatura de nivel 1; susurra constantemente insultos, calumnias y obscenidades; los que son atacados físicamente también deben tener éxito en una tarea de Defensa por Vigor de dificultad 3 o ser aturdidos y perder su siguiente turno.</p>"
+  },
+  "8fKOPQThWYSHMfIs": {
+    "en": {
+      "nombre": "Auton",
+      "texto": "<p>The generic term &ldquo;auton&rdquo; refers to a smart robot, one able to exist in the world as a full-fledged entity, though not nearly so competent as a true AI. On the other hand, autons come very close to having self-awareness, and some have probably achieved it. The variety of autons is staggering, given that they can be trained in nearly any task. Autons also come in a variety of shapes and colors, which vary based on culture and tech level. Though most can move on treads or legs to follow their owners as directed, some autons are housed in drone-like chassis using either rotors or microthrusters, allowing them to fly rather than move on the ground.</p>\n<p>Treat a basic auton as a level 1 follower, which allows the auton modifications in one task.</p>"
+    },
+    "nombre": "Auton",
+    "texto": "<p>El término genérico &ldquo;auton&rdquo; se refiere a un robot inteligente, capaz de existir en el mundo como una entidad de pleno derecho, aunque no tan competente como una verdadera IA. Por otra parte, los autones están muy cerca de tener conciencia de sí mismos, y algunos probablemente la han alcanzado. La variedad de autones es asombrosa, ya que se les puede entrenar para casi cualquier tarea. También los hay de formas y colores muy variados, según la cultura y el nivel tecnológico. Aunque la mayoría pueden desplazarse sobre orugas o patas para seguir a sus dueños, algunos están alojados en chasis similares a los de los drones y utilizan rotores o micropropulsores, lo que les permite volar en lugar de moverse por el suelo.</p>\n<p>Trata a un auton básico como un seguidor de nivel 1, lo que permite al auton ajustes en una tarea.</p>"
+  },
+  "mBZhkvzLvLfQZRVm": {
+    "en": {
+      "nombre": "Auton, aide",
+      "texto": "<p>The generic term &ldquo;auton&rdquo; refers to a smart robot, one able to exist in the world as a full-fledged entity, though not nearly so competent as a true AI. On the other hand, autons come very close to having self-awareness, and some have probably achieved it. The variety of autons is staggering, given that they can be trained in nearly any task. Autons also come in a variety of shapes and colors, which vary based on culture and tech level. Though most can move on treads or legs to follow their owners as directed, some autons are housed in drone-like chassis using either rotors or microthrusters, allowing them to fly rather than move on the ground.</p>\n<p>Treat as a level 2 follower, which allows the auton modifications in up to two tasks, depending on the particular aide.</p>"
+    },
+    "nombre": "Auton ayudante",
+    "texto": "<p>El término genérico &ldquo;auton&rdquo; se refiere a un robot inteligente, capaz de existir en el mundo como una entidad de pleno derecho, aunque no tan competente como una verdadera IA. Por otra parte, los autones están muy cerca de tener conciencia de sí mismos, y algunos probablemente la han alcanzado. La variedad de autones es asombrosa, ya que se les puede entrenar para casi cualquier tarea. También los hay de formas y colores muy variados, según la cultura y el nivel tecnológico. Aunque la mayoría pueden desplazarse sobre orugas o patas para seguir a sus dueños, algunos están alojados en chasis similares a los de los drones y utilizan rotores o micropropulsores, lo que les permite volar en lugar de moverse por el suelo.</p>\n<p>Se trata como un seguidor de nivel 2, lo que permite al auton ajustes en hasta dos tareas, dependiendo del ayudante en particular.</p>"
+  },
+  "taCjiYWh8Rt4Vlwk": {
+    "en": {
+      "nombre": "Auton, defense",
+      "texto": "<p>The generic term &ldquo;auton&rdquo; refers to a smart robot, one able to exist in the world as a full-fledged entity, though not nearly so competent as a true AI. On the other hand, autons come very close to having self-awareness, and some have probably achieved it. The variety of autons is staggering, given that they can be trained in nearly any task. Autons also come in a variety of shapes and colors, which vary based on culture and tech level. Though most can move on treads or legs to follow their owners as directed, some autons are housed in drone-like chassis using either rotors or microthrusters, allowing them to fly rather than move on the ground.</p>\n<p>Treat as a level 2 follower, which allows the auton modifications in up to two tasks, but one modification is always Speed defense, which means when helping to defend a target from a physical attack, the target eases the task by two steps. A defense auton also has 3 Armor.</p>"
+    },
+    "nombre": "Auton de defensa",
+    "texto": "<p>El término genérico &ldquo;auton&rdquo; se refiere a un robot inteligente, capaz de existir en el mundo como una entidad de pleno derecho, aunque no tan competente como una verdadera IA. Por otra parte, los autones están muy cerca de tener conciencia de sí mismos, y algunos probablemente la han alcanzado. La variedad de autones es asombrosa, ya que se les puede entrenar para casi cualquier tarea. También los hay de formas y colores muy variados, según la cultura y el nivel tecnológico. Aunque la mayoría pueden desplazarse sobre orugas o patas para seguir a sus dueños, algunos están alojados en chasis similares a los de los drones y utilizan rotores o micropropulsores, lo que les permite volar en lugar de moverse por el suelo.</p>\n<p>Se trata como un seguidor de nivel 2, lo que permite al auton ajustes en hasta dos tareas, pero un ajuste es siempre en Defensa por Velocidad, lo que significa que al ayudar a defender a un objetivo de un ataque físico, éste alivia la tarea en dos grados. Un auton de defensa también tiene 3 Armadura.</p>"
+  },
+  "Lvbc3cx8B633qthi": {
+    "en": {
+      "nombre": "Auton, medical",
+      "texto": "<p>The generic term &ldquo;auton&rdquo; refers to a smart robot, one able to exist in the world as a full-fledged entity, though not nearly so competent as a true AI. On the other hand, autons come very close to having self-awareness, and some have probably achieved it. The variety of autons is staggering, given that they can be trained in nearly any task. Autons also come in a variety of shapes and colors, which vary based on culture and tech level. Though most can move on treads or legs to follow their owners as directed, some autons are housed in drone-like chassis using either rotors or microthrusters, allowing them to fly rather than move on the ground.</p>\n<p>Treat as a level 2 follower, which allows the auton modifications in up to two tasks, but one modification is always healing. A medical auton also incorporates a @UUID[Compendium.cyphersystem-compendium.equipment-sci-fi.lGE0l9c3p8FoxJe4]{mobile autodoc}.</p>"
+    },
+    "nombre": "Auton médico",
+    "texto": "<p>El término genérico &ldquo;auton&rdquo; se refiere a un robot inteligente, capaz de existir en el mundo como una entidad de pleno derecho, aunque no tan competente como una verdadera IA. Por otra parte, los autones están muy cerca de tener conciencia de sí mismos, y algunos probablemente la han alcanzado. La variedad de autones es asombrosa, ya que se les puede entrenar para casi cualquier tarea. También los hay de formas y colores muy variados, según la cultura y el nivel tecnológico. Aunque la mayoría pueden desplazarse sobre orugas o patas para seguir a sus dueños, algunos están alojados en chasis similares a los de los drones y utilizan rotores o micropropulsores, lo que les permite volar en lugar de moverse por el suelo.</p>\n<p>Se trata como un seguidor de nivel 2, lo que permite al auton ajustes en hasta dos tareas, pero un ajuste es siempre en curación. Un auton médico también incorpora un @UUID[Compendium.cyphersystem-compendium.equipment-sci-fi.lGE0l9c3p8FoxJe4]{autodoc móvil}.</p>"
+  },
+  "M2z0uI9ElBRHk4tv": {
+    "en": {
+      "nombre": "Auton, military drone (defense)",
+      "texto": "<p>The generic term &ldquo;auton&rdquo; refers to a smart robot, one able to exist in the world as a full-fledged entity, though not nearly so competent as a true AI. On the other hand, autons come very close to having self-awareness, and some have probably achieved it. The variety of autons is staggering, given that they can be trained in nearly any task. Autons also come in a variety of shapes and colors, which vary based on culture and tech level. Though most can move on treads or legs to follow their owners as directed, some autons are housed in drone-like chassis using either rotors or microthrusters, allowing them to fly rather than move on the ground.</p>\n<p>Treat as a level 2 follower, which allows the auton modifications in up to two tasks, but one modification is always Speed defense, which means when helping to defend a target from a physical attack, the target eases the task by two steps. A defense auton also has 3 Armor. Military drone autons are miniaturized and able to fly in gravity to support owner.</p>"
+    },
+    "nombre": "Auton dron militar (defensa)",
+    "texto": "<p>El término genérico &ldquo;auton&rdquo; se refiere a un robot inteligente, capaz de existir en el mundo como una entidad de pleno derecho, aunque no tan competente como una verdadera IA. Por otra parte, los autones están muy cerca de tener conciencia de sí mismos, y algunos probablemente la han alcanzado. La variedad de autones es asombrosa, ya que se les puede entrenar para casi cualquier tarea. También los hay de formas y colores muy variados, según la cultura y el nivel tecnológico. Aunque la mayoría pueden desplazarse sobre orugas o patas para seguir a sus dueños, algunos están alojados en chasis similares a los de los drones y utilizan rotores o micropropulsores, lo que les permite volar en lugar de moverse por el suelo.</p>\n<p>Se trata como un seguidor de nivel 2, lo que permite al auton ajustes en hasta dos tareas, pero un ajuste es siempre en Defensa por Velocidad, lo que significa que al ayudar a defender a un objetivo de un ataque físico, éste alivia la tarea en dos grados. Un auton de defensa también tiene 3 Armadura. Los autones dron militar están miniaturizados y son capaces de volar en gravedad para apoyar a su dueño.</p>"
+  },
+  "pT3Xv9HnQtII2aU0": {
+    "en": {
+      "nombre": "Auton, military drone (warrior)",
+      "texto": "<p>The generic term &ldquo;auton&rdquo; refers to a smart robot, one able to exist in the world as a full-fledged entity, though not nearly so competent as a true AI. On the other hand, autons come very close to having self-awareness, and some have probably achieved it. The variety of autons is staggering, given that they can be trained in nearly any task. Autons also come in a variety of shapes and colors, which vary based on culture and tech level. Though most can move on treads or legs to follow their owners as directed, some autons are housed in drone-like chassis using either rotors or microthrusters, allowing them to fly rather than move on the ground.</p>\n<p>Treat as a level 2 follower, which allows the auton modifications in up to two tasks, but one modification is always in attacks, which means when helping a target to make an attack, the target eases the task by two steps. However, warrior autons usually attack autonomously as level 3 entities with a ranged or melee weapon that inflicts 5 points of damage. Military drone autons are miniaturized and able to fly in gravity to support owner.</p>"
+    },
+    "nombre": "Auton dron militar (guerrero)",
+    "texto": "<p>El término genérico &ldquo;auton&rdquo; se refiere a un robot inteligente, capaz de existir en el mundo como una entidad de pleno derecho, aunque no tan competente como una verdadera IA. Por otra parte, los autones están muy cerca de tener conciencia de sí mismos, y algunos probablemente la han alcanzado. La variedad de autones es asombrosa, ya que se les puede entrenar para casi cualquier tarea. También los hay de formas y colores muy variados, según la cultura y el nivel tecnológico. Aunque la mayoría pueden desplazarse sobre orugas o patas para seguir a sus dueños, algunos están alojados en chasis similares a los de los drones y utilizan rotores o micropropulsores, lo que les permite volar en lugar de moverse por el suelo.</p>\n<p>Se trata como un seguidor de nivel 2, lo que permite al auton ajustes en hasta dos tareas, pero un ajuste es siempre en ataques, lo que significa que al ayudar a un objetivo a realizar un ataque, éste alivia la tarea del objetivo en dos grados. Sin embargo, los autones guerreros suelen atacar de forma autónoma como entidades de nivel 3 con un arma a distancia o melé que inflige 5 puntos de daño. Los autones dron militar están miniaturizados y son capaces de volar en gravedad para apoyar a su dueño.</p>"
+  },
+  "vID64huMEU1U33Gs": {
+    "en": {
+      "nombre": "Auton, warrior",
+      "texto": "<p>The generic term &ldquo;auton&rdquo; refers to a smart robot, one able to exist in the world as a full-fledged entity, though not nearly so competent as a true AI. On the other hand, autons come very close to having self-awareness, and some have probably achieved it. The variety of autons is staggering, given that they can be trained in nearly any task. Autons also come in a variety of shapes and colors, which vary based on culture and tech level. Though most can move on treads or legs to follow their owners as directed, some autons are housed in drone-like chassis using either rotors or microthrusters, allowing them to fly rather than move on the ground.</p>\n<p>Treat as a level 2 follower, which allows the auton modifications in up to two tasks, but one modification is always in attacks, which means when helping a target to make an attack, the target eases the task by two steps. However, warrior autons usually attack autonomously as level 3 entities with a ranged or melee weapon that inflicts 5 points of damage.</p>"
+    },
+    "nombre": "Auton guerrero",
+    "texto": "<p>El término genérico &ldquo;auton&rdquo; se refiere a un robot inteligente, capaz de existir en el mundo como una entidad de pleno derecho, aunque no tan competente como una verdadera IA. Por otra parte, los autones están muy cerca de tener conciencia de sí mismos, y algunos probablemente la han alcanzado. La variedad de autones es asombrosa, ya que se les puede entrenar para casi cualquier tarea. También los hay de formas y colores muy variados, según la cultura y el nivel tecnológico. Aunque la mayoría pueden desplazarse sobre orugas o patas para seguir a sus dueños, algunos están alojados en chasis similares a los de los drones y utilizan rotores o micropropulsores, lo que les permite volar en lugar de moverse por el suelo.</p>\n<p>Se trata como un seguidor de nivel 2, lo que permite al auton ajustes en hasta dos tareas, pero un ajuste es siempre en ataques, lo que significa que al ayudar a un objetivo a realizar un ataque, éste alivia la tarea del objetivo en dos grados. Sin embargo, los autones guerreros suelen atacar de forma autónoma como entidades de nivel 3 con un arma a distancia o melé que inflige 5 puntos de daño.</p>"
+  },
+  "aRHd1kwkUTogvMyG": {
+    "en": {
+      "nombre": "Bat",
+      "texto": "<p>Level 1</p>"
+    },
+    "nombre": "Murciélago",
+    "texto": "<p>Nivel 1</p>"
+  },
+  "e4HgPsrnN8pve2hE": {
+    "en": {
+      "nombre": "Bear, magical",
+      "texto": "<p>Level 5; health 20; Armor 1; @UUID[Compendium.cyphersystem-compendium.cypher-journals.n1Ve9K17Pxjvc1yk.JournalEntryPage.IJXYS3XVkU4yrRe8#suggested-magical-abilities-for-animals]{two magical abilities}</p>"
+    },
+    "nombre": "Oso, mágico",
+    "texto": "<p>Nivel 5; salud 20; Armadura 1; @UUID[Compendium.cyphersystem-compendium.cypher-journals.n1Ve9K17Pxjvc1yk.JournalEntryPage.IJXYS3XVkU4yrRe8#suggested-magical-abilities-for-animals]{dos capacidades mágicas}</p>"
+  },
+  "p7RwEbxxv74Xy0NP": {
+    "en": {
+      "nombre": "Black bear",
+      "texto": "<p>Level 3, attacks as level 4</p>"
+    },
+    "nombre": "Oso negro",
+    "texto": "<p>Nivel 3, nivel 4 para atacar</p>"
+  },
+  "POcXUZp1mwvumsvK": {
+    "en": {
+      "nombre": "Blacksmith",
+      "texto": "<p>Level 2, metalworking as level 4; health 8</p>"
+    },
+    "nombre": "Herrero",
+    "texto": "<p>Nivel 2, nivel 4 para trabajar el metal; salud 8</p>"
+  },
+  "WJgPGUcSUrR4Ssuu": {
+    "en": {
+      "nombre": "Businessperson",
+      "texto": "<p>Level 2, business tasks as level 3</p>"
+    },
+    "nombre": "Empresario",
+    "texto": "<p>Nivel 2, nivel 3 para tareas empresariales</p>"
+  },
+  "IpjzD88QqIABcv7A": {
+    "en": {
+      "nombre": "Bystander",
+      "texto": "<p>Level 2</p>"
+    },
+    "nombre": "Espectador",
+    "texto": "<p>Nivel 2</p>"
+  },
+  "ZT13lzcl6dsvg8HX": {
+    "en": {
+      "nombre": "Cat",
+      "texto": "<p>Level 1, Speed defense as level 3</p>"
+    },
+    "nombre": "Gato",
+    "texto": "<p>Nivel 1, nivel 3 para Defensa por Velocidad</p>"
+  },
+  "fs12NC9EImPoMy4z": {
+    "en": {
+      "nombre": "Cat, magical",
+      "texto": "<p>Level 2; @UUID[Compendium.cyphersystem-compendium.cypher-journals.n1Ve9K17Pxjvc1yk.JournalEntryPage.IJXYS3XVkU4yrRe8#suggested-magical-abilities-for-animals]{two magical abilities}</p>"
+    },
+    "nombre": "Gato, mágico",
+    "texto": "<p>Nivel 2; @UUID[Compendium.cyphersystem-compendium.cypher-journals.n1Ve9K17Pxjvc1yk.JournalEntryPage.IJXYS3XVkU4yrRe8#suggested-magical-abilities-for-animals]{dos capacidades mágicas}</p>"
+  },
+  "6FDPXjVBgNkUrKal": {
+    "en": {
+      "nombre": "Catfolk",
+      "texto": "<p>Level 3, balancing and climbing as level 4; damage inflicted 4 points</p>"
+    },
+    "nombre": "Félido",
+    "texto": "<p>Nivel 3, nivel 4 para equilibrio y escalada; daño que inflige 4 puntos</p>"
+  },
+  "OZxu1n2mjkIPP7Se": {
+    "en": {
+      "nombre": "Centaur",
+      "texto": "<p>Level 4; health 15; moves a long distance each round</p>"
+    },
+    "nombre": "Centauro",
+    "texto": "<p>Nivel 4; salud 15; se mueve una larga distancia cada ronda</p>"
+  },
+  "GNrvq56bsnlHgKeW": {
+    "en": {
+      "nombre": "Clerk",
+      "texto": "<p>Level 2</p>"
+    },
+    "nombre": "Empleado",
+    "texto": "<p>Nivel 2</p>"
+  },
+  "ckjeyJICRGhNlGgS": {
+    "en": {
+      "nombre": "Corporate drone",
+      "texto": "<p>Level 2</p>"
+    },
+    "nombre": "Dron corporativo",
+    "texto": "<p>Nivel 2</p>"
+  },
+  "31W9R0HQhQT0ic3A": {
+    "en": {
+      "nombre": "Crazy loner",
+      "texto": "<p>Level 3, deception and attacks as level 5</p>"
+    },
+    "nombre": "Loco solitario",
+    "texto": "<p>Nivel 3, nivel 5 para engaño y atacar</p>"
+  },
+  "5k8dmpppaC8Tvu9M": {
+    "en": {
+      "nombre": "Crocodile",
+      "texto": "<p>Level 4; Armor 1; swims a short distance each round</p>"
+    },
+    "nombre": "Cocodrilo",
+    "texto": "<p>Nivel 4; Armadura 1; nada una corta distancia cada ronda</p>"
+  },
+  "43wwoHWFTLNnIR4r": {
+    "en": {
+      "nombre": "Death manifestation",
+      "texto": "<p>Level 7</p>"
+    },
+    "nombre": "Manifestación de la Muerte",
+    "texto": "<p>Nivel 7</p>"
+  },
+  "WdIZmW0wvwmcxIYW": {
+    "en": {
+      "nombre": "Dire wolf",
+      "texto": "<p>Level 4, attacks and perception as level 5; Armor 1</p>"
+    },
+    "nombre": "Lobo terrible",
+    "texto": "<p>Nivel 4, nivel 5 para ataque y percepción; Armadura 1</p>"
+  },
+  "wIO0w2fxcBU0vHae": {
+    "en": {
+      "nombre": "Distrustful relative",
+      "texto": "<p>Level 2</p>"
+    },
+    "nombre": "Familiar desconfiado",
+    "texto": "<p>Nivel 2</p>"
+  },
+  "MwSOqh6IDnwKis8b": {
+    "en": {
+      "nombre": "Dodo",
+      "texto": "<p>Level 1</p>"
+    },
+    "nombre": "Dodo",
+    "texto": "<p>Nivel 1</p>"
+  },
+  "JZbErZ6hAgtHrgim": {
+    "en": {
+      "nombre": "Dog",
+      "texto": "<p data-pm-slice=\"1 1 []\">Level 2, perception as level 3</p>"
+    },
+    "nombre": "Perro",
+    "texto": "<p data-pm-slice=\"1 1 []\">Nivel 2, nivel 3 para percepción</p>"
+  },
+  "vmvgLdR7JKdsukCW": {
+    "en": {
+      "nombre": "Dog, guard",
+      "texto": "<p>A dog specially trained to guard. Better suited for watching or patrolling an area against thieves and intruders than it is for accompanying adventurers into dangerous locations.</p>\n<p>Level 3, attacks and perception as level 4</p>"
+    },
+    "nombre": "Perro guardián",
+    "texto": "<p>Un perro especialmente entrenado para vigilar. Más adecuado para vigilar o patrullar una zona contra ladrones e intrusos que para acompañar a aventureros a lugares peligrosos.</p>\n<p>Nivel 3, nivel 4 para ataques y percepción</p>"
+  },
+  "5XdCwL3VyqhHBNqN": {
+    "en": {
+      "nombre": "Dog, vicious",
+      "texto": "<p>Level 3, attacks and perception as level 4</p>"
+    },
+    "nombre": "Perro, feroz",
+    "texto": "<p>Nivel 3, nivel 4 para ataques y percepción</p>"
+  },
+  "vu0y0ToQ40IxsAow": {
+    "en": {
+      "nombre": "Draft horse",
+      "texto": "<p>A strong horse able to carry or pull heavy loads.</p>\n<p>Level 3</p>"
+    },
+    "nombre": "Caballo de tiro",
+    "texto": "<p>Caballo fuerte capaz de transportar o tirar de cargas pesadas.</p>\n<p>Nivel 3</p>"
+  },
+  "dhF75WYfthQ4Y8ZO": {
+    "en": {
+      "nombre": "Dragonfly swarm",
+      "texto": "<p>Level 2; flies a long distance each round; eases physical tasks, including attacks or defense</p>"
+    },
+    "nombre": "Enjambre de libélulas",
+    "texto": "<p>Nivel 2; vuela una larga distancia cada ronda; alivia las tareas físicas, incluyendo ataques o defensa.</p>"
+  },
+  "lKBoLqlabzTjnbZI": {
+    "en": {
+      "nombre": "Drowning fairy",
+      "texto": "<p>There are many types of creatures known as “drowning fairies,” including Peg Powler, the Water Leaper, Fossegrim, and Jenny Greenteeth. These creatures typically dwell below or next to water and tempt, pull, or trick passersby into the water. </p><p>Level 6, persuasion and creating illusions as level 7; can grab a creature in short range and pull them into and under the water and attempt to drown them (level 6 Might or Speed defense task to break free)</p>"
+    },
+    "nombre": "Hada ahogadora",
+    "texto": "<p>Hay muchos tipos de criaturas conocidas como “hadas ahogadoras”, como Peg Powler, el Saltador de Agua, Fossegrim y Jenny Greenteeth. Estas criaturas suelen habitar bajo el agua o junto a ella y tientan, arrastran o engañan a los transeúntes para que caigan al agua. </p><p>Nivel 6; nivel 7 para persuasión y creación de ilusiones; puede agarrar a una criatura a corto alcance y tirar de ella hacia y bajo el agua e intentar ahogarla (tarea de Defensa por Vigor o Velocidad de nivel 6 para liberarse).</p>"
+  },
+  "cDRKUyG9MZBzARzX": {
+    "en": {
+      "nombre": "Dwarf officer",
+      "texto": "<p>Level 5; health 16; damage inflicted 7 points</p>"
+    },
+    "nombre": "Oficial enano",
+    "texto": "<p>Nivel 5; salud 16; daño que inflige 7 puntos</p>"
+  },
+  "shj7biH8H6oTNOuV": {
+    "en": {
+      "nombre": "Dwarf priest",
+      "texto": "<p>Level 5; health 16; can heal one creature for 10 points or all within immediate range for 5 points</p>"
+    },
+    "nombre": "Sacerdote enano",
+    "texto": "<p>Nivel 5; salud 16; puede curar a una criatura 10 puntos o a todas las que estén a su alcance inmediato 5 puntos</p>"
+  },
+  "EAQLcWNH3gTUC89n": {
+    "en": {
+      "nombre": "Elephant",
+      "texto": "<p>Level 5; health 20; Armor 1</p>"
+    },
+    "nombre": "Elefante",
+    "texto": "<p>Nivel 5; salud 20; Armadura 1</p>"
+  },
+  "ZyZda2WqMewrgPeH": {
+    "en": {
+      "nombre": "Familiar",
+      "texto": "<p>Level 3; health 9; Armor 1</p>"
+    },
+    "nombre": "Familiar",
+    "texto": "<p>Nivel 3; salud 9; Armadura 1</p>"
+  },
+  "4xi11kpGx3rGZEYm": {
+    "en": {
+      "nombre": "Farmer",
+      "texto": "<p>Level 2, animal handling as level 3; health 8</p>"
+    },
+    "nombre": "Granjero",
+    "texto": "<p>Nivel 2, nivel 3 para manejo de animales; salud 8</p>"
+  },
+  "hNNftDYKI2GokIgq": {
+    "en": {
+      "nombre": "Fiendish beast",
+      "texto": "<p>Level 4, stealth as level 5, Might and Intellect defense as level 5</p>"
+    },
+    "nombre": "Bestia demoníaca",
+    "texto": "<p>Nivel 4, nivel 5 para sigilo, nivel 5 para Defensa por Vigor e Intelecto.</p>"
+  },
+  "JkAAp53JDWQyxQa8": {
+    "en": {
+      "nombre": "Fish, magical",
+      "texto": "<p>Level 2; @UUID[Compendium.cyphersystem-compendium.cypher-journals.n1Ve9K17Pxjvc1yk.JournalEntryPage.IJXYS3XVkU4yrRe8#suggested-magical-abilities-for-animals]{one magical ability}</p>"
+    },
+    "nombre": "Pez, mágico",
+    "texto": "<p>Nivel 2; @UUID[Compendium.cyphersystem-compendium.cypher-journals.n1Ve9K17Pxjvc1yk.JournalEntryPage.IJXYS3XVkU4yrRe8#suggested-magical-abilities-for-animals]{una capacidad mágica}</p>"
+  },
+  "eS7xksxLNRu4oNhL": {
+    "en": {
+      "nombre": "Fleshbeast",
+      "texto": "<p>Level 4, attacks as level 5; health 15; Armor 1</p>"
+    },
+    "nombre": "Bestia de carne",
+    "texto": "<p>Nivel 4, nivel 5 para atacar; salud 15; Armadura 1</p>"
+  },
+  "Cys1KcfggJYNI6mE": {
+    "en": {
+      "nombre": "Fox/rabbit/monkey, magical",
+      "texto": "<p>Level 3, cunning and trickery as level 5; @UUID[Compendium.cyphersystem-compendium.cypher-journals.n1Ve9K17Pxjvc1yk.JournalEntryPage.IJXYS3XVkU4yrRe8#suggested-magical-abilities-for-animals]{two magical abilities}</p>"
+    },
+    "nombre": "Zorro/conejo/mono, mágico",
+    "texto": "<p>Nivel 3, nivel 5 para astucia y engaño; @UUID[Compendium.cyphersystem-compendium.cypher-journals.n1Ve9K17Pxjvc1yk.JournalEntryPage.IJXYS3XVkU4yrRe8#suggested-magical-abilities-for-animals]{dos capacidades mágicas}</p>"
+  },
+  "6L693DIk5jmQu2Py": {
+    "en": {
+      "nombre": "Gamma snake",
+      "texto": "<p>Level 4; bite inflicts 5 points of Speed damage (ignores Armor)</p>"
+    },
+    "nombre": "Serpiente gamma",
+    "texto": "<p>Nivel 4; la mordedura inflige 5 puntos de daño de Velocidad (ignora la Armadura)</p>"
+  },
+  "krnLLagONJBbj1tE": {
+    "en": {
+      "nombre": "Genetically enhanced bruiser",
+      "texto": "<p>Level 3, attacks as level 4; health 15; 5 points of melee damage</p>"
+    },
+    "nombre": "Fortachón genéticamente mejorado",
+    "texto": "<p>Nivel 3, nivel 4 para atacar; salud 15; 5 puntos de daño melé</p>"
+  },
+  "O6Zov9TwTab7qt3x": {
+    "en": {
+      "nombre": "Giant ape",
+      "texto": "<p>Level 3, climbing and attacks as level 4</p>"
+    },
+    "nombre": "Simio gigante",
+    "texto": "<p>Nivel 3, nivel 4 para trepar y atacar</p>"
+  },
+  "O2dwai3j0WZ4Ztly": {
+    "en": {
+      "nombre": "Giant crab",
+      "texto": "<p>Level 6; Armor 4; pincer attack holds prey and automatically inflicts damage each turn until the target succeeds at a Might or Speed defense task</p>"
+    },
+    "nombre": "Cangrejo gigante",
+    "texto": "<p>Nivel 6; Armadura 4; ataque de pinza que sujeta a la presa y le inflige daño automáticamente cada turno hasta que el objetivo consiga realizar una tarea de Defensa por Vigor o Velocidad.</p>"
+  },
+  "SoVPIJCu38rX19zP": {
+    "en": {
+      "nombre": "Giant frog",
+      "texto": "<p>Level 3</p>"
+    },
+    "nombre": "Rana gigante",
+    "texto": "<p>Nivel 3</p>"
+  },
+  "0wg8trgBQicqdKmc": {
+    "en": {
+      "nombre": "Giant octopus",
+      "texto": "<p>Level 5, Might defense and stealth as level 6; health 25; attacks four times as an action</p>"
+    },
+    "nombre": "Pulpo gigante",
+    "texto": "<p>Nivel 5, nivel 6 para Defensa por Vigor y sigilo; salud 25; ataca cuatro veces como acción</p>"
+  },
+  "PJo6KkaXrQ4AZNuC": {
+    "en": {
+      "nombre": "Giant scorpion",
+      "texto": "<p>Level 4; Armor 2; damage inflicted 4 points plus 4 points of Speed damage (ignores Armor) on a failed Might defense task</p>"
+    },
+    "nombre": "Escorpión gigante",
+    "texto": "<p>Nivel 4; Armadura 2; daño que inflige 4 puntos más 4 puntos de daño de Velocidad (ignora Armadura) en una tarea fallida de Defensa por Vigor.</p>"
+  },
+  "WXXZE8P35vI2S926": {
+    "en": {
+      "nombre": "Gnoll",
+      "texto": "<p>Level 2, Speed defense as level 3 due to shield; health 8; Armor 2</p>"
+    },
+    "nombre": "Gnoll",
+    "texto": "<p>Nivel 2, nivel 3 para Defensa por Velocidad debido al escudo; salud 8; Armadura 2</p>"
+  },
+  "MVLy8ptGnTHGCno0": {
+    "en": {
+      "nombre": "Gorilla",
+      "texto": "<p>Level 2, attacks as level 3; damage inflicted 3 points</p>"
+    },
+    "nombre": "Gorila",
+    "texto": "<p>Nivel 2, nivel 3 para atacar; daño que inflige 3 puntos</p>"
+  },
+  "3CD1yc1Ff2EXEMVG": {
+    "en": {
+      "nombre": "Green-whiskered soldier",
+      "texto": "<p>Level 4; Armor 2; unloaded rifles deal 4 points of damage</p>"
+    },
+    "nombre": "Soldado bigoteverde",
+    "texto": "<p>Nivel 4; Armadura 2; los rifles descargados infligen 4 puntos de daño</p>"
+  },
+  "oQwoiCAk5r1Xi2jc": {
+    "en": {
+      "nombre": "Griffon",
+      "texto": "<p>Level 4, perception as level 5; Armor 1; flies a long distance each round</p>"
+    },
+    "nombre": "Grifo",
+    "texto": "<p>Nivel 4, percepción de nivel 5; Armadura 1; vuela una larga distancia cada ronda</p>"
+  },
+  "3NRZdgMZXVcEsqWl": {
+    "en": {
+      "nombre": "Grizzly bear",
+      "texto": "<p>Level 5; health 20; Armor 1</p>"
+    },
+    "nombre": "Oso pardo",
+    "texto": "<p>Nivel 5; salud 20; Armadura 1</p>"
+  },
+  "N0XlAnno5dMItCmN": {
+    "en": {
+      "nombre": "Groundskeeper/caretaker",
+      "texto": "<p>Level 2; health 8</p>"
+    },
+    "nombre": "Jardinero/cuidador",
+    "texto": "<p>Nivel 2; salud 8</p>"
+  },
+  "6TcU3jVH85UcUFIz": {
+    "en": {
+      "nombre": "Guard beast",
+      "texto": "<p>Level 3, perception as level 4</p>"
+    },
+    "nombre": "Bestia guardiana",
+    "texto": "<p>Nivel 3, nivel 4 para percepción</p>"
+  },
+  "uo4lfnHnn24V1w6e": {
+    "en": {
+      "nombre": "Hacker",
+      "texto": "<p>Level 2, programming, digital infiltration, and repairing computers as level 7</p>"
+    },
+    "nombre": "Hacker",
+    "texto": "<p>Nivel 2, nivel 7 para programación, infiltración digital y reparación de ordenadores</p>"
+  },
+  "pNEII8Wup8xjZfuA": {
+    "en": {
+      "nombre": "Hawk",
+      "texto": "<p>Level 2; flies a long distance each round</p>"
+    },
+    "nombre": "Halcón",
+    "texto": "<p>Nivel 2; vuela una larga distancia cada ronda</p>"
+  },
+  "7961v45j5W6eNNyp": {
+    "en": {
+      "nombre": "Hippogryph",
+      "texto": "<p>Level 3, attacks as level 4; flies a long distance each round</p>"
+    },
+    "nombre": "Hipogrifo",
+    "texto": "<p>Nivel 3, nivel 4 para atacar; vuela una larga distancia cada ronda</p>"
+  },
+  "JjwGZc4XtYtmSmzt": {
+    "en": {
+      "nombre": "Homunculus",
+      "texto": "<p>Level 2; alchemy, all defenses, and stealth as level 3</p>"
+    },
+    "nombre": "Homúnculo",
+    "texto": "<p>Nivel 2; nivel 3 para alquimia, todas las defensas y sigilo.</p>"
+  },
+  "61EndqAjZ2ZZZuS9": {
+    "en": {
+      "nombre": "Horse",
+      "texto": "<p>A horse trained for riding and able to carry a typical adult human. Riding horses tend to panic in combat.</p>\n<p>Level 3; moves a long distance each round</p>"
+    },
+    "nombre": "Caballo",
+    "texto": "<p>Un caballo entrenado para montar y capaz de transportar a un humano adulto normal. Los caballos de montar tienden a entrar en pánico en combate.</p>\n<p>Nivel 3; se desplaza una larga distancia cada ronda</p>"
+  },
+  "THzyKIUXdH4qTEKA": {
+    "en": {
+      "nombre": "Horse/donkey, magical",
+      "texto": "<p>Level 4; @UUID[Compendium.cyphersystem-compendium.cypher-journals.n1Ve9K17Pxjvc1yk.JournalEntryPage.IJXYS3XVkU4yrRe8#suggested-magical-abilities-for-animals]{two magical abilities}</p>"
+    },
+    "nombre": "Caballo/asno, mágico",
+    "texto": "<p>Nivel 4; @UUID[Compendium.cyphersystem-compendium.cypher-journals.n1Ve9K17Pxjvc1yk.JournalEntryPage.IJXYS3XVkU4yrRe8#suggested-magical-abilities-for-animals]{dos capacidades mágicas}</p>"
+  },
+  "urAFJXaUkWY2R1zj": {
+    "en": {
+      "nombre": "Innocuous rodent",
+      "texto": "<p>Level 1</p>"
+    },
+    "nombre": "Roedor inocuo",
+    "texto": "<p>Nivel 1</p>"
+  },
+  "rmzRpUzfdXpAnzUu": {
+    "en": {
+      "nombre": "Jealous ex",
+      "texto": "<p>Level 2, attacks as level 3</p>"
+    },
+    "nombre": "Ex celoso",
+    "texto": "<p>Nivel 2, nivel 3 para atacar</p>"
+  },
+  "T33VfmsqsOFy37xt": {
+    "en": {
+      "nombre": "Juvenile, rooted blossom",
+      "texto": "<p class=\"p1\">Level 1; Armor 1; a group of five flowers attacks with a level 3 microwave ray inflicting 3 ambient damage.</p><p>In its juvenile, rooted form, a hooked blossom resembles a flower with a metallic stem, which is dangerous when active.</p>"
+    },
+    "nombre": "Flor joven arraigada",
+    "texto": "<p class=\"p1\">Nivel 1; Armadura 1; un grupo de cinco flores ataca con un rayo de microondas de nivel 3 que inflige 3 puntos de daño ambiental.</p><p>En su forma joven y arraigada, una flor ganchuda parece una flor con tallo metálico, que es peligrosa cuando está activa.</p>"
+  },
+  "zGyXFFo7BjHTUGIT": {
+    "en": {
+      "nombre": "Leopard",
+      "texto": "<p>Level 4; climbing, jumping, stealth, and attacks as level 5; Armor 1</p>"
+    },
+    "nombre": "Leopardo",
+    "texto": "<p>Nivel 4; nivel 5 para trepar, saltar, sigilo y atacar; Armadura 1</p>"
+  },
+  "rOocHBb1Xkq4Qnwu": {
+    "en": {
+      "nombre": "Lesser mummy",
+      "texto": "<p>Level 3, climb and stealth as level 4; health 12; Armor 1 </p>"
+    },
+    "nombre": "Momia menor",
+    "texto": "<p>Nivel 3, nivel 4 para trepar y sigilo; salud 12; Armadura 1 </p>"
+  },
+  "ZEmYram57OF23qKR": {
+    "en": {
+      "nombre": "Lion",
+      "texto": "<p>Level 5, attacks as level 6; Armor 1</p>"
+    },
+    "nombre": "León",
+    "texto": "<p>Nivel 5, nivel 6 para atacar; Armadura 1</p>"
+  },
+  "Z9WsHszsoOJ5hBLO": {
+    "en": {
+      "nombre": "Lizardfolk",
+      "texto": "<p>Level 3; Armor 1</p>"
+    },
+    "nombre": "Reptiliano",
+    "texto": "<p>Nivel 3; Armadura 1</p>"
+  },
+  "rvju0MPnEwNsg9Pr": {
+    "en": {
+      "nombre": "Man in Black",
+      "texto": "<p>Level 4; carries weird weapons, including those with long range</p>"
+    },
+    "nombre": "Hombre de Negro",
+    "texto": "<p>Nivel 4; lleva armas extrañas, incluyendo esas de largo alcance</p>"
+  },
+  "HDNP1lEk46IOWmKi": {
+    "en": {
+      "nombre": "Master detective",
+      "texto": "<p>Level 5, perception, intuition, initiative, and detecting falsehood as level 9</p>"
+    },
+    "nombre": "Detective maestro",
+    "texto": "<p>Nivel 5, nivel 9 para percepción, intuición, iniciativa y detección de la falsedad</p>"
+  },
+  "8AhrSmfhARlAahxp": {
+    "en": {
+      "nombre": "Merchant",
+      "texto": "<p>Level 2, haggling and assessment tasks as level 3</p>"
+    },
+    "nombre": "Mercader",
+    "texto": "<p>Nivel 2; nivel 3 para regateo y tareas de evaluación.</p>"
+  },
+  "uCMNBacwXfuThw65": {
+    "en": {
+      "nombre": "Mongrel dog",
+      "texto": "<p>Level 4</p>"
+    },
+    "nombre": "Perro mestizo",
+    "texto": "<p>Nivel 4</p>"
+  },
+  "p2ilPXqs1yTMZq07": {
+    "en": {
+      "nombre": "Monstrous glowing roach",
+      "texto": "<p><span style=\"font-family: Signika, sans-serif\">Level 5, Speed defense as level 4; Armor 2; mandible attack inflicts 7 damage and results in a check on the Glowing Roach Effects table.</span></p><h3>Glowing Roach Effects</h3><table class=\"roll-table\"><tbody><tr><td><p><strong>[[/r d6]]</strong></p></td><td><p><strong>Effect</strong></p></td></tr><tr><td><p>1</p></td><td><p><em>Head wound:</em> Intellect defense tasks hindered</p></td></tr><tr><td><p>2</p></td><td><p><em>Wounded leg:</em> Speed defense tasks hindered</p></td></tr><tr><td><p>3</p></td><td><p><em>Gut wound:</em> Might defense tasks hindered</p></td></tr><tr><td><p>4</p></td><td><p><em>Spit in eye:</em> Perception tasks hindered</p></td></tr><tr><td><p>5</p></td><td><p><em>Limb numb:</em> Physical tasks hindered</p></td></tr><tr><td><p>6</p></td><td><p><em>Lingering radioactive effect:</em> Refer to @UUID[Compendium.cyphersystem-compendium.cypher-journals.JournalEntry.omVYBwvGCfLyozLU.JournalEntryPage.d6rEaoFtd3oOYxvP#radiation-in-the-real-world]{Radiation in the Real World} and possibly @UUID[Compendium.cyphersystem-compendium.cypher-journals.JournalEntry.omVYBwvGCfLyozLU.JournalEntryPage.d6rEaoFtd3oOYxvP#incredible-mutations]{Incredible Mutations} if your game has such fantastic elements.<span class=\"Apple-converted-space\"> </span></p></td></tr></tbody></table>"
+    },
+    "nombre": "Cucaracha brillante monstruosa",
+    "texto": "<p><span style=\"font-family: Signika, sans-serif\">Nivel 5, nivel 4 para Defensa por Velocidad; Armadura 2; su ataque de mandíbulas inflige 7 puntos de daño y obliga a consultar la tabla de Efectos de la cucaracha brillante.</span></p><h3>Efectos de la cucaracha brillante</h3><table class=\"roll-table\"><tbody><tr><td><p><strong>[[/r d6]]</strong></p></td><td><p><strong>Efecto</strong></p></td></tr><tr><td><p>1</p></td><td><p><em>Herida en la cabeza:</em> se obstaculizan las tareas de Defensa por Intelecto</p></td></tr><tr><td><p>2</p></td><td><p><em>Pierna herida:</em> se obstaculizan las tareas de Defensa por Velocidad</p></td></tr><tr><td><p>3</p></td><td><p><em>Herida en el vientre:</em> se obstaculizan las tareas de Defensa por Vigor</p></td></tr><tr><td><p>4</p></td><td><p><em>Escupitajo en el ojo:</em> se obstaculizan las tareas de percepción</p></td></tr><tr><td><p>5</p></td><td><p><em>Extremidad entumecida:</em> se obstaculizan las tareas físicas</p></td></tr><tr><td><p>6</p></td><td><p><em>Efecto radiactivo persistente:</em> consulta @UUID[Compendium.cyphersystem-compendium.cypher-journals.JournalEntry.omVYBwvGCfLyozLU.JournalEntryPage.d6rEaoFtd3oOYxvP#radiation-in-the-real-world]{La radiación en el mundo real} y quizá @UUID[Compendium.cyphersystem-compendium.cypher-journals.JournalEntry.omVYBwvGCfLyozLU.JournalEntryPage.d6rEaoFtd3oOYxvP#incredible-mutations]{Mutaciones increíbles}, si tu partida tiene esos elementos fantásticos.<span class=\"Apple-converted-space\"> </span></p></td></tr></tbody></table>"
+  },
+  "NY2GAJuLrw0qvZoa": {
+    "en": {
+      "nombre": "Moth swarm",
+      "texto": "<p>Level 2</p>"
+    },
+    "nombre": "Enjambre de polillas",
+    "texto": "<p>Nivel 2</p>"
+  },
+  "bmAsXFPyAE3kKB3U": {
+    "en": {
+      "nombre": "Mouse/rat, magical",
+      "texto": "<p>Level 2; @UUID[Compendium.cyphersystem-compendium.cypher-journals.n1Ve9K17Pxjvc1yk.JournalEntryPage.IJXYS3XVkU4yrRe8#suggested-magical-abilities-for-animals]{one magical ability}</p>"
+    },
+    "nombre": "Ratón/rata, mágico",
+    "texto": "<p>Nivel 2; @UUID[Compendium.cyphersystem-compendium.cypher-journals.n1Ve9K17Pxjvc1yk.JournalEntryPage.IJXYS3XVkU4yrRe8#suggested-magical-abilities-for-animals]{una capacidad mágica}</p>"
+  },
+  "sWc8DryN22cKTJyj": {
+    "en": {
+      "nombre": "Ninja",
+      "texto": "<p>Level 3, stealth as level 6</p>"
+    },
+    "nombre": "Ninja",
+    "texto": "<p>Nivel 3, nivel 6 para sigilo</p>"
+  },
+  "HKcVbxx1xGOpyVk4": {
+    "en": {
+      "nombre": "Noble",
+      "texto": "<p>Level 2, pleasant social interaction as level 4</p>"
+    },
+    "nombre": "Noble",
+    "texto": "<p>Nivel 2, nivel 4 para interacción social agradable</p>"
+  },
+  "E7xImJCLVWwiIDre": {
+    "en": {
+      "nombre": "Nosy neighbor",
+      "texto": "<p>Level 2, perception as level 3</p>"
+    },
+    "nombre": "Vecino entrometido",
+    "texto": "<p>Nivel 2, nivel 3 para percepción</p>"
+  },
+  "UXvVjQMo4BRwi2Ef": {
+    "en": {
+      "nombre": "Nymph",
+      "texto": "<p>Supernatural beings (often female) associated with protecting a particular location or landform, such as a river, tree, or mountain.</p><p>Level 3, stealth and positive social interactions as level 6</p>"
+    },
+    "nombre": "Ninfa",
+    "texto": "<p>Seres sobrenaturales (a menudo hembras) asociados a la protección de un lugar o relieve concreto, como un río, un árbol o una montaña.</p><p>Nivel 3; nivel 6 para sigilo e interacciones sociales positivas.</p>"
+  },
+  "ejCzrBvVNWLpZvdK": {
+    "en": {
+      "nombre": "Pegasus",
+      "texto": "<p>Level 3, Speed defense as level 4; moves or flies a long distance each round</p>"
+    },
+    "nombre": "Pegaso",
+    "texto": "<p>Nivel 3, nivel 4 para Defensa por Velocidad; se mueve o vuela una larga distancia cada ronda</p>"
+  },
+  "vSvrg6g5VkP5MkeZ": {
+    "en": {
+      "nombre": "Physical laborer",
+      "texto": "<p>Level 2; health 8</p>"
+    },
+    "nombre": "Trabajador físico",
+    "texto": "<p>Nivel 2; salud 8</p>"
+  },
+  "BJOh1w5ZImYrdKuM": {
+    "en": {
+      "nombre": "Pixie",
+      "texto": "<p>Benign and mischievous creatures that live near stone circles, tombs, and other burial grounds</p><p>Level 2, stealth and finding lost items as level 6</p>"
+    },
+    "nombre": "Pixie",
+    "texto": "<p>Criaturas benignas y traviesas que viven cerca de círculos de piedra, tumbas y otros cementerios.</p><p>Nivel 2; nivel 6 para sigilo y encontrar objetos perdidos</p>"
+  },
+  "laZnXgtRAt3fiGks": {
+    "en": {
+      "nombre": "Politician",
+      "texto": "<p>Level 2, all interaction tasks as level 6</p>"
+    },
+    "nombre": "Político",
+    "texto": "<p>Nivel 2, nivel 6 para todas las tareas de interacción</p>"
+  },
+  "fC2XA2ZjjSmQGoRA": {
+    "en": {
+      "nombre": "Pony",
+      "texto": "<p>A smaller type of horse, suitable for pulling a cart, carrying smaller loads than a full-sized horse, or serving as a mount for a smaller-than-human creature such as a dwarf or halfling.</p>\n<p>Level 2</p>"
+    },
+    "nombre": "Poni",
+    "texto": "<p>Un tipo de caballo más pequeño, adecuado para tirar de un carro, transportar cargas más pequeñas que un caballo de tamaño normal o servir de montura para una criatura más pequeña que un humano, como un enano o un mediano.</p>\n<p>Nivel 2</p>"
+  },
+  "lmx5AGK53LIYAp7j": {
+    "en": {
+      "nombre": "Priest",
+      "texto": "<p>Level 2, religious lore and all interaction tasks as level 6</p>"
+    },
+    "nombre": "Sacerdote",
+    "texto": "<p>Nivel 2, nivel 6 para conocimientos religiosos y todas las tareas de interacción</p>"
+  },
+  "nYGAKp6hkC0thfGX": {
+    "en": {
+      "nombre": "Professor",
+      "texto": "<p>Level 2, knowledge of science and all interaction tasks as level 6</p>"
+    },
+    "nombre": "Profesor",
+    "texto": "<p>Nivel 2, nivel 6 para conocimiento de la ciencia y todas las tareas de interacción</p>"
+  },
+  "VQUBt0J3nOfavf9q": {
+    "en": {
+      "nombre": "Pterodactyl",
+      "texto": "<p>Level 3; Armor 1; flies a long distance each round</p>"
+    },
+    "nombre": "Pterodáctilo",
+    "texto": "<p>Nivel 3; Armadura 1; vuela una larga distancia cada ronda</p>"
+  },
+  "xR4yTiuenE7BH4n5": {
+    "en": {
+      "nombre": "Queen’s bees",
+      "texto": "<p>Level 3; sting victims for 3 points of damage and paralyze them for one round.</p>"
+    },
+    "nombre": "Abejas de la reina",
+    "texto": "<p>Nivel 3; pican a las víctimas para causarles 3 puntos de daño y paralizarlas durante una ronda.</p>"
+  },
+  "qLFrfE0E9w6BcG48": {
+    "en": {
+      "nombre": "Rat",
+      "texto": "<p>Level 1</p>"
+    },
+    "nombre": "Rata",
+    "texto": "<p>Nivel 1</p>"
+  },
+  "RxtZyeRliCY3v9In": {
+    "en": {
+      "nombre": "Rattlesnake",
+      "texto": "<p>Level 2; bite inflicts 3 points of Speed damage (ignores Armor)</p>"
+    },
+    "nombre": "Serpiente de cascabel",
+    "texto": "<p>Nivel 2; la mordedura inflige 3 puntos de daño de Velocidad (ignora la Armadura)</p>"
+  },
+  "zQ6eMlHI6ACdllKd": {
+    "en": {
+      "nombre": "Raven/owl, magical",
+      "texto": "<p>Level 3, intelligence and cunning as level 4; @UUID[Compendium.cyphersystem-compendium.cypher-journals.n1Ve9K17Pxjvc1yk.JournalEntryPage.IJXYS3XVkU4yrRe8#suggested-magical-abilities-for-animals]{one magical ability}</p>"
+    },
+    "nombre": "Cuervo/búho, mágico",
+    "texto": "<p>Nivel 3, nivel 4 para inteligencia y astucia; @UUID[Compendium.cyphersystem-compendium.cypher-journals.n1Ve9K17Pxjvc1yk.JournalEntryPage.IJXYS3XVkU4yrRe8#suggested-magical-abilities-for-animals]{una capacidad mágica}</p>"
+  },
+  "2v0CeAw0V9Hql9iL": {
+    "en": {
+      "nombre": "Razorblade butterflies",
+      "texto": "<p>Level 1; swarm as a level 3 creature able to attack all creatures in an area an immediate distance across</p>"
+    },
+    "nombre": "Mariposas de hoja de afeitar",
+    "texto": "<p>Nivel 1; enjambre como criatura de nivel 3 capaz de atacar a todas las criaturas en un área de una distancia inmediata de diámetro</p>"
+  },
+  "ZLSYdg8BrfVWDmaf": {
+    "en": {
+      "nombre": "Rival suitor",
+      "texto": "<p>Level 2, interactions as level 3</p>"
+    },
+    "nombre": "Pretendiente rival",
+    "texto": "<p>Nivel 2, nivel 3 para interacciones</p>"
+  },
+  "YHRSNEgzJeBCrWnC": {
+    "en": {
+      "nombre": "Robot minion",
+      "texto": "<p>Level 4; Armor 2</p>"
+    },
+    "nombre": "Robot secuaz",
+    "texto": "<p>Nivel 4; Armadura 2</p>"
+  },
+  "0WiWAbNWXRypYxjh": {
+    "en": {
+      "nombre": "Robot servant",
+      "texto": "<p>Level 3</p>"
+    },
+    "nombre": "Robot sirviente",
+    "texto": "<p>Nivel 3</p>"
+  },
+  "1AULWPx1s6s2pmD1": {
+    "en": {
+      "nombre": "Roc",
+      "texto": "<p>Level 6; health 25; Armor 2; flies a long distance each round; attacks twice as an action</p>"
+    },
+    "nombre": "Roc",
+    "texto": "<p>Nivel 6; 25 puntos de salud; Armadura 2; vuela una larga distancia cada ronda; ataca dos veces como acción</p>"
+  },
+  "VSQt1EzpNhIwvCyA": {
+    "en": {
+      "nombre": "Scientist",
+      "texto": "<p>Level 2, science-related tasks as level 4</p>"
+    },
+    "nombre": "Científico",
+    "texto": "<p>Nivel 2, nivel 4 para tareas relacionadas con la ciencia</p>"
+  },
+  "Ax77ZEkAA3XJBPaA": {
+    "en": {
+      "nombre": "Serf",
+      "texto": "<p>Level 2, animal handling as level 3</p>"
+    },
+    "nombre": "Siervo",
+    "texto": "<p>Nivel 2, nivel 3 para manejo de animales</p>"
+  },
+  "QUUnfZapLW6wgBSe": {
+    "en": {
+      "nombre": "Servitor",
+      "texto": "<p>Level 4; flies a long distance each round</p>"
+    },
+    "nombre": "Sirviente",
+    "texto": "<p>Nivel 4; vuela una larga distancia cada ronda</p>"
+  },
+  "opBNyS3qUIfNjtrF": {
+    "en": {
+      "nombre": "Shark",
+      "texto": "<p>Level 3, attacks as level 4; health 15; Armor 2</p>"
+    },
+    "nombre": "Tiburón",
+    "texto": "<p>Nivel 3, nivel 4 para atacar; salud 15; Armadura 2</p>"
+  },
+  "uO19zeYYhRAPBzUs": {
+    "en": {
+      "nombre": "Sidekick sphere",
+      "texto": "<p>Circuit-inscribed, and jauntily decorated, smart-material sphere about 1 m (3 feet) in diameter that rolls or jumps to stay within an immediate distance of owner. Capable of playing music, pulsing with light, engaging in witty conversation, and in keeping confidence. Treat the sidekick sphere as a level 2 follower (and limited sim AI).</p>"
+    },
+    "nombre": "Esfera compañera",
+    "texto": "<p>Esfera de material inteligente, con circuitos integrados y decoración alegre, de aproximadamente 1 m [3 pies] de diámetro, que rueda o salta para mantenerse a distancia inmediata de su dueño. Puede tocar música, emitir pulsos de luz, entablar conversaciones ingeniosas y mantener el ánimo. Trata a la esfera compañera como un seguidor de nivel 2 (y una IA sim limitada).</p>"
+  },
+  "eGZ5ouFZkwJEkOPt": {
+    "en": {
+      "nombre": "Skeletal steed",
+      "texto": "<p>Level 4</p>"
+    },
+    "nombre": "Corcel esquelético",
+    "texto": "<p>Nivel 4</p>"
+  },
+  "PXVS2kwvslh30lBB": {
+    "en": {
+      "nombre": "Snake, poisonous",
+      "texto": "<p>Level 1, attacks as level 4</p>"
+    },
+    "nombre": "Serpiente, venenosa",
+    "texto": "<p>Nivel 1, nivel 4 para atacar</p>"
+  },
+  "Q9CTGKFYnQW8GfK5": {
+    "en": {
+      "nombre": "Snake/serpent, magical",
+      "texto": "<p>Level 3; bite inflicts 4 points of Intellect damage (ignores Armor); @UUID[Compendium.cyphersystem-compendium.cypher-journals.n1Ve9K17Pxjvc1yk.JournalEntryPage.IJXYS3XVkU4yrRe8#suggested-magical-abilities-for-animals]{one magical ability}</p>"
+    },
+    "nombre": "Serpiente, mágica",
+    "texto": "<p>Nivel 3; la mordedura inflige 4 puntos de daño de Intelecto (ignora Armadura); @UUID[Compendium.cyphersystem-compendium.cypher-journals.n1Ve9K17Pxjvc1yk.JournalEntryPage.IJXYS3XVkU4yrRe8#suggested-magical-abilities-for-animals]{una capacidad mágica}</p>"
+  },
+  "WSxpwH8LGxIQjJbK": {
+    "en": {
+      "nombre": "Soldier",
+      "texto": "<p>Level 3, perception as level 4; health 12; Armor 1; attacks inflict 5 points of damage</p>"
+    },
+    "nombre": "Soldado",
+    "texto": "<p>Nivel 3, nivel 4 para percepción; salud 12; Armadura 1; los ataques infligen 5 puntos de daño</p>"
+  },
+  "PuGpb64XeWdcHx4u": {
+    "en": {
+      "nombre": "Songbird, magical",
+      "texto": "<p>Level 1; offer sage advice to those they choose; @UUID[Compendium.cyphersystem-compendium.cypher-journals.n1Ve9K17Pxjvc1yk.JournalEntryPage.IJXYS3XVkU4yrRe8#suggested-magical-abilities-for-animals]{one magical ability}</p>"
+    },
+    "nombre": "Pájaro cantor, mágico",
+    "texto": "<p>Nivel 1; ofrece sabios consejos a quienes elige; @UUID[Compendium.cyphersystem-compendium.cypher-journals.n1Ve9K17Pxjvc1yk.JournalEntryPage.IJXYS3XVkU4yrRe8#suggested-magical-abilities-for-animals]{una capacidad mágica}</p>"
+  },
+  "sSZuD9I3RN73XEkO": {
+    "en": {
+      "nombre": "Sorcerer’s apprentice",
+      "texto": "<p>Level 3</p>"
+    },
+    "nombre": "Aprendiz de hechicero",
+    "texto": "<p>Nivel 3</p>"
+  },
+  "I6MoIBIg4xZu8WBL": {
+    "en": {
+      "nombre": "Spawned troll",
+      "texto": "<p>Level 4, Might defense as level 5; health 15; Armor 1; claws inflict 5 points of damage; grabbed victim suffers 5 points of damage each round held by troll</p>"
+    },
+    "nombre": "Trol engendrado",
+    "texto": "<p>Nivel 4, nivel 5 para Defensa por Vigor; salud 15; Armadura 1; las garras infligen 5 puntos de daño; la víctima agarrada sufre 5 puntos de daño cada ronda sostenida por el trol</p>"
+  },
+  "MGw6C3yGvtR7WkiF": {
+    "en": {
+      "nombre": "Spirit",
+      "texto": "<p>Level 3; flesh-decaying touch inflicts 3 points of damage</p>"
+    },
+    "nombre": "Espíritu",
+    "texto": "<p>Nivel 3; toque necrosante inflige 3 puntos de daño</p>"
+  },
+  "F2nnB1qu3dcOCBZf": {
+    "en": {
+      "nombre": "Stag/hart, magical",
+      "texto": "<p>Level 4; Armor 1; horns inflict 3 points of damage; @UUID[Compendium.cyphersystem-compendium.cypher-journals.n1Ve9K17Pxjvc1yk.JournalEntryPage.IJXYS3XVkU4yrRe8#suggested-magical-abilities-for-animals]{two magical abilities}</p>"
+    },
+    "nombre": "Ciervo, mágico",
+    "texto": "<p>Nivel 4; Armadura 1; los cuernos infligen 3 puntos de daño; @UUID[Compendium.cyphersystem-compendium.cypher-journals.n1Ve9K17Pxjvc1yk.JournalEntryPage.IJXYS3XVkU4yrRe8#suggested-magical-abilities-for-animals]{dos capacidades mágicas}</p>"
+  },
+  "WGftLKpoTVDfIKw2": {
+    "en": {
+      "nombre": "Survivor, sickened",
+      "texto": "<p>Level 3, interaction and knowledge tasks as level 1; carries level 4 infectious disease</p>"
+    },
+    "nombre": "Superviviente, enfermo",
+    "texto": "<p>Nivel 3, nivel 1 para tareas de interacción y conocimiento; porta una enfermedad infecciosa de nivel 4</p>"
+  },
+  "GgfdjyikafYtuyTK": {
+    "en": {
+      "nombre": "Survivor, typical",
+      "texto": "<p>Level 3</p>"
+    },
+    "nombre": "Superviviente, típico",
+    "texto": "<p>Nivel 3</p>"
+  },
+  "WqUZxlVymuKmoSXP": {
+    "en": {
+      "nombre": "Swarm of bugs",
+      "texto": "<p>Level 3</p>"
+    },
+    "nombre": "Enjambre de bichos",
+    "texto": "<p>Nivel 3</p>"
+  },
+  "XSD6HlhvGa9kB10Z": {
+    "en": {
+      "nombre": "Synth",
+      "texto": "<p>Expensive Synths are a blend of biological and mechanical parts so advanced that in some cases it&rsquo;s impossible to tell the difference between a living creature and a synth. They are strong AIs in physical bodies. Other varieties of synths are constructed (or have modified themselves) to make it obvious they are not biological. In any case, synths are often sturdier and longer lasting than an average biological entity. Even so, in some settings, synths are relegated to being servitors, as if they were simple robots and autons. In other settings, a few, some, or all humans have long ago migrated into synth bodies, leaving their biology behind in prehistory, and becoming posthuman.</p>\n<p>Treat as a level 3 follower, which allows the synths modifications in up to three tasks, depending on the particular synth. At minimum, all synths have 2 Armor and regain 1 point of lost health per round if damaged.</p>"
+    },
+    "nombre": "Synth",
+    "texto": "<p>Los synths son una mezcla de partes biológicas y mecánicas tan avanzada que en algunos casos es imposible distinguir entre una criatura viva y un synth. Son IAs fuertes en cuerpos físicos. Otras variedades de synths están construidas (o se han modificado a sí mismas) para que sea obvio que no son biológicas. En cualquier caso, los synths son a menudo más robustos y duraderos que una entidad biológica media. Aun así, en algunos escenarios, los synths son relegados a ser sirvientes, como si fueran simples robots y autones. En otros entornos, unos pocos, algunos o todos los humanos migraron hace tiempo a cuerpos synths, dejando atrás su biología en la prehistoria y convirtiéndose en posthumanos.</p>\n<p>Se trata como un seguidor de nivel 3, lo que permite a los synths ajustes en hasta tres tareas, dependiendo del synth en particular. Como mínimo, todos los synths tienen 2 de Armadura y recuperan 1 punto de salud perdida por ronda si son dañados.</p>"
+  },
+  "jB8ZyCF1nu5PD8k6": {
+    "en": {
+      "nombre": "Synth, companion",
+      "texto": "<p>Expensive Synths are a blend of biological and mechanical parts so advanced that in some cases it&rsquo;s impossible to tell the difference between a living creature and a synth. They are strong AIs in physical bodies. Other varieties of synths are constructed (or have modified themselves) to make it obvious they are not biological. In any case, synths are often sturdier and longer lasting than an average biological entity. Even so, in some settings, synths are relegated to being servitors, as if they were simple robots and autons. In other settings, a few, some, or all humans have long ago migrated into synth bodies, leaving their biology behind in prehistory, and becoming posthuman.</p>\n<p>Treat as a level 4 follower, which allows the synths modifications in up to four tasks, depending on the particular synth. At minimum, all synths have 2 Armor and regain 1 point of lost health per round if damaged.</p>"
+    },
+    "nombre": "Synth compañero",
+    "texto": "<p>Los synths son una mezcla de partes biológicas y mecánicas tan avanzada que en algunos casos es imposible distinguir entre una criatura viva y un synth. Son IAs fuertes en cuerpos físicos. Otras variedades de synths están construidas (o se han modificado a sí mismas) para que sea obvio que no son biológicas. En cualquier caso, los synths son a menudo más robustos y duraderos que una entidad biológica media. Aun así, en algunos escenarios, los synths son relegados a ser sirvientes, como si fueran simples robots y autones. En otros entornos, unos pocos, algunos o todos los humanos migraron hace tiempo a cuerpos synths, dejando atrás su biología en la prehistoria y convirtiéndose en posthumanos.</p>\n<p>Se trata como un seguidor de nivel 4, lo que permite a los synths ajustes en hasta cuatro tareas, dependiendo del synth en particular. Como mínimo, todos los synths tienen 2 de Armadura y recuperan 1 punto de salud perdida por ronda si son dañados.</p>"
+  },
+  "qzNbdAKBozrqTlw1": {
+    "en": {
+      "nombre": "Synth, free",
+      "texto": "<p>Expensive Synths are a blend of biological and mechanical parts so advanced that in some cases it&rsquo;s impossible to tell the difference between a living creature and a synth. They are strong AIs in physical bodies. Other varieties of synths are constructed (or have modified themselves) to make it obvious they are not biological. In any case, synths are often sturdier and longer lasting than an average biological entity. Even so, in some settings, synths are relegated to being servitors, as if they were simple robots and autons. In other settings, a few, some, or all humans have long ago migrated into synth bodies, leaving their biology behind in prehistory, and becoming posthuman.</p>\n<p>Treat as a level 5 follower, which allows the synths modifications in up to five tasks, depending on the particular synth. At minimum, all synths have 2 Armor and regain 1 point of lost health per round if damaged.</p>\n<p>A free synth usually can&rsquo;t be purchased, by definition, but can be hired on a contract basis, as an expensive cost for each week of service required.</p>"
+    },
+    "nombre": "Synth libre",
+    "texto": "<p>Los synths son una mezcla de partes biológicas y mecánicas tan avanzada que en algunos casos es imposible distinguir entre una criatura viva y un synth. Son IAs fuertes en cuerpos físicos. Otras variedades de synths están construidas (o se han modificado a sí mismas) para que sea obvio que no son biológicas. En cualquier caso, los synths son a menudo más robustos y duraderos que una entidad biológica media. Aun así, en algunos escenarios, los synths son relegados a ser sirvientes, como si fueran simples robots y autones. En otros entornos, unos pocos, algunos o todos los humanos migraron hace tiempo a cuerpos synths, dejando atrás su biología en la prehistoria y convirtiéndose en posthumanos.</p>\n<p>Se trata como un seguidor de nivel 5, lo que permite a los synths ajustes en hasta cinco tareas, dependiendo del synth en particular. Como mínimo, todos los synths tienen 2 de Armadura y recuperan 1 punto de salud perdida por ronda si son dañados.</p>\n<p>Un synth libre normalmente no puede ser comprado, por definición, pero puede ser contratado, con un coste caro por cada semana de servicio requerida.</p>"
+  },
+  "nLtQUHAfSSqu8qg6": {
+    "en": {
+      "nombre": "Synth, infiltrator",
+      "texto": "<p>Expensive Synths are a blend of biological and mechanical parts so advanced that in some cases it&rsquo;s impossible to tell the difference between a living creature and a synth. They are strong AIs in physical bodies. Other varieties of synths are constructed (or have modified themselves) to make it obvious they are not biological. In any case, synths are often sturdier and longer lasting than an average biological entity. Even so, in some settings, synths are relegated to being servitors, as if they were simple robots and autons. In other settings, a few, some, or all humans have long ago migrated into synth bodies, leaving their biology behind in prehistory, and becoming posthuman.</p>\n<p>Treat as a level 7 follower, which allows the synths modifications in up to seven tasks, with modifications focusing on stealth, disguise, and tasks related to gaining entry to guarded locations for purposes of spying or assassination. Synth infiltrators have systems that allow them to change their apparent (or even actual) shape completely over the course of a minute to appear as another creature or innocuous object. At minimum, all synths have 2 Armor and regain 1 point of lost health per round if damaged.</p>"
+    },
+    "nombre": "Synth infiltrador",
+    "texto": "<p>Los synths son una mezcla de partes biológicas y mecánicas tan avanzada que en algunos casos es imposible distinguir entre una criatura viva y un synth. Son IAs fuertes en cuerpos físicos. Otras variedades de synths están construidas (o se han modificado a sí mismas) para que sea obvio que no son biológicas. En cualquier caso, los synths son a menudo más robustos y duraderos que una entidad biológica media. Aun así, en algunos escenarios, los synths son relegados a ser sirvientes, como si fueran simples robots y autones. En otros entornos, unos pocos, algunos o todos los humanos migraron hace tiempo a cuerpos synths, dejando atrás su biología en la prehistoria y convirtiéndose en posthumanos.</p>\n<p>Se trata como un seguidor de nivel 7, lo que permite a los synths ajustes en hasta siete tareas, con ajustes centrados en sigilo, disfraz y tareas relacionadas con la entrada en lugares vigilados con fines de espionaje o asesinato. Los synths infiltradores tienen sistemas que les permiten cambiar completamente su forma aparente (o incluso real) en el transcurso de un minuto para parecer otra criatura u objeto inocuo. Como mínimo, todos los synths tienen 2 de Armadura y recuperan 1 punto de salud perdida por ronda si son dañados.</p>"
+  },
+  "NVjNYB0ApximA7Kn": {
+    "en": {
+      "nombre": "Talking cat",
+      "texto": "<p>Level 1, knowledge tasks as level 7</p>"
+    },
+    "nombre": "Gato parlante",
+    "texto": "<p>Nivel 1, nivel 7 para tareas de conocimiento.</p>"
+  },
+  "T39Cl27TWeR8jVsZ": {
+    "en": {
+      "nombre": "Tarantula",
+      "texto": "<p>Level 1</p>"
+    },
+    "nombre": "Tarántula",
+    "texto": "<p>Nivel 1</p>"
+  },
+  "ktWhiHHoothgvjOv": {
+    "en": {
+      "nombre": "The unattainable",
+      "texto": "<p>Level 3, interactions as level 7, resistance to all interactions as level 9</p>"
+    },
+    "nombre": "Inalcanzable",
+    "texto": "<p>Nivel 3, nivel 7 para interacciones, nivel 9 para resistencia a todas las interacciones</p>"
+  },
+  "goKkyY9W3OCz5Nzu": {
+    "en": {
+      "nombre": "Tiger",
+      "texto": "<p>Level 5, attacks as level 6; Armor 1</p>"
+    },
+    "nombre": "Tigre",
+    "texto": "<p>Nivel 5, nivel 6 para atacar; Armadura 1</p>"
+  },
+  "cVMxi1sbEQLfdRRo": {
+    "en": {
+      "nombre": "Trained large fish",
+      "texto": "<p>Level 2, attacks as level 3; swims a long distance each round</p>"
+    },
+    "nombre": "Pez grande entrenado",
+    "texto": "<p>Nivel 2, nivel 3 para atacar; nada una larga distancia cada ronda.</p>"
+  },
+  "OMw5gOlNKepejgIQ": {
+    "en": {
+      "nombre": "Undead claw",
+      "texto": "<p>Level 1, attacks as level 3, Speed defense as level 3 due to quickness and size; health 5; Armor 1</p>"
+    },
+    "nombre": "Garra de no muerto",
+    "texto": "<p>Nivel 1, nivel 3 para atacar, nivel 3 para Defensa por Velocidad debido a su rapidez y tamaño; salud 5; Armadura 1</p>"
+  },
+  "L1f6zSXMNwQTXynW": {
+    "en": {
+      "nombre": "Unicorn",
+      "texto": "<p>Level 4; Might defense, perception, and attacks as level 5; health 15; Armor 1; makes two attacks as its action; once per hour can teleport up to 1 mile; once per hour can heal a creature for 4 Pool points (or health) and remove poisons up to level 4</p>"
+    },
+    "nombre": "Unicornio",
+    "texto": "<p>Nivel 4; nivel 5 para Defensa por Vigor, percepción y atacar; salud 15; Armadura 1; realiza dos ataques como acción; una vez por hora puede teletransportarse hasta 1,6 km [1 milla]; una vez por hora puede curar a una criatura por 4 puntos de Reserva (o salud) y eliminar venenos hasta nivel 4</p>"
+  },
+  "XwsPRwBGqnPnCJKG": {
+    "en": {
+      "nombre": "Villager",
+      "texto": "<p>Level 2</p>"
+    },
+    "nombre": "Aldeano",
+    "texto": "<p>Nivel 2</p>"
+  },
+  "ZIE2MSMDhhgqBRgl": {
+    "en": {
+      "nombre": "Viper",
+      "texto": "<p>Level 2; bite inflicts 3 points of Speed damage (ignores Armor)</p>"
+    },
+    "nombre": "Víbora",
+    "texto": "<p>Nivel 2; su mordisco inflige 3 puntos de daño de Velocidad (ignora Armadura).</p>"
+  },
+  "ePy5bt824QdZIN6s": {
+    "en": {
+      "nombre": "Vulture familiar",
+      "texto": "<p>Level 4</p>"
+    },
+    "nombre": "Buitre familiar",
+    "texto": "<p>Nivel 4</p>"
+  },
+  "vhGua32GarGCzLGv": {
+    "en": {
+      "nombre": "Warhorse",
+      "texto": "<p>A horse trained to be calm during the noise and action of combat, used either as a mount or to pull a vehicle such as a chariot.</p>\n<p>Level 4; moves a long distance each round</p>"
+    },
+    "nombre": "Caballo de guerra",
+    "texto": "<p>Un caballo entrenado para estar tranquilo durante el ruido y la acción del combate, utilizado como montura o para tirar de un vehículo como un carro.</p>\n<p>Nivel 4; se desplaza una larga distancia cada ronda</p>"
+  },
+  "uuXshLoNmacrth0V": {
+    "en": {
+      "nombre": "Warrior",
+      "texto": "<p>Level 3; Armor 1; swords inflict 3 points of damage</p>"
+    },
+    "nombre": "Guerrero",
+    "texto": "<p>Nivel 3; Armadura 1; las espadas infligen 3 puntos de daño</p>"
+  },
+  "c3lMCdrE8nfLicQo": {
+    "en": {
+      "nombre": "Werebear",
+      "texto": "<p>Level 5, attacks as level 6; Armor 1; damage inflicted 6 points; regenerates 2 health per round (unless recently wounded by silver)</p>"
+    },
+    "nombre": "Hombre oso",
+    "texto": "<p>Nivel 5, nivel 6 para atacar; Armadura 1; daño que inflige 6 puntos; regenera 2 puntos de salud por ronda (a menos que haya sido herido recientemente por plata)</p>"
+  },
+  "zfGhfwjEU0wvE9S2": {
+    "en": {
+      "nombre": "Wererat",
+      "texto": "<p>Level 3, Speed defense and stealth as level 4; regenerates 2 health per round (unless recently wounded by silver)</p>"
+    },
+    "nombre": "Hombre rata",
+    "texto": "<p>Nivel 3, nivel 4 para Defensa por Velocidad y sigilo; regenera 2 puntos de salud por ronda (a menos que haya sido herido recientemente por plata)</p>"
+  },
+  "SZUV45JeO1ZJvlBv": {
+    "en": {
+      "nombre": "Wereshark",
+      "texto": "<p>Level 4, attacks as level 5; health 15; Armor 2; regenerates 2 health per round (unless recently wounded by silver)</p>"
+    },
+    "nombre": "Hombre tiburón",
+    "texto": "<p>Nivel 4, nivel 5 para atacar; salud 15; Armadura 2; regenera 2 puntos de salud por ronda (a menos que haya sido herido recientemente por plata)</p>"
+  },
+  "IiqUvfy4sLXjA2q7": {
+    "en": {
+      "nombre": "Weretiger",
+      "texto": "<p>Level 5, attacks as level 6; Armor 1; damage inflicted 6 points; regenerates 2 health per round (unless recently wounded by silver)</p>"
+    },
+    "nombre": "Hombre tigre",
+    "texto": "<p>Nivel 5, nivel 6 para atacar; Armadura 1; daño que inflige 6 puntos; regenera 2 puntos de salud por ronda (a menos que haya sido herido recientemente por plata)</p>"
+  },
+  "4gJ7LYEkIlt16Epj": {
+    "en": {
+      "nombre": "Wolf",
+      "texto": "<p>Level 3, perception as level 4</p>"
+    },
+    "nombre": "Lobo",
+    "texto": "<p>Nivel 3, nivel 4 para percepción</p>"
+  },
+  "oujmdPTBI72bj6Tk": {
+    "en": {
+      "nombre": "Woody vine",
+      "texto": "<p>Level 4; Armor 1</p>"
+    },
+    "nombre": "Enredadera leñosa",
+    "texto": "<p>Nivel 4; Armadura 1</p>"
+  },
+  "SpaQv9sL1VWlrkLS": {
+    "en": {
+      "nombre": "Worker",
+      "texto": "<p>Level 2; health 8</p>"
+    },
+    "nombre": "Trabajador",
+    "texto": "<p>Nivel 2; salud 8</p>"
+  },
+  "pNnJBtVPSBXMcWN7": {
+    "en": {
+      "nombre": "Yeti",
+      "texto": "<p>Level 3; attacks, perception, and stealth as level 4; Armor 1</p>"
+    },
+    "nombre": "Yeti",
+    "texto": "<p>Nivel 3; nivel 4 para atacar, percepción y sigilo; Armadura 1</p>"
+  }
+}

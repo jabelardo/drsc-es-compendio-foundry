@@ -1,0 +1,306 @@
+{
+  "B0x6U0RnIp2EyEbV": {
+    "en": {
+      "nombre": "Blaster, cannon",
+      "texto": "<p>Cannon-like gun that requires a tripod and two people to operate that projects an energetic plasma-particle beam; heavy weapon (10 damage, both hands), very long range. This rapid-fire weapon can operate in conjunction with Spray or Arc Spray abilities. It ignores 2 points of Armor value (except from force fields). Level 5.</p>",
+      "notas": "requires a tripod and two people to operate, requires both hands, rapid-fire weapon, ignores 2 points of Armor"
+    },
+    "nombre": "Blaster, cañón",
+    "texto": "<p>Arma parecida a un cañón que requiere un trípode y dos personas para funcionar que proyecta un haz energético de plasma-partículas; arma pesada (10 de daño, ambas manos), muy largo alcance. Esta arma de disparo rápido puede funcionar junto con las capacidades Rociada o Ráfaga. Ignora 2 puntos de valor de Armadura (excepto de campos de fuerza). Nivel 5.</p>",
+    "notas": "requiere un trípode y dos personas para operar, requiere ambas manos, arma de disparo rápido, ignora 2 puntos de Armadura"
+  },
+  "UxlBQxKTQ4YHKm27": {
+    "en": {
+      "nombre": "Blaster, cannon (core rules)",
+      "texto": "<p><span style=\"font-family: Signika, sans-serif\">10 points of damage, 500-foot (150 m) range, requires a tripod and two people to operate</span></p>",
+      "notas": "requires a tripod and two people to operate"
+    },
+    "nombre": "Blaster, cañón (reglamento básico)",
+    "texto": "<p><span style=\"font-family: Signika, sans-serif\">10 puntos de daño, 150 m [500 pies] de alcance, requiere un trípode y dos personas para operar</span></p>",
+    "notas": "requiere un trípode y dos personas para operar"
+  },
+  "XCndZQHZnZMKErMJ": {
+    "en": {
+      "nombre": "Blaster, goggles",
+      "texto": "<p>Thick goggles that project twin energetic plasma-particle beams; light weapon (2 damage, difficulty of attack is eased), long range. It ignores 1 point of Armor value (except from force fields).</p>",
+      "notas": "ignores 1 point of Armor"
+    },
+    "nombre": "Blaster, gafas",
+    "texto": "<p>Gafas gruesas que proyectan rayos gemelos energéticos de plasma-partículas; arma ligera (2 puntos de daño, dificultad de ataque aliviada), largo alcance. Ignora 1 punto de valor de Armadura (excepto de campos de fuerza).</p>",
+    "notas": "ignora 1 punto de Armadura"
+  },
+  "7NCzo49o54a1vSy1": {
+    "en": {
+      "nombre": "Blaster, heavy",
+      "texto": "<p>Big handgun that projects an energetic plasma-particle beam; heavy weapon (6 damage, both hands), long range. It ignores 1 point of Armor value (except from force fields). Level 5.</p>",
+      "notas": "requires both hands, ignores 1 point of Armor"
+    },
+    "nombre": "Blaster, pesado",
+    "texto": "<p>Gran pistola que proyecta un haz energético de plasma-partículas; arma pesada (6 de daño, ambas manos), largo alcance. Ignora 1 punto de valor de Armadura (excepto de campos de fuerza). Nivel 5.</p>",
+    "notas": "requiere ambas manos, ignora 1 punto de Armadura"
+  },
+  "i8ZVVqLxuDqJgS2s": {
+    "en": {
+      "nombre": "Blaster, heavy (core rules)"
+    },
+    "nombre": "Blaster, pesado (reglamento básico)"
+  },
+  "MvVUkFpQufar2Ldm": {
+    "en": {
+      "nombre": "Blaster, heavy pulse rifle",
+      "texto": "<p>Rifle that projects an energetic plasma-particle beam; heavy weapon (6 damage, both hands), long range. This rapid-fire weapon can operate in conjunction with Spray or Arc Spray abilities. It ignores 1 point of Armor value (except from force fields). Level 5.</p>",
+      "notas": "requires both hands, rapid-fire weapon, ignores 1 point of Armor"
+    },
+    "nombre": "Blaster, rifle de pulso pesado",
+    "texto": "<p>Rifle que proyecta un haz energético de plasma-partículas; arma pesada (6 de daño, ambas manos), largo alcance. Esta arma de disparo rápido puede funcionar junto con las capacidades Rociada o Ráfaga. Ignora 1 punto de valor de Armadura (excepto de campos de fuerza). Nivel 5.</p>",
+    "notas": "requiere ambas manos, arma de disparo rápido, ignora 1 punto de Armadura"
+  },
+  "dlS3bfxiNoxTjerG": {
+    "en": {
+      "nombre": "Blaster, heavy rifle",
+      "texto": "<p>Rifle that projects an energetic plasma-particle beam; heavy weapon (6 damage, both hands), very long range. It ignores 1 point of Armor value (except from force fields). Level 5.</p>",
+      "notas": "requires both hands, ignores 1 point of Armor"
+    },
+    "nombre": "Blaster, rifle pesado",
+    "texto": "<p>Rifle que proyecta un haz energético de plasma-partículas; arma pesada (6 de daño, ambas manos), muy largo alcance. Ignora 1 punto de valor de Armadura (excepto de campos de fuerza). Nivel 5.</p>",
+    "notas": "requiere ambas manos, ignora 1 punto de Armadura"
+  },
+  "ild6a4XgOpCyvRlE": {
+    "en": {
+      "nombre": "Blaster, heavy rifle (core rules)"
+    },
+    "nombre": "Blaster, rifle pesado (reglamento básico)"
+  },
+  "cAh0sGKTyb8Vptej": {
+    "en": {
+      "nombre": "Blaster, light",
+      "texto": "<p>Handgun that projects an energetic plasma-particle beam; light weapon (2 damage, difficulty of attack is eased), long range. It ignores 1 point of Armor value (except from force fields). Level 4.</p>",
+      "notas": "ignores 1 point of Armor"
+    },
+    "nombre": "Blaster, ligero",
+    "texto": "<p>Pistola que proyecta un rayo energético de plasma-partículas; arma ligera (2 de daño, dificultad de ataque aliviada), largo alcance. Ignora 1 punto de valor de Armadura (excepto de campos de fuerza). Nivel 4.</p>",
+    "notas": "ignora 1 punto de Armadura"
+  },
+  "44iSiX99nylFZasy": {
+    "en": {
+      "nombre": "Blaster, light (core rules)"
+    },
+    "nombre": "Blaster, ligero (reglamento básico)"
+  },
+  "2Iusz99wevz9KSEV": {
+    "en": {
+      "nombre": "Blaster, medium",
+      "texto": "<p>Handgun that projects an energetic plasma-particle beam; medium weapon (4 damage), long range. It ignores 1 point of Armor value (except from force fields). Level 4.</p>",
+      "notas": "ignores 1 point of Armor"
+    },
+    "nombre": "Blaster, medio",
+    "texto": "<p>Pistola que proyecta un rayo energético de plasma-partículas; arma media (4 de daño), largo alcance. Ignora 1 punto de valor de Armadura (excepto de campos de fuerza). Nivel 4.</p>",
+    "notas": "ignora 1 punto de Armadura"
+  },
+  "OJ3EdmQIbs1oOqmP": {
+    "en": {
+      "nombre": "Blaster, medium (core rules)"
+    },
+    "nombre": "Blaster, medio (reglamento básico)"
+  },
+  "7Cy8yASphzXHYlsJ": {
+    "en": {
+      "nombre": "Blaster rifle, heavy",
+      "texto": "<p>Rifle that projects an energetic plasma-particle beam; heavy weapon (6 damage, both hands), very long range. It ignores 1 point of Armor value (except from force fields). Level 5.</p>",
+      "notas": "requires both hands, ignores 1 point of Armor"
+    },
+    "nombre": "Rifle blaster, pesado",
+    "texto": "<p>Rifle que proyecta un haz energético de plasma-partículas; arma pesada (6 de daño, ambas manos), muy largo alcance. Ignora 1 punto de valor de Armadura (excepto de campos de fuerza). Nivel 5.</p>",
+    "notas": "requiere ambas manos, ignora 1 punto de Armadura"
+  },
+  "9MlMw9wcyoJMsISn": {
+    "en": {
+      "nombre": "Foam restraint rifle",
+      "texto": "<p>Thick rifle emits a short-range stream of orange liquid that foams over a target and hardens into a body restraint that lasts for ten minutes. A restrained victim can&rsquo;t move or take actions that require movement. A target whose level is higher than the rifle&rsquo;s level can usually break free within one or two rounds. Level 4.</p>"
+    },
+    "nombre": "Rifle de espuma de contención",
+    "texto": "<p>Este rifle grueso emite un chorro de corto alcance de líquido naranja que hace espuma sobre el objetivo y se endurece causando inmovilización corporal durante diez minutos. Una víctima inmovilizada no puede moverse ni realizar acciones que requieran movimiento. Un objetivo cuyo nivel sea superior al del rifle suele poder liberarse en una o dos rondas. Nivel 4.</p>"
+  },
+  "EVk7CvDVSr3IXOPD": {
+    "en": {
+      "nombre": "Grapple gun",
+      "texto": "<p>Medium weapon but requires both hands (1 damage), long range. Attaches articulated grapple and connected line to target; hinders animate targets until they can remove the grapple. Grapple gun mechanism either pulls gun wielder to anchored object, or vice versa if object is small. Otherwise, user must succeed on a Might-based task to pull target to them. Level 4.</p>",
+      "notas": "requires both hands"
+    },
+    "nombre": "Pistola de garfio",
+    "texto": "<p>Arma media pero requiere ambas manos (1 de daño), largo alcance. Sujeta con un garfio articulado y una línea conectada al objetivo; obstaculiza a los objetivos animados hasta que pueden quitarse el garfio. El mecanismo del arma tira de su portador hacia el objeto anclado, o viceversa si el objeto es pequeño. De lo contrario, el usuario debe tener éxito en una tarea basada en el Vigor para atraer al objetivo hacia él. Nivel 4.</p>",
+    "notas": "requiere ambas manos"
+  },
+  "mVef0tRkNWbfz2VS": {
+    "en": {
+      "nombre": "Grenade, sonic",
+      "texto": "<p>Single use; can be thrown a short distance; explodes to inflict 2 points of damage in immediate radius. On a failed Might defense roll, targets lose their next turn. Level 4.</p>",
+      "notas": "explosive weapon"
+    },
+    "nombre": "Granada sónica",
+    "texto": "<p>Un solo uso; puede lanzarse a corta distancia; explota para infligir 2 puntos de daño en un radio inmediato. Si se falla la tirada de Defensa por Vigor, el objetivo pierde su siguiente turno. Nivel 4.</p>",
+    "notas": "arma explosiva"
+  },
+  "PnvNFQbxuCHb874j": {
+    "en": {
+      "nombre": "Grenade, thermite",
+      "texto": "<p>Single use; can be thrown a short distance; explodes to inflict 6 points of damage in immediate radius. On a failed Might defense roll, targets burn for 2 points of damage each round until they spend a round smothering the fire. Level 4.</p>",
+      "notas": "explosive weapon"
+    },
+    "nombre": "Granada, termita",
+    "texto": "<p>Un solo uso; puede lanzarse a corta distancia; explota e inflige 6 puntos de daño en el radio inmediato. Si se falla la tirada de Defensa por Vigor, los objetivos arden y sufren 2 puntos de daño cada ronda hasta que pasen una ronda sofocando el fuego. Nivel 4.</p>",
+    "notas": "arma explosiva"
+  },
+  "GH4alMafT59YcLzj": {
+    "en": {
+      "nombre": "Grenade, thermite (core rules)",
+      "texto": "<p><span style=\"font-family: Signika, sans-serif\">Explosive weapon, inflicts 5 points of damage in immediate radius.</span></p>",
+      "notas": "explosive weapon"
+    },
+    "nombre": "Granada, termita (reglamento básico)",
+    "texto": "<p><span style=\"font-family: Signika, sans-serif\">Arma explosiva, inflige 5 puntos de daño en el radio inmediato.</span></p>",
+    "notas": "arma explosiva"
+  },
+  "Z2Cl60UhnEocC6EW": {
+    "en": {
+      "nombre": "Laser/photon pistol",
+      "texto": "<p>Handgun fires coherent light beams; light weapon (2 damage, difficulty of attack is eased), long range. Level 3.</p>"
+    },
+    "nombre": "Pistola láser/fotónica",
+    "texto": "<p>Pistola que dispara haces de luz coherentes; arma ligera (2 puntos de daño, dificultad de ataque aliviada), largo alcance. Nivel 3.</p>"
+  },
+  "P1UjlIEHcJJgRyct": {
+    "en": {
+      "nombre": "Laser/photon pulse rifle",
+      "texto": "<p>Rifle fires coherent light beams; heavy weapon (6 damage), long range. This rapid-fire weapon can operate in conjunction with Spray or Arc Spray abilities. Level 4.</p>",
+      "notas": "requires both hands, rapid-fire weapon"
+    },
+    "nombre": "Rifle de pulsos láser/fotónicos",
+    "texto": "<p>Rifle que dispara haces de luz coherentes; arma pesada (6 de daño), largo alcance. Esta arma de disparo rápido puede funcionar junto con las capacidades Rociada o Ráfaga. Nivel 4.</p>",
+    "notas": "requiere ambas manos, arma de disparo rápido"
+  },
+  "wXAQbqYqbn45C4eK": {
+    "en": {
+      "nombre": "Laser/photon rifle",
+      "texto": "<p>Rifle fires coherent light beams; medium weapon but requires both hands (4 damage), very long range. Level 4.</p>",
+      "notas": "requires both hands"
+    },
+    "nombre": "Rifle láser/fotón",
+    "texto": "<p>Rifle que dispara haces de luz coherentes; arma media pero requiere ambas manos (4 de daño), muy largo alcance. Nivel 4.</p>",
+    "notas": "requiere ambas manos"
+  },
+  "zJ6Y22TOGLggvPsd": {
+    "en": {
+      "nombre": "Mono-molecular blade",
+      "texto": "<p>Produces a 15 cm (6 inch) wire&ndash;like blade that cuts through any material of up to level 4; light weapon (2 damage, difficulty of attack is eased). It ignores 1 point of Armor value (except from force fields).</p>"
+    },
+    "nombre": "Hoja monomolecular",
+    "texto": "<p>Produce una hoja en forma de alambre de 15 cm [6 pulgadas] que corta cualquier material de hasta nivel 4; arma ligera (2 puntos de daño, dificultad de ataque aliviada). Ignora 1 punto de valor de Armadura (excepto de campos de fuerza).</p>"
+  },
+  "Y9ubhU8VsLYmk3HP": {
+    "en": {
+      "nombre": "Needler (core rules)"
+    },
+    "nombre": "Aguja (reglamento básico)"
+  },
+  "LDklLSixesdwgwj3": {
+    "en": {
+      "nombre": "Needler/syringer",
+      "texto": "<p>Light weapon (2 damage, difficulty of attack is eased), long range. Injects soporific that dazes target on a successful Might defense roll for one minute, or puts them into a light sleep for one minute on a failed roll. Level 3.</p>"
+    },
+    "nombre": "Aguja/jeringa",
+    "texto": "<p>Arma ligera (2 puntos de daño, dificultad de ataque aliviada), largo alcance. Inyecta soporífero que aturde al objetivo con una tirada exitosa de Defensa por Vigor durante un minuto, o lo pone en sueño ligero durante un minuto con una tirada fallida. Nivel 3.</p>"
+  },
+  "R71McjtZ2VjQgiAt": {
+    "en": {
+      "nombre": "Plasma grenade",
+      "texto": "<p>Single use; can be thrown a short distance; explodes to inflict 8 points of damage in immediate radius and targets descend one step on the damage track. It ignores 2 points of Armor value (except from force fields). Level 4.</p>",
+      "notas": "explosive weapon, ignores 2 points of Armor"
+    },
+    "nombre": "Granada de plasma",
+    "texto": "<p>Un solo uso; puede lanzarse a corta distancia; explota para infligir 8 puntos de daño en el radio inmediato y los objetivos descienden un grado en el registro de daño. Ignora 2 puntos de valor de Armadura (excepto de campos de fuerza). Nivel 4.</p>",
+    "notas": "arma explosiva, ignora 2 puntos de Armadura"
+  },
+  "IGwydNpW7KgSXCDN": {
+    "en": {
+      "nombre": "Plasma saber, heavy",
+      "texto": "<p>Produces a 1 m (3 foot) blade of sun-hot plasma that cuts through any material of up to level 7. Can be wielded as either a medium weapon in one hand or as a heavy weapon in two hands (4 damage or 6 damage). It ignores 3 points of a target&rsquo;s Armor (except from force fields).</p>",
+      "notas": "requires both hands, ignores 3 points of Armor"
+    },
+    "nombre": "Sable de plasma, pesado",
+    "texto": "<p>Produce una hoja de 1 m [3 pies] de plasma caliente como el sol que corta cualquier material de hasta nivel 7. Puede blandirse como arma media a una mano o como arma pesada a dos manos (4 o 6 puntos de daño). Ignora 3 puntos de la Armadura de un objetivo (excepto de campos de fuerza).</p>",
+    "notas": "requiere ambas manos, ignora 3 puntos de Armadura"
+  },
+  "6lPujBbHg7haNvbP": {
+    "en": {
+      "nombre": "Plasma saber, medium",
+      "texto": "<p>Produces a 1 m (3 foot) blade of sun-hot plasma that cuts through any material of up to level 7. Can be wielded as either a medium weapon in one hand or as a heavy weapon in two hands (4 damage or 6 damage). It ignores 3 points of a target&rsquo;s Armor (except from force fields).</p>",
+      "notas": "ignores 3 points of Armor"
+    },
+    "nombre": "Sable de plasma, medio",
+    "texto": "<p>Produce una hoja de 1 m [3 pies] de plasma caliente como el sol que corta cualquier material de hasta nivel 7. Puede blandirse como arma media a una mano o como arma pesada a dos manos (4 o 6 puntos de daño). Ignora 3 puntos de la Armadura de un objetivo (excepto de campos de fuerza).</p>",
+    "notas": "ignora 3 puntos de Armadura"
+  },
+  "K8LrVutLvaRwBykq": {
+    "en": {
+      "nombre": "Power fist",
+      "texto": "<p>Power-assist gauntlet; medium weapon (but inflicts 6 points of damage from power-assist). Level 3.</p>"
+    },
+    "nombre": "Puño eléctrico",
+    "texto": "<p>Guantelete servoasistido; arma media (pero inflige 6 puntos de daño gracias a la servoasistencia). Nivel 3.</p>"
+  },
+  "xjviCkv7gCoy1ZcV": {
+    "en": {
+      "nombre": "Pulse laser gun",
+      "notas": "rapid-fire weapon"
+    },
+    "nombre": "Pistola láser de pulsos",
+    "notas": "arma de disparo rápido"
+  },
+  "kRRPeJSR5nBX7Nd2": {
+    "en": {
+      "nombre": "Rail gun",
+      "texto": "<p>Long-barreled rifle with computer sight assistance fires magnetically accelerated slugs; heavy-plus weapon (8 points of damage, both hands), range is 3,050 m (10,000 feet). Level 5.</p>",
+      "notas": "requires both hands"
+    },
+    "nombre": "Cañón de riel",
+    "texto": "<p>Rifle de cañón largo con mira asistida por ordenador que dispara proyectiles acelerados magnéticamente; arma extra pesada (8 puntos de daño, ambas manos), alcance de 3050 m [10000 pies]. Nivel 5.</p>",
+    "notas": "requiere ambas manos"
+  },
+  "ztzW5SA3EfXR1zhu": {
+    "en": {
+      "nombre": "Stunring",
+      "texto": "<p>As @UUID[Compendium.cyphersystem-compendium.weapons-sci-fi.qErMuZdwnHVPLCm7]{stunstick}, but light weapon (difficulty of attack is eased) worn as a set of two rings on the same hand; punch target to use.</p>"
+    },
+    "nombre": "Aturdidor",
+    "texto": "<p>Como el @UUID[Compendium.cyphersystem-compendium.weapons-sci-fi.qErMuZdwnHVPLCm7]{stunstick}, pero arma ligera (se alivia la dificultad de ataque); se lleva como un conjunto de dos anillos en la misma mano; golpea al objetivo para usarlo.</p>"
+  },
+  "qErMuZdwnHVPLCm7": {
+    "en": {
+      "nombre": "Stunstick",
+      "texto": "<p>Nightstick-like form factor; medium weapon (variable setting: 0, 2, 4, or 6 points of damage; if setting is set to 2 or fewer hit points, human-sized target or smaller loses their next turn). Level 3.</p>"
+    },
+    "nombre": "Bastón aturdidor",
+    "texto": "<p>De forma similar a una porra; arma media (ajuste variable: 0, 2, 4 o 6 puntos de daño; si el ajuste es 2 o menos puntos de Salud, el objetivo de tamaño humano o menor pierde su siguiente turno). Nivel 3.</p>"
+  },
+  "RODaeYaM5Sl86jol": {
+    "en": {
+      "nombre": "Vacuum handgun, heavy",
+      "texto": "<p>As @UUID[Compendium.cyphersystem-compendium.weapons-modern.TiBhD7UEqWItJVOc]{contemporary handgun}, but uses special rounds designed to fire in a zero-oxygen environment, and that are self-propelling so firing this gun in zero or low gravity doesn&rsquo;t spin wielder backward. Level 3.</p>",
+      "notas": "requires both hands"
+    },
+    "nombre": "Pistola de vacío, pesada",
+    "texto": "<p>Como una @UUID[Compendium.cyphersystem-compendium.weapons-modern.TiBhD7UEqWItJVOc]{pistola convencional}, pero utiliza balas especiales diseñadas para disparar en un entorno sin oxígeno, y que se autopropulsan, por lo que disparar esta arma en gravedad cero o baja no hace retroceder al portador. Nivel 3.</p>",
+    "notas": "requiere ambas manos"
+  },
+  "X3UYf3u2WeAUETNE": {
+    "en": {
+      "nombre": "Vacuum rifle, assault",
+      "texto": "<p>As @UUID[Compendium.cyphersystem-compendium.weapons-modern.6r112wF81Zs3yeNe]{contemporary assault rifle}, but uses special rounds designed to fire in a zero-oxygen environment, and that are self-propelling so firing this assault rifle in zero or law gravity doesn&rsquo;t spin wielder backward. Level 3.</p>",
+      "notas": "requires both hands, rapid-fire weapon"
+    },
+    "nombre": "Rifle de vacío, asalto",
+    "texto": "<p>Como el @UUID[Compendium.cyphersystem-compendium.weapons-modern.6r112wF81Zs3yeNe]{rifle de asalto contemporáneo}, pero utiliza balas especiales diseñadas para disparar en un entorno de oxígeno cero, y que son autopropulsadas por lo que disparar este rifle de asalto en gravedad cero o baja no hace girar al portador hacia atrás. Nivel 3.</p>",
+    "notas": "requiere ambas manos, arma de disparo rápido"
+  }
+}

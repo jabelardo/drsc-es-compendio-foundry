@@ -1,0 +1,36 @@
+{
+  "Tvvpp1L5F3sw3999": {
+    "en": {
+      "nombre": "Kevlar vest",
+      "texto": "<p>Functions as medium armor (+2 Armor). Level 3.</p>"
+    },
+    "nombre": "Chaleco de kevlar",
+    "texto": "<p>Funciona como armadura media (+2 Armadura). Nivel 3.</p>"
+  },
+  "gwPnvp7McesS3NUR": {
+    "en": {
+      "nombre": "Leather jacket",
+      "texto": "<p>Functions as light armor (+1 Armor). Level 2.</p>"
+    },
+    "nombre": "Chaqueta de cuero",
+    "texto": "<p>Funciona como armadura ligera (+1 Armadura). Nivel 2.</p>"
+  },
+  "tLUMEDBAJJH6sFAg": {
+    "en": {
+      "nombre": "Military body armor",
+      "texto": "<p>Functions as heavy armor (+3 Armor). Level 4.</p>"
+    },
+    "nombre": "Armadura militar",
+    "texto": "<p>Funciona como una armadura pesada (+3 Armadura). Nivel 4.</p>"
+  },
+  "AqT96NV9XXl8iNye": {
+    "en": {
+      "nombre": "Military body armor, light",
+      "texto": "<p>Functions as medium armor (+2 Armor), encumbers as light armor. Level 4.</p>",
+      "notas": "encumbers as light armor"
+    },
+    "nombre": "Armadura militar ligera",
+    "texto": "<p>Funciona como armadura media (+2 Armadura), estorba como armadura ligera. Nivel 4.</p>",
+    "notas": "estorba como armadura ligera"
+  }
+}

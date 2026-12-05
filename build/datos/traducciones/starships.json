@@ -1,0 +1,312 @@
+{
+  "SbCnPYjsEaR4YeMr": {
+    "en": {
+      "nombre": "Battleship"
+    },
+    "nombre": "Acorazado"
+  },
+  "hJVQYSldjKDXXeMa": {
+    "en": {
+      "nombre": "Car, temporal/dimensional",
+      "texto": "<p>As contemporary @UUID[Compendium.cyphersystem-compendium.vehicles.R4EC7dNajQnkXsfF]{utility car} or @UUID[Compendium.cyphersystem-compendium.vehicles.d5xp1l8px98GQIbQ]{sports car}, but once moving can transition into another preset dimension or time. Enormous power requirements require recharge period of several days between each use.</p>"
+    },
+    "nombre": "Automóvil, temporal/dimensional",
+    "texto": "<p>Como un @UUID[Compendium.cyphersystem-compendium.vehicles.R4EC7dNajQnkXsfF]{automóvil utilitario} o @UUID[Compendium.cyphersystem-compendium.vehicles.d5xp1l8px98GQIbQ]{automóvil deportivo} contemporáneo, pero una vez en movimiento puede hacer la transición a otra dimensión o tiempo preestablecidos. Sus enormes necesidades energéticas requieren un periodo de recarga de varios días entre cada uso.</p>"
+  },
+  "2Cuo9MpDalEzoM6i": {
+    "en": {
+      "nombre": "Cruiser"
+    },
+    "nombre": "Crucero"
+  },
+  "VnuOA2DaCxfv8wgc": {
+    "en": {
+      "nombre": "Dagger fighter",
+      "texto": "<p>A bare-bones, single-occupant fighter with a single weapon system that fires blasters. Dagger fighters cannot move between stars (though as fantastic craft, can move between planets), and require a larger carrier for FTL movement, such as a capital class starship with suitable docking bays.</p>"
+    },
+    "nombre": "Caza dagger",
+    "texto": "<p>Un caza básico de un solo ocupante con un único sistema de armas que dispara blásters. Los cazas dagger no pueden moverse entre estrellas (aunque, como naves fantásticas, pueden moverse entre planetas) y necesitan un vehículo mayor para el movimiento superlumínico, como una nave estelar de clase capital con bahías de acoplamiento adecuadas.</p>"
+  },
+  "f14c7pV1Cc89BEgg": {
+    "en": {
+      "nombre": "Fighter"
+    },
+    "nombre": "Cazador"
+  },
+  "RsHhdbOFUEkKCJUW": {
+    "en": {
+      "nombre": "Freighter",
+      "texto": "<p>Leve 4 for defense.</p>"
+    },
+    "nombre": "Carguero",
+    "texto": "<p>Nivel 4 para defensa.</p>"
+  },
+  "rrkSDY696W28w7T6": {
+    "en": {
+      "nombre": "Frigate"
+    },
+    "nombre": "Fragata"
+  },
+  "fVONSqs8b0R9SZeO": {
+    "en": {
+      "nombre": "Gate, galactic",
+      "texto": "<p>As @UUID[Compendium.cyphersystem-compendium.starships.lscCScMlxSrKKz4l]{planetary gate}, but six times as large and connects gate structures that lie between locations within a single galaxy.</p>"
+    },
+    "nombre": "Puerta, galáctica",
+    "texto": "<p>Como la @UUID[Compendium.cyphersystem-compendium.starships.lscCScMlxSrKKz4l]{puerta planetaria}, pero seis veces más grande y conecta estructuras de puerta situadas entre lugares de una misma galaxia.</p>"
+  },
+  "rIjZnvnTMfNvOvMq": {
+    "en": {
+      "nombre": "Gate, interdimensional",
+      "texto": "<p>As @UUID[Compendium.cyphersystem-compendium.starships.lscCScMlxSrKKz4l]{planetary gate}, but connects gate structures that lie in alternate dimensions.</p>"
+    },
+    "nombre": "Puerta, interdimensional",
+    "texto": "<p>Como la @UUID[Compendium.cyphersystem-compendium.starships.lscCScMlxSrKKz4l]{puerta planetaria}, pero conecta estructuras de puerta situadas en dimensiones alternativas.</p>"
+  },
+  "JZQKm4R8QifcBKfX": {
+    "en": {
+      "nombre": "Gate, intergalactic",
+      "texto": "<p>As @UUID[Compendium.cyphersystem-compendium.starships.lscCScMlxSrKKz4l]{planetary gate}, but six times as large and connects gate structures that lie between locations in different galaxies across the entire breadth of the universe.</p>"
+    },
+    "nombre": "Puerta, intergaláctica",
+    "texto": "<p>Como la @UUID[Compendium.cyphersystem-compendium.starships.lscCScMlxSrKKz4l]{puerta planetaria}, pero seis veces más grande y conecta estructuras de puertas que se encuentran entre ubicaciones en diferentes galaxias a lo largo de todo el universo.</p>"
+  },
+  "Ot0sy0d7K0duzIGZ": {
+    "en": {
+      "nombre": "Gate, interplanetary",
+      "texto": "<p>As @UUID[Compendium.cyphersystem-compendium.starships.lscCScMlxSrKKz4l]{planetary gate}, but twice as large and connects gate structures that lie between locations within a single solar system.</p>"
+    },
+    "nombre": "Puerta, interplanetaria",
+    "texto": "<p>Como la @UUID[Compendium.cyphersystem-compendium.starships.lscCScMlxSrKKz4l]{puerta planetaria}, pero el doble de grande y conecta estructuras de puerta que se encuentran entre ubicaciones de un mismo sistema solar.</p>"
+  },
+  "lscCScMlxSrKKz4l": {
+    "en": {
+      "nombre": "Gate, planetary",
+      "texto": "<p>A free-standing ring or horizontal circular pad up to 9 m (30 feet) in diameter in/over which a spherical event horizon forms, allowing one-way travel to another location on the planet, orbiting moon, or orbiting space station with similar gate structure. Once the event horizon collapses (after several minutes up to an hour), travel back to the original gate is possible by initiating a second event horizon, though power reserves usually take several hours or more to build up to support each new wormhole opening.</p>"
+    },
+    "nombre": "Puerta, planetaria",
+    "texto": "<p>Portal en forma de anillo o plataforma circular horizontal de hasta 9 m [30 pies] de diámetro en/sobre el que se forma un horizonte de sucesos esférico que permite viajar en un solo sentido a otro lugar del planeta, la luna en órbita o la estación espacial en órbita con una estructura de puerta similar. Una vez que el horizonte de sucesos se colapsa (tras varios minutos o hasta una hora), es posible volver a la puerta original iniciando un segundo horizonte de sucesos, aunque las reservas de energía suelen tardar varias horas o más en acumularse para soportar la apertura de cada nuevo agujero de gusano.</p>"
+  },
+  "03ZMzWk2enmHlj7o": {
+    "en": {
+      "nombre": "Gate, star",
+      "texto": "<p>As @UUID[Compendium.cyphersystem-compendium.starships.lscCScMlxSrKKz4l]{planetary gate}, but four times as large and connects gate structures that lie between locations within a few thousand light-years.</p>"
+    },
+    "nombre": "Puerta, estelar",
+    "texto": "<p>Como la @UUID[Compendium.cyphersystem-compendium.starships.lscCScMlxSrKKz4l]{puerta planetaria}, pero cuatro veces más grande y conecta estructuras de puerta situadas en un radio de unos pocos miles de años luz.</p>"
+  },
+  "1QmIZUO93276WVip": {
+    "en": {
+      "nombre": "Interceptor"
+    },
+    "nombre": "Interceptor"
+  },
+  "YcAwe4LvUG9bbkH2": {
+    "en": {
+      "nombre": "Matrix, temporal",
+      "texto": "<p>An arbitrarily shaped vehicle or structure, bigger on the inside than out, that allows a pilot to travel into different locations in time and space, though arbitrary destinations are sometimes achieved despite apparent navigation successes by the pilot. Enormous power requirements require recharge period of several days between each use.</p>"
+    },
+    "nombre": "Matriz, temporal",
+    "texto": "<p>Vehículo o estructura de forma arbitraria, más grande por dentro que por fuera, que permite a un piloto viajar a diferentes lugares en el tiempo y el espacio, aunque a veces se alcanzan destinos arbitrarios a pesar de los aparentes éxitos de navegación del piloto. Sus grandes requisitos de energía requieren un periodo de recarga de varios días entre cada uso.</p>"
+  },
+  "3lnem6o9DMP23QIm": {
+    "en": {
+      "nombre": "Microcapsule",
+      "texto": "<p>As @UUID[Compendium.cyphersystem-compendium.starships.rfVIItekkrXPmojH]{space capsule}, but smaller. Limited fusion drive allows movement within a given area of space, but a microcapsule usually doesn&rsquo;t have enough fuel to move between planets. External manipulators allow the pilot to attempt repair and construction tasks without exiting the vehicle.</p>"
+    },
+    "nombre": "Microcápsula",
+    "texto": "<p>Como la @UUID[Compendium.cyphersystem-compendium.starships.rfVIItekkrXPmojH]{cápsula espacial}, pero más pequeña. El propulsor de fusión limitado permite el movimiento dentro de un área determinada del espacio, pero una microcápsula no suele tener suficiente combustible para desplazarse entre planetas. Los manipuladores externos permiten al piloto realizar tareas de reparación y construcción sin salir del vehículo.</p>"
+  },
+  "GpwGLLYWjvxWh0gG": {
+    "en": {
+      "nombre": "Microcapsule, fighter (dart)",
+      "texto": "<p>As @UUID[Compendium.cyphersystem-compendium.starships.3lnem6o9DMP23QIm]{microcapsule}, but with a laser cannon weapon system capable of targeting another craft.</p>"
+    },
+    "nombre": "Microcápsula, caza (dart)",
+    "texto": "<p>Como la @UUID[Compendium.cyphersystem-compendium.starships.3lnem6o9DMP23QIm]{microcápsula}, pero con un sistema de armas de cañón láser capaz de apuntar a otra nave.</p>"
+  },
+  "pnQGfObMG0LBi2il": {
+    "en": {
+      "nombre": "Rocket, heavy-lift launch",
+      "texto": "<p>Provides access to low orbit and beyond for a cargo of up to 45,350 kg (100,000 pounds) through the coordinated efforts of dozens of engineers and controllers operating and monitoring the vehicle from another location. Extremely limited maneuverability; a detachable space capsule allows for transfer of crew or cargo to orbiting craft or stations from the launch vehicle after ascent. Craft is partially re-usable in that the booster rockets autonomously return to designated pads where they can be refurbished and refueled.</p>"
+    },
+    "nombre": "Cohete de lanzamiento de carga pesada",
+    "texto": "<p>Proporciona acceso a la órbita baja y más allá para una carga de hasta 45.350 kg [100.000 libras] mediante esfuerzos coordinados de docenas de ingenieros y controladores que operan y supervisan el vehículo desde otro lugar. Maniobrabilidad extremadamente limitada; una cápsula espacial desmontable permite transferir tripulación o carga a naves o estaciones en órbita desde el vehículo de lanzamiento tras el ascenso. La nave es parcialmente reutilizable, ya que los cohetes propulsores regresan de forma autónoma a las plataformas designadas, donde pueden ser reacondicionados y repostados.</p>"
+  },
+  "TDZmIw5yQRmk2lvx": {
+    "en": {
+      "nombre": "Shuttle, launch",
+      "texto": "<p>As @UUID[Compendium.cyphersystem-compendium.starships.pnQGfObMG0LBi2il]{heavy-lift launch} vehicle, except the main craft can re-enter an atmosphere after delivering a payload and land aerodynamically as a fixed wing craft. Much greater maneuverability than a launch vehicle, both in space and in the air on re-entry, though all piloting tasks are hindered. Refurbishment means essentially rebuilding the spacecraft, and is a process of many months and another priceless expenditure in cost.</p>"
+    },
+    "nombre": "Transbordador, lanzamiento",
+    "texto": "<p>Como un @UUID[Compendium.cyphersystem-compendium.starships.pnQGfObMG0LBi2il]{cohete de lanzamiento de carga pesada}, salvo que la nave principal puede volver a entrar en la atmósfera tras entregar una carga útil y aterrizar aerodinámicamente como una nave de ala fija. Maniobrabilidad muy superior a la de un cohete de lanzamiento, tanto en el espacio como en el aire durante la reentrada, aunque todas las tareas de pilotaje se ven obstaculizadas. El reacondicionamiento significa esencialmente reconstruir la nave espacial, y es un proceso de muchos meses y otro gasto invaluable en coste.</p>"
+  },
+  "BpoL3dWngxgxoiBe": {
+    "en": {
+      "nombre": "Skyhook",
+      "texto": "<p>Heavy rotating space station orbiting a moon or planet that extends two massive tethers opposite each other, so that one tether periodically dips deep into the atmosphere close to the surface. At this point, payloads are hooked to the end of the cable as the tether passes, and are then flung into orbit by the station&rsquo;s massive rotation. The skyhook can decelerate and safely de-orbit other payloads in the same way.</p>"
+    },
+    "nombre": "Skyhook",
+    "texto": "<p>Estación espacial pesada giratoria en órbita alrededor de una luna o planeta que extiende dos enormes anclajes uno frente al otro, de modo que uno de los anclajes se sumerge periódicamente en la atmósfera cerca de la superficie. En este punto, las cargas útiles se enganchan al extremo del cable a medida que pasa el anclaje y son lanzadas a la órbita por la rotación masiva de la estación. El skyhook puede desacelerar y poner en órbita de forma segura otras cargas útiles del mismo modo.</p>"
+  },
+  "rfVIItekkrXPmojH": {
+    "en": {
+      "nombre": "Space capsule",
+      "texto": "<p>Sealed capsule delivered into space by a launch vehicle or shuttle, carries a crew of up to seven or a payload of up to 6,000 kg (13,000 pounds); once delivered into a microgravity environment, becomes a free-flying spacecraft with limited maneuverability, though all piloting tasks are hindered and propellant must be renewed every ten hours of use. Capable of safely returning crew and cargo back down a gravity well though a fiery reentry process that lands the capsule in water for recovery by watercraft.</p>"
+    },
+    "nombre": "Cápsula espacial",
+    "texto": "<p>Cápsula sellada lanzada al espacio por un vehículo lanzador o un transbordador, transporta una tripulación de hasta siete personas o una carga útil de hasta 6.000 kg [13.000 libras]; una vez en un entorno de microgravedad, se convierte en una nave espacial de vuelo libre con maniobrabilidad limitada, aunque todas las tareas de pilotaje se ven obstaculizadas y el propulsor debe renovarse cada diez horas de uso. Es capaz de devolver con seguridad a la tripulación y la carga a un pozo gravitatorio mediante un proceso de reentrada ardiente que hace aterrizar la cápsula en el agua para su recuperación en una embarcación.</p>"
+  },
+  "AEoGixldwvq52h8E": {
+    "en": {
+      "nombre": "Space elevator",
+      "texto": "<p>Tether anchored to the surface of a moon or planet that extends into space along which vehicles can travel, granting access to and from orbital space. A counterweight space station exists at the far end of the tether in what is essentially geostationary orbit.</p>"
+    },
+    "nombre": "Ascensor espacial",
+    "texto": "<p>Amarre anclado a la superficie de una luna o planeta que se extiende en el espacio a lo largo del cual pueden viajar vehículos, permitiendo el acceso desde y hacia el espacio orbital. En el extremo más alejado del anclaje existe una estación espacial de contrapeso en una órbita esencialmente geoestacionaria.</p>"
+  },
+  "pt1qQMZ9JMo2QPIR": {
+    "en": {
+      "nombre": "Spacecraft, corvette class",
+      "texto": "<p>A small warship spacecraft designed for high-G maneuvers, including use of high-G chemical amelioration for a crew of up to fifteen people. Features four weapon systems, including one laser cannon capable of targeting other craft, one torpedo battery, and one superior weapon system in the form of a gauss cannon. Able to move interplanetary distances with advanced variable dynamic ion propulsion. Can land and take off from lowgravity moons and dwarf planets.</p>"
+    },
+    "nombre": "Nave espacial, clase corbeta",
+    "texto": "<p>Una pequeña nave espacial de guerra diseñada para maniobras de alta gravedad, incluido el uso de mitigadores químicos de alta gravedad para una tripulación de hasta quince personas. Dispone de cuatro sistemas de armamento, incluyendo un cañón láser capaz de apuntar a otras naves, una batería de torpedos y un sistema de armamento superior en forma de cañón gauss. Capaz de desplazarse distancias interplanetarias con propulsión iónica dinámica variable avanzada. Puede aterrizar y despegar de lunas de baja gravedad y planetas enanos.</p>"
+  },
+  "XKtlwBelfgv4nMMN": {
+    "en": {
+      "nombre": "Spacecraft, destroyer class",
+      "texto": "<p>As @UUID[Compendium.cyphersystem-compendium.starships.pt1qQMZ9JMo2QPIR]{corvette spacecraft}, but four times as large, allowing four times the crew and ten weapon systems (including two superior weapon systems). Possesses superior defenses. Often utilized to escort larger vessels in a space fleet or battle group and defend them against swarms of smaller attackers. Includes bays for two fireteams of six microcapsule fighters (darts).</p>"
+    },
+    "nombre": "Nave espacial, clase destructor",
+    "texto": "<p>Como la @UUID[Compendium.cyphersystem-compendium.starships.pt1qQMZ9JMo2QPIR]{nave espacial corbeta}, pero cuatro veces más grande, lo que permite cuatro veces más tripulación y diez sistemas de armas (incluidos dos sistemas de armas superiores). Posee defensas superiores. A menudo se utiliza para escoltar a naves más grandes en una flota espacial o grupo de batalla y defenderlas contra enjambres de atacantes más pequeños. Incluye bahías para dos equipos de seis microcápsulas caza (darts).</p>"
+  },
+  "AlZsFIXEGXRMyxQM": {
+    "en": {
+      "nombre": "Spacecraft, dragonfly class",
+      "texto": "<p>Has the planetary launch and reentry capabilities of a spaceplane, but is more expansive, able to house a live-in crew of about a dozen people and over 45,350 kg (100,000 pounds) of cargo, with interplanetary (as opposed to merely orbital) range. Life-support lasts three months before restocking supplies is required. The ship includes a bridge, crew quarters, engineering, an impressively large cargo bay, and a bay containing one microcapsule. May have one weapon system.</p>"
+    },
+    "nombre": "Nave espacial, clase dragonfly",
+    "texto": "<p>Tiene las capacidades de lanzamiento y reentrada planetaria de un avión espacial, pero es más amplia, capaz de albergar una tripulación de una docena de personas y más de 45.350 kg [100.000 libras] de carga, con alcance interplanetario (en lugar de meramente orbital). El soporte vital dura tres meses antes de que sea necesario reponer suministros. La nave incluye un puente, alojamientos para la tripulación, ingeniería, un hangar de carga impresionantemente grande y un hangar que contiene una microcápsula. Puede tener un sistema de armamento.</p>"
+  },
+  "IaByiikQlruVeMQJ": {
+    "en": {
+      "nombre": "Spacecraft, dreadnaught",
+      "texto": "<p>As @UUID[Compendium.cyphersystem-compendium.starships.pt1qQMZ9JMo2QPIR]{corvette spacecraft}, but ten times as large, allowing ten times the crew and twenty weapon systems (including five superior weapon systems). Often utilized to escort larger vessels in a space fleet or battle group and defend them against swarms of smaller attackers. Includes bays for a squadron of fifteen darts and a fireteam of three combat spaceplanes.</p>"
+    },
+    "nombre": "Nave espacial, acorazado",
+    "texto": "<p>Como la @UUID[Compendium.cyphersystem-compendium.starships.pt1qQMZ9JMo2QPIR]{nave espacial corbeta}, pero diez veces más grande, lo que permite diez veces más tripulación y veinte sistemas de armas (incluidos cinco sistemas de armas superiores). A menudo se utiliza para escoltar a naves más grandes en una flota espacial o grupo de batalla y defenderlas contra enjambres de atacantes más pequeños. Incluye bahías para un escuadrón de quince darts y un equipo de fuego de tres aviones espaciales de combate.</p>"
+  },
+  "3tbngyWvNp9idg3L": {
+    "en": {
+      "nombre": "Spacecraft, exploration class",
+      "texto": "<p>As @UUID[Compendium.cyphersystem-compendium.starships.AlZsFIXEGXRMyxQM]{dragonfly class spacecraft}, but larger and able to house a crew of about twenty-five people. Customized for exploration with extended range-sensing capabilities and onboard biological and geological labs (among others) for in situ analysis.</p>"
+    },
+    "nombre": "Nave espacial, clase exploración",
+    "texto": "<p>Como la @UUID[Compendium.cyphersystem-compendium.starships.AlZsFIXEGXRMyxQM]{nave espacial de clase dragonfly}, pero más grande y capaz de albergar una tripulación de unas veinticinco personas. Personalizada para la exploración con capacidades de detección de largo alcance y laboratorios biológicos y geológicos a bordo (entre otros) para análisis in situ.</p>"
+  },
+  "9fdAOBfm2lyMUUiQ": {
+    "en": {
+      "nombre": "Spacecraft, freighter",
+      "texto": "<p>A spacecraft designed to haul cargo between planets with a crew up of to 15. Freighter ships may be quite large, or at least haul cargo that is quite large, but these craft are bulky and not meant for quick changes in direction or combat; all maneuvering and combat tasks are hindered. Able to move interplanetary distances with advanced variable dynamic ion propulsion. Can land and take off from low-gravity moons and dwarf planets.</p>"
+    },
+    "nombre": "Nave espacial, carguero",
+    "texto": "<p>Nave espacial diseñada para transportar carga entre planetas con una tripulación de hasta 15 personas. Las naves de carga pueden ser bastante grandes, o al menos transportar carga bastante grande, pero estas naves son voluminosas y no están pensadas para cambios rápidos de dirección o combate; todas las tareas de maniobra y combate se ven obstaculizadas. Capaz de desplazarse distancias interplanetarias con propulsión iónica dinámica variable avanzada. Puede aterrizar y despegar de lunas de baja gravedad y planetas enanos.</p>"
+  },
+  "ioX2wDg5W6WRcPaB": {
+    "en": {
+      "nombre": "Spacecraft, racer",
+      "texto": "<p>A spacecraft designed only for speed and high-G maneuvers, with space for a single pilot (and maybe one passenger) in cradles fitted for high-G chemical amelioration, easing all piloting tasks by two steps. Travel times across limited interplanetary distances are halved in a racer. Mostly used for competition or as couriers.</p>"
+    },
+    "nombre": "Nave espacial, carrera",
+    "texto": "<p>Una nave espacial diseñada sólo para velocidad y maniobras de alta gravedad, con espacio para un solo piloto (y tal vez un pasajero) en nichos equipados con mitigadores químicos de alta gravedad, aliviando todas las tareas de pilotaje en dos grados. Los tiempos de viaje a través de distancias interplanetarias limitadas se reducen a la mitad en una nave de carreras. Se utilizan sobre todo en competición o como mensajeros.</p>"
+  },
+  "CwvRENnJ2b1acl4G": {
+    "en": {
+      "nombre": "Spacecraft, solar sail",
+      "texto": "<p>A spacecraft designed for long-haul research expeditions around the solar system with a crew of up to five or six, with individual pods designed for induced hibernation during double or triple normal travel times to extend provisions to last several years or longer. No external power is required; solar power provides the motive force. Usually unable to land or ascend from a planetary surface.</p>"
+    },
+    "nombre": "Nave espacial, vela solar",
+    "texto": "<p>Una nave espacial diseñada para expediciones de investigación de larga distancia alrededor del sistema solar con una tripulación de hasta cinco o seis personas, con cápsulas individuales diseñadas para la hibernación inducida durante el doble o el triple del tiempo de viaje normal a fin de extender las provisiones para que duren varios años o más. No se requiere energía externa; la energía solar proporciona la fuerza motriz. Por lo general, son incapaces de aterrizar o ascender desde una superficie planetaria.</p>"
+  },
+  "7tB0XhzA1frSGctu": {
+    "en": {
+      "nombre": "Spaceplane",
+      "texto": "<p>As @UUID[Compendium.cyphersystem-compendium.starships.TDZmIw5yQRmk2lvx]{launch shuttle} (contemporary), but fulfills the promise of launch (without boosters), operations and maneuverability in orbit, and reentry and landing on a planetary surface, all without need for massive refurbishment or colossal external network of controllers.</p>"
+    },
+    "nombre": "Avión espacial",
+    "texto": "<p>Como el @UUID[Compendium.cyphersystem-compendium.starships.TDZmIw5yQRmk2lvx]{transbordador de lanzamiento} (contemporáneo), pero cumple la promesa de lanzamiento (sin propulsores), operaciones y maniobrabilidad en órbita, y reentrada y aterrizaje en una superficie planetaria, todo ello sin necesidad de reacondicionamiento masivo ni de una colosal red externa de controladores.</p>"
+  },
+  "JomudcAhmZrkHc0C": {
+    "en": {
+      "nombre": "Spaceplane, combat (claw)",
+      "texto": "<p>As @UUID[Compendium.cyphersystem-compendium.starships.7tB0XhzA1frSGctu]{spaceplane}, but smaller (with room for a single pilot), fitted with two weapon systems: a laser cannon and one torpedo battery. To move between planets or further, a claw usually relies on a larger carrier or more fantastic means of transport.</p>"
+    },
+    "nombre": "Avión espacial, combate (claw)",
+    "texto": "<p>Como el @UUID[Compendium.cyphersystem-compendium.starships.7tB0XhzA1frSGctu]{avión espacial}, pero más pequeño (con espacio para un solo piloto), equipado con dos sistemas de armas: un cañón láser y una batería de torpedos. Para desplazarse entre planetas o más lejos, una claw suele depender de un portaaviones más grande o de medios de transporte más fantásticos.</p>"
+  },
+  "t1W2HKWsE4ApgLdD": {
+    "en": {
+      "nombre": "Starship, capital class",
+      "texto": "<p>As warship class starship, but over a hundred times larger, with room for over a few hundred crew. Ten weapon stations include five blaster cannons and five torpedo batteries. Four of these are superior weapons. Includes bays for two squadrons of fifteen dagger fighter starships.</p>"
+    },
+    "nombre": "Nave estelar, clase capital",
+    "texto": "<p>Como una nave estelar de clase warship, pero cien veces más grande, con espacio para varios cientos de tripulantes. Dispone de diez estaciones de armamento, que incluyen cinco cañones bláster y cinco baterías de torpedos. Cuatro de ellas son armas superiores. Incluye bahías para dos escuadrones de quince cazas dagger.</p>"
+  },
+  "hCdzCAwxlDpZibTX": {
+    "en": {
+      "nombre": "Starship, cargo/passenger",
+      "texto": "<p>A spacecraft designed to haul cargo (or passengers, or both) between stars with a crew up of to twenty-five. Cargo starships may be impressively massive, or at least haul cargo sections that are quite large, but these craft are bulky and not meant for quick changes in direction or combat; all maneuvering and combat tasks are hindered.</p>"
+    },
+    "nombre": "Nave estelar, carga/pasajeros",
+    "texto": "<p>Nave espacial diseñada para transportar carga (o pasajeros, o ambos) entre estrellas con una tripulación de hasta veinticinco personas. Las naves estelares de carga pueden ser impresionantemente masivas, o al menos transportar secciones de carga bastante grandes, pero estas naves son voluminosas y no están pensadas para cambios rápidos de dirección o combate; todas las tareas de maniobra y combate se ven obstaculizadas.</p>"
+  },
+  "r9aBDCgfXWjNMFv3": {
+    "en": {
+      "nombre": "Starship, discovery class",
+      "texto": "<p>A large research starship with quarters for crew and staff of up to 150 or more people. Has either centrifugal artificial gravity (or in a fantastic tech-rated setting, gravitic compensators providing shipboard gravity control). Primarily designed as a research and discovery vehicle, such starships also have three weapon systems, usually a couple of blaster cannons and a torpedo battery. Highly configurable, a discovery class ship could be converted for war with sufficient resources, granting it superior weapons.</p>"
+    },
+    "nombre": "Nave estelar, clase discovery",
+    "texto": "<p>Una gran nave estelar de investigación con alojamientos para la tripulación y el personal de hasta 150 personas o más. Dispone de gravedad artificial centrífuga (o, en un entorno de tecnología fantástica, compensadores gravitatorios que proporcionan control de la gravedad a bordo). Diseñadas principalmente como vehículos de investigación y descubrimiento, estas naves estelares también disponen de tres sistemas de armamento, normalmente un par de cañones bláster y una batería de torpedos. Altamente configurable, una nave de clase discovery podría convertirse para la guerra con los recursos suficientes, lo que le otorgaría un armamento superior.</p>"
+  },
+  "R5SkzK7wmtgmsBAW": {
+    "en": {
+      "nombre": "Starship, general purpose",
+      "texto": "<p>A small starship with room for only three to six crew plus an integrated ship AI able to handle many routine ship functions including navigation with FTL propulsion system. Designed for exploration of distant locations, salvage operations, and/or to act as a tug-craft for larger ships that need assistance. May possess a single weapon system such as a particle cannon.</p>"
+    },
+    "nombre": "Nave estelar, uso general",
+    "texto": "<p>Una pequeña nave estelar con espacio para sólo tres a seis tripulantes más una IA de nave integrada capaz de manejar muchas funciones rutinarias de la nave, incluida la navegación con sistema de propulsión superlumínico. Diseñada para la exploración de lugares distantes, operaciones de salvamento y/o para actuar como remolcador de naves mayores que necesiten ayuda. Puede poseer un único sistema de armamento, como un cañón de partículas.</p>"
+  },
+  "m0Cs8LQW1K3z44Wf": {
+    "en": {
+      "nombre": "Starship, omega class",
+      "texto": "<p>Three times as large again as a capital class starship, an omega class craft has over a thousand crew and over thirty weapon systems. Ten of these are superior weapons. Combined weapon fire can deal significant damage to a planetary surface, possibly destroying it. Includes bays for six squadrons of thirty dagger fighter starships.</p>"
+    },
+    "nombre": "Nave estelar, clase omega",
+    "texto": "<p>Tres veces más grande que una nave estelar de clase capital, una nave de clase omega tiene más de mil tripulantes y más de treinta sistemas de armas. Diez de ellos son armas superiores. El fuego combinado de las armas puede causar daños significativos a una superficie planetaria, posiblemente destruyéndola. Incluye bahías para seis escuadrones de treinta cazas dagger.</p>"
+  },
+  "PiI0Wl2Rnybf0qJN": {
+    "en": {
+      "nombre": "Starship, solo fighter",
+      "texto": "<p>A small double-occupant starship with two weapon systems that fire blasters. Minimum size vehicle capable of FTL travel.</p>"
+    },
+    "nombre": "Nave estelar, caza solitario",
+    "texto": "<p>Pequeña nave estelar con dos ocupantes y dos sistemas de armas que disparan blásters. Vehículo de tamaño más pequeño con capacidad de viaje superlumínico.</p>"
+  },
+  "keEF5nkPK7GvEzkv": {
+    "en": {
+      "nombre": "Starship, warship class",
+      "texto": "<p>A relatively small warship with gravitic compensators allowing for extreme maneuvering for a crew of up to fifty people, easing all piloting tasks. Six weapon stations include three blaster cannons and three torpedo batteries. Two of these systems are superior weapons. Includes bays for a fireteam of three dagger fighter starships.</p>"
+    },
+    "nombre": "Nave estelar, clase warship",
+    "texto": "<p>Una nave de guerra relativamente pequeña con compensadores gravitatorios que permiten maniobras extremas para una tripulación de hasta cincuenta personas, aliviando todas las tareas de pilotaje. Seis estaciones de armas incluyen tres cañones bláster y tres baterías de torpedos. Dos de estos sistemas son armas superiores. Incluye bahías para un equipo de fuego de tres cazas dagger.</p>"
+  },
+  "yHKBRxUAI9FN8lFB": {
+    "en": {
+      "nombre": "Wafercraft, exploration",
+      "texto": "<p>Miniaturized vehicle just large enough to contain thousands of tiny data flecks and sensor modules, designed to accelerate to 90% the speed of light by use of external launching laser beamed for many years. Data wafers contain encrypted personalities (human and/or AI) capable of gathering data on target solar systems after relative travel times of months (but decades in objective time).</p>"
+    },
+    "nombre": "Wafercraft, exploración",
+    "texto": "<p>Vehículo miniaturizado lo suficientemente grande como para contener miles de minúsculas wafers de datos y módulos sensores, diseñado para acelerar hasta el 90% de la velocidad de la luz mediante el uso de un láser de lanzamiento externo irradiado durante muchos años. Las wafers de datos contienen personalidades encriptadas (humanas y/o IA) capaces de recopilar datos sobre sistemas solares objetivo tras tiempos de viaje relativos de meses (pero décadas en tiempo objetivo).</p>"
+  }
+}

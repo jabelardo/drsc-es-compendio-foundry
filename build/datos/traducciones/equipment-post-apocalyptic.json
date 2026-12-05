@@ -1,0 +1,1648 @@
+{
+  "vy6ObsHSVSSoks2O": {
+    "en": {
+      "nombre": "Air compressor",
+      "texto": "<p>The right tool for the job provides an asset on repair and crafting tasks.</p>"
+    },
+    "nombre": "Compresor de aire",
+    "texto": "<p>La herramienta adecuada para el trabajo proporciona un recurso en las tareas de reparación y fabricación.</p>"
+  },
+  "Td8lnT2D0iCoidVo": {
+    "en": {
+      "nombre": "Ammo handloading tools",
+      "texto": "<p>Asset (and needed supplies) for creating ammunition.</p>"
+    },
+    "nombre": "Herramientas de recarga manual de munición",
+    "texto": "<p>Recurso (y los suministros necesarios) para fabricar munición.</p>"
+  },
+  "nWL6FSlMaAkkuGHO": {
+    "en": {
+      "nombre": "Ammunition cache",
+      "texto": "<p>100 shells or bullets for [[/r 1d6]] different weapons.</p>"
+    },
+    "nombre": "Alijo de munición",
+    "texto": "<p>100 cartuchos o balas para [[/r 1d6]] armas distintas.</p>"
+  },
+  "Ctz1eutVtvaszoUT": {
+    "en": {
+      "nombre": "Antacids, pills or chews",
+      "texto": "<p>Provides an asset to one qualifying healing-related task.</p>"
+    },
+    "nombre": "Antiácidos, en pastillas o masticables",
+    "texto": "<p>Proporciona un recurso en una tarea de curación relacionada.</p>"
+  },
+  "kyukJglerngxYyf9": {
+    "en": {
+      "nombre": "Anti-nausea, pills or liquid",
+      "texto": "<p>Provides an asset to one qualifying healing-related task.</p>"
+    },
+    "nombre": "Antináuseas, en pastillas o líquido",
+    "texto": "<p>Proporciona un recurso en una tarea de curación relacionada.</p>"
+  },
+  "Ar4AhJZVkZvthII9": {
+    "en": {
+      "nombre": "Antibiotic, spray or gel",
+      "texto": "<p>Provides an asset to one qualifying healing-related task.</p>"
+    },
+    "nombre": "Antibiótico, en espray o en gel",
+    "texto": "<p>Proporciona un recurso en una tarea de curación relacionada.</p>"
+  },
+  "rHO9qciIm6Hs2rBf": {
+    "en": {
+      "nombre": "Antihistamines, pills or salve",
+      "texto": "<p>Provides an asset to one qualifying healing-related task.</p>"
+    },
+    "nombre": "Antihistamínicos, en pastillas o en pomada",
+    "texto": "<p>Proporciona un recurso en una tarea de curación relacionada.</p>"
+  },
+  "X2xYZCWHGIV4YasJ": {
+    "en": {
+      "nombre": "Art supplies"
+    },
+    "nombre": "Material de bellas artes"
+  },
+  "VsD1cfXAWMlayLE2": {
+    "en": {
+      "nombre": "Baby food, jarred"
+    },
+    "nombre": "Potitos"
+  },
+  "HQSTGCHs8gBnUe9P": {
+    "en": {
+      "nombre": "Backpack"
+    },
+    "nombre": "Mochila"
+  },
+  "3rUqK0XgNfX67uAy": {
+    "en": {
+      "nombre": "Batteries",
+      "texto": "<p>4-pack, household (one use or rechargeable).</p>"
+    },
+    "nombre": "Pilas",
+    "texto": "<p>Paquete de 4, domésticas (de un solo uso o recargables).</p>"
+  },
+  "eRpczuvqSyvDATFo": {
+    "en": {
+      "nombre": "Batteries, 4 pack, household"
+    },
+    "nombre": "Pilas, paquete de 4, domésticas"
+  },
+  "uzk6m20rBLWamTZP": {
+    "en": {
+      "nombre": "Batteries, 4 pack, household (rechargeable)"
+    },
+    "nombre": "Pilas, paquete de 4, domésticas (recargables)"
+  },
+  "InDU46HmkXeI0oNV": {
+    "en": {
+      "nombre": "Battery, car (12V)"
+    },
+    "nombre": "Batería de coche (12 V)"
+  },
+  "Jbv84dFT5mSdUoPG": {
+    "en": {
+      "nombre": "Battery, portable power station (rechargeable)"
+    },
+    "nombre": "Estación de energía portátil (recargable)"
+  },
+  "ht6ZtMiotyzlZ4j2": {
+    "en": {
+      "nombre": "Beans, canned"
+    },
+    "nombre": "Legumbres en lata"
+  },
+  "cTYmAMrdVJOYKoog": {
+    "en": {
+      "nombre": "Beans, dried"
+    },
+    "nombre": "Legumbres secas"
+  },
+  "VLsywTJcSpbHMOKh": {
+    "en": {
+      "nombre": "Bicycle/skateboard/inline skates",
+      "texto": "<p>Use requires same attention as other vehicular movement.</p>"
+    },
+    "nombre": "Bicicleta, monopatín o patines en línea",
+    "texto": "<p>Usarlos requiere la misma atención que cualquier otro movimiento en vehículo.</p>"
+  },
+  "SuWaWj6YR1hErvy8": {
+    "en": {
+      "nombre": "Binoculars",
+      "texto": "<p>Provides an asset for perception tasks at range.</p>"
+    },
+    "nombre": "Prismáticos",
+    "texto": "<p>Proporciona un recurso para tareas de percepción a distancia.</p>"
+  },
+  "il6rp9rAfDVh1qH4": {
+    "en": {
+      "nombre": "Bivouac sack"
+    },
+    "nombre": "Saco de vivac"
+  },
+  "S6Wkf0GfjfA5gX3G": {
+    "en": {
+      "nombre": "Bolt cutters",
+      "texto": "<p>Cuts bolts, chains, bars, etc. of up to level 5.</p>"
+    },
+    "nombre": "Cortapernos",
+    "texto": "<p>Corta pernos, cadenas, barrotes, etc. de hasta nivel 5.</p>"
+  },
+  "9Nz2wIkWZgaJR9BO": {
+    "en": {
+      "nombre": "Book of rare stamps",
+      "texto": "<p>Stuff people thought was valuable in the before times.</p>"
+    },
+    "nombre": "Álbum de sellos raros",
+    "texto": "<p>Cosas que la gente consideraba valiosas en los tiempos de antes.</p>"
+  },
+  "0TLQL3qDFwrEXH3v": {
+    "en": {
+      "nombre": "Books",
+      "texto": "<p>[[/r 1d10]] books of fiction.</p>"
+    },
+    "nombre": "Libros",
+    "texto": "<p>[[/r 1d10]] libros de ficción.</p>"
+  },
+  "2mcA6ktFNBqeFb80": {
+    "en": {
+      "nombre": "Boots"
+    },
+    "nombre": "Botas"
+  },
+  "nvhvXRfvD0p1Xowh": {
+    "en": {
+      "nombre": "Bouillon cubes"
+    },
+    "nombre": "Pastillas de caldo"
+  },
+  "23lEAiua6TBQ7mGB": {
+    "en": {
+      "nombre": "Box of black permanent markers"
+    },
+    "nombre": "Caja de rotuladores permanentes negros"
+  },
+  "5CxrkBJDi8LJqTZF": {
+    "en": {
+      "nombre": "Broom or mop"
+    },
+    "nombre": "Escoba o fregona"
+  },
+  "Sb4j8aIe51dTbEZ5": {
+    "en": {
+      "nombre": "Bungee cords"
+    },
+    "nombre": "Pulpos elásticos"
+  },
+  "v8k3rKgCrkXdAO3e": {
+    "en": {
+      "nombre": "Can opener or can punch"
+    },
+    "nombre": "Abrelatas o punzón para latas"
+  },
+  "dmnJTSnJv4ZqQmVg": {
+    "en": {
+      "nombre": "Candle"
+    },
+    "nombre": "Vela"
+  },
+  "lJ8bTsRHFndRpIpZ": {
+    "en": {
+      "nombre": "Canned pasta"
+    },
+    "nombre": "Pasta en lata"
+  },
+  "epfwmu4nHgenyw8j": {
+    "en": {
+      "nombre": "Canteen"
+    },
+    "nombre": "Cantimplora"
+  },
+  "2wQIyUOT3Tl5EMQB": {
+    "en": {
+      "nombre": "Carabiner"
+    },
+    "nombre": "Mosquetón"
+  },
+  "s1X4yszJntfvaaAs": {
+    "en": {
+      "nombre": "Cereal, breakfast"
+    },
+    "nombre": "Cereales de desayuno"
+  },
+  "XhEPw2F0C0h9xe3n": {
+    "en": {
+      "nombre": "Chainsaw, gas, corded, or electric",
+      "texto": "<p>The right tool for the job provides an asset on repair and crafting tasks.</p>"
+    },
+    "nombre": "Motosierra, de gasolina, con cable o eléctrica",
+    "texto": "<p>La herramienta adecuada para el trabajo proporciona un recurso en las tareas de reparación y fabricación.</p>"
+  },
+  "mpX0AQwPlUrPpi17": {
+    "en": {
+      "nombre": "Cheese in wax"
+    },
+    "nombre": "Queso en cera"
+  },
+  "GHlyiwONYr9DCzVR": {
+    "en": {
+      "nombre": "Chemical",
+      "texto": "<p>Cleaning solution, fuel, paint, rat poison, solvents, industrial chemicals, etc.</p>"
+    },
+    "nombre": "Chatarra química",
+    "texto": "<p>Productos de limpieza, combustible, pintura, matarratas, disolventes, productos químicos industriales, etc.</p>"
+  },
+  "CtRtzUHby0K8VtWx": {
+    "en": {
+      "nombre": "Chocolate, dark"
+    },
+    "nombre": "Chocolate negro"
+  },
+  "0jH9keJ8ZvBx6YiL": {
+    "en": {
+      "nombre": "Circular saw, corded",
+      "texto": "<p>The right tool for the job provides an asset on repair and crafting tasks.</p>"
+    },
+    "nombre": "Sierra circular, con cable",
+    "texto": "<p>La herramienta adecuada para el trabajo proporciona un recurso en las tareas de reparación y fabricación.</p>"
+  },
+  "5FuQrXSs8tIPza4c": {
+    "en": {
+      "nombre": "Clamps",
+      "texto": "<p>The right tool for the job provides an asset on repair and crafting tasks.</p>"
+    },
+    "nombre": "Sargentos",
+    "texto": "<p>La herramienta adecuada para el trabajo proporciona un recurso en las tareas de reparación y fabricación.</p>"
+  },
+  "vnpNPUaAPeeMKtdt": {
+    "en": {
+      "nombre": "Climbing gear",
+      "texto": "<p>Asset for climbing task.</p>"
+    },
+    "nombre": "Equipo de escalada",
+    "texto": "<p>Recurso para las tareas de trepar.</p>"
+  },
+  "U85u9kY9SxCs6BkZ": {
+    "en": {
+      "nombre": "Coffee, instant"
+    },
+    "nombre": "Café soluble"
+  },
+  "pNCiO6vu3zIVDKOs": {
+    "en": {
+      "nombre": "Cold/flu treatment, pills or liquid",
+      "texto": "<p>Provides an asset to one qualifying healing-related task.</p>"
+    },
+    "nombre": "Tratamiento para el resfriado o la gripe, en pastillas o líquido",
+    "texto": "<p>Proporciona un recurso en una tarea de curación relacionada.</p>"
+  },
+  "F3nuC0oMp8rfneH3": {
+    "en": {
+      "nombre": "Cold-weather coat"
+    },
+    "nombre": "Abrigo para el frío"
+  },
+  "SJpiQT4MVjwUJwTV": {
+    "en": {
+      "nombre": "Condoms"
+    },
+    "nombre": "Preservativos"
+  },
+  "KkBb3hAWmjCEqbtN": {
+    "en": {
+      "nombre": "Construction",
+      "texto": "<p>Cinder blocks, lumber, siding, wiring, pipes, bricks, insulation, shingles, etc.</p>"
+    },
+    "nombre": "Chatarra de construcción",
+    "texto": "<p>Bloques de hormigón, madera, revestimientos, cableado, tuberías, ladrillos, aislante, tejas, etc.</p>"
+  },
+  "wq2X5ssFTWXdSbRh": {
+    "en": {
+      "nombre": "Consumer battery recharger"
+    },
+    "nombre": "Cargador de pilas doméstico"
+  },
+  "s9Y7HGOwnkRDYjlZ": {
+    "en": {
+      "nombre": "Crowbar"
+    },
+    "nombre": "Pata de cabra"
+  },
+  "snZN4zEuXLSzcGLt": {
+    "en": {
+      "nombre": "Crowbar",
+      "texto": "<p>Enables and eases tasks to force open stuck or barred doors.</p>"
+    },
+    "nombre": "Palanca",
+    "texto": "<p>Permite y alivia las tareas de forzar puertas atascadas o atrancadas.</p>"
+  },
+  "iUp6rDKE0HwHvR9P": {
+    "en": {
+      "nombre": "Designer wristwatch",
+      "texto": "<p>Stuff people thought was valuable in the before times.</p>"
+    },
+    "nombre": "Reloj de pulsera de diseño",
+    "texto": "<p>Cosas que la gente consideraba valiosas en los tiempos de antes.</p>"
+  },
+  "28ujC8tmEmQdviii": {
+    "en": {
+      "nombre": "Digital camera",
+      "texto": "<p>Functional, but without power or network connection, normally considered junk.</p>"
+    },
+    "nombre": "Cámara digital",
+    "texto": "<p>Funciona, pero sin energía ni conexión a la red normalmente se considera chatarra.</p>"
+  },
+  "KeEbcBvoif0JZvEp": {
+    "en": {
+      "nombre": "Drill, corded or battery",
+      "texto": "<p>The right tool for the job provides an asset on repair and crafting tasks.</p>"
+    },
+    "nombre": "Taladro, con cable o con batería",
+    "texto": "<p>La herramienta adecuada para el trabajo proporciona un recurso en las tareas de reparación y fabricación.</p>"
+  },
+  "GtPGWLJgZII11uDE": {
+    "en": {
+      "nombre": "Duct tape",
+      "texto": "<p>The right tool for the job provides an asset on repair and crafting tasks; counts as one load of construction junk.</p>"
+    },
+    "nombre": "Cinta americana",
+    "texto": "<p>La herramienta adecuada para el trabajo proporciona un recurso en las tareas de reparación y fabricación; cuenta como una carga de chatarra de construcción.</p>"
+  },
+  "7aLxnS6geqexOGEQ": {
+    "en": {
+      "nombre": "Ear plugs"
+    },
+    "nombre": "Tapones para los oídos"
+  },
+  "WlvtOJf2U3YsxePF": {
+    "en": {
+      "nombre": "Eggs, fresh"
+    },
+    "nombre": "Huevos frescos"
+  },
+  "F1C3WWMvlZKLzGpk": {
+    "en": {
+      "nombre": "Eggs, powdered"
+    },
+    "nombre": "Huevo en polvo"
+  },
+  "Hi1DKs5YVipSpa6K": {
+    "en": {
+      "nombre": "Electrician’s tape",
+      "texto": "<p>The right tool for the job provides an asset on repair and crafting tasks; counts as one load of construction junk.</p>"
+    },
+    "nombre": "Cinta aislante",
+    "texto": "<p>La herramienta adecuada para el trabajo proporciona un recurso en las tareas de reparación y fabricación; cuenta como una carga de chatarra de construcción.</p>"
+  },
+  "USv9eHe1RuEVu4XW": {
+    "en": {
+      "nombre": "Electronic",
+      "texto": "<p>Stereo, DVD/Blu ray player, smartphone, electric fan, printer, router, etc.</p>"
+    },
+    "nombre": "Chatarra electrónica",
+    "texto": "<p>Equipo de música, reproductor de DVD o Blu-ray, smartphone, ventilador eléctrico, impresora, router, etc.</p>"
+  },
+  "scjN6prJcEDkHGmo": {
+    "en": {
+      "nombre": "Energy bar"
+    },
+    "nombre": "Barrita energética"
+  },
+  "jwSAfjOsii8Qcyem": {
+    "en": {
+      "nombre": "Epoxy, metal welding",
+      "texto": "<p>The right tool for the job provides an asset on repair and crafting tasks; counts as one load of construction junk.</p>"
+    },
+    "nombre": "Resina epoxi para soldar metal",
+    "texto": "<p>La herramienta adecuada para el trabajo proporciona un recurso en las tareas de reparación y fabricación; cuenta como una carga de chatarra de construcción.</p>"
+  },
+  "LdLTuzIVKCp2FfmN": {
+    "en": {
+      "nombre": "Extension cord or power tree"
+    },
+    "nombre": "Alargador o regleta"
+  },
+  "COU2Fodjc82pCPyQ": {
+    "en": {
+      "nombre": "Firearm cache",
+      "texto": "<p>[[/r 1d6 + 4]] firearms; a mix of light, medium, and heavy weapons, each usually found with about 10 bullets or shells.</p>"
+    },
+    "nombre": "Alijo de armas de fuego",
+    "texto": "<p>[[/r 1d6 + 4]] armas de fuego; una mezcla de armas ligeras, medias y pesadas, cada una normalmente con unas 10 balas o cartuchos.</p>"
+  },
+  "gHIAuqmvJq1sZ5OI": {
+    "en": {
+      "nombre": "First aid kit",
+      "texto": "<p>Asset for twenty healing tasks before contents used up.</p>"
+    },
+    "nombre": "Botiquín de primeros auxilios",
+    "texto": "<p>Recurso para veinte tareas de curación antes de que se acabe el contenido.</p>"
+  },
+  "Q992tC6r3Ihtg0AT": {
+    "en": {
+      "nombre": "Fitness tracker",
+      "texto": "<p>Functional, but without power or network connection, normally considered junk.</p>"
+    },
+    "nombre": "Pulsera de actividad",
+    "texto": "<p>Funciona, pero sin energía ni conexión a la red normalmente se considera chatarra.</p>"
+  },
+  "0J6hedFMGOhSilCs": {
+    "en": {
+      "nombre": "Flashlight, battery and/or crank-powered"
+    },
+    "nombre": "Linterna, de pilas o de manivela"
+  },
+  "DhoZQggJVE5tcAZn": {
+    "en": {
+      "nombre": "Flour, other"
+    },
+    "nombre": "Otras harinas"
+  },
+  "ZKfnkKxGcNzOTTo2": {
+    "en": {
+      "nombre": "Flour, white"
+    },
+    "nombre": "Harina blanca"
+  },
+  "MKIAIL62Gr6Wo1WO": {
+    "en": {
+      "nombre": "Food cache",
+      "texto": "<p>Enough for five people for [[/r 1d20]] weeks.</p>"
+    },
+    "nombre": "Alijo de comida",
+    "texto": "<p>Suficiente para cinco personas durante [[/r 1d20]] semanas.</p>"
+  },
+  "RtkA0pgz5d53UK89": {
+    "en": {
+      "nombre": "Food, perishable",
+      "texto": "<p>Single helping of fruit, vegetable, recently slaughtered animal, etc.</p>"
+    },
+    "nombre": "Comida perecedera",
+    "texto": "<p>Una ración de fruta, verdura, un animal recién sacrificado, etc.</p>"
+  },
+  "XddZP07Cv1ByklOE": {
+    "en": {
+      "nombre": "Food, preserved",
+      "texto": "<p>Single can of food, water, or condiment, typically from before-times</p>"
+    },
+    "nombre": "Comida en conserva",
+    "texto": "<p>Una lata de comida, agua o condimento, normalmente de los tiempos de antes.</p>"
+  },
+  "kSz6JnkWtmv6lFrK": {
+    "en": {
+      "nombre": "Framed art",
+      "texto": "<p>Stuff people thought was valuable in the before times.</p>"
+    },
+    "nombre": "Cuadro enmarcado",
+    "texto": "<p>Cosas que la gente consideraba valiosas en los tiempos de antes.</p>"
+  },
+  "31E2fu1l2GJJcxud": {
+    "en": {
+      "nombre": "Fruit, canned"
+    },
+    "nombre": "Fruta en lata"
+  },
+  "h3ToIi0wSkVCUVSO": {
+    "en": {
+      "nombre": "Fruit, dried"
+    },
+    "nombre": "Fruta seca"
+  },
+  "RdAV09wX8Ik0E1Ot": {
+    "en": {
+      "nombre": "Fruit, fresh"
+    },
+    "nombre": "Fruta fresca"
+  },
+  "fJzKUqMYyQHpIeUx": {
+    "en": {
+      "nombre": "Game console",
+      "texto": "<p>Functional, but without power or network connection, normally considered junk.</p>"
+    },
+    "nombre": "Videoconsola",
+    "texto": "<p>Funciona, pero sin energía ni conexión a la red normalmente se considera chatarra.</p>"
+  },
+  "F5mVvVLDcx6aCFxk": {
+    "en": {
+      "nombre": "Game, physical (puzzle, board game, RPG)"
+    },
+    "nombre": "Juego físico (rompecabezas, juego de mesa, juego de rol)"
+  },
+  "g7ZsP8QRo5xMCDTc": {
+    "en": {
+      "nombre": "Gas mask",
+      "texto": "<p>Breathable air for four hours.</p>"
+    },
+    "nombre": "Máscara de gas",
+    "texto": "<p>Aire respirable durante cuatro horas.</p>"
+  },
+  "r1YlRlEdb9gsibfT": {
+    "en": {
+      "nombre": "Gasoline",
+      "texto": "<p>[[/r 2d6*10]]{2d6 × 10} gallons.</p>"
+    },
+    "nombre": "Gasolina",
+    "texto": "<p>[[/r 2d6*10]]{2d6 × 10} galones [2d6 × 38 l].</p>"
+  },
+  "Xs2DmzBN8U7QHgO5": {
+    "en": {
+      "nombre": "Generator (gas)"
+    },
+    "nombre": "Generador (de gasolina)"
+  },
+  "f5dORNuzBrFpSfP6": {
+    "en": {
+      "nombre": "Glass",
+      "texto": "<p>Vases, windows, bowls, decorative pieces, etc.</p>"
+    },
+    "nombre": "Chatarra de vidrio",
+    "texto": "<p>Jarrones, ventanas, cuencos, piezas decorativas, etc.</p>"
+  },
+  "orIBIF0AlTbc0PRv": {
+    "en": {
+      "nombre": "Glasses",
+      "texto": "<p>Corrects for different vision impairments.</p>"
+    },
+    "nombre": "Gafas graduadas",
+    "texto": "<p>Corrigen distintos problemas de visión.</p>"
+  },
+  "7sMtxLxTsUSe9wsO": {
+    "en": {
+      "nombre": "Glasses, readers"
+    },
+    "nombre": "Gafas de lectura"
+  },
+  "rno7i2YhRM4tPUke": {
+    "en": {
+      "nombre": "Gloves"
+    },
+    "nombre": "Guantes"
+  },
+  "AjtApQNrp8xLTx66": {
+    "en": {
+      "nombre": "Glue, wood, ceramic, or super",
+      "texto": "<p>The right tool for the job provides an asset on repair and crafting tasks; counts as one load of construction junk.</p>"
+    },
+    "nombre": "Cola para madera, para cerámica o pegamento instantáneo",
+    "texto": "<p>La herramienta adecuada para el trabajo proporciona un recurso en las tareas de reparación y fabricación; cuenta como una carga de chatarra de construcción.</p>"
+  },
+  "uL7OI2RULtyrrZ5E": {
+    "en": {
+      "nombre": "Gold eagle coin",
+      "texto": "<p>Stuff people thought was valuable in the before times.</p>"
+    },
+    "nombre": "Moneda de oro de diez dólares",
+    "texto": "<p>Cosas que la gente consideraba valiosas en los tiempos de antes.</p>"
+  },
+  "MXNA01Jle8RDmJyY": {
+    "en": {
+      "nombre": "Hammer",
+      "texto": "<p>The right tool for the job provides an asset on repair and crafting tasks.</p>"
+    },
+    "nombre": "Martillo",
+    "texto": "<p>La herramienta adecuada para el trabajo proporciona un recurso en las tareas de reparación y fabricación.</p>"
+  },
+  "D4iBfpBUnHy4QVid": {
+    "en": {
+      "nombre": "Handcuffs"
+    },
+    "nombre": "Esposas"
+  },
+  "aTFYzOr0kps9Mab7": {
+    "en": {
+      "nombre": "Hazmat suit",
+      "notas": "+2 Armor against chemical and radiation damage"
+    },
+    "nombre": "Traje de materiales peligrosos",
+    "notas": "+2 a la Armadura contra el daño químico y de radiación"
+  },
+  "NTaTSsTFW6doXRza": {
+    "en": {
+      "nombre": "Headphones, wireless or wired",
+      "texto": "<p>Functional, but without power or network connection, normally considered junk.</p>"
+    },
+    "nombre": "Auriculares, inalámbricos o con cable",
+    "texto": "<p>Funciona, pero sin energía ni conexión a la red normalmente se considera chatarra.</p>"
+  },
+  "Ujfb1S5gvAMs5IR5": {
+    "en": {
+      "nombre": "Heat gun, corded or battery",
+      "texto": "<p>The right tool for the job provides an asset on repair and crafting tasks.</p>"
+    },
+    "nombre": "Pistola de calor, con cable o con batería",
+    "texto": "<p>La herramienta adecuada para el trabajo proporciona un recurso en las tareas de reparación y fabricación.</p>"
+  },
+  "9he6h6QqiLFqovq5": {
+    "en": {
+      "nombre": "Heat gun, electric"
+    },
+    "nombre": "Pistola de calor eléctrica"
+  },
+  "IYAHYNhECZWw9FTM": {
+    "en": {
+      "nombre": "Home battery (often connected to solar)"
+    },
+    "nombre": "Batería doméstica (a menudo conectada a placas solares)"
+  },
+  "uUPzphzC5iKgVAv1": {
+    "en": {
+      "nombre": "Honey"
+    },
+    "nombre": "Miel"
+  },
+  "brfBDG6S6LSAm62D": {
+    "en": {
+      "nombre": "Horse",
+      "texto": "<p><span style=\"font-family: Signika, sans-serif\">Trained for riding (typically found with a few days of feed).</span></p>"
+    },
+    "nombre": "Caballo",
+    "texto": "<p><span style=\"font-family: Signika, sans-serif\">Entrenado para montar (normalmente se encuentra con forraje para unos días).</span></p>"
+  },
+  "cbz06JeBPO4vugAd": {
+    "en": {
+      "nombre": "Impact driver, corded or battery",
+      "texto": "<p>The right tool for the job provides an asset on repair and crafting tasks.</p>"
+    },
+    "nombre": "Atornillador de impacto, con cable o con batería",
+    "texto": "<p>La herramienta adecuada para el trabajo proporciona un recurso en las tareas de reparación y fabricación.</p>"
+  },
+  "QVFRo7pBgO1d2ni3": {
+    "en": {
+      "nombre": "Jewelry",
+      "texto": "<p>Stuff people thought was valuable in the before times.</p>"
+    },
+    "nombre": "Joyas",
+    "texto": "<p>Cosas que la gente consideraba valiosas en los tiempos de antes.</p>"
+  },
+  "AGwZuveo01yoGuCh": {
+    "en": {
+      "nombre": "Lantern, kerosene or battery"
+    },
+    "nombre": "Farol, de queroseno o de pilas"
+  },
+  "hPK7KRjbnbfYiUly": {
+    "en": {
+      "nombre": "Laptop",
+      "texto": "<p>Functional, but without power or network connection, normally considered junk.</p>"
+    },
+    "nombre": "Portátil",
+    "texto": "<p>Funciona, pero sin energía ni conexión a la red normalmente se considera chatarra.</p>"
+  },
+  "i68LXJCyXpdnrxbT": {
+    "en": {
+      "nombre": "Level",
+      "texto": "<p>The right tool for the job provides an asset on repair and crafting tasks.</p>"
+    },
+    "nombre": "Nivel",
+    "texto": "<p>La herramienta adecuada para el trabajo proporciona un recurso en las tareas de reparación y fabricación.</p>"
+  },
+  "HM4P3DFSi0yoPE6g": {
+    "en": {
+      "nombre": "Lever hoist/ratchet/come along",
+      "texto": "<p>The right tool for the job provides an asset on repair and crafting tasks.</p>"
+    },
+    "nombre": "Polipasto de palanca o trinquete",
+    "texto": "<p>La herramienta adecuada para el trabajo proporciona un recurso en las tareas de reparación y fabricación.</p>"
+  },
+  "px81JN31gjVvNRkw": {
+    "en": {
+      "nombre": "Lighter, butane"
+    },
+    "nombre": "Mechero de butano"
+  },
+  "kpeAnrFI4ckWsZz1": {
+    "en": {
+      "nombre": "Lighter (butane or electric)",
+      "texto": "<p>Depletes after [[/r 1d100]] uses (but may be refilled/recharged).</p>"
+    },
+    "nombre": "Mechero (de butano o eléctrico)",
+    "texto": "<p>Se agota tras [[/r 1d100]] usos (pero puede rellenarse o recargarse).</p>"
+  },
+  "bkadr7de4ASDO9jH": {
+    "en": {
+      "nombre": "Lighter, plasma"
+    },
+    "nombre": "Mechero de plasma"
+  },
+  "wZyt1sxoBcfl8X2Y": {
+    "en": {
+      "nombre": "Liquid bandage, spray or liquid",
+      "texto": "<p>Provides an asset to one qualifying healing-related task.</p>"
+    },
+    "nombre": "Apósito líquido, en espray o líquido",
+    "texto": "<p>Proporciona un recurso en una tarea de curación relacionada.</p>"
+  },
+  "8Bl5HKAwFx5au6fa": {
+    "en": {
+      "nombre": "Liquor"
+    },
+    "nombre": "Licor"
+  },
+  "caqoZf5H5PXlAN5N": {
+    "en": {
+      "nombre": "Magnifying glass"
+    },
+    "nombre": "Lupa"
+  },
+  "vQiiXzvITSrTvVV8": {
+    "en": {
+      "nombre": "Manual describing radiation remediation best practices"
+    },
+    "nombre": "Manual sobre buenas prácticas para la descontaminación radiactiva"
+  },
+  "EK7GSN3Cn0uJbLEZ": {
+    "en": {
+      "nombre": "Manual drill",
+      "texto": "<p>The right tool for the job provides an asset on repair and crafting tasks.</p>"
+    },
+    "nombre": "Taladro manual",
+    "texto": "<p>La herramienta adecuada para el trabajo proporciona un recurso en las tareas de reparación y fabricación.</p>"
+  },
+  "3XswI1KZvJMascvJ": {
+    "en": {
+      "nombre": "Mask, dust and particulates"
+    },
+    "nombre": "Mascarilla contra el polvo y las partículas"
+  },
+  "1iHeGPVEAb4jgg6Q": {
+    "en": {
+      "nombre": "Matches",
+      "texto": "<p>Single box or book.</p>"
+    },
+    "nombre": "Cerillas",
+    "texto": "<p>Una caja o un librillo.</p>"
+  },
+  "IFVcQ78LW5AstNJX": {
+    "en": {
+      "nombre": "Matches, windproof",
+      "texto": "<p>Single container (25 matches).</p>"
+    },
+    "nombre": "Cerillas a prueba de viento",
+    "texto": "<p>Un recipiente (25 cerillas).</p>"
+  },
+  "bZyPB9XU15AiKHz5": {
+    "en": {
+      "nombre": "Mayonnaise"
+    },
+    "nombre": "Mayonesa"
+  },
+  "uPnU2eioSY1RVaID": {
+    "en": {
+      "nombre": "Meat, canned"
+    },
+    "nombre": "Carne en lata"
+  },
+  "tgXpSQH1iwem1E2k": {
+    "en": {
+      "nombre": "Medical",
+      "texto": "<p>Syringes, IV pumps, defibrillators, microscopes, centrifuges, CT scanners, etc.</p>"
+    },
+    "nombre": "Chatarra médica",
+    "texto": "<p>Jeringuillas, bombas de infusión, desfibriladores, microscopios, centrifugadoras, escáneres de TAC, etc.</p>"
+  },
+  "SvcsaXda83Xwy5NV": {
+    "en": {
+      "nombre": "Medication, one bottle",
+      "texto": "<p>Pain relief, allergy, antacid, antibiotic, anti‑nausea, or another drug in a bottle.</p>"
+    },
+    "nombre": "Medicamento, un frasco",
+    "texto": "<p>Analgésico, antialérgico, antiácido, antibiótico, antináuseas u otro medicamento en frasco.</p>"
+  },
+  "wxdg0dQsfEzzpshl": {
+    "en": {
+      "nombre": "Medication, one pill",
+      "texto": "<p>Pain relief, allergy, antacid, antibiotic, anti-nausea, or another single drug pill.</p>"
+    },
+    "nombre": "Medicamento, una pastilla",
+    "texto": "<p>Analgésico, antialérgico, antiácido, antibiótico, antináuseas u otra pastilla.</p>"
+  },
+  "wuTlaiye9QHN37jN": {
+    "en": {
+      "nombre": "Metal",
+      "texto": "<p>Old playsets, grills, empty barrels, frying pan, metal siding, etc.</p>"
+    },
+    "nombre": "Chatarra de metal",
+    "texto": "<p>Viejos columpios, parrillas, barriles vacíos, sartenes, revestimientos metálicos, etc.</p>"
+  },
+  "21RgegpSego9Wwvs": {
+    "en": {
+      "nombre": "Milk, bottled/canned"
+    },
+    "nombre": "Leche embotellada o en lata"
+  },
+  "m7OZ9CCbDiTK8wKP": {
+    "en": {
+      "nombre": "Milk, fresh"
+    },
+    "nombre": "Leche fresca"
+  },
+  "0sCFOstCqtZrIBub": {
+    "en": {
+      "nombre": "Milk, powdered"
+    },
+    "nombre": "Leche en polvo"
+  },
+  "y8XeAKhsLCiucUDW": {
+    "en": {
+      "nombre": "Miter saw, corded",
+      "texto": "<p>The right tool for the job provides an asset on repair and crafting tasks.</p>"
+    },
+    "nombre": "Ingletadora, con cable",
+    "texto": "<p>La herramienta adecuada para el trabajo proporciona un recurso en las tareas de reparación y fabricación.</p>"
+  },
+  "aXZqvIWSudKVIRcn": {
+    "en": {
+      "nombre": "Mustard"
+    },
+    "nombre": "Mostaza"
+  },
+  "fekYsFbrljTUUY2s": {
+    "en": {
+      "nombre": "Nail gun, corded, battery, or air driven",
+      "texto": "<p>The right tool for the job provides an asset on repair and crafting tasks.</p>"
+    },
+    "nombre": "Clavadora, con cable, con batería o neumática",
+    "texto": "<p>La herramienta adecuada para el trabajo proporciona un recurso en las tareas de reparación y fabricación.</p>"
+  },
+  "wcgHw6F7YWojFouo": {
+    "en": {
+      "nombre": "Nails, screws, fasteners",
+      "texto": "<p>The right tool for the job provides an asset on repair and crafting tasks; counts as one load of construction junk.</p>"
+    },
+    "nombre": "Clavos, tornillos, fijaciones",
+    "texto": "<p>La herramienta adecuada para el trabajo proporciona un recurso en las tareas de reparación y fabricación; cuenta como una carga de chatarra de construcción.</p>"
+  },
+  "cGUAvAFO5b83snP2": {
+    "en": {
+      "nombre": "Nightvision goggles",
+      "texto": "<p>See in darkness as if dim light at long range.</p>"
+    },
+    "nombre": "Gafas de visión nocturna",
+    "texto": "<p>Permiten ver en la oscuridad como si hubiera poca luz a largo alcance.</p>"
+  },
+  "mOmJIZnrPYWNdIAE": {
+    "en": {
+      "nombre": "Nuts"
+    },
+    "nombre": "Frutos secos"
+  },
+  "GIUxajSP4BBr9cdZ": {
+    "en": {
+      "nombre": "Oatmeal"
+    },
+    "nombre": "Copos de avena"
+  },
+  "aKyU9kzolXZYg7EU": {
+    "en": {
+      "nombre": "Oil, sealed in can"
+    },
+    "nombre": "Aceite en lata sellada"
+  },
+  "GAclXwNftLTjeFAf": {
+    "en": {
+      "nombre": "Padlock with keys"
+    },
+    "nombre": "Candado con llaves"
+  },
+  "SoMYDyfDBXvi7Usr": {
+    "en": {
+      "nombre": "Pads and tampons"
+    },
+    "nombre": "Compresas y tampones"
+  },
+  "8nJ0e4PC1wiF4uVP": {
+    "en": {
+      "nombre": "Pain and discomfort relief for PMS (blended ingredients)",
+      "texto": "<p>Provides an asset to one qualifying healing-related task.</p>"
+    },
+    "nombre": "Alivio del dolor y las molestias premenstruales (combinación de ingredientes)",
+    "texto": "<p>Proporciona un recurso en una tarea de curación relacionada.</p>"
+  },
+  "nQOhUxCQLlQSGCeq": {
+    "en": {
+      "nombre": "Pain reliever (aspirin, ibuprofen, acetaminophen, or naproxen) pill",
+      "texto": "<p>Provides an asset to one qualifying healing-related task.</p>"
+    },
+    "nombre": "Pastilla para el dolor (aspirina, ibuprofeno, paracetamol o naproxeno)",
+    "texto": "<p>Proporciona un recurso en una tarea de curación relacionada.</p>"
+  },
+  "bVEB89lNHdNUbZKI": {
+    "en": {
+      "nombre": "Pasta, dried"
+    },
+    "nombre": "Pasta seca"
+  },
+  "7wnOFn78A4cYx5lJ": {
+    "en": {
+      "nombre": "Personal hygiene product, single",
+      "texto": "<p>Toilet paper roll, menstrual supply, soap, etc.</p>"
+    },
+    "nombre": "Producto de higiene personal, unidad",
+    "texto": "<p>Un rollo de papel higiénico, un producto menstrual, jabón, etc.</p>"
+  },
+  "AyNTX88aqjHmnD9f": {
+    "en": {
+      "nombre": "Pet food, canned"
+    },
+    "nombre": "Comida para mascotas en lata"
+  },
+  "Ldb5IKUklwqEIYIB": {
+    "en": {
+      "nombre": "Plastic",
+      "texto": "<p>Lawn furniture, baby seat, simple toys, inflatable pool, etc.</p>"
+    },
+    "nombre": "Chatarra de plástico",
+    "texto": "<p>Muebles de jardín, sillita de bebé, juguetes sencillos, piscina hinchable, etc.</p>"
+  },
+  "cY37Ff6ca1bxDXtp": {
+    "en": {
+      "nombre": "Plastic bag",
+      "texto": "<p>Useful and ubiquitous; won’t last long.</p>"
+    },
+    "nombre": "Bolsa de plástico",
+    "texto": "<p>Útil y omnipresente; no durará mucho.</p>"
+  },
+  "z4TLHjYfEJp5HjNX": {
+    "en": {
+      "nombre": "Pliers",
+      "texto": "<p>The right tool for the job provides an asset on repair and crafting tasks.</p>"
+    },
+    "nombre": "Alicates",
+    "texto": "<p>La herramienta adecuada para el trabajo proporciona un recurso en las tareas de reparación y fabricación.</p>"
+  },
+  "0vFrABenylbBi3yw": {
+    "en": {
+      "nombre": "Portable lamp",
+      "texto": "<p>Requires batteries (expensive version recharges with sunlight or crank).</p>"
+    },
+    "nombre": "Lámpara o linterna portátil",
+    "texto": "<p>Necesita pilas (la versión cara se recarga con luz solar o con manivela).</p>"
+  },
+  "zK5WD2hhbxwpBv33": {
+    "en": {
+      "nombre": "Prescription medicine, acid reflux",
+      "texto": "<p>Vanquishes or treats symptoms of an eligible disease or illness, if enough medicine is found.</p>"
+    },
+    "nombre": "Medicamento con receta para el reflujo ácido",
+    "texto": "<p>Cura o trata los síntomas de una enfermedad o dolencia adecuada, si se encuentra suficiente medicamento.</p>"
+  },
+  "MhcurzYWTr84B6sc": {
+    "en": {
+      "nombre": "Prescription medicine, arthritis",
+      "texto": "<p>Vanquishes or treats symptoms of an eligible disease or illness, if enough medicine is found.</p>"
+    },
+    "nombre": "Medicamento con receta para la artritis",
+    "texto": "<p>Cura o trata los síntomas de una enfermedad o dolencia adecuada, si se encuentra suficiente medicamento.</p>"
+  },
+  "lTVKsgFIafJDatcf": {
+    "en": {
+      "nombre": "Prescription medicine, asthma",
+      "texto": "<p>Vanquishes or treats symptoms of an eligible disease or illness, if enough medicine is found.</p>"
+    },
+    "nombre": "Medicamento con receta para el asma",
+    "texto": "<p>Cura o trata los síntomas de una enfermedad o dolencia adecuada, si se encuentra suficiente medicamento.</p>"
+  },
+  "ndwohy1jYSJNLeDI": {
+    "en": {
+      "nombre": "Prescription medicine, bacterial infection",
+      "texto": "<p>Vanquishes or treats symptoms of an eligible disease or illness, if enough medicine is found.</p>"
+    },
+    "nombre": "Medicamento con receta para la infección bacteriana",
+    "texto": "<p>Cura o trata los síntomas de una enfermedad o dolencia adecuada, si se encuentra suficiente medicamento.</p>"
+  },
+  "NsTonhwkL5C7tKJY": {
+    "en": {
+      "nombre": "Prescription medicine, blood clots",
+      "texto": "<p>Vanquishes or treats symptoms of an eligible disease or illness, if enough medicine is found.</p>"
+    },
+    "nombre": "Medicamento con receta para los coágulos",
+    "texto": "<p>Cura o trata los síntomas de una enfermedad o dolencia adecuada, si se encuentra suficiente medicamento.</p>"
+  },
+  "NkFyml2oVZNRtr90": {
+    "en": {
+      "nombre": "Prescription medicine, cancer",
+      "texto": "<p>Vanquishes or treats symptoms of an eligible disease or illness, if enough medicine is found.</p>"
+    },
+    "nombre": "Medicamento con receta para el cáncer",
+    "texto": "<p>Cura o trata los síntomas de una enfermedad o dolencia adecuada, si se encuentra suficiente medicamento.</p>"
+  },
+  "dUQXAvbkKzwzNVCr": {
+    "en": {
+      "nombre": "Prescription medicine, degenerative nerve conditions",
+      "texto": "<p>Vanquishes or treats symptoms of an eligible disease or illness, if enough medicine is found.</p>"
+    },
+    "nombre": "Medicamento con receta para las enfermedades nerviosas degenerativas",
+    "texto": "<p>Cura o trata los síntomas de una enfermedad o dolencia adecuada, si se encuentra suficiente medicamento.</p>"
+  },
+  "HsYilB7OJHsnDAJX": {
+    "en": {
+      "nombre": "Prescription medicine, depression and anxiety",
+      "texto": "<p>Vanquishes or treats symptoms of an eligible disease or illness, if enough medicine is found.</p>"
+    },
+    "nombre": "Medicamento con receta para la depresión y la ansiedad",
+    "texto": "<p>Cura o trata los síntomas de una enfermedad o dolencia adecuada, si se encuentra suficiente medicamento.</p>"
+  },
+  "ghHZrHvk6gPN2l6o": {
+    "en": {
+      "nombre": "Prescription medicine, diabetes",
+      "texto": "<p>Vanquishes or treats symptoms of an eligible disease or illness, if enough medicine is found.</p>"
+    },
+    "nombre": "Medicamento con receta para la diabetes",
+    "texto": "<p>Cura o trata los síntomas de una enfermedad o dolencia adecuada, si se encuentra suficiente medicamento.</p>"
+  },
+  "pWz9GLtL38L40zDm": {
+    "en": {
+      "nombre": "Prescription medicine, enlarged prostate",
+      "texto": "<p>Vanquishes or treats symptoms of an eligible disease or illness, if enough medicine is found.</p>"
+    },
+    "nombre": "Medicamento con receta para la próstata agrandada",
+    "texto": "<p>Cura o trata los síntomas de una enfermedad o dolencia adecuada, si se encuentra suficiente medicamento.</p>"
+  },
+  "Fi8uwSZiMKAvuljS": {
+    "en": {
+      "nombre": "Prescription medicine, gender dysmorphia",
+      "texto": "<p>Vanquishes or treats symptoms of an eligible disease or illness, if enough medicine is found.</p>"
+    },
+    "nombre": "Medicamento con receta para la disforia de género",
+    "texto": "<p>Cura o trata los síntomas de una enfermedad o dolencia adecuada, si se encuentra suficiente medicamento.</p>"
+  },
+  "z7XIMBK02YyyrYl0": {
+    "en": {
+      "nombre": "Prescription medicine, heart and artery conditions",
+      "texto": "<p>Vanquishes or treats symptoms of an eligible disease or illness, if enough medicine is found.</p>"
+    },
+    "nombre": "Medicamento con receta para las afecciones del corazón y las arterias",
+    "texto": "<p>Cura o trata los síntomas de una enfermedad o dolencia adecuada, si se encuentra suficiente medicamento.</p>"
+  },
+  "M1EBikrBuPGnZqxA": {
+    "en": {
+      "nombre": "Prescription medicine, high blood pressure",
+      "texto": "<p>Vanquishes or treats symptoms of an eligible disease or illness, if enough medicine is found.</p>"
+    },
+    "nombre": "Medicamento con receta para la hipertensión",
+    "texto": "<p>Cura o trata los síntomas de una enfermedad o dolencia adecuada, si se encuentra suficiente medicamento.</p>"
+  },
+  "P7GFM9LTQJ9HqZbp": {
+    "en": {
+      "nombre": "Prescription medicine, high cholesterol",
+      "texto": "<p>Vanquishes or treats symptoms of an eligible disease or illness, if enough medicine is found.</p>"
+    },
+    "nombre": "Medicamento con receta para el colesterol alto",
+    "texto": "<p>Cura o trata los síntomas de una enfermedad o dolencia adecuada, si se encuentra suficiente medicamento.</p>"
+  },
+  "rbZkou93aT7Yamum": {
+    "en": {
+      "nombre": "Prescription medicine, hypothyroidism",
+      "texto": "<p>Vanquishes or treats symptoms of an eligible disease or illness, if enough medicine is found.</p>"
+    },
+    "nombre": "Medicamento con receta para el hipotiroidismo",
+    "texto": "<p>Cura o trata los síntomas de una enfermedad o dolencia adecuada, si se encuentra suficiente medicamento.</p>"
+  },
+  "x07oJpUAMXG3HOeP": {
+    "en": {
+      "nombre": "Prescription medicine, lung issues",
+      "texto": "<p>Vanquishes or treats symptoms of an eligible disease or illness, if enough medicine is found.</p>"
+    },
+    "nombre": "Medicamento con receta para los problemas pulmonares",
+    "texto": "<p>Cura o trata los síntomas de una enfermedad o dolencia adecuada, si se encuentra suficiente medicamento.</p>"
+  },
+  "fWafeHK8rsPsCHNv": {
+    "en": {
+      "nombre": "Prescription medicine, pregnancy prevention and ending",
+      "texto": "<p>Vanquishes or treats symptoms of an eligible disease or illness, if enough medicine is found.</p>"
+    },
+    "nombre": "Medicamento con receta para la anticoncepción y la interrupción del embarazo",
+    "texto": "<p>Cura o trata los síntomas de una enfermedad o dolencia adecuada, si se encuentra suficiente medicamento.</p>"
+  },
+  "3HdaYJOP6MKd3ScH": {
+    "en": {
+      "nombre": "Prescription medicine, radiation sickness",
+      "texto": "<p>Vanquishes or treats symptoms of an eligible disease or illness, if enough medicine is found.</p>"
+    },
+    "nombre": "Medicamento con receta para la enfermedad por radiación",
+    "texto": "<p>Cura o trata los síntomas de una enfermedad o dolencia adecuada, si se encuentra suficiente medicamento.</p>"
+  },
+  "9TTQuqiftAlsthCo": {
+    "en": {
+      "nombre": "Prescription medicine, seizures and epilepsy",
+      "texto": "<p>Vanquishes or treats symptoms of an eligible disease or illness, if enough medicine is found.</p>"
+    },
+    "nombre": "Medicamento con receta para las convulsiones y la epilepsia",
+    "texto": "<p>Cura o trata los síntomas de una enfermedad o dolencia adecuada, si se encuentra suficiente medicamento.</p>"
+  },
+  "PNgkfcnEUyDEtHwD": {
+    "en": {
+      "nombre": "Prescription medicine, ulcers",
+      "texto": "<p>Vanquishes or treats symptoms of an eligible disease or illness, if enough medicine is found.</p>"
+    },
+    "nombre": "Medicamento con receta para las úlceras",
+    "texto": "<p>Cura o trata los síntomas de una enfermedad o dolencia adecuada, si se encuentra suficiente medicamento.</p>"
+  },
+  "zyrKNyGqbxdhg5P9": {
+    "en": {
+      "nombre": "Radiation badge"
+    },
+    "nombre": "Dosímetro"
+  },
+  "1j2c4v8TaLTVzmcZ": {
+    "en": {
+      "nombre": "Radiation detector, handheld",
+      "texto": "<p>Immediate range.</p>"
+    },
+    "nombre": "Detector de radiación de mano",
+    "texto": "<p>Alcance inmediato.</p>"
+  },
+  "s23m8lRUYCXNthKZ": {
+    "en": {
+      "nombre": "Radiation pill",
+      "texto": "<p>Asset for defense tasks against radiation effects for twelve hours</p>"
+    },
+    "nombre": "Píldora antirradiación",
+    "texto": "<p>Recurso para las tareas de defensa contra los efectos de la radiación durante doce horas.</p>"
+  },
+  "Mgi79NFUX3t6rXGA": {
+    "en": {
+      "nombre": "Radiation tent",
+      "texto": "<p>Prevents damage from environmental radiation.</p>"
+    },
+    "nombre": "Tienda antirradiación",
+    "texto": "<p>Evita el daño de la radiación ambiental.</p>"
+  },
+  "862NWqhznbgLC5AG": {
+    "en": {
+      "nombre": "Radiation tent (core rules)",
+      "texto": "<p>Prevents radiation damage for three days.</p>"
+    },
+    "nombre": "Tienda antirradiación (reglamento básico)",
+    "texto": "<p>Evita el daño por radiación durante tres días.</p>"
+  },
+  "NLvFI9j7hRoP86PU": {
+    "en": {
+      "nombre": "Raincoat"
+    },
+    "nombre": "Chubasquero"
+  },
+  "IRQwCxXQKPAzbpjO": {
+    "en": {
+      "nombre": "Rice, dried"
+    },
+    "nombre": "Arroz"
+  },
+  "3VNNuhHmtdK56jSy": {
+    "en": {
+      "nombre": "Rope",
+      "texto": "<p>Nylon, 50 feet (16 m).</p>"
+    },
+    "nombre": "Cuerda",
+    "texto": "<p>De nailon, 16 m [50 pies].</p>"
+  },
+  "NHgpXkfECpUrxVpT": {
+    "en": {
+      "nombre": "Salt"
+    },
+    "nombre": "Sal"
+  },
+  "p0xgmR2weyPQNJPG": {
+    "en": {
+      "nombre": "Saw",
+      "texto": "<p>The right tool for the job provides an asset on repair and crafting tasks.</p>"
+    },
+    "nombre": "Sierra",
+    "texto": "<p>La herramienta adecuada para el trabajo proporciona un recurso en las tareas de reparación y fabricación.</p>"
+  },
+  "ufGL0GqwylNTHcvH": {
+    "en": {
+      "nombre": "Scissors"
+    },
+    "nombre": "Tijeras"
+  },
+  "idQUHjazEsj4ozwA": {
+    "en": {
+      "nombre": "Screwdriver, multibit",
+      "texto": "<p>The right tool for the job provides an asset on repair and crafting tasks.</p>"
+    },
+    "nombre": "Destornillador de puntas intercambiables",
+    "texto": "<p>La herramienta adecuada para el trabajo proporciona un recurso en las tareas de reparación y fabricación.</p>"
+  },
+  "VC0sU3XTISUtvTNl": {
+    "en": {
+      "nombre": "Scuba gear"
+    },
+    "nombre": "Equipo de buceo"
+  },
+  "qRVezxPqi14dteYU": {
+    "en": {
+      "nombre": "Shopping cart or baby carriage"
+    },
+    "nombre": "Carrito de la compra o cochecito de bebé"
+  },
+  "qz28BRQp0iFA9psu": {
+    "en": {
+      "nombre": "Shopping cart/wheelbarrow"
+    },
+    "nombre": "Carrito de la compra o carretilla"
+  },
+  "Lj6KO6KL3yEaCSCz": {
+    "en": {
+      "nombre": "Silver dollar coin",
+      "texto": "<p>Stuff people thought was valuable in the before times.</p>"
+    },
+    "nombre": "Dólar de plata",
+    "texto": "<p>Cosas que la gente consideraba valiosas en los tiempos de antes.</p>"
+  },
+  "d70XY8A04jxBlNue": {
+    "en": {
+      "nombre": "Sleeping bag"
+    },
+    "nombre": "Saco de dormir"
+  },
+  "OEtmlU8s1yeMvflC": {
+    "en": {
+      "nombre": "Smart speaker",
+      "texto": "<p>Functional, but without power or network connection, normally considered junk.</p>"
+    },
+    "nombre": "Altavoz inteligente",
+    "texto": "<p>Funciona, pero sin energía ni conexión a la red normalmente se considera chatarra.</p>"
+  },
+  "rbcjXPhQpseuWj8i": {
+    "en": {
+      "nombre": "Smartphone",
+      "texto": "<p>Functional, but without power or network connection, normally considered junk.</p>"
+    },
+    "nombre": "Teléfono inteligente",
+    "texto": "<p>Funciona, pero sin energía ni conexión a la red normalmente se considera chatarra.</p>"
+  },
+  "8l5EoZqWYLhSLsfJ": {
+    "en": {
+      "nombre": "Smartwatch",
+      "texto": "<p>Functional, but without power or network connection, normally considered junk.</p>"
+    },
+    "nombre": "Reloj inteligente",
+    "texto": "<p>Funciona, pero sin energía ni conexión a la red normalmente se considera chatarra.</p>"
+  },
+  "5GsPibiE7lNslYoN": {
+    "en": {
+      "nombre": "Snack bag, dried chips, etc."
+    },
+    "nombre": "Bolsa de aperitivos, patatas fritas, etc."
+  },
+  "HjvZWvBnTtTGHMXH": {
+    "en": {
+      "nombre": "Snack, candy or baked snack"
+    },
+    "nombre": "Golosina o bollería"
+  },
+  "rEegXHLRUjVCcNZT": {
+    "en": {
+      "nombre": "Soap, shampoo, or other hygiene product"
+    },
+    "nombre": "Jabón, champú u otro producto de higiene"
+  },
+  "4mZp4t78a6yj5YIs": {
+    "en": {
+      "nombre": "Soda, can"
+    },
+    "nombre": "Refresco en lata"
+  },
+  "roKRpylnKr1jDc2y": {
+    "en": {
+      "nombre": "Solar panels, portable"
+    },
+    "nombre": "Paneles solares portátiles"
+  },
+  "DvCatYOCmaPXeonR": {
+    "en": {
+      "nombre": "Spices"
+    },
+    "nombre": "Especias"
+  },
+  "ctByOQxLThbKQOQL": {
+    "en": {
+      "nombre": "Straitjacket"
+    },
+    "nombre": "Camisa de fuerza"
+  },
+  "okFQ5t8S2FQpSfB2": {
+    "en": {
+      "nombre": "Sugar"
+    },
+    "nombre": "Azúcar"
+  },
+  "qi6zMvDz2rEGRVyi": {
+    "en": {
+      "nombre": "Sunglasses"
+    },
+    "nombre": "Gafas de sol"
+  },
+  "QsioDcnZFHWt3zCQ": {
+    "en": {
+      "nombre": "Sunglasses or safety goggles"
+    },
+    "nombre": "Gafas de sol o gafas de seguridad"
+  },
+  "c9YzzLztHEsXQFMa": {
+    "en": {
+      "nombre": "Sunscreen, oil or spray",
+      "texto": "<p>Provides an asset to one qualifying healing-related task.</p>"
+    },
+    "nombre": "Protector solar, en aceite o en espray",
+    "texto": "<p>Proporciona un recurso en una tarea de curación relacionada.</p>"
+  },
+  "6nnpQPUuuISgZRc8": {
+    "en": {
+      "nombre": "Table saw, benchtop",
+      "texto": "<p>The right tool for the job provides an asset on repair and crafting tasks.</p>"
+    },
+    "nombre": "Sierra de mesa, de sobremesa",
+    "texto": "<p>La herramienta adecuada para el trabajo proporciona un recurso en las tareas de reparación y fabricación.</p>"
+  },
+  "cqCYa2BQIEbT2b5g": {
+    "en": {
+      "nombre": "Tablet",
+      "texto": "<p>Functional, but without power or network connection, normally considered junk.</p>"
+    },
+    "nombre": "Tableta",
+    "texto": "<p>Funciona, pero sin energía ni conexión a la red normalmente se considera chatarra.</p>"
+  },
+  "m1MsFOHLaidXAGVC": {
+    "en": {
+      "nombre": "Tape measure",
+      "texto": "<p>The right tool for the job provides an asset on repair and crafting tasks.</p>"
+    },
+    "nombre": "Cinta métrica",
+    "texto": "<p>La herramienta adecuada para el trabajo proporciona un recurso en las tareas de reparación y fabricación.</p>"
+  },
+  "h78CAJRZw9eXINPU": {
+    "en": {
+      "nombre": "Tea, in a tin"
+    },
+    "nombre": "Té en lata"
+  },
+  "uHTCYPlOME7f4df3": {
+    "en": {
+      "nombre": "Tent"
+    },
+    "nombre": "Tienda de campaña"
+  },
+  "kTkv0vTxIilHrsHi": {
+    "en": {
+      "nombre": "Textbook, chemistry",
+      "texto": "<p>Asset to related knowledge task if studied for about an hour.</p>"
+    },
+    "nombre": "Libro de texto de química",
+    "texto": "<p>Recurso para una tarea de conocimiento relacionada si se estudia durante una hora más o menos.</p>"
+  },
+  "BCXmHcz5Wz9XTxsL": {
+    "en": {
+      "nombre": "Textbook, civil engineering",
+      "texto": "<p>Asset to related knowledge task if studied for about an hour.</p>"
+    },
+    "nombre": "Libro de texto de ingeniería civil",
+    "texto": "<p>Recurso para una tarea de conocimiento relacionada si se estudia durante una hora más o menos.</p>"
+  },
+  "0FTLZDhTZHVzcJtM": {
+    "en": {
+      "nombre": "Textbook, electronics",
+      "texto": "<p>Asset to related knowledge task if studied for about an hour.</p>"
+    },
+    "nombre": "Libro de texto de electrónica",
+    "texto": "<p>Recurso para una tarea de conocimiento relacionada si se estudia durante una hora más o menos.</p>"
+  },
+  "ASkKE34lc3emV9JQ": {
+    "en": {
+      "nombre": "Textbook, farming",
+      "texto": "<p>Asset to related knowledge task if studied for about an hour.</p>"
+    },
+    "nombre": "Libro de texto de agricultura",
+    "texto": "<p>Recurso para una tarea de conocimiento relacionada si se estudia durante una hora más o menos.</p>"
+  },
+  "HobL4umzWOuNBe63": {
+    "en": {
+      "nombre": "Textbook, gardening",
+      "texto": "<p>Asset to related knowledge task if studied for about an hour.</p>"
+    },
+    "nombre": "Libro de texto de jardinería",
+    "texto": "<p>Recurso para una tarea de conocimiento relacionada si se estudia durante una hora más o menos.</p>"
+  },
+  "BdS1QrGxinKCGiAH": {
+    "en": {
+      "nombre": "Textbook, health",
+      "texto": "<p>Asset to related knowledge task if studied for about an hour.</p>"
+    },
+    "nombre": "Libro de texto de salud",
+    "texto": "<p>Recurso para una tarea de conocimiento relacionada si se estudia durante una hora más o menos.</p>"
+  },
+  "gZQG7prxInPhP0Zr": {
+    "en": {
+      "nombre": "Textbook, “How To”",
+      "texto": "<p>Asset to one knowledge task such as plumbing, electronics, gardening, etc.</p>"
+    },
+    "nombre": "Libro de texto o manual práctico",
+    "texto": "<p>Recurso para una tarea de conocimiento como fontanería, electrónica, jardinería, etc.</p>"
+  },
+  "XNiYG5CT9BzrhqhX": {
+    "en": {
+      "nombre": "Textbook, plumbing",
+      "texto": "<p>Asset to related knowledge task if studied for about an hour.</p>"
+    },
+    "nombre": "Libro de texto de fontanería",
+    "texto": "<p>Recurso para una tarea de conocimiento relacionada si se estudia durante una hora más o menos.</p>"
+  },
+  "mqFEN6LJDCEroFJS": {
+    "en": {
+      "nombre": "Textbook, renewables (solar, wind)",
+      "texto": "<p>Asset to related knowledge task if studied for about an hour.</p>"
+    },
+    "nombre": "Libro de texto de energías renovables (solar, eólica)",
+    "texto": "<p>Recurso para una tarea de conocimiento relacionada si se estudia durante una hora más o menos.</p>"
+  },
+  "gzovpJpl0oiDBG9V": {
+    "en": {
+      "nombre": "Textbook, robotics",
+      "texto": "<p>Asset to related knowledge task if studied for about an hour.</p>"
+    },
+    "nombre": "Libro de texto de robótica",
+    "texto": "<p>Recurso para una tarea de conocimiento relacionada si se estudia durante una hora más o menos.</p>"
+  },
+  "JWJamLLNHW0C11OZ": {
+    "en": {
+      "nombre": "Textbook, smithcraft",
+      "texto": "<p>Asset to related knowledge task if studied for about an hour.</p>"
+    },
+    "nombre": "Libro de texto de herrería",
+    "texto": "<p>Recurso para una tarea de conocimiento relacionada si se estudia durante una hora más o menos.</p>"
+  },
+  "lRzqMamO1mZB2r1h": {
+    "en": {
+      "nombre": "Textile",
+      "texto": "<p>Coats, pants, shirts, bathing suits, blankets, rugs, paper currency, etc.</p>"
+    },
+    "nombre": "Chatarra textil",
+    "texto": "<p>Abrigos, pantalones, camisas, bañadores, mantas, alfombras, papel moneda, etc.</p>"
+  },
+  "pqdpr4MtjaqFFl3Q": {
+    "en": {
+      "nombre": "Tires, stored"
+    },
+    "nombre": "Neumáticos almacenados"
+  },
+  "TpRVgvBOMmmOOnYc": {
+    "en": {
+      "nombre": "Toilet paper, stored"
+    },
+    "nombre": "Papel higiénico almacenado"
+  },
+  "QksL4sceyydEEZfO": {
+    "en": {
+      "nombre": "Tool set, hand tools",
+      "texto": "<p>Includes hammer, tape measure, screwdriver, pliers, etc.</p>"
+    },
+    "nombre": "Juego de herramientas de mano",
+    "texto": "<p>Incluye martillo, cinta métrica, destornillador, alicates, etc.</p>"
+  },
+  "rKfAqcmFD8O3sRF1": {
+    "en": {
+      "nombre": "Tool, single hand tool",
+      "texto": "<p>Hammer, tape measure, manual drill, or other single hand tool.</p>"
+    },
+    "nombre": "Herramienta de mano",
+    "texto": "<p>Un martillo, una cinta métrica, un taladro manual u otra herramienta de mano.</p>"
+  },
+  "PQMraGjDdLWBF1up": {
+    "en": {
+      "nombre": "Toy wagon"
+    },
+    "nombre": "Carrito de juguete"
+  },
+  "zsI4z7S92elyZPjg": {
+    "en": {
+      "nombre": "Turntable and/or CD player",
+      "texto": "<p>Usually found with supply of old records and/or CDs of music.</p>"
+    },
+    "nombre": "Tocadiscos o reproductor de CD",
+    "texto": "<p>Normalmente se encuentra con una colección de viejos discos o CD de música.</p>"
+  },
+  "Ar3k1rVMK0PcRYls": {
+    "en": {
+      "nombre": "TV",
+      "texto": "<p>Functional, but without power or network connection, normally considered junk.</p>"
+    },
+    "nombre": "Televisor",
+    "texto": "<p>Funciona, pero sin energía ni conexión a la red normalmente se considera chatarra.</p>"
+  },
+  "DUKAscZ5Afj7hfai": {
+    "en": {
+      "nombre": "Unearthly",
+      "texto": "<p>Weird components, alloys, and materials scavenged from alien spacecraft.</p>"
+    },
+    "nombre": "Chatarra de otro mundo",
+    "texto": "<p>Componentes, aleaciones y materiales extraños recuperados de naves alienígenas.</p>"
+  },
+  "7ThYL4XSXA8Lanz9": {
+    "en": {
+      "nombre": "Vegetables, canned"
+    },
+    "nombre": "Verduras en lata"
+  },
+  "steBrQ7ns3MpsEeX": {
+    "en": {
+      "nombre": "Vegetables, fresh"
+    },
+    "nombre": "Verduras frescas"
+  },
+  "HBoiwY4PLOjdFi3L": {
+    "en": {
+      "nombre": "Vehicle",
+      "texto": "<p>Car, truck, van, boat, or prop two‑seater plane (internal combustion engine or EV).</p>"
+    },
+    "nombre": "Vehículo",
+    "texto": "<p>Coche, camioneta, furgoneta, barco o avioneta biplaza de hélice (de combustión interna o eléctrico).</p>"
+  },
+  "mgJFt078lwTDPepi": {
+    "en": {
+      "nombre": "Vehicle",
+      "texto": "<p>Car/airplane/watercraft bodies, scavenged electronics, tires, seats, etc.</p>"
+    },
+    "nombre": "Chatarra de vehículo",
+    "texto": "<p>Carrocerías de coches, aviones o embarcaciones, componentes electrónicos recuperados, neumáticos, asientos, etc.</p>"
+  },
+  "xYQTipqnr8nf6eSl": {
+    "en": {
+      "nombre": "Water, bottled"
+    },
+    "nombre": "Agua embotellada"
+  },
+  "u5o7Kl2HXGrjGRXT": {
+    "en": {
+      "nombre": "Water, bottled or canned"
+    },
+    "nombre": "Agua embotellada o en lata"
+  },
+  "0x0XswoxcMiO0Ha2": {
+    "en": {
+      "nombre": "Water cache",
+      "texto": "<p>Enough for five people for [[/r 1d20]] weeks.</p>"
+    },
+    "nombre": "Alijo de agua",
+    "texto": "<p>Suficiente para cinco personas durante [[/r 1d20]] semanas.</p>"
+  },
+  "k8YDg7ZkipQ2BdLh": {
+    "en": {
+      "nombre": "Water, canned"
+    },
+    "nombre": "Agua en lata"
+  },
+  "hyqiuR2KRkaxoDHm": {
+    "en": {
+      "nombre": "Water filter, straw or bottle",
+      "texto": "<p>Filters water while drinking.</p>"
+    },
+    "nombre": "Filtro de agua en pajita o en botella",
+    "texto": "<p>Filtra el agua mientras se bebe.</p>"
+  },
+  "sVbkU4EazTZOijg2": {
+    "en": {
+      "nombre": "Welding kit",
+      "texto": "<p>The right tool for the job provides an asset on repair and crafting tasks.</p>"
+    },
+    "nombre": "Equipo de soldadura",
+    "texto": "<p>La herramienta adecuada para el trabajo proporciona un recurso en las tareas de reparación y fabricación.</p>"
+  },
+  "qqNV9NXBYhsThCZt": {
+    "en": {
+      "nombre": "Wheelbarrow"
+    },
+    "nombre": "Carretilla"
+  },
+  "cBle16v7Gg318hW0": {
+    "en": {
+      "nombre": "Wine"
+    },
+    "nombre": "Vino"
+  },
+  "n45CgXsd2B7fRT8C": {
+    "en": {
+      "nombre": "Wine, common"
+    },
+    "nombre": "Vino corriente"
+  },
+  "KNNigkLtGdGM3vhT": {
+    "en": {
+      "nombre": "Wine, fine"
+    },
+    "nombre": "Vino de calidad"
+  },
+  "wf8OaWTmQK5nW5Zo": {
+    "en": {
+      "nombre": "Wrench",
+      "texto": "<p>The right tool for the job provides an asset on repair and crafting tasks.</p>"
+    },
+    "nombre": "Llave inglesa",
+    "texto": "<p>La herramienta adecuada para el trabajo proporciona un recurso en las tareas de reparación y fabricación.</p>"
+  },
+  "Vc0l6OufrYi02SQh": {
+    "en": {
+      "nombre": "Yeast, dry"
+    },
+    "nombre": "Levadura seca"
+  }
+}

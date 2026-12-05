@@ -1,0 +1,1012 @@
+{
+  "ldbXbEteJgHbIdZe": {
+    "en": {
+      "nombre": "Adept Background Connection",
+      "resultados": {
+        "ExLNUjcO4kwJ14Tr": "You served as an apprentice for an Adept respected and feared by many people. Now you bear their mark.",
+        "3EWcdzJ7qwPqpt88": "You studied in a school infamous for its dark, brooding instructors and graduates.",
+        "3BABX4UEnfTmhURl": "You learned your abilities in the temple of an obscure god. Its priests and worshippers, although small in number, respect and admire your talents and potential.",
+        "SGUgAj2sajH7mxgx": "While traveling alone, you saved the life of a powerful person. They remain indebted to you.",
+        "0cTnoNoGpA6IoqE3": "Your mother was a powerful Adept while she lived, helpful to many locals. They look upon you kindly, but they also expect much from you.",
+        "KeX9WlbIgk3C1iZy": "You owe money to a number of people and don’t have the funds to pay your debts.",
+        "Q3Um71QQeNihXBLF": "You failed disgracefully at your initial studies with your teacher and now proceed on your own.",
+        "IMr0SQtEgL38jLdI": "You learned your skills faster than your teachers had ever seen before. The powers that be took notice and are paying close attention.",
+        "mZ77YqmfkifZLDHU": "You killed a well-known criminal in self-defense, earning the respect of many and the enmity of a dangerous few.",
+        "ofeEgmxSsAPa1oo5": "You trained as a Warrior, but your Adept predilections eventually led you down a different path. Your former comrades don’t understand you, but they respect you.",
+        "iU7801uvIFKrwIHc": "While studying to be an Adept, you worked as an assistant for a bank, making friends with the owner and the clientele.",
+        "MF13qUuZqZiW2F0k": "Your family owns a large vineyard nearby known to all for its fine wine and fair business dealings.",
+        "06T5rYZ8HhxRulpz": "You trained for a time with a group of influential Adepts, and they still look upon you with fondness.",
+        "OCR3O1lw7p0fPcas": "You worked the gardens in the palace of an influential noble or person of wealth. They wouldn’t remember you, but you made friends with their young daughter.",
+        "O3UFPqjlb5JA6RYu": "An experiment you conducted in the past went horribly awry. The locals remember you as a dangerous and foolhardy individual.",
+        "qbquMte0D71FqtsL": "You hail from a distant place where you were well known and regarded, but people here treat you with suspicion.",
+        "PIPDLy6XrTeDQEYP": "People you meet seem put off by the strange birthmark on your face.",
+        "D4Xf6SL3gWGReL7x": "Your best friend is also an Adept. You and your friend share discoveries and secrets readily.",
+        "dLZOyd0VlztRRcwP": "You know a local merchant very well. Since you give them so much business, they offer you discounts and special treatment.",
+        "n3c24ZqQ1Gx0nhMa": "You belong to a secretive social club that gathers monthly to drink and talk."
+      }
+    },
+    "nombre": "Vínculos de trasfondo del Adepto",
+    "resultados": {
+      "ExLNUjcO4kwJ14Tr": "Fuiste aprendiz de un Adepto respetado y temido por mucha gente. Ahora llevas su marca.",
+      "3EWcdzJ7qwPqpt88": "Estudiaste en una escuela infame por sus oscuros y siniestros instructores y graduados.",
+      "3BABX4UEnfTmhURl": "Aprendiste tus habilidades en el templo de un dios desconocido. Sus sacerdotes y adoradores, aunque son pocos, respetan y admiran tu talento y potencial.",
+      "SGUgAj2sajH7mxgx": "Mientras viajabas solo, salvaste la vida de una persona poderosa. Está en deuda contigo.",
+      "0cTnoNoGpA6IoqE3": "Tu madre fue una poderosa Adepta mientras vivió, útil para muchos lugareños. Te ven con buenos ojos, pero también esperan mucho de ti.",
+      "KeX9WlbIgk3C1iZy": "Debes dinero a varias personas y no tienes fondos para pagar tus deudas.",
+      "Q3Um71QQeNihXBLF": "Fracasaste bochornosamente en tus estudios iniciales con un profesor. Ahora sigues por tu cuenta.",
+      "IMr0SQtEgL38jLdI": "Aprendiste tus habilidades más rápido de lo que nunca habían visto tus profesores. Las autoridades se dieron cuenta y están prestando mucha atención.",
+      "mZ77YqmfkifZLDHU": "Mataste a un conocido criminal en defensa propia, ganándote el respeto de muchos y la enemistad de unos individuos peligrosos.",
+      "ofeEgmxSsAPa1oo5": "Te entrenaste como Guerrero, pero tus predilecciones de Adepto te llevaron finalmente por un camino diferente. Tus antiguos compañeros no te entienden, pero te respetan.",
+      "iU7801uvIFKrwIHc": "Mientras estudiabas para ser Adepto, trabajaste como asistente en un banco, haciéndote amigo del dueño y de la clientela.",
+      "MF13qUuZqZiW2F0k": "Tu familia es propietaria de un gran viñedo cercano conocido por todos por su buen vino y la honradez de sus negocios.",
+      "06T5rYZ8HhxRulpz": "Te entrenaste durante un tiempo con un grupo de Adeptos influyentes, y todavía te miran con cariño.",
+      "OCR3O1lw7p0fPcas": "Trabajaste en los jardines del palacio de un noble influyente o de una persona rica. No se acuerdan de ti, pero te hiciste amigo de su joven hija.",
+      "O3UFPqjlb5JA6RYu": "Un experimento que realizaste en el pasado salió terriblemente mal. Los lugareños te recuerdan como un individuo peligroso y temerario.",
+      "qbquMte0D71FqtsL": "Vienes de un lugar lejano donde eras bien conocido y apreciado, pero aquí la gente te trata con recelo.",
+      "PIPDLy6XrTeDQEYP": "La gente que conoces parece intimidarse por la extraña marca de nacimiento que tienes en la cara.",
+      "D4Xf6SL3gWGReL7x": "Tu mejor amigo también es un Adepto. Tú y tu amigo comparten fácilmente descubrimientos y secretos.",
+      "dLZOyd0VlztRRcwP": "Conoces muy bien a un comerciante local. Como le das tanto negocio, te ofrece descuentos y un trato especial.",
+      "n3c24ZqQ1Gx0nhMa": "Perteneces a un club social secreto que se reúne mensualmente para beber y hablar."
+    }
+  },
+  "60EAibXz3SOSZIGi": {
+    "en": {
+      "nombre": "AI-Fashioned Manifest Cyphers",
+      "texto": "<p><span style=\"font-family:Signika, sans-serif\">When activating an AI-fashioned cypher, it dematerializes, swirling out into a cloud of free‑floating tiny machines that create the cypher’s effect through direct manipulation before burning out or dispersing.</span></p>"
+    },
+    "nombre": "Cyphers manifiestos fabricados por IA",
+    "texto": "<p><span style=\"font-family:Signika, sans-serif\">Al activar un Cypher fabricado por IA, este se desmaterializa y se dispersa en una nube de diminutas máquinas flotantes que crean el efecto del Cypher mediante manipulación directa antes de consumirse o dispersarse.</span></p>"
+  },
+  "rL3KHz6F7aOs31tx": {
+    "en": {
+      "nombre": "Alien Cyphers"
+    },
+    "nombre": "Cyphers alienígenas"
+  },
+  "xEM5fXJgqX1MOIM1": {
+    "en": {
+      "nombre": "Armor"
+    },
+    "nombre": "Armadura"
+  },
+  "EItSTy05fXPvgt8M": {
+    "en": {
+      "nombre": "Beneficial Mutations",
+      "texto": "<p>The following mutations do not require any visible changes or distinctions in the character. In other words, people who have these mutations are not obviously recognized as mutants. Using beneficial mutations never costs stat Pool points and never requires an action to “activate.”</p>"
+    },
+    "nombre": "Mutaciones beneficiosas",
+    "texto": "<p>Las siguientes mutaciones no requieren ningún cambio ni rasgo visible en el personaje. Dicho de otro modo, a quienes tienen estas mutaciones no se les reconoce a simple vista como mutantes. Usar mutaciones beneficiosas nunca cuesta puntos de Reserva y nunca requiere una acción para “activarlas”.</p>"
+  },
+  "A6O7opDO77GKNI4Q": {
+    "en": {
+      "nombre": "Body Horror Cyphers"
+    },
+    "nombre": "Cyphers de horror corporal"
+  },
+  "XlzSKRHx5dqVkYmD": {
+    "en": {
+      "nombre": "Classic Monster Cyphers"
+    },
+    "nombre": "Cyphers de monstruos clásicos"
+  },
+  "r21VgRvdobEBjvn8": {
+    "en": {
+      "nombre": "Construction/Repair Supply",
+      "texto": "<p>The right material provides an asset to a task that would benefit from its use; counts as one load of construction junk.</p>"
+    },
+    "nombre": "Suministro de construcción o reparación",
+    "texto": "<p>El material adecuado proporciona un recurso en una tarea que se beneficie de su uso; cuenta como una carga de chatarra de construcción.</p>"
+  },
+  "8uryllYJ3XiglMQ7": {
+    "en": {
+      "nombre": "Cosmetic Mutations",
+      "texto": "<p>Cosmetic mutations affect nothing but the appearance of a character. None are so pronounced as to make a character decidedly more or less attractive. They are simply distinguishing alterations</p>",
+      "resultados": {
+        "68uhNloeV91f0if7": "Purple skin",
+        "xMYl9axeFBh6wQ72": "Green skin",
+        "LogD4FlCJbr7Y0Od": "Red skin",
+        "2WbhAR7LXKHHNLw8": "Yellow skin",
+        "quhl9Bjh3rfGWLyw": "White skin",
+        "OLwhSqDstDChWH3w": "Black skin",
+        "bI5c5j9IlykNMESG": "Blue skin",
+        "WHEqcL3jRVR7wOTQ": "Purple hair",
+        "NkTj5SYFdnJecCfU": "Green hair",
+        "K3FhSxq94oQPfOhU": "Red hair",
+        "FNVZBxHxnOLLO6HC": "Yellow hair",
+        "K9Z79uMXeArtbNR5": "White hair",
+        "nh0iN2ocf9xRHLJ0": "Blue hair",
+        "htnJeLMWsTEWYGhr": "Striped hair",
+        "WpiZt0iiKS8XuzcO": "Horns",
+        "MCyU3ocoZy44b2Bs": "Antlers",
+        "AyN6RvxmEk0dRnLT": "Extremely hirsute",
+        "34CrjLpylPwt8l8S": "Entirely hairless",
+        "l43rIK56l3E5034G": "Scaly skin",
+        "84c5TEW6rV7x7qOX": "Leathery skin",
+        "pSJX6ggPOEw1NhG9": "Transparent skin",
+        "86U9O3t9hpmg8xtb": "Skin turns transparent in sunlight",
+        "2Ee21PaIObMRixUQ": "Skin changes color in sunlight",
+        "dro2IdqJpoevqRro": "Very tall",
+        "4NO4qwYckJrWpZK7": "Very large",
+        "13sM49sHVltTWaQn": "Very short",
+        "PRMt9PJFawbzKyco": "Very thin",
+        "ari6fX7D7y6BjUya": "Very long neck",
+        "UghSMigJvyvfwbYz": "Hunched back",
+        "IMzzIdVOF2BUN0eW": "Long, thin tail",
+        "gLVJAGa13LWowMTp": "Short, broad tail",
+        "ThtFvqaUQ04DpFgp": "Long arms",
+        "pb120hMSV1uJbBcs": "Short arms",
+        "WVn2i6KOC8DAFe42": "Long legs",
+        "kMfxyq2zwCuwlCmV": "Short legs",
+        "o0qKtvsgW2RUcrnb": "Bony ridge on face",
+        "bUtXRItyhhYopLae": "Bony ridge on back",
+        "MhfKcucuqMekMegW": "Bony ridge on arms",
+        "FoKQqmPOShZf8ix6": "Purple eye(s)",
+        "0QdgwNX3vw0LVIAN": "Red eye(s)",
+        "7pobehXQkKxHFCl0": "Yellow eye(s)",
+        "6I344BQg5orbqNZW": "White eye(s)",
+        "XbKraVAtcNdzK8GO": "Black eye(s)",
+        "q0kJJBSfHBcoTopb": "Large eyes",
+        "eBhL0k9xR0iGVFIt": "Bulbous eyes",
+        "itvjm9NPJfYPMXx9": "Two pupils in one eye",
+        "1kAJ8s4B1kjNeVGW": "Large ears",
+        "nUQjZillNSukl8Qz": "Pointed ears",
+        "DZdyy5RNiXFJyblx": "Webbed fingers",
+        "IxBc6gHgN51kPa8R": "Webbed toes",
+        "EZgZMGNtQubL1cGX": "Four fingers on each hand",
+        "8163v7KioGLZIdae": "Six fingers on each hand",
+        "IfdoEVXKmrXglqQ9": "Long fingers",
+        "NoI7LysSYwPAc87W": "Purple nails",
+        "NN9m928LULtJkwvP": "Green nails",
+        "B5nQUpbwZfcmJYri": "Yellow nails",
+        "F3noFfE0ajClyK1B": "White nails",
+        "s9Ak2NHSdDZLzWIi": "Black nails",
+        "sMUCDKL0ABidxzlt": "Blue nails",
+        "NhfIJucDbLTzeaeJ": "Odd lumps on flesh",
+        "wicIYwBaCa6SjkNe": "Useless antennae (like an insect)",
+        "oPyCrP9FRdYNOc6N": "Extra useless limb",
+        "wuzPRi1yZop4ILhG": "Extra useless eye",
+        "q5Zqz4ydghN7XXPq": "Fleshy frills or useless flagella (small)",
+        "PFDwQDbA9Rupn2TU": "Useless tendrils (large)",
+        "54ewcszQtTAqcwBz": "Mandibles",
+        "9r3TYXEbUJoVLJZJ": "Pointed teeth",
+        "clJ8a4d9bXKCfKbd": "Tusks",
+        "n8CbM0gPru7fyK8G": "Black teeth",
+        "uAy0Fgb9bEOUylB8": "Red teeth",
+        "uhWbtdSWuNBBQkQO": "Purple teeth",
+        "h45O84bScL1euvgQ": "Green teeth",
+        "DmgUKec3aU2jx4JV": "Purple lips",
+        "VvcIEtkRiYziIztZ": "Green lips",
+        "SnMCXnFpcd6URSoX": "Yellow lips",
+        "vfh5pjBaz8161J0Z": "White lips",
+        "UurjsQ0LJyv9kI3Z": "Black lips",
+        "83WriwzLipFwYn8s": "Blue lips",
+        "0ROXAtCBDbm8GMKV": "Purple spittle",
+        "KUtGP81a7jO9sUeb": "Red spittle",
+        "7bg73LZMrw6GGiOV": "Yellow spittle",
+        "UbVKqQH1Ej5HLOMZ": "White spittle",
+        "oUaPgkA11JA8uxfG": "Black spittle",
+        "4cPypqAfl29XF070": "Distinctive odor",
+        "0g72ikyuTb0yDB7g": "Feathers",
+        "FQW5Xk4FLTryEyxS": "Head crest"
+      }
+    },
+    "nombre": "Mutaciones cosméticas",
+    "texto": "<p>Las mutaciones cosméticas no afectan más que al aspecto del personaje. Ninguna es tan acusada como para hacer que un personaje sea claramente más o menos atractivo. Son simplemente alteraciones distintivas</p>",
+    "resultados": {
+      "68uhNloeV91f0if7": "Piel morada",
+      "xMYl9axeFBh6wQ72": "Piel verde",
+      "LogD4FlCJbr7Y0Od": "Piel roja",
+      "2WbhAR7LXKHHNLw8": "Piel amarilla",
+      "quhl9Bjh3rfGWLyw": "Piel blanca",
+      "OLwhSqDstDChWH3w": "Piel negra",
+      "bI5c5j9IlykNMESG": "Piel azul",
+      "WHEqcL3jRVR7wOTQ": "Pelo morado",
+      "NkTj5SYFdnJecCfU": "Pelo verde",
+      "K3FhSxq94oQPfOhU": "Pelo rojo",
+      "FNVZBxHxnOLLO6HC": "Pelo amarillo",
+      "K9Z79uMXeArtbNR5": "Pelo blanco",
+      "nh0iN2ocf9xRHLJ0": "Pelo azul",
+      "htnJeLMWsTEWYGhr": "Pelo a rayas",
+      "WpiZt0iiKS8XuzcO": "Cuernos",
+      "MCyU3ocoZy44b2Bs": "Astas",
+      "AyN6RvxmEk0dRnLT": "Extremadamente velludo",
+      "34CrjLpylPwt8l8S": "Totalmente lampiño",
+      "l43rIK56l3E5034G": "Piel escamosa",
+      "84c5TEW6rV7x7qOX": "Piel correosa",
+      "pSJX6ggPOEw1NhG9": "Piel transparente",
+      "86U9O3t9hpmg8xtb": "La piel se vuelve transparente a la luz del sol",
+      "2Ee21PaIObMRixUQ": "La piel cambia de color a la luz del sol",
+      "dro2IdqJpoevqRro": "Muy alto",
+      "4NO4qwYckJrWpZK7": "Muy corpulento",
+      "13sM49sHVltTWaQn": "Muy bajo",
+      "PRMt9PJFawbzKyco": "Muy delgado",
+      "ari6fX7D7y6BjUya": "Cuello muy largo",
+      "UghSMigJvyvfwbYz": "Joroba",
+      "IMzzIdVOF2BUN0eW": "Cola larga y fina",
+      "gLVJAGa13LWowMTp": "Cola corta y ancha",
+      "ThtFvqaUQ04DpFgp": "Brazos largos",
+      "pb120hMSV1uJbBcs": "Brazos cortos",
+      "WVn2i6KOC8DAFe42": "Piernas largas",
+      "kMfxyq2zwCuwlCmV": "Piernas cortas",
+      "o0qKtvsgW2RUcrnb": "Cresta ósea en la cara",
+      "bUtXRItyhhYopLae": "Cresta ósea en la espalda",
+      "MhfKcucuqMekMegW": "Cresta ósea en los brazos",
+      "FoKQqmPOShZf8ix6": "Ojo u ojos morados",
+      "0QdgwNX3vw0LVIAN": "Ojo u ojos rojos",
+      "7pobehXQkKxHFCl0": "Ojo u ojos amarillos",
+      "6I344BQg5orbqNZW": "Ojo u ojos blancos",
+      "XbKraVAtcNdzK8GO": "Ojo u ojos negros",
+      "q0kJJBSfHBcoTopb": "Ojos grandes",
+      "eBhL0k9xR0iGVFIt": "Ojos saltones",
+      "itvjm9NPJfYPMXx9": "Dos pupilas en un ojo",
+      "1kAJ8s4B1kjNeVGW": "Orejas grandes",
+      "nUQjZillNSukl8Qz": "Orejas puntiagudas",
+      "DZdyy5RNiXFJyblx": "Dedos de las manos palmeados",
+      "IxBc6gHgN51kPa8R": "Dedos de los pies palmeados",
+      "EZgZMGNtQubL1cGX": "Cuatro dedos en cada mano",
+      "8163v7KioGLZIdae": "Seis dedos en cada mano",
+      "IfdoEVXKmrXglqQ9": "Dedos largos",
+      "NoI7LysSYwPAc87W": "Uñas moradas",
+      "NN9m928LULtJkwvP": "Uñas verdes",
+      "B5nQUpbwZfcmJYri": "Uñas amarillas",
+      "F3noFfE0ajClyK1B": "Uñas blancas",
+      "s9Ak2NHSdDZLzWIi": "Uñas negras",
+      "sMUCDKL0ABidxzlt": "Uñas azules",
+      "NhfIJucDbLTzeaeJ": "Bultos extraños en la carne",
+      "wicIYwBaCa6SjkNe": "Antenas inútiles (como las de un insecto)",
+      "oPyCrP9FRdYNOc6N": "Extremidad adicional inútil",
+      "wuzPRi1yZop4ILhG": "Ojo adicional inútil",
+      "q5Zqz4ydghN7XXPq": "Volantes carnosos o flagelos inútiles (pequeños)",
+      "PFDwQDbA9Rupn2TU": "Zarcillos inútiles (grandes)",
+      "54ewcszQtTAqcwBz": "Mandíbulas de insecto",
+      "9r3TYXEbUJoVLJZJ": "Dientes puntiagudos",
+      "clJ8a4d9bXKCfKbd": "Colmillos",
+      "n8CbM0gPru7fyK8G": "Dientes negros",
+      "uAy0Fgb9bEOUylB8": "Dientes rojos",
+      "uhWbtdSWuNBBQkQO": "Dientes morados",
+      "h45O84bScL1euvgQ": "Dientes verdes",
+      "DmgUKec3aU2jx4JV": "Labios morados",
+      "VvcIEtkRiYziIztZ": "Labios verdes",
+      "SnMCXnFpcd6URSoX": "Labios amarillos",
+      "vfh5pjBaz8161J0Z": "Labios blancos",
+      "UurjsQ0LJyv9kI3Z": "Labios negros",
+      "83WriwzLipFwYn8s": "Labios azules",
+      "0ROXAtCBDbm8GMKV": "Saliva morada",
+      "KUtGP81a7jO9sUeb": "Saliva roja",
+      "7bg73LZMrw6GGiOV": "Saliva amarilla",
+      "UbVKqQH1Ej5HLOMZ": "Saliva blanca",
+      "oUaPgkA11JA8uxfG": "Saliva negra",
+      "4cPypqAfl29XF070": "Olor característico",
+      "0g72ikyuTb0yDB7g": "Plumas",
+      "FQW5Xk4FLTryEyxS": "Cresta en la cabeza"
+    }
+  },
+  "7ir7UQlZ9eQe4cfd": {
+    "en": {
+      "nombre": "Dark Magic and Occult Cyphers"
+    },
+    "nombre": "Cyphers de magia negra y ocultismo"
+  },
+  "VfcaKLI7i8Ey5pXV": {
+    "en": {
+      "nombre": "Demon Cyphers"
+    },
+    "nombre": "Cyphers de demonios"
+  },
+  "q0exLcoJVTrff9bd": {
+    "en": {
+      "nombre": "Distinctive Mutations",
+      "texto": "<p>The following mutations involve dramatic physical changes to the character’s appearance. People who have these mutations are always recognized as mutants. Using some of these mutations costs stat Pool points. Some are actions.</p>"
+    },
+    "nombre": "Mutaciones distintivas",
+    "texto": "<p>Las siguientes mutaciones suponen cambios físicos espectaculares en el aspecto del personaje. A quienes tienen estas mutaciones siempre se les reconoce como mutantes. Usar algunas de estas mutaciones cuesta puntos de Reserva. Algunas son acciones.</p>"
+  },
+  "2uxrKYPHNHvcISch": {
+    "en": {
+      "nombre": "Electronics, Consumer, General",
+      "texto": "<p>Functional, but without power or network connection, normally considered junk.</p>"
+    },
+    "nombre": "Aparato electrónico de consumo",
+    "texto": "<p>Funciona, pero sin energía ni conexión a la red normalmente se considera chatarra.</p>"
+  },
+  "EPY1EXnGWOBK9kO1": {
+    "en": {
+      "nombre": "Explorer Background Connection",
+      "resultados": {
+        "tummYWMDMUeSsdCy": "You were a star high school athlete. You’re still in great shape, but those were the glory days, man.",
+        "sCGyx0svGcQfgwlf": "Your brother is the lead singer in a really popular band.",
+        "oxow02NmuwQTJOqj": "You have made a number of discoveries in your explorations, but not all opportunities to capitalize on them have panned out yet.",
+        "RdrsuwCRqjkTLMhv": "You were a cop, but you gave it up after encountering corruption on the force.",
+        "SsQlsREuhRpkGwyU": "Your parents were missionaries, so you spent much of your young life traveling to exotic places.",
+        "srjGIdXH1hTuJckJ": "You served in the military with honor.",
+        "oh0Tpixiy4RiLqk1": "You received assistance from a secretive organization, which paid for your schooling. Now they seem to want a lot more from you.",
+        "oGw2TjDUc70b9Lal": "You went to a prestigious university on an athletic scholarship, but you excelled in class as well as on the field.",
+        "CLYTOMMRH0Ke2Ezy": "Your best friend from your youth is now an influential member of the government.",
+        "CeuUOkKUJEhU0KsP": "You used to be a teacher. Your students remember you fondly.",
+        "IFarO7ip1s9BAhc1": "You worked as a small-time criminal operative until you were caught and served some time in jail, after which you tried to go straight.",
+        "Xrq0pVwafX4Wuwyz": "Your greatest discovery to date was stolen by your arch-rival.",
+        "EIc8wMbst66S2XEw": "You belong to an exclusive organization of Explorers whose existence is not widely known.",
+        "QBn2HMSONFW69Uw9": "You were kidnapped as a small child under mysterious circumstances, although you were recovered safely. The case still has some notoriety.",
+        "YKULXbzWhMM14Cnk": "When you were young, you were addicted to narcotics, and now you are a recovering addict.",
+        "AwuZvpnX760jXQU9": "While exploring a remote location, you saw something strange you’ve never been able to explain.",
+        "iuj4g94XcnLANrhz": "You own a small bar or restaurant.",
+        "wb32dKM31G4Tbug1": "You published a book about some of your exploits and discoveries, and it has achieved some acclaim.",
+        "7iHIUZi8rqzBK0Ps": "Your sister owns a store and gives you a hefty discount.",
+        "vCcJIEH61aKmNsjq": "Your father is a high-ranking officer in the military with many connections."
+      }
+    },
+    "nombre": "Vínculos de trasfondo del Explorador",
+    "resultados": {
+      "tummYWMDMUeSsdCy": "Fuiste un atleta estrella en el instituto. Todavía estás en gran forma, pero esos fueron los días de gloria, hombre.",
+      "sCGyx0svGcQfgwlf": "Tu hermano es el cantante principal de una banda muy popular.",
+      "oxow02NmuwQTJOqj": "Has hecho varios descubrimientos en tus exploraciones, pero no todas las oportunidades de sacar provecho de ellos han dado resultado.",
+      "RdrsuwCRqjkTLMhv": "Fuiste policía, pero lo dejaste tras encontrarte con la corrupción en la fuerza.",
+      "SsQlsREuhRpkGwyU": "Tus padres eran misioneros, así que pasaste gran parte de tu juventud viajando a lugares exóticos.",
+      "srjGIdXH1hTuJckJ": "Serviste con honor en el ejército.",
+      "oh0Tpixiy4RiLqk1": "Recibiste ayuda de una organización secreta, que pagó tus estudios. Ahora parece que quieren mucho más de ti.",
+      "oGw2TjDUc70b9Lal": "Fuiste a una prestigiosa universidad con una beca deportiva, pero destacabas tanto en clase como en el campo.",
+      "CLYTOMMRH0Ke2Ezy": "Tu mejor amigo de la juventud es ahora un influyente miembro del gobierno.",
+      "CeuUOkKUJEhU0KsP": "Antes eras profesor. Tus alumnos te recuerdan con cariño.",
+      "IFarO7ip1s9BAhc1": "Trabajaste como delincuente de poca monta hasta que te atraparon y cumpliste un tiempo en la cárcel, tras lo cual intentaste enderezarte.",
+      "Xrq0pVwafX4Wuwyz": "Tu mayor descubrimiento hasta la fecha fue robado por tu archirrival.",
+      "EIc8wMbst66S2XEw": "Perteneces a una organización exclusiva de Exploradores cuya existencia no es ampliamente conocida.",
+      "QBn2HMSONFW69Uw9": "Fuiste secuestrado de pequeño en circunstancias misteriosas, aunque fuiste rescatado sano y salvo. El caso sigue teniendo cierta notoriedad.",
+      "YKULXbzWhMM14Cnk": "Cuando eras joven, eras adicto a los narcóticos, y ahora eres un adicto en recuperación.",
+      "AwuZvpnX760jXQU9": "Mientras explorabas un lugar remoto, viste algo extraño que nunca has podido explicar.",
+      "iuj4g94XcnLANrhz": "Tienes un pequeño bar o restaurante.",
+      "wb32dKM31G4Tbug1": "Publicaste un libro sobre algunas de tus hazañas y descubrimientos, el cual ha logrado cierta notoriedad.",
+      "7iHIUZi8rqzBK0Ps": "Tu hermana tiene una tienda y te hace grandes descuentos.",
+      "vCcJIEH61aKmNsjq": "Tu padre es un oficial de alto rango en el ejército con muchas conexiones."
+    }
+  },
+  "dOWwKcldcYXCYuPs": {
+    "en": {
+      "nombre": "Fairy Tale Artifact Quirks",
+      "resultados": {
+        "gHpfWk4sz3Z8sjAx": "Randomly changes the color of weapons, clothing, and other objects it touches.",
+        "UURKwqvCylciBvHt": "Causes some animals to shy away from it, and others to draw near to it.",
+        "oTn6SlU1psNJEJVH": "Musical instruments and birdsongs go flat in its presence.",
+        "tK3IERnnaqkzLNLc": "Gives the wielder an increased sense of smell.",
+        "O4GggyQnHIdU0a7y": "Draws bees and occasionally drips honey.",
+        "LtkP5Jzdj2KRrSYt": "Sometimes catches on fire when used; the blaze doesn’t do damage but it gives off heat and light.",
+        "rsyb1LKunVGIGe46": "Produces a rash, tattoo, or other mark on the wielder’s skin.",
+        "x8iFNQbX7sFWymfo": "Causes the wielder to walk an inch or so above the ground.",
+        "7q9HFu7plROgNzc2": "Whistles music appropriate to what’s going on around it, including a nasal drone when it’s bored.",
+        "N5h0ZkXaT1LwUBYv": "Sometimes moves of its own accord, but never when anyone’s looking at it.",
+        "peK9fBHbTPG4DKvs": "Talks constantly about its former owner, who it either loves or hates, depending on the day.",
+        "oL4JaXH2LjZn6iIn": "Gives everyone nearby weird and unnatural dreams.",
+        "MKc8WZ4b6JcxRZNb": "Causes the wielder’s hair to grow faster than normal.",
+        "mzmHBlXaE1vuS3Jb": "Creates a cloud over itself constantly. Sometimes the cloud rains.",
+        "siuuymrim45uUqIP": "Draws fey creatures to it, whether it’s being used or not.",
+        "BteW2cqKgXZ68aQC": "Whines incessantly if it hasn’t been used (or at least given some attention, such as being cleaned) in at least a day.",
+        "dx9fBfwH6y6ANyTY": "Emits various colored swirls and sparkles that form shapes in the air.",
+        "J8MAK794wvHy4bbI": "Changes appearance in some small way to match the wielder’s mood.",
+        "TTLquSeTp3AqKaR4": "Sometimes points the way to something interesting or useful.",
+        "WkFY2NNqlKCbLjjr": "Occasionally changes into a completely different artifact overnight (including form and function); this effect lasts until the artifact is used in its new form, after which point it reverts back (or depletes)."
+      }
+    },
+    "nombre": "Peculiaridades de los artefactos de cuentos de hadas",
+    "resultados": {
+      "gHpfWk4sz3Z8sjAx": "Cambia aleatoriamente el color de las armas, ropas y otros objetos que toca.",
+      "UURKwqvCylciBvHt": "Hace que algunos animales huyan de él y que otros se le acerquen.",
+      "oTn6SlU1psNJEJVH": "Los instrumentos musicales y el canto de los pájaros se apagan en su presencia.",
+      "tK3IERnnaqkzLNLc": "Le da a su portador un mayor sentido del olfato.",
+      "O4GggyQnHIdU0a7y": "Atrae a las abejas y a veces gotea miel.",
+      "LtkP5Jzdj2KRrSYt": "A veces se incendia al usarlo; la llamarada no causa daño, pero desprende calor y luz.",
+      "rsyb1LKunVGIGe46": "Produce un sarpullido, un tatuaje u otra marca en la piel del portador.",
+      "x8iFNQbX7sFWymfo": "Hace que el portador camine unos dos centímetros por encima del suelo.",
+      "7q9HFu7plROgNzc2": "Silba música apropiada a lo que sucede a su alrededor, incluido un zumbido nasal cuando está aburrido.",
+      "N5h0ZkXaT1LwUBYv": "A veces se mueve por voluntad propia, pero nunca cuando alguien lo está mirando.",
+      "peK9fBHbTPG4DKvs": "Habla constantemente de su antiguo dueño, al que ama u odia, según el día.",
+      "oL4JaXH2LjZn6iIn": "A todos los que están cerca les provoca sueños extraños y antinaturales.",
+      "MKc8WZ4b6JcxRZNb": "Hace que el pelo del portador crezca más rápido de lo normal.",
+      "mzmHBlXaE1vuS3Jb": "Crea una nube sobre sí mismo constantemente. A veces la nube llueve.",
+      "siuuymrim45uUqIP": "Atrae a las criaturas feéricas, se use o no.",
+      "BteW2cqKgXZ68aQC": "Se queja sin cesar si no se ha utilizado (o al menos no se le ha prestado atención, como limpiarlo) en al menos un día.",
+      "dx9fBfwH6y6ANyTY": "Emite remolinos y destellos de varios colores que forman figuras en el aire.",
+      "J8MAK794wvHy4bbI": "Cambia ligeramente de aspecto según el estado de ánimo de su portador.",
+      "TTLquSeTp3AqKaR4": "A veces señala el camino hacia algo interesante o útil.",
+      "WkFY2NNqlKCbLjjr": "Ocasionalmente se transforma en un artefacto completamente distinto de la noche a la mañana (incluyendo forma y función); este efecto dura hasta que el artefacto se utiliza en su nueva forma, tras lo cual vuelve a su estado original (o se agota)."
+    }
+  },
+  "rE7quqfGeVxHOAma": {
+    "en": {
+      "nombre": "Fairy Tale Artifacts"
+    },
+    "nombre": "Artefactos de cuentos de hadas"
+  },
+  "hy0jsSmX6GtsL6Ky": {
+    "en": {
+      "nombre": "Fairy Tale Cypher Forms",
+      "resultados": {
+        "eUQLO7kIQaUFmoZ4": "Apple or ball of yarn",
+        "SLGBX3yivI3fRbDa": "Pebble or mushroom",
+        "pBOQtPlj5ZWK8aUB": "Scroll or four-leaf clover",
+        "zPzE1U29oX95Amsx": "Lock of hair or hand mirror",
+        "GbfxAD8lZPH3LgxP": "Matchstick or comb",
+        "U7MJNO1ccoNXAUZj": "Feather or acorn",
+        "T6kmKJrYWMAkn7I4": "Egg or apple seeds",
+        "xTQvePTdxxZu43W5": "Tea or fish scales",
+        "yYrFWVa6I2iA9AmN": "Fingernail clippings or chalk",
+        "odS7i1dBhtNNiYhK": "Magic beans or key",
+        "QA3nqczT7qHEstRG": "Rose or bell",
+        "mN8MFryUI4EUmjQm": "Small cake or talisman",
+        "Nd7h6Jn99HWtNQsT": "Wolf’s tooth or hand mirror",
+        "GgM13H1rpGmctE14": "Vial of liquid or secret",
+        "3eEJJ8b1uBlareyC": "Magic coin or broken arrow",
+        "rhknOMRALtDk1FxA": "Wish or fairy dust",
+        "k0X22X8Ux1c8FEMZ": "Magic word or spindle",
+        "99lvkqFpJVZiUgro": "Curse or handkerchief",
+        "dlJ79VzdpjkEYUFw": "Spell or hand fan",
+        "muxh8ZLqXtumTFxd": "Fallen star or playing card"
+      }
+    },
+    "nombre": "Formas de los Cyphers de cuentos de hadas",
+    "resultados": {
+      "eUQLO7kIQaUFmoZ4": "Manzana u ovillo",
+      "SLGBX3yivI3fRbDa": "Guijarro o seta",
+      "pBOQtPlj5ZWK8aUB": "Pergamino o trébol de cuatro hojas",
+      "zPzE1U29oX95Amsx": "Mechón de cabello o espejo de mano",
+      "GbfxAD8lZPH3LgxP": "Cerilla o peine",
+      "U7MJNO1ccoNXAUZj": "Pluma o bellota",
+      "T6kmKJrYWMAkn7I4": "Huevo o semillas de manzana",
+      "xTQvePTdxxZu43W5": "Té o escamas de pescado",
+      "yYrFWVa6I2iA9AmN": "Recortes de uñas o tiza",
+      "odS7i1dBhtNNiYhK": "Habichuelas mágicas o llave",
+      "QA3nqczT7qHEstRG": "Rosa o campana",
+      "mN8MFryUI4EUmjQm": "Pastel pequeño o talismán",
+      "Nd7h6Jn99HWtNQsT": "Diente de lobo o espejo de mano",
+      "GgM13H1rpGmctE14": "Frasco de líquido o secreto",
+      "3eEJJ8b1uBlareyC": "Moneda mágica o flecha rota",
+      "rhknOMRALtDk1FxA": "Deseo o polvo de hadas",
+      "k0X22X8Ux1c8FEMZ": "Palabra mágica o huso",
+      "99lvkqFpJVZiUgro": "Maldición o pañuelo",
+      "dlJ79VzdpjkEYUFw": "Hechizo o abanico",
+      "muxh8ZLqXtumTFxd": "Estrella caída o naipe"
+    }
+  },
+  "CkH6ebWiUPmhjbw0": {
+    "en": {
+      "nombre": "Fairy Tale Cyphers",
+      "resultados": {
+        "jxSR4cXwhk332pQv": "Roll on the cypher tables in the Cypher System Rulebook"
+      }
+    },
+    "nombre": "Cyphers de cuentos de hadas",
+    "resultados": {
+      "jxSR4cXwhk332pQv": "Tira en las tablas de Cyphers del Cypher System Rulebook"
+    }
+  },
+  "tAjYZpL0GKkROZpR": {
+    "en": {
+      "nombre": "Fantastic Cyphers"
+    },
+    "nombre": "Cyphers fantásticos"
+  },
+  "4VuLxh1RZ2Hdm6p7": {
+    "en": {
+      "nombre": "Fantasy Cypher Forms",
+      "texto": "To randomly determine a manifest cypher’s form, roll on the following table.",
+      "resultados": {
+        "3wXA6PZtOKyNRGSS": "Bone runeplate",
+        "bcjEA184GvZ8IR4d": "Book page",
+        "Ielx1SYLslLd8OCw": "Bottle of powder",
+        "lAQ5MhG7Hy6muxLR": "Brand",
+        "Bhtny6xNQZpVzt0C": "Brick",
+        "SQDVVC7Ul8RqGQoY": "Carved bone",
+        "gBlp9Jck1mP55vex": "Carved stick",
+        "sPgmFD4lKHIxnqHx": "Carved tooth",
+        "Xd0yMJnbh8XBysnh": "Chalky potion",
+        "BbUGvHmY4D7nOb5v": "Charm",
+        "t2C6YVRHRMBrCatV": "Chunky potion",
+        "73d3d6pCd0bsUNZh": "Clay runeplate",
+        "BrMGaIG5otN5IkDT": "Crystal",
+        "3JNn72eNlBi1QZj5": "Elaborate scar",
+        "BVQ4cbzPQtWbWwDB": "Envelope of powder",
+        "IcDbd3UNwWrwFrv7": "Fuming potion",
+        "ViSHt5wr9jDHdP8v": "Glass",
+        "BY2yXiSrRo1NZKfn": "Leaf",
+        "txY9NcVwt3mCoeW6": "Leather scroll",
+        "j8j0ERbqQW8LoZnz": "Metal runeplate",
+        "cbH0tLhck8TzcNKd": "Oily potion",
+        "wbDszPTqNnRPpb48": "Paper scroll",
+        "oBO7XWLnvbJMibTl": "Papyrus scroll",
+        "8eGbGl3ZL2ZMVNGi": "Parchment scroll",
+        "oA3iYAMkbYnmamOz": "Pouch of powder",
+        "RkLtFLQYTfsPAluW": "Skin drawing",
+        "X6GDQMUM925TVZaL": "Stone",
+        "hsm8vFNdvmJkYxTG": "Tattoo",
+        "2R1q14pC8KSq00r4": "Thick potion",
+        "PH8ohCpMhSLeJaCu": "Tube of powder",
+        "H1nxwh6xOCLli1zs": "Vellum scroll",
+        "Y5QNODkwwR3xG5ZL": "Watery potion",
+        "yFcPXtgtResl3d2b": "Wood runeplate"
+      }
+    },
+    "nombre": "Formas de los Cyphers de fantasía",
+    "texto": "Para determinar aleatoriamente la forma de un Cypher manifiesto, tira en la siguiente tabla.",
+    "resultados": {
+      "3wXA6PZtOKyNRGSS": "Placa rúnica de hueso",
+      "bcjEA184GvZ8IR4d": "Página de libro",
+      "Ielx1SYLslLd8OCw": "Botella de polvos",
+      "lAQ5MhG7Hy6muxLR": "Marca",
+      "Bhtny6xNQZpVzt0C": "Ladrillo",
+      "SQDVVC7Ul8RqGQoY": "Hueso tallado",
+      "gBlp9Jck1mP55vex": "Palo tallado",
+      "sPgmFD4lKHIxnqHx": "Diente tallado",
+      "Xd0yMJnbh8XBysnh": "Poción calcárea",
+      "BbUGvHmY4D7nOb5v": "Talismán",
+      "t2C6YVRHRMBrCatV": "Poción con grumos",
+      "73d3d6pCd0bsUNZh": "Placa rúnica de arcilla",
+      "BrMGaIG5otN5IkDT": "Cristal",
+      "3JNn72eNlBi1QZj5": "Cicatriz elaborada",
+      "BVQ4cbzPQtWbWwDB": "Sobre de polvos",
+      "IcDbd3UNwWrwFrv7": "Poción humeante",
+      "ViSHt5wr9jDHdP8v": "Vidrio",
+      "BY2yXiSrRo1NZKfn": "Hoja de planta",
+      "txY9NcVwt3mCoeW6": "Pergamino de cuero",
+      "j8j0ERbqQW8LoZnz": "Placa rúnica de metal",
+      "cbH0tLhck8TzcNKd": "Poción aceitosa",
+      "wbDszPTqNnRPpb48": "Pergamino de papel",
+      "oBO7XWLnvbJMibTl": "Pergamino de papiro",
+      "8eGbGl3ZL2ZMVNGi": "Pergamino de piel",
+      "oA3iYAMkbYnmamOz": "Bolsa de polvos",
+      "RkLtFLQYTfsPAluW": "Dibujo de piel",
+      "X6GDQMUM925TVZaL": "Piedra",
+      "hsm8vFNdvmJkYxTG": "Tatuaje",
+      "2R1q14pC8KSq00r4": "Poción espesa",
+      "PH8ohCpMhSLeJaCu": "Tubo de polvos",
+      "H1nxwh6xOCLli1zs": "Pergamino de vitela",
+      "Y5QNODkwwR3xG5ZL": "Poción acuosa",
+      "yFcPXtgtResl3d2b": "Placa rúnica de madera"
+    }
+  },
+  "a3RrTgxzpJRhBZgA": {
+    "en": {
+      "nombre": "Fantasy Cyphers"
+    },
+    "nombre": "Cyphers de fantasía"
+  },
+  "dcZj1ZEz5cJJ7LuN": {
+    "en": {
+      "nombre": "Firearm",
+      "texto": "<p>Usually found with about 10 bullets or shells.</p>"
+    },
+    "nombre": "Arma de fuego",
+    "texto": "<p>Normalmente se encuentra con unas 10 balas o cartuchos.</p>"
+  },
+  "PnZQFN6osrxIYXbI": {
+    "en": {
+      "nombre": "Food and Water",
+      "texto": "<p>Enough for five people for one day.</p>"
+    },
+    "nombre": "Comida y agua",
+    "texto": "<p>Suficiente para cinco personas durante un día.</p>"
+  },
+  "fHHTo7TZNz9DcrHf": {
+    "en": {
+      "nombre": "Ghost Cyphers"
+    },
+    "nombre": "Cyphers de fantasmas"
+  },
+  "d2R76h9nwovnhAjQ": {
+    "en": {
+      "nombre": "Harmful Mutations",
+      "texto": "<p>Unless noted otherwise, the following mutations are visible and obvious. They offer no benefits, only drawbacks.</p>"
+    },
+    "nombre": "Mutaciones perjudiciales",
+    "texto": "<p>Salvo que se indique lo contrario, las siguientes mutaciones son visibles y evidentes. No ofrecen ningún beneficio, sólo inconvenientes.</p>"
+  },
+  "pRr4SVVdpJ87Oxfd": {
+    "en": {
+      "nombre": "Junk"
+    },
+    "nombre": "Chatarra"
+  },
+  "mkaQDTW7VQpxLQg9": {
+    "en": {
+      "nombre": "Loot",
+      "texto": "<p>Stuff people thought was valuable in the before times.</p>"
+    },
+    "nombre": "Botín",
+    "texto": "<p>Cosas que la gente consideraba valiosas en los tiempos de antes.</p>"
+  },
+  "6NQpj1dyaDYM6w6P": {
+    "en": {
+      "nombre": "Lovecraftian Cyphers"
+    },
+    "nombre": "Cyphers lovecraftianos"
+  },
+  "ULWiGyuqZMMVeTVP": {
+    "en": {
+      "nombre": "Major Fantasy Artifacts",
+      "resultados": {
+        "UEMAfYUb9k9j5vkb": "Roll twice on the Minor Fantasy Artifacts table"
+      }
+    },
+    "nombre": "Artefactos mayores de fantasía",
+    "resultados": {
+      "UEMAfYUb9k9j5vkb": "Tira dos veces en la tabla de artefactos menores de fantasía"
+    }
+  },
+  "Bn74yPIGZJTwA9yO": {
+    "en": {
+      "nombre": "Manifest Cyphers"
+    },
+    "nombre": "Cyphers manifiestos"
+  },
+  "uupUffIQo6ZJfFAe": {
+    "en": {
+      "nombre": "Minor Fantasy Artifacts"
+    },
+    "nombre": "Artefactos menores de fantasía"
+  },
+  "gsszk7y4hRSjcUhU": {
+    "en": {
+      "nombre": "Mummy Cyphers"
+    },
+    "nombre": "Cyphers de momias"
+  },
+  "0fK0lwT8M2UK8Pjg": {
+    "en": {
+      "nombre": "Over the Counter Medicine",
+      "texto": "<p>Provides an asset to one qualifying healing-related task.</p>"
+    },
+    "nombre": "Medicamento sin receta",
+    "texto": "<p>Proporciona un recurso en una tarea de curación relacionada.</p>"
+  },
+  "7J1UzkZSbajFQAw8": {
+    "en": {
+      "nombre": "Post-Apocalyptic Artifacts"
+    },
+    "nombre": "Artefactos post-apocalípticos"
+  },
+  "j707cdxIRyoNLM1Q": {
+    "en": {
+      "nombre": "Power"
+    },
+    "nombre": "Energía"
+  },
+  "Hiby71vDJgjXdHUj": {
+    "en": {
+      "nombre": "Power Boost Cyphers"
+    },
+    "nombre": "Cyphers de refuerzo de potencia"
+  },
+  "uNAEHJOEau40N1FL": {
+    "en": {
+      "nombre": "Powerful Mutations",
+      "texto": "<p>The following mutations do not require any visible changes in the character until used. People who have these mutations are not obviously recognized as mutants if they don’t use their powers. Using some of these mutations costs stat Pool points. Some are actions.</p>"
+    },
+    "nombre": "Mutaciones poderosas",
+    "texto": "<p>Las siguientes mutaciones no requieren ningún cambio visible en el personaje hasta que se usan. A quienes tienen estas mutaciones no se les reconoce a simple vista como mutantes si no usan sus poderes. Usar algunas de estas mutaciones cuesta puntos de Reserva. Algunas son acciones.</p>"
+  },
+  "4pjJrht1UpEyK62x": {
+    "en": {
+      "nombre": "Prescription Medicine",
+      "texto": "<p>Vanquishes or treats symptoms of an eligible disease or illness, if enough medicine is found.</p>"
+    },
+    "nombre": "Medicamento con receta",
+    "texto": "<p>Cura o trata los síntomas de una enfermedad o dolencia adecuada, si se encuentra suficiente medicamento.</p>"
+  },
+  "N8bT6rZGNIfgvVE2": {
+    "en": {
+      "nombre": "Radiation Control Item"
+    },
+    "nombre": "Objeto de control de la radiación"
+  },
+  "Pm6LACwtpynJC0JS": {
+    "en": {
+      "nombre": "Scavenger Subtle Cyphers",
+      "texto": "<p>Resource scarcity, including lack of water and food, threatens PCs in most post‑apocalyptic settings. Enter scavenger subtle cyphers. These give PCs one more way to find useful stuff like edible food, clean water, a helpful tool, extra ammo, or other needful things.</p>"
+    },
+    "nombre": "Cyphers sutiles de carroñero",
+    "texto": "<p>La escasez de recursos, como la falta de agua y comida, amenaza a los PJs en la mayoría de los escenarios post‑apocalípticos. Aquí entran los Cyphers sutiles de carroñero. Dan a los PJs una forma más de encontrar cosas útiles, como comida comestible, agua potable, una herramienta útil, munición extra u otras cosas necesarias.</p>"
+  },
+  "wTtaK9NLOLD6CsFW": {
+    "en": {
+      "nombre": "Science Gone Wrong Cyphers"
+    },
+    "nombre": "Cyphers de ciencia que salió mal"
+  },
+  "msFSK8z0126Rrxs5": {
+    "en": {
+      "nombre": "Side Effects of Exceeding Cypher Limits",
+      "resultados": {
+        "tb8pDYGymV6IKApA": "Hair of everyone in immediate range stands straight out",
+        "lF4a6i6KiJe95Ycg": "Ugly faces manifest on surfaces in the area",
+        "aaV8aEWYTHojcJgK": "Character’s skin color changes to something unusual (blue, orange purple)",
+        "09MkLNvnaQg4hycZ": "Character’s footprints are glowing red arrows",
+        "zKLJdUwJwzDqKqhH": "Flowers in short range wilt and dissolve into stinky goo",
+        "N1GJMFadu7S25WKL": "Character’s skin grows fishlike eyes, which dry and fall off like scabs",
+        "3CTQ6wehMjKgwUrp": "Internet speeds within short range slow to a crawl",
+        "m0KlKKFh6oN6M6bT": "Character develops prominent skin rash resembling corporate logos",
+        "PdFvmhDhu83XXHZO": "Character says the word “sexy” in place of any adjective",
+        "6dL1qPdkWseoHtVz": "Dogs bark angrily at the character",
+        "Q06BZ6FovnaHNkxR": "Character sheds fingernails, quickly replaced by circuit boards",
+        "NLvfoRBVGRgz6V0d": "Character keeps seeing UFOs",
+        "Qdyvs66804ZebD6P": "Cypher randomizes names and icons of nearby apps",
+        "Hcv8qeiVb5e4OCtu": "Character takes on the outward appearance of a different intelligent species (chimera, nix, and so on) each hour",
+        "QgsI7WK37g9dDdIp": "Cypher becomes overcharged (acts as +1 level) and erratic (tasks to use it are hindered)",
+        "KcIroYSuWGMCmPU5": "Character’s hand sometimes turns into a battered plastic duplicate and falls off, with a new hand growing to replace it within seconds",
+        "02NWO1s3FfZ9Ndb9": "Character compelled to dig through nearby trash cans in search of discarded batteries",
+        "OOKnmZhd1f5fPdUx": "Character’s head surrounded by floating illusions of rude gestures and inappropriate words",
+        "qGzwuUpKu8JUTlQW": "Character’s vision distorted so all writing appears undecipherably blurred",
+        "t5i4uymbYcyEp1fy": "Birds creepily follow the character and sometimes call their name",
+        "TXo4EBxTLhyMZxSC": "Character frequently drops business cards with publicly viewable links to their browser history",
+        "48gguux7TY5n93zz": "Cypher reads aloud all text visible within short range",
+        "8eLGw8LsG0vY81IE": "Cypher makes frequent beeping noise like a large truck backing up",
+        "RRvzhlevt0nLbyMh": "Cypher grows hard legs and noisily follows the character, hindering interaction and stealth tasks",
+        "BQCpXKyXk0fqnb8X": "Cypher coats itself in a sticky honey-like substance",
+        "v04qoJ1mUiKWA3UP": "Character’s thoughts broadcasted to everyone within long range",
+        "2KZ25veb9Yw7hy8p": "Character followed by a cloud of clothing-eating moths",
+        "dtmQ66fB2dIZ8o8y": "Random cypher vanishes, leaving behind a handful of wet soil",
+        "x6vQ174nyAOwMae6": "Character’s voice is digitally distorted and difficult to understand, hindering interaction tasks",
+        "HuexqtencGcO5uZh": "Character quotes commercial jingles and catchphrases every few minutes",
+        "xV1BUyPXQKBs7y0m": "Character or cypher emits a strong smell of asphalt or gasoline",
+        "7Waq29APOzedt0Pl": "Bugs frequently fly into character’s mouth when they speak",
+        "bPgo1UNg511TElzq": "Open flames in short range give off noisy sparks like small fireworks",
+        "DcF4FikHc0uD71P2": "Character feels intoxicated by a mild hallucinogen, hindering all tasks",
+        "ijM32BUACakGk8is": "Character sets off nearby car alarms",
+        "7GTcirQOfw6KedmL": "Character’s eyes shine like powerful flashlights, hindering their visual perception tasks",
+        "CYNnryXGgAvqFAy1": "Any coffee within immediate range tastes like nickels",
+        "Han6nRcSf8Yg1bOw": "Causes short circuits in nearby wired electronics",
+        "Ujjmg6lalLODwXqC": "Character receives frequent spam phone calls about nonexistent services (engine moisturizing, aspirin condensation, aligning apartment chakras)",
+        "O9gYv42liuNBz0ag": "Character followed by flying camera drones",
+        "FVSBzT7rrYA0NHmr": "Magical interference suppresses the cypher’s function unless the character spends 4 Intellect points to cleanse its aura",
+        "JmzIBwX5Oq59W2Jm": "Magical interference decreases character’s Intellect Edge by 2",
+        "4sx1FjrU00OFAX1A": "Attracts an internet d@emon",
+        "uU70A6gmDCMUKy2i": "Attracts a zorp",
+        "3bUuPIGGphmfbSVh": "Character gets jittery (hindered Speed-based tasks) unless they chain-smoke cigarettes",
+        "EYy0jqQVmPjUjntw": "Character’s bones become brittle, hindering Might tasks",
+        "pp0DYW846UHzMoCU": "Cypher is painfully cold to the touch, inflicting 1 point of damage each round it touches bare skin",
+        "dQwenJnCQU2Qx1jM": "Character occasionally is hurled horizontally an immediate distance with great force (typically 4 points of ambient damage)",
+        "y5nz3ifpY7zqtyCx": "Character develops severe allergy to a common food ingredient (wheat, eggs, citrus)",
+        "JjaegsV7s9URP407": "Vehicle brake lines within short range dramatically rupture",
+        "pRZZLPLJyjkeiC2j": "Electronic devices within short range tend to lose power, overheat, or catch fire",
+        "qq1e8lEty4OF6ELX": "Character frequently steps on nails, broken glass, or other sharp things (1 or 2 points of damage, ignores Armor)",
+        "oC8nh3Ficehq8xQz": "Character always bites their own tongue (1 point of damage, ignores Armor) whenever they cast a spell",
+        "78phaz56uPDrI9xY": "Two cyphers begin fighting each other with switchblades and energy blasts, must be restrained or separated",
+        "uB67j6KhFFsnGnFh": "Cypher functions normally, but explodes like a grenade shortly after it is activated or the magic ends"
+      }
+    },
+    "nombre": "Efectos secundarios de superar el límite de Cyphers",
+    "resultados": {
+      "tb8pDYGymV6IKApA": "El pelo de todos los que estén dentro del alcance inmediato se pone de punta",
+      "lF4a6i6KiJe95Ycg": "Aparecen caras feas en las superficies de la zona",
+      "aaV8aEWYTHojcJgK": "El color de la piel del personaje cambia a algo inusual (azul, naranja, morado)",
+      "09MkLNvnaQg4hycZ": "Las huellas del personaje son flechas rojas brillantes",
+      "zKLJdUwJwzDqKqhH": "Las flores a corto alcance se marchitan y se disuelven en un pringue apestoso",
+      "N1GJMFadu7S25WKL": "Al personaje le salen en la piel ojos de pez, que se secan y se caen como costras",
+      "3CTQ6wehMjKgwUrp": "La velocidad de internet a corto alcance se reduce a paso de tortuga",
+      "m0KlKKFh6oN6M6bT": "Al personaje le sale un sarpullido llamativo que parece logotipos de empresas",
+      "PdFvmhDhu83XXHZO": "El personaje dice la palabra \"sexy\" en lugar de cualquier adjetivo",
+      "6dL1qPdkWseoHtVz": "Los perros le ladran con furia al personaje",
+      "Q06BZ6FovnaHNkxR": "Al personaje se le caen las uñas, que enseguida se sustituyen por placas de circuitos",
+      "NLvfoRBVGRgz6V0d": "El personaje no para de ver ovnis",
+      "Qdyvs66804ZebD6P": "El Cypher cambia al azar los nombres y los iconos de las apps cercanas",
+      "Hcv8qeiVb5e4OCtu": "Cada hora, el personaje adopta el aspecto externo de otra especie inteligente (quimera, nix, etc.)",
+      "QgsI7WK37g9dDdIp": "El Cypher se sobrecarga (actúa como +1 nivel) y se vuelve errático (las tareas para usarlo se obstaculizan)",
+      "KcIroYSuWGMCmPU5": "A veces la mano del personaje se convierte en un duplicado de plástico maltrecho y se cae, y en unos segundos le crece una mano nueva",
+      "02NWO1s3FfZ9Ndb9": "El personaje se siente obligado a rebuscar en las papeleras cercanas en busca de pilas desechadas",
+      "OOKnmZhd1f5fPdUx": "La cabeza del personaje se rodea de ilusiones flotantes de gestos groseros y palabras inapropiadas",
+      "qGzwuUpKu8JUTlQW": "La visión del personaje se distorsiona de modo que todo lo escrito parece borroso e indescifrable",
+      "t5i4uymbYcyEp1fy": "Los pájaros siguen al personaje de forma inquietante y a veces lo llaman por su nombre",
+      "TXo4EBxTLhyMZxSC": "Al personaje se le caen a menudo tarjetas de visita con enlaces públicos a su historial de navegación",
+      "48gguux7TY5n93zz": "El Cypher lee en voz alta todo el texto visible a corto alcance",
+      "8eLGw8LsG0vY81IE": "El Cypher pita con frecuencia como un camión grande dando marcha atrás",
+      "RRvzhlevt0nLbyMh": "Al Cypher le salen patas duras y sigue ruidosamente al personaje, lo que obstaculiza las tareas de interacción y de sigilo",
+      "BQCpXKyXk0fqnb8X": "El Cypher se recubre de una sustancia pegajosa parecida a la miel",
+      "v04qoJ1mUiKWA3UP": "Los pensamientos del personaje se transmiten a todos los que estén a largo alcance",
+      "2KZ25veb9Yw7hy8p": "Al personaje lo sigue una nube de polillas que comen ropa",
+      "dtmQ66fB2dIZ8o8y": "Un Cypher al azar desaparece y deja un puñado de tierra húmeda",
+      "x6vQ174nyAOwMae6": "La voz del personaje se distorsiona digitalmente y cuesta entenderla, lo que obstaculiza las tareas de interacción",
+      "HuexqtencGcO5uZh": "El personaje cita sintonías y eslóganes publicitarios cada pocos minutos",
+      "xV1BUyPXQKBs7y0m": "El personaje o el Cypher desprende un fuerte olor a asfalto o gasolina",
+      "7Waq29APOzedt0Pl": "Al hablar, al personaje se le meten a menudo bichos en la boca",
+      "bPgo1UNg511TElzq": "Las llamas abiertas a corto alcance sueltan chispas ruidosas como pequeños fuegos artificiales",
+      "DcF4FikHc0uD71P2": "El personaje se siente como bajo los efectos de un alucinógeno leve, lo que obstaculiza todas sus tareas",
+      "ijM32BUACakGk8is": "El personaje hace saltar las alarmas de los automóviles cercanos",
+      "7GTcirQOfw6KedmL": "Los ojos del personaje brillan como linternas potentes, lo que obstaculiza sus tareas de percepción visual",
+      "CYNnryXGgAvqFAy1": "Cualquier café dentro del alcance inmediato sabe a monedas de níquel",
+      "Han6nRcSf8Yg1bOw": "Provoca cortocircuitos en los aparatos electrónicos con cable cercanos",
+      "Ujjmg6lalLODwXqC": "El personaje recibe a menudo llamadas comerciales sobre servicios inexistentes (hidratación de motores, condensación de aspirinas, alineación de los chakras del piso)",
+      "O9gYv42liuNBz0ag": "Al personaje lo siguen drones con cámara",
+      "FVSBzT7rrYA0NHmr": "La interferencia mágica anula la función del Cypher a menos que el personaje gaste 4 puntos de Intelecto para purificar su aura",
+      "JmzIBwX5Oq59W2Jm": "La interferencia mágica reduce en 2 la Ventaja de Intelecto del personaje",
+      "4sx1FjrU00OFAX1A": "Atrae a un d@emonio de internet",
+      "uU70A6gmDCMUKy2i": "Atrae a un zorp",
+      "3bUuPIGGphmfbSVh": "El personaje se pone nervioso (tareas basadas en la Velocidad obstaculizadas) a menos que fume un cigarrillo tras otro",
+      "EYy0jqQVmPjUjntw": "Los huesos del personaje se vuelven quebradizos, lo que obstaculiza sus tareas de Vigor",
+      "pp0DYW846UHzMoCU": "El Cypher está dolorosamente frío al tacto e inflige 1 punto de daño cada ronda que toca piel desnuda",
+      "dQwenJnCQU2Qx1jM": "De vez en cuando, el personaje sale despedido en horizontal una distancia inmediata con gran fuerza (normalmente 4 puntos de daño ambiental)",
+      "y5nz3ifpY7zqtyCx": "Al personaje le sale una alergia grave a un ingrediente común (trigo, huevo, cítricos)",
+      "JjaegsV7s9URP407": "Los latiguillos de freno de los vehículos a corto alcance se rompen de forma espectacular",
+      "pRZZLPLJyjkeiC2j": "Los dispositivos electrónicos a corto alcance tienden a quedarse sin energía, sobrecalentarse o incendiarse",
+      "qq1e8lEty4OF6ELX": "El personaje pisa a menudo clavos, cristales rotos u otras cosas afiladas (1 o 2 puntos de daño, ignora la Armadura)",
+      "oC8nh3Ficehq8xQz": "El personaje siempre se muerde la lengua (1 punto de daño, ignora la Armadura) cada vez que lanza un hechizo",
+      "78phaz56uPDrI9xY": "Dos Cyphers empiezan a pelearse con navajas automáticas y descargas de energía; hay que sujetarlos o separarlos",
+      "uB67j6KhFFsnGnFh": "El Cypher funciona con normalidad, pero explota como una granada poco después de activarse o de terminar la magia"
+    }
+  },
+  "zDo6fnblxkAjzvc3": {
+    "en": {
+      "nombre": "Speaker Background Connection",
+      "resultados": {
+        "gnHQkKsHiNF6o1qC": "One of your parents was a famous entertainer in their early years and hoped you would excel in the same medium.",
+        "JjsSAWnkD7wggvmG": "When you were a teenager, one of your siblings went missing and is presumed dead. The shock rent your family, and it’s something you’ve never gotten over.",
+        "EqJs4gxBlkqevH3i": "You were inducted into a secret society that claims to hold and protect esoteric knowledge opposing the forces of evil.",
+        "p26ZV06cxZozpLkf": "You lost one of your parents to alcoholism. They may still be alive, but you’d be hard pressed to find forgiveness.",
+        "o7TscYcl9rKCLLLb": "You have no memory of anything that happened to you before the age of 18.",
+        "qysejTf9UeZa3NSp": "Your grandparents raised you on a farm far from bustling urban centers. You like to think the instruction they gave you prepared you for anything.",
+        "lBdOIRWvEZFnnfcS": "As an orphan, you had a difficult childhood, and your entry into adulthood was challenging.",
+        "YhJIiVGMHqaesPD4": "You grew up in extreme poverty, among criminals. You still have some connections with the old neighborhood.",
+        "zbFfFku7flreoesW": "You served as an envoy for a powerful and influential person in the past, and they still look upon you with favor.",
+        "nQFjNQRJLOkw0vS0": "You have an annoying rival who always seems to get in your way or foil your plans.",
+        "Am8D30PhZkKpU9mT": "You’ve worked yourself into the position of spokesperson for an organization or company of some importance.",
+        "lco045RTT22F2t3w": "Your neighbors were murdered, and the mystery remains unsolved.",
+        "YNNBBNXEiZHq68Gw": "You have traveled extensively, and during that time you accumulated quite a collection of strange souvenirs.",
+        "mGW64po7sZbSzKdB": "Your childhood sweetheart ended up with your best friend (now your ex-best friend).",
+        "4I4dZ3uAQxYROOUM": "You are part of a maligned minority, but you work to bring the injustice of your status to public attention.",
+        "Km10nlab142YA33v": "You’re part owner of a local bar, where you’re something of a whiz in creating specialty cocktails.",
+        "kwXAEfr0YmPZ6H33": "You once ran a con that cheated important people out of money, and they want revenge.",
+        "A5V4E955W7Cqt83W": "You used to act in a traveling theater, and they remember you fondly (as do people in the places you visited).",
+        "1tbjNUQGGBoVnvph": "You are in a close romantic relationship with someone in local politics.",
+        "AEiuoh1Svn1MHUFM": "Someone out there tries to pose as you, using your identity, often for nefarious ends. You’ve never met the culprit, but you’d certainly like to."
+      }
+    },
+    "nombre": "Vínculos de trasfondo del Orador",
+    "resultados": {
+      "gnHQkKsHiNF6o1qC": "Uno de tus padres fue un famoso animador en sus primeros años y esperaba que tú destacaras en el mismo medio.",
+      "JjsSAWnkD7wggvmG": "Cuando eras adolescente, uno de tus hermanos desapareció y se le dio por muerto. El shock desgarró a tu familia, y es algo que nunca has superado.",
+      "EqJs4gxBlkqevH3i": "Fuiste introducido en una sociedad secreta que dice tener y proteger el conocimiento esotérico que se opone a las fuerzas del mal.",
+      "p26ZV06cxZozpLkf": "Perdiste a uno de tus padres por culpa del alcoholismo. Puede que aún esté vivo, pero te será difícil encontrar el perdón.",
+      "o7TscYcl9rKCLLLb": "No recuerdas nada de lo que te ocurrió antes de los 18 años.",
+      "qysejTf9UeZa3NSp": "Tus abuelos te criaron en una granja alejada de los bulliciosos centros urbanos. Te gusta pensar que la instrucción que te dieron te preparó para todo.",
+      "lBdOIRWvEZFnnfcS": "Como huérfano, tuviste una infancia difícil y tu entrada en la vida adulta fue un reto.",
+      "YhJIiVGMHqaesPD4": "Creciste en la pobreza extrema, entre delincuentes. Todavía tienes algunas conexiones con tu antiguo barrio.",
+      "zbFfFku7flreoesW": "En el pasado serviste como enviado de una persona poderosa e influyente, y todavía te ve con buenos ojos.",
+      "nQFjNQRJLOkw0vS0": "Tienes un rival molesto que siempre parece interponerse en tu camino o frustrar tus planes.",
+      "Am8D30PhZkKpU9mT": "Te has ganado el puesto de portavoz de una organización o empresa de cierta importancia.",
+      "lco045RTT22F2t3w": "Tus vecinos fueron asesinados y el misterio sigue sin resolverse.",
+      "YNNBBNXEiZHq68Gw": "Has viajado mucho y durante ese tiempo has acumulado una buena colección de recuerdos extraños.",
+      "mGW64po7sZbSzKdB": "Tu novia de la infancia terminó liándose con tu mejor amigo (ahora tu ex mejor amigo).",
+      "4I4dZ3uAQxYROOUM": "Formas parte de una minoría denostada, pero trabajas para llamar la atención de la opinión pública sobre la injusticia de tu condición.",
+      "Km10nlab142YA33v": "Eres copropietario de un bar local, en el que eres una especie de genio en la creación de cócteles especiales.",
+      "kwXAEfr0YmPZ6H33": "Una vez dirigiste un timo que estafó a gente importante, y ellos quieren vengarse.",
+      "A5V4E955W7Cqt83W": "Solías actuar en un teatro ambulante, y te recuerdan con cariño (al igual que la gente de los lugares que visitaste).",
+      "1tbjNUQGGBoVnvph": "Tienes una relación sentimental con alguien de la política local.",
+      "AEiuoh1Svn1MHUFM": "Hay alguien ahí fuera que intenta hacerse pasar por ti, utilizando tu identidad, a menudo con fines nefastos. Nunca has conocido al culpable, pero seguro que te gustaría."
+    }
+  },
+  "yXkmPLGNM6UH5nkx": {
+    "en": {
+      "nombre": "Subtle Cyphers"
+    },
+    "nombre": "Cyphers sutiles"
+  },
+  "4ctUpYBsz9Ww9b2g": {
+    "en": {
+      "nombre": "Textbook",
+      "texto": "<p>Asset to related knowledge task if studied for about an hour.</p>"
+    },
+    "nombre": "Libro de texto",
+    "texto": "<p>Recurso para una tarea de conocimiento relacionada si se estudia durante una hora más o menos.</p>"
+  },
+  "xn5ThbOOcctyrVqJ": {
+    "en": {
+      "nombre": "Tool, Corded or Battery Powered",
+      "texto": "<p>The right tool for the job provides an asset on repair and crafting tasks.</p>"
+    },
+    "nombre": "Herramienta eléctrica, con cable o con batería",
+    "texto": "<p>La herramienta adecuada para el trabajo proporciona un recurso en las tareas de reparación y fabricación.</p>"
+  },
+  "2dyNkDImaWeZVtBB": {
+    "en": {
+      "nombre": "Tool, Hand",
+      "texto": "<p>The right tool for the job provides an asset on repair and crafting tasks,</p>"
+    },
+    "nombre": "Herramienta de mano",
+    "texto": "<p>La herramienta adecuada para el trabajo proporciona un recurso en las tareas de reparación y fabricación.</p>"
+  },
+  "WFPeN7inYvmGBw8O": {
+    "en": {
+      "nombre": "Undead Cyphers"
+    },
+    "nombre": "Cyphers de no muertos"
+  },
+  "M3mZuvf7zZKJUbMy": {
+    "en": {
+      "nombre": "Useful Stuff",
+      "texto": "<p>Food, water, and a safe place to rest are the most important results for any scavenging task. But other obviously useful stuff is often found along with these basic requirements.</p>",
+      "resultados": {
+        "YClXfh0ggf42s1zh": "Supply stash (roll on this table [[/r 1d6 + 2]] times)"
+      }
+    },
+    "nombre": "Cosas útiles",
+    "texto": "<p>La comida, el agua y un lugar seguro para descansar son los resultados más importantes de cualquier tarea de carroñeo. Pero, junto con estas necesidades básicas, a menudo se encuentran otras cosas obviamente útiles.</p>",
+    "resultados": {
+      "YClXfh0ggf42s1zh": "Escondrijo de suministros (tira en esta tabla [[/r 1d6 + 2]] veces)"
+    }
+  },
+  "l6J6zB47eOyZnxpG": {
+    "en": {
+      "nombre": "Vampire Cyphers"
+    },
+    "nombre": "Cyphers de vampiros"
+  },
+  "68q5HzolYxN05QP9": {
+    "en": {
+      "nombre": "Vehicle"
+    },
+    "nombre": "Vehículo"
+  },
+  "sEDd1gQiT9UHF023": {
+    "en": {
+      "nombre": "Warrior Background Connection",
+      "resultados": {
+        "QuWEuA6YoSUxXpwH": "You were in the military and have friends who still serve. Your former commander remembers you well.",
+        "ut6O11aIukfgVPWQ": "You were the bodyguard of a wealthy woman who accused you of theft. You left her service in disgrace.",
+        "a8NlTuYowI6im6U4": "You were the bouncer in a local bar for a while, and the patrons there remember you.",
+        "6GocVbOZazFZZXz4": "You trained with a highly respected mentor. They regard you well, but they have many enemies.",
+        "UfJINsvnV8hsjPtu": "You trained in an isolated monastery. The monks think of you as a brother, but you’re a stranger to all others.",
+        "enP8efOjS6OremTv": "You have no formal training. Your abilities come to you naturally (or unnaturally).",
+        "NcjJ507RWSzsWze7": "You spent time on the streets and were in prison for a while.",
+        "CAlQ9T57i2tLe70a": "You were conscripted into military service, but you deserted before long.",
+        "eKDQLEfaTbEdjppc": "You served as a bodyguard to a powerful criminal who now owes you their life.",
+        "psMTvlHPRGPI32Vc": "You worked as a police officer or constable of some kind. Everyone knows you, but their opinions of you vary.",
+        "Zs4j8FXdtY1AH6bW": "Your older sibling is an infamous character who has been disgraced.",
+        "uNG1eKaOS2ppVt3g": "You served as a guard for someone who traveled extensively. You know a smattering of people in many locations.",
+        "w8DnjV09vZSDJGQ4": "Your best friend is a teacher or scholar. They are a great source of knowledge.",
+        "SP8KOPQ9Pon0RuQH": "You and a friend both smoke the same kind of rare, expensive tobacco. The two of you get together weekly to chat and smoke.",
+        "OToIoctRWGryWDY8": "Your uncle runs a theater in town. You know all the actors and watch all the shows for free.",
+        "GxV8FZN32iAMpiO5": "Your craftsman friend sometimes calls on you for help. However, they pay you well.",
+        "OCjnLtpUAUxHHHer": "Your mentor wrote a book on martial arts. Sometimes people seek you out to ask about its stranger passages.",
+        "frAeZUYmF1KMNsFI": "Someone you fought alongside in the military is now the mayor of a nearby town.",
+        "01sDs3H2dkxGFLSk": "You saved the lives of a family when their house burned down. They’re indebted to you, and their neighbors regard you as a hero.",
+        "TNJQZzkZvPkAGLKV": "Your old trainer still expects you to come back and clean up after their classes; when you do, they occasionally share interesting rumors."
+      }
+    },
+    "nombre": "Vínculos de trasfondo del Guerrero",
+    "resultados": {
+      "QuWEuA6YoSUxXpwH": "Estuviste en el ejército y aún tienes amigos allí. Tu antiguo comandante te recuerda bien.",
+      "ut6O11aIukfgVPWQ": "Eras el guardaespaldas de una mujer rica que te acusó de robo. Dejaste su servicio en desgracia.",
+      "a8NlTuYowI6im6U4": "Fuiste el portero de un bar local durante un tiempo, y los clientes de allí te recuerdan.",
+      "6GocVbOZazFZZXz4": "Entrenaste con un mentor muy respetado. Él te tiene estima, pero además tiene muchos enemigos.",
+      "UfJINsvnV8hsjPtu": "Entrenaste en un monasterio aislado. Los monjes te ven como un hermano, pero eres un extraño para los demás.",
+      "enP8efOjS6OremTv": "No tienes un entrenamiento formal. Tus habilidades surgen de forma natural (o no).",
+      "NcjJ507RWSzsWze7": "Pasaste una época en la calle y estuviste en la cárcel durante un tiempo.",
+      "CAlQ9T57i2tLe70a": "Fuiste reclutado para el servicio militar, pero desertaste al poco tiempo.",
+      "eKDQLEfaTbEdjppc": "Has servido de guardaespaldas a un poderoso criminal que ahora te debe la vida.",
+      "psMTvlHPRGPI32Vc": "Trabajaste de policía o agente de algún tipo. Todos te conocen, mas sus opiniones sobre ti varían.",
+      "Zs4j8FXdtY1AH6bW": "Tu hermano mayor es un personaje infame que ha caído en desgracia.",
+      "uNG1eKaOS2ppVt3g": "Serviste de guardia para alguien que ha viajado mucho. Conoces a muchas personas y lugares.",
+      "w8DnjV09vZSDJGQ4": "Tu mejor amigo es un profesor o un erudito. Es una gran fuente de conocimiento.",
+      "SP8KOPQ9Pon0RuQH": "Tú y un amigo fuman el mismo tipo de tabaco raro y caro. Los dos se reúnen semanalmente para hablar y fumar.",
+      "OToIoctRWGryWDY8": "Tu tío dirige un teatro en la ciudad. Conoces a todos los actores y ves todos los espectáculos gratis.",
+      "GxV8FZN32iAMpiO5": "Tu amigo artesano a veces te pide ayuda. Sin embargo, te paga bien.",
+      "OCjnLtpUAUxHHHer": "Tu mentor escribió un libro de artes marciales. A veces te buscan para preguntarte por sus pasajes más crípticos.",
+      "frAeZUYmF1KMNsFI": "Alguien con quien luchaste en el ejército es ahora el alcalde de un pueblo cercano.",
+      "01sDs3H2dkxGFLSk": "Salvaste la vida de una familia cuando su casa se incendió. Están en deuda contigo y sus vecinos te consideran un héroe.",
+      "TNJQZzkZvPkAGLKV": "Tu antiguo entrenador todavía espera que vuelvas y limpies después de sus clases; cuando lo haces, de vez en cuando, comparte rumores interesantes."
+    }
+  },
+  "znTnvSnou0ycYcvt": {
+    "en": {
+      "nombre": "Weapon, Melee"
+    },
+    "nombre": "Arma cuerpo a cuerpo"
+  },
+  "HYaOe0Q4N9yYsH7s": {
+    "en": {
+      "nombre": "Werewolf Cyphers"
+    },
+    "nombre": "Cyphers de hombre lobo"
+  },
+  "oNBT6NSAaKTZI0WV": {
+    "en": {
+      "nombre": "Zombie Cyphers"
+    },
+    "nombre": "Cyphers de zombis"
+  }
+}

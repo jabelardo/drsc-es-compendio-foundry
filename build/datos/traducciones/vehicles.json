@@ -1,0 +1,550 @@
+{
+  "4PUeaj3SkJbSfPla": {
+    "en": {
+      "nombre": "Airplane, basic",
+      "texto": "<p>Enclosed airframe with seats for pilot and one passenger. Operable/easily breakable side glass windows give openness to environment. Flies a long distance each round using a rotating propeller to force air over wings or an average of 225 km/h (140 mph) during extended trips.</p>"
+    },
+    "nombre": "Avión básico",
+    "texto": "<p>Estructura cerrada con asientos para el piloto y un pasajero. Ventanas laterales de cristal operables/fácilmente rompibles para abrirse al exterior. Vuela una larga distancia cada ronda utilizando una hélice giratoria para forzar el aire sobre las alas o una media de 225 km/h [140 mph] durante viajes prolongados.</p>"
+  },
+  "3D7H0SQs5EFYohIR": {
+    "en": {
+      "nombre": "Airplane, prop"
+    },
+    "nombre": "Avioneta de hélice"
+  },
+  "ogdNDjkHGdY1LRHl": {
+    "en": {
+      "nombre": "Ambulance"
+    },
+    "nombre": "Ambulancia"
+  },
+  "qQhPIa2Six9IMNjk": {
+    "en": {
+      "nombre": "Balloon"
+    },
+    "nombre": "Globo"
+  },
+  "A7TswAqLjeD6BAlb": {
+    "en": {
+      "nombre": "Bicycle (pedal or EV pedal)"
+    },
+    "nombre": "Bicicleta (de pedales o eléctrica)"
+  },
+  "NzXbdN0SgmwIFKFm": {
+    "en": {
+      "nombre": "Boat"
+    },
+    "nombre": "Barco"
+  },
+  "cksMFwi6mZKdwiUs": {
+    "en": {
+      "nombre": "Bus"
+    },
+    "nombre": "Autobús"
+  },
+  "5AUS8AshVaDCK0q7": {
+    "en": {
+      "nombre": "Car, consumer (gas or EV)"
+    },
+    "nombre": "Coche particular (de gasolina o eléctrico)"
+  },
+  "gbhUGRlUUMhqM2Zz": {
+    "en": {
+      "nombre": "Car, flying",
+      "texto": "<p>Enclosed (but with retractable hardtop) frame contains seats for a driver and up to four other passengers, providing the driver (and vehicle) Armor 1. Anti-gravity repulsors allow the vehicle to fly within the atmosphere. Flies a very long distance each round in any terrain or an average of 320 km/h (200 mph) during long-distance travel.</p>"
+    },
+    "nombre": "Automóvil volador",
+    "texto": "<p>Chasis cerrado (pero con techo duro retráctil) contiene asientos para un conductor y hasta cuatro pasajeros, proporcionando al conductor (y al vehículo) Armadura 1. Los repulsores antigravedad permiten al vehículo volar dentro de la atmósfera. Vuela una muy larga distancia cada ronda en cualquier terreno o una media de 320 km/h [200 mph] durante viajes prolongados.</p>"
+  },
+  "w4awO0Fz56obreUb": {
+    "en": {
+      "nombre": "Car, luxury"
+    },
+    "nombre": "Automóvil de lujo"
+  },
+  "wSSOJwg0V0D6sZq0": {
+    "en": {
+      "nombre": "Car, sedan",
+      "texto": "<p>As @UUID[Compendium.cyphersystem-compendium.vehicles.eqsiUjrg2EIrtiQj]{used car}, but in better shape. Moves a long distance each round on paved surfaces or an average of 96 km/h (60 mph) during extended trips.</p>"
+    },
+    "nombre": "Automóvil sedán",
+    "texto": "<p>Como un @UUID[Compendium.cyphersystem-compendium.vehicles.eqsiUjrg2EIrtiQj]{automóvil usado}, pero en mejor estado. Recorre una larga distancia cada ronda sobre superficies pavimentadas o una media de 96 km/h [60 mph] en viajes largos.</p>"
+  },
+  "soFLw28IR4iLxFb4": {
+    "en": {
+      "nombre": "Car, smart",
+      "texto": "<p>As @UUID[Compendium.cyphersystem-compendium.vehicles.gbhUGRlUUMhqM2Zz]{flying car}, but on-board weak AI always handles all driving functions, unless the driver takes control. The AI prioritizes passenger safety, and in the event of a crash, protects all passengers in a brief stasis field (assuming power reserves remain intact).</p>"
+    },
+    "nombre": "Automóvil inteligente",
+    "texto": "<p>Como el @UUID[Compendium.cyphersystem-compendium.vehicles.gbhUGRlUUMhqM2Zz]{automóvil volador}, pero una IA débil a bordo se encarga siempre de todas las funciones de conducción, a menos que el conductor tome el control. La IA da prioridad a la seguridad de los pasajeros y, en caso de accidente, los protege en un breve campo de estasis (suponiendo que las reservas de energía estén intactas).</p>"
+  },
+  "d5xp1l8px98GQIbQ": {
+    "en": {
+      "nombre": "Car, sports",
+      "texto": "<p>Four-wheeled vehicle, supporting a &ldquo;rolling work of art&rdquo; frame focusing on flamboyance and swagger, sometimes at the expense of practicality and efficiency. Seats for a driver and usually only a single passenger; operable/easily breakable glass windows (and or retractable hardtop) provide openness to environment. Auto-stabilization eases all tasks related to driving. Moves a long distance each round on paved surfaces or an average of 144 km/h (90 mph) during extended trips.</p>"
+    },
+    "nombre": "Automóvil deportivo",
+    "texto": "<p>Vehículo de cuatro ruedas con un chasis que es una \"obra de arte rodante\" centrado en la ostentación y la presunción, a veces a expensas de la practicidad y la eficiencia. Asientos para el conductor y, por lo general, para un solo pasajero; ventanillas de cristal operables/fácilmente rompibles (o techo rígido retráctil) para abrirse al exterior. La estabilización automática alivia todas las tareas relacionadas a la conducción. Recorre una larga distancia cada ronda sobre superficies pavimentadas o una media de 144 km/h [90 mph] durante viajes prolongados.</p>"
+  },
+  "eqsiUjrg2EIrtiQj": {
+    "en": {
+      "nombre": "Car, used",
+      "texto": "<p>Four-wheeled vehicle, supporting a slightly dented and rusted metallic frame with seats for a driver and up to four additional passengers; operable/easily breakable glass windows give openness to environment. Moves a long distance each round on paved surfaces or an average of 80 km/h (50 mph) during extended trips.</p>"
+    },
+    "nombre": "Automóvil usado",
+    "texto": "<p>Vehículo de cuatro ruedas, con un chasis metálico ligeramente abollado y oxidado con asientos para un conductor y hasta cuatro pasajeros adicionales; las ventanillas de cristal operables/fácilmente rompibles para abrirse al exterior. Recorre una larga distancia cada ronda sobre superficies pavimentadas o una media de 80 km/h [50 mph] durante viajes prolongados.</p>"
+  },
+  "R4EC7dNajQnkXsfF": {
+    "en": {
+      "nombre": "Car, utility",
+      "texto": "<p>Four-wheeled vehicle, supporting a frame in a van or truck configuration that prioritizes carrying cargo over passengers (though up to ten additional passengers, in addition to the driver, could squeeze into a van or into the open bed of truck). Operable/easily breakable glass windows (and/or retractable hardtop) provide openness to environment. Moves a long distance each round on paved surfaces or an average of 96 km/h (60 mph) during extended trips.</p>"
+    },
+    "nombre": "Automóvil utilitario",
+    "texto": "<p>Vehículo de cuatro ruedas, con un chasis en configuración de furgoneta o camión que da prioridad al transporte de carga sobre el de pasajeros (aunque hasta diez pasajeros adicionales, además del conductor, podrían caber en una furgoneta o en la cama abierta de un camión). Las ventanillas de cristal abatibles y fácilmente rompibles (y/o el techo rígido retráctil) proporcionan apertura al entorno. Se desplaza una larga distancia cada ronda sobre superficies pavimentadas o una media de 96 km/h [60 mph] durante viajes prolongados.</p>"
+  },
+  "qUZVNIKWeePC1moB": {
+    "en": {
+      "nombre": "Cloud surfing board",
+      "texto": "<p>A 4 m (12 feet) long, smart-plastic flying wing open to the environment on which a single rider stands; rider must succeed on a difficulty 1 Speed roll each round. In combat, it moves a long distance each round, but on extended trips, it can move up to 130 km/h (80 mph). Often used for cloud surfing on Venus.</p>"
+    },
+    "nombre": "Tabla de surf de nubes",
+    "texto": "<p>Un ala voladora de plástico inteligente de 4 m [12 pies] de largo abierta al entorno sobre la que se sitúa un único piloto; el piloto debe tener éxito en una tirada de Velocidad de dificultad 1 cada ronda. En combate, se desplaza una larga distancia cada ronda, pero en viajes largos, puede moverse hasta 130 km/h [80 mph]. A menudo se utiliza para surfear por las nubes en Venus.</p>"
+  },
+  "pHAh42w3dDemCK2F": {
+    "en": {
+      "nombre": "Colossal battle mech",
+      "texto": "<p>A 78 m (255 feet) tall powered anthropomorphic exoskeleton frame. Creates a sealed enclosure (qualifying it for vehicular combat) with life support for an operator and a crew of up to six people. Armed with a massive &ldquo;melee&rdquo; plasma sword and &ldquo;mech-punch&rdquo; (melee attacks that can be made at long range), plus very long-range missiles, grenades, and energy weapons, operable by the pilot and crew at up to five different independent weapon stations simultaneously; treat as having superior weapons. Can run and fly up to a very long distance each round, and can even ascend into low orbit for brief periods.</p>"
+    },
+    "nombre": "Colosal mecha de batalla",
+    "texto": "<p>Un exoesqueleto antropomórfico motorizado de 78 m [255 pies] de altura. Crea un recinto sellado (lo que lo habilita para el combate vehicular) con soporte vital para un operador y una tripulación de hasta seis personas. Armado con una enorme espada de plasma \"melé\" y un \"puño-mecha\" (ataques melé que pueden realizarse a largo alcance), además de misiles de muy largo alcance, granadas y armas de energía, manejables por el piloto y la tripulación en hasta cinco estaciones de armas independientes diferentes simultáneamente; se considera que dispone de armas superiores. Puede correr y volar hasta una muy larga distancia en cada ronda, e incluso puede ascender a órbita baja durante breves periodos.</p>"
+  },
+  "5suxNCzQOYv6GSXJ": {
+    "en": {
+      "nombre": "Fighter jet",
+      "texto": "<p>Swept-back enclosed airframe with seats for a pilot and one passenger. Built-in weapons include very long-range Gatling-style cannons. Flies a very long distance each round using jets or an average of over 1,125 km/h (700 mph) during extended trips.</p>"
+    },
+    "nombre": "Jet de combate",
+    "texto": "<p>Aeronave cerrada con asientos para un piloto y un pasajero. Las armas incorporadas incluyen cañones de muy largo alcance estilo Gatling. Vuela una muy larga distancia en cada ronda usando jets o una media de más de 1.125 km/h [700 mph] durante viajes prolongados.</p>"
+  },
+  "WLvu6shEAVcDs8KD": {
+    "en": {
+      "nombre": "Fire engine"
+    },
+    "nombre": "Camión de bomberos"
+  },
+  "zYKtkpZ1UwTfw0xM": {
+    "en": {
+      "nombre": "Forklift"
+    },
+    "nombre": "Carretilla elevadora"
+  },
+  "2sP7vlpoS3xiu8MC": {
+    "en": {
+      "nombre": "Garbage truck"
+    },
+    "nombre": "Camión de la basura"
+  },
+  "peTJ8i6pnpZw4PJe": {
+    "en": {
+      "nombre": "Gunboat, fast attack craft",
+      "texto": "<p>A fast attack craft (FAC) is relatively small and agile (compared to more massive warships), armed with anti-ship missiles, guns, and/or torpedoes. Features both open decks and a couple of completely enclosed interior chambers. A gunboat is cramped, has little room for food or water, and is not as seaworthy as it could be (all tasks related to operating the craft, except vehicular combat, are hindered). Moves a long distance each round or up to 96 km/h (60 mph) on calm water (half movement rates in choppy water). Requires a trained crew and central coordination to operate.</p>"
+    },
+    "nombre": "Cañonera, lancha rápida de ataque",
+    "texto": "<p>Una lancha rápida de ataque (FAC: del inglés Fast Attack Craft) es relativamente pequeña y ágil (en comparación con buques de guerra más masivos), armada con misiles antibuque, cañones y/o torpedos. Dispone tanto de cubiertas abiertas como de un par de cámaras interiores completamente cerradas. Una cañonera es estrecha, tiene poco espacio para comida o agua, y no es tan maniobrable como podría ser (todas las tareas relacionadas con el manejo de la nave, excepto el combate vehicular, se ven obstaculizadas). Se desplaza una larga distancia cada ronda o hasta 96 km/h [60 mph] en aguas tranquilas (la mitad de velocidad de movimiento en aguas agitadas). Requiere una tripulación entrenada y coordinación central para operar.</p>"
+  },
+  "bQYsajrwU7TEOM7v": {
+    "en": {
+      "nombre": "Hard-light cycle",
+      "texto": "<p>Two-wheeled vehicle of hard light capable of adapting to most terrains, supporting a sleek reinforced, armored frame with a seat for one rider (and sometimes a passenger) partly open the environment, providing the rider Armor 1. Suitable for crossing above any surface via self-deploying light bridge, a 1 cm (3 inch) thick by 3 m (10 feet) wide, constantly extending forcefield surface that persists for about ten minutes. The bridge can reach to almost any height, though maximum gradient shouldn&rsquo;t exceed 30%. Auto-stabilization eases all tasks related to riding by two steps. Moves a long distance each round on self-deploying bridge or an average of 190 km/h (120 mph) during long-distance travel.</p>\n<blockquote>\n<p>Hard-light cycles can also be used as gladiatorial vehicles, modified to lay a forcefield wall trail behind rather than a bridge underneath, against opponents on similar cycles in a limited area with speedometers partly disabled.</p>\n</blockquote>"
+    },
+    "nombre": "Motocicleta de luz dura",
+    "texto": "<p>Vehículo de dos ruedas de luz dura capaz de adaptarse a la mayoría de terrenos, con un elegante chasis reforzado y blindado con un asiento para un piloto (y a veces un pasajero) parcialmente abierto al exterior, que proporciona al piloto Armadura 1. Adecuado para cruzar por encima de cualquier superficie mediante un puente de luz autodesplegable, una superficie de campo de fuerza de 1 cm [3 pulgadas] de grosor por 3 m [10 pies] de ancho, que se extiende constantemente y persiste durante unos diez minutos. El puente puede alcanzar casi cualquier altura, aunque la pendiente máxima no debe superar el 30%. La autoestabilización alivia en dos grados todas las tareas relacionadas con la conducción. Recorre una larga distancia cada ronda sobre el puente autodesplegable o una media de 190 km/h [120 mph] durante viajes prolongados.</p>\n<blockquote>\n<p>Las motocicletas de luz dura también se pueden utilizar como vehículos de gladiadores, modificadas para dejar un rastro de muro de campo de fuerza detrás en lugar de un puente debajo, contra oponentes en motocicletas similares en un área limitada con velocímetros parcialmente desactivados.</p>\n</blockquote>"
+  },
+  "QdKME6sZGaviXGLN": {
+    "en": {
+      "nombre": "Hard-light jet",
+      "texto": "<p>Composed of hard light and pseudo-matter, this futuristic airframe has seats for a pilot and up to two passengers. Built-in weapons include very long-range energy cannons. Auto-stabilization eases all tasks related to piloting by two steps (except for vehicular combat). Flies a very long distance each round using jets or an average of over 8,000 km/h (5,000 mph) during extended trips, and can even make low-orbit rendezvous.</p>"
+    },
+    "nombre": "Jet de luz dura",
+    "texto": "<p>Compuesto de luz dura y pseudomateria, este fuselaje futurista tiene asientos para un piloto y hasta dos pasajeros. Las armas incorporadas incluyen cañones de energía de muy largo alcance. La autoestabilización alivia en dos grados todas las tareas relacionadas con el pilotaje (excepto el combate vehicular). Vuela una muy larga distancia en cada ronda utilizando reactores o una media de más de 8.000 km/h [5.000 mph] durante viajes prolongados, e incluso puede realizar encuentros en órbita baja.</p>"
+  },
+  "1KkzzZbpRVDbGgcX": {
+    "en": {
+      "nombre": "Helicopter",
+      "texto": "<p>Enclosed cockpit with seats for a pilot and up to six passengers. Operable/easily breakable windows give openness to environment. Flies a long distance each round using rotor blades or an average of 225 km/h (140 mph) during extended trips.</p>"
+    },
+    "nombre": "Helicóptero",
+    "texto": "<p>Cabina cerrada con asientos para un piloto y hasta seis pasajeros. Ventanas operables/fácilmente rompibles para abrirse al exterior. Vuela una larga distancia cada ronda utilizando las palas del rotor o una media de 225 km/h [140 mph] durante viajes prolongados.</p>"
+  },
+  "1mh1UraAXn1FSpFn": {
+    "en": {
+      "nombre": "Hover speedster",
+      "texto": "<p>A sweptback frame with a seat for one rider (and often a passenger) open to the environment, with anti-gravity repulsors allowing it to hover up to 2 m (6 feet) over any terrain (including water and other liquids), ideal for utterly wild terrain and over-water excursions. Auto-stabilization eases all tasks related to riding by two steps. Moves a very long distance each round in any terrain or an average of 240 km/h (150 mph) during long-distance travel.</p>"
+    },
+    "nombre": "Deslizador de velocidad",
+    "texto": "<p>Un chasis inclinado hacia atrás con asiento para un piloto (y a menudo un pasajero) abierto al exterior, con repulsores antigravedad que le permiten planear hasta 2 m [6 pies] sobre cualquier terreno (incluyendo agua y otros líquidos), ideal para terrenos totalmente agrestes y excursiones sobre el agua. La autoestabilización alivia en dos grados todas las tareas relacionadas con la conducción. Recorre una muy larga distancia en cada ronda en cualquier terreno o una media de 240 km/h [150 mph] durante viajes prolongados.</p>"
+  },
+  "Lq1kuhmbCIDu2BqO": {
+    "en": {
+      "nombre": "Hover speedster, battle",
+      "texto": "<p>As @UUID[Compendium.cyphersystem-compendium.vehicles.1mh1UraAXn1FSpFn]{hover speedster}, with the addition of reinforced cowling providing the rider Armor 2. Built-in weapons include deployable swivel long-range energy weapons that inflict 9 points of damage.</p>"
+    },
+    "nombre": "Deslizador de velocidad y batalla",
+    "texto": "<p>Como el @UUID[Compendium.cyphersystem-compendium.vehicles.1mh1UraAXn1FSpFn]{deslizador de velocidad}, con el añadido de un capó reforzado que proporciona al piloto Armadura 2. Las armas incorporadas incluyen armas de energía de largo alcance desplegables que infligen 9 puntos de daño.</p>"
+  },
+  "jLhmX2fOB3dPx9w3": {
+    "en": {
+      "nombre": "Hoverboard",
+      "texto": "<p>Configurable from being as small as a skateboard suitable for one rider up to a disk 1.5 m (5 feet) in diameter. Auto-stabilization eases all tasks related to riding. Open to the environment (requiring user to wear protective gear). Flies a long distance each round or an average of 225 km/h (140 mph) during long-distance travel.</p>"
+    },
+    "nombre": "Hoverboard",
+    "texto": "<p>Configurable para ser desde tan pequeño como un monopatín apto para un solo piloto hasta un disco de 1,5 m [5 pies] de diámetro. La autoestabilización alivia todas las tareas relacionadas a la conducción. Abierto al ambiente (requiere que el usuario lleve equipo de protección). Vuela una larga distancia cada ronda o una media de 225 km/h [140 mph] durante viajes prolongados.</p>"
+  },
+  "ChPsYfUKypxXgV4g": {
+    "en": {
+      "nombre": "Hovercar",
+      "texto": "<p>Hover frame with a seat for driver and up to four other passengers, often open to the environment (luxury versions have retractable hardtops). Inboard (or external) rotors force air down, allowing the vehicle to hover up to 1 m (3 feet) over any terrain (including water and other liquids). Ideal for utterly wild terrain and over-water excursions. Moves a long distance each round in any terrain or an average of 160 km/h (100 mph) during long distance travel.</p>"
+    },
+    "nombre": "Autodeslizador",
+    "texto": "<p>Deslizador con un asiento para el conductor y hasta cuatro pasajeros más, a menudo abierto al exterior (las versiones de lujo tienen techos duros retráctiles). Los rotores interiores (o exteriores) empujan el aire hacia abajo, lo que permite al vehículo flotar hasta 1 m [3 pies] sobre cualquier terreno (incluidos el agua y otros líquidos). Ideal para terrenos totalmente agrestes y excursiones sobre el agua. Se desplaza una larga distancia cada ronda en cualquier terreno o una media de 160 km/h [100 mph] durante viajes prolongados.</p>"
+  },
+  "8CtlFUIKlZpteVG3": {
+    "en": {
+      "nombre": "Hovercar, luxury"
+    },
+    "nombre": "Automóvil volador de lujo"
+  },
+  "pTEJ1VrxrSVGteKY": {
+    "en": {
+      "nombre": "Hovercraft"
+    },
+    "nombre": "Aerodeslizador"
+  },
+  "I5VXIi3Fj6GoLKG4": {
+    "en": {
+      "nombre": "Instant cycle",
+      "texto": "<p>As any one other cycle, except an instant cycle can be deployed from a lightweight briefcase-sized (or even smaller) pack as an action, and is built up by packaged nanobots, virtual particles, or hard light to create the selected cycle, which can be ridden normally. A PC can re-package the deployed cycle to its original easily toted form as an action. Variable level.</p>"
+    },
+    "nombre": "Motocicleta instantánea",
+    "texto": "<p>Como cualquier otra motocicleta, excepto que de forma instantánea puede desplegarse desde un paquete ligero del tamaño de un maletín (o incluso más pequeño) como una acción, y es construido por nanobots empaquetados, partículas virtuales o luz dura para crear el vehículo seleccionado, que puede usarse normalmente. Un PJ puede volver a empaquetar el vehículo desplegado a su forma original fácilmente transportable como una acción. Nivel variable.</p>"
+  },
+  "bkNNEicQZb5ZWxFS": {
+    "en": {
+      "nombre": "Jet ski",
+      "texto": "<p>A stylish seaworthy hull with a seat for one rider (and sometimes a passenger) open to the environment; moves a long distance each round or up to 112 km/h (65 mph) on calm water (half movement rates in choppy water).</p>"
+    },
+    "nombre": "Moto acuática",
+    "texto": "<p>Elegante embarcación marina con asiento para un piloto (y a veces un pasajero) abierta al exterior; se desplaza una larga distancia cada ronda o hasta 112 km/h [65 mph] en aguas tranquilas (la mitad de velocidad de desplazamiento en aguas agitadas).</p>"
+  },
+  "vGpae1ESOw3hK4qY": {
+    "en": {
+      "nombre": "Jetpack",
+      "texto": "<p>Harness lofts pilot over the ground using variable microjets, allowing the user to fly. Open to the environment (requiring user to wear protective gear). Flies a very long distance each round or an average of 190 km/h (120 mph) during long-distance travel, though the pack must be refueled every 1000 miles.</p>"
+    },
+    "nombre": "Jetpack",
+    "texto": "<p>El arnés eleva al piloto sobre el suelo mediante microjets variables, permitiendo al usuario volar. Abierto al ambiente (requiere que el usuario lleve equipo de protección). Vuela una muy larga distancia en cada ronda o una media de 190 km/h [120 mph] durante viajes prolongados, aunque la mochila debe recargarse cada 1600 km [1000 millas].</p>"
+  },
+  "nTiW6R5iu1sMwrqk": {
+    "en": {
+      "nombre": "Jetpack (core rules)"
+    },
+    "nombre": "Jetpack (reglas básicas)"
+  },
+  "wsKp5ekyfZHPA5Y7": {
+    "en": {
+      "nombre": "Land ark",
+      "texto": "<p>Treaded, all-terrain wheels support a completely enclosed interior habitat with five to ten interior chambers arranged either to house one or more families, support scientific research, exploration, spying, or configured for some other purpose to support a team of individuals. Moves an immediate distance each round in utterly wild terrain, a short distance each round in broken terrain or an average of 64 km/h (40 mph) during long-distance travel (double movement on paved surfaces, though a land ark rarely finds roads).</p>"
+    },
+    "nombre": "Arca terrestre",
+    "texto": "<p>Ruedas todoterreno calzadas sostienen un hábitat interior completamente cerrado con de cinco a diez cámaras interiores preparadas para albergar a una o más familias, apoyar la investigación científica, la exploración, el espionaje, o configuradas para algún otro fin que sirva de apoyo a un equipo de individuos. Se desplaza una distancia inmediata cada ronda en terreno completamente agreste, una corta distancia cada ronda en terreno quebrado o una media de 64 km/h [40 mph] durante viajes prolongados (doble movimiento en superficies pavimentadas, aunque un arca terrestre rara vez encuentra carreteras).</p>"
+  },
+  "JwB8LbB1K1hfJtqE": {
+    "en": {
+      "nombre": "Land ark, battle",
+      "texto": "<p>As @UUID[Compendium.cyphersystem-compendium.vehicles.wsKp5ekyfZHPA5Y7]{land ark} (and sometimes called a &ldquo;battle ark&rdquo;), but sports superior weapons, though half the interior space.</p>"
+    },
+    "nombre": "Arca terrestre de batalla",
+    "texto": "<p>Como el @UUID[Compendium.cyphersystem-compendium.vehicles.wsKp5ekyfZHPA5Y7]{arca terrestre} (y a veces llamada \"arca de batalla\"), pero con armamento superior, aunque con la mitad de espacio interior.</p>"
+  },
+  "li0OcAdeokqoXyUs": {
+    "en": {
+      "nombre": "Large boat"
+    },
+    "nombre": "Barco grande"
+  },
+  "HW8yauynGJ88nFkT": {
+    "en": {
+      "nombre": "Lawnmower, riding (gas or EV)"
+    },
+    "nombre": "Cortacésped con asiento (de gasolina o eléctrico)"
+  },
+  "5XYvGUudK5M1ahrJ": {
+    "en": {
+      "nombre": "Manta",
+      "texto": "<p>As @UUID[Compendium.cyphersystem-compendium.vehicles.QdKME6sZGaviXGLN]{hard-light jet}, but operates underwater, moving up to a very long distance each round or up to 480 km/h (300 mph) on extended trips.</p>"
+    },
+    "nombre": "Manta",
+    "texto": "<p>Como el @UUID[Compendium.cyphersystem-compendium.vehicles.QdKME6sZGaviXGLN]{jet de luz dura}, pero opera bajo el agua, desplazándose a una muy larga distancia en cada ronda o hasta 480 km/h [300 mph] en viajes prolongados.</p>"
+  },
+  "Mh4ZCMHrjpcqNz9w": {
+    "en": {
+      "nombre": "Mech, infantry",
+      "texto": "<p>Powered anthropomorphic exoskeleton frame partially open to the environment but provides a single operator Armor 3. Attacks in the infantry mech (using either an electrified blade for melee or a long-range combat rifle) are eased, inflicting 6 points of damage. Moves a short distance or power jumps up to a very long distance once every other round or up to 72 km/h (45 mph) on extended trips.</p>"
+    },
+    "nombre": "Mecha, infantería",
+    "texto": "<p>Armazón de exoesqueleto antropomórfico motorizado parcialmente abierto al exterior pero que proporciona Armadura 3 a un solo operador. Los ataques en el mecha de infantería (utilizando una hoja electrificada para el melé o un rifle de combate de largo alcance) se alivian, infligiendo 6 puntos de daño. Se desplaza una corta distancia o da saltos de potencia hasta una muy larga distancia una vez cada dos rondas o hasta 72 km/h [45 mph] en viajes prolongados.</p>"
+  },
+  "tAsqsaQuwjtIJfON": {
+    "en": {
+      "nombre": "Mech, interceptor",
+      "texto": "<p>As @UUID[Compendium.cyphersystem-compendium.vehicles.Mh4ZCMHrjpcqNz9w]{infantry mech}, but upgrades include complete and sealed enclosure with life support (qualifying it for vehicular combat). Attacks in the interceptor mech also include a battery of very long-range missiles. An additional flight mode allows the interceptor to fly a very long distance for up to ten minutes before recharge is required. Some mechs have superior weapons, defense, or speed, but that doubles the cost.</p>"
+    },
+    "nombre": "Mecha, interceptor",
+    "texto": "<p>Como el @UUID[Compendium.cyphersystem-compendium.vehicles.Mh4ZCMHrjpcqNz9w]{mecha de infantería}, pero las mejoras incluyen una cabina completa y sellada con soporte vital (lo que lo califica para el combate vehicular). Los ataques del mecha interceptor también incluyen una batería de misiles de muy largo alcance. Un modo de vuelo adicional permite al interceptor volar una muy larga distancia hasta diez minutos antes de necesitar recarga. Algunos mechas tienen armas, defensa o velocidad superiores, pero eso duplica el coste.</p>"
+  },
+  "fUbsfcsJz1xZGTKD": {
+    "en": {
+      "nombre": "Mech, loader",
+      "texto": "<p>Powered anthropomorphic exoskeleton frame partially open to the environment. Grants three free levels of Effort to all lifting and hauling tasks. Moves an immediate distance each round. Attacks in the mech (using its loading arms) are hindered, but inflict 10 points of damage. Moves up to a short distance or up to 24 km/h (15 mph) on extended trips.</p>"
+    },
+    "nombre": "Mecha, cargador",
+    "texto": "<p>Armazón de exoesqueleto antropomórfico motorizado parcialmente abierto al exterior. Otorga tres niveles gratuitos de Esfuerzo a todas las tareas de elevación y transporte. Se desplaza una distancia inmediata cada ronda. Los ataques en el mecha (utilizando sus brazos de carga) se ven obstaculizados, pero infligen 10 puntos de daño. Se desplaza hasta una corta distancia o hasta 24 km/h [15 mph] en viajes prolongados.</p>"
+  },
+  "sn0lqSRWwu4AZz3B": {
+    "en": {
+      "nombre": "Moon buggy",
+      "texto": "<p>Six-wheeled vehicle, supporting a reinforced, lightly enclosed and pressurized frame with seats for a driver and up to four additional passengers, providing driver and passengers Armor 1 (though if damage is taken, it&rsquo;s likely a breach has occurred). Auto-stabilization eases all tasks related to driving. Suitable for paved and broken surfaces on airless moons or in polluted or poisonous atmospheres; moves a long distance each round on paved and broken surfaces or an average of 64 km/h (40 mph) during long-distance travel.</p>"
+    },
+    "nombre": "Buggy lunar",
+    "texto": "<p>Vehículo de seis ruedas, con un chasis reforzado, ligeramente cerrado y presurizado con asientos para un conductor y hasta cuatro pasajeros adicionales, proporcionando al conductor y a los pasajeros Armadura 1 (aunque si recibe daños, es probable que se haya producido una brecha). La autoestabilización alivia todas las tareas relacionadas a la conducción. Adecuado para superficies pavimentadas y quebradas en lunas sin aire o en atmósferas contaminadas o venenosas; se desplaza una larga distancia cada ronda en superficies pavimentadas y quebradas o una media de 64 km/h [40 mph] durante viajes prolongados.</p>"
+  },
+  "ZYdj5EXY920kdcgr": {
+    "en": {
+      "nombre": "Motorboat",
+      "texto": "<p>Seaworthy hull with a seat for a pilot and up to eight passengers. Open to the environment; moves a long distance each round or up to 80 km/h (50 mph) on calm water (half movement rates in choppy water). Used motorboats can be had at moderate prices but actions related to operating it are subject to automatic GM intrusions on a d20 die roll of 1 or 2.</p>"
+    },
+    "nombre": "Lancha a motor",
+    "texto": "<p>Embarcación marina con asiento para un piloto y hasta ocho pasajeros. Abierta al exterior; se desplaza una larga distancia cada ronda o hasta 80 km/h [50 mph] en aguas tranquilas (la mitad de velocidad en aguas agitadas). Se pueden conseguir lanchas a motor usadas a precios moderados, pero las acciones relacionadas con su funcionamiento están sujetas a intromisiones automáticas del DJ en una tirada de d20 de 1 o 2.</p>"
+  },
+  "BqStkgSFRbyF9dLn": {
+    "en": {
+      "nombre": "Motorboat, performance",
+      "texto": "<p>As @UUID[Compendium.cyphersystem-compendium.vehicles.ZYdj5EXY920kdcgr]{motorboat}, but can reach speeds over 128 km/h (80 mph).</p>"
+    },
+    "nombre": "Lancha a motor de alto rendimiento",
+    "texto": "<p>Como la @UUID[Compendium.cyphersystem-compendium.vehicles.ZYdj5EXY920kdcgr]{lancha a motor}, pero puede alcanzar velocidades superiores a 128 km/h [80 mph].</p>"
+  },
+  "Jzut5avLinj10326": {
+    "en": {
+      "nombre": "Motorcycle, battle",
+      "texto": "<p>Two-wheeled vehicle, supporting a reinforced, armored frame with a seat for one rider (and sometimes a passenger) partly open the environment, providing the rider Armor 2. Built-in weapons include a deployable swivel long-range machine gun that inflicts 8 points of damage. Auto-stabilization eases all tasks related to riding. Suitable for paved and broken surfaces; moves a long distance each round on paved and broken surfaces or an average of 144 km/h (90 mph) during long-distance travel.</p>"
+    },
+    "nombre": "Motocicleta de batalla",
+    "texto": "<p>Vehículo de dos ruedas, con un chasis reforzado y blindado con un asiento para un piloto (y a veces un pasajero) parcialmente abierto al exterior, que proporciona al piloto Armadura 2. Las armas incorporadas incluyen una ametralladora de largo alcance desplegable que inflige 8 puntos de daño. La autoestabilización alivia todas las tareas relacionadas a la conducción. Adecuada para superficies pavimentadas y quebradas; se desplaza una larga distancia cada ronda sobre superficies pavimentadas y quebradas o una media de 144 km/h [90 mph] durante desplazamientos de larga distancia.</p>"
+  },
+  "ipQo9F9UGaKWrsQo": {
+    "en": {
+      "nombre": "Motorcycle, cruiser",
+      "texto": "<p>Two-wheeled vehicle, supporting a stylish frame with a seat for one rider (and sometimes a passenger) open to the environment suitable for paved surfaces; moves a long distance each round on paved surfaces or an average of 96 km/h (60 mph) during long-distance travel.</p>"
+    },
+    "nombre": "Motocicleta crucero",
+    "texto": "<p>Vehículo de dos ruedas, con un chasis estilizado con asiento para un piloto (y a veces un pasajero) abierto al exterior apto para superficies pavimentadas; se desplaza una larga distancia cada ronda en superficies pavimentadas o una media de 96 km/h [60 mph] durante viajes prolongados.</p>"
+  },
+  "Z5gOx1pIVqXjs9I7": {
+    "en": {
+      "nombre": "Motorcycle, dirt bike",
+      "texto": "<p>Knobby two-wheeled or three-wheeled vehicle, supporting a basic frame with a seat for one rider (and sometimes a passenger) open to the environment, ideal for wild terrain and off-road travel; moves a short distance each round in wild terrain or an average of 48 km/h (30 mph) during long-distance travel (double movement on paved surfaces).</p>"
+    },
+    "nombre": "Motocicleta de cross",
+    "texto": "<p>Vehículo de tacos de dos o tres ruedas, con un chasis básico con un asiento para un piloto (y a veces un pasajero) abierto al exterior, ideal para terrenos agrestes y viajes todoterreno; se desplaza una corta distancia en cada ronda en terreno agreste o una media de 48 km/h [30 mph] durante viajes prolongados (doble desplazamiento en superficies pavimentadas).</p>"
+  },
+  "F3FzivpXXBwkQoBF": {
+    "en": {
+      "nombre": "Motorcycle (gas or EV)"
+    },
+    "nombre": "Moto (de gasolina o eléctrica)"
+  },
+  "RZlaj7enXuDdLgqO": {
+    "en": {
+      "nombre": "Motorcycle, omni-terrain",
+      "texto": "<p>Two-wheeled vehicle with telescoping spokes capable of adapting to nearly any terrain (except water or other liquids), supporting a basic frame with a seat for one rider (and sometimes a passenger) open to the environment, ideal for utterly wild terrain and off-road travel; able to &ldquo;climb&rdquo; natural steep and near-vertical surfaces. Auto-stabilization eases all tasks related to riding. Moves a long distance each round in any terrain or an average of 112 km/h (70 mph) during long-distance travel.</p>"
+    },
+    "nombre": "Motocicleta omni-terreno",
+    "texto": "<p>Vehículo de dos ruedas con radios telescópicos capaz de adaptarse a casi cualquier terreno (excepto agua u otros líquidos), con un chasis básico con un asiento para un piloto (y a veces un pasajero) abierto al exterior, ideal para terrenos totalmente agrestes y viajes todoterreno; capaz de \"trepar\" por superficies naturales empinadas y casi verticales. La autoestabilización alivia todas las tareas relacionadas a la conducción. Recorre una larga distancia cada ronda en cualquier terreno o una media de 112 km/h [70 mph] durante viajes prolongados.</p>"
+  },
+  "QAXn7LzppXDqJD1K": {
+    "en": {
+      "nombre": "Orb, personal",
+      "texto": "<p>Deployed from a fist-sized sphere as an action, the personal orb takes shape around a single traveler, forming an environment force field that shields wind and air turbulence, keeping the atmosphere at a comfortable temperature, and providing Armor 1. Once deployed, the orb pilots itself as directly as possible, flying to a destination at very long distance per round or up to 480 km/h (300 mph) during an extended trip, with a maximum duration of up to thirty-six hours. Personal orbs are usually single-use transports.</p>"
+    },
+    "nombre": "Orbe personal",
+    "texto": "<p>Se despliega a partir de una esfera del tamaño de un puño como acción, el orbe personal toma forma alrededor de un único viajero, formando un campo de fuerza ambiental que protege del viento y las turbulencias del aire, manteniendo la atmósfera a una temperatura agradable y proporcionando Armadura 1. Una vez desplegado, el orbe se pilota a sí mismo de la forma más directa posible, volando a un destino a muy larga distancia por ronda o hasta 480 km/h [300 mph] durante un viaje prolongado, con una duración máxima de hasta treinta y seis horas. Los orbes personales suelen ser transportes de un solo uso.</p>"
+  },
+  "VD0LnveFRllU51T1": {
+    "en": {
+      "nombre": "Police car"
+    },
+    "nombre": "Coche de policía"
+  },
+  "3svOlCDP6Sm4v2Ql": {
+    "en": {
+      "nombre": "Sailing ship (small)"
+    },
+    "nombre": "Barco de vela (pequeño)"
+  },
+  "kEDHU4CYGWxnFtDd": {
+    "en": {
+      "nombre": "Scooter"
+    },
+    "nombre": "Escúter"
+  },
+  "8ri0eZrRNp95covf": {
+    "en": {
+      "nombre": "Small boat"
+    },
+    "nombre": "Barco pequeño"
+  },
+  "rPjVFxfdapjErMwt": {
+    "en": {
+      "nombre": "Small spaceship"
+    },
+    "nombre": "Pequeña nave espacial"
+  },
+  "31bOHKfy87tRPh1h": {
+    "en": {
+      "nombre": "Sub, waterglide",
+      "texto": "<p>As personal submersible, but supercavitation technology allows incredible speeds underwater, allowing the sub to move a very long distance each round or up to 370 km/h (230 mph) on extended trips.</p>"
+    },
+    "nombre": "Sub, deslizador acuático",
+    "texto": "<p>Como el sumergible personal, pero la tecnología de supercavitación permite velocidades increíbles bajo el agua, lo que permite al sub desplazarse una muy larga distancia en cada ronda o hasta 370 km/h [230 mph] en viajes prolongados.</p>"
+  },
+  "qSf8pqUzOshCmsOt": {
+    "en": {
+      "nombre": "Submarine",
+      "texto": "<p>Massive underwater craft armed with torpedoes and surface-to-air missiles. Completely enclosed interior chambers provide the crew (and vehicle) Armor 4 as well as breathable air and pressure; lots of room for crew, supplies, and so on. Moves a long distance underwater each round or up to 75 km/h (47 mph). Requires a trained crew and central coordination to operate.</p>"
+    },
+    "nombre": "Submarino",
+    "texto": "<p>Masiva nave submarina armada con torpedos y misiles tierra-aire. Las cámaras interiores completamente cerradas proporcionan a la tripulación (y al vehículo) Armadura 4, así como aire respirable y presión; mucho espacio para la tripulación, suministros, etc. Se desplaza una larga distancia bajo el agua cada ronda o hasta 75 km/h [47 mph]. Requiere una tripulación entrenada y coordinación central para operar.</p>"
+  },
+  "zS8b4gAthT9YFqxq": {
+    "en": {
+      "nombre": "Submarine, supercaviation",
+      "texto": "<p>As @UUID[Compendium.cyphersystem-compendium.vehicles.qSf8pqUzOshCmsOt]{submarine}, but supercavitation technology allows incredible speeds underwater, allowing the sub to move a very long distance each round or up to 370 km/h (230 mph) on extended trips.</p>"
+    },
+    "nombre": "Submarino, supercavitación",
+    "texto": "<p>Como el @UUID[Compendium.cyphersystem-compendium.vehicles.qSf8pqUzOshCmsOt]{submarino}, pero la tecnología de supercavitación permite velocidades increíbles bajo el agua, permitiendo al submarino desplazarse una muy larga distancia en cada ronda o hasta 370 km/h [230 mph] en viajes prolongados.</p>"
+  },
+  "G58Ausv9ZqrSsML6": {
+    "en": {
+      "nombre": "Submersible, personal",
+      "texto": "<p>Completely enclosed and water-tight hull with a seat for a pilot (and up to one passenger); moves a short distance each round underwater or up to 50 km/h (30 mph) on an extended trip. Minimal options for docking with other underwater craft or manipulating the environment without customization.</p>"
+    },
+    "nombre": "Sumergible personal",
+    "texto": "<p>Nave submarina completamente cerrada y hermética con asiento para un piloto (y hasta un pasajero); se desplaza una corta distancia cada ronda bajo el agua o hasta 50 km/h [30 mph] en un viaje prolongado. Viene con opciones mínimas para acoplarse a otras naves submarinas o manipular el entorno sin personalizaciones.</p>"
+  },
+  "HKjhc8tGY6BbuOPv": {
+    "en": {
+      "nombre": "Tank",
+      "texto": "<p>Rugged caterpillar track supports a completely enclosed frame, contains seats for a driver and up to four other crew; treat as having superior armor. Armed with a central cannon. Moves a short distance each round, or on extended trips, up to 40 km/h (25 mph) on relatively flat terrain, or twice that on paved surfaces.</p>"
+    },
+    "nombre": "Tanque",
+    "texto": "<p>Robusta oruga que soporta un chasis completamente cerrado, contiene asientos para un conductor y hasta cuatro tripulantes más; se considera que tiene un blindaje superior. Armado con un cañón central. Se desplaza una corta distancia cada ronda, o en viajes prolongados, hasta 40 km/h [25 mph] en terreno relativamente plano, o el doble en superficies pavimentadas.</p>"
+  },
+  "xF2dp0f5CiPqfedo": {
+    "en": {
+      "nombre": "Teleportation disc",
+      "texto": "<p>Immovable disc-shaped pad (or hollow free-standing ring) keyed to one or more locations within 160 km (100 miles); step on the disc (or pass through the ring) and appear at the keyed location. Discs of level 9 and above can teleport users between planets or even stars, like small versions of stellar gates.</p>"
+    },
+    "nombre": "Disco de teletransporte",
+    "texto": "<p>Superficie en forma de disco (o anillo hueco de pie) inamovible, sintonizada a una o más ubicaciones en un radio de 160 km [100 millas]; si se pisa el disco (o se atraviesa el anillo), se aparece en la ubicación sintonizada. Los discos de nivel 9 o superior pueden teletransportar a los usuarios entre planetas o incluso estrellas, como pequeñas versiones de puertas estelares.</p>"
+  },
+  "BzD5XZOGzwzCcWGE": {
+    "en": {
+      "nombre": "Tractor (gas or EV)"
+    },
+    "nombre": "Tractor (de gasolina o eléctrico)"
+  },
+  "MpgP1lYrNSD86Jrq": {
+    "en": {
+      "nombre": "Train engine"
+    },
+    "nombre": "Locomotora"
+  },
+  "sAIAr2NRxqZslvWj": {
+    "en": {
+      "nombre": "Truck, consumer (gas or EV)"
+    },
+    "nombre": "Camioneta particular (de gasolina o eléctrica)"
+  },
+  "PgSiCvuzUmqpBnGf": {
+    "en": {
+      "nombre": "Vacuum cycle",
+      "texto": "<p>Two-wheeled vehicle, supporting a reinforced, lightly enclosed and pressurized frame with a seat for one rider (and sometimes a passenger), providing the rider Armor 1 (though if damage is taken, it&rsquo;s likely a breach has occurred). Auto-stabilization eases all tasks related to riding. Suitable for paved and broken surfaces on airless moons or in polluted or poisonous atmospheres; moves a long distance each round on paved and broken surfaces or an average of 80 km/h (50 mph) during long-distance travel.</p>"
+    },
+    "nombre": "Motocicleta de vacío",
+    "texto": "<p>Vehículo de dos ruedas, con un chasis reforzado, ligeramente cerrado y presurizado con un asiento para un piloto (y a veces un pasajero), que proporciona al piloto Armadura 1 (aunque si recibe daños, es probable que se haya producido una brecha). La autoestabilización alivia todas las tareas relacionadas a la conducción. Adecuado para superficies pavimentadas y quebradas en lunas sin aire o en atmósferas contaminadas o venenosas; se desplaza una larga distancia cada ronda en superficies pavimentadas y quebradas o una media de 80 km/h [50 mph] durante viajes prolongados.</p>"
+  },
+  "IafpzD7sZ4BEZjHl": {
+    "en": {
+      "nombre": "Van"
+    },
+    "nombre": "Furgoneta"
+  },
+  "fb981NylfnfKC2K7": {
+    "en": {
+      "nombre": "VTOL hyperjet",
+      "texto": "<p>Swept-back enclosed airframe with seats for a pilot and up to eight passengers. Built-in weapons include long-range Gatling-style cannons (treat as superior weapons). VTOL (vertical take-off and landing) allows the hyperjet incredible maneuverability. Auto-stabilization eases all tasks related to piloting (other than vehicular combat). Flies a very long distance each round using jets or an average of over 2,410 km/h (1,500 mph) during extended trips.</p>"
+    },
+    "nombre": "Hiperjet VTOL",
+    "texto": "<p>Aeronave cerrada con asientos para un piloto y hasta ocho pasajeros. Las armas incorporadas incluyen cañones de largo alcance estilo Gatling (se tratan como armas superiores). VTOL (vertical take-off and landing, despegue y aterrizaje vertical) permite al hiperjet una maniobrabilidad increíble. La estabilización automática alivia todas las tareas relacionadas con el pilotaje (salvo el combate vehicular). Vuela una muy larga distancia en cada ronda utilizando jets o una media de más de 2.410 km/h [1.500 mph] durante viajes prolongados.</p>"
+  },
+  "XstBBI1NcwoxSDvD": {
+    "en": {
+      "nombre": "VTOL seawing",
+      "texto": "<p>As @UUID[Compendium.cyphersystem-compendium.vehicles.fb981NylfnfKC2K7]{VTOL hyperjet}, but sacrifices weapons so it can operate both in the air and underwater as a submersible. Able to move a long distance each round underwater or 80 km/h (50 mph) during extended trips underwater.</p>"
+    },
+    "nombre": "Seawing VTOL",
+    "texto": "<p>Como el @UUID[Compendium.cyphersystem-compendium.vehicles.fb981NylfnfKC2K7]{VTOL hyperjet}, pero sacrifica las armas para poder operar tanto en el aire como bajo el agua como sumergible. Capaz de desplazarse una larga distancia cada ronda bajo el agua o una media de 80 km/h [50 mph] durante viajes prolongados bajo el agua.</p>"
+  },
+  "z2hqhhx1mMjw1GBk": {
+    "en": {
+      "nombre": "VTOL stealthjet",
+      "texto": "<p>As @UUID[Compendium.cyphersystem-compendium.vehicles.fb981NylfnfKC2K7]{VTOL hyperjet}, but with superior stealth instead of superior weapons.</p>"
+    },
+    "nombre": "Stealthjet VTOL",
+    "texto": "<p>Como el @UUID[Compendium.cyphersystem-compendium.vehicles.fb981NylfnfKC2K7]{VTOL hyperjet}, pero con sigilo superior en lugar de armas superiores.</p>"
+  },
+  "Md3HexMFDi9vK5Lk": {
+    "en": {
+      "nombre": "Warship, destroyer",
+      "texto": "<p>Massive water-going craft armed with anti-ship missiles, surface-to-air missiles, guns, and torpedoes, as well as hangars for one or two armed helicopters; treat as having superior weapons during vehicular combat. Features both open decks and many completely enclosed interior chambers. Lots of room for crew, supplies, and so on. Moves a long distance each round or up to 64 km/h (40 mph) on calm water (half movement rates in choppy water). Requires a trained crew and central coordination to operate.</p>"
+    },
+    "nombre": "Buque de guerra, destructor",
+    "texto": "<p>Masiva embarcación marina armada con misiles antibuque, misiles tierra-aire, cañones y torpedos, así como hangares para uno o dos helicópteros armados; se considera que tiene armas superiores durante el combate vehicular. Dispone tanto de cubiertas abiertas como de muchas cámaras interiores completamente cerradas. Mucho espacio para la tripulación, suministros, etc. Se desplaza una larga distancia cada ronda o hasta 64 km/h [40 mph] en aguas tranquilas (la mitad de velocidad en aguas agitadas). Requiere una tripulación entrenada y coordinación central para operar.</p>"
+  },
+  "hN3G2oNbOiKRfKMZ": {
+    "en": {
+      "nombre": "Yacht",
+      "texto": "<p>Seaworthy hull with a deck section open to the air and sections completely enclosed with five to ten interior chambers suitable for living, leisure, supporting scientific research, exploration, spying, or configured for some other purpose to support a team of individuals. Moves a long distance each round or up to 80 km/h (50 mph) on calm water (half movement rates in choppy water).</p>"
+    },
+    "nombre": "Yate",
+    "texto": "<p>Embarcación marina con una sección de cubierta abierta al aire y secciones completamente cerradas con cinco a diez cámaras interiores aptas para vivir, el ocio, el apoyo a la investigación científica, la exploración, el espionaje, o configurado para algún otro propósito de apoyo a un equipo de individuos. Se desplaza una larga distancia cada ronda o hasta 80 km/h [50 mph] en aguas tranquilas (la mitad de velocidad de movimiento en aguas agitadas).</p>"
+  },
+  "ac1G1t75SFg2KQZG": {
+    "en": {
+      "nombre": "Yacht, hydroplane",
+      "texto": "<p>As @UUID[Compendium.cyphersystem-compendium.vehicles.hN3G2oNbOiKRfKMZ]{yacht}, but can cut through the sea at speeds of up to 480 km/h (300 mph) in calm or stormy weather without risk of capsizing.</p>"
+    },
+    "nombre": "Yate, hidroavión",
+    "texto": "<p>Como el @UUID[Compendium.cyphersystem-compendium.vehicles.hN3G2oNbOiKRfKMZ]{yate}, pero puede surcar el mar a velocidades de hasta 480 km/h [300 mph] en tiempo tranquilo o tormentoso sin riesgo de zozobrar.</p>"
+  },
+  "DE711YbOnqEEXNTv": {
+    "en": {
+      "nombre": "Zeppelin, yacht",
+      "texto": "<p>This luxury flying vehicle boasts a completely enclosed interior habitat with five to ten interior chambers arranged either to house one or more families, support scientific research, exploration, spying, or configured for some other purpose to support a team of individuals. Moves a short distance each round or an average of 160 km/h (100 mph) during extended travel (half or double that depending on air conditions).</p>"
+    },
+    "nombre": "Zepelín, yate",
+    "texto": "<p>Este lujoso vehículo volador cuenta con un hábitat interior completamente cerrado con entre cinco y diez cámaras interiores dispuestas para alojar a una o más familias, apoyar la investigación científica, la exploración, el espionaje, o configuradas para algún otro fin que sirva de apoyo a un equipo de individuos. Se desplaza una corta distancia en cada ronda o una media de 160 km/h [100 mph] durante viajes prolongados (la mitad o el doble dependiendo de las condiciones del aire).</p>"
+  }
+}

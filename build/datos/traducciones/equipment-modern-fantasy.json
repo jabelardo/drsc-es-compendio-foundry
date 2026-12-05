@@ -1,0 +1,948 @@
+{
+  "Ioy9QXrsUwVSzoCA": {
+    "en": {
+      "nombre": "Air from a mountaintop"
+    },
+    "nombre": "Aire de la cima de una montaña"
+  },
+  "b47tGxoSluQRHLHi": {
+    "en": {
+      "nombre": "Air from a person’s last breath"
+    },
+    "nombre": "Aire del último aliento de una persona"
+  },
+  "oKEq83AhHmURmgre": {
+    "en": {
+      "nombre": "Altar",
+      "texto": "<p>Required for some rituals.</p>"
+    },
+    "nombre": "Altar",
+    "texto": "<p>Necesario para algunos rituales.</p>"
+  },
+  "R1eHIYk13x2onP3m": {
+    "en": {
+      "nombre": "Altar cloth",
+      "texto": "<p>Reverent covering for a ritual altar.</p>"
+    },
+    "nombre": "Mantel de altar",
+    "texto": "<p>Paño ceremonial para cubrir un altar ritual.</p>"
+  },
+  "9usYfkByQlKuAZLp": {
+    "en": {
+      "nombre": "Artwork",
+      "texto": "<p>Painting, drawing, or high-quality print.</p>"
+    },
+    "nombre": "Obra de arte",
+    "texto": "<p>Pintura, dibujo o una lámina de alta calidad.</p>"
+  },
+  "WDIzjVMLp4XsHLlD": {
+    "en": {
+      "nombre": "Athame",
+      "texto": "<p>Required for some magic.</p>"
+    },
+    "nombre": "Athame",
+    "texto": "<p>Necesario para algunos tipos de magia.</p>"
+  },
+  "x3au7HZWMawAtdid": {
+    "en": {
+      "nombre": "Baby’s first laugh"
+    },
+    "nombre": "Primera risa de un bebé"
+  },
+  "VBwpoqQ6lOWg4rFB": {
+    "en": {
+      "nombre": "Base metals",
+      "texto": "<p>Copper, aluminum, iron, and so on.</p>"
+    },
+    "nombre": "Metales comunes",
+    "texto": "<p>Cobre, aluminio, hierro, etc.</p>"
+  },
+  "cqp4siWlXMKia3CY": {
+    "en": {
+      "nombre": "Beer"
+    },
+    "nombre": "Cerveza"
+  },
+  "1h61eSGavPfnUtbh": {
+    "en": {
+      "nombre": "Boline",
+      "texto": "<p>Required for some magic.</p>"
+    },
+    "nombre": "Bolline",
+    "texto": "<p>Necesario para algunos tipos de magia.</p>"
+  },
+  "B4cp6Frtct1J0xOy": {
+    "en": {
+      "nombre": "Book",
+      "texto": "<p>Fiction, history.</p>"
+    },
+    "nombre": "Libro",
+    "texto": "<p>Ficción, historia.</p>"
+  },
+  "gIGQCO1fAK298jxC": {
+    "en": {
+      "nombre": "Book or textbook"
+    },
+    "nombre": "Libro o libro de texto"
+  },
+  "4PcJd7qVauNKzmJV": {
+    "en": {
+      "nombre": "Bottle"
+    },
+    "nombre": "Botella"
+  },
+  "b9IjkDvvyY2v3C4S": {
+    "en": {
+      "nombre": "Bottled lightning"
+    },
+    "nombre": "Relámpago embotellado"
+  },
+  "7tAe1WobYDIGJtG3": {
+    "en": {
+      "nombre": "Bowl"
+    },
+    "nombre": "Cuenco"
+  },
+  "p7FDWnvQ1CMPB7Js": {
+    "en": {
+      "nombre": "Box"
+    },
+    "nombre": "Caja"
+  },
+  "xnfmSwAUgmgN6IMW": {
+    "en": {
+      "nombre": "Broom"
+    },
+    "nombre": "Escoba"
+  },
+  "qL7QxlskVbjocVY3": {
+    "en": {
+      "nombre": "Candle"
+    },
+    "nombre": "Vela"
+  },
+  "zcix3iroazBWjZTg": {
+    "en": {
+      "nombre": "Candle"
+    },
+    "nombre": "Vela (ingrediente)"
+  },
+  "QAIwM4n2ZA8wmpLa": {
+    "en": {
+      "nombre": "Candle holder"
+    },
+    "nombre": "Portavelas"
+  },
+  "6shCnhm3kHeCrpI2": {
+    "en": {
+      "nombre": "Cauldron",
+      "texto": "<p>Required for some magic and crafting.</p>"
+    },
+    "nombre": "Caldero",
+    "texto": "<p>Necesario para algunos tipos de magia y de fabricación.</p>"
+  },
+  "6trh153GnoXoRZtq": {
+    "en": {
+      "nombre": "Chalice",
+      "texto": "<p>Required for some magic.</p>"
+    },
+    "nombre": "Cáliz",
+    "texto": "<p>Necesario para algunos tipos de magia.</p>"
+  },
+  "TmaOKMZOyjdfK3hy": {
+    "en": {
+      "nombre": "Cheese"
+    },
+    "nombre": "Queso"
+  },
+  "C5xVRQNihCqoenUm": {
+    "en": {
+      "nombre": "Clay or ceramic"
+    },
+    "nombre": "Arcilla o cerámica"
+  },
+  "hZF6gg5EqFXvpbAX": {
+    "en": {
+      "nombre": "Cloth canopy",
+      "texto": "<p>For covering a meditation corner.</p>"
+    },
+    "nombre": "Dosel de tela",
+    "texto": "<p>Para cubrir un rincón de meditación.</p>"
+  },
+  "p1j6dvrsdNFemsYE": {
+    "en": {
+      "nombre": "Cloth tapestry"
+    },
+    "nombre": "Tapiz de tela"
+  },
+  "uIlISPhseKam0Qps": {
+    "en": {
+      "nombre": "Coffee"
+    },
+    "nombre": "Café"
+  },
+  "Wvuh78WEunViKIfz": {
+    "en": {
+      "nombre": "Combustible fuel",
+      "texto": "<p>Lamp oil, kerosene, gasoline.</p>"
+    },
+    "nombre": "Combustible",
+    "texto": "<p>Aceite de lámpara, queroseno, gasolina.</p>"
+  },
+  "qDD9T35LKucChLIp": {
+    "en": {
+      "nombre": "Common animal parts, non-renewable",
+      "texto": "<p>Parts of a chicken, cow, or tuna.</p><blockquote><p>Non-renewable parts generally can only be taken by harming or killing the creature (bone, teeth, hide, meat).</p></blockquote>"
+    },
+    "nombre": "Partes de animal común, no renovables",
+    "texto": "<p>Partes de un pollo, una vaca o un atún.</p><blockquote><p>Las partes no renovables, por lo general, sólo pueden obtenerse dañando o matando a la criatura (huesos, dientes, piel, carne).</p></blockquote>"
+  },
+  "WV9KDBx3TzblDIRz": {
+    "en": {
+      "nombre": "Common animal parts, renewable",
+      "texto": "<p>Parts of a chicken, cow, or tuna.</p><blockquote><p>Renewable animal parts can be taken humanely without harming the animal, such as blood, fur, molted feathers, or milk.</p></blockquote>"
+    },
+    "nombre": "Partes de animal común, renovables",
+    "texto": "<p>Partes de un pollo, una vaca o un atún.</p><blockquote><p>Las partes animales renovables pueden obtenerse de forma humanitaria sin dañar al animal, como la sangre, el pelaje, las plumas mudadas o la leche.</p></blockquote>"
+  },
+  "lWhOjX0uIpyCz5l2": {
+    "en": {
+      "nombre": "Common fabric",
+      "texto": "<p>Denim, linen, polycotton, polyester, quilting cotton, wool.</p>"
+    },
+    "nombre": "Tela común",
+    "texto": "<p>Tela vaquera, lino, mezcla de algodón, poliéster, algodón de patchwork, lana.</p>"
+  },
+  "T9KCFlKnJVYksVSw": {
+    "en": {
+      "nombre": "Common stone",
+      "texto": "<p>Granite, sandstone, slate.</p>"
+    },
+    "nombre": "Piedra común",
+    "texto": "<p>Granito, arenisca, pizarra.</p>"
+  },
+  "yww0lVYt4xrS52Lb": {
+    "en": {
+      "nombre": "Common wood",
+      "texto": "<p>Pine, hemlock.</p>"
+    },
+    "nombre": "Madera común",
+    "texto": "<p>Pino, tsuga.</p>"
+  },
+  "QnwSAegIPrRz9VYT": {
+    "en": {
+      "nombre": "Crystal ball",
+      "texto": "<p>Nonmagical sphere, required for some diviniation magic.</p>"
+    },
+    "nombre": "Bola de cristal",
+    "texto": "<p>Esfera no mágica, necesaria para algunos tipos de magia adivinatoria.</p>"
+  },
+  "4moBAkFkyA70U7sD": {
+    "en": {
+      "nombre": "Crystals"
+    },
+    "nombre": "Cristales"
+  },
+  "xbPDmzSsDfVmzh1s": {
+    "en": {
+      "nombre": "Custom seal matrix",
+      "texto": "<p>Such as a family crest or a magician’s personal rune.</p>"
+    },
+    "nombre": "Matriz de sello personalizada",
+    "texto": "<p>Como un escudo familiar o la runa personal de un mago.</p>"
+  },
+  "mnO1Q8m1wjuUPyZD": {
+    "en": {
+      "nombre": "Decorative headband",
+      "texto": "<p>Antlers, branches, flowers, and so on.</p>"
+    },
+    "nombre": "Diadema decorativa",
+    "texto": "<p>Astas, ramas, flores, etc.</p>"
+  },
+  "DEDXeR9nrlN1KpmF": {
+    "en": {
+      "nombre": "Dream of an infant"
+    },
+    "nombre": "Sueño de un bebé"
+  },
+  "QtAPdq4M0Wlp7aq0": {
+    "en": {
+      "nombre": "Drinking horn",
+      "texto": "<p>Required for some magic.</p>"
+    },
+    "nombre": "Cuerno para beber",
+    "texto": "<p>Necesario para algunos tipos de magia.</p>"
+  },
+  "ezsWiXtfUDHgwWns": {
+    "en": {
+      "nombre": "Dry food goods",
+      "texto": "<p>Nuts, beans, grains.</p>"
+    },
+    "nombre": "Alimentos secos",
+    "texto": "<p>Frutos secos, legumbres, cereales.</p>"
+  },
+  "l1ev8LFJM2xOyjwv": {
+    "en": {
+      "nombre": "Dust from an outdoor wedding"
+    },
+    "nombre": "Polvo de una boda al aire libre"
+  },
+  "RLVXfYLvPZdNdKnn": {
+    "en": {
+      "nombre": "Earth from a grave"
+    },
+    "nombre": "Tierra de una tumba"
+  },
+  "s9LsACqUZz7w7M0e": {
+    "en": {
+      "nombre": "Edible mushrooms"
+    },
+    "nombre": "Setas comestibles"
+  },
+  "7mN1P1ZLiNpRKTBS": {
+    "en": {
+      "nombre": "Eggs"
+    },
+    "nombre": "Huevos"
+  },
+  "Mq9CsmyTBQKlenj4": {
+    "en": {
+      "nombre": "Exotic animal parts, non-renewable",
+      "texto": "<p>Elephant, reindeer, tiger.</p><blockquote><p><span style=\"font-family: Signika, sans-serif\">Non-renewable parts generally can only be taken by harming or killing the creature (bone, teeth, hide, meat).</span></p></blockquote>"
+    },
+    "nombre": "Partes de animal exótico, no renovables",
+    "texto": "<p>Elefante, reno, tigre.</p><blockquote><p><span style=\"font-family: Signika, sans-serif\">Las partes no renovables, por lo general, sólo pueden obtenerse dañando o matando a la criatura (huesos, dientes, piel, carne).</span></p></blockquote>"
+  },
+  "EJ45n5TnMuOiO0cc": {
+    "en": {
+      "nombre": "Exotic animal parts, renewable",
+      "texto": "<p>Elephant, reindeer, tiger.</p><blockquote><p>Renewable animal parts can be taken humanely without harming the animal, such as blood, fur, molted feathers, or milk.</p></blockquote>"
+    },
+    "nombre": "Partes de animal exótico, renovables",
+    "texto": "<p>Elefante, reno, tigre.</p><blockquote><p>Las partes animales renovables pueden obtenerse de forma humanitaria sin dañar al animal, como la sangre, el pelaje, las plumas mudadas o la leche.</p></blockquote>"
+  },
+  "mjCeejUklMcFEjEF": {
+    "en": {
+      "nombre": "Exotic metals",
+      "texto": "<p>Rare earths, uranium ore.</p>"
+    },
+    "nombre": "Metales exóticos",
+    "texto": "<p>Tierras raras, mineral de uranio.</p>"
+  },
+  "fvomxBVvajot0pFa": {
+    "en": {
+      "nombre": "Exotic wood",
+      "texto": "<p>Manzanita, sequoia.</p>"
+    },
+    "nombre": "Madera exótica",
+    "texto": "<p>Manzanita, secuoya gigante.</p>"
+  },
+  "TZAvLMJWbmV3oRhf": {
+    "en": {
+      "nombre": "Figurine"
+    },
+    "nombre": "Figurilla"
+  },
+  "DgleKrtXmEzzqy9b": {
+    "en": {
+      "nombre": "Fine fabric",
+      "texto": "<p>Cashmere wool, heirloom-quality linen, merino wool, silk satin.</p>"
+    },
+    "nombre": "Tela fina",
+    "texto": "<p>Lana de cachemira, lino de calidad excepcional, lana merino, raso de seda.</p>"
+  },
+  "dFFK8tA6leZD9Ndk": {
+    "en": {
+      "nombre": "Fine stone",
+      "texto": "<p>Marble.</p>"
+    },
+    "nombre": "Piedra fina",
+    "texto": "<p>Mármol.</p>"
+  },
+  "YTodLrmTeiXXUO8x": {
+    "en": {
+      "nombre": "Fine wood",
+      "texto": "<p>Oak, juniper, mesquite, redwood.</p>"
+    },
+    "nombre": "Madera fina",
+    "texto": "<p>Roble, enebro, mezquite, secuoya roja.</p>"
+  },
+  "QQJuvkCy9yyZmqZ1": {
+    "en": {
+      "nombre": "Firearm"
+    },
+    "nombre": "Arma de fuego"
+  },
+  "Jv2CpeRSJIqYbCQQ": {
+    "en": {
+      "nombre": "Flame kindled from a burning house"
+    },
+    "nombre": "Llama encendida en una casa en llamas"
+  },
+  "cWG8DpIGFHz9pw6q": {
+    "en": {
+      "nombre": "Flame kindled from a funeral pyre"
+    },
+    "nombre": "Llama encendida en una pira funeraria"
+  },
+  "zmPsLwDW2FxxO3sB": {
+    "en": {
+      "nombre": "Flowers or flower petals"
+    },
+    "nombre": "Flores o pétalos de flores"
+  },
+  "O6bNwL3kzkydK2Nq": {
+    "en": {
+      "nombre": "Formal cloak"
+    },
+    "nombre": "Capa de gala"
+  },
+  "omrKk44o1RLbRzt4": {
+    "en": {
+      "nombre": "Fresh or dried flowers"
+    },
+    "nombre": "Flores frescas o secas"
+  },
+  "YFK5CP4DBX3V2e0M": {
+    "en": {
+      "nombre": "Frog pond",
+      "texto": "<p>Labor and materials to build one.</p>"
+    },
+    "nombre": "Estanque de ranas",
+    "texto": "<p>Mano de obra y materiales para construir uno.</p>"
+  },
+  "qx00SOVzVHcUETq7": {
+    "en": {
+      "nombre": "Fruit or vegetables"
+    },
+    "nombre": "Fruta o verdura"
+  },
+  "WzwQ2MNd5gcONxWF": {
+    "en": {
+      "nombre": "Gemstone",
+      "texto": "<p>Diamond, opal, ruby, sapphire.</p>"
+    },
+    "nombre": "Gema",
+    "texto": "<p>Diamante, ópalo, rubí, zafiro.</p>"
+  },
+  "FFEpaij4iUclLV2l": {
+    "en": {
+      "nombre": "Glass"
+    },
+    "nombre": "Vidrio"
+  },
+  "wMIeqhdfDLWyZmt4": {
+    "en": {
+      "nombre": "Grimoire",
+      "texto": "<p>Notebook for magical information.</p>"
+    },
+    "nombre": "Grimorio",
+    "texto": "<p>Cuaderno de información mágica.</p>"
+  },
+  "l37uD1FtPelVzj1j": {
+    "en": {
+      "nombre": "Hard alcohol"
+    },
+    "nombre": "Licor fuerte"
+  },
+  "8rjT0yEl8sWVrkpv": {
+    "en": {
+      "nombre": "Houseplant"
+    },
+    "nombre": "Planta de interior"
+  },
+  "i9EX1DPHzckXZgvH": {
+    "en": {
+      "nombre": "Human blood"
+    },
+    "nombre": "Sangre humana"
+  },
+  "U4VfXhRiLNNGBWap": {
+    "en": {
+      "nombre": "Human bones"
+    },
+    "nombre": "Huesos humanos"
+  },
+  "0xTbFYZuoDkHu0YQ": {
+    "en": {
+      "nombre": "Human hair or nails"
+    },
+    "nombre": "Pelo o uñas humanos"
+  },
+  "EZOQLTsrH5CPrl06": {
+    "en": {
+      "nombre": "Human organs"
+    },
+    "nombre": "Órganos humanos"
+  },
+  "z2L7HfqeXu9tnf1w": {
+    "en": {
+      "nombre": "Human teeth"
+    },
+    "nombre": "Dientes humanos"
+  },
+  "G1pIySEif8l8meu9": {
+    "en": {
+      "nombre": "Incense"
+    },
+    "nombre": "Incienso"
+  },
+  "asLbKfaiJR52b2lE": {
+    "en": {
+      "nombre": "Incense"
+    },
+    "nombre": "Incienso (ingrediente)"
+  },
+  "3Wg3BeHcXasU5rLe": {
+    "en": {
+      "nombre": "Ink"
+    },
+    "nombre": "Tinta"
+  },
+  "fC8iFkBrinBU0eqS": {
+    "en": {
+      "nombre": "Jewelry"
+    },
+    "nombre": "Joyas"
+  },
+  "9GoAhENo6GHN9JnK": {
+    "en": {
+      "nombre": "Knife"
+    },
+    "nombre": "Cuchillo"
+  },
+  "9INomGNAfCUSluZz": {
+    "en": {
+      "nombre": "Lantern"
+    },
+    "nombre": "Farol"
+  },
+  "iBYvBObhjPtDinBx": {
+    "en": {
+      "nombre": "Lantern"
+    },
+    "nombre": "Farol (ingrediente)"
+  },
+  "RzJdcEEE9uCLp5xN": {
+    "en": {
+      "nombre": "Leather"
+    },
+    "nombre": "Cuero"
+  },
+  "f3QDwzZMuX027nGg": {
+    "en": {
+      "nombre": "Leaves"
+    },
+    "nombre": "Hojas"
+  },
+  "QIC81baTGtSZOExj": {
+    "en": {
+      "nombre": "Live music"
+    },
+    "nombre": "Música en directo"
+  },
+  "zNvKBPpoAArVRfQ6": {
+    "en": {
+      "nombre": "Mason jar"
+    },
+    "nombre": "Tarro de cristal"
+  },
+  "NRifmndJEgQ62ZuY": {
+    "en": {
+      "nombre": "Meat"
+    },
+    "nombre": "Carne"
+  },
+  "5eG227wFa27TV3NH": {
+    "en": {
+      "nombre": "Metal needles"
+    },
+    "nombre": "Agujas metálicas"
+  },
+  "Ya6RZX6vvyKI3WxQ": {
+    "en": {
+      "nombre": "Meteroite"
+    },
+    "nombre": "Meteorito"
+  },
+  "AnaXt35qh6V1tB2z": {
+    "en": {
+      "nombre": "Mortar and pestle",
+      "texto": "<p>Required for some magic and crafting.</p>"
+    },
+    "nombre": "Mortero",
+    "texto": "<p>Necesario para algunos tipos de magia y de fabricación.</p>"
+  },
+  "M4a5FadsqRXlY00d": {
+    "en": {
+      "nombre": "Mushrooms",
+      "texto": "<p>Hallucinogenic, poisonous.</p>"
+    },
+    "nombre": "Setas",
+    "texto": "<p>Alucinógenas, venenosas.</p>"
+  },
+  "Axt9XJNU06NerHsn": {
+    "en": {
+      "nombre": "Musical instrument"
+    },
+    "nombre": "Instrumento musical"
+  },
+  "tKF31ok40aIonwDf": {
+    "en": {
+      "nombre": "Noble gas",
+      "texto": "<p>Helium, neon, argon.</p>"
+    },
+    "nombre": "Gas noble",
+    "texto": "<p>Helio, neón, argón.</p>"
+  },
+  "zZLAOrsoCpUo9cgF": {
+    "en": {
+      "nombre": "Old book",
+      "texto": "<p>Asset on related knowledge tasks.</p>"
+    },
+    "nombre": "Libro antiguo",
+    "texto": "<p>Recurso en tareas relacionadas con el conocimiento.</p>"
+  },
+  "oAePWZWDpAQziNvi": {
+    "en": {
+      "nombre": "Ornamental stones",
+      "texto": "<p>Agate, obsidian, quartz, turquoise.</p>"
+    },
+    "nombre": "Piedras ornamentales",
+    "texto": "<p>Ágata, obsidiana, cuarzo, turquesa.</p>"
+  },
+  "ol4wUJ59g3SMDPtl": {
+    "en": {
+      "nombre": "Paint"
+    },
+    "nombre": "Pintura"
+  },
+  "hMMnqaWq2kY7VvUF": {
+    "en": {
+      "nombre": "Painting"
+    },
+    "nombre": "Cuadro"
+  },
+  "nnavjCwj7oLE73Ex": {
+    "en": {
+      "nombre": "Pastries"
+    },
+    "nombre": "Bollería"
+  },
+  "gJntnL4nqWSmn29Y": {
+    "en": {
+      "nombre": "Pearl"
+    },
+    "nombre": "Perla"
+  },
+  "X6z2aSRvKMom5qIq": {
+    "en": {
+      "nombre": "Pendulum"
+    },
+    "nombre": "Péndulo"
+  },
+  "3AEBhVablfrQN2BB": {
+    "en": {
+      "nombre": "Plant",
+      "texto": "<p>Provides herbs or supportive energy.</p>"
+    },
+    "nombre": "Planta",
+    "texto": "<p>Proporciona hierbas o energía de apoyo.</p>"
+  },
+  "4PI7UvhvL1eOO36y": {
+    "en": {
+      "nombre": "Plant-based drug",
+      "texto": "<p>Aspirin, opium, tobacco, cannabis.</p>"
+    },
+    "nombre": "Droga de origen vegetal",
+    "texto": "<p>Aspirina, opio, tabaco, cannabis.</p>"
+  },
+  "S5XbXGWMRTIbMrX9": {
+    "en": {
+      "nombre": "Poster",
+      "texto": "<p>Diagrams of herbs and medicinal plants.</p>"
+    },
+    "nombre": "Póster",
+    "texto": "<p>Diagramas de hierbas y plantas medicinales.</p>"
+  },
+  "lkrleSNZK6R87qAy": {
+    "en": {
+      "nombre": "Pouch",
+      "texto": "<p>Leather or velvet.</p>"
+    },
+    "nombre": "Bolsita",
+    "texto": "<p>De cuero o terciopelo.</p>"
+  },
+  "m4Qp9tSpSLzSbU4z": {
+    "en": {
+      "nombre": "Precious metals",
+      "texto": "<p>Gold, silver.</p>"
+    },
+    "nombre": "Metales preciosos",
+    "texto": "<p>Oro, plata.</p>"
+  },
+  "xiQDQy7rZgGd3bXm": {
+    "en": {
+      "nombre": "Precious stones",
+      "texto": "<p>Amber, amethyst, jade, topaz.</p>"
+    },
+    "nombre": "Piedras preciosas",
+    "texto": "<p>Ámbar, amatista, jade, topacio.</p>"
+  },
+  "aCe6NNxtFMTLa2P0": {
+    "en": {
+      "nombre": "Raindrops from a powerful storm"
+    },
+    "nombre": "Gotas de lluvia de una tormenta poderosa"
+  },
+  "fOOyJyGM40VKbyOT": {
+    "en": {
+      "nombre": "Roots"
+    },
+    "nombre": "Raíces"
+  },
+  "wiOFcb4ldWkcBw0D": {
+    "en": {
+      "nombre": "Rubber"
+    },
+    "nombre": "Caucho"
+  },
+  "4ApUL7XCSdjcKqro": {
+    "en": {
+      "nombre": "Rune set",
+      "texto": "<p>Required for some divination spells.</p>"
+    },
+    "nombre": "Juego de runas",
+    "texto": "<p>Necesario para algunos hechizos de adivinación.</p>"
+  },
+  "fGuUtG9ryS1QlmFF": {
+    "en": {
+      "nombre": "Salt"
+    },
+    "nombre": "Sal"
+  },
+  "c8S1ELmxysQ6n8GE": {
+    "en": {
+      "nombre": "Sand"
+    },
+    "nombre": "Arena"
+  },
+  "GPzGsLKAHExbsX3c": {
+    "en": {
+      "nombre": "Sealing wax",
+      "texto": "<p>Used in some rituals and for sealing letters.</p>"
+    },
+    "nombre": "Lacre",
+    "texto": "<p>Se usa en algunos rituales y para sellar cartas.</p>"
+  },
+  "yyF4EcITnfdjXHiY": {
+    "en": {
+      "nombre": "Seashells"
+    },
+    "nombre": "Conchas marinas"
+  },
+  "wbg9zTnx2zC7ShfU": {
+    "en": {
+      "nombre": "Seawater"
+    },
+    "nombre": "Agua de mar"
+  },
+  "7CJxijC8iKNeA9pV": {
+    "en": {
+      "nombre": "Semi-precious stones",
+      "texto": "<p>Jasper, moonstone, onyx.</p>"
+    },
+    "nombre": "Piedras semipreciosas",
+    "texto": "<p>Jaspe, piedra de luna, ónice.</p>"
+  },
+  "KnnWzq92c73yPt5Z": {
+    "en": {
+      "nombre": "Set of small stones",
+      "texto": "<p>Required for some magic.</p>"
+    },
+    "nombre": "Juego de piedrecitas",
+    "texto": "<p>Necesario para algunos tipos de magia.</p>"
+  },
+  "Idbf5IHD4t0k76Aa": {
+    "en": {
+      "nombre": "Shoes"
+    },
+    "nombre": "Zapatos"
+  },
+  "07dlBHOHhSt8yrLq": {
+    "en": {
+      "nombre": "Signet",
+      "texto": "<p>For use with sealing wax.</p>"
+    },
+    "nombre": "Sello",
+    "texto": "<p>Para usar con lacre.</p>"
+  },
+  "ODPC84Cps7l3lU9E": {
+    "en": {
+      "nombre": "Skull (human or animal)"
+    },
+    "nombre": "Calavera (humana o animal)"
+  },
+  "hl7ZikTJcaYrAqJ3": {
+    "en": {
+      "nombre": "Small sculpture"
+    },
+    "nombre": "Escultura pequeña"
+  },
+  "waJK0jhgBtU3FGM3": {
+    "en": {
+      "nombre": "Smoke"
+    },
+    "nombre": "Humo"
+  },
+  "4U8r09SPmXRvH7Sz": {
+    "en": {
+      "nombre": "Smudging stick",
+      "texto": "<p>For cleansing the area and warding off negative energy.</p>"
+    },
+    "nombre": "Atado de hierbas para sahumar",
+    "texto": "<p>Para purificar un área y alejar la energía negativa.</p>"
+  },
+  "NP3SZZULGJDxHHPj": {
+    "en": {
+      "nombre": "Soil or mulch"
+    },
+    "nombre": "Tierra o mantillo"
+  },
+  "MkTOJdpKlzw61X4F": {
+    "en": {
+      "nombre": "Spirit board"
+    },
+    "nombre": "Tabla espiritista"
+  },
+  "aaSRunLLpnoiLowz": {
+    "en": {
+      "nombre": "Staff"
+    },
+    "nombre": "Bastón"
+  },
+  "dnEtnyfRWdOX08az": {
+    "en": {
+      "nombre": "Stone from a grave marker"
+    },
+    "nombre": "Piedra de una lápida"
+  },
+  "sEDfaIoPcqJfYNhW": {
+    "en": {
+      "nombre": "Stone that has been in darkness for at least a century"
+    },
+    "nombre": "Piedra que ha estado a oscuras durante al menos un siglo"
+  },
+  "ykgD53qpTDsgfhL6": {
+    "en": {
+      "nombre": "Sugar"
+    },
+    "nombre": "Azúcar"
+  },
+  "HGHZA1VNsfoKflEc": {
+    "en": {
+      "nombre": "Sword"
+    },
+    "nombre": "Espada"
+  },
+  "U2N07nOSv7nZxyV2": {
+    "en": {
+      "nombre": "Tarot deck"
+    },
+    "nombre": "Baraja de tarot"
+  },
+  "yJwVPI0pxs7hE0WV": {
+    "en": {
+      "nombre": "Tea"
+    },
+    "nombre": "Té"
+  },
+  "yONlpyjbcVpnpoAv": {
+    "en": {
+      "nombre": "Tea"
+    },
+    "nombre": "Té (ingrediente)"
+  },
+  "EOFhoZvrcnnL9GWz": {
+    "en": {
+      "nombre": "Uncommon animal parts, non-renewable",
+      "texto": "<p>Monkey, snake, lizard.</p><blockquote><p>Non-renewable parts generally can only be taken by harming or killing the creature (bone, teeth, hide, meat).</p></blockquote>"
+    },
+    "nombre": "Partes de animal poco común, no renovables",
+    "texto": "<p>Mono, serpiente, lagarto.</p><blockquote><p>Las partes no renovables, por lo general, sólo pueden obtenerse dañando o matando a la criatura (huesos, dientes, piel, carne).</p></blockquote>"
+  },
+  "bzmK9Jwqp3DByijp": {
+    "en": {
+      "nombre": "Uncommon animal parts, renewable",
+      "texto": "<p>Monkey, snake, lizard.</p><blockquote><p>Renewable animal parts can be taken humanely without harming the animal, such as blood, fur, molted feathers, or milk.</p></blockquote>"
+    },
+    "nombre": "Partes de animal poco común, renovables",
+    "texto": "<p>Mono, serpiente, lagarto.</p><blockquote><p>Las partes animales renovables pueden obtenerse de forma humanitaria sin dañar al animal, como la sangre, el pelaje, las plumas mudadas o la leche.</p></blockquote>"
+  },
+  "PTcxhEm1d8vHeXoO": {
+    "en": {
+      "nombre": "Vintage clothing"
+    },
+    "nombre": "Ropa antigua"
+  },
+  "xE0Z070FloTLa2K2": {
+    "en": {
+      "nombre": "Wand"
+    },
+    "nombre": "Varita"
+  },
+  "amSM9cWnOe8TBXSV": {
+    "en": {
+      "nombre": "Water"
+    },
+    "nombre": "Agua"
+  },
+  "3T9RFeLjDezt68SO": {
+    "en": {
+      "nombre": "Water from a hot spring"
+    },
+    "nombre": "Agua de un manantial termal"
+  },
+  "kpZ5vwvFt9QvNBiM": {
+    "en": {
+      "nombre": "Wax"
+    },
+    "nombre": "Cera"
+  },
+  "byqfwsxCACTkicDf": {
+    "en": {
+      "nombre": "Wedding dress (off the shelf)"
+    },
+    "nombre": "Vestido de novia (de confección)"
+  },
+  "xwgbTW6ec45LdLX2": {
+    "en": {
+      "nombre": "Well water"
+    },
+    "nombre": "Agua de pozo"
+  },
+  "3IHuqCgZ4epvc6x1": {
+    "en": {
+      "nombre": "Wine"
+    },
+    "nombre": "Vino"
+  },
+  "Mud0LZSXr8ySIDbX": {
+    "en": {
+      "nombre": "Wood from a used coffin"
+    },
+    "nombre": "Madera de un ataúd usado"
+  },
+  "iyn4BcZhP2KnxB2l": {
+    "en": {
+      "nombre": "Wood from a wine cask"
+    },
+    "nombre": "Madera de una barrica de vino"
+  },
+  "kSeYxG7pgr9rKf20": {
+    "en": {
+      "nombre": "Wood from an ancient tree"
+    },
+    "nombre": "Madera de un árbol milenario"
+  }
+}

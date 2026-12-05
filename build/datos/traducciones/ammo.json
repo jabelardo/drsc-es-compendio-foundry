@@ -1,0 +1,50 @@
+{
+  "JwvZz1lxVR3H6P8D": {
+    "en": {
+      "nombre": "Arrows"
+    },
+    "nombre": "Flechas"
+  },
+  "ZjgOgQ5Ar0RFF8ZA": {
+    "en": {
+      "nombre": "Blowgun darts"
+    },
+    "nombre": "Dardos de cerbatana"
+  },
+  "lYJndyNwkfb2sQz2": {
+    "en": {
+      "nombre": "Box of rounds",
+      "texto": "<p>Caliber varies by specific firearm, used in most contemporary ranged weapons.</p>"
+    },
+    "nombre": "Caja de balas",
+    "texto": "<p>El calibre varía según el arma de fuego específica, se utiliza en la mayoría de las armas a distancia contemporáneas.</p>"
+  },
+  "mY1JGNvk9RPW7y2D": {
+    "en": {
+      "nombre": "Crossbow bolts"
+    },
+    "nombre": "Virotes de ballesta"
+  },
+  "1UGRE1k4ReUFAr34": {
+    "en": {
+      "nombre": "Energy pack",
+      "texto": "<p>Watt-hours (Wh) varies by specific energy weapon, used in most advanced and fantastic ranged weapons.</p>"
+    },
+    "nombre": "Paquete de energía",
+    "texto": "<p>Los vatios-hora (Wh) varían según el arma de energía específica, se utiliza en la mayoría de las armas a distancia avanzadas y fantásticas.</p>"
+  },
+  "X8ka31dSew6QVeWl": {
+    "en": {
+      "nombre": "Sling bullets"
+    },
+    "nombre": "Balines de honda"
+  },
+  "9gpZ1HT0AqnW0C3Q": {
+    "en": {
+      "nombre": "Smart rounds",
+      "texto": "<p>A smart round can be used to make one normal attack plus up to 3 additional ricochet attacks on targets within short range of the attacker and each other as one action. Each ricochet attack successively increases the GM intrusion range by 2. If a GM intrusion is triggered, the ricochet attack hits something other than what the attacker intended, such as an important system or ally.</p>\n<blockquote>\n<p>A character who uses a smart round on a group of foes could attempt to attack up to 4 of them with one shot; however, the GM intrusion range on the last ricochet attack would be 1&ndash;7 on the d20.</p>\n</blockquote>"
+    },
+    "nombre": "Balas inteligentes",
+    "texto": "<p>Una bala inteligente puede usarse para realizar un ataque normal más hasta 3 ataques de rebote adicionales contra objetivos a corto alcance del atacante y entre sí como una sola acción. Cada ataque de rebote aumenta sucesivamente el rango de intromisión del DJ en 2. Si se activa una intromisión del DJ, el ataque de rebote impacta en algo distinto de lo que pretendía el atacante, como un sistema importante o un aliado.</p>\n<blockquote>\n<p>Un personaje que utiliza una bala inteligente sobre un grupo de enemigos podría intentar atacar hasta a 4 de ellos con un solo disparo; sin embargo, el rango de intromisión del DJ en el último ataque de rebote sería de 1–7 en el d20.</p>\n</blockquote>"
+  }
+}

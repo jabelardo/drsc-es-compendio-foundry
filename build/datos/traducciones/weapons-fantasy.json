@@ -1,0 +1,308 @@
+{
+  "oGdbXxumsdjbdVzJ": {
+    "en": {
+      "nombre": "Battleaxe",
+      "texto": "<p>A wooden pole with a blade on one end.</p>"
+    },
+    "nombre": "Hacha de batalla",
+    "texto": "<p>Un palo de madera con una hoja en un extremo.</p>"
+  },
+  "La6ogBpdY1cjYIug": {
+    "en": {
+      "nombre": "Blowgun",
+      "texto": "<p>A long hollow tube used to shoot darts. You can fire it with one hand, but you need two hands to load it.</p>"
+    },
+    "nombre": "Cerbatana",
+    "texto": "<p>Un largo tubo hueco utilizado para disparar dardos. Se puede disparar con una mano, pero se necesitan las dos para cargarla.</p>"
+  },
+  "xeXPxadNyGu35H4k": {
+    "en": {
+      "nombre": "Bow",
+      "texto": "<p>A bent piece of flexible wood with a taut string connected to each end. It fires arrows. You need two hands to fire it.</p>"
+    },
+    "nombre": "Arco",
+    "texto": "<p>Pieza doblada de madera flexible con una cuerda tensa conectada a cada extremo. Dispara flechas. Se necesitan las dos manos para dispararlo.</p>"
+  },
+  "W8mx4ak9u2JKvX6Q": {
+    "en": {
+      "nombre": "Broadsword",
+      "texto": "<p>A long-bladed sword, longer than a dagger, heavier than a rapier, but not as large as a greatsword.</p>"
+    },
+    "nombre": "Espada ancha",
+    "texto": "<p>Espada de hoja larga, más larga que una daga, más pesada que un estoque, pero no tan grande como un mandoble.</p>"
+  },
+  "rUR8Ile0ZRC2qMfM": {
+    "en": {
+      "nombre": "Broadsword (jeweled)",
+      "texto": "<p>A long-bladed sword, longer than a dagger, heavier than a rapier, but not as large as a greatsword.</p>"
+    },
+    "nombre": "Espada ancha (enjoyada)",
+    "texto": "<p>Espada de hoja larga, más larga que una daga, más pesada que un estoque, pero no tan grande como un mandoble.</p>"
+  },
+  "DxvLEdJsjNLghy5m": {
+    "en": {
+      "nombre": "Broadsword (substandard)",
+      "texto": "<p>A long-bladed sword, longer than a dagger, heavier than a rapier, but not as large as a greatsword.</p>",
+      "notas": "won’t last long"
+    },
+    "nombre": "Espada ancha (deficiente)",
+    "texto": "<p>Espada de hoja larga, más larga que una daga, más pesada que un estoque, pero no tan grande como un mandoble.</p>",
+    "notas": "no durará mucho tiempo"
+  },
+  "zuI2zJqYv2bPN415": {
+    "en": {
+      "nombre": "Club",
+      "texto": "<p>A simple bludgeon, such as a sturdy tree branch, board, or improvised weapon.</p>"
+    },
+    "nombre": "Garrote",
+    "texto": "<p>Un garrote simple, como una rama de árbol resistente, una tabla o un arma improvisada.</p>"
+  },
+  "e3q1qzE9awcyds0k": {
+    "en": {
+      "nombre": "Crank crossbow",
+      "texto": "<p>A weapon similar to a light crossbow, but it has a magazine that holds five bolts. You turn a small crank to advance to the next bolt (this is not an action). Action to load an empty magazine with five bolts, action to reload the crossbow with a new magazine. It can be used as a rapid-fire weapon.</p>"
+    },
+    "nombre": "Ballesta de manivela",
+    "texto": "<p>Un arma similar a una ballesta ligera, pero con un cargador con cinco virotes. Giras una pequeña manivela para pasar al siguiente virote (no es una acción). Acción para cargar un cargador vacío con cinco virotes, acción para recargar la ballesta con un nuevo cargador. Puede usarse como arma de disparo rápido.</p>"
+  },
+  "H8tg6l3LpBLNRz32": {
+    "en": {
+      "nombre": "Cutlass"
+    },
+    "nombre": "Alfanje"
+  },
+  "cFkYLORc1EiwPpLf": {
+    "en": {
+      "nombre": "Dagger",
+      "texto": "<p>A very short blade for stabbing or slicing.</p>",
+      "notas": "can be thrown up to short range"
+    },
+    "nombre": "Daga",
+    "texto": "<p>Una hoja muy corta para apuñalar o cortar.</p>",
+    "notas": "puede arrojarse hasta corto alcance"
+  },
+  "jiYEdsjXbdH7Jwcz": {
+    "en": {
+      "nombre": "Flail",
+      "texto": "<p>A handle with a chain on one end and a ball or spiked ball at the end of the chain.</p>"
+    },
+    "nombre": "Mayal",
+    "texto": "<p>Un mango con una cadena en un extremo y una bola o bola con pinchos en el extremo de la cadena.</p>"
+  },
+  "NuUL2Ycn2azot0ge": {
+    "en": {
+      "nombre": "Greataxe",
+      "texto": "<p>A larger, heavier version of the battleaxe, sometimes with two opposing blades instead of one.</p>"
+    },
+    "nombre": "Gran hacha",
+    "texto": "<p>Una versión más grande y pesada del hacha de batalla, a veces con dos hojas opuestas en lugar de una.</p>"
+  },
+  "7Yc0010ac7PbCkPl": {
+    "en": {
+      "nombre": "Greatsword",
+      "texto": "<p>A two-handed version of the broadsword.</p>"
+    },
+    "nombre": "Mandoble",
+    "texto": "<p>Versión a dos manos de la espada ancha.</p>"
+  },
+  "TzIXtwHjGeLvD3Wm": {
+    "en": {
+      "nombre": "Hammer",
+      "texto": "<p>A wooden handle with a heavy metal head, either one-sided (like a carpenter&rsquo;s hammer) or two-sided (like a sledgehammer).</p>"
+    },
+    "nombre": "Martillo",
+    "texto": "<p>Un mango de madera con una cabeza de metal pesado, ya sea de un solo lado (como un martillo de carpintero) o de dos lados (como una almádena).</p>"
+  },
+  "3ooFw7HkzFHCydiX": {
+    "en": {
+      "nombre": "Hand crossbow",
+      "texto": "<p>A smaller and weaker version of a light crossbow. It fires crossbow bolts. You can fire it with one hand. You need two hands to load it.</p>"
+    },
+    "nombre": "Ballesta de mano",
+    "texto": "<p>Versión más pequeña y débil de la ballesta ligera. Dispara virotes de ballesta. Se puede disparar con una mano. Se necesitan las dos manos para cargarla.</p>"
+  },
+  "Chp5Kt00vrxxYBAT": {
+    "en": {
+      "nombre": "Handaxe",
+      "texto": "<p>A light, one-handed axe that&rsquo;s good for melee or throwing.</p>",
+      "notas": "can be thrown up to short range"
+    },
+    "nombre": "Hacha de mano",
+    "texto": "<p>Un hacha ligera que se maneja con una mano y que sirve para el combate melé o para lanzar.</p>",
+    "notas": "puede arrojarse hasta corto alcance"
+  },
+  "gVNfXCYe0qsDXQNO": {
+    "en": {
+      "nombre": "Heavy crossbow",
+      "texto": "<p>A heavier, more powerful version of a light crossbow. You need two hands to fire or load it. Action to reload.</p>"
+    },
+    "nombre": "Ballesta pesada",
+    "texto": "<p>Una versión más pesada y potente de una ballesta ligera. Necesitas dos manos para dispararla o cargarla. Acción para recargar.</p>"
+  },
+  "CKNhuNKheDt3TJDK": {
+    "en": {
+      "nombre": "Heavy mace",
+      "texto": "<p>A larger, two-handed version of a mace.</p>"
+    },
+    "nombre": "Maza pesada",
+    "texto": "<p>Una versión más grande y a dos manos de una maza.</p>"
+  },
+  "tcdOMBkFfeLcxt3Z": {
+    "en": {
+      "nombre": "Javelin",
+      "texto": "<p>A light spear that&rsquo;s designed to be thrown.</p>",
+      "notas": "can be thrown up to long range"
+    },
+    "nombre": "Jabalina",
+    "texto": "<p>Una lanza ligera diseñada para ser lanzada.</p>",
+    "notas": "puede arrojarse hasta largo alcance"
+  },
+  "IBJ8eUTFLMb2IKaZ": {
+    "en": {
+      "nombre": "Knife (rusty and worn)",
+      "notas": "won’t last long"
+    },
+    "nombre": "Cuchillo (oxidado y desgastado)",
+    "notas": "no durará mucho tiempo"
+  },
+  "ZHeioW4Ywrgs6Si8": {
+    "en": {
+      "nombre": "Light crossbow",
+      "texto": "<p>A bow with a handle and mechanism for drawing and holding the string. It fires crossbow bolts. You can fire it with one hand. You need two hands to load it. Action to reload.</p>"
+    },
+    "nombre": "Ballesta ligera",
+    "texto": "<p>Arco con empuñadura y mecanismo para tensar y sujetar la cuerda. Dispara virotes de ballesta. Se puede disparar con una mano. Se necesitan las dos manos para cargarla. Acción para recargar.</p>"
+  },
+  "XW3nznvj9I3ZKy7c": {
+    "en": {
+      "nombre": "Mace",
+      "texto": "<p>A wooden handle with a heavy metal head that&rsquo;s spherical, flanged, or knobbed.</p>"
+    },
+    "nombre": "Maza",
+    "texto": "<p>Un mango de madera con una cabeza de metal pesada que es esférica, con pestañas o con perillas.</p>"
+  },
+  "jFdGP8cMFCjjHq1Z": {
+    "en": {
+      "nombre": "Maul",
+      "texto": "<p>A larger version of the hammer, such as a sledgehammer.</p>"
+    },
+    "nombre": "Mazo",
+    "texto": "<p>Una versión más grande del martillo, como una mandarria.</p>"
+  },
+  "Ombw0cM6oY9o7eAy": {
+    "en": {
+      "nombre": "Net",
+      "texto": "<p>A net designed for battle rather than fishing. It has metal hooks at each intersection to help catch your enemy. You can throw it with one hand. Action to refold it so it can be thrown again. If you hit an opponent with the net, all of their physical actions are hindered until they take an action to remove it.</p>",
+      "notas": "can be thrown up to short range"
+    },
+    "nombre": "Red",
+    "texto": "<p>Red diseñada para la batalla más que para la pesca. Tiene ganchos metálicos en cada intersección para ayudar a atrapar al enemigo. Puedes lanzarla con una mano. Acción para volver a plegarla y poder lanzarla de nuevo. Si golpeas a un oponente con la red, todas sus acciones físicas se ven obstaculizadas hasta que realice una acción para retirarla.</p>",
+    "notas": "puede arrojarse hasta corto alcance"
+  },
+  "9ABakZIK7FMATDEP": {
+    "en": {
+      "nombre": "Pick",
+      "texto": "<p>A hafted weapon with a sideways metal spike on the end, similar to a miner&rsquo;s tool.</p>"
+    },
+    "nombre": "Pica",
+    "texto": "<p>Un arma con empuñadura y un pico de metal lateral en el extremo, similar a la herramienta de un minero.</p>"
+  },
+  "zX4ITHjhkC5CSnm5": {
+    "en": {
+      "nombre": "Polearm",
+      "texto": "<p>Various kinds of spears, sometimes with hooks or additional blades for special purposes like tripping a foe or pulling an opponent from their mount.</p>"
+    },
+    "nombre": "Arma de asta",
+    "texto": "<p>Varios tipos de lanzas, a veces con ganchos o cuchillas adicionales para propósitos especiales como hacer tropezar a un enemigo o tirar a un oponente de su montura.</p>"
+  },
+  "J3BdB6S45bmc8cvl": {
+    "en": {
+      "nombre": "Quarterstaff",
+      "texto": "<p>A wooden pole about 4 to 5 feet (1.2 to 1.5 m) long.</p>",
+      "notas": "requires 2 hands"
+    },
+    "nombre": "Báculo",
+    "texto": "<p>Bastón de madera de 1,2 a 1,5 m [4 a 5 pies] de largo.</p>",
+    "notas": "requiere 2 manos"
+  },
+  "AXPesPdT1uZDbUih": {
+    "en": {
+      "nombre": "Rapier",
+      "texto": "<p>A light sword with a thin blade used for stabbing and slashing.</p>"
+    },
+    "nombre": "Estoque",
+    "texto": "<p>Espada ligera de hoja fina que se utiliza para apuñalar y acuchillar.</p>"
+  },
+  "QuLhu4QmNzdLzpFk": {
+    "en": {
+      "nombre": "Scimitar",
+      "texto": "<p>A medium-length sword with a strongly curved blade.</p>"
+    },
+    "nombre": "Cimitarra",
+    "texto": "<p>Espada de longitud media y hoja muy curvada.</p>"
+  },
+  "5A9w9lTtT2hcc4yJ": {
+    "en": {
+      "nombre": "Sickle",
+      "texto": "<p>A one-handed hafted weapon with a sharply curved blade, originally used for harvesting crops but adapted for use as a weapon.</p>"
+    },
+    "nombre": "Hoz",
+    "texto": "<p>Arma empuñada con una mano y una hoja muy curvada, utilizada originalmente para cosechar, pero adaptada para su uso como arma.</p>"
+  },
+  "bbPthzvrSk4ClM0A": {
+    "en": {
+      "nombre": "Sling",
+      "texto": "<p>A small pouch connected to two cords. You put a stone or bullet (metal slug) in the pouch, hold the end of the cords, spin it, and let go of one of the cords to hurl the projectile. You can fire it with one hand. You need two hands to load it. Action to reload.</p>"
+    },
+    "nombre": "Honda",
+    "texto": "<p>Pequeña bolsa unida a dos cuerdas. Se introduce una piedra o una bala (proyectil metálico) en la bolsa, se sujeta el extremo de las cuerdas, se hace girar y se suelta una de las cuerdas para lanzar el proyectil. Se puede disparar con una mano. Necesitas las dos manos para cargarla. Acción para recargar.</p>"
+  },
+  "M7kIHU5LSI7Rj5PF": {
+    "en": {
+      "nombre": "Spear",
+      "texto": "<p>A one-handed pole about 3 to 5 feet (1 to 1.5 m) long with a stabbing blade on the end.</p>",
+      "notas": "can be thrown up to long range"
+    },
+    "nombre": "Lanza",
+    "texto": "<p>Pértiga de una mano de 1 a 1,5 m [3 a 5 pies] de largo con una hoja punzante en el extremo.</p>",
+    "notas": "puede arrojarse hasta largo alcance"
+  },
+  "u8vsDS3hivPzDr5q": {
+    "en": {
+      "nombre": "Throwing dart",
+      "texto": "<p>A very short, light spear meant to be thrown rather than used in melee.</p>"
+    },
+    "nombre": "Dardo arrojadizo",
+    "texto": "<p>Una lanza muy corta y ligera pensada para ser lanzada en lugar de utilizada en combate melé.</p>"
+  },
+  "xMUGgLlOKoZqooWy": {
+    "en": {
+      "nombre": "Throwing knife"
+    },
+    "nombre": "Cuchillo arrojadizo"
+  },
+  "HuKCAXnnWf3HR9gT": {
+    "en": {
+      "nombre": "Trident",
+      "texto": "<p>A three-pronged spear, often used for spear fishing.</p>"
+    },
+    "nombre": "Tridente",
+    "texto": "<p>Lanza de tres puntas, utilizada a menudo para la pesca con lanza.</p>"
+  },
+  "GThHnN26NK5hjgvx": {
+    "en": {
+      "nombre": "Unarmed",
+      "texto": "<p>A typical punch, kick, or other weaponless attack.</p>"
+    },
+    "nombre": "Desarmado",
+    "texto": "<p>Un típico puñetazo, patada u otro ataque sin armas.</p>"
+  },
+  "gn3OIqW6nXIBm6eV": {
+    "en": {
+      "nombre": "Whip",
+      "texto": "<p>A leather cord with a handle, used more for tricks and inflicting punishments than for deadly combat.</p>"
+    },
+    "nombre": "Látigo",
+    "texto": "<p>Cuerda de cuero con un mango, que se utiliza más para hacer trucos e infligir castigos que para el combate mortal.</p>"
+  }
+}

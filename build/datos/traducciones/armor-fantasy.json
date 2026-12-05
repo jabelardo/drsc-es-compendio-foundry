@@ -1,0 +1,112 @@
+{
+  "BOIJGf76BCQ9SOC2": {
+    "en": {
+      "nombre": "Beastskin",
+      "texto": "<p>An improved form of hides and furs, usually crafted from a creature with especially tough skin such as a giant lizard or rhinoceros.</p>"
+    },
+    "nombre": "Piel de bestia",
+    "texto": "<p>Una forma mejorada de cueros y pieles, normalmente fabricada a partir de una criatura con una piel especialmente dura, como un lagarto gigante o un rinoceronte.</p>"
+  },
+  "ljoqzdX7tpPpCTCc": {
+    "en": {
+      "nombre": "Breastplate",
+      "texto": "<p>A fitted metal plate or set of plates that protect your torso but not your arms or legs, giving you greater movement than full plate at the cost of some protection.</p>"
+    },
+    "nombre": "Coraza",
+    "texto": "<p>Placa o conjunto de placas de metal que protegen el torso, pero no los brazos ni las piernas, lo que proporciona más movimiento que una placa completa a costa de cierta protección.</p>"
+  },
+  "9toshrf5gjzwIsDm": {
+    "en": {
+      "nombre": "Brigandine",
+      "texto": "<p>Long strips of metal attached to a cloth or leather backing. Often called &ldquo;splint mail.&rdquo;</p>"
+    },
+    "nombre": "Brigantina",
+    "texto": "<p>Largas tiras de metal unidas a un soporte de tela o cuero. A menudo llamada “cota laminada”.</p>"
+  },
+  "2mgyMiNIOQ4iUVnl": {
+    "en": {
+      "nombre": "Chainmail",
+      "texto": "<p>Chainmail: Mail armor made from hundreds of interlocking metal rings or links. Often called &ldquo;chain&rdquo; or &ldquo;chain armor.&rdquo;</p>"
+    },
+    "nombre": "Cota de malla",
+    "texto": "<p>Cota de malla: Armadura hecha de cientos de anillos o eslabones metálicos entrelazados. A menudo llamada “malla” o “armadura de malla”.</p>"
+  },
+  "f8OhNQR1rGtWy2Ot": {
+    "en": {
+      "nombre": "Dwarven breastplate",
+      "texto": "<p>A high-quality breastplate crafted by a skilled dwarf, providing good protection and great mobility. Dwarven breastplate is medium armor (2 Armor) but encumbers the wearer as if it were light armor (it has a Speed Effort cost of 1). Not all dwarf-crafted breastplates count as this type of armor (only exceptionally skilled dwarven smiths know how to make it).</p>"
+    },
+    "nombre": "Coraza enana",
+    "texto": "<p>Una coraza de alta calidad fabricada por un enano experto, que proporciona buena protección y gran movilidad. La coraza enana es una armadura media (2 de Armadura) pero dificulta al portador como si fuera una armadura ligera (tiene un coste de Esfuerzo por Velocidad de 1). No todas las corazas enanas cuentan como este tipo de armadura (sólo los herreros enanos excepcionalmente hábiles saben hacerlas).</p>"
+  },
+  "kcF98fSVWNjAEQWI": {
+    "en": {
+      "nombre": "Elven chainmail",
+      "texto": "<p>A high-quality suit of chainmail crafted by a skilled elf, providing good protection and excellent mobility. Elven chainmail is medium armor (2 Armor) but is no more encumbering than a typical outfit of normal clothing (it has no Speed Effort cost). Not all elf-crafted chainmail counts as this type of armor (only exceptionally skilled elven smiths know how to make it).</p>"
+    },
+    "nombre": "Cota de malla élfica",
+    "texto": "<p>Una cota de malla de alta calidad fabricada por un elfo experto, que proporciona una buena protección y una excelente movilidad. La cota de malla élfica es una armadura media (2 de Armadura), pero no es más pesada que una vestimenta normal (no tiene coste de Esfuerzo por Velocidad). No todas las cotas de malla hechas por elfos cuentan como este tipo de armadura (sólo los herreros elfos excepcionalmente hábiles saben hacerla).</p>"
+  },
+  "2SMPhQU8pP4vsJ6R": {
+    "en": {
+      "nombre": "Full plate",
+      "texto": "<p>A complete suit of fitted metal plates that give excellent coverage and protection against attacks. The joints are protected by small layered plates over flexible chain. Sometimes called &ldquo;plate mail.&rdquo;</p>"
+    },
+    "nombre": "Placa completa",
+    "texto": "<p>Un traje completo de placas de metal ajustadas que proporcionan una excelente cobertura y protección contra los ataques. Las articulaciones están protegidas por pequeñas placas superpuestas sobre una cadena flexible. A veces se llama “cota de placas”.</p>"
+  },
+  "eHb9a4YFDbWkkqb4": {
+    "en": {
+      "nombre": "Heavy cloth",
+      "texto": "<p>Clothing that&rsquo;s heavy enough to reduce the effect of attacks against you, such as winter clothing or a fashionable leather outfit. Heavy cloth provides 1 Armor against piercing or slashing attacks like arrows and swords, but not bashing attacks like clubs or hammers. Heavy cloth doesn&rsquo;t have a Speed Effort cost. It can&rsquo;t be worn with other kinds of armor.</p>\n<blockquote>\n<p>If the GM prefers the simpler method of not tracking whether an attack is bashing, slashing, or stabbing, heavy cloth should provide no Armor at all.</p>\n</blockquote>",
+      "notas": "only against piercing and slashing attacks "
+    },
+    "nombre": "Ropa pesada",
+    "texto": "<p>Ropa lo suficientemente gruesa como para reducir el efecto de los ataques contra ti, como ropa de invierno o un traje de cuero a la moda. La ropa pesada proporciona 1 de Armadura contra ataques punzantes o cortantes como flechas y espadas, pero no contra ataques contundentes como palos o martillos. La ropa pesada no tiene coste de Esfuerzo de Velocidad. No puede llevarse con otros tipos de armadura.</p>\n<blockquote>\n<p>Si el DJ prefiere el método más simple de no diferenciar si un ataque es contundente, cortante o punzante, la ropa pesada no debería proporcionar ningún tipo de Armadura.</p>\n</blockquote>",
+    "notas": "sólo contra ataques punzantes y cortantes"
+  },
+  "dwYLXpRkrg8AaoMP": {
+    "en": {
+      "nombre": "Hides and furs",
+      "texto": "<p>Made from thick or poorly cured animal skins. It&rsquo;s heavier and bulkier than other kinds of leather armor, but easier to make, especially by resource-poor crafters.</p>"
+    },
+    "nombre": "Cueros y pieles",
+    "texto": "<p>Hechas de pieles de animales gruesas o mal curadas. Es más pesada y voluminosa que otros tipos de armadura de cuero, pero más fácil de fabricar, especialmente por artesanos con pocos recursos.</p>"
+  },
+  "E3UpdWDvaLUQ2Xfz": {
+    "en": {
+      "nombre": "Leather jerkin",
+      "texto": "<p>Armor made of hardened pieces of leather (usually boiled or treated with chemicals) that mainly covers your torso. It&rsquo;s stiffer than leather used for clothing, but still flexible enough that you can bend and twist in it. Some jerkins are reinforced with metal studs (and may be called &ldquo;studded leather&rdquo;), and brigandine improves upon that concept.</p>"
+    },
+    "nombre": "Chaleco de cuero",
+    "texto": "<p>Armadura hecha de trozos de cuero endurecido (normalmente hervido o tratado con productos químicos) que cubre principalmente el torso. Es más rígido que el cuero de la ropa, pero lo bastante flexible como para poder doblarse y retorcerse con él. Algunos chalecos de cuero están reforzados con tachuelas metálicas (y pueden denominarse “cuero tachonado”), y la brigantina mejora ese concepto.</p>"
+  },
+  "bezPaZn4F1DEviBL": {
+    "en": {
+      "nombre": "Padded",
+      "texto": "<p>Cloth armor that is deliberately designed with multiple layers to be thick and protective. This is sometimes called &ldquo;quilted armor&rdquo; because it is a layer of padding sewn between two layers of cloth. Padded armor provides 1 Armor against piercing or slashing attacks like arrows and swords, but not bashing attacks like clubs or hammers. Padded armor doesn&rsquo;t have a Speed Effort cost. It can&rsquo;t be worn with other kinds of armor.</p>\n<blockquote>\n<p>If the GM prefers the simpler method of not tracking whether an attack is bashing, slashing, or stabbing, padded armor should provide no Armor at all.</p>\n</blockquote>",
+      "notas": "only against piercing and slashing attacks"
+    },
+    "nombre": "Acolchada",
+    "texto": "<p>Armadura de tela deliberadamente diseñada con múltiples capas para ser gruesa y protectora. A veces se llama “armadura guateada” porque es una capa de guata cosida entre dos capas de tela. La armadura acolchada proporciona 1 de Armadura contra ataques punzantes o cortantes como flechas y espadas, pero no contra ataques contundentes como palos o martillos. La armadura acolchada no tiene coste de Esfuerzo de Velocidad. No puede llevarse con otros tipos de armadura.</p>\n<blockquote>\n<p>Si el DJ prefiere el método más simple de no diferenciar si un ataque es contundente, cortante o punzante, la armadura acolchada no debería proporcionar ningún tipo de Armadura.</p>\n</blockquote>",
+    "notas": "sólo contra ataques punzantes y cortantes"
+  },
+  "INMVvixgOwAiFDBC": {
+    "en": {
+      "nombre": "Scale",
+      "texto": "<p>Mail armor made from overlapping scales or plates attached to a leather or cloth backing. Often called &ldquo;scale mail.&rdquo;</p>"
+    },
+    "nombre": "Escamas",
+    "texto": "<p>Armadura hecha de escamas o placas superpuestas unidas a un soporte de cuero o tela. A menudo llamada “cota de escamas”.</p>"
+  },
+  "rzFPk78CO7irND5F": {
+    "en": {
+      "nombre": "Shield",
+      "texto": "<p>Provides an asset to Speed defense. Shield sizes vary from a small buckler to a large kite shield (in the Cypher System, the difference is mainly flavor, and for game purposes they all grant the wearer the same benefit).</p>",
+      "notas": "provides an asset to Speed defense rolls"
+    },
+    "nombre": "Escudo",
+    "texto": "<p>Proporciona un recurso a la Defensa por Velocidad. Los tamaños de los escudos varían desde un pequeño broquel a un gran escudo cometa (en el Sistema Cypher, la diferencia es principalmente de estilo, y a efectos de juego todos otorgan al portador el mismo beneficio).</p>",
+    "notas": "proporciona un recurso a las tiradas de Defensa por Velocidad"
+  }
+}

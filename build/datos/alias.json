@@ -1,0 +1,75 @@
+{
+  "_nota": "Documents whose English name differs from DRSC-ES's. A string is the English name used in DRSC-ES; an object can give instead the anchor of a heading (ancla) or the bold label of a paragraph (etiqueta), and the Spanish name (nombre). {\"tabla\": true}: not from DRSC-ES (a different thing with the same name there); the document is translated in build/datos/traducciones/.",
+  "abilities": {
+    "Bound Magic Famliar": "Bound Magic Familiar"
+  },
+  "cantrips": {
+    "Wireless Cantrip": "Wireless Network Cantrip"
+  },
+  "mutations": {
+    "Acid resistance": "Acid Resistance (Mutation)",
+    "Cold resistance": "Cold Resistance (Mutation)",
+    "Fire resistance": "Fire Resistance (Mutation)",
+    "Telepathy": "Telepathy (Mutation)",
+    "Wings": "Wings (Mutation)"
+  },
+  "npcs": {
+    "Robber/thief": {
+      "en": "Robber",
+      "nombre": "Atracador/ladrón"
+    }
+  },
+  "supervillains": {
+    "Anathema": {
+      "ancla": "anathema-7-21"
+    },
+    "Doctor Dread": {
+      "ancla": "doctor-dread-7-21"
+    },
+    "Magnetar": {
+      "ancla": "magnetar-8-24"
+    },
+    "Mister Genocide": {
+      "ancla": "mister-genocide-5-15"
+    },
+    "Wrath": {
+      "ancla": "wrath-6-18"
+    }
+  },
+  "artifacts-fairy-tale": {
+    "Seven-league shoes": "Seven-league boots",
+    "Black book": {
+      "etiqueta": "Libro negro (artefacto)",
+      "nombre": "Libro negro"
+    },
+    "Enchanted axe": {
+      "etiqueta": "Hacha encantada (artefacto)",
+      "nombre": "Hacha encantada"
+    }
+  },
+  "artifacts-horror": {
+    "Sphere 23": "Spehre 23"
+  },
+  "artifacts-modern-fantasy": {
+    "Ecosensetive fridge magnets": "Ecosensitive Fridge Magnets",
+    "Blade of the vaniquished": "Blade of the Roses"
+  },
+  "cyphers-fairy-tale": {
+    "Bird’s nest coronet": "Bird’s Nest Coronet",
+    "Crown juwel": "Crown Jewel"
+  },
+  "basic-creatures-and-npcs": {
+    "Beast (with a capital B)": {
+      "ancla": "bestia-(con-b-mayuscula)"
+    },
+    "Catfolk": {
+      "tabla": true
+    },
+    "Lizardfolk": {
+      "tabla": true
+    },
+    "Warrior": {
+      "tabla": true
+    }
+  }
+}
