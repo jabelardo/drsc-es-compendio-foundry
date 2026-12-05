@@ -1,0 +1,9 @@
+{
+  "name": "drsc-es-compendio-foundry-build",
+  "private": true,
+  "type": "module",
+  "description": "Build tools for the Spanish Cypher SRD compendium: LevelDB packing with the Foundry CLI.",
+  "dependencies": {
+    "@foundryvtt/foundryvtt-cli": "3.0.5"
+  }
+}

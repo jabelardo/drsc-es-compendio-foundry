@@ -1,0 +1,12 @@
+{
+  "modulo": "drsc-es-compendio-foundry",
+  "upstream": {
+    "modulo": "cyphersystem-compendium",
+    "repo": "https://github.com/mrkwnzl/cyphersystem-compendium.git",
+    "tag": "v3.12.1"
+  },
+  "drsc": {
+    "ruta": "../drsc-es/DRSC-ES.html",
+    "url": "https://jabelardo.github.io/drsc-es/DRSC-ES.html"
+  }
+}
