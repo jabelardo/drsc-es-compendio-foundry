@@ -1,0 +1,41 @@
+{
+  "name": "Galochas de la fortuna",
+  "type": "artifact",
+  "img": "systems/cyphersystem/icons/items/artifact.svg",
+  "system": {
+    "version": 2,
+    "description": "<p><strong>Nivel:</strong> 1d6 + 4</p><p><strong>Aspecto:</strong> Par de botas de goma</p><p><strong>Efecto:</strong> Transporta al portador al momento y lugar del pasado o presente que desee durante un máximo de diez minutos. El portador no puede ser visto, oído o percibido por los demás, y no puede realizar ninguna acción que no sea observar el desarrollo de los acontecimientos. El viaje de ida y vuelta hace que el portador desaparezca del presente durante dos rondas.</p><p><strong>Agotamiento:</strong> 1 en 1d6</p>",
+    "archived": false,
+    "favorite": false,
+    "basic": {
+      "level": "1d6+4",
+      "depletion": "1 en [[/r d6]]",
+      "identified": true
+    },
+    "settings": {
+      "general": {
+        "nameUnidentified": ""
+      }
+    }
+  },
+  "effects": [],
+  "flags": {},
+  "_stats": {
+    "systemId": "cyphersystem",
+    "systemVersion": "2.6.0",
+    "coreVersion": "12.328",
+    "createdTime": 1685299382983,
+    "modifiedTime": 1685302332334,
+    "lastModifiedBy": "yThCrv1jSfPXOC2U",
+    "compendiumSource": null,
+    "duplicateSource": null
+  },
+  "_id": "OFT45KvvSXb2UG1p",
+  "folder": null,
+  "sort": 0,
+  "ownership": {
+    "default": 0,
+    "yThCrv1jSfPXOC2U": 3
+  },
+  "_key": "!items!OFT45KvvSXb2UG1p"
+}

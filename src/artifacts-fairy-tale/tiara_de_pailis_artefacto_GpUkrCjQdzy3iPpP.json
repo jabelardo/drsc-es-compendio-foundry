@@ -1,0 +1,45 @@
+{
+  "name": "Tiara de Pailis (artefacto)",
+  "type": "artifact",
+  "img": "systems/cyphersystem/icons/items/artifact.svg",
+  "system": {
+    "version": 2,
+    "description": "<p>Nivel 7; permite al portador volar una larga distancia cada ronda (como acción). El portador puede controlar su velocidad, dirección y altura.</p>",
+    "archived": false,
+    "favorite": false,
+    "basic": {
+      "level": "7",
+      "depletion": "1 en [[/r d20]]",
+      "identified": true
+    },
+    "settings": {
+      "general": {
+        "nameUnidentified": ""
+      }
+    }
+  },
+  "effects": [],
+  "ownership": {
+    "default": 0,
+    "yThCrv1jSfPXOC2U": 3
+  },
+  "flags": {
+    "core": {
+      "sourceId": "Item.nfeGgadE54Pqa1Dg"
+    }
+  },
+  "_stats": {
+    "systemId": "cyphersystem",
+    "systemVersion": "2.6.0",
+    "coreVersion": "12.328",
+    "createdTime": 1685371695220,
+    "modifiedTime": 1685371745769,
+    "lastModifiedBy": "yThCrv1jSfPXOC2U",
+    "compendiumSource": "Item.nfeGgadE54Pqa1Dg",
+    "duplicateSource": null
+  },
+  "folder": null,
+  "sort": 0,
+  "_id": "GpUkrCjQdzy3iPpP",
+  "_key": "!items!GpUkrCjQdzy3iPpP"
+}

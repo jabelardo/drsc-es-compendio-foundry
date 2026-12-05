@@ -1,0 +1,44 @@
+{
+  "folder": "4rw4pMmZFp5elvM5",
+  "name": "Borrado de datos",
+  "type": "cypher",
+  "img": "systems/cyphersystem/icons/items/cypher.svg",
+  "system": {
+    "version": 2,
+    "description": "<p><strong>Nivel:</strong> 1d6 + 2</p><p><strong>Efecto:</strong> Una instancia de IA a corto alcance contra la que se tiene éxito y cuyo nivel sea igual o inferior al de este Cypher queda suprimida y no puede funcionar durante un minuto. Si el nivel de este Cypher es 7 o superior, un éxito significa que la instancia se borra permanentemente del hardware (o del <em>wetware</em>, si estaba instalada en una criatura viva).</p>",
+    "archived": false,
+    "favorite": false,
+    "basic": {
+      "level": "1d6 + 2",
+      "type": [
+        2,
+        0
+      ],
+      "identified": true
+    },
+    "settings": {
+      "general": {
+        "nameUnidentified": ""
+      }
+    }
+  },
+  "effects": [],
+  "ownership": {
+    "default": 0,
+    "8a7UeBuE2Te4Qbf0": 3
+  },
+  "flags": {},
+  "_stats": {
+    "compendiumSource": null,
+    "duplicateSource": null,
+    "coreVersion": "12.331",
+    "systemId": "cyphersystem",
+    "systemVersion": "3.0.0",
+    "createdTime": 1725173981785,
+    "modifiedTime": 1725173994411,
+    "lastModifiedBy": "8a7UeBuE2Te4Qbf0"
+  },
+  "_id": "cz29hnSDJbrswKcV",
+  "sort": 900000,
+  "_key": "!items!cz29hnSDJbrswKcV"
+}

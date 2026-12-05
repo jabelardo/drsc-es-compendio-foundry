@@ -1,0 +1,39 @@
+{
+  "name": "Balines de honda",
+  "type": "ammo",
+  "img": "systems/cyphersystem/icons/items/ammo.svg",
+  "system": {
+    "version": 2,
+    "description": "",
+    "archived": false,
+    "favorite": false,
+    "basic": {
+      "level": null,
+      "quantity": 20
+    }
+  },
+  "effects": [],
+  "ownership": {
+    "default": 0,
+    "yThCrv1jSfPXOC2U": 3
+  },
+  "flags": {
+    "core": {
+      "sourceId": "Item.wWSmSt06Sla9E8UT"
+    }
+  },
+  "_stats": {
+    "systemId": "cyphersystem",
+    "systemVersion": "2.3.0",
+    "coreVersion": "12.328",
+    "createdTime": 1676108215819,
+    "modifiedTime": 1676108228686,
+    "lastModifiedBy": "yThCrv1jSfPXOC2U",
+    "compendiumSource": "Item.wWSmSt06Sla9E8UT",
+    "duplicateSource": null
+  },
+  "folder": null,
+  "sort": 0,
+  "_id": "X8ka31dSew6QVeWl",
+  "_key": "!items!X8ka31dSew6QVeWl"
+}

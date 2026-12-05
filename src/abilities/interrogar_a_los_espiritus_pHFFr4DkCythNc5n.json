@@ -1,0 +1,63 @@
+{
+  "_id": "pHFFr4DkCythNc5n",
+  "name": "Interrogar a los espíritus",
+  "type": "ability",
+  "img": "systems/cyphersystem/icons/items/ability.svg",
+  "effects": [],
+  "folder": null,
+  "sort": 0,
+  "flags": {
+    "core": {
+      "sourceId": "Compendium.drsc-es-compendio-foundry.abilities.pHFFr4DkCythNc5n"
+    }
+  },
+  "system": {
+    "version": 2,
+    "description": "<p>Puedes llamar a un espíritu y pedirle que responda a unas cuantas preguntas (normalmente no más de tres antes de que el espíritu se desvanezca).</p><p>En primer lugar, debes invocar un espíritu. Si es un espíritu de los muertos, debes haber conocido personalmente a la criatura, tener un objeto que fuera de su propiedad, o tocar sus restos físicos. Para otros espíritus, debes conocer el nombre completo del espíritu o tener una gran cantidad de un elemento (como el fuego o la tierra) con el que esté asociado.</p><p>Si el espíritu responde, puede manifestarse como una sombra insustancial que responde por sí misma, puede habitar un objeto o cualquier resto que le proporciones, o puede manifestarse como una presencia invisible a la que sirves de portavoz.</p><p>El espíritu puede no querer responder a tus preguntas, en cuyo caso debes persuadirlo para que te ayude. Puedes intentar luchar psíquicamente contra el espíritu para que se someta (una tarea de Intelecto), o puedes intentar la diplomacia, el engaño o el chantaje (\"Contéstame o le diré a tus hijos que eras un mujeriego\" o \"destruiré esta reliquia que te pertenecía\").</p><p>El DJ determina lo que el espíritu puede saber, basándose en los conocimientos que poseía en vida. Acción para iniciar.</p>",
+    "archived": false,
+    "favorite": false,
+    "settings": {
+      "rollButton": {
+        "pool": "Pool",
+        "skill": "Practiced",
+        "assets": 0,
+        "effort1": 0,
+        "effort2": 0,
+        "effort3": 0,
+        "stepModifier": "eased",
+        "additionalSteps": 0,
+        "additionalCost": 0,
+        "damage": 0,
+        "damagePerLOE": 3,
+        "teen": "",
+        "bonus": 0,
+        "macroUuid": "",
+        "macroExecuteAsGM": false
+      },
+      "general": {
+        "sorting": "Ability",
+        "spellTier": "low",
+        "unmaskedForm": "Mask"
+      }
+    },
+    "basic": {
+      "cost": "2",
+      "pool": "Intellect"
+    }
+  },
+  "ownership": {
+    "default": 0,
+    "k2TkElLx959B0lm5": 3
+  },
+  "_stats": {
+    "systemId": "cyphersystem",
+    "systemVersion": "2.0.0-a1",
+    "coreVersion": "12.328",
+    "createdTime": null,
+    "modifiedTime": 1664959722885,
+    "lastModifiedBy": "rLeavHPrdkq6xjNt",
+    "compendiumSource": "Compendium.drsc-es-compendio-foundry.abilities.pHFFr4DkCythNc5n",
+    "duplicateSource": null
+  },
+  "_key": "!items!pHFFr4DkCythNc5n"
+}

@@ -1,0 +1,173 @@
+{
+  "name": "Artesano",
+  "type": "npc",
+  "img": "modules/drsc-es-compendio-foundry/img/tokens/humanoid_mundane.webp",
+  "system": {
+    "version": 4,
+    "basic": {
+      "level": 2
+    },
+    "pools": {
+      "health": {
+        "value": 8,
+        "max": 8
+      }
+    },
+    "combat": {
+      "damage": 3,
+      "armor": 0
+    },
+    "description": "",
+    "notes": "<p>Los artesanos son panaderos, zapateros, fabricantes de velas, carniceros, molineros, sastres, carpinteros y cocineros. Aunque la mayoría de los artesanos no son luchadores especialmente ágiles, suelen ser inteligentes y fuertes, y disponen de una serie de herramientas familiares como armas.</p><p><strong>Motivación:</strong> Defensa</p><p><strong>Entorno:</strong> En sus talleres o vendiendo su oficio mientras viajan</p><p><strong>Salud:</strong> 8</p><p><strong>Daño que inflige:</strong> 3 puntos</p><p><strong>Movimiento:</strong> Corto</p><p><strong>Ajustes:</strong> Nivel 3 para su oficio</p><p><strong>Combate:</strong> Es poco probable que los artesanos inicien un combate, ya que la mayoría sólo quieren que les dejen en paz para hacer su trabajo (o convencerte de que compres sus productos). Si se ven obligados a luchar, normalmente utilizarán cualquier objeto que tengan a mano (como un rodillo, un cuchillo de carnicero, una herramienta de trabajo o un trozo de madera).</p><p><strong>Interacción:</strong> A la mayoría de los artesanos les encanta hablar de su oficio o de los objetos que han fabricado y tienen a la venta. Están orgullosos de su trabajo, y los halagos y la atención pueden llegar muy lejos.</p><p><strong>Uso:</strong> Para los PJs, los artesanos pueden ser aliados, obstáculos o ambas cosas. Ser amigo de un artesano a menudo tiene beneficios obvios a largo plazo, mientras que robarles tiene ventajas a corto plazo (y posibles desventajas a largo plazo).</p><p><strong>Botín:</strong> Un artesano tiene dinero equivalente a un objeto barato, así como herramientas y materiales de trabajo y cualquier cosa que haya fabricado y que lleve o vista.</p><blockquote><p><strong>Intromisión del DJ:</strong> El artesano utiliza su herramienta de trabajo de un modo que el personaje no había previsto, poniéndolo en desventaja.</p></blockquote>",
+    "settings": {
+      "general": {
+        "initiativeBonus": 0,
+        "hideArchive": false
+      },
+      "equipment": {
+        "ammo": {
+          "active": false
+        },
+        "attacks": {
+          "active": false
+        },
+        "armor": {
+          "active": false
+        },
+        "cyphers": {
+          "active": false,
+          "label": ""
+        },
+        "artifacts": {
+          "active": false,
+          "label": ""
+        },
+        "oddities": {
+          "active": false,
+          "label": ""
+        },
+        "materials": {
+          "active": false,
+          "label": ""
+        }
+      }
+    }
+  },
+  "prototypeToken": {
+    "name": "Artesano",
+    "displayName": 50,
+    "actorLink": false,
+    "texture": {
+      "src": "modules/drsc-es-compendio-foundry/img/tokens/humanoid_mundane.webp",
+      "scaleX": 1,
+      "scaleY": 1,
+      "offsetX": 0,
+      "offsetY": 0,
+      "rotation": 0,
+      "tint": "#ffffff",
+      "anchorX": 0.5,
+      "anchorY": 0.5,
+      "fit": "contain",
+      "alphaThreshold": 0.75
+    },
+    "width": 1,
+    "height": 1,
+    "lockRotation": false,
+    "rotation": 0,
+    "alpha": 1,
+    "disposition": -1,
+    "displayBars": 40,
+    "bar1": {
+      "attribute": "pools.health"
+    },
+    "bar2": {
+      "attribute": "basic.level"
+    },
+    "light": {
+      "alpha": 0.5,
+      "angle": 360,
+      "bright": 0,
+      "color": null,
+      "coloration": 1,
+      "dim": 0,
+      "attenuation": 0.5,
+      "luminosity": 0.5,
+      "saturation": 0,
+      "contrast": 0,
+      "shadows": 0,
+      "animation": {
+        "type": null,
+        "speed": 5,
+        "intensity": 5,
+        "reverse": false
+      },
+      "darkness": {
+        "min": 0,
+        "max": 1
+      },
+      "negative": false,
+      "priority": 0
+    },
+    "sight": {
+      "enabled": false,
+      "range": 0,
+      "angle": 360,
+      "visionMode": "basic",
+      "color": null,
+      "attenuation": 0.1,
+      "brightness": 0,
+      "saturation": 0,
+      "contrast": 0
+    },
+    "detectionModes": [],
+    "flags": {
+      "barbrawl": {
+        "resourceBars": {}
+      }
+    },
+    "randomImg": false,
+    "appendNumber": false,
+    "prependAdjective": false,
+    "hexagonalShape": 0,
+    "occludable": {
+      "radius": 0
+    },
+    "ring": {
+      "enabled": false,
+      "colors": {
+        "ring": null,
+        "background": null
+      },
+      "effects": 1,
+      "subject": {
+        "scale": 1,
+        "texture": null
+      }
+    }
+  },
+  "items": [],
+  "effects": [],
+  "ownership": {
+    "default": 0,
+    "yThCrv1jSfPXOC2U": 3
+  },
+  "flags": {
+    "core": {
+      "sourceId": "Actor.4a8lcNVZaRBVH7r2"
+    }
+  },
+  "_stats": {
+    "systemId": "cyphersystem",
+    "systemVersion": "2.11.1",
+    "coreVersion": "12.331",
+    "createdTime": 1685376198400,
+    "modifiedTime": 1744894536937,
+    "lastModifiedBy": "8a7UeBuE2Te4Qbf0",
+    "compendiumSource": "Actor.4a8lcNVZaRBVH7r2",
+    "duplicateSource": null
+  },
+  "folder": null,
+  "sort": 900000,
+  "_id": "Msr1AyPR01j6nSFQ",
+  "_key": "!actors!Msr1AyPR01j6nSFQ"
+}

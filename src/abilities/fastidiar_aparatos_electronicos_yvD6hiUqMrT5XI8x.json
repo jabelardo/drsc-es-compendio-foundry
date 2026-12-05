@@ -1,0 +1,60 @@
+{
+  "type": "ability",
+  "name": "Fastidiar aparatos electrónicos",
+  "img": "systems/cyphersystem/icons/items/ability.svg",
+  "system": {
+    "version": 2,
+    "description": "<p>Interfieres con el funcionamiento de un dispositivo electrónico. El dispositivo debe estar a corto alcance y debes poder verlo. Tu interferencia se limita a lo que podrías hacer en unos pocos segundos si estuvieras usando el dispositivo directamente. Por ejemplo, podrías hacer que el teléfono de alguien empiece a reproducir un vídeo a todo volumen, teclear una o dos órdenes en el teclado de un ordenador, pulsar un montón de botones de un ascensor o cambiar el canal o el volumen de un televisor. Debes tener éxito en una tarea basada en el Intelecto contra el dispositivo o contra su portador (el que tenga el nivel más alto). Si nunca has interactuado antes con ese dispositivo concreto, la tarea se obstaculiza en dos grados. Acción.</p>",
+    "archived": false,
+    "favorite": false,
+    "settings": {
+      "rollButton": {
+        "pool": "Pool",
+        "skill": "Practiced",
+        "assets": "0",
+        "effort1": "0",
+        "effort2": "0",
+        "effort3": "0",
+        "stepModifier": "eased",
+        "additionalSteps": 0,
+        "additionalCost": 0,
+        "damage": 0,
+        "damagePerLOE": 3,
+        "teen": "",
+        "bonus": 0,
+        "macroUuid": "",
+        "macroExecuteAsGM": false
+      },
+      "general": {
+        "sorting": "Ability",
+        "spellTier": "low",
+        "unmaskedForm": "Mask"
+      }
+    },
+    "basic": {
+      "cost": "1",
+      "pool": "Intellect"
+    }
+  },
+  "effects": [],
+  "folder": null,
+  "flags": {},
+  "_stats": {
+    "compendiumSource": null,
+    "duplicateSource": null,
+    "coreVersion": "12.331",
+    "systemId": "cyphersystem",
+    "systemVersion": "3.1.1",
+    "createdTime": 1728663366998,
+    "modifiedTime": 1728663366998,
+    "lastModifiedBy": "8a7UeBuE2Te4Qbf0"
+  },
+  "_id": "yvD6hiUqMrT5XI8x",
+  "sort": 5900000,
+  "ownership": {
+    "default": 0,
+    "Y5l4os2gH4UB8COB": 3,
+    "8a7UeBuE2Te4Qbf0": 3
+  },
+  "_key": "!items!yvD6hiUqMrT5XI8x"
+}

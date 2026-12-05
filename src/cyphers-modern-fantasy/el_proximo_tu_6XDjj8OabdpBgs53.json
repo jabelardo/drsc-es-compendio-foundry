@@ -1,0 +1,45 @@
+{
+  "type": "cypher",
+  "name": "El próximo tú",
+  "img": "systems/cyphersystem/icons/items/cypher.svg",
+  "system": {
+    "version": 2,
+    "description": "<p><strong>Nivel:</strong> 1d6 + 2</p><p><strong>Aspecto:</strong> Peine, espejo, horquilla</p><p><strong>Efecto:</strong> Al activar el Cypher aparece un avatar mágico del usuario. El usuario puede alterar todas las partes de su avatar, como el color y el peinado del pelo, la ropa, las joyas, el maquillaje, el género, la estatura, etc. Al cabo de una ronda, los cambios que ha hecho en el avatar se aplican a su propio cuerpo. El efecto dura una hora por nivel del Cypher.</p>",
+    "archived": false,
+    "favorite": false,
+    "basic": {
+      "level": "1d6 + 2",
+      "type": [
+        2,
+        1
+      ],
+      "identified": true
+    },
+    "settings": {
+      "general": {
+        "nameUnidentified": ""
+      }
+    }
+  },
+  "effects": [],
+  "folder": null,
+  "flags": {},
+  "_stats": {
+    "compendiumSource": null,
+    "duplicateSource": null,
+    "coreVersion": "12.331",
+    "systemId": "cyphersystem",
+    "systemVersion": "3.1.1",
+    "createdTime": 1728664733345,
+    "modifiedTime": 1728665550665,
+    "lastModifiedBy": "8a7UeBuE2Te4Qbf0"
+  },
+  "_id": "6XDjj8OabdpBgs53",
+  "sort": 2800000,
+  "ownership": {
+    "default": 0,
+    "Y5l4os2gH4UB8COB": 3,
+    "8a7UeBuE2Te4Qbf0": 3
+  },
+  "_key": "!items!6XDjj8OabdpBgs53"
+}

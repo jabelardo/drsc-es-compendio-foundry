@@ -1,0 +1,63 @@
+{
+  "_id": "N0wzhZ676UrCR8M4",
+  "name": "Precognición",
+  "type": "ability",
+  "img": "systems/cyphersystem/icons/items/ability.svg",
+  "effects": [],
+  "folder": null,
+  "sort": 0,
+  "flags": {
+    "core": {
+      "sourceId": "Compendium.drsc-es-compendio-foundry.abilities.N0wzhZ676UrCR8M4"
+    }
+  },
+  "system": {
+    "version": 2,
+    "description": "<p>Percibes vagamente el futuro durante los próximos diez minutos. Esto tiene los siguientes efectos hasta que la duración expire:</p><ul><li><p>Tus tareas de defensa ganan un recurso.</p></li><li><p>Puedes predecir las acciones de los que te rodean. Obtienes un recurso para ver los engaños e intentos de traición, y para evitar trampas y emboscadas.</p></li><li><p>Precientes lo que la gente piensa y lo que dirán antes de que lo digan, lo que te da un recurso. Ganas un recurso en todas las habilidades de interacción.</p></li></ul><p>Capacitador.</p>",
+    "archived": false,
+    "favorite": false,
+    "settings": {
+      "rollButton": {
+        "pool": "Pool",
+        "skill": "Practiced",
+        "assets": 0,
+        "effort1": 0,
+        "effort2": 0,
+        "effort3": 0,
+        "stepModifier": "eased",
+        "additionalSteps": 0,
+        "additionalCost": 0,
+        "damage": 0,
+        "damagePerLOE": 3,
+        "teen": "",
+        "bonus": 0,
+        "macroUuid": "",
+        "macroExecuteAsGM": false
+      },
+      "general": {
+        "sorting": "Ability",
+        "spellTier": "low",
+        "unmaskedForm": "Mask"
+      }
+    },
+    "basic": {
+      "cost": "6",
+      "pool": "Intellect"
+    }
+  },
+  "ownership": {
+    "default": 0,
+    "k2TkElLx959B0lm5": 3
+  },
+  "_stats": {
+    "systemId": "cyphersystem",
+    "systemVersion": "2.0.0-a1",
+    "coreVersion": "12.328",
+    "createdTime": null,
+    "modifiedTime": 1664959722653,
+    "lastModifiedBy": "rLeavHPrdkq6xjNt",
+    "compendiumSource": "Compendium.drsc-es-compendio-foundry.abilities.N0wzhZ676UrCR8M4",
+    "duplicateSource": null
+  },
+  "_key": "!items!N0wzhZ676UrCR8M4"
+}

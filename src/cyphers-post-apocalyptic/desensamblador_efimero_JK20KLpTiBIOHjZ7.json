@@ -1,0 +1,44 @@
+{
+  "folder": "4rw4pMmZFp5elvM5",
+  "name": "Desensamblador efímero",
+  "type": "cypher",
+  "img": "systems/cyphersystem/icons/items/cypher.svg",
+  "system": {
+    "version": 2,
+    "description": "<p><strong>Nivel:</strong> 1d6 + 2</p><p><strong>Efecto:</strong> Un objeto o una criatura a alcance inmediato cuyo nivel sea igual o inferior al de este Cypher se desensambla temporalmente en sus átomos y moléculas componentes. El desensamblaje dura hasta diez horas o hasta un momento que especifique el usuario, lo que ocurra primero. Cuando termina el efecto, el objeto o la criatura se vuelve a ensamblar a lo largo de una ronda en el lugar donde se desensambló (o en el lugar al que se haya trasladado el fino \"polvo\" de su desensamblaje). Se necesita una tirada de ataque de Velocidad para afectar a un objetivo que no esté dispuesto. Los PJs pueden hacer una tirada de Defensa por Vigor para resistirse a ser desensamblados.</p>",
+    "archived": false,
+    "favorite": false,
+    "basic": {
+      "level": "1d6 + 2",
+      "type": [
+        2,
+        0
+      ],
+      "identified": true
+    },
+    "settings": {
+      "general": {
+        "nameUnidentified": ""
+      }
+    }
+  },
+  "effects": [],
+  "ownership": {
+    "default": 0,
+    "8a7UeBuE2Te4Qbf0": 3
+  },
+  "flags": {},
+  "_stats": {
+    "compendiumSource": null,
+    "duplicateSource": null,
+    "coreVersion": "12.331",
+    "systemId": "cyphersystem",
+    "systemVersion": "3.0.0",
+    "createdTime": 1725173991296,
+    "modifiedTime": 1725173994411,
+    "lastModifiedBy": "8a7UeBuE2Te4Qbf0"
+  },
+  "_id": "JK20KLpTiBIOHjZ7",
+  "sort": 400000,
+  "_key": "!items!JK20KLpTiBIOHjZ7"
+}

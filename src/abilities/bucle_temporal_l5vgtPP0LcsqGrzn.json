@@ -1,0 +1,63 @@
+{
+  "_id": "l5vgtPP0LcsqGrzn",
+  "name": "Bucle temporal",
+  "type": "ability",
+  "img": "systems/cyphersystem/icons/items/ability.svg",
+  "effects": [],
+  "folder": null,
+  "sort": 0,
+  "flags": {
+    "core": {
+      "sourceId": "Compendium.drsc-es-compendio-foundry.abilities.l5vgtPP0LcsqGrzn"
+    }
+  },
+  "system": {
+    "version": 2,
+    "description": "<p>Te llamas a ti mismo desde unos instantes en el futuro para que te ayude en el presente. En la ronda en la que usas esta capacidad, tu yo del futuro aparece en cualquier lugar que elijas en un alcance inmediato y realiza una acción. En la segunda ronda, tú y tu yo del futuro realizan acciones, y la acción de tu yo del futuro se alivia. En la tercera ronda, tú y tu yo del futuro desaparecen. En la cuarta ronda, alcanzas a tu yo del futuro, vuelves a aparecer en el lugar donde tu yo del futuro apareció inicialmente en la primera ronda, y puedes realizar tus acciones normalmente.</p><p>Tu yo del futuro comparte tus atributos, por lo que cualquier daño que cualquiera de los dos reciba se aplica a las mismas Reservas de atributo. Si tu yo del futuro es asesinado, tú y tu yo del futuro desaparecen en la tercera ronda (como es normal) y reaparecen, muertos, en la cuarta ronda. Ni tú ni tu yo del futuro pueden volver a usar @UUID[Compendium.drsc-es-compendio-foundry.abilities.Item.l5vgtPP0LcsqGrzn]{Bucle temporal} hasta que tu reaparezcas como tu yo del futuro en la cuarta ronda. Acción.</p><blockquote><p>En efecto, @UUID[Compendium.drsc-es-compendio-foundry.abilities.Item.l5vgtPP0LcsqGrzn]{Bucle temporal} te permite a \"ti\" realizar una acción en la ronda que lo usas, dos acciones en la segunda ronda y cero acciones en la tercera ronda, y después vuelves a la normalidad.</p></blockquote>",
+    "archived": false,
+    "favorite": false,
+    "settings": {
+      "rollButton": {
+        "pool": "Pool",
+        "skill": "Practiced",
+        "assets": 0,
+        "effort1": 0,
+        "effort2": 0,
+        "effort3": 0,
+        "stepModifier": "eased",
+        "additionalSteps": 0,
+        "additionalCost": 0,
+        "damage": 0,
+        "damagePerLOE": 3,
+        "teen": "",
+        "bonus": 0,
+        "macroUuid": "",
+        "macroExecuteAsGM": false
+      },
+      "general": {
+        "sorting": "Ability",
+        "spellTier": "low",
+        "unmaskedForm": "Mask"
+      }
+    },
+    "basic": {
+      "cost": "4",
+      "pool": "Intellect"
+    }
+  },
+  "ownership": {
+    "default": 0,
+    "k2TkElLx959B0lm5": 3
+  },
+  "_stats": {
+    "systemId": "cyphersystem",
+    "systemVersion": "2.0.0-a1",
+    "coreVersion": "12.328",
+    "createdTime": null,
+    "modifiedTime": 1664959725424,
+    "lastModifiedBy": "rLeavHPrdkq6xjNt",
+    "compendiumSource": "Compendium.drsc-es-compendio-foundry.abilities.l5vgtPP0LcsqGrzn",
+    "duplicateSource": null
+  },
+  "_key": "!items!l5vgtPP0LcsqGrzn"
+}

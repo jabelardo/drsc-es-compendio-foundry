@@ -1,0 +1,44 @@
+{
+  "name": "Libro de Imágenes del Padrino",
+  "type": "cypher",
+  "img": "systems/cyphersystem/icons/items/cypher.svg",
+  "system": {
+    "version": 2,
+    "description": "<p><strong>Nivel:</strong> 1d6 + 2</p><p><strong>Aspecto:</strong> Libro grande lleno de cuentos</p><p><strong>Efecto:</strong> Cuando alguien hojea las páginas rápidamente, el tiempo se altera. Si el usuario hojea el libro hacia delante, el tiempo salta hacia delante. Si se hojea hacia atrás, el tiempo salta hacia atrás. Adelantar el tiempo otorga al usuario una acción adicional en su turno. Moverlo hacia atrás le permite reintentar su acción anterior. Después de que el libro es usado de esta manera una vez, se convierte en un libro normal y no cuenta para el limite de Cyphers del personaje.</p>",
+    "archived": false,
+    "favorite": false,
+    "basic": {
+      "level": "1d6+2",
+      "type": [
+        2,
+        1
+      ],
+      "identified": true
+    },
+    "settings": {
+      "general": {
+        "nameUnidentified": ""
+      }
+    }
+  },
+  "effects": [],
+  "flags": {},
+  "_stats": {
+    "systemId": "cyphersystem",
+    "systemVersion": "3.0.0",
+    "coreVersion": "12.330",
+    "createdTime": 1685277820396,
+    "modifiedTime": 1723474150905,
+    "lastModifiedBy": "8a7UeBuE2Te4Qbf0",
+    "compendiumSource": null,
+    "duplicateSource": null
+  },
+  "_id": "LvFfkF9DnyeAU1f9",
+  "folder": null,
+  "sort": 0,
+  "ownership": {
+    "default": 0,
+    "yThCrv1jSfPXOC2U": 3
+  },
+  "_key": "!items!LvFfkF9DnyeAU1f9"
+}

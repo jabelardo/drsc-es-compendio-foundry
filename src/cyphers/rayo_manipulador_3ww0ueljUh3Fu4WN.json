@@ -1,0 +1,59 @@
+{
+  "name": "Rayo manipulador",
+  "type": "cypher",
+  "img": "systems/cyphersystem/icons/items/cypher.svg",
+  "effects": [],
+  "folder": null,
+  "sort": 0,
+  "flags": {},
+  "_id": "3ww0ueljUh3Fu4WN",
+  "system": {
+    "version": 2,
+    "description": "<p><strong>Nivel:</strong> 1d6 + 2</p><p><strong>Efecto:</strong> En el transcurso de un día, el usuario puede activar el Cypher un número total de veces igual a su nivel. Cada vez, puede afectar a un objeto que pueda ver a largo alcance y que no sea demasiado pesado para afectarlo físicamente. El efecto debe producirse en el transcurso de una ronda y puede incluir el cierre o la apertura de una puerta, la introducción de un número en un teclado, el traslado de un objeto a una corta distancia, la sustracción de un objeto de las garras de otra criatura (con una tirada exitosa basada en el Vigor) o el empuje de una criatura a una distancia inmediata. (Un rayo de manipulación podría utilizarse para hacer funcionar un ordenador a distancia, lo que facilitaría algunos trabajos de infiltración y piratería).</p>",
+    "archived": false,
+    "favorite": false,
+    "basic": {
+      "level": "1d6 + 2",
+      "type": [
+        2,
+        1
+      ],
+      "identified": true
+    },
+    "settings": {
+      "general": {
+        "nameUnidentified": ""
+      }
+    },
+    "rollButton": {
+      "pool": "Pool",
+      "skill": "Practiced",
+      "assets": 0,
+      "effort1": 0,
+      "effort2": 0,
+      "effort3": 0,
+      "stepModifier": "eased",
+      "additionalSteps": 0,
+      "additionalCost": 0,
+      "damage": 0,
+      "damagePerLOE": 3,
+      "teen": "",
+      "bonus": 0
+    }
+  },
+  "ownership": {
+    "default": 0,
+    "k2TkElLx959B0lm5": 3
+  },
+  "_stats": {
+    "systemId": "cyphersystem",
+    "systemVersion": "3.0.0",
+    "coreVersion": "12.330",
+    "createdTime": null,
+    "modifiedTime": 1723462415282,
+    "lastModifiedBy": "8a7UeBuE2Te4Qbf0",
+    "compendiumSource": null,
+    "duplicateSource": null
+  },
+  "_key": "!items!3ww0ueljUh3Fu4WN"
+}

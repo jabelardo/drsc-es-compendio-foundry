@@ -1,0 +1,67 @@
+{
+  "name": "Ballesta pesada",
+  "type": "attack",
+  "img": "systems/cyphersystem/icons/items/attack.svg",
+  "effects": [],
+  "folder": "pJVXQTD41UmNUdZu",
+  "sort": 300000,
+  "flags": {},
+  "_id": "gVNfXCYe0qsDXQNO",
+  "system": {
+    "version": 2,
+    "description": "<p>Una versión más pesada y potente de una ballesta ligera. Necesitas dos manos para dispararla o cargarla. Acción para recargar.</p>",
+    "archived": false,
+    "favorite": false,
+    "settings": {
+      "rollButton": {
+        "pool": "Pool",
+        "skill": "Practiced",
+        "assets": "0",
+        "effort1": "0",
+        "effort2": "0",
+        "effort3": "0",
+        "stepModifier": "eased",
+        "additionalSteps": 0,
+        "additionalCost": 0,
+        "damage": 0,
+        "damagePerLOE": 3,
+        "teen": "",
+        "bonus": 0,
+        "macroUuid": "",
+        "macroExecuteAsGM": false
+      },
+      "general": {
+        "unmaskedForm": "Mask"
+      },
+      "linkedItems": {
+        "ability": "",
+        "attack": "",
+        "skill": ""
+      }
+    },
+    "basic": {
+      "type": "heavy weapon",
+      "damage": 6,
+      "modifier": "eased",
+      "steps": 0,
+      "range": "long range",
+      "notes": "",
+      "skillRating": "Practiced"
+    }
+  },
+  "ownership": {
+    "default": 0,
+    "k2TkElLx959B0lm5": 3
+  },
+  "_stats": {
+    "systemId": "cyphersystem",
+    "systemVersion": "2.6.2",
+    "coreVersion": "12.328",
+    "createdTime": null,
+    "modifiedTime": 1685559915888,
+    "lastModifiedBy": "7luxagQiisUFvSQn",
+    "compendiumSource": null,
+    "duplicateSource": null
+  },
+  "_key": "!items!gVNfXCYe0qsDXQNO"
+}

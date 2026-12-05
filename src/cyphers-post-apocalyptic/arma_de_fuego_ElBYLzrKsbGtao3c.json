@@ -1,0 +1,44 @@
+{
+  "folder": "9KhWeMCONc74aWu5",
+  "name": "Arma de fuego",
+  "type": "cypher",
+  "img": "systems/cyphersystem/icons/items/cypher.svg",
+  "system": {
+    "version": 2,
+    "description": "<p><strong>Nivel:</strong> 1d6 + 1</p><p><strong>Efecto:</strong> Se obtiene uno de los siguientes objetos; tira al azar. Si el nivel del Cypher es 6 o superior, el personaje puede elegir qué objeto obtiene. Un arma de fuego suele encontrarse con unas diez balas o cartuchos (o virotes de ballesta). El arma de fuego encontrada funciona, pero está dañada y tiene un @UUID[Compendium.drsc-es-compendio-foundry.cypher-journals.JournalEntry.sWp8BUHcw33uPDiM.JournalEntryPage.NVx1qN48zLa3lFlY#intromision-a-traves-de-las-tiradas-de-los-jugadores]{rango de intromisión del DJ} de 1–3 en un d20. Además de cualquier otro efecto de la intromisión del DJ, el arma de fuego se rompe (aunque podría repararse).</p><table><thead><tr><th>d10</th><th>Arma de fuego concreta</th></tr></thead><tbody><tr><td>1</td><td>@UUID[Compendium.drsc-es-compendio-foundry.cypher-journals.JournalEntry.Y1n71AWv5BBg8T2n.JournalEntryPage.ZvWrTxI3bKHOeGS4#pistola,-ligera]{Pistola (ligera, corto alcance)}</td></tr><tr><td>2</td><td>Ballesta ligera (media, largo alcance)</td></tr><tr><td>3</td><td>@UUID[Compendium.drsc-es-compendio-foundry.cypher-journals.JournalEntry.Y1n71AWv5BBg8T2n.JournalEntryPage.ZvWrTxI3bKHOeGS4#pistola,-media]{Pistola (media, largo alcance)}</td></tr><tr><td>4</td><td>Ballesta pesada (pesada, largo alcance)</td></tr><tr><td>5</td><td>@UUID[Compendium.drsc-es-compendio-foundry.cypher-journals.JournalEntry.Y1n71AWv5BBg8T2n.JournalEntryPage.ZvWrTxI3bKHOeGS4#rifle-de-bajo-calibre]{Rifle (medio, largo alcance)}</td></tr><tr><td>6</td><td>@UUID[Compendium.drsc-es-compendio-foundry.cypher-journals.JournalEntry.Y1n71AWv5BBg8T2n.JournalEntryPage.ZvWrTxI3bKHOeGS4#escopeta]{Escopeta (pesada, alcance inmediato)}</td></tr><tr><td>7</td><td>@UUID[Compendium.drsc-es-compendio-foundry.cypher-journals.JournalEntry.Y1n71AWv5BBg8T2n.JournalEntryPage.ZvWrTxI3bKHOeGS4#pistola,-pesada]{Pistola grande (pesada, largo alcance)}</td></tr><tr><td>8</td><td>@UUID[Compendium.drsc-es-compendio-foundry.cypher-journals.JournalEntry.Y1n71AWv5BBg8T2n.JournalEntryPage.ZvWrTxI3bKHOeGS4#rifle-de-asalto]{Rifle de asalto (pesado, fuego rápido, largo alcance)}</td></tr><tr><td>9</td><td>@UUID[Compendium.drsc-es-compendio-foundry.cypher-journals.JournalEntry.Y1n71AWv5BBg8T2n.JournalEntryPage.ZvWrTxI3bKHOeGS4#rifle-pesado]{Rifle pesado (pesado, muy largo alcance)}</td></tr><tr><td>10</td><td>@UUID[Compendium.drsc-es-compendio-foundry.cypher-journals.JournalEntry.Y1n71AWv5BBg8T2n.JournalEntryPage.ZvWrTxI3bKHOeGS4#subfusil]{Subfusil (medio, fuego rápido, corto alcance)}</td></tr></tbody></table>",
+    "archived": false,
+    "favorite": false,
+    "basic": {
+      "level": "1d6 + 1",
+      "type": [
+        1,
+        0
+      ],
+      "identified": true
+    },
+    "settings": {
+      "general": {
+        "nameUnidentified": ""
+      }
+    }
+  },
+  "effects": [],
+  "flags": {},
+  "_stats": {
+    "compendiumSource": null,
+    "duplicateSource": null,
+    "coreVersion": "12.331",
+    "systemId": "cyphersystem",
+    "systemVersion": "3.0.0",
+    "createdTime": 1725121493727,
+    "modifiedTime": 1725121493727,
+    "lastModifiedBy": "8a7UeBuE2Te4Qbf0"
+  },
+  "_id": "ElBYLzrKsbGtao3c",
+  "sort": 0,
+  "ownership": {
+    "default": 0,
+    "8a7UeBuE2Te4Qbf0": 3
+  },
+  "_key": "!items!ElBYLzrKsbGtao3c"
+}

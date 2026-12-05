@@ -1,0 +1,60 @@
+{
+  "name": "Guanteletes tuneladores",
+  "type": "artifact",
+  "img": "systems/cyphersystem/icons/items/artifact.svg",
+  "effects": [],
+  "flags": {
+    "core": {
+      "sourceId": "Compendium.drsc-es-compendio-foundry.artifacts-fantasy.yAGVmCkNXsNCpEmD"
+    }
+  },
+  "system": {
+    "version": 2,
+    "description": "<p><strong>Nivel:</strong> 1d6 + 1</p><p><strong>Aspecto:</strong> Par de guanteletes metálicos sobredimensionados con uñas anchas</p><p><strong>Efecto:</strong> Cuando se activan, durante una hora los guanteletes permiten al portador excavar hasta una distancia inmediata cada ronda. Puede excavar a través de la mayoría de los suelos e incluso algo de piedra, pero sólo a través de material cuyo nivel sea inferior al nivel del artefacto. La excavación deja tras de sí un túnel de 1,5 m [5 pies] de diámetro que permanece estable durante varias horas. Después, el túnel puede derrumbarse.</p><p><strong>Agotamiento:</strong> 1 en 1d20</p>",
+    "archived": false,
+    "favorite": false,
+    "basic": {
+      "level": "1d6+1",
+      "depletion": "1 en [[/r 1d20 # Depletion roll]]",
+      "identified": true
+    },
+    "settings": {
+      "general": {
+        "nameUnidentified": ""
+      }
+    },
+    "rollButton": {
+      "pool": "Pool",
+      "skill": "Practiced",
+      "assets": 0,
+      "effort1": 0,
+      "effort2": 0,
+      "effort3": 0,
+      "stepModifier": "eased",
+      "additionalSteps": 0,
+      "additionalCost": 0,
+      "damage": 0,
+      "damagePerLOE": 3,
+      "teen": "",
+      "bonus": 0
+    }
+  },
+  "_stats": {
+    "systemId": "cyphersystem",
+    "systemVersion": "2.3.0",
+    "coreVersion": "12.328",
+    "createdTime": 1676367597898,
+    "modifiedTime": 1676451419155,
+    "lastModifiedBy": "yThCrv1jSfPXOC2U",
+    "compendiumSource": "Compendium.drsc-es-compendio-foundry.artifacts-fantasy.yAGVmCkNXsNCpEmD",
+    "duplicateSource": null
+  },
+  "folder": null,
+  "sort": 0,
+  "ownership": {
+    "default": 0,
+    "yThCrv1jSfPXOC2U": 3
+  },
+  "_id": "naUOrC1fR4ObGkIJ",
+  "_key": "!items!naUOrC1fR4ObGkIJ"
+}

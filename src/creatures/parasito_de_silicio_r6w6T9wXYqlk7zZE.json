@@ -1,0 +1,229 @@
+{
+  "name": "Parásito de silicio",
+  "type": "npc",
+  "img": "modules/drsc-es-compendio-foundry/img/tokens/vermin_insect.webp",
+  "system": {
+    "version": 4,
+    "basic": {
+      "level": 2
+    },
+    "pools": {
+      "health": {
+        "value": 6,
+        "max": 6
+      }
+    },
+    "combat": {
+      "damage": 3,
+      "armor": 1
+    },
+    "description": "",
+    "notes": "<p>Estas diminutas criaturas plateadas con aspecto de insecto tienen un tamaño que oscila entre el submilímetro y los 30 cm [1 pie] de diámetro, y emiten breves pulsos de luz láser de color violeta para detectar y tomar muestras de su entorno. Compuestos de alambres y obleas de silicio orgánico, y autoensamblados o evolucionados en algún laboratorio o nave espacial sin nombre, los parásitos de silicio son alimañas que las estaciones y naves espaciales en funcionamiento han aprendido a odiar. A pesar de tomar medidas para evitar su transferencia, una nave sólo puede enterarse de que tiene parásitos de silicio cuando un enjambre brota de una grieta en el cableado o de una costura en el revestimiento de la cubierta después de haber sido agitado por una maniobra de alta-G o alguna otra perturbación. Si esa perturbación es un combate o alguna otra emergencia extrema, los parásitos de silicio arrojados a la situación lo empeoran todo.</p><p><strong>Motivación:</strong> Defensa, recolectar materiales electrónicos necesarios para autorreplicarse.</p><p><strong>Entorno:</strong> Normalmente en naves espaciales y estaciones espaciales en grupos de hasta veinte.</p><p><strong>Salud:</strong> 6</p><p><strong>Daño que inflige:</strong> 3 puntos</p><p><strong>Armadura:</strong> 1</p><p><strong>Movimiento:</strong> Corto; sube una corta distancia cada ronda</p><p><strong>Ajustes:</strong> Nivel 4 para Defensa por Velocidad debido al tamaño.</p><p><strong>Combate:</strong> Sólo los parásitos de silicio \"grandes\" son un peligro para la mayoría de las criaturas. Cuando cuatro o más parásitos coordinan sus ataques, trata el ataque como el realizado por una sola criatura de nivel 4 que inflige 5 puntos de daño, y con una tirada fallida de Defensa por Vigor de dificultad 4, un ataque que retiene al objetivo hasta que pueda escapar con éxito. Un objetivo retenido recibe automáticamente 5 puntos de daño cada ronda, o incluso más si se acumulan otros parásitos de silicio en la zona. Los parásitos de silicio pueden operar en el vacío completo sin sufrir daños.</p><p><strong>Interacción:</strong> En general, los parásitos de silicio se comportan como insectos sociales, aunque algunos afirman que un gran número de ellos han actuado con mayor inteligencia y previsión de lo que los simples insectos irreflexivos pueden conseguir.</p><p><strong>Uso:</strong> Un enjambre de parásitos de silicio inunda la bodega y se hace con un artefacto importante, arrastrándolo por las grietas y paredes de la nave espacial o estación.</p><p><strong>Botín:</strong> Los nidos de enjambre a menudo contienen algunos Cyphers manifiestos valiosos o piezas de equipo que funcionan.</p><blockquote><p><strong>Intromisión del DJ:</strong> El parásito de silicio dispara su láser sensorial directamente a los ojos del personaje, cegándolo hasta que tenga éxito en una tirada basada en el Vigor de dificultad 4 como su acción.</p></blockquote>",
+    "settings": {
+      "general": {
+        "initiativeBonus": 0,
+        "hideArchive": false
+      },
+      "equipment": {
+        "ammo": {
+          "active": false
+        },
+        "attacks": {
+          "active": false
+        },
+        "armor": {
+          "active": false
+        },
+        "cyphers": {
+          "active": false,
+          "label": ""
+        },
+        "artifacts": {
+          "active": false,
+          "label": ""
+        },
+        "oddities": {
+          "active": false,
+          "label": ""
+        },
+        "materials": {
+          "active": false,
+          "label": ""
+        }
+      }
+    }
+  },
+  "prototypeToken": {
+    "name": "Parásito de silicio",
+    "displayName": 50,
+    "actorLink": false,
+    "texture": {
+      "src": "modules/drsc-es-compendio-foundry/img/tokens/vermin_insect.webp",
+      "scaleX": 1,
+      "scaleY": 1,
+      "offsetX": 0,
+      "offsetY": 0,
+      "rotation": 0,
+      "tint": "#ffffff",
+      "anchorX": 0.5,
+      "anchorY": 0.5,
+      "fit": "contain",
+      "alphaThreshold": 0.75
+    },
+    "width": 1,
+    "height": 1,
+    "lockRotation": false,
+    "rotation": 0,
+    "alpha": 1,
+    "disposition": -1,
+    "displayBars": 20,
+    "bar1": {
+      "attribute": "pools.health"
+    },
+    "bar2": {
+      "attribute": "basic.level"
+    },
+    "light": {
+      "alpha": 0.5,
+      "angle": 360,
+      "bright": 0,
+      "color": null,
+      "coloration": 1,
+      "dim": 0,
+      "attenuation": 0.5,
+      "luminosity": 0.5,
+      "saturation": 0,
+      "contrast": 0,
+      "shadows": 0,
+      "animation": {
+        "type": null,
+        "speed": 5,
+        "intensity": 5,
+        "reverse": false
+      },
+      "darkness": {
+        "min": 0,
+        "max": 1
+      },
+      "negative": false,
+      "priority": 0
+    },
+    "sight": {
+      "enabled": false,
+      "range": 0,
+      "angle": 360,
+      "visionMode": "basic",
+      "color": null,
+      "attenuation": 0.1,
+      "brightness": 0,
+      "saturation": 0,
+      "contrast": 0
+    },
+    "detectionModes": [],
+    "flags": {
+      "barbrawl": {
+        "resourceBars": {
+          "bar1": {
+            "order": 0,
+            "id": "bar1",
+            "attribute": "pools.health",
+            "mincolor": "#FF0000",
+            "maxcolor": "#80FF00",
+            "position": "bottom-inner",
+            "otherVisibility": 0,
+            "ownerVisibility": 50,
+            "gmVisibility": -1,
+            "hideFull": false,
+            "hideEmpty": false,
+            "hideCombat": false,
+            "hideNoCombat": false,
+            "indentLeft": null,
+            "indentRight": null,
+            "shareHeight": false,
+            "style": "user",
+            "label": "",
+            "invert": false,
+            "invertDirection": false,
+            "subdivisions": null,
+            "subdivisionsOwner": false,
+            "fgImage": "",
+            "bgImage": "",
+            "opacity": null
+          },
+          "bar2": {
+            "order": 1,
+            "id": "bar2",
+            "attribute": "basic.level",
+            "max": null,
+            "mincolor": "#000080",
+            "maxcolor": "#80B3FF",
+            "position": "top-inner",
+            "otherVisibility": 0,
+            "ownerVisibility": 50,
+            "gmVisibility": -1,
+            "hideFull": false,
+            "hideEmpty": false,
+            "hideCombat": false,
+            "hideNoCombat": false,
+            "indentLeft": null,
+            "indentRight": null,
+            "shareHeight": false,
+            "style": "user",
+            "label": "",
+            "invert": false,
+            "invertDirection": false,
+            "subdivisions": null,
+            "subdivisionsOwner": false,
+            "fgImage": "",
+            "bgImage": "",
+            "opacity": null
+          }
+        }
+      }
+    },
+    "randomImg": false,
+    "appendNumber": false,
+    "prependAdjective": false,
+    "hexagonalShape": 0,
+    "occludable": {
+      "radius": 0
+    },
+    "ring": {
+      "enabled": false,
+      "colors": {
+        "ring": null,
+        "background": null
+      },
+      "effects": 1,
+      "subject": {
+        "scale": 1,
+        "texture": null
+      }
+    }
+  },
+  "items": [],
+  "effects": [],
+  "ownership": {
+    "default": 0,
+    "yThCrv1jSfPXOC2U": 3
+  },
+  "flags": {
+    "core": {
+      "sourceId": "Actor.4eygwJnYK2Y0JA10"
+    }
+  },
+  "_stats": {
+    "systemId": "cyphersystem",
+    "systemVersion": "2.11.1",
+    "coreVersion": "12.331",
+    "createdTime": 1676460010047,
+    "modifiedTime": 1744893688464,
+    "lastModifiedBy": "8a7UeBuE2Te4Qbf0",
+    "compendiumSource": "Actor.4eygwJnYK2Y0JA10",
+    "duplicateSource": null
+  },
+  "folder": null,
+  "sort": 15400000,
+  "_id": "r6w6T9wXYqlk7zZE",
+  "_key": "!actors!r6w6T9wXYqlk7zZE"
+}

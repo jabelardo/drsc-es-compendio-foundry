@@ -1,0 +1,44 @@
+{
+  "name": "Gato de la Dama Trot",
+  "type": "cypher",
+  "img": "systems/cyphersystem/icons/items/cypher.svg",
+  "system": {
+    "version": 2,
+    "description": "<p><strong>Nivel:</strong> 1d6 + 3</p><p><strong>Aspecto:</strong> Estatua de un gato</p><p><strong>Efecto:</strong> Cuando se activa alimentándolo con un poco de leche o pescado, la estatua protege al usuario, aullando y siseando la próxima vez que perciba peligro. El nivel del gato es igual al nivel de Cypher.</p>",
+    "archived": false,
+    "favorite": false,
+    "basic": {
+      "level": "1d6+3",
+      "type": [
+        2,
+        1
+      ],
+      "identified": true
+    },
+    "settings": {
+      "general": {
+        "nameUnidentified": ""
+      }
+    }
+  },
+  "effects": [],
+  "flags": {},
+  "_stats": {
+    "systemId": "cyphersystem",
+    "systemVersion": "3.0.0",
+    "coreVersion": "12.330",
+    "createdTime": 1685276609398,
+    "modifiedTime": 1723474150945,
+    "lastModifiedBy": "8a7UeBuE2Te4Qbf0",
+    "compendiumSource": null,
+    "duplicateSource": null
+  },
+  "_id": "MkRH6BMonGScTUcx",
+  "folder": null,
+  "sort": 0,
+  "ownership": {
+    "default": 0,
+    "yThCrv1jSfPXOC2U": 3
+  },
+  "_key": "!items!MkRH6BMonGScTUcx"
+}

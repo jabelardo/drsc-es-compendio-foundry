@@ -1,0 +1,59 @@
+{
+  "name": "Rayo de transferencia de materia",
+  "type": "cypher",
+  "img": "systems/cyphersystem/icons/items/cypher.svg",
+  "effects": [],
+  "folder": null,
+  "sort": 0,
+  "flags": {},
+  "_id": "E3QMkfRIuJeWQh76",
+  "system": {
+    "version": 2,
+    "description": "<p><strong>Nivel:</strong> 1d6 + 3</p><p><strong>Efecto:</strong> El usuario puede apuntar a un objeto no vivo dentro de un largo alcance que sea de su tamaño o mas pequeño que el nivel del Cypher o inferior. El objeto se transfiere directamente a un lugar al azar a una distancia de al menos 160 km [100 millas]. Si el DJ lo considera adecuado a las circunstancias, sólo se transfiere una porción del objeto (una porción cuyo volumen no sea mayor que el del usuario).</p>",
+    "archived": false,
+    "favorite": false,
+    "basic": {
+      "level": "1d6 + 3",
+      "type": [
+        2,
+        1
+      ],
+      "identified": true
+    },
+    "settings": {
+      "general": {
+        "nameUnidentified": ""
+      }
+    },
+    "rollButton": {
+      "pool": "Pool",
+      "skill": "Practiced",
+      "assets": 0,
+      "effort1": 0,
+      "effort2": 0,
+      "effort3": 0,
+      "stepModifier": "eased",
+      "additionalSteps": 0,
+      "additionalCost": 0,
+      "damage": 0,
+      "damagePerLOE": 3,
+      "teen": "",
+      "bonus": 0
+    }
+  },
+  "ownership": {
+    "default": 0,
+    "k2TkElLx959B0lm5": 3
+  },
+  "_stats": {
+    "systemId": "cyphersystem",
+    "systemVersion": "3.0.0",
+    "coreVersion": "12.330",
+    "createdTime": null,
+    "modifiedTime": 1723462282121,
+    "lastModifiedBy": "8a7UeBuE2Te4Qbf0",
+    "compendiumSource": null,
+    "duplicateSource": null
+  },
+  "_key": "!items!E3QMkfRIuJeWQh76"
+}

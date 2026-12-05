@@ -1,0 +1,545 @@
+{
+  "name": "Cyphers sutiles",
+  "img": "icons/svg/d20-grey.svg",
+  "results": [
+    {
+      "_id": "mGd4PLq6xh4TvA4O",
+      "type": "pack",
+      "text": "Analéptico",
+      "img": "systems/cyphersystem/icons/items/cypher.svg",
+      "weight": 4,
+      "range": [
+        1,
+        4
+      ],
+      "drawn": false,
+      "flags": {},
+      "documentCollection": "drsc-es-compendio-foundry.cyphers",
+      "documentId": "ss48CDstie5AjXsb",
+      "_key": "!tables.results!yXkmPLGNM6UH5nkx.mGd4PLq6xh4TvA4O"
+    },
+    {
+      "_id": "zmBX5cCwToBfEs3j",
+      "type": "pack",
+      "text": "Mejor herramienta",
+      "img": "systems/cyphersystem/icons/items/cypher.svg",
+      "weight": 3,
+      "range": [
+        5,
+        7
+      ],
+      "drawn": false,
+      "flags": {},
+      "documentCollection": "drsc-es-compendio-foundry.cyphers",
+      "documentId": "bxWMBr5i7Lfxid9Q",
+      "_key": "!tables.results!yXkmPLGNM6UH5nkx.zmBX5cCwToBfEs3j"
+    },
+    {
+      "_id": "5JhZCrhkEL6lgw0x",
+      "type": "pack",
+      "text": "Ráfaga de velocidad",
+      "img": "systems/cyphersystem/icons/items/cypher.svg",
+      "weight": 3,
+      "range": [
+        8,
+        10
+      ],
+      "drawn": false,
+      "flags": {},
+      "documentCollection": "drsc-es-compendio-foundry.cyphers",
+      "documentId": "vji8MXWxGxr3A9jp",
+      "_key": "!tables.results!yXkmPLGNM6UH5nkx.5JhZCrhkEL6lgw0x"
+    },
+    {
+      "_id": "TTI2mSm34ANMNCQh",
+      "type": "pack",
+      "text": "Activador de contingencia",
+      "img": "systems/cyphersystem/icons/items/cypher.svg",
+      "weight": 3,
+      "range": [
+        11,
+        13
+      ],
+      "drawn": false,
+      "flags": {},
+      "documentCollection": "drsc-es-compendio-foundry.cyphers",
+      "documentId": "cjFun20hsxOrU4UF",
+      "_key": "!tables.results!yXkmPLGNM6UH5nkx.TTI2mSm34ANMNCQh"
+    },
+    {
+      "_id": "6gWhUtJsqOfX1u4W",
+      "type": "pack",
+      "text": "Curativo",
+      "img": "systems/cyphersystem/icons/items/cypher.svg",
+      "weight": 4,
+      "range": [
+        14,
+        17
+      ],
+      "drawn": false,
+      "flags": {},
+      "documentCollection": "drsc-es-compendio-foundry.cyphers",
+      "documentId": "ewaouF5H001ecJI2",
+      "_key": "!tables.results!yXkmPLGNM6UH5nkx.6gWhUtJsqOfX1u4W"
+    },
+    {
+      "_id": "KUooi46uIrJL3sSB",
+      "type": "pack",
+      "text": "Vista en oscuridad",
+      "img": "systems/cyphersystem/icons/items/cypher.svg",
+      "weight": 3,
+      "range": [
+        18,
+        20
+      ],
+      "drawn": false,
+      "flags": {},
+      "documentCollection": "drsc-es-compendio-foundry.cyphers",
+      "documentId": "IxserEHDalfrzdvG",
+      "_key": "!tables.results!yXkmPLGNM6UH5nkx.KUooi46uIrJL3sSB"
+    },
+    {
+      "_id": "BjIkvi45e2RQQtoC",
+      "type": "pack",
+      "text": "Desarmar",
+      "img": "systems/cyphersystem/icons/items/cypher.svg",
+      "weight": 3,
+      "range": [
+        21,
+        23
+      ],
+      "drawn": false,
+      "flags": {},
+      "documentCollection": "drsc-es-compendio-foundry.cyphers",
+      "documentId": "q5zVuR0m6OyMBS3o",
+      "_key": "!tables.results!yXkmPLGNM6UH5nkx.BjIkvi45e2RQQtoC"
+    },
+    {
+      "_id": "ZioA43CUc9udYXyN",
+      "type": "pack",
+      "text": "Ojo de águila",
+      "img": "systems/cyphersystem/icons/items/cypher.svg",
+      "weight": 3,
+      "range": [
+        24,
+        26
+      ],
+      "drawn": false,
+      "flags": {},
+      "documentCollection": "drsc-es-compendio-foundry.cyphers",
+      "documentId": "dYPtdYIVh8Fw2j0I",
+      "_key": "!tables.results!yXkmPLGNM6UH5nkx.ZioA43CUc9udYXyN"
+    },
+    {
+      "_id": "Y9EAyv4KPKQfEEWq",
+      "type": "pack",
+      "text": "Resistencia a efecto",
+      "img": "systems/cyphersystem/icons/items/cypher.svg",
+      "weight": 3,
+      "range": [
+        27,
+        29
+      ],
+      "drawn": false,
+      "flags": {},
+      "documentCollection": "drsc-es-compendio-foundry.cyphers",
+      "documentId": "wlbjzEJE7xJQejRu",
+      "_key": "!tables.results!yXkmPLGNM6UH5nkx.Y9EAyv4KPKQfEEWq"
+    },
+    {
+      "_id": "DomNHbC5oOjyjZrG",
+      "type": "pack",
+      "text": "Potenciador de esfuerzo (combate)",
+      "img": "systems/cyphersystem/icons/items/cypher.svg",
+      "weight": 3,
+      "range": [
+        30,
+        32
+      ],
+      "drawn": false,
+      "flags": {},
+      "documentCollection": "drsc-es-compendio-foundry.cyphers",
+      "documentId": "NeLV59uT8r0aOBYv",
+      "_key": "!tables.results!yXkmPLGNM6UH5nkx.DomNHbC5oOjyjZrG"
+    },
+    {
+      "_id": "7PwjjZqa4rBkXvqm",
+      "type": "pack",
+      "text": "Potenciador de esfuerzo (no combate)",
+      "img": "systems/cyphersystem/icons/items/cypher.svg",
+      "weight": 3,
+      "range": [
+        33,
+        35
+      ],
+      "drawn": false,
+      "flags": {},
+      "documentCollection": "drsc-es-compendio-foundry.cyphers",
+      "documentId": "Sq85TkiuqKKZEcZa",
+      "_key": "!tables.results!yXkmPLGNM6UH5nkx.7PwjjZqa4rBkXvqm"
+    },
+    {
+      "_id": "fTpEwh02fsTgTZuL",
+      "type": "pack",
+      "text": "Escudo duradero",
+      "img": "systems/cyphersystem/icons/items/cypher.svg",
+      "weight": 4,
+      "range": [
+        36,
+        39
+      ],
+      "drawn": false,
+      "flags": {},
+      "documentCollection": "drsc-es-compendio-foundry.cyphers",
+      "documentId": "29q4icxpIjmPru2K",
+      "_key": "!tables.results!yXkmPLGNM6UH5nkx.fTpEwh02fsTgTZuL"
+    },
+    {
+      "_id": "wQLD7U5jia5oyoeW",
+      "type": "pack",
+      "text": "Reforzador de intelecto",
+      "img": "systems/cyphersystem/icons/items/cypher.svg",
+      "weight": 3,
+      "range": [
+        40,
+        42
+      ],
+      "drawn": false,
+      "flags": {},
+      "documentCollection": "drsc-es-compendio-foundry.cyphers",
+      "documentId": "Y6EVgmva4C9tPihv",
+      "_key": "!tables.results!yXkmPLGNM6UH5nkx.wQLD7U5jia5oyoeW"
+    },
+    {
+      "_id": "6DrdjrnY9Aia3ruc",
+      "type": "pack",
+      "text": "Mejora de inteligencia",
+      "img": "systems/cyphersystem/icons/items/cypher.svg",
+      "weight": 3,
+      "range": [
+        43,
+        45
+      ],
+      "drawn": false,
+      "flags": {},
+      "documentCollection": "drsc-es-compendio-foundry.cyphers",
+      "documentId": "udWLm1XDgVieMEDu",
+      "_key": "!tables.results!yXkmPLGNM6UH5nkx.6DrdjrnY9Aia3ruc"
+    },
+    {
+      "_id": "kUyh1CM0FrX8inlu",
+      "type": "pack",
+      "text": "Mejora de conocimientos",
+      "img": "systems/cyphersystem/icons/items/cypher.svg",
+      "weight": 3,
+      "range": [
+        46,
+        48
+      ],
+      "drawn": false,
+      "flags": {},
+      "documentCollection": "drsc-es-compendio-foundry.cyphers",
+      "documentId": "5tLchT3lzBveqkxp",
+      "_key": "!tables.results!yXkmPLGNM6UH5nkx.kUyh1CM0FrX8inlu"
+    },
+    {
+      "_id": "dMYRB5DxSAvE1V7g",
+      "type": "pack",
+      "text": "Ayuda a la meditación",
+      "img": "systems/cyphersystem/icons/items/cypher.svg",
+      "weight": 3,
+      "range": [
+        49,
+        51
+      ],
+      "drawn": false,
+      "flags": {},
+      "documentCollection": "drsc-es-compendio-foundry.cyphers",
+      "documentId": "zqv51NhAhlMBm2lG",
+      "_key": "!tables.results!yXkmPLGNM6UH5nkx.dMYRB5DxSAvE1V7g"
+    },
+    {
+      "_id": "VLhOIGDKvDAAOBR6",
+      "type": "pack",
+      "text": "Estabilizador mental",
+      "img": "systems/cyphersystem/icons/items/cypher.svg",
+      "weight": 3,
+      "range": [
+        52,
+        54
+      ],
+      "drawn": false,
+      "flags": {},
+      "documentCollection": "drsc-es-compendio-foundry.cyphers",
+      "documentId": "f9o3v4yUbE2rOvkA",
+      "_key": "!tables.results!yXkmPLGNM6UH5nkx.VLhOIGDKvDAAOBR6"
+    },
+    {
+      "_id": "fOcOHIyr2gCWhyue",
+      "type": "pack",
+      "text": "Sensor de movimiento",
+      "img": "systems/cyphersystem/icons/items/cypher.svg",
+      "weight": 3,
+      "range": [
+        55,
+        57
+      ],
+      "drawn": false,
+      "flags": {},
+      "documentCollection": "drsc-es-compendio-foundry.cyphers",
+      "documentId": "nH3BFfduw18UhsrN",
+      "_key": "!tables.results!yXkmPLGNM6UH5nkx.fOcOHIyr2gCWhyue"
+    },
+    {
+      "_id": "5unnHdkdykCzT2dV",
+      "type": "pack",
+      "text": "Nutrición e hidratación",
+      "img": "systems/cyphersystem/icons/items/cypher.svg",
+      "weight": 3,
+      "range": [
+        58,
+        60
+      ],
+      "drawn": false,
+      "flags": {},
+      "documentCollection": "drsc-es-compendio-foundry.cyphers",
+      "documentId": "olA86ZssOHAVcyP5",
+      "_key": "!tables.results!yXkmPLGNM6UH5nkx.5unnHdkdykCzT2dV"
+    },
+    {
+      "_id": "zjoBdnuvwvH8bbH5",
+      "type": "pack",
+      "text": "Memoria perfecta",
+      "img": "systems/cyphersystem/icons/items/cypher.svg",
+      "weight": 3,
+      "range": [
+        61,
+        63
+      ],
+      "drawn": false,
+      "flags": {},
+      "documentCollection": "drsc-es-compendio-foundry.cyphers",
+      "documentId": "NCqhAMpNrf26KCkC",
+      "_key": "!tables.results!yXkmPLGNM6UH5nkx.zjoBdnuvwvH8bbH5"
+    },
+    {
+      "_id": "0OlbnbYf8oo7zLgZ",
+      "type": "pack",
+      "text": "Perfección",
+      "img": "systems/cyphersystem/icons/items/cypher.svg",
+      "weight": 3,
+      "range": [
+        64,
+        66
+      ],
+      "drawn": false,
+      "flags": {},
+      "documentCollection": "drsc-es-compendio-foundry.cyphers",
+      "documentId": "pMUiPSVOb2VPa79t",
+      "_key": "!tables.results!yXkmPLGNM6UH5nkx.0OlbnbYf8oo7zLgZ"
+    },
+    {
+      "_id": "cmS0yoyNqDDC74nN",
+      "type": "pack",
+      "text": "Potenciador de reflejos",
+      "img": "systems/cyphersystem/icons/items/cypher.svg",
+      "weight": 3,
+      "range": [
+        67,
+        69
+      ],
+      "drawn": false,
+      "flags": {},
+      "documentCollection": "drsc-es-compendio-foundry.cyphers",
+      "documentId": "kgflNP6FVsspfutd",
+      "_key": "!tables.results!yXkmPLGNM6UH5nkx.cmS0yoyNqDDC74nN"
+    },
+    {
+      "_id": "3GnMZZiJtPnyBuBf",
+      "type": "pack",
+      "text": "Rejuvenecedor",
+      "img": "systems/cyphersystem/icons/items/cypher.svg",
+      "weight": 4,
+      "range": [
+        70,
+        73
+      ],
+      "drawn": false,
+      "flags": {},
+      "documentCollection": "drsc-es-compendio-foundry.cyphers",
+      "documentId": "sdd3hhCzs5N0ZqP0",
+      "_key": "!tables.results!yXkmPLGNM6UH5nkx.3GnMZZiJtPnyBuBf"
+    },
+    {
+      "_id": "dp25VJUqgmeslQh7",
+      "type": "pack",
+      "text": "Recordar",
+      "img": "systems/cyphersystem/icons/items/cypher.svg",
+      "weight": 3,
+      "range": [
+        74,
+        76
+      ],
+      "drawn": false,
+      "flags": {},
+      "documentCollection": "drsc-es-compendio-foundry.cyphers",
+      "documentId": "8RpaNEaONagWqTTE",
+      "_key": "!tables.results!yXkmPLGNM6UH5nkx.dp25VJUqgmeslQh7"
+    },
+    {
+      "_id": "lAnB261KqVxGHBcH",
+      "type": "pack",
+      "text": "Repele",
+      "img": "systems/cyphersystem/icons/items/cypher.svg",
+      "weight": 3,
+      "range": [
+        77,
+        79
+      ],
+      "drawn": false,
+      "flags": {},
+      "documentCollection": "drsc-es-compendio-foundry.cyphers",
+      "documentId": "MycMQnAtFVkx7xjm",
+      "_key": "!tables.results!yXkmPLGNM6UH5nkx.lAnB261KqVxGHBcH"
+    },
+    {
+      "_id": "6WcpZUp3KlEZOXXG",
+      "type": "pack",
+      "text": "Secreto",
+      "img": "systems/cyphersystem/icons/items/cypher.svg",
+      "weight": 3,
+      "range": [
+        80,
+        82
+      ],
+      "drawn": false,
+      "flags": {},
+      "documentCollection": "drsc-es-compendio-foundry.cyphers",
+      "documentId": "zb8P9KDZaQ0j1exJ",
+      "_key": "!tables.results!yXkmPLGNM6UH5nkx.6WcpZUp3KlEZOXXG"
+    },
+    {
+      "_id": "i9E5IgRcrhZNtrCQ",
+      "type": "pack",
+      "text": "Reforzador de habilidad",
+      "img": "systems/cyphersystem/icons/items/cypher.svg",
+      "weight": 3,
+      "range": [
+        83,
+        85
+      ],
+      "drawn": false,
+      "flags": {},
+      "documentCollection": "drsc-es-compendio-foundry.cyphers",
+      "documentId": "ucJ3400aQrIR73I5",
+      "_key": "!tables.results!yXkmPLGNM6UH5nkx.i9E5IgRcrhZNtrCQ"
+    },
+    {
+      "_id": "PGWrTJd2dPt1iFiq",
+      "type": "pack",
+      "text": "Reforzador de velocidad",
+      "img": "systems/cyphersystem/icons/items/cypher.svg",
+      "weight": 3,
+      "range": [
+        86,
+        88
+      ],
+      "drawn": false,
+      "flags": {},
+      "documentCollection": "drsc-es-compendio-foundry.cyphers",
+      "documentId": "vs0hACATS83S9qUV",
+      "_key": "!tables.results!yXkmPLGNM6UH5nkx.PGWrTJd2dPt1iFiq"
+    },
+    {
+      "_id": "FfwJUf67hyotYGQM",
+      "type": "pack",
+      "text": "Estimulante",
+      "img": "systems/cyphersystem/icons/items/cypher.svg",
+      "weight": 3,
+      "range": [
+        89,
+        91
+      ],
+      "drawn": false,
+      "flags": {},
+      "documentCollection": "drsc-es-compendio-foundry.cyphers",
+      "documentId": "yazxGwqNVgyQGOPy",
+      "_key": "!tables.results!yXkmPLGNM6UH5nkx.FfwJUf67hyotYGQM"
+    },
+    {
+      "_id": "m2HPkjPYev0tuJHF",
+      "type": "pack",
+      "text": "Reforzador de fuerza",
+      "img": "systems/cyphersystem/icons/items/cypher.svg",
+      "weight": 3,
+      "range": [
+        92,
+        94
+      ],
+      "drawn": false,
+      "flags": {},
+      "documentCollection": "drsc-es-compendio-foundry.cyphers",
+      "documentId": "exM6Flwc1g5UuC0q",
+      "_key": "!tables.results!yXkmPLGNM6UH5nkx.m2HPkjPYev0tuJHF"
+    },
+    {
+      "_id": "v8PYWc3GuZ3YDIYX",
+      "type": "pack",
+      "text": "Potenciador de fuerza",
+      "img": "systems/cyphersystem/icons/items/cypher.svg",
+      "weight": 3,
+      "range": [
+        95,
+        97
+      ],
+      "drawn": false,
+      "flags": {},
+      "documentCollection": "drsc-es-compendio-foundry.cyphers",
+      "documentId": "tSjCuPBJ8j8pIKqx",
+      "_key": "!tables.results!yXkmPLGNM6UH5nkx.v8PYWc3GuZ3YDIYX"
+    },
+    {
+      "_id": "WC491QWG6lmAHYjd",
+      "type": "pack",
+      "text": "Regeneración de tejido",
+      "img": "systems/cyphersystem/icons/items/cypher.svg",
+      "weight": 3,
+      "range": [
+        98,
+        100
+      ],
+      "drawn": false,
+      "flags": {},
+      "documentCollection": "drsc-es-compendio-foundry.cyphers",
+      "documentId": "ad7NVyxLv9YECCem",
+      "_key": "!tables.results!yXkmPLGNM6UH5nkx.WC491QWG6lmAHYjd"
+    }
+  ],
+  "formula": "1d100",
+  "replacement": true,
+  "displayRoll": true,
+  "folder": "bqY48XViS9p7gsoe",
+  "sort": 125000,
+  "flags": {
+    "core": {
+      "sourceId": "RollTable.e0CoLxOCOO7LAKeh"
+    }
+  },
+  "_id": "yXkmPLGNM6UH5nkx",
+  "ownership": {
+    "default": 0,
+    "N1n5f3sdQOJFmoJe": 3
+  },
+  "description": "",
+  "_stats": {
+    "systemId": "cyphersystem",
+    "systemVersion": "2.3.0",
+    "coreVersion": "12.330",
+    "createdTime": null,
+    "modifiedTime": 1725028641669,
+    "lastModifiedBy": "8a7UeBuE2Te4Qbf0",
+    "compendiumSource": "RollTable.e0CoLxOCOO7LAKeh",
+    "duplicateSource": null
+  },
+  "_key": "!tables!yXkmPLGNM6UH5nkx"
+}

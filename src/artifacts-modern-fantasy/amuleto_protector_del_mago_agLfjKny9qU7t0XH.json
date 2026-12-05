@@ -1,0 +1,42 @@
+{
+  "type": "artifact",
+  "name": "Amuleto protector del mago",
+  "img": "systems/cyphersystem/icons/items/artifact.svg",
+  "system": {
+    "version": 2,
+    "description": "<p><strong>Nivel:</strong> 1d6 + 2</p><p><strong>Aspecto:</strong> Medallón de plata con varios símbolos mágicos</p><p><strong>Efecto:</strong> Las tiradas de defensa del portador contra ataques de hechizos se alivian (en dos grados si el artefacto es de nivel 7 o superior).</p><p><strong>Agotamiento:</strong> 1 en 1d20 (comprueba en cada ataque de hechizo)</p>",
+    "archived": false,
+    "favorite": false,
+    "basic": {
+      "level": "1d6 + 2",
+      "depletion": "1 en [[/r 1d20 # Depletion roll]]",
+      "identified": true
+    },
+    "settings": {
+      "general": {
+        "nameUnidentified": ""
+      }
+    }
+  },
+  "effects": [],
+  "folder": null,
+  "flags": {},
+  "_stats": {
+    "compendiumSource": null,
+    "duplicateSource": null,
+    "coreVersion": "12.331",
+    "systemId": "cyphersystem",
+    "systemVersion": "3.1.1",
+    "createdTime": 1728664313328,
+    "modifiedTime": 1728664409170,
+    "lastModifiedBy": "8a7UeBuE2Te4Qbf0"
+  },
+  "_id": "agLfjKny9qU7t0XH",
+  "sort": 2300000,
+  "ownership": {
+    "default": 0,
+    "Y5l4os2gH4UB8COB": 3,
+    "8a7UeBuE2Te4Qbf0": 3
+  },
+  "_key": "!items!agLfjKny9qU7t0XH"
+}

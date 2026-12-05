@@ -1,0 +1,63 @@
+{
+  "_id": "EH8OmAJaimF4MTgg",
+  "name": "Destrozar mente",
+  "type": "ability",
+  "img": "systems/cyphersystem/icons/items/ability.svg",
+  "effects": [],
+  "folder": null,
+  "sort": 0,
+  "flags": {
+    "core": {
+      "sourceId": "Compendium.drsc-es-compendio-foundry.abilities.EH8OmAJaimF4MTgg"
+    }
+  },
+  "system": {
+    "version": 2,
+    "description": "<p>Tus palabras reverberan destructivamente en el cerebro de un objetivo inteligente de nivel 1 a corto alcance que pueda oírte y entenderte. Destruyen el tejido, los recuerdos y la personalidad, provocando un estado vegetativo. Además de las opciones normales para usar Esfuerzo, puedes elegir usar Esfuerzo para aumentar el nivel máximo del objetivo. Así, para destrozar la mente de un objetivo de nivel 5 (cuatro niveles por encima del límite normal), debes aplicar cuatro niveles de Esfuerzo. Acción. (El estado vegetativo creado por @UUID[Compendium.drsc-es-compendio-foundry.abilities.Item.EH8OmAJaimF4MTgg]{Destrozar mente} puede ser curado por magia o ciencia avanzada, o por un Cypher eliminador de condiciones que cure la psicosis).</p>",
+    "archived": false,
+    "favorite": false,
+    "settings": {
+      "rollButton": {
+        "pool": "Pool",
+        "skill": "Practiced",
+        "assets": 0,
+        "effort1": 0,
+        "effort2": 0,
+        "effort3": 0,
+        "stepModifier": "eased",
+        "additionalSteps": 0,
+        "additionalCost": 0,
+        "damage": 0,
+        "damagePerLOE": 3,
+        "teen": "",
+        "bonus": 0,
+        "macroUuid": "",
+        "macroExecuteAsGM": false
+      },
+      "general": {
+        "sorting": "Ability",
+        "spellTier": "low",
+        "unmaskedForm": "Mask"
+      }
+    },
+    "basic": {
+      "cost": "7+",
+      "pool": "Intellect"
+    }
+  },
+  "ownership": {
+    "default": 0,
+    "k2TkElLx959B0lm5": 3
+  },
+  "_stats": {
+    "systemId": "cyphersystem",
+    "systemVersion": "2.0.0-a1",
+    "coreVersion": "12.328",
+    "createdTime": null,
+    "modifiedTime": 1664959724114,
+    "lastModifiedBy": "rLeavHPrdkq6xjNt",
+    "compendiumSource": "Compendium.drsc-es-compendio-foundry.abilities.EH8OmAJaimF4MTgg",
+    "duplicateSource": null
+  },
+  "_key": "!items!EH8OmAJaimF4MTgg"
+}

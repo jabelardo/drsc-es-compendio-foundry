@@ -1,0 +1,44 @@
+{
+  "name": "Huesos del querido",
+  "type": "cypher",
+  "img": "systems/cyphersystem/icons/items/cypher.svg",
+  "system": {
+    "version": 2,
+    "description": "<p><strong>Nivel:</strong> 1d6 + 3</p><p><strong>Aspecto:</strong> Puñado de huesos molidos</p><p><strong>Efecto:</strong> Al ingerirlos, los huesos inician un proceso de reducción de la edad aparente del que los ingiere. Durante los tres días siguientes, el usuario empieza a parecer cada vez más joven, hasta que alcanza la apariencia de alguien de veintitantos años. Su pelo brilla, sus dientes resplandecen, sus arrugas desaparecen, su espalda se distiende. El efecto dura tres días (cinco días si el Cypher es de nivel 6 o superior). Esto no cambia la salud real o la edad del personaje.</p>",
+    "archived": false,
+    "favorite": false,
+    "basic": {
+      "level": "1d6+3",
+      "type": [
+        2,
+        1
+      ],
+      "identified": true
+    },
+    "settings": {
+      "general": {
+        "nameUnidentified": ""
+      }
+    }
+  },
+  "effects": [],
+  "flags": {},
+  "_stats": {
+    "systemId": "cyphersystem",
+    "systemVersion": "3.0.0",
+    "coreVersion": "12.330",
+    "createdTime": 1685276302503,
+    "modifiedTime": 1723474152181,
+    "lastModifiedBy": "8a7UeBuE2Te4Qbf0",
+    "compendiumSource": null,
+    "duplicateSource": null
+  },
+  "_id": "vxsLhNx9QajZ5XcC",
+  "folder": null,
+  "sort": 0,
+  "ownership": {
+    "default": 0,
+    "yThCrv1jSfPXOC2U": 3
+  },
+  "_key": "!items!vxsLhNx9QajZ5XcC"
+}

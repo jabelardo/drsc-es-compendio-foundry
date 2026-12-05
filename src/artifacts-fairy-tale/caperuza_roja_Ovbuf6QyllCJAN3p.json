@@ -1,0 +1,41 @@
+{
+  "name": "Caperuza roja",
+  "type": "artifact",
+  "img": "systems/cyphersystem/icons/items/artifact.svg",
+  "system": {
+    "version": 2,
+    "description": "<p><strong>Nivel:</strong> 1d6 + 3</p><p><strong>Aspecto:</strong> Capa de color rojo brillante que se ajusta a su portador</p><p><strong>Efecto:</strong> Atrae las miradas a la vez que da al portador la impresión de ser una presa fácil. Todas las tareas que impliquen escabullirse y ocultarse se ven obstaculizadas, y los enemigos normalmente atacarán al portador antes que a cualquier otro en la zona. La capa proporciona +3 de Armadura y un recurso para todas las tareas basadas en Vigor, incluidas las de combate.</p><p><strong>Agotamiento:</strong> 1 en 1d10 (comprobar cada día de uso)</p>",
+    "archived": false,
+    "favorite": false,
+    "basic": {
+      "level": "1d6+3",
+      "depletion": "1 en [[/r d6]]",
+      "identified": true
+    },
+    "settings": {
+      "general": {
+        "nameUnidentified": ""
+      }
+    }
+  },
+  "effects": [],
+  "flags": {},
+  "_stats": {
+    "systemId": "cyphersystem",
+    "systemVersion": "2.6.0",
+    "coreVersion": "12.328",
+    "createdTime": 1685300880180,
+    "modifiedTime": 1685302332335,
+    "lastModifiedBy": "yThCrv1jSfPXOC2U",
+    "compendiumSource": null,
+    "duplicateSource": null
+  },
+  "_id": "Ovbuf6QyllCJAN3p",
+  "folder": null,
+  "sort": 0,
+  "ownership": {
+    "default": 0,
+    "yThCrv1jSfPXOC2U": 3
+  },
+  "_key": "!items!Ovbuf6QyllCJAN3p"
+}

@@ -1,0 +1,45 @@
+{
+  "type": "cypher",
+  "name": "Llévame allí",
+  "img": "systems/cyphersystem/icons/items/cypher.svg",
+  "system": {
+    "version": 2,
+    "description": "<p><strong>Nivel:</strong> 1d6</p><p><strong>Aspecto:</strong> Cera de colores, tiza, pintalabios</p><p><strong>Efecto:</strong> El usuario pasa unas rondas dibujando un mapa de algún lugar al que intenta llegar. Aunque el mapa no sea preciso en absoluto, percibirá un hilo de magia que lo guía hasta el destino deseado. Si el lugar que busca está oculto, debe hacer una tirada de Intelecto contra su nivel para ver si tiene éxito (el Cypher le da un recurso). El hilo dura un día por nivel del Cypher o hasta que llega a su destino, lo que ocurra antes.</p>",
+    "archived": false,
+    "favorite": false,
+    "basic": {
+      "level": "1d6",
+      "type": [
+        2,
+        0
+      ],
+      "identified": true
+    },
+    "settings": {
+      "general": {
+        "nameUnidentified": ""
+      }
+    }
+  },
+  "effects": [],
+  "folder": null,
+  "flags": {},
+  "_stats": {
+    "compendiumSource": null,
+    "duplicateSource": null,
+    "coreVersion": "12.331",
+    "systemId": "cyphersystem",
+    "systemVersion": "3.1.1",
+    "createdTime": 1728664733345,
+    "modifiedTime": 1728664733345,
+    "lastModifiedBy": "8a7UeBuE2Te4Qbf0"
+  },
+  "_id": "BAvbwgA5cLqDMM8h",
+  "sort": 200000,
+  "ownership": {
+    "default": 0,
+    "Y5l4os2gH4UB8COB": 3,
+    "8a7UeBuE2Te4Qbf0": 3
+  },
+  "_key": "!items!BAvbwgA5cLqDMM8h"
+}

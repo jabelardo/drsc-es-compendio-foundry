@@ -1,0 +1,63 @@
+{
+  "_id": "NMgopYfoagESHtea",
+  "name": "Ignorar aflicción",
+  "type": "ability",
+  "img": "systems/cyphersystem/icons/items/ability.svg",
+  "effects": [],
+  "folder": null,
+  "sort": 0,
+  "flags": {
+    "core": {
+      "sourceId": "Compendium.drsc-es-compendio-foundry.abilities.NMgopYfoagESHtea"
+    }
+  },
+  "system": {
+    "version": 2,
+    "description": "<p>Si estás afectado por una condición o aflicción no deseada (como enfermedad, parálisis, control mental, miembro roto, etc., pero no daño), puedes ignorarla y actuar como si no te afectara durante una hora. Si la condición durara normalmente menos de una hora, se anula por completo. Acción.</p>",
+    "archived": false,
+    "favorite": false,
+    "settings": {
+      "rollButton": {
+        "pool": "Pool",
+        "skill": "Practiced",
+        "assets": 0,
+        "effort1": 0,
+        "effort2": 0,
+        "effort3": 0,
+        "stepModifier": "eased",
+        "additionalSteps": 0,
+        "additionalCost": 0,
+        "damage": 0,
+        "damagePerLOE": 3,
+        "teen": "",
+        "bonus": 0,
+        "macroUuid": "",
+        "macroExecuteAsGM": false
+      },
+      "general": {
+        "sorting": "Ability",
+        "spellTier": "low",
+        "unmaskedForm": "Mask"
+      }
+    },
+    "basic": {
+      "cost": "5",
+      "pool": "Might"
+    }
+  },
+  "ownership": {
+    "default": 0,
+    "k2TkElLx959B0lm5": 3
+  },
+  "_stats": {
+    "systemId": "cyphersystem",
+    "systemVersion": "2.0.0-a1",
+    "coreVersion": "12.328",
+    "createdTime": null,
+    "modifiedTime": 1664959719689,
+    "lastModifiedBy": "rLeavHPrdkq6xjNt",
+    "compendiumSource": "Compendium.drsc-es-compendio-foundry.abilities.NMgopYfoagESHtea",
+    "duplicateSource": null
+  },
+  "_key": "!items!NMgopYfoagESHtea"
+}

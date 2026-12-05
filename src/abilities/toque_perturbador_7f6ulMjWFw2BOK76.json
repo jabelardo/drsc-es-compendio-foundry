@@ -1,0 +1,63 @@
+{
+  "_id": "7f6ulMjWFw2BOK76",
+  "name": "Toque perturbador",
+  "type": "ability",
+  "img": "systems/cyphersystem/icons/items/ability.svg",
+  "effects": [],
+  "folder": null,
+  "sort": 0,
+  "flags": {
+    "core": {
+      "sourceId": "Compendium.drsc-es-compendio-foundry.abilities.7f6ulMjWFw2BOK76"
+    }
+  },
+  "system": {
+    "version": 2,
+    "description": "<p>Puedes convertir tu @UUID[Compendium.drsc-es-compendio-foundry.abilities.Item.3t1QshyGYnCSo12z]{Esprint en fase} en un ataque melé rozando a propósito a otra criatura mientras corres. Cuando lo haces, el toque libera una violenta ráfaga de energía que inflige 2 puntos de daño al objetivo (ignora la Armadura). Tanto si aciertas como si fallas, tu movimiento (y tu turno) termina inmediatamente, lo que te sitúa a una distancia inmediata de tu objetivo. Si aplicas Esfuerzo para aumentar el daño en lugar de aliviar la tarea, infliges 2 puntos de daño adicional por nivel de Esfuerzo (en lugar de 3 puntos); el objetivo recibe 1 punto de daño incluso si fallas la tirada de ataque. Capacitador.</p>",
+    "archived": false,
+    "favorite": false,
+    "settings": {
+      "rollButton": {
+        "pool": "Pool",
+        "skill": "Practiced",
+        "assets": 0,
+        "effort1": 0,
+        "effort2": 0,
+        "effort3": 0,
+        "stepModifier": "eased",
+        "additionalSteps": 0,
+        "additionalCost": 0,
+        "damage": 0,
+        "damagePerLOE": 3,
+        "teen": "",
+        "bonus": 0,
+        "macroUuid": "",
+        "macroExecuteAsGM": false
+      },
+      "general": {
+        "sorting": "Ability",
+        "spellTier": "low",
+        "unmaskedForm": "Mask"
+      }
+    },
+    "basic": {
+      "cost": "1+",
+      "pool": "Might"
+    }
+  },
+  "ownership": {
+    "default": 0,
+    "k2TkElLx959B0lm5": 3
+  },
+  "_stats": {
+    "systemId": "cyphersystem",
+    "systemVersion": "2.0.0-a1",
+    "coreVersion": "12.328",
+    "createdTime": null,
+    "modifiedTime": 1664959716442,
+    "lastModifiedBy": "rLeavHPrdkq6xjNt",
+    "compendiumSource": "Compendium.drsc-es-compendio-foundry.abilities.7f6ulMjWFw2BOK76",
+    "duplicateSource": null
+  },
+  "_key": "!items!7f6ulMjWFw2BOK76"
+}

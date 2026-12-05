@@ -1,0 +1,59 @@
+{
+  "name": "Unidad de reparación",
+  "type": "cypher",
+  "img": "systems/cyphersystem/icons/items/cypher.svg",
+  "effects": [],
+  "folder": null,
+  "sort": 0,
+  "flags": {},
+  "_id": "agDsGHiI4x9A0X0J",
+  "system": {
+    "version": 2,
+    "description": "<p><strong>Nivel:</strong> 1d10</p><p><strong>Efecto:</strong> El Cypher se convierte en una esfera multibrazos que flota. Repara un objeto designado (de su propio nivel o inferior) que haya sido dañado pero no destruido. La unidad de reparación también puede crear piezas de repuesto, a menos que el DJ dictamine que las piezas son demasiado especializadas o raras (en cuyo caso, la unidad repara el dispositivo excepto la pieza especializada). El tiempo de reparación es de 1d100 + 20 minutos.</p>",
+    "archived": false,
+    "favorite": false,
+    "basic": {
+      "level": "1d10",
+      "type": [
+        2,
+        1
+      ],
+      "identified": true
+    },
+    "settings": {
+      "general": {
+        "nameUnidentified": ""
+      }
+    },
+    "rollButton": {
+      "pool": "Pool",
+      "skill": "Practiced",
+      "assets": 0,
+      "effort1": 0,
+      "effort2": 0,
+      "effort3": 0,
+      "stepModifier": "eased",
+      "additionalSteps": 0,
+      "additionalCost": 0,
+      "damage": 0,
+      "damagePerLOE": 3,
+      "teen": "",
+      "bonus": 0
+    }
+  },
+  "ownership": {
+    "default": 0,
+    "k2TkElLx959B0lm5": 3
+  },
+  "_stats": {
+    "systemId": "cyphersystem",
+    "systemVersion": "3.0.0",
+    "coreVersion": "12.330",
+    "createdTime": null,
+    "modifiedTime": 1723463240988,
+    "lastModifiedBy": "8a7UeBuE2Te4Qbf0",
+    "compendiumSource": null,
+    "duplicateSource": null
+  },
+  "_key": "!items!agDsGHiI4x9A0X0J"
+}

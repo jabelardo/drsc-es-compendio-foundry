@@ -1,0 +1,44 @@
+{
+  "name": "Haba omnisciente",
+  "type": "cypher",
+  "img": "systems/cyphersystem/icons/items/cypher.svg",
+  "system": {
+    "version": 2,
+    "description": "<p><strong>Nivel:</strong> 1d6 + 2</p><p><strong>Aspecto:</strong> Haba mágica hecha pastel</p><p><strong>Efecto:</strong> Cuando se come, el haba permite al usuario acceder a la magia. Puede hacer una pregunta al DJ relacionada con su tarea, localización o acción actual y obtener una respuesta general. El DJ asigna un nivel a la pregunta, así que cuanto más oscura sea la respuesta, más difícil será la tarea. Generalmente, el conocimiento que un PJ podría encontrar buscando en otro lugar que no sea su localización actual es de nivel 1, y el conocimiento oscuro del pasado es de nivel 7. El Cypher no puede proporcionar una respuesta a una pregunta por encima de su nivel (lo que significa que no puede proporcionar conocimiento sobre el futuro, ya que eso es nivel 10).</p>",
+    "archived": false,
+    "favorite": false,
+    "basic": {
+      "level": "1d6+2",
+      "type": [
+        2,
+        1
+      ],
+      "identified": true
+    },
+    "settings": {
+      "general": {
+        "nameUnidentified": ""
+      }
+    }
+  },
+  "effects": [],
+  "flags": {},
+  "_stats": {
+    "systemId": "cyphersystem",
+    "systemVersion": "3.0.0",
+    "coreVersion": "12.330",
+    "createdTime": 1685278839048,
+    "modifiedTime": 1723474150524,
+    "lastModifiedBy": "8a7UeBuE2Te4Qbf0",
+    "compendiumSource": null,
+    "duplicateSource": null
+  },
+  "_id": "2ROlP6QKrmm11wR6",
+  "folder": null,
+  "sort": 0,
+  "ownership": {
+    "default": 0,
+    "yThCrv1jSfPXOC2U": 3
+  },
+  "_key": "!items!2ROlP6QKrmm11wR6"
+}

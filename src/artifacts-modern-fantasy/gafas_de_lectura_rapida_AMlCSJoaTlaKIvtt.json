@@ -1,0 +1,42 @@
+{
+  "type": "artifact",
+  "name": "Gafas de lectura rápida",
+  "img": "systems/cyphersystem/icons/items/artifact.svg",
+  "system": {
+    "version": 2,
+    "description": "<p><strong>Nivel:</strong> 1d6</p><p><strong>Aspecto:</strong> Gafas de lectura con cristales de tono azulado</p><p><strong>Efecto:</strong> Permiten al usuario leer y entender rápidamente casi cualquier cosa a corto alcance, como un libro, un artículo largo, un documento importante, etc., aunque no esté en un idioma que conozca. Leer algo suele llevar al menos unas cuantas rondas, según su extensión.</p><p>Durante los diez minutos por nivel del artefacto siguientes, el usuario recuerda a la perfección todo lo que ha leído, y si realiza alguna acción relacionada con esos conocimientos, la tarea se alivia. Al terminar ese tiempo, todos los conocimientos que ha adquirido desaparecen. Sólo puede usar las gafas de lectura rápida una vez con el mismo texto.</p><p><strong>Agotamiento:</strong> 1 en 1d20</p>",
+    "archived": false,
+    "favorite": false,
+    "basic": {
+      "level": "1d6",
+      "depletion": "1 en [[/r 1d20 # Depletion roll]]",
+      "identified": true
+    },
+    "settings": {
+      "general": {
+        "nameUnidentified": ""
+      }
+    }
+  },
+  "effects": [],
+  "folder": null,
+  "flags": {},
+  "_stats": {
+    "compendiumSource": null,
+    "duplicateSource": null,
+    "coreVersion": "12.331",
+    "systemId": "cyphersystem",
+    "systemVersion": "3.1.1",
+    "createdTime": 1728664313328,
+    "modifiedTime": 1728664313328,
+    "lastModifiedBy": "8a7UeBuE2Te4Qbf0"
+  },
+  "_id": "AMlCSJoaTlaKIvtt",
+  "sort": 100000,
+  "ownership": {
+    "default": 0,
+    "Y5l4os2gH4UB8COB": 3,
+    "8a7UeBuE2Te4Qbf0": 3
+  },
+  "_key": "!items!AMlCSJoaTlaKIvtt"
+}

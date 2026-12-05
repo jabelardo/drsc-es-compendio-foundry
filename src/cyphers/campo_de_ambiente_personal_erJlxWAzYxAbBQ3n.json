@@ -1,0 +1,59 @@
+{
+  "name": "Campo de ambiente personal",
+  "type": "cypher",
+  "img": "systems/cyphersystem/icons/items/cypher.svg",
+  "effects": [],
+  "folder": null,
+  "sort": 0,
+  "flags": {},
+  "_id": "erJlxWAzYxAbBQ3n",
+  "system": {
+    "version": 2,
+    "description": "<p><strong>Nivel:</strong> 1d6 + 2</p><p><strong>Efecto:</strong> Crea un aura de temperatura y atmósfera que mantendrá a un humano con seguridad durante un día. El aura se extiende hasta 30 cm [1 pie] alrededor del usuario (el doble de ese radio si el Cypher es de nivel 7 o superior). No protege contra los cambios bruscos de temperatura (como los de un rayo de calor). Un pequeño número de estos Cyphers (1%) se adaptan al entorno preferido de una criatura no humana, no terrestre.</p>",
+    "archived": false,
+    "favorite": false,
+    "basic": {
+      "level": "1d6 + 2",
+      "type": [
+        2,
+        1
+      ],
+      "identified": true
+    },
+    "settings": {
+      "general": {
+        "nameUnidentified": ""
+      }
+    },
+    "rollButton": {
+      "pool": "Pool",
+      "skill": "Practiced",
+      "assets": 0,
+      "effort1": 0,
+      "effort2": 0,
+      "effort3": 0,
+      "stepModifier": "eased",
+      "additionalSteps": 0,
+      "additionalCost": 0,
+      "damage": 0,
+      "damagePerLOE": 3,
+      "teen": "",
+      "bonus": 0
+    }
+  },
+  "ownership": {
+    "default": 0,
+    "k2TkElLx959B0lm5": 3
+  },
+  "_stats": {
+    "systemId": "cyphersystem",
+    "systemVersion": "3.0.0",
+    "coreVersion": "12.330",
+    "createdTime": null,
+    "modifiedTime": 1723462840538,
+    "lastModifiedBy": "8a7UeBuE2Te4Qbf0",
+    "compendiumSource": null,
+    "duplicateSource": null
+  },
+  "_key": "!items!erJlxWAzYxAbBQ3n"
+}

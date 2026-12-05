@@ -1,0 +1,41 @@
+{
+  "name": "Cuerno de azul de chico",
+  "type": "artifact",
+  "img": "systems/cyphersystem/icons/items/artifact.svg",
+  "system": {
+    "version": 2,
+    "description": "<p><strong>Nivel:</strong> 1d6</p><p><strong>Aspecto:</strong> Reluciente cuerno que nunca necesita ser afinado o pulido.</p><p><strong>Efecto:</strong> Cuando toca una canción de cuna, el cuerno hace dormir durante dos rondas a todo ser vivo que oiga a corto alcance (incluido el usuario). Cuando el cuerno toca algo alegre, el usuario y todos los aliados a corto alcance suman +1 a sus tiradas de recuperación durante diez minutos.</p><p><strong>Agotamiento:</strong> 1 en 1d20. Tras agotarse, sigue funcionando como un cuerno normal.</p>",
+    "archived": false,
+    "favorite": false,
+    "basic": {
+      "level": "1d6",
+      "depletion": "1 en [[/r d20]]",
+      "identified": true
+    },
+    "settings": {
+      "general": {
+        "nameUnidentified": ""
+      }
+    }
+  },
+  "effects": [],
+  "flags": {},
+  "_stats": {
+    "systemId": "cyphersystem",
+    "systemVersion": "2.6.0",
+    "coreVersion": "12.328",
+    "createdTime": 1685298700310,
+    "modifiedTime": 1685302332333,
+    "lastModifiedBy": "yThCrv1jSfPXOC2U",
+    "compendiumSource": null,
+    "duplicateSource": null
+  },
+  "_id": "gUzlYVOTAd2Gtfyz",
+  "folder": null,
+  "sort": 0,
+  "ownership": {
+    "default": 0,
+    "yThCrv1jSfPXOC2U": 3
+  },
+  "_key": "!items!gUzlYVOTAd2Gtfyz"
+}

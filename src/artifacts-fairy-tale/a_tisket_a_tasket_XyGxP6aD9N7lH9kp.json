@@ -1,0 +1,41 @@
+{
+  "name": "A Tisket a Tasket",
+  "type": "artifact",
+  "img": "systems/cyphersystem/icons/items/artifact.svg",
+  "system": {
+    "version": 2,
+    "description": "<p><strong>Nivel:</strong> 1d6</p><p><strong>Aspecto</strong>: Cesta amarilla tejida con asas de madera</p><p><strong>Efecto:</strong> Esta cesta puede contener hasta un Cypher por nivel de artefacto, siempre que cada uno no sea más grande que un gato típico. Cyphers en la cesta no cuentan contra el límite de un personaje.</p><p><strong>Agotamiento:</strong> 1 en 1d20 (comprobar cada vez que se añade un Cypher a la cesta)</p>",
+    "archived": false,
+    "favorite": false,
+    "basic": {
+      "level": "1d6",
+      "depletion": "1 en [[/r d20]]",
+      "identified": true
+    },
+    "settings": {
+      "general": {
+        "nameUnidentified": ""
+      }
+    }
+  },
+  "effects": [],
+  "flags": {},
+  "_stats": {
+    "systemId": "cyphersystem",
+    "systemVersion": "2.6.0",
+    "coreVersion": "12.328",
+    "createdTime": 1685298399481,
+    "modifiedTime": 1685302332332,
+    "lastModifiedBy": "yThCrv1jSfPXOC2U",
+    "compendiumSource": null,
+    "duplicateSource": null
+  },
+  "_id": "XyGxP6aD9N7lH9kp",
+  "folder": null,
+  "sort": 0,
+  "ownership": {
+    "default": 0,
+    "yThCrv1jSfPXOC2U": 3
+  },
+  "_key": "!items!XyGxP6aD9N7lH9kp"
+}

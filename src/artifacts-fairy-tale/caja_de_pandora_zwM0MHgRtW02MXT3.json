@@ -1,0 +1,41 @@
+{
+  "name": "Caja de Pandora",
+  "type": "artifact",
+  "img": "systems/cyphersystem/icons/items/artifact.svg",
+  "system": {
+    "version": 2,
+    "description": "<p><strong>Nivel:</strong> 1d6 + 4</p><p><strong>Aspecto:</strong> Elegante caja de oro con tapa abatible y cierre con llave</p><p><strong>Efecto:</strong> Cuando se abre la caja, sale luz. La luz se funde en una forma dorada que representa una profunda sensación de paz y esperanza para la persona que abrió la caja. Durante un número de rondas igual al nivel del artefacto, la forma dorada alivia todas las acciones realizadas por quien la abre. Alternativamente, quien la abre puede compartir el efecto de la forma dorada como su acción, aliviando todas las acciones realizadas por sus aliados a corto alcance (pero sin beneficiarse a sí mismo).</p><p><strong>Agotamiento:</strong> 1 en 1d6</p>",
+    "archived": false,
+    "favorite": false,
+    "basic": {
+      "level": "1d6+4",
+      "depletion": "1 en [[/r d6]]",
+      "identified": true
+    },
+    "settings": {
+      "general": {
+        "nameUnidentified": ""
+      }
+    }
+  },
+  "effects": [],
+  "flags": {},
+  "_stats": {
+    "systemId": "cyphersystem",
+    "systemVersion": "2.6.0",
+    "coreVersion": "12.328",
+    "createdTime": 1685300633368,
+    "modifiedTime": 1685302332335,
+    "lastModifiedBy": "yThCrv1jSfPXOC2U",
+    "compendiumSource": null,
+    "duplicateSource": null
+  },
+  "_id": "zwM0MHgRtW02MXT3",
+  "folder": null,
+  "sort": 0,
+  "ownership": {
+    "default": 0,
+    "yThCrv1jSfPXOC2U": 3
+  },
+  "_key": "!items!zwM0MHgRtW02MXT3"
+}

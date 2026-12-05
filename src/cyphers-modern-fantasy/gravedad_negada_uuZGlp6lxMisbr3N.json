@@ -1,0 +1,45 @@
+{
+  "type": "cypher",
+  "name": "Gravedad negada",
+  "img": "systems/cyphersystem/icons/items/cypher.svg",
+  "system": {
+    "version": 2,
+    "description": "<p><strong>Nivel:</strong> 1d6</p><p><strong>Aspecto:</strong> App, pluma, globo</p><p><strong>Efecto:</strong> El usuario ya no tiene que obedecer las leyes de la gravedad. Durante un minuto por nivel del Cypher, puede caminar (o gatear, o correr) por pendientes empinadas y superficies verticales (como paredes y acantilados) como si estuviera en terreno llano. Al usar esta capacidad, el \"abajo\" para él es la superficie por la que camina o la orientación normal de la gravedad (a su elección).</p>",
+    "archived": false,
+    "favorite": false,
+    "basic": {
+      "level": "1d6",
+      "type": [
+        2,
+        1
+      ],
+      "identified": true
+    },
+    "settings": {
+      "general": {
+        "nameUnidentified": ""
+      }
+    }
+  },
+  "effects": [],
+  "folder": null,
+  "flags": {},
+  "_stats": {
+    "compendiumSource": null,
+    "duplicateSource": null,
+    "coreVersion": "12.331",
+    "systemId": "cyphersystem",
+    "systemVersion": "3.1.1",
+    "createdTime": 1728664733345,
+    "modifiedTime": 1728665478556,
+    "lastModifiedBy": "8a7UeBuE2Te4Qbf0"
+  },
+  "_id": "uuZGlp6lxMisbr3N",
+  "sort": 4400000,
+  "ownership": {
+    "default": 0,
+    "Y5l4os2gH4UB8COB": 3,
+    "8a7UeBuE2Te4Qbf0": 3
+  },
+  "_key": "!items!uuZGlp6lxMisbr3N"
+}

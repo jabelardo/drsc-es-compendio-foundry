@@ -1,0 +1,42 @@
+{
+  "type": "artifact",
+  "name": "Accesorios que se venden por separado",
+  "img": "systems/cyphersystem/icons/items/artifact.svg",
+  "system": {
+    "version": 2,
+    "description": "<p><strong>Nivel:</strong> 1d6</p><p><strong>Aspecto:</strong> Figura de acción articulada que viene equipada con varios accesorios, como un arma, una armadura, un bolso, un ordenador portátil, un traje deslumbrante, etc.</p><p><strong>Efecto:</strong> La figura de acción lleva un número de accesorios igual al nivel del artefacto. Cuando se pulsa el botón de su espalda, la figura de acción no hace nada, pero sus accesorios crecen hasta el tamaño que tendrían si fueran reales y se vuelven funcionales. Permanecen así durante un día. Tira un d20 por cada accesorio que pueda llevar la figura de acción.</p><p><strong>Agotamiento:</strong> 1 en 1d20</p><table><thead><tr><th>d20</th><th>Accesorio</th></tr></thead><tbody><tr><td>1</td><td>Arma ligera (con munición)</td></tr><tr><td>2</td><td>Arma media (con munición)</td></tr><tr><td>3</td><td>Arma pesada (con munición)</td></tr><tr><td>4</td><td>Armadura ligera</td></tr><tr><td>5</td><td>Armadura media</td></tr><tr><td>6</td><td>Armadura pesada</td></tr><tr><td>7</td><td>Ordenador portátil</td></tr><tr><td>8</td><td>Teléfono móvil</td></tr><tr><td>9</td><td>Maletín de médico (alivia las tareas de curación)</td></tr><tr><td>10</td><td>Traje deslumbrante (alivia las interacciones sociales)</td></tr><tr><td>11</td><td>Bolso (con un puñado de objetos, como chicles, pintalabios, gafas de sol y una libreta)</td></tr><tr><td>12</td><td>Bolsa de herramientas ligeras</td></tr><tr><td>13</td><td>Cachorro (nivel 1)</td></tr><tr><td>14</td><td>Gatito (nivel 1)</td></tr><tr><td>15</td><td>Dinosaurio (nivel 1)</td></tr><tr><td>16</td><td>Libro de ficción</td></tr><tr><td>17</td><td>Libro de no ficción</td></tr><tr><td>18</td><td>Mochila (vacía)</td></tr><tr><td>19</td><td>Guitarra</td></tr><tr><td>20</td><td>Sofá hinchable</td></tr></tbody></table>",
+    "archived": false,
+    "favorite": false,
+    "basic": {
+      "level": "1d6",
+      "depletion": "1 en [[/r 1d20 # Depletion roll]]",
+      "identified": true
+    },
+    "settings": {
+      "general": {
+        "nameUnidentified": ""
+      }
+    }
+  },
+  "effects": [],
+  "folder": null,
+  "flags": {},
+  "_stats": {
+    "compendiumSource": null,
+    "duplicateSource": null,
+    "coreVersion": "12.331",
+    "systemId": "cyphersystem",
+    "systemVersion": "3.1.1",
+    "createdTime": 1728664313328,
+    "modifiedTime": 1728664655186,
+    "lastModifiedBy": "8a7UeBuE2Te4Qbf0"
+  },
+  "_id": "7PKSxdp7pROcujMp",
+  "sort": 4000000,
+  "ownership": {
+    "default": 0,
+    "Y5l4os2gH4UB8COB": 3,
+    "8a7UeBuE2Te4Qbf0": 3
+  },
+  "_key": "!items!7PKSxdp7pROcujMp"
+}

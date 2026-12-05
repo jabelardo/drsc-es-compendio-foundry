@@ -1,0 +1,40 @@
+{
+  "name": "Gafas de sol",
+  "type": "equipment",
+  "_id": "qi6zMvDz2rEGRVyi",
+  "img": "systems/cyphersystem/icons/items/equipment.svg",
+  "system": {
+    "version": 2,
+    "description": "",
+    "archived": false,
+    "favorite": false,
+    "basic": {
+      "level": null,
+      "quantity": 1
+    },
+    "settings": {
+      "general": {
+        "sorting": "Equipment"
+      }
+    }
+  },
+  "effects": [],
+  "folder": null,
+  "sort": 2900000,
+  "ownership": {
+    "default": 0,
+    "8a7UeBuE2Te4Qbf0": 3
+  },
+  "flags": {},
+  "_stats": {
+    "compendiumSource": null,
+    "duplicateSource": null,
+    "coreVersion": "12.330",
+    "systemId": "cyphersystem",
+    "systemVersion": "3.0.0",
+    "createdTime": 1723554528565,
+    "modifiedTime": 1723555702864,
+    "lastModifiedBy": "8a7UeBuE2Te4Qbf0"
+  },
+  "_key": "!items!qi6zMvDz2rEGRVyi"
+}

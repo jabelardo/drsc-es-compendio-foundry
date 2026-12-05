@@ -1,0 +1,40 @@
+{
+  "name": "Pilas",
+  "type": "equipment",
+  "_id": "3rUqK0XgNfX67uAy",
+  "img": "systems/cyphersystem/icons/items/equipment.svg",
+  "system": {
+    "version": 2,
+    "description": "<p>Paquete de 4, domésticas (de un solo uso o recargables).</p>",
+    "archived": false,
+    "favorite": false,
+    "basic": {
+      "level": null,
+      "quantity": 1
+    },
+    "settings": {
+      "general": {
+        "sorting": "Equipment"
+      }
+    }
+  },
+  "effects": [],
+  "folder": null,
+  "sort": 100000,
+  "ownership": {
+    "default": 0,
+    "8a7UeBuE2Te4Qbf0": 3
+  },
+  "flags": {},
+  "_stats": {
+    "compendiumSource": null,
+    "duplicateSource": null,
+    "coreVersion": "12.330",
+    "systemId": "cyphersystem",
+    "systemVersion": "3.0.0",
+    "createdTime": 1723554611803,
+    "modifiedTime": 1723555702864,
+    "lastModifiedBy": "8a7UeBuE2Te4Qbf0"
+  },
+  "_key": "!items!3rUqK0XgNfX67uAy"
+}

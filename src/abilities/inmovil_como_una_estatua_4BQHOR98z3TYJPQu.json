@@ -1,0 +1,63 @@
+{
+  "_id": "4BQHOR98z3TYJPQu",
+  "name": "Inmóvil como una estatua",
+  "type": "ability",
+  "img": "systems/cyphersystem/icons/items/ability.svg",
+  "effects": [],
+  "folder": null,
+  "sort": 0,
+  "flags": {
+    "core": {
+      "sourceId": "Compendium.drsc-es-compendio-foundry.abilities.4BQHOR98z3TYJPQu"
+    }
+  },
+  "system": {
+    "version": 2,
+    "description": "<p>Recurriendo al poder de tu @UUID[Compendium.drsc-es-compendio-foundry.abilities.Item.pXrC4lkMOY7CvFLk]{Cuerpo de golem}, te congelas en el lugar, enterrando tu esencia en lo más profundo de tu núcleo de piedra. Durante este tiempo, pierdes toda movilidad y la capacidad de realizar acciones físicas. No puedes sentir lo que ocurre a tu alrededor, y no parece que el tiempo pase para ti. Mientras usas @UUID[Compendium.drsc-es-compendio-foundry.abilities.Item.4BQHOR98z3TYJPQu]{Inmóvil como una estatua}, ganas +10 a la Armadura contra todo tipo de daño. En circunstancias normales, recuperas la vigilia y la movilidad normales un día después. Si un aliado en el que confías te sacude con suficiente fuerza (con un coste mínimo de 2 puntos de Vigor), te despiertas antes. Acción para iniciar.</p>",
+    "archived": false,
+    "favorite": false,
+    "settings": {
+      "rollButton": {
+        "pool": "Pool",
+        "skill": "Practiced",
+        "assets": 0,
+        "effort1": 0,
+        "effort2": 0,
+        "effort3": 0,
+        "stepModifier": "eased",
+        "additionalSteps": 0,
+        "additionalCost": 0,
+        "damage": 0,
+        "damagePerLOE": 3,
+        "teen": "",
+        "bonus": 0,
+        "macroUuid": "",
+        "macroExecuteAsGM": false
+      },
+      "general": {
+        "sorting": "Ability",
+        "spellTier": "low",
+        "unmaskedForm": "Mask"
+      }
+    },
+    "basic": {
+      "cost": "5",
+      "pool": "Might"
+    }
+  },
+  "ownership": {
+    "default": 0,
+    "k2TkElLx959B0lm5": 3
+  },
+  "_stats": {
+    "systemId": "cyphersystem",
+    "systemVersion": "2.0.0-a1",
+    "coreVersion": "12.328",
+    "createdTime": null,
+    "modifiedTime": 1664959724771,
+    "lastModifiedBy": "rLeavHPrdkq6xjNt",
+    "compendiumSource": "Compendium.drsc-es-compendio-foundry.abilities.4BQHOR98z3TYJPQu",
+    "duplicateSource": null
+  },
+  "_key": "!items!4BQHOR98z3TYJPQu"
+}

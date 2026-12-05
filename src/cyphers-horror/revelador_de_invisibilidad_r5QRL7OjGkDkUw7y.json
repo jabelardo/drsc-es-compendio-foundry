@@ -1,0 +1,44 @@
+{
+  "name": "Revelador de invisibilidad",
+  "type": "cypher",
+  "img": "systems/cyphersystem/icons/items/cypher.svg",
+  "system": {
+    "version": 2,
+    "description": "<p><strong>Nivel:</strong> 1d6 + 4</p><p><strong>Aspecto:</strong> Dispositivo que contiene un líquido o polvo plateado</p><p><strong>Efecto:</strong> Rocía su contenido hasta una larga distancia, revelando a todas las criaturas invisibles a corto alcance del punto apuntado durante una ronda por nivel de Cypher. Las criaturas invisibles afectadas permanecen visibles si se mueven fuera del área, y las que están fuera del área se vuelven visibles si entran en ella.</p>",
+    "archived": false,
+    "favorite": false,
+    "basic": {
+      "level": "1d6+4",
+      "type": [
+        2,
+        1
+      ],
+      "identified": true
+    },
+    "settings": {
+      "general": {
+        "nameUnidentified": ""
+      }
+    }
+  },
+  "effects": [],
+  "flags": {},
+  "_stats": {
+    "systemId": "cyphersystem",
+    "systemVersion": "3.0.0",
+    "coreVersion": "12.330",
+    "createdTime": 1683654328318,
+    "modifiedTime": 1723472894203,
+    "lastModifiedBy": "8a7UeBuE2Te4Qbf0",
+    "compendiumSource": null,
+    "duplicateSource": null
+  },
+  "_id": "r5QRL7OjGkDkUw7y",
+  "folder": null,
+  "sort": 0,
+  "ownership": {
+    "default": 0,
+    "yThCrv1jSfPXOC2U": 3
+  },
+  "_key": "!items!r5QRL7OjGkDkUw7y"
+}

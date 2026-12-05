@@ -1,0 +1,60 @@
+{
+  "name": "Espada vorpal",
+  "type": "artifact",
+  "img": "systems/cyphersystem/icons/items/artifact.svg",
+  "effects": [],
+  "flags": {
+    "core": {
+      "sourceId": "Compendium.drsc-es-compendio-foundry.artifacts-fantasy.ffXvwDNaZlND7lCO"
+    }
+  },
+  "system": {
+    "version": 2,
+    "description": "<p><strong>Nivel:</strong> 1d6 + 3</p><p><strong>Aspecto:</strong> Espada larga que a veces susurra y ríe en voz alta</p><p><strong>Efecto:</strong> La espada vorpal corta cualquier material de nivel inferior al suyo. Es un arma media que ignora la Armadura de nivel inferior al suyo. En una tirada de ataque natural de 19 o 20, el efecto menor o mayor sugerido es decapitación si el artefacto es de nivel superior al del enemigo (usa esto sólo si el enemigo tiene cabeza; de lo contrario, elige un efecto diferente).</p><p><strong>Agotamiento:</strong> 1-2 en 1d100 (comprueba cada decapitación e intento específico de cortar material sólido)</p>",
+    "archived": false,
+    "favorite": false,
+    "basic": {
+      "level": "1d6+3",
+      "depletion": "1–2 en [[/r 1d100 # Depletion roll]]",
+      "identified": true
+    },
+    "settings": {
+      "general": {
+        "nameUnidentified": ""
+      }
+    },
+    "rollButton": {
+      "pool": "Pool",
+      "skill": "Practiced",
+      "assets": 0,
+      "effort1": 0,
+      "effort2": 0,
+      "effort3": 0,
+      "stepModifier": "eased",
+      "additionalSteps": 0,
+      "additionalCost": 0,
+      "damage": 0,
+      "damagePerLOE": 3,
+      "teen": "",
+      "bonus": 0
+    }
+  },
+  "_stats": {
+    "systemId": "cyphersystem",
+    "systemVersion": "2.3.0",
+    "coreVersion": "12.328",
+    "createdTime": 1676367597897,
+    "modifiedTime": 1676451419158,
+    "lastModifiedBy": "yThCrv1jSfPXOC2U",
+    "compendiumSource": "Compendium.drsc-es-compendio-foundry.artifacts-fantasy.ffXvwDNaZlND7lCO",
+    "duplicateSource": null
+  },
+  "folder": null,
+  "sort": 0,
+  "ownership": {
+    "default": 0,
+    "yThCrv1jSfPXOC2U": 3
+  },
+  "_id": "rdlb9VWpqe5yZtzM",
+  "_key": "!items!rdlb9VWpqe5yZtzM"
+}

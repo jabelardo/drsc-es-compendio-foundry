@@ -1,0 +1,23 @@
+{
+  "name": "Mutaciones beneficiosas",
+  "sorting": "a",
+  "folder": null,
+  "type": "Item",
+  "_id": "pZJYpxaShqYtqbDB",
+  "description": "",
+  "sort": 0,
+  "color": null,
+  "flags": {},
+  "_stats": {
+    "compendiumSource": null,
+    "duplicateSource": null,
+    "coreVersion": "12.330",
+    "systemId": "cyphersystem",
+    "systemVersion": "3.0.0",
+    "createdTime": 1722159577203,
+    "modifiedTime": 1722159577203,
+    "lastModifiedBy": "8a7UeBuE2Te4Qbf0"
+  },
+  "_key": "!folders!pZJYpxaShqYtqbDB",
+  "img": null
+}

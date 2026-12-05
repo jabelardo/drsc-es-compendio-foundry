@@ -1,0 +1,166 @@
+{
+  "name": "Divinidad de la ciudad",
+  "type": "npc",
+  "img": "modules/drsc-es-compendio-foundry/img/tokens/humanoid_super.webp",
+  "system": {
+    "version": 3,
+    "basic": {
+      "level": 8
+    },
+    "pools": {
+      "health": {
+        "value": 75,
+        "max": 75
+      }
+    },
+    "combat": {
+      "damage": 8,
+      "armor": 4
+    },
+    "description": "",
+    "notes": "<p>Las divinidades de la ciudad son un panteón de semidioses de la era moderna con una fuerte conexión con algún aspecto de la vida urbana. Obtienen sus poderes de su conexión con un elemento moderno que recibe culto. Por ejemplo, la Divinidad del Vandalismo gana poder cuando alguien pinta un grafiti o contempla maravillado un mural, mientras que la Divinidad de las Criaturas Urbanas se fortalece cada vez que alguien salva a una tortuga en una autopista o se estremece al oír los aullidos de los coyotes. Las divinidades tienen un aspecto mayormente humanoide, pero su apariencia guarda alguna relación con su conexión. La Divinidad del Vandalismo podría llevar ropa con motivos de grafiti, la Divinidad de las Criaturas Urbanas podría tener cabeza de oso y la Divinidad de la Arquitectura podría tener alas de gárgola.</p><p><strong>Motivación:</strong> Defensa; protección; poder</p><p><strong>Entorno:</strong> Paisajes urbanos</p><p><strong>Salud:</strong> 75</p><p><strong>Daño que inflige:</strong> 8 puntos</p><p><strong>Armadura:</strong> 4</p><p><strong>Movimiento:</strong> Corto; largo durante el vuelo</p><p><strong>Combate:</strong> Las divinidades atacan a un enemigo situado hasta a larga distancia con un hechizo relacionado con su conexión (enviar una manada de mapaches rabiosos contra un enemigo, levantar una autopista o hacer que un mural ataque). Estos ataques infligen 8 puntos de daño a un único objetivo o, si la divinidad lo prefiere, alcanzan a todos los objetivos a corto alcance del punto de destino e infligen 6 puntos de daño.</p><p>La mayoría de las divinidades también tienen un ataque a corta distancia, como convertirse en coyote y atacar al objetivo con dientes y garras, o sacar un arma pintada de un mural.</p><p>Las divinidades también tienen varios hechizos adicionales, entre ellos:</p><ul><li><p><strong>Animar:</strong> Convierte cualquier material en una criatura animada de nivel 4. La criatura tiene mente y voluntad propias, y actúa exactamente como actuaría ese tipo de criatura si hubiera nacido en lugar de haber sido creada.</p></li><li><p><strong>Espacio interminable:</strong> Crea una extensión interminable de callejones, carreteras o puentes entre la divinidad y todos los personajes que elija a largo alcance. Los personajes deben tener éxito en una tarea de Defensa por Intelecto de nivel 5 para encontrar una salida. Mientras se mueven por el espacio interminable, los personajes sufren 2 puntos de daño de Intelecto (ignora la Armadura) cada ronda.</p></li><li><p><strong>Curar:</strong> La divinidad cura 5 puntos de daño a sí misma, a una criatura o a un objeto.</p></li><li><p><strong>Ilusión:</strong> Las divinidades pueden crear ilusiones elaboradas y convincentes sobre su dominio, que hacen que la zona parezca más atractiva, hermosa o peligrosa. Las ilusiones cubren un área de hasta diez manzanas y duran hasta una hora. Ver a través de una es una tarea de nivel 8.</p></li></ul><p><strong>Interacción:</strong> A las divinidades rara vez les importan los humanos, a menos que estén conectados con su parte concreta del paisaje urbano. A veces se las puede persuadir o se puede negociar con ellas, pero no si el personaje ha dañado o puesto en peligro antes la conexión de la divinidad; por ejemplo, un cazador furtivo de fauna urbana probablemente no tenga ninguna posibilidad de interactuar de forma positiva con una Divinidad de las Criaturas Urbanas.</p><p><strong>Uso:</strong> Una divinidad es una poderosa fuerza agresiva o defensiva, que pone a los PJs en una situación en la que deben luchar o negociar para evitar muerte y destrucción. Además de las situaciones en las que una divinidad choca con quienes quieren explotarla, puede tener información o magia única (como un hechizo de apertura) que los personajes necesitan para alcanzar un objetivo.</p><p><strong>Botín:</strong> Las divinidades rara vez llevan nada de interés para los humanos, pero podrían legar a sus aliados un poderoso artefacto relacionado con algún aspecto de su dominio.</p>",
+    "settings": {
+      "general": {
+        "initiativeBonus": 0,
+        "hideArchive": false
+      },
+      "equipment": {
+        "ammo": {
+          "active": false
+        },
+        "attacks": {
+          "active": false
+        },
+        "armor": {
+          "active": false
+        },
+        "cyphers": {
+          "active": false,
+          "label": ""
+        },
+        "artifacts": {
+          "active": false,
+          "label": ""
+        },
+        "oddities": {
+          "active": false,
+          "label": ""
+        },
+        "materials": {
+          "active": false,
+          "label": ""
+        }
+      }
+    }
+  },
+  "prototypeToken": {
+    "name": "Divinidad de la ciudad",
+    "displayName": 50,
+    "actorLink": false,
+    "appendNumber": false,
+    "prependAdjective": false,
+    "width": 1,
+    "height": 1,
+    "texture": {
+      "src": "modules/drsc-es-compendio-foundry/img/tokens/humanoid_super.webp",
+      "anchorX": 0.5,
+      "anchorY": 0.5,
+      "offsetX": 0,
+      "offsetY": 0,
+      "fit": "contain",
+      "scaleX": 1,
+      "scaleY": 1,
+      "rotation": 0,
+      "tint": "#ffffff",
+      "alphaThreshold": 0.75
+    },
+    "hexagonalShape": 0,
+    "lockRotation": false,
+    "rotation": 0,
+    "alpha": 1,
+    "disposition": -1,
+    "displayBars": 20,
+    "bar1": {
+      "attribute": "pools.health"
+    },
+    "bar2": {
+      "attribute": "basic.level"
+    },
+    "light": {
+      "negative": false,
+      "priority": 0,
+      "alpha": 0.5,
+      "angle": 360,
+      "bright": 0,
+      "color": null,
+      "coloration": 1,
+      "dim": 0,
+      "attenuation": 0.5,
+      "luminosity": 0.5,
+      "saturation": 0,
+      "contrast": 0,
+      "shadows": 0,
+      "animation": {
+        "type": null,
+        "speed": 5,
+        "intensity": 5,
+        "reverse": false
+      },
+      "darkness": {
+        "min": 0,
+        "max": 1
+      }
+    },
+    "sight": {
+      "enabled": false,
+      "range": 0,
+      "angle": 360,
+      "visionMode": "basic",
+      "color": null,
+      "attenuation": 0.1,
+      "brightness": 0,
+      "saturation": 0,
+      "contrast": 0
+    },
+    "detectionModes": [],
+    "occludable": {
+      "radius": 0
+    },
+    "ring": {
+      "enabled": false,
+      "colors": {
+        "ring": null,
+        "background": null
+      },
+      "effects": 0,
+      "subject": {
+        "scale": 1,
+        "texture": null
+      }
+    },
+    "flags": {},
+    "randomImg": false
+  },
+  "items": [],
+  "effects": [],
+  "folder": null,
+  "ownership": {
+    "default": 0,
+    "Y5l4os2gH4UB8COB": 3,
+    "8a7UeBuE2Te4Qbf0": 3
+  },
+  "flags": {},
+  "_stats": {
+    "compendiumSource": null,
+    "duplicateSource": null,
+    "coreVersion": "12.331",
+    "systemId": "cyphersystem",
+    "systemVersion": "3.1.1",
+    "createdTime": 1728666527623,
+    "modifiedTime": 1744887144927,
+    "lastModifiedBy": "8a7UeBuE2Te4Qbf0"
+  },
+  "_id": "6kvKWeJ940ceEtrF",
+  "sort": 0,
+  "_key": "!actors!6kvKWeJ940ceEtrF"
+}

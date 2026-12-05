@@ -1,0 +1,229 @@
+{
+  "name": "Hada ahogadora",
+  "type": "npc",
+  "img": "modules/drsc-es-compendio-foundry/img/tokens/monstrous-humanoid.webp",
+  "system": {
+    "version": 4,
+    "basic": {
+      "level": 6
+    },
+    "pools": {
+      "health": {
+        "value": 18,
+        "max": 18
+      }
+    },
+    "combat": {
+      "damage": 6,
+      "armor": 0
+    },
+    "description": "",
+    "notes": "<p>Hay muchos tipos de criaturas conocidas como “hadas ahogadoras”, como Peg Powler, el Saltador de Agua, Fossegrim y Jenny Greenteeth. Estas criaturas suelen habitar bajo el agua o junto a ella y tientan, arrastran o engañan a los transeúntes para que caigan al agua. </p><p>Nivel 6; nivel 7 para persuasión y creación de ilusiones; puede agarrar a una criatura a corto alcance y tirar de ella hacia y bajo el agua e intentar ahogarla (tarea de Defensa por Vigor o Velocidad de nivel 6 para liberarse).</p>",
+    "settings": {
+      "general": {
+        "initiativeBonus": 0,
+        "hideArchive": false
+      },
+      "equipment": {
+        "ammo": {
+          "active": false
+        },
+        "attacks": {
+          "active": false
+        },
+        "armor": {
+          "active": false
+        },
+        "cyphers": {
+          "active": false,
+          "label": ""
+        },
+        "artifacts": {
+          "active": false,
+          "label": ""
+        },
+        "oddities": {
+          "active": false,
+          "label": ""
+        },
+        "materials": {
+          "active": false,
+          "label": ""
+        }
+      }
+    }
+  },
+  "prototypeToken": {
+    "name": "Hada ahogadora",
+    "displayName": 50,
+    "actorLink": false,
+    "texture": {
+      "src": "modules/drsc-es-compendio-foundry/img/tokens/monstrous-humanoid.webp",
+      "scaleX": 1,
+      "scaleY": 1,
+      "offsetX": 0,
+      "offsetY": 0,
+      "rotation": 0,
+      "tint": "#ffffff",
+      "anchorX": 0.5,
+      "anchorY": 0.5,
+      "fit": "contain",
+      "alphaThreshold": 0.75
+    },
+    "width": 1,
+    "height": 1,
+    "lockRotation": false,
+    "rotation": 0,
+    "alpha": 1,
+    "disposition": -1,
+    "displayBars": 50,
+    "bar1": {
+      "attribute": "pools.health"
+    },
+    "bar2": {
+      "attribute": "basic.level"
+    },
+    "light": {
+      "alpha": 0.5,
+      "angle": 360,
+      "bright": 0,
+      "color": null,
+      "coloration": 1,
+      "dim": 0,
+      "attenuation": 0.5,
+      "luminosity": 0.5,
+      "saturation": 0,
+      "contrast": 0,
+      "shadows": 0,
+      "animation": {
+        "type": null,
+        "speed": 5,
+        "intensity": 5,
+        "reverse": false
+      },
+      "darkness": {
+        "min": 0,
+        "max": 1
+      },
+      "negative": false,
+      "priority": 0
+    },
+    "sight": {
+      "enabled": false,
+      "range": 0,
+      "angle": 360,
+      "visionMode": "basic",
+      "color": null,
+      "attenuation": 0.1,
+      "brightness": 0,
+      "saturation": 0,
+      "contrast": 0
+    },
+    "detectionModes": [],
+    "flags": {
+      "barbrawl": {
+        "resourceBars": {
+          "bar1": {
+            "order": 0,
+            "id": "bar1",
+            "attribute": "pools.health",
+            "mincolor": "#FF0000",
+            "maxcolor": "#80FF00",
+            "position": "bottom-inner",
+            "otherVisibility": 0,
+            "ownerVisibility": 50,
+            "gmVisibility": -1,
+            "hideFull": false,
+            "hideEmpty": false,
+            "hideCombat": false,
+            "hideNoCombat": false,
+            "indentLeft": null,
+            "indentRight": null,
+            "shareHeight": false,
+            "style": "user",
+            "label": "",
+            "invert": false,
+            "invertDirection": false,
+            "subdivisions": null,
+            "subdivisionsOwner": false,
+            "fgImage": "",
+            "bgImage": "",
+            "opacity": null
+          },
+          "bar2": {
+            "order": 1,
+            "id": "bar2",
+            "attribute": "basic.level",
+            "max": null,
+            "mincolor": "#000080",
+            "maxcolor": "#80B3FF",
+            "position": "top-inner",
+            "otherVisibility": 0,
+            "ownerVisibility": 50,
+            "gmVisibility": -1,
+            "hideFull": false,
+            "hideEmpty": false,
+            "hideCombat": false,
+            "hideNoCombat": false,
+            "indentLeft": null,
+            "indentRight": null,
+            "shareHeight": false,
+            "style": "user",
+            "label": "",
+            "invert": false,
+            "invertDirection": false,
+            "subdivisions": null,
+            "subdivisionsOwner": false,
+            "fgImage": "",
+            "bgImage": "",
+            "opacity": null
+          }
+        }
+      }
+    },
+    "randomImg": false,
+    "appendNumber": false,
+    "prependAdjective": false,
+    "hexagonalShape": 0,
+    "occludable": {
+      "radius": 0
+    },
+    "ring": {
+      "enabled": false,
+      "colors": {
+        "ring": null,
+        "background": null
+      },
+      "effects": 1,
+      "subject": {
+        "scale": 1,
+        "texture": null
+      }
+    }
+  },
+  "items": [],
+  "effects": [],
+  "ownership": {
+    "default": 0,
+    "yThCrv1jSfPXOC2U": 3
+  },
+  "flags": {
+    "core": {
+      "sourceId": "Actor.I5WCzWebYvtGWyF7"
+    }
+  },
+  "_stats": {
+    "systemId": "cyphersystem",
+    "systemVersion": "2.11.1",
+    "coreVersion": "12.331",
+    "createdTime": 1685372868003,
+    "modifiedTime": 1725196366349,
+    "lastModifiedBy": "8a7UeBuE2Te4Qbf0",
+    "compendiumSource": "Actor.I5WCzWebYvtGWyF7",
+    "duplicateSource": null
+  },
+  "folder": null,
+  "sort": 11900000,
+  "_id": "lKBoLqlabzTjnbZI",
+  "_key": "!actors!lKBoLqlabzTjnbZI"
+}

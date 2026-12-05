@@ -1,0 +1,41 @@
+{
+  "name": "Furtivo",
+  "_id": "SbQz3IoSndrWzsdB",
+  "folder": null,
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {},
+  "categories": [],
+  "_key": "!journal!SbQz3IoSndrWzsdB",
+  "pages": [
+    {
+      "name": "Furtivo",
+      "type": "text",
+      "_id": "sXl8oZuFMYWNw3Vv",
+      "sort": 0,
+      "title": {
+        "show": true,
+        "level": 1
+      },
+      "image": {},
+      "text": {
+        "format": 1,
+        "content": "<p>@descriptor</p><p>@UUID[Compendium.drsc-es-compendio-foundry.cypher-journals.JournalEntry.6Ql7mKUBM7evgCNf.JournalEntryPage.TLzLu5pISOca4pH6]{Furtivo}</p><p>Eres sigiloso, escurridizo y rápido. Estos talentos te ayudan a esconderte, a moverte silenciosamente y a realizar trucos que requieren prestidigitación. Lo más probable es que seas enjuto y pequeño. Sin embargo, no eres un gran velocista: eres más diestro que rápido.</p><p>Obtienes las siguientes características:</p><ul><li><p><strong>Rápido:</strong> +2 a tu Reserva de Velocidad.</p></li><li><p><strong>Habilidad:</strong> Eres competente en todas las tareas de sigilo.</p></li><li><p><strong>Habilidad:</strong> Eres competente en todas las interacciones que impliquen mentiras o engaños.</p></li><li><p><strong>Habilidad:</strong> Eres competente en todas las capacidades especiales que implican ilusiones o engaños.</p></li><li><p><strong>Incapacidad:</strong> Eres escurridizo pero no rápido. Todas las tareas relacionadas con movimiento se ven obstaculizadas.</p></li><li><p><strong>Vínculo con la aventura inicial:</strong> De la siguiente lista, elige cómo te involucraste en la primera aventura.</p></li></ul><ol><li>Has intentado robar a uno de los otros PJs. Ese personaje te atrapó y te obligó a acompañarlo.</li><li>Estabas siguiendo a uno de los otros PJs por razones propias, lo que te llevó a la acción.</li><li>Un empleador del CNP te pagó en secreto para que te involucraras.</li><li>Has oído a los otros PJs hablar de un tema que te interesaba, así que has decidido acercarte al grupo.</li></ol><p>@speed +2</p>",
+        "markdown": ""
+      },
+      "video": {
+        "controls": true,
+        "volume": 0.5
+      },
+      "src": null,
+      "system": {},
+      "ownership": {
+        "default": -1
+      },
+      "flags": {},
+      "_key": "!journal.pages!SbQz3IoSndrWzsdB.sXl8oZuFMYWNw3Vv"
+    }
+  ]
+}

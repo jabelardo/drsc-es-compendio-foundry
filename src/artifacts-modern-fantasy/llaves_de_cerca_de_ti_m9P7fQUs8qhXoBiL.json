@@ -1,0 +1,42 @@
+{
+  "type": "artifact",
+  "name": "Llaves de Cerca de ti",
+  "img": "systems/cyphersystem/icons/items/artifact.svg",
+  "system": {
+    "version": 2,
+    "description": "<p><strong>Nivel:</strong> 1d6 + 4</p><p><strong>Aspecto:</strong> Dos pequeñas llaves de oro, cada una con una cabeza sencilla</p><p><strong>Efecto:</strong> Cuando las activan dos personas que están juntas, las cabezas de las llaves se ajustan mágicamente para crear una representación abstracta de la relación entre ambos usuarios. En cualquier momento, uno de los usuarios puede teletransportarse al instante hasta la otra persona desde una distancia de hasta 80 km [50 millas]. Para que esto funcione, las dos personas deben llevar encima su llave, y no puede haber barreras mágicas de nivel superior al del artefacto.</p><p><strong>Agotamiento:</strong> 1 en 1d20 (comprueba en cada teletransporte)</p>",
+    "archived": false,
+    "favorite": false,
+    "basic": {
+      "level": "1d6 + 4",
+      "depletion": "1 en [[/r 1d20 # Depletion roll]]",
+      "identified": true
+    },
+    "settings": {
+      "general": {
+        "nameUnidentified": ""
+      }
+    }
+  },
+  "effects": [],
+  "folder": null,
+  "flags": {},
+  "_stats": {
+    "compendiumSource": null,
+    "duplicateSource": null,
+    "coreVersion": "12.331",
+    "systemId": "cyphersystem",
+    "systemVersion": "3.1.1",
+    "createdTime": 1728664313328,
+    "modifiedTime": 1728664313328,
+    "lastModifiedBy": "8a7UeBuE2Te4Qbf0"
+  },
+  "_id": "m9P7fQUs8qhXoBiL",
+  "sort": 2100000,
+  "ownership": {
+    "default": 0,
+    "Y5l4os2gH4UB8COB": 3,
+    "8a7UeBuE2Te4Qbf0": 3
+  },
+  "_key": "!items!m9P7fQUs8qhXoBiL"
+}

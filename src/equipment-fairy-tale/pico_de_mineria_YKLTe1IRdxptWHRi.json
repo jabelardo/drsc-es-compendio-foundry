@@ -1,0 +1,44 @@
+{
+  "name": "Pico de minería",
+  "type": "equipment",
+  "img": "systems/cyphersystem/icons/items/equipment.svg",
+  "system": {
+    "version": 2,
+    "description": "",
+    "archived": false,
+    "favorite": false,
+    "basic": {
+      "level": null,
+      "quantity": 1
+    },
+    "settings": {
+      "general": {
+        "sorting": "Equipment"
+      }
+    }
+  },
+  "effects": [],
+  "ownership": {
+    "default": 0,
+    "yThCrv1jSfPXOC2U": 3
+  },
+  "flags": {
+    "core": {
+      "sourceId": "Item.W6qHVedFqH54sVWs"
+    }
+  },
+  "_stats": {
+    "systemId": "cyphersystem",
+    "systemVersion": "2.6.0",
+    "coreVersion": "12.328",
+    "createdTime": 1685269852274,
+    "modifiedTime": 1685269856467,
+    "lastModifiedBy": "yThCrv1jSfPXOC2U",
+    "compendiumSource": "Item.W6qHVedFqH54sVWs",
+    "duplicateSource": null
+  },
+  "folder": null,
+  "sort": 0,
+  "_id": "YKLTe1IRdxptWHRi",
+  "_key": "!items!YKLTe1IRdxptWHRi"
+}

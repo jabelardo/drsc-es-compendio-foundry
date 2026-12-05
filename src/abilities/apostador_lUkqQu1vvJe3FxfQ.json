@@ -1,0 +1,63 @@
+{
+  "_id": "lUkqQu1vvJe3FxfQ",
+  "name": "Apostador",
+  "type": "ability",
+  "img": "systems/cyphersystem/icons/items/ability.svg",
+  "effects": [],
+  "folder": null,
+  "sort": 0,
+  "flags": {
+    "core": {
+      "sourceId": "Compendium.drsc-es-compendio-foundry.abilities.lUkqQu1vvJe3FxfQ"
+    }
+  },
+  "system": {
+    "version": 2,
+    "description": "<p>Cada día, elija dos números diferentes entre 2 y 16. Un número es tu número de la suerte y el otro es tu número de la mala suerte. Siempre que hagas una tirada ese día y obtengas un número que coincida con tu número de la suerte, tu siguiente tarea se verá aliviada. Siempre que hagas una tirada ese día y obtengas un número que coincida con tu número de la mala suerte, tu siguiente tarea se verá obstaculizada. Capacitador.</p>",
+    "archived": false,
+    "favorite": false,
+    "settings": {
+      "rollButton": {
+        "pool": "Pool",
+        "skill": "Practiced",
+        "assets": 0,
+        "effort1": 0,
+        "effort2": 0,
+        "effort3": 0,
+        "stepModifier": "eased",
+        "additionalSteps": 0,
+        "additionalCost": 0,
+        "damage": 0,
+        "damagePerLOE": 3,
+        "teen": "",
+        "bonus": 0,
+        "macroUuid": "",
+        "macroExecuteAsGM": false
+      },
+      "general": {
+        "sorting": "Ability",
+        "spellTier": "low",
+        "unmaskedForm": "Mask"
+      }
+    },
+    "basic": {
+      "cost": "0",
+      "pool": "Pool"
+    }
+  },
+  "ownership": {
+    "default": 0,
+    "k2TkElLx959B0lm5": 3
+  },
+  "_stats": {
+    "systemId": "cyphersystem",
+    "systemVersion": "2.0.0-a1",
+    "coreVersion": "12.328",
+    "createdTime": null,
+    "modifiedTime": 1664959718811,
+    "lastModifiedBy": "rLeavHPrdkq6xjNt",
+    "compendiumSource": "Compendium.drsc-es-compendio-foundry.abilities.lUkqQu1vvJe3FxfQ",
+    "duplicateSource": null
+  },
+  "_key": "!items!lUkqQu1vvJe3FxfQ"
+}

@@ -1,0 +1,59 @@
+{
+  "folder": "r1Yqf1Hl0mNLRhUG",
+  "name": "Raíces en lugar de pies",
+  "type": "ability",
+  "_id": "ilQ4jBO91qaiy3Ht",
+  "img": "systems/cyphersystem/icons/items/ability.svg",
+  "system": {
+    "version": 2,
+    "description": "<p>Si dedicas un minuto a hundir tus raíces en el suelo a la vez que haces una @UUID[Compendium.drsc-es-compendio-foundry.cypher-journals.JournalEntry.mgiS3RdzS6b5sIPJ.JournalEntryPage.Bp8D4zn2J0CsrqaP#recuperar-puntos-de-una-reserva]{tirada de recuperación}, añade +2 a los puntos que recuperas con la tirada. No puedes moverte del lugar donde echaste raíces durante un minuto, aunque hagas una @UUID[Compendium.drsc-es-compendio-foundry.cypher-journals.JournalEntry.mgiS3RdzS6b5sIPJ.JournalEntryPage.Bp8D4zn2J0CsrqaP#recuperar-puntos-de-una-reserva]{tirada de recuperación} que normalmente es de una acción. Capacitador.</p>",
+    "archived": false,
+    "favorite": false,
+    "settings": {
+      "rollButton": {
+        "pool": "Pool",
+        "skill": "Practiced",
+        "assets": "0",
+        "effort1": "0",
+        "effort2": "0",
+        "effort3": "0",
+        "stepModifier": "eased",
+        "additionalSteps": 0,
+        "additionalCost": 0,
+        "damage": 0,
+        "damagePerLOE": 3,
+        "teen": "",
+        "bonus": 0,
+        "macroUuid": "",
+        "macroExecuteAsGM": false
+      },
+      "general": {
+        "sorting": "Ability",
+        "spellTier": "low",
+        "unmaskedForm": "Mask"
+      }
+    },
+    "basic": {
+      "cost": "0",
+      "pool": "Pool"
+    }
+  },
+  "effects": [],
+  "flags": {},
+  "_stats": {
+    "compendiumSource": null,
+    "duplicateSource": null,
+    "coreVersion": "12.330",
+    "systemId": "cyphersystem",
+    "systemVersion": "3.0.0",
+    "createdTime": 1722182055909,
+    "modifiedTime": 1722182055909,
+    "lastModifiedBy": "8a7UeBuE2Te4Qbf0"
+  },
+  "sort": 0,
+  "ownership": {
+    "default": 0,
+    "8a7UeBuE2Te4Qbf0": 3
+  },
+  "_key": "!items!ilQ4jBO91qaiy3Ht"
+}

@@ -1,0 +1,63 @@
+{
+  "_id": "5i6TqVJQQ4sTvqTm",
+  "name": "Energizar multitud",
+  "type": "ability",
+  "img": "systems/cyphersystem/icons/items/ability.svg",
+  "effects": [],
+  "folder": null,
+  "sort": 0,
+  "flags": {
+    "core": {
+      "sourceId": "Compendium.drsc-es-compendio-foundry.abilities.5i6TqVJQQ4sTvqTm"
+    }
+  },
+  "system": {
+    "version": 2,
+    "description": "<p>Extiendes tu capacidad de @UUID[Compendium.drsc-es-compendio-foundry.abilities.Item.62zBqhQoPk6IV8lF]{Absorción de energía cinética} hasta treinta criaturas a corto alcance para que también puedan absorber la energía de los ataques físicos e impactos durante una hora. Si tienes @UUID[Compendium.drsc-es-compendio-foundry.abilities.Item.yvPcOjjqyU3618Ob]{Absorber energía pura} o @UUID[Compendium.drsc-es-compendio-foundry.abilities.Item.wrPVUnJauasIH886]{Absorción de energía cinética mejorada}, estas criaturas también pueden usar esas capacidades. Las criaturas, sin embargo, no pueden liberar el exceso de energía como una explosión. Acción para iniciar.</p>",
+    "archived": false,
+    "favorite": false,
+    "settings": {
+      "rollButton": {
+        "pool": "Pool",
+        "skill": "Practiced",
+        "assets": 0,
+        "effort1": 0,
+        "effort2": 0,
+        "effort3": 0,
+        "stepModifier": "eased",
+        "additionalSteps": 0,
+        "additionalCost": 0,
+        "damage": 0,
+        "damagePerLOE": 3,
+        "teen": "",
+        "bonus": 0,
+        "macroUuid": "",
+        "macroExecuteAsGM": false
+      },
+      "general": {
+        "sorting": "Ability",
+        "spellTier": "low",
+        "unmaskedForm": "Mask"
+      }
+    },
+    "basic": {
+      "cost": "9",
+      "pool": "Might"
+    }
+  },
+  "ownership": {
+    "default": 0,
+    "k2TkElLx959B0lm5": 3
+  },
+  "_stats": {
+    "systemId": "cyphersystem",
+    "systemVersion": "2.0.0-a1",
+    "coreVersion": "12.328",
+    "createdTime": null,
+    "modifiedTime": 1664959717122,
+    "lastModifiedBy": "rLeavHPrdkq6xjNt",
+    "compendiumSource": "Compendium.drsc-es-compendio-foundry.abilities.5i6TqVJQQ4sTvqTm",
+    "duplicateSource": null
+  },
+  "_key": "!items!5i6TqVJQQ4sTvqTm"
+}

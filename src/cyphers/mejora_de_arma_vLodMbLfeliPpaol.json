@@ -1,0 +1,59 @@
+{
+  "name": "Mejora de arma",
+  "type": "cypher",
+  "img": "systems/cyphersystem/icons/items/cypher.svg",
+  "effects": [],
+  "folder": null,
+  "sort": 0,
+  "flags": {},
+  "_id": "vLodMbLfeliPpaol",
+  "system": {
+    "version": 2,
+    "description": "<p><strong>Nivel:</strong> 1d6 + 2</p><p><strong>Efecto:</strong> Modifica el ataque de un arma de una manera particular durante diez minutos por nivel del Cypher. Tira un d100 para la modificación.</p><table><thead></thead><tbody><tr><td>01-10</td><td>Alivia el ataque en un grado</td></tr><tr><td>11-20</td><td>Inflige una bonificación de daño eléctrico igual al nivel del Cypher</td></tr><tr><td>21-30</td><td>Inflige una bonificación de daño por frío igual al nivel del Cypher</td></tr><tr><td>31-40</td><td>Inflige una bonificación de daño por veneno igual al nivel del Cypher</td></tr><tr><td>41-50</td><td>Inflige una bonificación de daño por ácido igual al nivel del Cypher</td></tr><tr><td><p>51-60</p></td><td><p>Inflige una bonificación de daño por fuego igual al nivel del Cypher</p></td></tr><tr><td>61-70</td><td>Inflige una bonificación de daño sónico igual al nivel del Cypher</td></tr><tr><td>71-80</td><td>Inflige un daño psíquico adicional igual al nivel del Cypher</td></tr><tr><td>81-90</td><td>Repeler (con 18-20 en la tirada de ataque exitosa, el objetivo retrocede 9 m [30 pies])</td></tr><tr><td>91-95</td><td>Sujeción (con 18-20 en la tirada de ataque exitosa, el objetivo no puede actuar en su siguiente turno)</td></tr><tr><td>96-97</td><td>Alivia el ataque en dos grados</td></tr><tr><td>98</td><td>Destierro (con 18-20 en la tirada de ataque exitosa, el objetivo es enviado a una ubicación aleatoria a un mínimo de 160 km [100 millas] de distancia)</td></tr><tr><td>99</td><td>Explota, infligiendo un daño igual al nivel del Cypher a todos los que se encuentren dentro del alcance inmediato</td></tr><tr><td>00</td><td>Buscacorazón (con 18-20 en la tirada de ataque exitosa, el objetivo muere)</td></tr></tbody></table>",
+    "archived": false,
+    "favorite": false,
+    "basic": {
+      "level": "1d6 + 2",
+      "type": [
+        2,
+        1
+      ],
+      "identified": true
+    },
+    "settings": {
+      "general": {
+        "nameUnidentified": ""
+      }
+    },
+    "rollButton": {
+      "pool": "Pool",
+      "skill": "Practiced",
+      "assets": 0,
+      "effort1": 0,
+      "effort2": 0,
+      "effort3": 0,
+      "stepModifier": "eased",
+      "additionalSteps": 0,
+      "additionalCost": 0,
+      "damage": 0,
+      "damagePerLOE": 3,
+      "teen": "",
+      "bonus": 0
+    }
+  },
+  "ownership": {
+    "default": 0,
+    "k2TkElLx959B0lm5": 3
+  },
+  "_stats": {
+    "systemId": "cyphersystem",
+    "systemVersion": "3.0.0",
+    "coreVersion": "12.330",
+    "createdTime": null,
+    "modifiedTime": 1723471963356,
+    "lastModifiedBy": "8a7UeBuE2Te4Qbf0",
+    "compendiumSource": null,
+    "duplicateSource": null
+  },
+  "_key": "!items!vLodMbLfeliPpaol"
+}

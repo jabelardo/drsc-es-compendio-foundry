@@ -1,0 +1,44 @@
+{
+  "name": "Habas mágicas",
+  "type": "cypher",
+  "img": "systems/cyphersystem/icons/items/cypher.svg",
+  "system": {
+    "version": 2,
+    "description": "<p><strong>Nivel:</strong> 1d6 + 4</p><p><strong>Aspecto:</strong> Un puñado de habas mágicas</p><p><strong>Efecto:</strong> Cuando se plantan y se riegan, las habas crecen hasta convertirse en un tallo gigante. Es casi imposible saber adónde lleva el tallo hasta que se trepa por él. Escalar el tallo es una tarea de nivel 5.</p>",
+    "archived": false,
+    "favorite": false,
+    "basic": {
+      "level": "1d6+4",
+      "type": [
+        2,
+        1
+      ],
+      "identified": true
+    },
+    "settings": {
+      "general": {
+        "nameUnidentified": ""
+      }
+    }
+  },
+  "effects": [],
+  "flags": {},
+  "_stats": {
+    "systemId": "cyphersystem",
+    "systemVersion": "3.0.0",
+    "coreVersion": "12.330",
+    "createdTime": 1685278643908,
+    "modifiedTime": 1723474150919,
+    "lastModifiedBy": "8a7UeBuE2Te4Qbf0",
+    "compendiumSource": null,
+    "duplicateSource": null
+  },
+  "_id": "Mc0RNZsiX1cDr1WW",
+  "folder": null,
+  "sort": 0,
+  "ownership": {
+    "default": 0,
+    "yThCrv1jSfPXOC2U": 3
+  },
+  "_key": "!items!Mc0RNZsiX1cDr1WW"
+}

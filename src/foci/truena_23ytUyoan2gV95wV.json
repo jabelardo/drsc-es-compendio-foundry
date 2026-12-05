@@ -1,0 +1,41 @@
+{
+  "name": "Truena",
+  "_id": "23ytUyoan2gV95wV",
+  "folder": null,
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {},
+  "categories": [],
+  "_key": "!journal!23ytUyoan2gV95wV",
+  "pages": [
+    {
+      "name": "Truena",
+      "type": "text",
+      "_id": "049kpowiQ5qI1m0J",
+      "sort": 0,
+      "title": {
+        "show": true,
+        "level": 1
+      },
+      "image": {},
+      "text": {
+        "format": 1,
+        "content": "<p>@focus</p><p>@UUID[Compendium.drsc-es-compendio-foundry.cypher-journals.JournalEntry.HU5p27cbP2MeMvJY.JournalEntryPage.unOJGdy5c2oAhmHD]{Truena}</p><p>Emite sonidos destructivos y manipula espacios sonoros.</p><p>@ability @Compendium[drsc-es-compendio-foundry.abilities.uMaMKhemHmtlXDjT] @tier 1</p><p>@ability @Compendium[drsc-es-compendio-foundry.abilities.87SQGqcRavRZslAp] @tier 2</p><p>Elige uno de:</p><p>@ability @Compendium[drsc-es-compendio-foundry.abilities.KLFHpPR0MKLOWr8l] @tier 3</p><p>@ability @Compendium[drsc-es-compendio-foundry.abilities.EcOIgMC9c1IfSHsr] @tier 3</p><p>@ability @Compendium[drsc-es-compendio-foundry.abilities.znJCKr6PeEq4a0j5] @tier 4</p><p>@ability @Compendium[drsc-es-compendio-foundry.abilities.QZa9b5G80qxtoYqg] @tier 5</p><p>@ability @Compendium[drsc-es-compendio-foundry.abilities.B0dq2gW9gdA0PdzR] @tier 5</p><p>Elige uno de:</p><p>@ability @Compendium[drsc-es-compendio-foundry.abilities.jhdgI9rV2mpH6JQU] @tier 6</p><p>@ability @Compendium[drsc-es-compendio-foundry.abilities.GlFT2ITvytQVWywQ] @tier 6</p>",
+        "markdown": ""
+      },
+      "video": {
+        "controls": true,
+        "volume": 0.5
+      },
+      "src": null,
+      "system": {},
+      "ownership": {
+        "default": -1
+      },
+      "flags": {},
+      "_key": "!journal.pages!23ytUyoan2gV95wV.049kpowiQ5qI1m0J"
+    }
+  ]
+}

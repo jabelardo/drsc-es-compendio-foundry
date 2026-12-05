@@ -1,0 +1,169 @@
+{
+  "name": "Encantador",
+  "type": "npc",
+  "img": "modules/drsc-es-compendio-foundry/img/tokens/humanoid_magical.webp",
+  "system": {
+    "version": 4,
+    "basic": {
+      "level": 5
+    },
+    "pools": {
+      "health": {
+        "value": 20,
+        "max": 20
+      }
+    },
+    "combat": {
+      "damage": 5,
+      "armor": 2
+    },
+    "description": "",
+    "notes": "<p>Los Encantadores incluyen usuarios de magia de todos los géneros. Pueden elegir llamarse a sí mismos hechiceros, brujos, magos o adivinos, dependiendo de sus puntos fuertes, habilidades y reputación deseada.</p><p>Los encantadores suelen enorgullecerse de su aspecto, incluidos sus atuendos, accesorios y equipo. Suelen incorporar elementos vivos o muertos de criaturas peligrosas, como arañas, serpientes, cocodrilos y dragones, en los objetos que les interesan. Además, pueden imbuir objetos con magia poderosa.</p><p>Los encantadores pueden utilizar versiones duraderas o incluso permanentes de sus capacidades mágicas, pero hacerlo suele requerir minutos u horas de tiempo.</p><p>La mayoría de los encantadores tienen uno o más aprendices o ayudantes, normalmente animales que han sido convertidos en humanos temporalmente o humanos que están al servicio del encantador hasta que alguna deuda suya o de su familia ha sido pagada.</p><blockquote><p><strong>Aprendiz de Hechicero:</strong> nivel 3</p></blockquote><p><strong>Motivación:</strong> Controlar la magia, poder</p><p><strong>Entorno:</strong> En todas partes, especialmente en lugares donde la magia está presente y es poderosa</p><p><strong>Salud:</strong> 20</p><p><strong>Daño que inflige:</strong> 5 puntos</p><p><strong>Armadura:</strong> 2</p><p><strong>Movimiento:</strong> Corto</p><p><strong>Ajustes:</strong> Nivel 7 para uso y control de la magia</p><p><strong>Combate:</strong> Las armas y artefactos mágicos (como un látigo hecho de serpientes vivas, un bastón con una cabeza de lobo mordedora en lo alto o una espada que actúa por sí misma) infligen 5 puntos de daño.. Además, un encantador puede emplear una serie de capacidades mágicas, entre las que se incluyen las siguientes:</p><p><strong>Animar:</strong> Toma cualquier material (como madera o piedra) y lo convierte en una criatura animada de nivel 4 animado. La criatura tiene mente y voluntad propias, y actúa como lo haría ese tipo de criatura si hubiera nacido. en lugar de haber sido creada.</p><p><strong>Sangre en piedra:</strong> Convierte a las criaturas vivas en piedra, o las inmoviliza en su forma actual. Liberarse es una tarea de Vigor de nivel 6.</p><p><strong>Encantar:</strong> Imbuye un objeto normal con un poder mágico. El objeto funciona bajo las órdenes del encantador y hace lo que éste le pide. Por ejemplo, un encantador puede imbuir el arma de un enemigo y forzarla a atacarle, o puede imbuir una puerta y hacer que se cierre firmemente contra peligros entrantes.</p><p><strong>Paso interminable:</strong> Crea una serie interminable de gruesas telarañas, barreras invisibles, anillos de llamas u otros obstáculos a lo largo de una entrada, salida, túnel o pasaje. Cada vez que se rompe un obstáculo, se forma otro. El movimiento de los personajes se reduce a la mitad mientras atraviesan el pasaje interminable, y reciben 2 puntos de daño de Intelecto cada ronda.</p><p><strong>Invisible:</strong> Convierte cualquier cosa (incluidos ellos mismos, otros y áreas enteras de hasta 9 m por 9 m [30 pies por 30 pies]) en invisible durante diez minutos. Es una tarea de Intelecto de nivel 6 poder ver algo que se ha hecho invisible.</p><p><strong>Persuasión:</strong> Convence a todas las víctimas a largo alcance de que lo que creen no es real o de que lo que es falso es real. A veces, esta capacidad sólo afecta a la mente de los demás, creando una disonancia mental. Otras veces, el encantador crea una ilusión u otro elemento visible, auditivo y táctil que persuade a un personaje para que crea todo lo que está experimentando. El efecto dura diez minutos.</p><p>Además, un encantador puede tener una o más de las mismas habilidades que una bruja o un hada.</p><p><strong>Interacción:</strong> Para los personajes, un encantador puede ser un enemigo aterrador o un poderoso aliado. Los encantadores son volubles, quizás debido a su estrecha relación con la magia, y pueden cambiar sus lealtades por un capricho o un desaire imaginario.</p><p><strong>Uso:</strong> Los personajes necesitan imbuir un objeto, devolver la vida a una persona o deshacer una maldición, y acuden al encantador en busca de ayuda. Los personajes insultaron accidentalmente al encantador de alguna manera, y ahora el encantador los persigue para vengarse.</p><p><strong>Botín:</strong> Los encantadores suelen proteger sus preciados objetos con hechizos y cerraduras mágicas (nivel 8). Detrás de esos cerrojos hay 1d6 Cyphers, un artefacto y un atuendo elegante o interesante.</p><h6>Encantadores por nivel</h6><ul><li>@UUID[Compendium.drsc-es-compendio-foundry.creatures.Actor.676nwovDl2OdoNgK]{Oz, el Grande y Terrible}</li><li>@UUID[Compendium.drsc-es-compendio-foundry.creatures.Actor.4dIvoNg3PN9MC6Nl]{Virgilius el Hechicero}</li><li>@UUID[Compendium.drsc-es-compendio-foundry.creatures.Actor.ABtmaQq4sPwKhofJ]{Morgan Le Fay}</li></ul><h6>Morgan Le Fay [Morgan Le Fay]</h6><p>Morgan le Fay (también conocida como Morgen, Margain, Morgant y varios otros nombres) es una poderosa hechicera de las leyendas del Rey Arturo. Tiene una dualidad impredecible en su naturaleza, con el potencial para el bien y el mal.</p><p><strong>Combate:</strong> Ataca con una variedad de armas, incluyendo una espada y un bastón. También puede usar</p><p>cualquiera de las siguientes capacidades: hechizar, encantar, glamour, curar, invisible, persuasión, proteger, revivir, seducir y marchitar.</p><p><strong>Interacción:</strong> Morgan le Fay es voluble y enigmática, y rara vez revela sus propósitos. Si accede a ayudar a los personajes de alguna manera, es absolutamente porque tiene un objetivo superior en mente.</p><p><strong>Uso:</strong> Los personajes son detenidos por una hermosa mujer en el bosque, que les pide que la ayuden a llevar a cabo una gran tarea. Un poderoso enemigo ha traído a Morgan le Fay a su confidencia, y ella le está ayudando contra los PJs.</p><h6>Oz, El Grande y Terrible [Oz, The Great and Terrible]</h6><p>Quizá la mayor hazaña del Mago de Oz haya sido hacer creer a todo el mundo que no era un hechicero, sino un mero ventrílocuo y globero de alguna tierra lejana. De hecho, es mucho más poderoso que eso, pero prefiere que nadie nunca lo sepa. Porque si lo supieran, esperarían cosas de él, y eso le inquieta.</p><p><strong>Combate:</strong> Oz no lucha, sino que envía a su ejército de soldados bigoteverdes.</p><p>También puede usar un artefacto o hechizo para protegerse, esconderse o huir. Puede utilizar las siguientes habilidades: encantar, invisible, persuasión.</p><blockquote><p><strong>Soldados bigoteverdes:</strong> nivel 4; armadura 2; los rifles descargados infligen 4 puntos de daño.</p></blockquote><p><strong>Interacción:</strong> Cascarrabias y un poco charlatán, pero rara vez con malas intenciones, Oz es propenso a ayudar a quien se lo pida, aunque a menudo hace las cosas torpemente solo para probar un punto.</p><p>Oz está dispuesto a ayudar a quien se lo pida, aunque a menudo hace las cosas torpemente solo para probar un punto.</p><p><strong>Uso:</strong> Los personajes parten al encuentro del poderoso gobernante de una tierra extraña. O se encuentran con a alguien que creen que es un hombre humilde y sencillo, pero que resulta ser increíblemente poderoso.</p><p><strong>Botín:</strong> Oz tiene al menos un artefacto, así como 1d6 Cyphers.</p><h6>Virgilius el Hechicero [Virgilius the Sorcerer]</h6><p>El más renombrado de todos los poetas hechiceros, Virgilius estudia y utiliza el poder de la palabra escrita para potenciar sus capacidades mágicas. Guarda un libro negro, que es la fuente de sus hechizos, y crea criaturas de cobre para protegerle y defenderle. Le encantan los desafíos, como las batallas de magos, y los busca.</p><p><strong>Combate:</strong> Puede usar las siguientes habilidades: animar, sangre a la piedra, encantar, pasaje sin fin.</p><p><strong>Interacción:</strong> Virgilius es rápido de mente, astuto y lleno de planes interesantes. Aquellos que le entretengan durante más de un instante pueden encontrar en él un aliado muy útil. Sin embargo, también le mueve la venganza, especialmente contra aquellos que intentan humillarle o avergonzarle públicamente.</p><p><strong>Uso:</strong> Los personajes entran en una batalla de ingenio o voluntad, sólo para descubrir que están compitiendo con Virgilius.</p><p><strong>Botín:</strong> Lleva un libro negro</p><blockquote><p><strong>Libro negro (artefacto):</strong> nivel 6; permite al usuario lanzar animar, sangre en piedra, encantar o paso interminable. Lanzar un hechizo del libro negro cuesta 2 puntos de Intelecto y es una acción.</p><p><strong>Agotamiento:</strong> 1 en 1d6</p></blockquote>",
+    "settings": {
+      "general": {
+        "initiativeBonus": 0,
+        "hideArchive": false
+      },
+      "equipment": {
+        "ammo": {
+          "active": false
+        },
+        "attacks": {
+          "active": false
+        },
+        "armor": {
+          "active": false
+        },
+        "cyphers": {
+          "active": false,
+          "label": ""
+        },
+        "artifacts": {
+          "active": false,
+          "label": ""
+        },
+        "oddities": {
+          "active": false,
+          "label": ""
+        },
+        "materials": {
+          "active": false,
+          "label": ""
+        }
+      }
+    }
+  },
+  "prototypeToken": {
+    "name": "Encantador",
+    "displayName": 50,
+    "actorLink": false,
+    "texture": {
+      "src": "modules/drsc-es-compendio-foundry/img/tokens/humanoid_magical.webp",
+      "scaleX": 1,
+      "scaleY": 1,
+      "offsetX": 0,
+      "offsetY": 0,
+      "rotation": 0,
+      "tint": "#ffffff",
+      "anchorX": 0.5,
+      "anchorY": 0.5,
+      "fit": "contain",
+      "alphaThreshold": 0.75
+    },
+    "width": 1,
+    "height": 1,
+    "lockRotation": false,
+    "rotation": 0,
+    "alpha": 1,
+    "disposition": -1,
+    "displayBars": 20,
+    "bar1": {
+      "attribute": "pools.health"
+    },
+    "bar2": {
+      "attribute": "basic.level"
+    },
+    "light": {
+      "alpha": 0.5,
+      "angle": 360,
+      "bright": 0,
+      "color": null,
+      "coloration": 1,
+      "dim": 0,
+      "attenuation": 0.5,
+      "luminosity": 0.5,
+      "saturation": 0,
+      "contrast": 0,
+      "shadows": 0,
+      "animation": {
+        "type": null,
+        "speed": 5,
+        "intensity": 5,
+        "reverse": false
+      },
+      "darkness": {
+        "min": 0,
+        "max": 1
+      },
+      "negative": false,
+      "priority": 0
+    },
+    "sight": {
+      "enabled": false,
+      "range": 0,
+      "angle": 360,
+      "visionMode": "basic",
+      "color": null,
+      "attenuation": 0.1,
+      "brightness": 0,
+      "saturation": 0,
+      "contrast": 0
+    },
+    "detectionModes": [],
+    "flags": {
+      "barbrawl": {
+        "resourceBars": {}
+      }
+    },
+    "randomImg": false,
+    "appendNumber": false,
+    "prependAdjective": false,
+    "hexagonalShape": 0,
+    "occludable": {
+      "radius": 0
+    },
+    "ring": {
+      "enabled": false,
+      "colors": {
+        "ring": null,
+        "background": null
+      },
+      "effects": 1,
+      "subject": {
+        "scale": 1,
+        "texture": null
+      }
+    }
+  },
+  "items": [],
+  "effects": [],
+  "flags": {},
+  "_stats": {
+    "systemId": "cyphersystem",
+    "systemVersion": "2.11.1",
+    "coreVersion": "12.331",
+    "createdTime": 1685355867062,
+    "modifiedTime": 1744887276191,
+    "lastModifiedBy": "8a7UeBuE2Te4Qbf0",
+    "compendiumSource": null,
+    "duplicateSource": null
+  },
+  "_id": "e6DCzY15jJRhNWbR",
+  "folder": null,
+  "sort": 12700000,
+  "ownership": {
+    "default": 0,
+    "yThCrv1jSfPXOC2U": 3
+  },
+  "_key": "!actors!e6DCzY15jJRhNWbR"
+}

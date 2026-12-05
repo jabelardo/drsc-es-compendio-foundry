@@ -1,0 +1,44 @@
+{
+  "folder": "9KhWeMCONc74aWu5",
+  "name": "Medicamento",
+  "type": "cypher",
+  "img": "systems/cyphersystem/icons/items/cypher.svg",
+  "system": {
+    "version": 2,
+    "description": "<p><strong>Nivel:</strong> 1d6 + 1</p><p><strong>Efecto:</strong> Se obtiene uno de los siguientes objetos; tira al azar. Si el nivel del Cypher es 6 o superior, el personaje puede elegir qué objeto obtiene. El medicamento adecuado vence (o trata los síntomas de) una enfermedad o dolencia apropiada. Otros medicamentos son preventivos.</p><p><strong>Especial:</strong> Un personaje que padece una de estas afecciones médicas sin tratamiento desciende un grado en el @UUID[Compendium.drsc-es-compendio-foundry.cypher-journals.JournalEntry.mgiS3RdzS6b5sIPJ.JournalEntryPage.Bp8D4zn2J0CsrqaP#registro-de-dano]{registro de daño} más o menos cada mes.</p><table><thead><tr><th>d20</th><th>Afección que trata</th></tr></thead><tbody><tr><td>1</td><td>Enfermedad por radiación (pastillas de yodo)</td></tr><tr><td>2</td><td>Hipotiroidismo</td></tr><tr><td>3</td><td>Diabetes</td></tr><tr><td>4</td><td>Hipertensión</td></tr><tr><td>5</td><td>Depresión y ansiedad</td></tr><tr><td>6</td><td>Afecciones del corazón y las arterias</td></tr><tr><td>7</td><td>Colesterol alto</td></tr><tr><td>8</td><td>Infección bacteriana</td></tr><tr><td>9</td><td>Problemas pulmonares</td></tr><tr><td>10</td><td>Convulsiones</td></tr><tr><td>11</td><td>Asma</td></tr><tr><td>12</td><td>Artritis</td></tr><tr><td>13</td><td>Enfermedades nerviosas degenerativas</td></tr><tr><td>14</td><td>Cáncer</td></tr><tr><td>15</td><td>Anticoncepción e interrupción del embarazo</td></tr><tr><td>16</td><td>Disforia de género</td></tr><tr><td>17</td><td>Próstata agrandada</td></tr><tr><td>18</td><td>Úlceras</td></tr><tr><td>19</td><td>Reflujo ácido</td></tr><tr><td>20</td><td>Coágulos</td></tr></tbody></table>",
+    "archived": false,
+    "favorite": false,
+    "basic": {
+      "level": "1d6 + 1",
+      "type": [
+        1,
+        0
+      ],
+      "identified": true
+    },
+    "settings": {
+      "general": {
+        "nameUnidentified": ""
+      }
+    }
+  },
+  "effects": [],
+  "flags": {},
+  "_stats": {
+    "compendiumSource": null,
+    "duplicateSource": null,
+    "coreVersion": "12.331",
+    "systemId": "cyphersystem",
+    "systemVersion": "3.0.0",
+    "createdTime": 1725121493727,
+    "modifiedTime": 1725121493727,
+    "lastModifiedBy": "8a7UeBuE2Te4Qbf0"
+  },
+  "_id": "vqFxgjzp4yI23LXM",
+  "sort": 0,
+  "ownership": {
+    "default": 0,
+    "8a7UeBuE2Te4Qbf0": 3
+  },
+  "_key": "!items!vqFxgjzp4yI23LXM"
+}

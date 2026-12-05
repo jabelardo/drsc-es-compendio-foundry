@@ -1,0 +1,63 @@
+{
+  "_id": "tJVu7MQ2pOhNfpUB",
+  "name": "Aumento de alcance",
+  "type": "ability",
+  "img": "systems/cyphersystem/icons/items/ability.svg",
+  "effects": [],
+  "folder": null,
+  "sort": 0,
+  "flags": {
+    "core": {
+      "sourceId": "Compendium.drsc-es-compendio-foundry.abilities.tJVu7MQ2pOhNfpUB"
+    }
+  },
+  "system": {
+    "version": 2,
+    "description": "<p>Tu alcance aumenta en un grado. El inmediato se convierte en corto, el corto en largo, el largo en muy largo y el muy largo en 300 m [1000 pies]. Capacitador.</p><blockquote><p><strong>Nota del editor:</strong> @UUID[Compendium.drsc-es-compendio-foundry.abilities.Item.tJVu7MQ2pOhNfpUB]{Aumento de alcance} aumenta la @UUID[Compendium.drsc-es-compendio-foundry.cypher-journals.JournalEntry.mgiS3RdzS6b5sIPJ.JournalEntryPage.Ul4BVwMegeN0K3YL]{distancia} a la que el PJ puede elegir un objetivo con un @UUID[Compendium.drsc-es-compendio-foundry.cypher-journals.JournalEntry.7Ihgd5WyQWeu13h3.JournalEntryPage.9Si2uMHchclN4kKG]{arma} a distancia, una capacidad especial, un Cypher o un @UUID[Compendium.drsc-es-compendio-foundry.cypher-journals.JournalEntry.sWp8BUHcw33uPDiM.JournalEntryPage.iZLqJRxSGXnKrXSi]{artefacto}, pero no extiende a corto alcance los ataques cuerpo a cuerpo ni los ataques por contacto. Esa función se obtiene con la @UUID[Compendium.drsc-es-compendio-foundry.cypher-journals.JournalEntry.nxXGu7lt6zRZ4ERd.JournalEntryPage.NdiYklSbC0qWcsbf]{mejora de poder} @UUID[Compendium.drsc-es-compendio-foundry.power-shifts.Item.YlM7HWnvng0PGZDE]{Alcance aumentado}, un beneficio que se valora como una compra de 10 PX. @UUID[Compendium.drsc-es-compendio-foundry.abilities.Item.tJVu7MQ2pOhNfpUB]{Aumento de alcance} tampoco aumenta la distancia que puede moverse un PJ en su turno, ni el tamaño de los @UUID[Compendium.drsc-es-compendio-foundry.cypher-journals.JournalEntry.mgiS3RdzS6b5sIPJ.JournalEntryPage.Bp8D4zn2J0CsrqaP#situacion-especial:-ataques-de-area]{ataques de área} y efectos.</p></blockquote>",
+    "archived": false,
+    "favorite": false,
+    "settings": {
+      "rollButton": {
+        "pool": "Pool",
+        "skill": "Practiced",
+        "assets": 0,
+        "effort1": 0,
+        "effort2": 0,
+        "effort3": 0,
+        "stepModifier": "eased",
+        "additionalSteps": 0,
+        "additionalCost": 0,
+        "damage": 0,
+        "damagePerLOE": 3,
+        "teen": "",
+        "bonus": 0,
+        "macroUuid": "",
+        "macroExecuteAsGM": false
+      },
+      "general": {
+        "sorting": "Ability",
+        "spellTier": "low",
+        "unmaskedForm": "Mask"
+      }
+    },
+    "basic": {
+      "cost": "0",
+      "pool": "Pool"
+    }
+  },
+  "ownership": {
+    "default": 0,
+    "k2TkElLx959B0lm5": 3
+  },
+  "_stats": {
+    "systemId": "cyphersystem",
+    "systemVersion": "2.0.0-a1",
+    "coreVersion": "12.328",
+    "createdTime": null,
+    "modifiedTime": 1664959723106,
+    "lastModifiedBy": "rLeavHPrdkq6xjNt",
+    "compendiumSource": "Compendium.drsc-es-compendio-foundry.abilities.tJVu7MQ2pOhNfpUB",
+    "duplicateSource": null
+  },
+  "_key": "!items!tJVu7MQ2pOhNfpUB"
+}

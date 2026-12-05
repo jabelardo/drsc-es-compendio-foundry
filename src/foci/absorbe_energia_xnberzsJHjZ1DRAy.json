@@ -1,0 +1,41 @@
+{
+  "name": "Absorbe energía",
+  "_id": "xnberzsJHjZ1DRAy",
+  "folder": null,
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {},
+  "categories": [],
+  "_key": "!journal!xnberzsJHjZ1DRAy",
+  "pages": [
+    {
+      "name": "Absorbe energía",
+      "type": "text",
+      "_id": "O5Jm0zDJxNplYicf",
+      "sort": 0,
+      "title": {
+        "show": true,
+        "level": 1
+      },
+      "image": {},
+      "text": {
+        "format": 1,
+        "content": "<p>@focus</p><p>@UUID[Compendium.drsc-es-compendio-foundry.cypher-journals.JournalEntry.HU5p27cbP2MeMvJY.JournalEntryPage.JZtIaYlXC2YqafZB]{Absorbe energía}</p><p>Puedes aprovechar la energía cinética y transformarla en otros tipos de energía.</p><p>@ability @Compendium[drsc-es-compendio-foundry.abilities.62zBqhQoPk6IV8lF] @tier 1</p><p>@ability @Compendium[drsc-es-compendio-foundry.abilities.NMjccuRLDDnfZtZe] @tier 1</p><p>@ability @Compendium[drsc-es-compendio-foundry.abilities.UJst9mtUKNTe3Pd2] @tier 2</p><p>Elige uno de:</p><p>@ability @Compendium[drsc-es-compendio-foundry.abilities.yvPcOjjqyU3618Ob] @tier 3</p><p>@ability @Compendium[drsc-es-compendio-foundry.abilities.wrPVUnJauasIH886] @tier 3</p><p>@ability @Compendium[drsc-es-compendio-foundry.abilities.Y7HUEp7IxdPuur8V] @tier 4</p><p>@ability @Compendium[drsc-es-compendio-foundry.abilities.LwmoGOpgHy1K2dU4] @tier 5</p><p>Elige uno de:</p><p>@ability @Compendium[drsc-es-compendio-foundry.abilities.5i6TqVJQQ4sTvqTm] @tier 6</p><p>@ability @Compendium[drsc-es-compendio-foundry.abilities.m21TAvxSQn1rGx3d] @tier 6</p>",
+        "markdown": ""
+      },
+      "video": {
+        "controls": true,
+        "volume": 0.5
+      },
+      "src": null,
+      "system": {},
+      "ownership": {
+        "default": -1
+      },
+      "flags": {},
+      "_key": "!journal.pages!xnberzsJHjZ1DRAy.O5Jm0zDJxNplYicf"
+    }
+  ]
+}

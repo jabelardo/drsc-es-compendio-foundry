@@ -1,0 +1,44 @@
+{
+  "name": "Intercambiador de mentes",
+  "type": "cypher",
+  "img": "systems/cyphersystem/icons/items/cypher.svg",
+  "system": {
+    "version": 2,
+    "description": "<p><strong>Nivel:</strong> 1d6 + 2</p><p><strong>Aspecto:</strong> Amuleto o dispositivo</p><p><strong>Efecto:</strong> El usuario intenta intercambiar mentes con una criatura a corto alcance que no sea más grande que un humano. El objetivo puede hacer una tirada de Defensa por Intelecto para resistirse. Si el intercambio tiene éxito, el usuario obtiene el control del cuerpo de la criatura (y viceversa). Las capacidades físicas permanecen en el cuerpo, pero las mentales van con la mente; por ejemplo, un Adepto con @UUID[Compendium.drsc-es-compendio-foundry.abilities.Item.FE1Ge8CbJxQcCo0b]{Arremetida} (una capacidad mental) podría tomar el cuerpo de un Guerrero con @UUID[Compendium.drsc-es-compendio-foundry.abilities.Item.8hiUfUNY3u2IpVDa]{Barrido} (una capacidad física), y podría utilizar cualquiera de ellas mientras controla el cuerpo del Guerrero. Todas las acciones de ambas criaturas se ven obstaculizadas mientras el intercambio está en efecto, aunque la práctica a largo plazo en un cuerpo intercambiado mentalmente acaba superando esta penalización. El intercambio dura una hora por nivel del Cypher, tras lo cual las dos mentes vuelven a sus cuerpos anteriores.</p><p>Los usuarios astutos de un intercambiador de mentes hacen que un aliado los sujete o seden antes de intercambiar las mentes para que su objetivo no cause problemas en el cuerpo del usuario.</p>",
+    "archived": false,
+    "favorite": false,
+    "basic": {
+      "level": "1d6+2",
+      "type": [
+        2,
+        1
+      ],
+      "identified": true
+    },
+    "settings": {
+      "general": {
+        "nameUnidentified": ""
+      }
+    }
+  },
+  "effects": [],
+  "flags": {},
+  "_stats": {
+    "systemId": "cyphersystem",
+    "systemVersion": "3.0.0",
+    "coreVersion": "12.330",
+    "createdTime": 1683654481759,
+    "modifiedTime": 1723472901970,
+    "lastModifiedBy": "8a7UeBuE2Te4Qbf0",
+    "compendiumSource": null,
+    "duplicateSource": null
+  },
+  "_id": "ovaXKbgWjfNaP71X",
+  "folder": null,
+  "sort": 0,
+  "ownership": {
+    "default": 0,
+    "yThCrv1jSfPXOC2U": 3
+  },
+  "_key": "!items!ovaXKbgWjfNaP71X"
+}

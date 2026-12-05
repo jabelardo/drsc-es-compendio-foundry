@@ -1,0 +1,60 @@
+{
+  "type": "ability",
+  "name": "Pago hechizado",
+  "img": "systems/cyphersystem/icons/items/ability.svg",
+  "system": {
+    "version": 2,
+    "description": "<p>Inicias una transacción con otra persona o con el cajero de un negocio a corto alcance y le das la cantidad de dinero que indiques. El dinero sale del efectivo que llevas encima, del dinero de tu cuenta o de una combinación de ambos; el destinatario lo recibe de la misma forma en que salió de ti. Por ejemplo, si le envías a alguien 150 $, de los cuales 50 $ son efectivo de tu cartera y 100 $ salen de tu cuenta bancaria, de repente tiene 50 $ en efectivo y 100 $ en su cuenta bancaria. En lugar de una transacción entre dos personas, puedes usar esta capacidad para acceder a tu cuenta y sacar o ingresar efectivo como si usaras un cajero automático. Acción.</p><blockquote><p>Pago hechizado puede acceder a cualquier cuenta monetaria que uses, como una cuenta corriente o de ahorros en un banco o una cooperativa de crédito, o un servicio de pago móvil como Apple Pay, PayPal o Venmo.</p></blockquote>",
+    "archived": false,
+    "favorite": false,
+    "settings": {
+      "rollButton": {
+        "pool": "Pool",
+        "skill": "Practiced",
+        "assets": "0",
+        "effort1": "0",
+        "effort2": "0",
+        "effort3": "0",
+        "stepModifier": "eased",
+        "additionalSteps": 0,
+        "additionalCost": 0,
+        "damage": 0,
+        "damagePerLOE": 3,
+        "teen": "",
+        "bonus": 0,
+        "macroUuid": "",
+        "macroExecuteAsGM": false
+      },
+      "general": {
+        "sorting": "Ability",
+        "spellTier": "low",
+        "unmaskedForm": "Mask"
+      }
+    },
+    "basic": {
+      "cost": "1",
+      "pool": "Intellect"
+    }
+  },
+  "effects": [],
+  "folder": null,
+  "flags": {},
+  "_stats": {
+    "compendiumSource": null,
+    "duplicateSource": null,
+    "coreVersion": "12.331",
+    "systemId": "cyphersystem",
+    "systemVersion": "3.1.1",
+    "createdTime": 1728663366998,
+    "modifiedTime": 1728663366998,
+    "lastModifiedBy": "8a7UeBuE2Te4Qbf0"
+  },
+  "_id": "Ieo9ZufzUg9IL5rT",
+  "sort": 1200000,
+  "ownership": {
+    "default": 0,
+    "Y5l4os2gH4UB8COB": 3,
+    "8a7UeBuE2Te4Qbf0": 3
+  },
+  "_key": "!items!Ieo9ZufzUg9IL5rT"
+}

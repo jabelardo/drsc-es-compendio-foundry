@@ -1,0 +1,44 @@
+{
+  "name": "Tarta del corazón",
+  "type": "cypher",
+  "img": "systems/cyphersystem/icons/items/cypher.svg",
+  "system": {
+    "version": 2,
+    "description": "<p><strong>Nivel:</strong> 1d6 + 2</p><p><strong>Aspecto:</strong> Tarta roja en forma de corazón</p><p><strong>Efecto:</strong> Cuando se come, alivia todas las tareas que impliquen robar, carterismo, escabullirse, correr, sorpresa e iniciativa durante diez minutos.</p>",
+    "archived": false,
+    "favorite": false,
+    "basic": {
+      "level": "1d6+2",
+      "type": [
+        2,
+        1
+      ],
+      "identified": true
+    },
+    "settings": {
+      "general": {
+        "nameUnidentified": ""
+      }
+    }
+  },
+  "effects": [],
+  "flags": {},
+  "_stats": {
+    "systemId": "cyphersystem",
+    "systemVersion": "3.0.0",
+    "coreVersion": "12.330",
+    "createdTime": 1685278058832,
+    "modifiedTime": 1723474150964,
+    "lastModifiedBy": "8a7UeBuE2Te4Qbf0",
+    "compendiumSource": null,
+    "duplicateSource": null
+  },
+  "_id": "NBtZkDYl9yXDQhwb",
+  "folder": null,
+  "sort": 0,
+  "ownership": {
+    "default": 0,
+    "yThCrv1jSfPXOC2U": 3
+  },
+  "_key": "!items!NBtZkDYl9yXDQhwb"
+}

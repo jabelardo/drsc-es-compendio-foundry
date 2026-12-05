@@ -1,0 +1,44 @@
+{
+  "name": "Para Pedro con amor",
+  "type": "cypher",
+  "img": "systems/cyphersystem/icons/items/cypher.svg",
+  "system": {
+    "version": 2,
+    "description": "<p><strong>Nivel:</strong> 1d6 + 3</p><p><strong>Aspecto:</strong> Caja envuelta con una bomba en su interior y una etiqueta de regalo en el exterior</p><p><strong>Efecto:</strong> Escribe el nombre de una persona en la etiqueta, y la caja se entregará a esa persona a la hora y en el lugar que especifiques. Cuando se abre, la caja causa al destinatario un daño igual al nivel del Cypher. El viaje hasta el destinatario dura al menos una ronda y a veces más, dependiendo de la distancia y la dificultad.</p>",
+    "archived": false,
+    "favorite": false,
+    "basic": {
+      "level": "1d6+3",
+      "type": [
+        2,
+        1
+      ],
+      "identified": true
+    },
+    "settings": {
+      "general": {
+        "nameUnidentified": ""
+      }
+    }
+  },
+  "effects": [],
+  "flags": {},
+  "_stats": {
+    "systemId": "cyphersystem",
+    "systemVersion": "3.0.0",
+    "coreVersion": "12.330",
+    "createdTime": 1685280650482,
+    "modifiedTime": 1723474150631,
+    "lastModifiedBy": "8a7UeBuE2Te4Qbf0",
+    "compendiumSource": null,
+    "duplicateSource": null
+  },
+  "_id": "GBmFF475Ys9DYdJX",
+  "folder": null,
+  "sort": 0,
+  "ownership": {
+    "default": 0,
+    "yThCrv1jSfPXOC2U": 3
+  },
+  "_key": "!items!GBmFF475Ys9DYdJX"
+}

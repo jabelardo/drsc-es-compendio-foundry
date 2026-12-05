@@ -1,0 +1,45 @@
+{
+  "name": "Tienda antirradiación",
+  "type": "equipment",
+  "img": "systems/cyphersystem/icons/items/equipment.svg",
+  "system": {
+    "version": 2,
+    "description": "<p>Evita el daño de la radiación ambiental.</p>",
+    "archived": false,
+    "favorite": false,
+    "basic": {
+      "level": null,
+      "quantity": 1
+    },
+    "settings": {
+      "general": {
+        "sorting": "Equipment"
+      }
+    }
+  },
+  "effects": [],
+  "ownership": {
+    "default": 0,
+    "rLeavHPrdkq6xjNt": 3,
+    "8a7UeBuE2Te4Qbf0": 3
+  },
+  "flags": {
+    "core": {
+      "sourceId": "Item.C1zVSpfUHp1g3yw2"
+    }
+  },
+  "_stats": {
+    "compendiumSource": "Item.C1zVSpfUHp1g3yw2",
+    "duplicateSource": null,
+    "coreVersion": "12.330",
+    "systemId": "cyphersystem",
+    "systemVersion": "3.0.0",
+    "createdTime": 1723561707322,
+    "modifiedTime": 1723561747753,
+    "lastModifiedBy": "8a7UeBuE2Te4Qbf0"
+  },
+  "folder": null,
+  "_id": "Mgi79NFUX3t6rXGA",
+  "sort": 0,
+  "_key": "!items!Mgi79NFUX3t6rXGA"
+}

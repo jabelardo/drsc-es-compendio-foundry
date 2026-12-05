@@ -1,0 +1,44 @@
+{
+  "name": "Polvo celeste",
+  "type": "cypher",
+  "img": "systems/cyphersystem/icons/items/cypher.svg",
+  "system": {
+    "version": 2,
+    "description": "<p><strong>Nivel:</strong> 1d6 + 1</p><p><strong>Aspecto:</strong> Puñado de polvo del Hada del Pelo Turquesa</p><p><strong>Efecto:</strong> Espolvorear el polvo sobre el pelo, la piel, el atuendo u otro objeto de alguien lo tiñe permanentemente de azul brillante.</p>",
+    "archived": false,
+    "favorite": false,
+    "basic": {
+      "level": "1d6+1",
+      "type": [
+        2,
+        1
+      ],
+      "identified": true
+    },
+    "settings": {
+      "general": {
+        "nameUnidentified": ""
+      }
+    }
+  },
+  "effects": [],
+  "flags": {},
+  "_stats": {
+    "systemId": "cyphersystem",
+    "systemVersion": "3.0.0",
+    "coreVersion": "12.330",
+    "createdTime": 1685275843940,
+    "modifiedTime": 1723474150585,
+    "lastModifiedBy": "8a7UeBuE2Te4Qbf0",
+    "compendiumSource": null,
+    "duplicateSource": null
+  },
+  "_id": "BSpMVREwmZkYTPpZ",
+  "folder": null,
+  "sort": 0,
+  "ownership": {
+    "default": 0,
+    "yThCrv1jSfPXOC2U": 3
+  },
+  "_key": "!items!BSpMVREwmZkYTPpZ"
+}

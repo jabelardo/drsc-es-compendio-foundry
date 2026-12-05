@@ -1,0 +1,63 @@
+{
+  "_id": "MJE1k2RmCM6HRwFV",
+  "name": "Carroñero de artefactos",
+  "type": "ability",
+  "img": "systems/cyphersystem/icons/items/ability.svg",
+  "effects": [],
+  "folder": null,
+  "sort": 0,
+  "flags": {
+    "core": {
+      "sourceId": "Compendium.drsc-es-compendio-foundry.abilities.MJE1k2RmCM6HRwFV"
+    }
+  },
+  "system": {
+    "version": 2,
+    "description": "<p>Has desarrollado un sexto sentido para buscar los objetos más valiosos en los yermos. Si inviertes el tiempo necesario para tener éxito en dos tareas de búsqueda de objetos, puedes intercambiar todos los resultados que obtendrías de otro modo por la posibilidad de obtener un artefacto a elección del DJ si tienes éxito en una tarea de Intelecto de dificultad 6. Puedes usar esta capacidad como máximo una vez al día, y nunca dentro de la misma zona general. Acción para iniciar, varias horas para completar.</p>",
+    "archived": false,
+    "favorite": false,
+    "settings": {
+      "rollButton": {
+        "pool": "Pool",
+        "skill": "Practiced",
+        "assets": "0",
+        "effort1": "0",
+        "effort2": "0",
+        "effort3": "0",
+        "stepModifier": "eased",
+        "additionalSteps": 0,
+        "additionalCost": 0,
+        "damage": 0,
+        "damagePerLOE": 3,
+        "teen": "",
+        "bonus": 0,
+        "macroUuid": "Compendium.cyphersystem.scripting-macros.Macro.ewIIL77RDqCaCigj",
+        "macroExecuteAsGM": false
+      },
+      "general": {
+        "sorting": "Ability",
+        "spellTier": "low",
+        "unmaskedForm": "Mask"
+      }
+    },
+    "basic": {
+      "cost": "6*",
+      "pool": "Intellect"
+    }
+  },
+  "ownership": {
+    "default": 0,
+    "k2TkElLx959B0lm5": 3
+  },
+  "_stats": {
+    "systemId": "cyphersystem",
+    "systemVersion": "2.13.1",
+    "coreVersion": "12.328",
+    "createdTime": null,
+    "modifiedTime": 1716046133646,
+    "lastModifiedBy": "8a7UeBuE2Te4Qbf0",
+    "compendiumSource": "Compendium.drsc-es-compendio-foundry.abilities.MJE1k2RmCM6HRwFV",
+    "duplicateSource": null
+  },
+  "_key": "!items!MJE1k2RmCM6HRwFV"
+}

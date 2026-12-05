@@ -1,0 +1,41 @@
+{
+  "name": "Interpreta la ley",
+  "_id": "Rp2uRmlUS6LNOO63",
+  "folder": null,
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {},
+  "categories": [],
+  "_key": "!journal!Rp2uRmlUS6LNOO63",
+  "pages": [
+    {
+      "name": "Interpreta la ley",
+      "type": "text",
+      "_id": "KCI256Keivj899Gn",
+      "sort": 0,
+      "title": {
+        "show": true,
+        "level": 1
+      },
+      "image": {},
+      "text": {
+        "format": 1,
+        "content": "<p>@focus</p><p>@UUID[Compendium.drsc-es-compendio-foundry.cypher-journals.JournalEntry.HU5p27cbP2MeMvJY.JournalEntryPage.1mVFAakpCoXT6J8g]{Interpreta la ley}</p><p>Te destacas por ganarte a los demás a tus puntos de vista.</p><p>@ability @Compendium[drsc-es-compendio-foundry.abilities.EbnGDC61relhYaib] @tier 1</p><p>@ability @Compendium[drsc-es-compendio-foundry.abilities.xBQM1AmjmcjmPDDD] @tier 1</p><p>@ability @Compendium[drsc-es-compendio-foundry.abilities.2GwH3ugd7aHrWZRz] @tier 2</p><p>Elige uno de:</p><p>@ability @Compendium[drsc-es-compendio-foundry.abilities.Eez3uExkDA20XJg3] @tier 3</p><p>@ability @Compendium[drsc-es-compendio-foundry.abilities.FQPA8oY3xiZIL6aG] @tier 3</p><p>@ability @Compendium[drsc-es-compendio-foundry.abilities.Hw16NpdbdJOqVF4z] @tier 4</p><p>@ability @Compendium[drsc-es-compendio-foundry.abilities.kcXnkEBuyNil4Nd4] @tier 5</p><p>Elige uno de:</p><p>@ability @Compendium[drsc-es-compendio-foundry.abilities.4necR0YTsaij4ojD] @tier 6</p><p>@ability @Compendium[drsc-es-compendio-foundry.abilities.pGJIwlCJDib2Splm] @tier 6</p>",
+        "markdown": ""
+      },
+      "video": {
+        "controls": true,
+        "volume": 0.5
+      },
+      "src": null,
+      "system": {},
+      "ownership": {
+        "default": -1
+      },
+      "flags": {},
+      "_key": "!journal.pages!Rp2uRmlUS6LNOO63.KCI256Keivj899Gn"
+    }
+  ]
+}

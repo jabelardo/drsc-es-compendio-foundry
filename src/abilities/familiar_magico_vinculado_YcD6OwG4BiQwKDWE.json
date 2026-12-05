@@ -1,0 +1,60 @@
+{
+  "type": "ability",
+  "name": "Familiar mágico vinculado",
+  "img": "systems/cyphersystem/icons/items/ability.svg",
+  "system": {
+    "version": 2,
+    "description": "<p>Tienes un familiar mágico vinculado a ti mediante una marca mágica en tu cuerpo (un tatuaje, una runa, una cicatriz o algo tan corriente como una peca o un lunar). Normalmente, el @UUID[Compendium.drsc-es-compendio-foundry.cypher-journals.JournalEntry.3S85Pxr5FiW7wzx7.JournalEntryPage.a631QfVfprt1nBIy]{familiar} permanece dormido en su forma espiritual. Cuando usas una acción para manifestarlo, aparece a tu lado como una criatura con una forma concreta (como un gato, un halcón, un homúnculo, un dragón diminuto u otra criatura mágica adecuada) y puede comunicarse contigo telepáticamente. El familiar es amistoso contigo, pero tiene su propia personalidad, que determina el DJ.</p><p>El familiar puede permanecer manifestado físicamente durante un máximo de una hora, tras lo cual vuelve a su forma espiritual dormida y no puede volver a manifestarse hasta después de tu siguiente tirada de recuperación de diez horas. Mientras está manifestado, te acompaña y sigue tus instrucciones. El familiar debe permanecer a una distancia inmediata de ti; si se aleja más, al final de tu siguiente turno es arrastrado de vuelta a su marca mágica y no puede volver hasta después de tu siguiente tirada de recuperación de diez horas. El familiar no realiza ataques, pero puede usar su acción para darte un recurso en un ataque que hagas en tu turno. Por lo demás, puede realizar acciones por su cuenta (aunque probablemente tirarás tú por él).</p><p>Si la salud del familiar se reduce a 0, se disipa en su forma espiritual y no puede volver a manifestarse hasta que pasen 1d6 + 2 días.</p><p>Acción para manifestar al familiar.</p><blockquote><p>Familiar mágico: nivel 3; nivel 5 para Defensa por Velocidad debido a su tamaño; nivel 4 para una habilidad de conocimiento.</p></blockquote><blockquote><p><strong>Nota del editor:</strong> El DJ podría considerar que un Familiar mágico vinculado es un @UUID[Compendium.drsc-es-compendio-foundry.cypher-journals.JournalEntry.3S85Pxr5FiW7wzx7.JournalEntryPage.PUmIe8EzftMq2KRm]{seguidor}.</p></blockquote>",
+    "archived": false,
+    "favorite": false,
+    "settings": {
+      "rollButton": {
+        "pool": "Pool",
+        "skill": "Practiced",
+        "assets": "0",
+        "effort1": "0",
+        "effort2": "0",
+        "effort3": "0",
+        "stepModifier": "eased",
+        "additionalSteps": 0,
+        "additionalCost": 0,
+        "damage": 0,
+        "damagePerLOE": 3,
+        "teen": "",
+        "bonus": 0,
+        "macroUuid": "",
+        "macroExecuteAsGM": false
+      },
+      "general": {
+        "sorting": "Ability",
+        "spellTier": "low",
+        "unmaskedForm": "Mask"
+      }
+    },
+    "basic": {
+      "cost": "0",
+      "pool": "Pool"
+    }
+  },
+  "effects": [],
+  "folder": null,
+  "flags": {},
+  "_stats": {
+    "compendiumSource": null,
+    "duplicateSource": null,
+    "coreVersion": "12.331",
+    "systemId": "cyphersystem",
+    "systemVersion": "3.1.1",
+    "createdTime": 1728663366998,
+    "modifiedTime": 1728663366998,
+    "lastModifiedBy": "8a7UeBuE2Te4Qbf0"
+  },
+  "_id": "YcD6OwG4BiQwKDWE",
+  "sort": 6400000,
+  "ownership": {
+    "default": 0,
+    "Y5l4os2gH4UB8COB": 3,
+    "8a7UeBuE2Te4Qbf0": 3
+  },
+  "_key": "!items!YcD6OwG4BiQwKDWE"
+}

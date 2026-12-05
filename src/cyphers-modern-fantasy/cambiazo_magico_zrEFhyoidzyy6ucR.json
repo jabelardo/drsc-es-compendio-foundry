@@ -1,0 +1,45 @@
+{
+  "type": "cypher",
+  "name": "Cambiazo mágico",
+  "img": "systems/cyphersystem/icons/items/cypher.svg",
+  "system": {
+    "version": 2,
+    "description": "<p><strong>Nivel:</strong> 1d6 + 2</p><p><strong>Aspecto:</strong> Madeja de lana, llavero, llave</p><p><strong>Efecto:</strong> Permite al usuario alterar durante el día siguiente el aspecto de un único vehículo cuyo nivel sea igual o inferior al nivel del Cypher. Puede ser una alteración menor, como cambiar el color de la pintura y el número de matrícula, o una importante, como convertir un carruaje tirado por caballos en un kart. El nuevo vehículo debe poder recorrer el mismo tipo de terreno que el original (el usuario puede convertir una canoa en una lancha motora, por ejemplo, pero no en un avión ni en un coche de carreras).</p>",
+    "archived": false,
+    "favorite": false,
+    "basic": {
+      "level": "1d6 + 2",
+      "type": [
+        2,
+        1
+      ],
+      "identified": true
+    },
+    "settings": {
+      "general": {
+        "nameUnidentified": ""
+      }
+    }
+  },
+  "effects": [],
+  "folder": null,
+  "flags": {},
+  "_stats": {
+    "compendiumSource": null,
+    "duplicateSource": null,
+    "coreVersion": "12.331",
+    "systemId": "cyphersystem",
+    "systemVersion": "3.1.1",
+    "createdTime": 1728664733345,
+    "modifiedTime": 1728665573954,
+    "lastModifiedBy": "8a7UeBuE2Te4Qbf0"
+  },
+  "_id": "zrEFhyoidzyy6ucR",
+  "sort": 2500000,
+  "ownership": {
+    "default": 0,
+    "Y5l4os2gH4UB8COB": 3,
+    "8a7UeBuE2Te4Qbf0": 3
+  },
+  "_key": "!items!zrEFhyoidzyy6ucR"
+}

@@ -1,0 +1,44 @@
+{
+  "name": "Veneno para tu hija",
+  "type": "cypher",
+  "img": "systems/cyphersystem/icons/items/cypher.svg",
+  "system": {
+    "version": 2,
+    "description": "<p><strong>Nivel:</strong> 1d6 + 2</p><p><strong>Aspecto:</strong> Líquido transparente que puede esparcirse sobre cualquier objeto, como una manzana, un peine o un arma.</p><p><strong>Efecto:</strong> El veneno crea una reacción específica durante una hora en una criatura que utilice el objeto. Tira d100 para determinar la reacción.</p><table><thead><tr><th>d100</th><th>Reacción</th></tr></thead><tbody><tr><td>01-20</td><td>Sueño. La criatura cae en un sueño profundo y sin sueños. Mientras duerme, la criatura no puede realizar ninguna acción, pero está protegida por un ataúd de cristal que le otorga +2 de Armadura. La criatura despierta si es tocada por alguien querido o si recibe daño.</td></tr><tr><td>21-40</td><td>Desaparecer. La criatura se vuelve invisible para todos y para todo durante un número de rondas igual al nivel del Cypher. Durante ese tiempo, no puede ser oída, sentida ni percibida.</td></tr><tr><td>41-60</td><td>Alterar. La criatura se altera físicamente hasta que irreconocible, incluso por sus seres queridos. La alteración también afecta a su ropa, posesiones y cualquier característica distintiva o manierismo.</td></tr><tr><td>61-75</td><td>Perdido. La criatura se pierde profunda y espantosamente, aunque se encuentre en un entorno familiar (como su propia habitación). No reconoce ningún punto de referencia, no encuentra el camino y siente un profundo pánico.</td></tr><tr><td>76-85</td><td>Sin respiración. La criatura siente como si no pudiera respirar, tragando aire y sin aliento. Aunque no se está muriendo, tiene la sensación de estarlo. Todas las tareas se ven obstaculizadas.</td></tr><tr><td>86-95</td><td>Compulsión. La criatura se obsesiona con una única tarea, incapaz de hacer otra cosa hasta que la consigue. La tarea puede ser sencilla (elegir la rosa más bonita de un jardín) o compleja (tejer siete jerséis con ortigas). Todas las acciones que no contribuyan a completar la tarea se ven obstaculizadas.</td></tr><tr><td>96-00</td><td>Obediente. Es mucho más fácil interactuar con la criatura. Todas las tareas para influir en la criatura envenenada se facilitan en dos grados.</td></tr></tbody></table>",
+    "archived": false,
+    "favorite": false,
+    "basic": {
+      "level": "1d6+2",
+      "type": [
+        2,
+        1
+      ],
+      "identified": true
+    },
+    "settings": {
+      "general": {
+        "nameUnidentified": ""
+      }
+    }
+  },
+  "effects": [],
+  "flags": {},
+  "_stats": {
+    "systemId": "cyphersystem",
+    "systemVersion": "3.0.0",
+    "coreVersion": "12.330",
+    "createdTime": 1685279102566,
+    "modifiedTime": 1723474679304,
+    "lastModifiedBy": "8a7UeBuE2Te4Qbf0",
+    "compendiumSource": null,
+    "duplicateSource": null
+  },
+  "_id": "mY8nIYbYYHfeHs6q",
+  "folder": null,
+  "sort": 0,
+  "ownership": {
+    "default": 0,
+    "yThCrv1jSfPXOC2U": 3
+  },
+  "_key": "!items!mY8nIYbYYHfeHs6q"
+}

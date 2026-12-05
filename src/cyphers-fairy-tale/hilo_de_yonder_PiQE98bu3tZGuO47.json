@@ -1,0 +1,44 @@
+{
+  "name": "Hilo de Yonder",
+  "type": "cypher",
+  "img": "systems/cyphersystem/icons/items/cypher.svg",
+  "system": {
+    "version": 2,
+    "description": "<p><strong>Nivel:</strong> 1d6 + 4</p><p><strong>Aspecto:</strong> Madeja o carrete de hilo</p><p><strong>Efecto:</strong> Se desenrolla para llevar al usuario al destino deseado. El hilo se desenrolla a la velocidad a la que el usuario caminaría o cabalgaría normalmente. El Hilo de Yonder no se adentrará en territorios que considere demasiado peligrosos y no puede atravesar obstáculos sólidos. Si el hilo se corta, deja de funcionar.</p><blockquote><p>Es difícil, pero no imposible, protegerse de ser descubierto por el Hilo de Yonder. Las brujas, en particular, conocen formas de ocultarse a sí mismas (y a los demás) del poder del hilo.</p></blockquote>",
+    "archived": false,
+    "favorite": false,
+    "basic": {
+      "level": "1d6+4",
+      "type": [
+        2,
+        1
+      ],
+      "identified": true
+    },
+    "settings": {
+      "general": {
+        "nameUnidentified": ""
+      }
+    }
+  },
+  "effects": [],
+  "flags": {},
+  "_stats": {
+    "systemId": "cyphersystem",
+    "systemVersion": "3.0.0",
+    "coreVersion": "12.330",
+    "createdTime": 1685280898037,
+    "modifiedTime": 1723474151101,
+    "lastModifiedBy": "8a7UeBuE2Te4Qbf0",
+    "compendiumSource": null,
+    "duplicateSource": null
+  },
+  "_id": "PiQE98bu3tZGuO47",
+  "folder": null,
+  "sort": 0,
+  "ownership": {
+    "default": 0,
+    "yThCrv1jSfPXOC2U": 3
+  },
+  "_key": "!items!PiQE98bu3tZGuO47"
+}

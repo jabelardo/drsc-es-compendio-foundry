@@ -1,0 +1,63 @@
+{
+  "_id": "HYDsZRWMlWTvSQU8",
+  "name": "Trucos sutiles",
+  "type": "ability",
+  "img": "systems/cyphersystem/icons/items/ability.svg",
+  "effects": [],
+  "folder": null,
+  "sort": 0,
+  "flags": {
+    "core": {
+      "sourceId": "Compendium.drsc-es-compendio-foundry.abilities.HYDsZRWMlWTvSQU8"
+    }
+  },
+  "system": {
+    "version": 2,
+    "description": "<p>Puedes utilizar tus habilidades y capacidades de forma que no parezca que estás haciendo nada. Si la habilidad o capacidad normalmente requeriría un movimiento, una frase u otra acción obvia por tu parte, parece ocurrir por sí sola. En lugar de utilizar tus herramientas para abrir una cerradura, ésta se abre con un clic cuando te acercas a ella. En lugar de manipular la pantalla de un ordenador, la información que quieres aparece en la pantalla cuando la miras. En lugar de fanfarronear para pasar a unos guardias, éstos se apartan cuando te acercas y te dejan pasar. Esta capacidad normalmente sólo funciona hasta una distancia inmediata. Sigues teniendo que gastar puntos y hacer tiradas para usar tus habilidades y capacidades con @UUID[Compendium.drsc-es-compendio-foundry.abilities.Item.HYDsZRWMlWTvSQU8]{Trucos sutiles}. Utilizar una habilidad o capacidad de forma sutil obstaculiza la tarea. Esta capacidad no puede utilizarse para ocultar tus tiradas de ataque o defensa. Capacitador.</p>",
+    "archived": false,
+    "favorite": false,
+    "settings": {
+      "rollButton": {
+        "pool": "Pool",
+        "skill": "Practiced",
+        "assets": 0,
+        "effort1": 0,
+        "effort2": 0,
+        "effort3": 0,
+        "stepModifier": "eased",
+        "additionalSteps": 0,
+        "additionalCost": 0,
+        "damage": 0,
+        "damagePerLOE": 3,
+        "teen": "",
+        "bonus": 0,
+        "macroUuid": "",
+        "macroExecuteAsGM": false
+      },
+      "general": {
+        "sorting": "Ability",
+        "spellTier": "low",
+        "unmaskedForm": "Mask"
+      }
+    },
+    "basic": {
+      "cost": "0",
+      "pool": "Pool"
+    }
+  },
+  "ownership": {
+    "default": 0,
+    "k2TkElLx959B0lm5": 3
+  },
+  "_stats": {
+    "systemId": "cyphersystem",
+    "systemVersion": "2.0.0-a1",
+    "coreVersion": "12.328",
+    "createdTime": null,
+    "modifiedTime": 1664959724939,
+    "lastModifiedBy": "rLeavHPrdkq6xjNt",
+    "compendiumSource": "Compendium.drsc-es-compendio-foundry.abilities.HYDsZRWMlWTvSQU8",
+    "duplicateSource": null
+  },
+  "_key": "!items!HYDsZRWMlWTvSQU8"
+}

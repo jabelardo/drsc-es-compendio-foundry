@@ -1,0 +1,41 @@
+{
+  "name": "Ama el vacío",
+  "_id": "sXeFmJlN1xaVoGyP",
+  "folder": null,
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {},
+  "categories": [],
+  "_key": "!journal!sXeFmJlN1xaVoGyP",
+  "pages": [
+    {
+      "name": "Ama el vacío",
+      "type": "text",
+      "_id": "wnEyKkf6qU6ILTym",
+      "sort": 0,
+      "title": {
+        "show": true,
+        "level": 1
+      },
+      "image": {},
+      "text": {
+        "format": 1,
+        "content": "<p>@focus</p><p>@UUID[Compendium.drsc-es-compendio-foundry.cypher-journals.JournalEntry.HU5p27cbP2MeMvJY.JournalEntryPage.3Gr2vsivmAeSLamR]{Ama el vacío}</p><p>Cuando sólo estás tú, tu traje espacial, y el panorama de las estrellas girando por siempre y para siempre, estás en paz.</p><p><strong>Opción de intercambio de tipo:</strong> @UUID[Compendium.drsc-es-compendio-foundry.abilities.Item.geCiPXMF2sIRJ68U]{Tiene un traje espacial, viajará}.</p><p>@ability @Compendium[drsc-es-compendio-foundry.abilities.zgcoMEc4j2MjpDhC] @tier 1</p><p>@ability @Compendium[drsc-es-compendio-foundry.abilities.GfDLA0qSvqhqzIbL] @tier 1</p><p>@ability @Compendium[drsc-es-compendio-foundry.abilities.QH3l6ojVnasZm5U8] @tier 2</p><p>@ability @Compendium[drsc-es-compendio-foundry.abilities.MwVDTy2Rx1V7Tyly] @tier 2</p><p>Elige uno de:</p><p>@ability @Compendium[drsc-es-compendio-foundry.abilities.q73VWJY2cmWxRcYx] @tier 3</p><p>@ability @Compendium[drsc-es-compendio-foundry.abilities.rqC9cEmRkvm29N56] @tier 3</p><p>@ability @Compendium[drsc-es-compendio-foundry.abilities.U2QV8t7Pq9irgHqF] @tier 4</p><p>@ability @Compendium[drsc-es-compendio-foundry.abilities.JJ9nWmcBIlfyNDfe] @tier 4</p><p>@ability @Compendium[drsc-es-compendio-foundry.abilities.iIy1HDd9yUl07AYo] @tier 5</p><p>Elige uno de:</p><p>@ability @Compendium[drsc-es-compendio-foundry.abilities.w3HN2nZBTo5mLJcM] @tier 6</p><p>@ability @Compendium[drsc-es-compendio-foundry.abilities.cbXNxvPdWEbKF6nA] @tier 6</p>",
+        "markdown": ""
+      },
+      "video": {
+        "controls": true,
+        "volume": 0.5
+      },
+      "src": null,
+      "system": {},
+      "ownership": {
+        "default": -1
+      },
+      "flags": {},
+      "_key": "!journal.pages!sXeFmJlN1xaVoGyP.wnEyKkf6qU6ILTym"
+    }
+  ]
+}

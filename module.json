@@ -2,15 +2,15 @@
   "id": "drsc-es-compendio-foundry",
   "title": "Compendio del DRS de Cypher en Español",
   "description": "Un compendio del Documento de Referencia del Sistema Cypher en Español para Foundry VTT.",
-  "version": "1.2.4",
+  "version": "2.0.0",
   "compatibility": {
-    "minimum": "11",
+    "minimum": "12",
     "maximum": "14",
     "verified": "14.360"
   },
   "url": "https://github.com/jabelardo/drsc-es-compendio-foundry",
   "manifest": "https://raw.githubusercontent.com/jabelardo/drsc-es-compendio-foundry/main/module.json",
-  "download": "https://github.com/jabelardo/drsc-es-compendio-foundry/releases/download/1.2.4/release.zip",
+  "download": "https://github.com/jabelardo/drsc-es-compendio-foundry/releases/download/2.0.0/release.zip",
   "authors": [
     {
       "name": "Jose Abelardo Gutierrez Saturno",
@@ -26,7 +26,7 @@
         "type": "system",
         "manifest": "https://raw.githubusercontent.com/mrkwnzl/cyphersystem-foundryvtt/main/system.json",
         "compatibility": {
-          "minimum": "2.6.1",
+          "minimum": "3.3.0",
           "verified": "3.5.0"
         }
       }
@@ -34,402 +34,555 @@
   },
   "packs": [
     {
-      "label": "Capacidades",
       "name": "abilities",
+      "label": "Capacidades",
       "path": "packs/abilities",
-      "system": "cyphersystem",
       "type": "Item",
-      "private": false,
-      "flags": {}
+      "system": "cyphersystem",
+      "ownership": {
+        "PLAYER": "OBSERVER",
+        "ASSISTANT": "OWNER"
+      }
     },
     {
-      "label": "Características de Descriptor",
       "name": "descriptor-characteristics",
+      "label": "Características de descriptor",
       "path": "packs/descriptor-characteristics",
       "type": "Item",
-      "private": false,
-      "flags": {},
-      "system": "cyphersystem"
+      "system": "cyphersystem",
+      "ownership": {
+        "PLAYER": "OBSERVER",
+        "ASSISTANT": "OWNER"
+      }
     },
     {
-      "label": "Habilidades (Básicas)",
       "name": "basic-skills",
+      "label": "Habilidades (básicas)",
       "path": "packs/basic-skills",
       "type": "Item",
-      "private": false,
-      "flags": {},
-      "system": "cyphersystem"
+      "system": "cyphersystem",
+      "ownership": {
+        "PLAYER": "OBSERVER",
+        "ASSISTANT": "OWNER"
+      }
     },
     {
-      "label": "Habilidades (Expandidas)",
       "name": "expanded-skills",
+      "label": "Habilidades (expandidas)",
       "path": "packs/expanded-skills",
       "type": "Item",
-      "private": false,
-      "flags": {},
-      "system": "cyphersystem"
+      "system": "cyphersystem",
+      "ownership": {
+        "PLAYER": "OBSERVER",
+        "ASSISTANT": "OWNER"
+      }
     },
     {
-      "label": "Incapacidades",
       "name": "inabilities",
+      "label": "Incapacidades",
       "path": "packs/inabilities",
       "type": "Item",
-      "private": false,
-      "flags": {},
+      "system": "cyphersystem",
+      "ownership": {
+        "PLAYER": "OBSERVER",
+        "ASSISTANT": "OWNER"
+      }
+    },
+    {
+      "name": "mutations",
+      "label": "Mutaciones",
+      "path": "packs/mutations",
+      "type": "Item",
+      "system": "cyphersystem",
+      "ownership": {
+        "PLAYER": "OBSERVER",
+        "ASSISTANT": "OWNER"
+      }
+    },
+    {
+      "name": "ammo",
+      "label": "Munición",
+      "path": "packs/ammo",
+      "type": "Item",
+      "system": "cyphersystem",
+      "ownership": {
+        "PLAYER": "OBSERVER",
+        "ASSISTANT": "OWNER"
+      }
+    },
+    {
+      "name": "cyphers",
+      "label": "Cyphers",
+      "path": "packs/cyphers",
+      "type": "Item",
+      "system": "cyphersystem",
+      "ownership": {
+        "PLAYER": "OBSERVER",
+        "ASSISTANT": "OWNER"
+      }
+    },
+    {
+      "name": "vehicles",
+      "label": "Vehículos",
+      "path": "packs/vehicles",
+      "type": "Actor",
+      "system": "cyphersystem",
+      "ownership": {
+        "PLAYER": "OBSERVER",
+        "ASSISTANT": "OWNER"
+      }
+    },
+    {
+      "name": "armor-fantasy",
+      "label": "Armadura de fantasía",
+      "path": "packs/armor-fantasy",
+      "type": "Item",
+      "system": "cyphersystem",
+      "ownership": {
+        "PLAYER": "OBSERVER",
+        "ASSISTANT": "OWNER"
+      }
+    },
+    {
+      "name": "artifacts-fantasy",
+      "label": "Artefactos de fantasía",
+      "path": "packs/artifacts-fantasy",
+      "type": "Item",
+      "system": "cyphersystem",
+      "ownership": {
+        "PLAYER": "OBSERVER",
+        "ASSISTANT": "OWNER"
+      }
+    },
+    {
+      "name": "cyphers-fantasy",
+      "label": "Cyphers de fantasía",
+      "path": "packs/cyphers-fantasy",
+      "type": "Item",
+      "system": "cyphersystem",
+      "ownership": {
+        "PLAYER": "OBSERVER",
+        "ASSISTANT": "OWNER"
+      }
+    },
+    {
+      "name": "equipment-fantasy",
+      "label": "Equipo de fantasía",
+      "path": "packs/equipment-fantasy",
+      "type": "Item",
+      "system": "cyphersystem",
+      "ownership": {
+        "PLAYER": "OBSERVER",
+        "ASSISTANT": "OWNER"
+      }
+    },
+    {
+      "name": "weapons-fantasy",
+      "label": "Armas de fantasía",
+      "path": "packs/weapons-fantasy",
+      "type": "Item",
+      "system": "cyphersystem",
+      "ownership": {
+        "PLAYER": "OBSERVER",
+        "ASSISTANT": "OWNER"
+      }
+    },
+    {
+      "name": "armor-modern",
+      "label": "Armadura moderna",
+      "path": "packs/armor-modern",
+      "type": "Item",
+      "system": "cyphersystem",
+      "ownership": {
+        "PLAYER": "OBSERVER",
+        "ASSISTANT": "OWNER"
+      }
+    },
+    {
+      "name": "equipment-modern",
+      "label": "Equipo moderno",
+      "path": "packs/equipment-modern",
+      "type": "Item",
+      "system": "cyphersystem",
+      "ownership": {
+        "PLAYER": "OBSERVER",
+        "ASSISTANT": "OWNER"
+      }
+    },
+    {
+      "name": "weapons-modern",
+      "label": "Armas modernas",
+      "path": "packs/weapons-modern",
+      "type": "Item",
+      "system": "cyphersystem",
+      "ownership": {
+        "PLAYER": "OBSERVER",
+        "ASSISTANT": "OWNER"
+      }
+    },
+    {
+      "name": "armor-sci-fi",
+      "label": "Armadura de ciencia ficción",
+      "path": "packs/armor-sci-fi",
+      "type": "Item",
+      "system": "cyphersystem",
+      "ownership": {
+        "PLAYER": "OBSERVER",
+        "ASSISTANT": "OWNER"
+      }
+    },
+    {
+      "name": "artifacts-sci-fi",
+      "label": "Artefactos de ciencia ficción",
+      "path": "packs/artifacts-sci-fi",
+      "type": "Item",
+      "system": "cyphersystem",
+      "ownership": {
+        "PLAYER": "OBSERVER",
+        "ASSISTANT": "OWNER"
+      }
+    },
+    {
+      "name": "equipment-sci-fi",
+      "label": "Equipo de ciencia ficción",
+      "path": "packs/equipment-sci-fi",
+      "type": "Item",
+      "system": "cyphersystem",
+      "ownership": {
+        "PLAYER": "OBSERVER",
+        "ASSISTANT": "OWNER"
+      }
+    },
+    {
+      "name": "posthuman-packages-sci-fi",
+      "label": "Paquetes posthumanos de ciencia ficción",
+      "path": "packs/posthuman-packages-sci-fi",
+      "type": "Item",
+      "system": "cyphersystem",
+      "ownership": {
+        "PLAYER": "OBSERVER",
+        "ASSISTANT": "OWNER"
+      }
+    },
+    {
+      "name": "weapons-sci-fi",
+      "label": "Armas de ciencia ficción",
+      "path": "packs/weapons-sci-fi",
+      "type": "Item",
+      "system": "cyphersystem",
+      "ownership": {
+        "PLAYER": "OBSERVER",
+        "ASSISTANT": "OWNER"
+      }
+    },
+    {
+      "name": "starships",
+      "label": "Naves espaciales",
+      "path": "packs/starships",
+      "type": "Actor",
+      "system": "cyphersystem",
+      "ownership": {
+        "PLAYER": "OBSERVER",
+        "ASSISTANT": "OWNER"
+      }
+    },
+    {
+      "name": "artifacts-horror",
+      "label": "Artefactos de horror",
+      "path": "packs/artifacts-horror",
+      "type": "Item",
+      "system": "cyphersystem",
+      "ownership": {
+        "PLAYER": "OBSERVER",
+        "ASSISTANT": "OWNER"
+      }
+    },
+    {
+      "name": "cyphers-horror",
+      "label": "Cyphers de horror",
+      "path": "packs/cyphers-horror",
+      "type": "Item",
+      "system": "cyphersystem",
+      "ownership": {
+        "PLAYER": "OBSERVER",
+        "ASSISTANT": "OWNER"
+      }
+    },
+    {
+      "name": "artifacts-superhero",
+      "label": "Artefactos de superhéroes",
+      "path": "packs/artifacts-superhero",
+      "type": "Item",
+      "system": "cyphersystem",
+      "ownership": {
+        "PLAYER": "OBSERVER",
+        "ASSISTANT": "OWNER"
+      }
+    },
+    {
+      "name": "cyphers-power-boost",
+      "label": "Cyphers de superhéroes",
+      "path": "packs/cyphers-power-boost",
+      "type": "Item",
+      "system": "cyphersystem",
+      "ownership": {
+        "PLAYER": "OBSERVER",
+        "ASSISTANT": "OWNER"
+      }
+    },
+    {
+      "name": "supervillains",
+      "label": "Supervillanos",
+      "path": "packs/supervillains",
+      "type": "Actor",
+      "system": "cyphersystem",
+      "ownership": {
+        "PLAYER": "OBSERVER",
+        "ASSISTANT": "OWNER"
+      }
+    },
+    {
+      "name": "power-shifts",
+      "label": "Mejoras de poder",
+      "path": "packs/power-shifts",
+      "type": "Item",
+      "system": "cyphersystem",
+      "ownership": {
+        "PLAYER": "OBSERVER",
+        "ASSISTANT": "OWNER"
+      }
+    },
+    {
+      "name": "armor-post-apocalyptic",
+      "label": "Armadura post-apocalíptica",
+      "path": "packs/armor-post-apocalyptic",
+      "type": "Item",
+      "system": "cyphersystem",
+      "ownership": {
+        "PLAYER": "OBSERVER",
+        "ASSISTANT": "OWNER"
+      }
+    },
+    {
+      "name": "artifacts-post-apocalyptic",
+      "label": "Artefactos post-apocalípticos",
+      "path": "packs/artifacts-post-apocalyptic",
+      "type": "Item",
+      "system": "cyphersystem",
+      "ownership": {
+        "PLAYER": "OBSERVER",
+        "ASSISTANT": "OWNER"
+      }
+    },
+    {
+      "name": "cyphers-post-apocalyptic",
+      "label": "Cyphers post-apocalípticos",
+      "path": "packs/cyphers-post-apocalyptic",
+      "type": "Item",
+      "system": "cyphersystem",
+      "ownership": {
+        "PLAYER": "OBSERVER",
+        "ASSISTANT": "OWNER"
+      }
+    },
+    {
+      "name": "equipment-post-apocalyptic",
+      "label": "Equipo post-apocalíptico",
+      "path": "packs/equipment-post-apocalyptic",
+      "type": "Item",
+      "system": "cyphersystem",
+      "ownership": {
+        "PLAYER": "OBSERVER",
+        "ASSISTANT": "OWNER"
+      }
+    },
+    {
+      "name": "weapons-post-apocalyptic",
+      "label": "Armas post-apocalípticas",
+      "path": "packs/weapons-post-apocalyptic",
+      "type": "Item",
+      "system": "cyphersystem",
+      "ownership": {
+        "PLAYER": "OBSERVER",
+        "ASSISTANT": "OWNER"
+      }
+    },
+    {
+      "name": "artifacts-fairy-tale",
+      "label": "Artefactos de cuentos de hadas",
+      "path": "packs/artifacts-fairy-tale",
+      "type": "Item",
+      "system": "cyphersystem",
+      "ownership": {
+        "PLAYER": "OBSERVER",
+        "ASSISTANT": "OWNER"
+      }
+    },
+    {
+      "name": "cyphers-fairy-tale",
+      "label": "Cyphers de cuentos de hadas",
+      "path": "packs/cyphers-fairy-tale",
+      "type": "Item",
+      "system": "cyphersystem",
+      "ownership": {
+        "PLAYER": "OBSERVER",
+        "ASSISTANT": "OWNER"
+      }
+    },
+    {
+      "name": "equipment-fairy-tale",
+      "label": "Equipo de cuentos de hadas",
+      "path": "packs/equipment-fairy-tale",
+      "type": "Item",
+      "system": "cyphersystem",
+      "ownership": {
+        "PLAYER": "OBSERVER",
+        "ASSISTANT": "OWNER"
+      }
+    },
+    {
+      "name": "creatures",
+      "label": "Criaturas",
+      "path": "packs/creatures",
+      "type": "Actor",
+      "system": "cyphersystem",
+      "ownership": {
+        "PLAYER": "OBSERVER",
+        "ASSISTANT": "OWNER"
+      }
+    },
+    {
+      "name": "npcs",
+      "label": "PNJs",
+      "path": "packs/npcs",
+      "type": "Actor",
+      "system": "cyphersystem",
+      "ownership": {
+        "PLAYER": "OBSERVER",
+        "ASSISTANT": "OWNER"
+      }
+    },
+    {
+      "name": "basic-creatures-and-npcs",
+      "label": "Criaturas y PNJs básicos",
+      "path": "packs/basic-creatures-and-npcs",
+      "type": "Actor",
+      "system": "cyphersystem",
+      "ownership": {
+        "PLAYER": "OBSERVER",
+        "ASSISTANT": "OWNER"
+      }
+    },
+    {
+      "name": "cypher-journals",
+      "label": "Documento de Referencia del Sistema Cypher",
+      "path": "packs/cypher-journals",
+      "type": "JournalEntry",
+      "system": "cyphersystem",
+      "ownership": {
+        "PLAYER": "OBSERVER",
+        "ASSISTANT": "OWNER"
+      }
+    },
+    {
+      "name": "cypher-roll-tables",
+      "label": "Tablas aleatorias del Sistema Cypher",
+      "path": "packs/cypher-roll-tables",
+      "type": "RollTable",
+      "system": "cyphersystem",
+      "ownership": {
+        "PLAYER": "OBSERVER",
+        "ASSISTANT": "OWNER"
+      }
+    },
+    {
+      "name": "artifacts-modern-fantasy",
+      "label": "Artefactos de fantasía moderna",
+      "path": "packs/artifacts-modern-fantasy",
+      "type": "Item",
+      "system": "cyphersystem",
+      "ownership": {
+        "PLAYER": "OBSERVER",
+        "ASSISTANT": "OWNER"
+      }
+    },
+    {
+      "name": "cyphers-modern-fantasy",
+      "label": "Cyphers de fantasía moderna",
+      "path": "packs/cyphers-modern-fantasy",
+      "type": "Item",
+      "system": "cyphersystem",
+      "ownership": {
+        "PLAYER": "OBSERVER",
+        "ASSISTANT": "OWNER"
+      }
+    },
+    {
+      "name": "cantrips",
+      "label": "Trucos",
+      "path": "packs/cantrips",
+      "type": "Item",
+      "system": "cyphersystem",
+      "ownership": {
+        "PLAYER": "OBSERVER",
+        "ASSISTANT": "OWNER"
+      }
+    },
+    {
+      "name": "equipment-modern-fantasy",
+      "label": "Equipo de fantasía moderna",
+      "path": "packs/equipment-modern-fantasy",
+      "type": "Item",
+      "ownership": {
+        "PLAYER": "OBSERVER",
+        "ASSISTANT": "OWNER"
+      },
       "system": "cyphersystem"
     },
     {
-      "label": "Munición",
-      "name": "ammo",
-      "path": "packs/ammo",
-      "system": "cyphersystem",
-      "type": "Item",
-      "private": false,
-      "flags": {}
-    },
-    {
-      "label": "Cyphers",
-      "name": "cyphers",
-      "path": "packs/cyphers",
-      "system": "cyphersystem",
-      "type": "Item",
-      "private": false,
-      "flags": {}
-    },
-    {
-      "label": "Vehículos",
-      "name": "vehicles",
-      "path": "packs/vehicles",
-      "system": "cyphersystem",
-      "type": "Actor",
-      "private": false,
-      "flags": {}
-    },
-    {
-      "label": "Armadura de Fantasía",
-      "name": "armor-fantasy",
-      "path": "packs/armor-fantasy",
-      "system": "cyphersystem",
-      "type": "Item",
-      "private": false,
-      "flags": {}
-    },
-    {
-      "label": "Artefactos de Fantasía",
-      "name": "artifacts-fantasy",
-      "path": "packs/artifacts-fantasy",
-      "system": "cyphersystem",
-      "type": "Item",
-      "private": false,
-      "flags": {}
-    },
-    {
-      "label": "Cyphers de Fantasía",
-      "name": "cyphers-fantasy",
-      "path": "packs/cyphers-fantasy",
-      "system": "cyphersystem",
-      "type": "Item",
-      "private": false,
-      "flags": {}
-    },
-    {
-      "label": "Equipo de Fantasía",
-      "name": "equipment-fantasy",
-      "path": "packs/equipment-fantasy",
-      "system": "cyphersystem",
-      "type": "Item",
-      "private": false,
-      "flags": {}
-    },
-    {
-      "label": "Armas de Fantasía",
-      "name": "weapons-fantasy",
-      "path": "packs/weapons-fantasy",
-      "system": "cyphersystem",
-      "type": "Item",
-      "private": false,
-      "flags": {}
-    },
-    {
-      "label": "Armadura Moderna",
-      "name": "armor-modern",
-      "path": "packs/armor-modern",
-      "system": "cyphersystem",
-      "type": "Item",
-      "private": false,
-      "flags": {}
-    },
-    {
-      "label": "Equipo Moderno",
-      "name": "equipment-modern",
-      "path": "packs/equipment-modern",
-      "system": "cyphersystem",
-      "type": "Item",
-      "private": false,
-      "flags": {}
-    },
-    {
-      "label": "Armas Modernas",
-      "name": "weapons-modern",
-      "path": "packs/weapons-modern",
-      "system": "cyphersystem",
-      "type": "Item",
-      "private": false,
-      "flags": {}
-    },
-    {
-      "label": "Armadura de Ciencia Ficción",
-      "name": "armor-sci-fi",
-      "path": "packs/armor-sci-fi",
-      "system": "cyphersystem",
-      "type": "Item",
-      "private": false,
-      "flags": {}
-    },
-    {
-      "label": "Artefactos de Ciencia Ficción",
-      "name": "artifacts-sci-fi",
-      "path": "packs/artifacts-sci-fi",
-      "system": "cyphersystem",
-      "type": "Item",
-      "private": false,
-      "flags": {}
-    },
-    {
-      "label": "Equipo de Ciencia Ficción",
-      "name": "equipment-sci-fi",
-      "path": "packs/equipment-sci-fi",
-      "system": "cyphersystem",
-      "type": "Item",
-      "private": false,
-      "flags": {}
-    },
-    {
-      "label": "Paquetes Posthumanos de Ciencia Ficción",
-      "name": "posthuman-packages-sci-fi",
-      "path": "packs/posthuman-packages-sci-fi",
-      "system": "cyphersystem",
-      "type": "Item",
-      "private": false,
-      "flags": {}
-    },
-    {
-      "label": "Armas de Ciencia Ficción",
-      "name": "weapons-sci-fi",
-      "path": "packs/weapons-sci-fi",
-      "system": "cyphersystem",
-      "type": "Item",
-      "private": false,
-      "flags": {}
-    },
-    {
-      "label": "Naves Espaciales",
-      "name": "starships",
-      "path": "packs/starships",
-      "system": "cyphersystem",
-      "type": "Actor",
-      "private": false,
-      "flags": {}
-    },
-    {
-      "label": "Artefactos de Horror",
-      "name": "artifacts-horror",
-      "path": "packs/artifacts-horror",
-      "system": "cyphersystem",
-      "type": "Item",
-      "private": false,
-      "flags": {}
-    },
-    {
-      "label": "Cyphers de Horror",
-      "name": "cyphers-horror",
-      "path": "packs/cyphers-horror",
-      "system": "cyphersystem",
-      "type": "Item",
-      "private": false,
-      "flags": {}
-    },
-    {
-      "label": "Artefactos de Superhéroes",
-      "name": "artifacts-superhero",
-      "path": "packs/artifacts-superhero",
-      "system": "cyphersystem",
-      "type": "Item",
-      "private": false,
-      "flags": {}
-    },
-    {
-      "label": "Cyphers de Refuerzo de Potencia",
-      "name": "cyphers-power-boost",
-      "path": "packs/cyphers-power-boost",
-      "system": "cyphersystem",
-      "type": "Item",
-      "private": false,
-      "flags": {}
-    },
-    {
-      "label": "Supervillanos",
-      "name": "supervillains",
-      "path": "packs/supervillains",
-      "system": "cyphersystem",
-      "type": "Actor",
-      "private": false,
-      "flags": {}
-    },
-    {
-      "label": "Mejoras de Poder",
-      "name": "power-shifts",
-      "path": "packs/power-shifts",
-      "system": "cyphersystem",
-      "type": "Item",
-      "private": false,
-      "flags": {}
-    },
-    {
-      "label": "Armadura Post-Apocalíptica",
-      "name": "armor-post-apocalyptic",
-      "path": "packs/armor-post-apocalyptic",
-      "system": "cyphersystem",
-      "type": "Item",
-      "private": false,
-      "flags": {}
-    },
-    {
-      "label": "Artefactos Post-Apocalípticos",
-      "name": "artifacts-post-apocalyptic",
-      "path": "packs/artifacts-post-apocalyptic",
-      "system": "cyphersystem",
-      "type": "Item",
-      "private": false,
-      "flags": {}
-    },
-    {
-      "label": "Equipo Post-Apocalíptico",
-      "name": "equipment-post-apocalyptic",
-      "path": "packs/equipment-post-apocalyptic",
-      "system": "cyphersystem",
-      "type": "Item",
-      "private": false,
-      "flags": {}
-    },
-    {
-      "label": "Armas Post-Apocalípticas",
-      "name": "weapons-post-apocalyptic",
-      "path": "packs/weapons-post-apocalyptic",
-      "system": "cyphersystem",
-      "type": "Item",
-      "private": false,
-      "flags": {}
-    },
-    {
-      "label": "Artefactos de Cuentos de Hadas",
-      "name": "artifacts-fairy-tale",
-      "path": "packs/artifacts-fairy-tale",
-      "system": "cyphersystem",
-      "type": "Item",
-      "private": false,
-      "flags": {}
-    },
-    {
-      "label": "Cyphers de Cuentos de Hadas",
-      "name": "cyphers-fairy-tale",
-      "path": "packs/cyphers-fairy-tale",
-      "system": "cyphersystem",
-      "type": "Item",
-      "private": false,
-      "flags": {}
-    },
-    {
-      "label": "Equipo de Cuentos de Hadas",
-      "name": "equipment-fairy-tale",
-      "path": "packs/equipment-fairy-tale",
-      "system": "cyphersystem",
-      "type": "Item",
-      "private": false,
-      "flags": {}
-    },
-    {
-      "label": "Criaturas",
-      "name": "creatures",
-      "path": "packs/creatures",
-      "system": "cyphersystem",
-      "type": "Actor",
-      "private": false,
-      "flags": {}
-    },
-    {
-      "label": "PNJs",
-      "name": "npcs",
-      "path": "packs/npcs",
-      "system": "cyphersystem",
-      "type": "Actor",
-      "private": false,
-      "flags": {}
-    },
-    {
-      "label": "Criaturas y PNJs Básicos",
-      "name": "basic-creatures-and-npcs",
-      "path": "packs/basic-creatures-and-npcs",
-      "system": "cyphersystem",
-      "type": "Actor",
-      "private": false,
-      "flags": {}
-    },
-    {
-      "label": "Libros de Reglas del Sistema Cypher",
-      "name": "cypher-journals",
-      "path": "packs/cypher-journals",
-      "system": "cyphersystem",
-      "type": "JournalEntry",
-      "private": false,
-      "flags": {}
-    },
-    {
-      "label": "Tablas Aleatorias del Sistema Cypher",
-      "name": "cypher-roll-tables",
-      "path": "packs/cypher-roll-tables",
-      "system": "cyphersystem",
-      "type": "RollTable",
-      "private": false,
-      "flags": {}
-    },
-    {
-      "label": "Descriptores",
-      "name": "descriptors",
-      "path": "packs/descriptors",
-      "system": "cyphersystem",
-      "type": "JournalEntry",
-      "private": false,
-      "flags": {}
-    },
-    {
-      "label": "Rasgos",
-      "name": "foci",
-      "path": "packs/foci",
-      "system": "cyphersystem",
-      "type": "JournalEntry",
-      "private": false,
-      "flags": {}
-    },
-    {
-      "label": "Tipos",
       "name": "types",
+      "label": "Tipos",
       "path": "packs/types",
-      "system": "cyphersystem",
       "type": "JournalEntry",
-      "private": false,
-      "flags": {}
+      "system": "cyphersystem",
+      "ownership": {
+        "PLAYER": "OBSERVER",
+        "ASSISTANT": "OWNER"
+      }
     },
     {
-      "label": "Aspectos",
       "name": "flavors",
+      "label": "Aspectos",
       "path": "packs/flavors",
-      "system": "cyphersystem",
       "type": "JournalEntry",
-      "private": false,
-      "flags": {}
+      "system": "cyphersystem",
+      "ownership": {
+        "PLAYER": "OBSERVER",
+        "ASSISTANT": "OWNER"
+      }
+    },
+    {
+      "name": "descriptors",
+      "label": "Descriptores",
+      "path": "packs/descriptors",
+      "type": "JournalEntry",
+      "system": "cyphersystem",
+      "ownership": {
+        "PLAYER": "OBSERVER",
+        "ASSISTANT": "OWNER"
+      }
+    },
+    {
+      "name": "foci",
+      "label": "Rasgos",
+      "path": "packs/foci",
+      "type": "JournalEntry",
+      "system": "cyphersystem",
+      "ownership": {
+        "PLAYER": "OBSERVER",
+        "ASSISTANT": "OWNER"
+      }
     }
-				
   ],
   "packFolders": [
     {
@@ -437,27 +590,33 @@
       "sorting": "m",
       "folders": [
         {
-          "name": "Libros de Reglas & Tablas Aleatorias",
+          "name": "Reglas y tablas aleatorias",
           "sorting": "m",
           "packs": [
             "cypher-journals",
             "cypher-roll-tables"
-          ]
+          ],
+          "folders": [],
+          "color": null
         },
         {
-          "name": "Creación de Personaje",
-          "sorting": "m",
+          "name": "Creación de personajes",
+          "sorting": "a",
           "packs": [
             "types",
+            "flavors",
             "descriptors",
             "foci",
-            "flavors",
             "abilities",
+            "cantrips",
             "descriptor-characteristics",
             "inabilities",
             "basic-skills",
-            "expanded-skills"
-          ]
+            "expanded-skills",
+            "mutations"
+          ],
+          "folders": [],
+          "color": null
         },
         {
           "name": "Criaturas y PNJs",
@@ -466,16 +625,29 @@
             "creatures",
             "npcs",
             "basic-creatures-and-npcs"
-          ]
+          ],
+          "folders": [],
+          "color": null
         },
         {
-          "name": "Todos los Géneros",
+          "name": "Cyphers genéricos",
           "sorting": "a",
           "packs": [
+            "cyphers"
+          ],
+          "folders": [],
+          "color": null
+        },
+        {
+          "name": "Munición y vehículos",
+          "sorting": "m",
+          "packs": [
             "ammo",
-            "cyphers",
-            "vehicles"
-          ]
+            "vehicles",
+            "starships"
+          ],
+          "folders": [],
+          "color": null
         },
         {
           "name": "Género: Fantasía",
@@ -486,7 +658,9 @@
             "cyphers-fantasy",
             "equipment-fantasy",
             "weapons-fantasy"
-          ]
+          ],
+          "folders": [],
+          "color": null
         },
         {
           "name": "Género: Moderno",
@@ -495,19 +669,33 @@
             "armor-modern",
             "equipment-modern",
             "weapons-modern"
-          ]
+          ],
+          "folders": [],
+          "color": null
         },
         {
-          "name": "Género: Ciencia Ficción",
+          "name": "Género: Fantasía moderna",
+          "sorting": "a",
+          "packs": [
+            "artifacts-modern-fantasy",
+            "cyphers-modern-fantasy",
+            "equipment-modern-fantasy"
+          ],
+          "folders": [],
+          "color": null
+        },
+        {
+          "name": "Género: Ciencia ficción",
           "sorting": "a",
           "packs": [
             "armor-sci-fi",
             "artifacts-sci-fi",
             "equipment-sci-fi",
             "posthuman-packages-sci-fi",
-            "weapons-sci-fi",
-            "starships"
-          ]
+            "weapons-sci-fi"
+          ],
+          "folders": [],
+          "color": null
         },
         {
           "name": "Género: Horror",
@@ -515,7 +703,9 @@
           "packs": [
             "artifacts-horror",
             "cyphers-horror"
-          ]
+          ],
+          "folders": [],
+          "color": null
         },
         {
           "name": "Género: Superhéroes",
@@ -525,28 +715,37 @@
             "cyphers-power-boost",
             "supervillains",
             "power-shifts"
-          ]
+          ],
+          "folders": [],
+          "color": null
         },
         {
-          "name": "Género: Post-Apocalíptico",
+          "name": "Género: Post-apocalíptico",
           "sorting": "a",
           "packs": [
             "armor-post-apocalyptic",
             "artifacts-post-apocalyptic",
+            "cyphers-post-apocalyptic",
             "equipment-post-apocalyptic",
             "weapons-post-apocalyptic"
-          ]
+          ],
+          "folders": [],
+          "color": null
         },
         {
-          "name": "Género: Cuentos de Hadas",
+          "name": "Género: Cuentos de hadas",
           "sorting": "a",
           "packs": [
             "artifacts-fairy-tale",
             "cyphers-fairy-tale",
             "equipment-fairy-tale"
-          ]
+          ],
+          "folders": [],
+          "color": null
         }
-      ]
+      ],
+      "color": null,
+      "packs": []
     }
   ]
 }

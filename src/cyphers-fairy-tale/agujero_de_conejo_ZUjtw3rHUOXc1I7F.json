@@ -1,0 +1,44 @@
+{
+  "name": "Agujero de conejo",
+  "type": "cypher",
+  "img": "systems/cyphersystem/icons/items/cypher.svg",
+  "system": {
+    "version": 2,
+    "description": "<p><strong>Nivel:</strong> 1d6</p><p><strong>Aspecto:</strong> Reloj de bolsillo con la esfera vacía</p><p><strong>Efecto:</strong> Colocando el reloj de bolsillo boca abajo en el suelo se crea una madriguera de conejo que va directamente a un lugar que el usuario indique. El usuario debe haber estado previamente en el lugar indicado, y debe entrar en la madriguera antes que nadie, idealmente saltando con los pies por delante. El agujero crece hasta alcanzar el tamaño adecuado para acomodar al usuario y a cualquiera que viaje con él. El viaje por el interior de la madriguera no es instantáneo, pero sí muy rápido: no dura más de un minuto y la sensación es muy parecida a la de subirse a un tobogán largo y sinuoso.</p><p>El agujero permanece abierto durante diez minutos, y es posible volver al punto de partida (pero a ningún otro lugar) saltando de nuevo con los pies por delante.</p>",
+    "archived": false,
+    "favorite": false,
+    "basic": {
+      "level": "1d6",
+      "type": [
+        2,
+        1
+      ],
+      "identified": true
+    },
+    "settings": {
+      "general": {
+        "nameUnidentified": ""
+      }
+    }
+  },
+  "effects": [],
+  "flags": {},
+  "_stats": {
+    "systemId": "cyphersystem",
+    "systemVersion": "3.0.0",
+    "coreVersion": "12.330",
+    "createdTime": 1685279582563,
+    "modifiedTime": 1723474151834,
+    "lastModifiedBy": "8a7UeBuE2Te4Qbf0",
+    "compendiumSource": null,
+    "duplicateSource": null
+  },
+  "_id": "ZUjtw3rHUOXc1I7F",
+  "folder": null,
+  "sort": 0,
+  "ownership": {
+    "default": 0,
+    "yThCrv1jSfPXOC2U": 3
+  },
+  "_key": "!items!ZUjtw3rHUOXc1I7F"
+}

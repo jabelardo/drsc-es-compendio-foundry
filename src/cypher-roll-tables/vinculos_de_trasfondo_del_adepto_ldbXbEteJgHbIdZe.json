@@ -1,0 +1,353 @@
+{
+  "name": "Vínculos de trasfondo del Adepto",
+  "img": "icons/svg/d20-grey.svg",
+  "description": "",
+  "results": [
+    {
+      "type": "text",
+      "weight": 1,
+      "range": [
+        1,
+        1
+      ],
+      "drawn": false,
+      "documentCollection": "",
+      "_id": "ExLNUjcO4kwJ14Tr",
+      "text": "Fuiste aprendiz de un Adepto respetado y temido por mucha gente. Ahora llevas su marca.",
+      "img": "icons/svg/d20-black.svg",
+      "documentId": null,
+      "flags": {},
+      "_key": "!tables.results!ldbXbEteJgHbIdZe.ExLNUjcO4kwJ14Tr"
+    },
+    {
+      "type": "text",
+      "weight": 1,
+      "range": [
+        2,
+        2
+      ],
+      "drawn": false,
+      "documentCollection": "",
+      "_id": "3EWcdzJ7qwPqpt88",
+      "text": "Estudiaste en una escuela infame por sus oscuros y siniestros instructores y graduados.",
+      "img": "icons/svg/d20-black.svg",
+      "documentId": null,
+      "flags": {},
+      "_key": "!tables.results!ldbXbEteJgHbIdZe.3EWcdzJ7qwPqpt88"
+    },
+    {
+      "type": "text",
+      "weight": 1,
+      "range": [
+        3,
+        3
+      ],
+      "drawn": false,
+      "documentCollection": "",
+      "_id": "3BABX4UEnfTmhURl",
+      "text": "Aprendiste tus habilidades en el templo de un dios desconocido. Sus sacerdotes y adoradores, aunque son pocos, respetan y admiran tu talento y potencial.",
+      "img": "icons/svg/d20-black.svg",
+      "documentId": null,
+      "flags": {},
+      "_key": "!tables.results!ldbXbEteJgHbIdZe.3BABX4UEnfTmhURl"
+    },
+    {
+      "type": "text",
+      "weight": 1,
+      "range": [
+        4,
+        4
+      ],
+      "drawn": false,
+      "documentCollection": "",
+      "_id": "SGUgAj2sajH7mxgx",
+      "text": "Mientras viajabas solo, salvaste la vida de una persona poderosa. Está en deuda contigo.",
+      "img": "icons/svg/d20-black.svg",
+      "documentId": null,
+      "flags": {},
+      "_key": "!tables.results!ldbXbEteJgHbIdZe.SGUgAj2sajH7mxgx"
+    },
+    {
+      "type": "text",
+      "weight": 1,
+      "range": [
+        5,
+        5
+      ],
+      "drawn": false,
+      "documentCollection": "",
+      "_id": "0cTnoNoGpA6IoqE3",
+      "text": "Tu madre fue una poderosa Adepta mientras vivió, útil para muchos lugareños. Te ven con buenos ojos, pero también esperan mucho de ti.",
+      "img": "icons/svg/d20-black.svg",
+      "documentId": null,
+      "flags": {},
+      "_key": "!tables.results!ldbXbEteJgHbIdZe.0cTnoNoGpA6IoqE3"
+    },
+    {
+      "type": "text",
+      "weight": 1,
+      "range": [
+        6,
+        6
+      ],
+      "drawn": false,
+      "documentCollection": "",
+      "_id": "KeX9WlbIgk3C1iZy",
+      "text": "Debes dinero a varias personas y no tienes fondos para pagar tus deudas.",
+      "img": "icons/svg/d20-black.svg",
+      "documentId": null,
+      "flags": {},
+      "_key": "!tables.results!ldbXbEteJgHbIdZe.KeX9WlbIgk3C1iZy"
+    },
+    {
+      "type": "text",
+      "weight": 1,
+      "range": [
+        7,
+        7
+      ],
+      "drawn": false,
+      "documentCollection": "",
+      "_id": "Q3Um71QQeNihXBLF",
+      "text": "Fracasaste bochornosamente en tus estudios iniciales con un profesor. Ahora sigues por tu cuenta.",
+      "img": "icons/svg/d20-black.svg",
+      "documentId": null,
+      "flags": {},
+      "_key": "!tables.results!ldbXbEteJgHbIdZe.Q3Um71QQeNihXBLF"
+    },
+    {
+      "type": "text",
+      "weight": 1,
+      "range": [
+        8,
+        8
+      ],
+      "drawn": false,
+      "documentCollection": "",
+      "_id": "IMr0SQtEgL38jLdI",
+      "text": "Aprendiste tus habilidades más rápido de lo que nunca habían visto tus profesores. Las autoridades se dieron cuenta y están prestando mucha atención.",
+      "img": "icons/svg/d20-black.svg",
+      "documentId": null,
+      "flags": {},
+      "_key": "!tables.results!ldbXbEteJgHbIdZe.IMr0SQtEgL38jLdI"
+    },
+    {
+      "type": "text",
+      "weight": 1,
+      "range": [
+        9,
+        9
+      ],
+      "drawn": false,
+      "documentCollection": "",
+      "_id": "mZ77YqmfkifZLDHU",
+      "text": "Mataste a un conocido criminal en defensa propia, ganándote el respeto de muchos y la enemistad de unos individuos peligrosos.",
+      "img": "icons/svg/d20-black.svg",
+      "documentId": null,
+      "flags": {},
+      "_key": "!tables.results!ldbXbEteJgHbIdZe.mZ77YqmfkifZLDHU"
+    },
+    {
+      "type": "text",
+      "weight": 1,
+      "range": [
+        10,
+        10
+      ],
+      "drawn": false,
+      "documentCollection": "",
+      "_id": "ofeEgmxSsAPa1oo5",
+      "text": "Te entrenaste como Guerrero, pero tus predilecciones de Adepto te llevaron finalmente por un camino diferente. Tus antiguos compañeros no te entienden, pero te respetan.",
+      "img": "icons/svg/d20-black.svg",
+      "documentId": null,
+      "flags": {},
+      "_key": "!tables.results!ldbXbEteJgHbIdZe.ofeEgmxSsAPa1oo5"
+    },
+    {
+      "type": "text",
+      "weight": 1,
+      "range": [
+        11,
+        11
+      ],
+      "drawn": false,
+      "documentCollection": "",
+      "_id": "iU7801uvIFKrwIHc",
+      "text": "Mientras estudiabas para ser Adepto, trabajaste como asistente en un banco, haciéndote amigo del dueño y de la clientela.",
+      "img": "icons/svg/d20-black.svg",
+      "documentId": null,
+      "flags": {},
+      "_key": "!tables.results!ldbXbEteJgHbIdZe.iU7801uvIFKrwIHc"
+    },
+    {
+      "type": "text",
+      "weight": 1,
+      "range": [
+        12,
+        12
+      ],
+      "drawn": false,
+      "documentCollection": "",
+      "_id": "MF13qUuZqZiW2F0k",
+      "text": "Tu familia es propietaria de un gran viñedo cercano conocido por todos por su buen vino y la honradez de sus negocios.",
+      "img": "icons/svg/d20-black.svg",
+      "documentId": null,
+      "flags": {},
+      "_key": "!tables.results!ldbXbEteJgHbIdZe.MF13qUuZqZiW2F0k"
+    },
+    {
+      "type": "text",
+      "weight": 1,
+      "range": [
+        13,
+        13
+      ],
+      "drawn": false,
+      "documentCollection": "",
+      "_id": "06T5rYZ8HhxRulpz",
+      "text": "Te entrenaste durante un tiempo con un grupo de Adeptos influyentes, y todavía te miran con cariño.",
+      "img": "icons/svg/d20-black.svg",
+      "documentId": null,
+      "flags": {},
+      "_key": "!tables.results!ldbXbEteJgHbIdZe.06T5rYZ8HhxRulpz"
+    },
+    {
+      "type": "text",
+      "weight": 1,
+      "range": [
+        14,
+        14
+      ],
+      "drawn": false,
+      "documentCollection": "",
+      "_id": "OCR3O1lw7p0fPcas",
+      "text": "Trabajaste en los jardines del palacio de un noble influyente o de una persona rica. No se acuerdan de ti, pero te hiciste amigo de su joven hija.",
+      "img": "icons/svg/d20-black.svg",
+      "documentId": null,
+      "flags": {},
+      "_key": "!tables.results!ldbXbEteJgHbIdZe.OCR3O1lw7p0fPcas"
+    },
+    {
+      "type": "text",
+      "weight": 1,
+      "range": [
+        15,
+        15
+      ],
+      "drawn": false,
+      "documentCollection": "",
+      "_id": "O3UFPqjlb5JA6RYu",
+      "text": "Un experimento que realizaste en el pasado salió terriblemente mal. Los lugareños te recuerdan como un individuo peligroso y temerario.",
+      "img": "icons/svg/d20-black.svg",
+      "documentId": null,
+      "flags": {},
+      "_key": "!tables.results!ldbXbEteJgHbIdZe.O3UFPqjlb5JA6RYu"
+    },
+    {
+      "type": "text",
+      "weight": 1,
+      "range": [
+        16,
+        16
+      ],
+      "drawn": false,
+      "documentCollection": "",
+      "_id": "qbquMte0D71FqtsL",
+      "text": "Vienes de un lugar lejano donde eras bien conocido y apreciado, pero aquí la gente te trata con recelo.",
+      "img": "icons/svg/d20-black.svg",
+      "documentId": null,
+      "flags": {},
+      "_key": "!tables.results!ldbXbEteJgHbIdZe.qbquMte0D71FqtsL"
+    },
+    {
+      "type": "text",
+      "weight": 1,
+      "range": [
+        17,
+        17
+      ],
+      "drawn": false,
+      "documentCollection": "",
+      "_id": "PIPDLy6XrTeDQEYP",
+      "text": "La gente que conoces parece intimidarse por la extraña marca de nacimiento que tienes en la cara.",
+      "img": "icons/svg/d20-black.svg",
+      "documentId": null,
+      "flags": {},
+      "_key": "!tables.results!ldbXbEteJgHbIdZe.PIPDLy6XrTeDQEYP"
+    },
+    {
+      "type": "text",
+      "weight": 1,
+      "range": [
+        18,
+        18
+      ],
+      "drawn": false,
+      "documentCollection": "",
+      "_id": "D4Xf6SL3gWGReL7x",
+      "text": "Tu mejor amigo también es un Adepto. Tú y tu amigo comparten fácilmente descubrimientos y secretos.",
+      "img": "icons/svg/d20-black.svg",
+      "documentId": null,
+      "flags": {},
+      "_key": "!tables.results!ldbXbEteJgHbIdZe.D4Xf6SL3gWGReL7x"
+    },
+    {
+      "type": "text",
+      "weight": 1,
+      "range": [
+        19,
+        19
+      ],
+      "drawn": false,
+      "documentCollection": "",
+      "_id": "dLZOyd0VlztRRcwP",
+      "text": "Conoces muy bien a un comerciante local. Como le das tanto negocio, te ofrece descuentos y un trato especial.",
+      "img": "icons/svg/d20-black.svg",
+      "documentId": null,
+      "flags": {},
+      "_key": "!tables.results!ldbXbEteJgHbIdZe.dLZOyd0VlztRRcwP"
+    },
+    {
+      "type": "text",
+      "weight": 1,
+      "range": [
+        20,
+        20
+      ],
+      "drawn": false,
+      "documentCollection": "",
+      "_id": "n3c24ZqQ1Gx0nhMa",
+      "text": "Perteneces a un club social secreto que se reúne mensualmente para beber y hablar.",
+      "img": "icons/svg/d20-black.svg",
+      "documentId": null,
+      "flags": {},
+      "_key": "!tables.results!ldbXbEteJgHbIdZe.n3c24ZqQ1Gx0nhMa"
+    }
+  ],
+  "formula": "1d20",
+  "replacement": true,
+  "displayRoll": true,
+  "ownership": {
+    "default": 0,
+    "rLeavHPrdkq6xjNt": 3
+  },
+  "flags": {
+    "core": {
+      "sourceId": "RollTable.ELYCsym529FWArbK"
+    }
+  },
+  "_stats": {
+    "systemId": "cyphersystem",
+    "systemVersion": "2.6.2",
+    "coreVersion": "12.328",
+    "createdTime": 1666782544194,
+    "modifiedTime": 1685560143912,
+    "lastModifiedBy": "7luxagQiisUFvSQn",
+    "compendiumSource": "RollTable.ELYCsym529FWArbK",
+    "duplicateSource": null
+  },
+  "folder": "msIaT39hNVlursoR",
+  "sort": 100000,
+  "_id": "ldbXbEteJgHbIdZe",
+  "_key": "!tables!ldbXbEteJgHbIdZe"
+}

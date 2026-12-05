@@ -1,0 +1,63 @@
+{
+  "_id": "tgS72E10jiPF3Dm3",
+  "name": "Compañero bicho",
+  "type": "ability",
+  "img": "systems/cyphersystem/icons/items/ability.svg",
+  "effects": [],
+  "folder": null,
+  "sort": 0,
+  "flags": {
+    "core": {
+      "sourceId": "Compendium.drsc-es-compendio-foundry.abilities.tgS72E10jiPF3Dm3"
+    }
+  },
+  "system": {
+    "version": 2,
+    "description": "<p>Una criatura de nivel 1 te acompaña y sigue tus instrucciones. Esta criatura no es más grande que un gato grande (unos 9 kg [20 libras]) y normalmente es alguna especie domestica. Tú y el DJ deben concretar los detalles de tu criatura, y probablemente harás tiradas por ella en combate o cuando ella realice acciones. La criatura acompañante actúa en tu turno. Como criatura de nivel 1, tiene un número objetivo de 3 y 3 de salud, e inflige 1 punto de daño. Su movimiento se basa en su tipo de criatura (aviar, nadador, etc). Si tu compañero criatura muere, puedes buscar en un entorno urbano o salvaje durante 1d6 días para encontrar uno nuevo. Capacitador.</p><blockquote><p><strong>Nota del editor:</strong> El DJ podría considerar que un @UUID[Compendium.drsc-es-compendio-foundry.abilities.Item.tgS72E10jiPF3Dm3]{compañero bicho} es un @UUID[Compendium.drsc-es-compendio-foundry.cypher-journals.JournalEntry.3S85Pxr5FiW7wzx7.JournalEntryPage.PUmIe8EzftMq2KRm]{seguidor}.</p></blockquote>",
+    "archived": false,
+    "favorite": false,
+    "settings": {
+      "rollButton": {
+        "pool": "Pool",
+        "skill": "Practiced",
+        "assets": 0,
+        "effort1": 0,
+        "effort2": 0,
+        "effort3": 0,
+        "stepModifier": "eased",
+        "additionalSteps": 0,
+        "additionalCost": 0,
+        "damage": 0,
+        "damagePerLOE": 3,
+        "teen": "",
+        "bonus": 0,
+        "macroUuid": "",
+        "macroExecuteAsGM": false
+      },
+      "general": {
+        "sorting": "Ability",
+        "spellTier": "low",
+        "unmaskedForm": "Mask"
+      }
+    },
+    "basic": {
+      "cost": "0",
+      "pool": "Pool"
+    }
+  },
+  "ownership": {
+    "default": 0,
+    "k2TkElLx959B0lm5": 3
+  },
+  "_stats": {
+    "systemId": "cyphersystem",
+    "systemVersion": "2.0.0-a1",
+    "coreVersion": "12.328",
+    "createdTime": null,
+    "modifiedTime": 1664959715623,
+    "lastModifiedBy": "rLeavHPrdkq6xjNt",
+    "compendiumSource": "Compendium.drsc-es-compendio-foundry.abilities.tgS72E10jiPF3Dm3",
+    "duplicateSource": null
+  },
+  "_key": "!items!tgS72E10jiPF3Dm3"
+}

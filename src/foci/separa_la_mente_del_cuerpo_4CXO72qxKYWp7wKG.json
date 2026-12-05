@@ -1,0 +1,41 @@
+{
+  "name": "Separa la mente del cuerpo",
+  "_id": "4CXO72qxKYWp7wKG",
+  "folder": null,
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {},
+  "categories": [],
+  "_key": "!journal!4CXO72qxKYWp7wKG",
+  "pages": [
+    {
+      "name": "Separa la mente del cuerpo",
+      "type": "text",
+      "_id": "VM76AH0SUnltj5aw",
+      "sort": 0,
+      "title": {
+        "show": true,
+        "level": 1
+      },
+      "image": {},
+      "text": {
+        "format": 1,
+        "content": "<p>@focus</p><p>@UUID[Compendium.drsc-es-compendio-foundry.cypher-journals.JournalEntry.HU5p27cbP2MeMvJY.JournalEntryPage.nxYVZSGZckumsTup]{Separa la mente del cuerpo}</p><p>Puedes proyectar tu mente fuera del cuerpo para ver lugares lejanos y conocer secretos que de otro modo permanecerían ocultos.</p><p>@ability @Compendium[drsc-es-compendio-foundry.abilities.WgjatSOUT6pT02A7] @tier 1</p><p>@ability @Compendium[drsc-es-compendio-foundry.abilities.oTDJtTDkwxr5uSfU] @tier 2</p><p>@ability @Compendium[drsc-es-compendio-foundry.abilities.9sfX1SGtcQ17Uiny] @tier 2</p><p>Elige uno de:</p><p>@ability @Compendium[drsc-es-compendio-foundry.abilities.6X3BDWzVKsWltrtY] @tier 3</p><p>@ability @Compendium[drsc-es-compendio-foundry.abilities.Mu5knvNfGyaeaiTB] @tier 3</p><p>@ability @Compendium[drsc-es-compendio-foundry.abilities.bzy1KzO0oPmZGu2b] @tier 4</p><p>@ability @Compendium[drsc-es-compendio-foundry.abilities.miR0d91lKIfmBGdO] @tier 5</p><p>Elige uno de:</p><p>@ability @Compendium[drsc-es-compendio-foundry.abilities.lL7QywDGOszTIJCE] @tier 6</p><p>@ability @Compendium[drsc-es-compendio-foundry.abilities.eblwQ80CBlBdeUp5] @tier 6</p>",
+        "markdown": ""
+      },
+      "video": {
+        "controls": true,
+        "volume": 0.5
+      },
+      "src": null,
+      "system": {},
+      "ownership": {
+        "default": -1
+      },
+      "flags": {},
+      "_key": "!journal.pages!4CXO72qxKYWp7wKG.VM76AH0SUnltj5aw"
+    }
+  ]
+}

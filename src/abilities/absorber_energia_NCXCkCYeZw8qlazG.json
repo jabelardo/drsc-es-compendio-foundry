@@ -1,0 +1,63 @@
+{
+  "_id": "NCXCkCYeZw8qlazG",
+  "name": "Absorber energía",
+  "type": "ability",
+  "img": "systems/cyphersystem/icons/items/ability.svg",
+  "effects": [],
+  "folder": null,
+  "sort": 0,
+  "flags": {
+    "core": {
+      "sourceId": "Compendium.drsc-es-compendio-foundry.abilities.NCXCkCYeZw8qlazG"
+    }
+  },
+  "system": {
+    "version": 2,
+    "description": "<p>Tocas un objeto y absorbes su energía. Si tocas un Cypher manifiesto, lo inutilizas. Si tocas un artefacto, tira para agotarlo. Si tocas otro tipo de máquina o dispositivo con energía, el DJ determina si su energía está totalmente agotada. En cualquier caso, absorbes la energía del objeto tocado y recuperas 1d10 puntos de Intelecto. Si esto te da más Intelecto que el máximo de tu Reserva, los puntos extra se pierden y debes hacer una tirada de Defensa por Vigor. La dificultad de la tirada es igual al número de puntos por encima de tu máximo que hayas absorbido. Si fallas la tirada, recibes 5 puntos de daño y no puedes actuar durante una ronda. Puedes utilizar esta capacidad como acción de defensa cuando seas el objetivo de una capacidad entrante. Al hacerlo, cancelas la capacidad entrante y absorbes la energía como si fuera un dipositivo. Acción.</p>",
+    "archived": false,
+    "favorite": false,
+    "settings": {
+      "rollButton": {
+        "pool": "Pool",
+        "skill": "Practiced",
+        "assets": "0",
+        "effort1": "0",
+        "effort2": "0",
+        "effort3": "0",
+        "stepModifier": "eased",
+        "additionalSteps": "0",
+        "additionalCost": 0,
+        "damage": "0",
+        "damagePerLOE": "3",
+        "teen": "",
+        "bonus": "0",
+        "macroUuid": "",
+        "macroExecuteAsGM": false
+      },
+      "general": {
+        "sorting": "Ability",
+        "spellTier": "low",
+        "unmaskedForm": "Mask"
+      }
+    },
+    "basic": {
+      "cost": "7",
+      "pool": "Intellect"
+    }
+  },
+  "ownership": {
+    "default": 0,
+    "k2TkElLx959B0lm5": 3
+  },
+  "_stats": {
+    "systemId": "cyphersystem",
+    "systemVersion": "2.0.0-a1",
+    "coreVersion": "12.328",
+    "createdTime": null,
+    "modifiedTime": 1664959712575,
+    "lastModifiedBy": "rLeavHPrdkq6xjNt",
+    "compendiumSource": "Compendium.drsc-es-compendio-foundry.abilities.NCXCkCYeZw8qlazG",
+    "duplicateSource": null
+  },
+  "_key": "!items!NCXCkCYeZw8qlazG"
+}

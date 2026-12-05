@@ -1,0 +1,41 @@
+{
+  "name": "Recuerda el pasado",
+  "_id": "Fola20Hg8ao0g3LV",
+  "folder": null,
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {},
+  "categories": [],
+  "_key": "!journal!Fola20Hg8ao0g3LV",
+  "pages": [
+    {
+      "name": "Recuerda el pasado",
+      "type": "text",
+      "_id": "gTEIhTWnTvwjlOoc",
+      "sort": 0,
+      "title": {
+        "show": true,
+        "level": 1
+      },
+      "image": {},
+      "text": {
+        "format": 1,
+        "content": "<p>@focus</p><p>@UUID[Compendium.drsc-es-compendio-foundry.cypher-journals.JournalEntry.HU5p27cbP2MeMvJY.JournalEntryPage.RgsbxJBE64FDX8fC]{Recuerda el pasado}</p><p>Eres un estudioso de los tiempos de antes. Quizá porque creciste en las ruinas de una vieja biblioteca y lo leíste todo por afición, porque encontraste una IA archivera amistosa que te enseñó cómo eran las cosas, porque eres longevo y ya vivías antes del apocalipsis, o porque tienes un recuerdo profundo del mundo antes del fin por algún otro motivo. Ese conocimiento te da aprecio por los tiempos de antes y un punto de vista del que carecen muchos otros supervivientes, que te beneficia dentro y alrededor de las ruinas. Puedes encontrar cosas que otros no sabrían buscar, y recoger frutos del pasado que de otro modo quedarían sin cosechar.</p><p><strong>Equipo adicional:</strong> Un libro sobre un tema técnico, como fontanería, carpintería, electrónica o física; te da un recurso en una tarea relacionada si dedicas antes diez minutos a hojearlo.</p><p><strong>Conexión:</strong> Elige una de las siguientes, o una de las @UUID[Compendium.drsc-es-compendio-foundry.cypher-journals.JournalEntry.HU5p27cbP2MeMvJY.JournalEntryPage.j3jT3E4N9w3FCeaw]{conexiones del rasgo}.</p><p>1. Elige a otro PJ. Te recuerda a alguien a quien conociste o de quien aprendiste algo en el pasado, ya sea por su aspecto o por su forma de actuar, y eso fue lo que primero te atrajo de él.</p><p>2. Elige a otro PJ. Le salvaste la vida porque lo encontraste atrapado en unas ruinas de los tiempos de antes y sabías cuál era la mejor forma de liberarlo.</p><p>3. Elige a otro PJ. Estabas perdido en plena naturaleza, más allá de las ruinas, pero se cruzó contigo y te salvó la vida.</p><p>4. Elige a otro PJ. Este personaje viene del mismo lugar que tú, y se conocían de niños.</p><p>@ability @Compendium[drsc-es-compendio-foundry.abilities.ZOfmWQFbwSJQB4wm] @tier 1</p><p>@ability @Compendium[drsc-es-compendio-foundry.abilities.eEGFknWQZUBNXn99] @tier 1</p><p>@ability @Compendium[drsc-es-compendio-foundry.abilities.6govZ5qca0kocdyO] @tier 2</p><p>@ability @Compendium[drsc-es-compendio-foundry.abilities.KhHU1BKO3pdkSQlB] @tier 2</p><p>Elige uno de:</p><p>@ability @Compendium[drsc-es-compendio-foundry.abilities.ka5VA9XBi4OTnKVa] @tier 3</p><p>@ability @Compendium[drsc-es-compendio-foundry.abilities.7S9BgX0s5EtXb7Oh] @tier 3</p><p>@ability @Compendium[drsc-es-compendio-foundry.abilities.uhC4ubTGfhkNvIMX] @tier 4</p><p>@ability @Compendium[drsc-es-compendio-foundry.abilities.NaqoExT72j3xkWp3] @tier 5</p><p>Elige uno de:</p><p>@ability @Compendium[drsc-es-compendio-foundry.abilities.HHQzosgWahaIYPwk] @tier 6</p><p>@ability @Compendium[drsc-es-compendio-foundry.abilities.CtRvLxfUlCynJv1B] @tier 6</p><p>@ability @Compendium[drsc-es-compendio-foundry.abilities.NAJG6kZhyOpM3o8Y] @tier 6</p>",
+        "markdown": ""
+      },
+      "video": {
+        "controls": true,
+        "volume": 0.5
+      },
+      "src": null,
+      "system": {},
+      "ownership": {
+        "default": -1
+      },
+      "flags": {},
+      "_key": "!journal.pages!Fola20Hg8ao0g3LV.gTEIhTWnTvwjlOoc"
+    }
+  ]
+}

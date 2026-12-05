@@ -1,0 +1,353 @@
+{
+  "name": "Vínculos de trasfondo del Orador",
+  "img": "icons/svg/d20-grey.svg",
+  "description": "",
+  "results": [
+    {
+      "type": "text",
+      "weight": 1,
+      "range": [
+        1,
+        1
+      ],
+      "drawn": false,
+      "documentCollection": "",
+      "_id": "gnHQkKsHiNF6o1qC",
+      "text": "Uno de tus padres fue un famoso animador en sus primeros años y esperaba que tú destacaras en el mismo medio.",
+      "img": "icons/svg/d20-black.svg",
+      "documentId": null,
+      "flags": {},
+      "_key": "!tables.results!zDo6fnblxkAjzvc3.gnHQkKsHiNF6o1qC"
+    },
+    {
+      "type": "text",
+      "weight": 1,
+      "range": [
+        2,
+        2
+      ],
+      "drawn": false,
+      "documentCollection": "",
+      "_id": "JjsSAWnkD7wggvmG",
+      "text": "Cuando eras adolescente, uno de tus hermanos desapareció y se le dio por muerto. El shock desgarró a tu familia, y es algo que nunca has superado.",
+      "img": "icons/svg/d20-black.svg",
+      "documentId": null,
+      "flags": {},
+      "_key": "!tables.results!zDo6fnblxkAjzvc3.JjsSAWnkD7wggvmG"
+    },
+    {
+      "type": "text",
+      "weight": 1,
+      "range": [
+        3,
+        3
+      ],
+      "drawn": false,
+      "documentCollection": "",
+      "_id": "EqJs4gxBlkqevH3i",
+      "text": "Fuiste introducido en una sociedad secreta que dice tener y proteger el conocimiento esotérico que se opone a las fuerzas del mal.",
+      "img": "icons/svg/d20-black.svg",
+      "documentId": null,
+      "flags": {},
+      "_key": "!tables.results!zDo6fnblxkAjzvc3.EqJs4gxBlkqevH3i"
+    },
+    {
+      "type": "text",
+      "weight": 1,
+      "range": [
+        4,
+        4
+      ],
+      "drawn": false,
+      "documentCollection": "",
+      "_id": "p26ZV06cxZozpLkf",
+      "text": "Perdiste a uno de tus padres por culpa del alcoholismo. Puede que aún esté vivo, pero te será difícil encontrar el perdón.",
+      "img": "icons/svg/d20-black.svg",
+      "documentId": null,
+      "flags": {},
+      "_key": "!tables.results!zDo6fnblxkAjzvc3.p26ZV06cxZozpLkf"
+    },
+    {
+      "type": "text",
+      "weight": 1,
+      "range": [
+        5,
+        5
+      ],
+      "drawn": false,
+      "documentCollection": "",
+      "_id": "o7TscYcl9rKCLLLb",
+      "text": "No recuerdas nada de lo que te ocurrió antes de los 18 años.",
+      "img": "icons/svg/d20-black.svg",
+      "documentId": null,
+      "flags": {},
+      "_key": "!tables.results!zDo6fnblxkAjzvc3.o7TscYcl9rKCLLLb"
+    },
+    {
+      "type": "text",
+      "weight": 1,
+      "range": [
+        6,
+        6
+      ],
+      "drawn": false,
+      "documentCollection": "",
+      "_id": "qysejTf9UeZa3NSp",
+      "text": "Tus abuelos te criaron en una granja alejada de los bulliciosos centros urbanos. Te gusta pensar que la instrucción que te dieron te preparó para todo.",
+      "img": "icons/svg/d20-black.svg",
+      "documentId": null,
+      "flags": {},
+      "_key": "!tables.results!zDo6fnblxkAjzvc3.qysejTf9UeZa3NSp"
+    },
+    {
+      "type": "text",
+      "weight": 1,
+      "range": [
+        7,
+        7
+      ],
+      "drawn": false,
+      "documentCollection": "",
+      "_id": "lBdOIRWvEZFnnfcS",
+      "text": "Como huérfano, tuviste una infancia difícil y tu entrada en la vida adulta fue un reto.",
+      "img": "icons/svg/d20-black.svg",
+      "documentId": null,
+      "flags": {},
+      "_key": "!tables.results!zDo6fnblxkAjzvc3.lBdOIRWvEZFnnfcS"
+    },
+    {
+      "type": "text",
+      "weight": 1,
+      "range": [
+        8,
+        8
+      ],
+      "drawn": false,
+      "documentCollection": "",
+      "_id": "YhJIiVGMHqaesPD4",
+      "text": "Creciste en la pobreza extrema, entre delincuentes. Todavía tienes algunas conexiones con tu antiguo barrio.",
+      "img": "icons/svg/d20-black.svg",
+      "documentId": null,
+      "flags": {},
+      "_key": "!tables.results!zDo6fnblxkAjzvc3.YhJIiVGMHqaesPD4"
+    },
+    {
+      "type": "text",
+      "weight": 1,
+      "range": [
+        9,
+        9
+      ],
+      "drawn": false,
+      "documentCollection": "",
+      "_id": "zbFfFku7flreoesW",
+      "text": "En el pasado serviste como enviado de una persona poderosa e influyente, y todavía te ve con buenos ojos.",
+      "img": "icons/svg/d20-black.svg",
+      "documentId": null,
+      "flags": {},
+      "_key": "!tables.results!zDo6fnblxkAjzvc3.zbFfFku7flreoesW"
+    },
+    {
+      "type": "text",
+      "weight": 1,
+      "range": [
+        10,
+        10
+      ],
+      "drawn": false,
+      "documentCollection": "",
+      "_id": "nQFjNQRJLOkw0vS0",
+      "text": "Tienes un rival molesto que siempre parece interponerse en tu camino o frustrar tus planes.",
+      "img": "icons/svg/d20-black.svg",
+      "documentId": null,
+      "flags": {},
+      "_key": "!tables.results!zDo6fnblxkAjzvc3.nQFjNQRJLOkw0vS0"
+    },
+    {
+      "type": "text",
+      "weight": 1,
+      "range": [
+        11,
+        11
+      ],
+      "drawn": false,
+      "documentCollection": "",
+      "_id": "Am8D30PhZkKpU9mT",
+      "text": "Te has ganado el puesto de portavoz de una organización o empresa de cierta importancia.",
+      "img": "icons/svg/d20-black.svg",
+      "documentId": null,
+      "flags": {},
+      "_key": "!tables.results!zDo6fnblxkAjzvc3.Am8D30PhZkKpU9mT"
+    },
+    {
+      "type": "text",
+      "weight": 1,
+      "range": [
+        12,
+        12
+      ],
+      "drawn": false,
+      "documentCollection": "",
+      "_id": "lco045RTT22F2t3w",
+      "text": "Tus vecinos fueron asesinados y el misterio sigue sin resolverse.",
+      "img": "icons/svg/d20-black.svg",
+      "documentId": null,
+      "flags": {},
+      "_key": "!tables.results!zDo6fnblxkAjzvc3.lco045RTT22F2t3w"
+    },
+    {
+      "type": "text",
+      "weight": 1,
+      "range": [
+        13,
+        13
+      ],
+      "drawn": false,
+      "documentCollection": "",
+      "_id": "YNNBBNXEiZHq68Gw",
+      "text": "Has viajado mucho y durante ese tiempo has acumulado una buena colección de recuerdos extraños.",
+      "img": "icons/svg/d20-black.svg",
+      "documentId": null,
+      "flags": {},
+      "_key": "!tables.results!zDo6fnblxkAjzvc3.YNNBBNXEiZHq68Gw"
+    },
+    {
+      "type": "text",
+      "weight": 1,
+      "range": [
+        14,
+        14
+      ],
+      "drawn": false,
+      "documentCollection": "",
+      "_id": "mGW64po7sZbSzKdB",
+      "text": "Tu novia de la infancia terminó liándose con tu mejor amigo (ahora tu ex mejor amigo).",
+      "img": "icons/svg/d20-black.svg",
+      "documentId": null,
+      "flags": {},
+      "_key": "!tables.results!zDo6fnblxkAjzvc3.mGW64po7sZbSzKdB"
+    },
+    {
+      "type": "text",
+      "weight": 1,
+      "range": [
+        15,
+        15
+      ],
+      "drawn": false,
+      "documentCollection": "",
+      "_id": "4I4dZ3uAQxYROOUM",
+      "text": "Formas parte de una minoría denostada, pero trabajas para llamar la atención de la opinión pública sobre la injusticia de tu condición.",
+      "img": "icons/svg/d20-black.svg",
+      "documentId": null,
+      "flags": {},
+      "_key": "!tables.results!zDo6fnblxkAjzvc3.4I4dZ3uAQxYROOUM"
+    },
+    {
+      "type": "text",
+      "weight": 1,
+      "range": [
+        16,
+        16
+      ],
+      "drawn": false,
+      "documentCollection": "",
+      "_id": "Km10nlab142YA33v",
+      "text": "Eres copropietario de un bar local, en el que eres una especie de genio en la creación de cócteles especiales.",
+      "img": "icons/svg/d20-black.svg",
+      "documentId": null,
+      "flags": {},
+      "_key": "!tables.results!zDo6fnblxkAjzvc3.Km10nlab142YA33v"
+    },
+    {
+      "type": "text",
+      "weight": 1,
+      "range": [
+        17,
+        17
+      ],
+      "drawn": false,
+      "documentCollection": "",
+      "_id": "kwXAEfr0YmPZ6H33",
+      "text": "Una vez dirigiste un timo que estafó a gente importante, y ellos quieren vengarse.",
+      "img": "icons/svg/d20-black.svg",
+      "documentId": null,
+      "flags": {},
+      "_key": "!tables.results!zDo6fnblxkAjzvc3.kwXAEfr0YmPZ6H33"
+    },
+    {
+      "type": "text",
+      "weight": 1,
+      "range": [
+        18,
+        18
+      ],
+      "drawn": false,
+      "documentCollection": "",
+      "_id": "A5V4E955W7Cqt83W",
+      "text": "Solías actuar en un teatro ambulante, y te recuerdan con cariño (al igual que la gente de los lugares que visitaste).",
+      "img": "icons/svg/d20-black.svg",
+      "documentId": null,
+      "flags": {},
+      "_key": "!tables.results!zDo6fnblxkAjzvc3.A5V4E955W7Cqt83W"
+    },
+    {
+      "type": "text",
+      "weight": 1,
+      "range": [
+        19,
+        19
+      ],
+      "drawn": false,
+      "documentCollection": "",
+      "_id": "1tbjNUQGGBoVnvph",
+      "text": "Tienes una relación sentimental con alguien de la política local.",
+      "img": "icons/svg/d20-black.svg",
+      "documentId": null,
+      "flags": {},
+      "_key": "!tables.results!zDo6fnblxkAjzvc3.1tbjNUQGGBoVnvph"
+    },
+    {
+      "type": "text",
+      "weight": 1,
+      "range": [
+        20,
+        20
+      ],
+      "drawn": false,
+      "documentCollection": "",
+      "_id": "AEiuoh1Svn1MHUFM",
+      "text": "Hay alguien ahí fuera que intenta hacerse pasar por ti, utilizando tu identidad, a menudo con fines nefastos. Nunca has conocido al culpable, pero seguro que te gustaría.",
+      "img": "icons/svg/d20-black.svg",
+      "documentId": null,
+      "flags": {},
+      "_key": "!tables.results!zDo6fnblxkAjzvc3.AEiuoh1Svn1MHUFM"
+    }
+  ],
+  "formula": "1d20",
+  "replacement": true,
+  "displayRoll": true,
+  "ownership": {
+    "default": 0,
+    "rLeavHPrdkq6xjNt": 3
+  },
+  "flags": {
+    "core": {
+      "sourceId": "RollTable.cDhzy9sjJgukYxed"
+    }
+  },
+  "_stats": {
+    "systemId": "cyphersystem",
+    "systemVersion": "2.6.2",
+    "coreVersion": "12.328",
+    "createdTime": 1666783441484,
+    "modifiedTime": 1685560163134,
+    "lastModifiedBy": "7luxagQiisUFvSQn",
+    "compendiumSource": "RollTable.cDhzy9sjJgukYxed",
+    "duplicateSource": null
+  },
+  "folder": "msIaT39hNVlursoR",
+  "sort": 125000,
+  "_id": "zDo6fnblxkAjzvc3",
+  "_key": "!tables!zDo6fnblxkAjzvc3"
+}

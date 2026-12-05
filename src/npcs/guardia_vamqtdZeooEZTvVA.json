@@ -1,0 +1,172 @@
+{
+  "_id": "vamqtdZeooEZTvVA",
+  "name": "Guardia",
+  "type": "npc",
+  "img": "modules/drsc-es-compendio-foundry/img/tokens/humanoid_mundane.webp",
+  "items": [],
+  "effects": [],
+  "folder": null,
+  "sort": 2400000,
+  "flags": {},
+  "system": {
+    "version": 4,
+    "basic": {
+      "level": 2
+    },
+    "pools": {
+      "health": {
+        "value": 8,
+        "max": 8
+      }
+    },
+    "combat": {
+      "damage": 3,
+      "armor": 1
+    },
+    "description": "",
+    "notes": "<p>Los guardias mantienen la paz pero no suelen mostrar mucha iniciativa. En última instancia, hacen lo que les ordenan sus superiores, independientemente de la legalidad. Un guardia puede ser un soldado estrella vestido con una armadura intimidatoria, un guardia de seguridad de un centro comercial, un policía de ronda o un matón de la mafia.</p><blockquote><p>Cuando son atacados, los guardias siempre piden la ayuda de otros guardias, si es posible.</p></blockquote><p><strong>Motivación:</strong> Mantener la paz; seguir órdenes</p><p><strong>Salud:</strong> 8</p><p><strong>Daño que inflige:</strong> 3 puntos</p><p><strong>Armadura:</strong> 1 o 2</p><p><strong>Movimiento:</strong> Corto</p><p><strong>Ajustes:</strong> Nivel 3 para percepción</p><p><strong>Combate:</strong> Los guardias no suelen ser astutos, pero entienden la fuerza en número. Si dos o más guardias atacan al mismo objetivo con al menos un ataque melé en la misma ronda, la tirada de Defensa por Velocidad del objetivo contra esos ataques se ve obstaculizada.</p><p><strong>Interacción:</strong> Interactuar con un guardia normalmente implica una cuestión: ¿quiere el PJ hacer algo que el guardia le ha dicho que impida? Si es así, el PJ podría tener un momento difícil.</p><p><strong>Uso:</strong> Para los PJs, los guardias pueden ser aliados, obstáculos o ambos. Los guardias que sirven al bien público tienen sus propias obligaciones y no están interesados en hacer el trabajo de los personajes por ellos.</p><p><strong>Botín:</strong> Un guardia tiene una moneda equivalente a un objeto barato además de armas, armaduras y equipo básico.</p><blockquote><p><strong>Intromisión del DJ:</strong> 1d6 ciudadanos locales intervienen en nombre de la guardia, pidiendo más guardias o incluso luchando contra los enemigos de la guardia.</p></blockquote>",
+    "settings": {
+      "general": {
+        "initiativeBonus": 0,
+        "hideArchive": false
+      },
+      "equipment": {
+        "ammo": {
+          "active": false
+        },
+        "attacks": {
+          "active": false
+        },
+        "armor": {
+          "active": false
+        },
+        "cyphers": {
+          "active": false,
+          "label": ""
+        },
+        "artifacts": {
+          "active": false,
+          "label": ""
+        },
+        "oddities": {
+          "active": false,
+          "label": ""
+        },
+        "materials": {
+          "active": false,
+          "label": ""
+        }
+      },
+      "skills": {},
+      "abilities": {}
+    },
+    "teen": {
+      "pools": {},
+      "basic": {},
+      "settings": {}
+    }
+  },
+  "ownership": {
+    "default": 0,
+    "N1n5f3sdQOJFmoJe": 3
+  },
+  "prototypeToken": {
+    "name": "Guardia",
+    "displayName": 50,
+    "actorLink": false,
+    "width": 1,
+    "height": 1,
+    "lockRotation": false,
+    "rotation": 0,
+    "alpha": 1,
+    "light": {
+      "alpha": 0.5,
+      "angle": 360,
+      "bright": 0,
+      "coloration": 1,
+      "dim": 0,
+      "luminosity": 0.5,
+      "saturation": 0,
+      "contrast": 0,
+      "shadows": 0,
+      "animation": {
+        "speed": 5,
+        "intensity": 5,
+        "reverse": false,
+        "type": null
+      },
+      "darkness": {
+        "min": 0,
+        "max": 1
+      },
+      "attenuation": 0.5,
+      "color": null,
+      "negative": false,
+      "priority": 0
+    },
+    "disposition": -1,
+    "displayBars": 40,
+    "bar1": {
+      "attribute": "pools.health"
+    },
+    "bar2": {
+      "attribute": "basic.level"
+    },
+    "flags": {},
+    "randomImg": false,
+    "texture": {
+      "src": "modules/drsc-es-compendio-foundry/img/tokens/humanoid_mundane.webp",
+      "scaleX": 1,
+      "scaleY": 1,
+      "offsetX": 0,
+      "offsetY": 0,
+      "rotation": 0,
+      "tint": "#ffffff",
+      "anchorX": 0.5,
+      "anchorY": 0.5,
+      "fit": "contain",
+      "alphaThreshold": 0.75
+    },
+    "sight": {
+      "angle": 360,
+      "enabled": false,
+      "range": 0,
+      "brightness": 1,
+      "visionMode": "basic",
+      "color": null,
+      "attenuation": 0.1,
+      "saturation": 0,
+      "contrast": 0
+    },
+    "detectionModes": [],
+    "appendNumber": false,
+    "prependAdjective": false,
+    "hexagonalShape": 0,
+    "occludable": {
+      "radius": 0
+    },
+    "ring": {
+      "enabled": false,
+      "colors": {
+        "ring": null,
+        "background": null
+      },
+      "effects": 1,
+      "subject": {
+        "scale": 1,
+        "texture": null
+      }
+    }
+  },
+  "_stats": {
+    "systemId": "cyphersystem",
+    "systemVersion": "2.11.1",
+    "coreVersion": "12.331",
+    "createdTime": null,
+    "modifiedTime": 1744894594841,
+    "lastModifiedBy": "8a7UeBuE2Te4Qbf0",
+    "compendiumSource": null,
+    "duplicateSource": null
+  },
+  "_key": "!actors!vamqtdZeooEZTvVA"
+}

@@ -1,0 +1,41 @@
+{
+  "name": "Surgido del obelisco",
+  "_id": "l5X1furzSVCqvNZf",
+  "folder": null,
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {},
+  "categories": [],
+  "_key": "!journal!l5X1furzSVCqvNZf",
+  "pages": [
+    {
+      "name": "Surgido del obelisco",
+      "type": "text",
+      "_id": "oMlBQD4Ww5m4amJ6",
+      "sort": 0,
+      "title": {
+        "show": true,
+        "level": 1
+      },
+      "image": {},
+      "text": {
+        "format": 1,
+        "content": "<p>@focus</p><p>@UUID[Compendium.drsc-es-compendio-foundry.cypher-journals.JournalEntry.HU5p27cbP2MeMvJY.JournalEntryPage.N2ssvKvPPNMtjV1r]{Surgido del obelisco}</p><p>Tu cuerpo, duro como el cristal, te proporciona un conjunto de habilidades únicas, obtenidas tras una interacción con un obelisco cristalino flotante.</p><p>@ability @Compendium[drsc-es-compendio-foundry.abilities.bzeuikGxbM7noj2z] @tier 1</p><p>@ability @Compendium[drsc-es-compendio-foundry.abilities.UCR0rx32kEsTcgnF] @tier 2</p><p>Elige uno de:</p><p>@ability @Compendium[drsc-es-compendio-foundry.abilities.QsXOz48JgyXYEEqS] @tier 3</p><p>@ability @Compendium[drsc-es-compendio-foundry.abilities.4Fe5z4FD71eHlbbd] @tier 3</p><p>@ability @Compendium[drsc-es-compendio-foundry.abilities.hIWg9VFNnYnrknAu] @tier 4</p><p>@ability @Compendium[drsc-es-compendio-foundry.abilities.ucsscEpO5L2gIYZg] @tier 5</p><p>Elige uno de:</p><p>@ability @Compendium[drsc-es-compendio-foundry.abilities.bY52t6eGONKu8Kr4] @tier 6</p><p>@ability @Compendium[drsc-es-compendio-foundry.abilities.tR2v2vMu3TgN21OJ] @tier 6</p>",
+        "markdown": ""
+      },
+      "video": {
+        "controls": true,
+        "volume": 0.5
+      },
+      "src": null,
+      "system": {},
+      "ownership": {
+        "default": -1
+      },
+      "flags": {},
+      "_key": "!journal.pages!l5X1furzSVCqvNZf.oMlBQD4Ww5m4amJ6"
+    }
+  ]
+}

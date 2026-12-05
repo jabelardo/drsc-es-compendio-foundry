@@ -1,0 +1,48 @@
+{
+  "name": "Reloj congelado",
+  "type": "cypher",
+  "img": "systems/cyphersystem/icons/items/cypher.svg",
+  "system": {
+    "version": 2,
+    "description": "<p><strong>Nivel:</strong> 1d6 + 2</p><p><strong>Efecto:</strong> Crea o se transforma en un reloj de bolsillo que parece estar hecho de hielo. Al activarlo, el usuario puede realizar acciones normales, pero todo y todos a su alrededor están congelados en el tiempo. El usuario no puede afectar a nada más, pero puede moverse por el mundo y realizar acciones que le afecten a él mismo o a sus pertenencias (vendar una herida, reparar un objeto roto, etc). El efecto dura una ronda por nivel de Cypher.</p>",
+    "archived": false,
+    "favorite": false,
+    "basic": {
+      "level": "1d6+2",
+      "type": [
+        2,
+        1
+      ],
+      "identified": true
+    },
+    "settings": {
+      "general": {
+        "nameUnidentified": ""
+      }
+    }
+  },
+  "effects": [],
+  "ownership": {
+    "default": 0,
+    "yThCrv1jSfPXOC2U": 3
+  },
+  "flags": {
+    "core": {
+      "sourceId": "Item.Y5RkoHQRq3DbdR8T"
+    }
+  },
+  "_stats": {
+    "systemId": "cyphersystem",
+    "systemVersion": "3.0.0",
+    "coreVersion": "12.330",
+    "createdTime": 1676187048953,
+    "modifiedTime": 1723469528596,
+    "lastModifiedBy": "8a7UeBuE2Te4Qbf0",
+    "compendiumSource": "Item.Y5RkoHQRq3DbdR8T",
+    "duplicateSource": null
+  },
+  "folder": null,
+  "sort": 0,
+  "_id": "QJzImz2yuQjDM1x1",
+  "_key": "!items!QJzImz2yuQjDM1x1"
+}

@@ -1,0 +1,165 @@
+{
+  "folder": null,
+  "name": "Peste",
+  "type": "npc",
+  "img": "modules/drsc-es-compendio-foundry/img/tokens/outsider_fiend.webp",
+  "system": {
+    "version": 3,
+    "basic": {
+      "level": 6
+    },
+    "pools": {
+      "health": {
+        "value": 24,
+        "max": 24
+      }
+    },
+    "combat": {
+      "damage": 6,
+      "armor": 1
+    },
+    "description": "",
+    "notes": "<p>Peste (a menudo llamada \"Muerte\") está presente allí donde la gente muere de enfermedad o de los achaques de la edad. Prefiere la ropa de noche negra y verde pálido, incluidos unos largos guantes verde pálido y, a menudo, una máscara de calavera sonriente. Cuando viaja, conduce un coche fúnebre o una moto verde pálido, o monta un caballo del mismo verde enfermizo.</p><p><strong>Motivación:</strong> Muerte</p><p><strong>Entorno:</strong> Casi en cualquier parte donde la gente se esté muriendo (sobre todo de enfermedad o de vejez) o con uno o más de los Cuatro</p><p><strong>Salud:</strong> 24</p><p><strong>Daño que inflige:</strong> 6 puntos</p><p><strong>Armadura:</strong> 1</p><p><strong>Movimiento:</strong> Corto; normalmente tiene cerca una montura o un vehículo verde pálido</p><p><strong>Ajustes:</strong> Nivel 8 para Defensa por Vigor</p><p><strong>Combate:</strong> Cuando quiere, Peste empuña una guadaña, como si siempre la hubiera tenido en la mano. Ataca dos veces con ella como acción. Si acierta, la guadaña inflige daño y el objetivo debe tener éxito en una tirada de Defensa por Vigor. Si falla, contrae una enfermedad sobrenatural que le obliga a tener éxito en una tirada de Defensa por Vigor cada minuto o descender un grado en el @UUID[Compendium.drsc-es-compendio-foundry.cypher-journals.JournalEntry.mgiS3RdzS6b5sIPJ.JournalEntryPage.Bp8D4zn2J0CsrqaP#registro-de-dano]{registro de daño}. Si un objetivo afectado tiene éxito en tres tiradas de Defensa por Vigor en cualquier momento, se recupera. Si Peste se quita un guante como acción, puede usar su siguiente acción para imbuir su guadaña de poder necrótico, o simplemente para tocar a un objetivo con la mano desnuda. Si acierta con el toque o con la guadaña imbuida, inflige daño y el objetivo debe tener éxito en una tirada de Defensa por Vigor o morir. Peste puede usar esta capacidad aproximadamente una vez al día, o de nuevo de inmediato si su objetivo anterior muere por ella. Como uno de los Cuatro, Peste puede ver en la oscuridad, recupera 1 punto de salud cada ronda y, si muere, reaparece en 1d10 días en el lugar más cercano que haya sufrido muertes por enfermedad o por vejez.</p><p><strong>Interacción:</strong> De los Cuatro, Peste es quien tiene el carácter más cambiante, y a veces incluso siente cierta compasión por la difícil situación de la humanidad. Cuando está de ese humor, los personajes persuasivos podrían convencerla de que los pase por alto, aunque promete que sólo es un aplazamiento temporal de la muerte.</p><p><strong>Uso:</strong> Los personajes encuentran un búnker de los tiempos de antes lleno de cadáveres, víctimas de alguna extraña infección, además de un \"humano\" vivo que lleva un vestido de noche negro y verde pálido.</p>",
+    "settings": {
+      "general": {
+        "initiativeBonus": 0,
+        "hideArchive": false
+      },
+      "equipment": {
+        "ammo": {
+          "active": false
+        },
+        "attacks": {
+          "active": false
+        },
+        "armor": {
+          "active": false
+        },
+        "cyphers": {
+          "active": false,
+          "label": ""
+        },
+        "artifacts": {
+          "active": false,
+          "label": ""
+        },
+        "oddities": {
+          "active": false,
+          "label": ""
+        },
+        "materials": {
+          "active": false,
+          "label": ""
+        }
+      }
+    }
+  },
+  "prototypeToken": {
+    "name": "Peste",
+    "displayName": 0,
+    "actorLink": false,
+    "appendNumber": false,
+    "prependAdjective": false,
+    "width": 1,
+    "height": 1,
+    "texture": {
+      "src": "modules/drsc-es-compendio-foundry/img/tokens/outsider_fiend.webp",
+      "anchorX": 0.5,
+      "anchorY": 0.5,
+      "offsetX": 0,
+      "offsetY": 0,
+      "fit": "contain",
+      "scaleX": 1,
+      "scaleY": 1,
+      "rotation": 0,
+      "tint": "#ffffff",
+      "alphaThreshold": 0.75
+    },
+    "hexagonalShape": 0,
+    "lockRotation": false,
+    "rotation": 0,
+    "alpha": 1,
+    "disposition": -1,
+    "displayBars": 0,
+    "bar1": {
+      "attribute": "pools.health"
+    },
+    "bar2": {
+      "attribute": "basic.level"
+    },
+    "light": {
+      "negative": false,
+      "priority": 0,
+      "alpha": 0.5,
+      "angle": 360,
+      "bright": 0,
+      "color": null,
+      "coloration": 1,
+      "dim": 0,
+      "attenuation": 0.5,
+      "luminosity": 0.5,
+      "saturation": 0,
+      "contrast": 0,
+      "shadows": 0,
+      "animation": {
+        "type": null,
+        "speed": 5,
+        "intensity": 5,
+        "reverse": false
+      },
+      "darkness": {
+        "min": 0,
+        "max": 1
+      }
+    },
+    "sight": {
+      "enabled": false,
+      "range": 0,
+      "angle": 360,
+      "visionMode": "basic",
+      "color": null,
+      "attenuation": 0.1,
+      "brightness": 0,
+      "saturation": 0,
+      "contrast": 0
+    },
+    "detectionModes": [],
+    "occludable": {
+      "radius": 0
+    },
+    "ring": {
+      "enabled": false,
+      "colors": {
+        "ring": null,
+        "background": null
+      },
+      "effects": 0,
+      "subject": {
+        "scale": 1,
+        "texture": null
+      }
+    },
+    "flags": {},
+    "randomImg": false
+  },
+  "items": [],
+  "effects": [],
+  "ownership": {
+    "default": 0,
+    "8a7UeBuE2Te4Qbf0": 3
+  },
+  "flags": {},
+  "_stats": {
+    "compendiumSource": null,
+    "duplicateSource": null,
+    "coreVersion": "12.331",
+    "systemId": "cyphersystem",
+    "systemVersion": "3.0.0",
+    "createdTime": 1725191732824,
+    "modifiedTime": 1744893266613,
+    "lastModifiedBy": "8a7UeBuE2Te4Qbf0"
+  },
+  "_id": "12ixNa57xRezqZHD",
+  "sort": 1600000,
+  "_key": "!actors!12ixNa57xRezqZHD"
+}

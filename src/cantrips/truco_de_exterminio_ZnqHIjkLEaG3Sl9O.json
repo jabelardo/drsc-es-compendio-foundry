@@ -1,0 +1,60 @@
+{
+  "type": "ability",
+  "name": "Truco de exterminio",
+  "img": "systems/cyphersystem/icons/items/ability.svg",
+  "system": {
+    "version": 2,
+    "description": "<p>Creas un rayo de energía que mata a una alimaña común (de nivel 0) a corta distancia, como una mosca, un gusano, una cucaracha o un ratón. Un solo lanzamiento puede afectar a varias criaturas más pequeñas (como hormigas o pulgas) dentro de un cubo de unos 30 cm [1 pie] de lado. El hechizo va acompañado de un rápido destello de energía negra y amarilla. Acción.</p>",
+    "archived": false,
+    "favorite": false,
+    "settings": {
+      "rollButton": {
+        "pool": "Pool",
+        "skill": "Practiced",
+        "assets": "0",
+        "effort1": "0",
+        "effort2": "0",
+        "effort3": "0",
+        "stepModifier": "eased",
+        "additionalSteps": 0,
+        "additionalCost": 0,
+        "damage": 0,
+        "damagePerLOE": 3,
+        "teen": "",
+        "bonus": 0,
+        "macroUuid": "",
+        "macroExecuteAsGM": false
+      },
+      "general": {
+        "sorting": "Ability",
+        "spellTier": "low",
+        "unmaskedForm": "Mask"
+      }
+    },
+    "basic": {
+      "cost": "1",
+      "pool": "Intellect"
+    }
+  },
+  "effects": [],
+  "folder": null,
+  "flags": {},
+  "_stats": {
+    "compendiumSource": null,
+    "duplicateSource": null,
+    "coreVersion": "12.331",
+    "systemId": "cyphersystem",
+    "systemVersion": "3.1.1",
+    "createdTime": 1728663288902,
+    "modifiedTime": 1728663288902,
+    "lastModifiedBy": "8a7UeBuE2Te4Qbf0"
+  },
+  "_id": "ZnqHIjkLEaG3Sl9O",
+  "sort": 2200000,
+  "ownership": {
+    "default": 0,
+    "Y5l4os2gH4UB8COB": 3,
+    "8a7UeBuE2Te4Qbf0": 3
+  },
+  "_key": "!items!ZnqHIjkLEaG3Sl9O"
+}

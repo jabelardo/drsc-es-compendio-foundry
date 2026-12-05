@@ -1,0 +1,41 @@
+{
+  "name": "Tiene licencia de porte",
+  "_id": "MBLlRsnefaEqNBJX",
+  "folder": null,
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {},
+  "categories": [],
+  "_key": "!journal!MBLlRsnefaEqNBJX",
+  "pages": [
+    {
+      "name": "Tiene licencia de porte",
+      "type": "text",
+      "_id": "iEFUt9Sy4Bpp0jQa",
+      "sort": 0,
+      "title": {
+        "show": true,
+        "level": 1
+      },
+      "image": {},
+      "text": {
+        "format": 1,
+        "content": "<p>@focus</p><p>@UUID[Compendium.drsc-es-compendio-foundry.cypher-journals.JournalEntry.HU5p27cbP2MeMvJY.JournalEntryPage.uQobiHDLkDPzBAz5]{Tiene licencia de porte}</p><p>Llevas un arma y sabes cómo usarla en una pelea.</p><blockquote><p>Aunque \"Tiene licencia de porte\" está diseñado pensando en las armas de fuego modernas, podría usarse con armas de chispa, blasters láser futuristas u otras armas a distancia.</p></blockquote><p>@ability @Compendium[drsc-es-compendio-foundry.abilities.1SBd1jm66eSo4eHn] @tier 1</p><p>@ability @Compendium[drsc-es-compendio-foundry.abilities.wAbsUj5mHZatr3JG] @tier 1</p><p>@ability @Compendium[drsc-es-compendio-foundry.abilities.Mbq7D0u4Vee0NKYz] @tier 2</p><p>Elige uno de:</p><p>@ability @Compendium[drsc-es-compendio-foundry.abilities.I8N5PUMy5Eq7cqZl] @tier 3</p><p>@ability @Compendium[drsc-es-compendio-foundry.abilities.UlQ7w5iD57Hfdzce] @tier 3</p><p>@ability @Compendium[drsc-es-compendio-foundry.abilities.oNk0Nhle1XwBhOvp] @tier 4</p><p>@ability @Compendium[drsc-es-compendio-foundry.abilities.WrJDw2X8JHcljjP4] @tier 5</p><p>Elige uno de:</p><p>@ability @Compendium[drsc-es-compendio-foundry.abilities.BM6YnBez7sVnrGUh] @tier 6</p><p>@ability @Compendium[drsc-es-compendio-foundry.abilities.58CLKxSLgaT6W6Cj] @tier 6</p>",
+        "markdown": ""
+      },
+      "video": {
+        "controls": true,
+        "volume": 0.5
+      },
+      "src": null,
+      "system": {},
+      "ownership": {
+        "default": -1
+      },
+      "flags": {},
+      "_key": "!journal.pages!MBLlRsnefaEqNBJX.iEFUt9Sy4Bpp0jQa"
+    }
+  ]
+}

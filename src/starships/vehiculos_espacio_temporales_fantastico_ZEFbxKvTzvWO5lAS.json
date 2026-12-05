@@ -1,0 +1,20 @@
+{
+  "name": "Vehículos espacio-temporales (fantástico)",
+  "sorting": "a",
+  "folder": null,
+  "type": "Actor",
+  "_id": "ZEFbxKvTzvWO5lAS",
+  "sort": 600000,
+  "color": null,
+  "flags": {},
+  "_stats": {
+    "systemId": "cyphersystem",
+    "systemVersion": "2.6.2",
+    "coreVersion": "11.301",
+    "createdTime": null,
+    "modifiedTime": 1686393371307,
+    "lastModifiedBy": "ZyqFG5NpQtVrpwj7"
+  },
+  "_key": "!folders!ZEFbxKvTzvWO5lAS",
+  "img": null
+}

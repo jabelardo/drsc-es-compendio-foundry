@@ -1,0 +1,60 @@
+{
+  "name": "Alfombra voladora",
+  "type": "artifact",
+  "img": "systems/cyphersystem/icons/items/artifact.svg",
+  "effects": [],
+  "flags": {
+    "core": {
+      "sourceId": "Compendium.drsc-es-compendio-foundry.artifacts-fantasy.FFpfzbqL6noB2kXx"
+    }
+  },
+  "system": {
+    "version": 2,
+    "description": "<p><strong>Nivel:</strong> 1d6 + 1</p><p><strong>Aspecto:</strong> Alfombra de seda con diseños repetitivos bordeados con un dibujo que sugiere nubes moviendose</p><p><strong>Efecto:</strong> La alfombra vuela una larga distancia cada ronda, transportando hasta cinco pasajeros. Vuela hasta diez horas por activación. En viajes prolongados, el artefacto puede alcanzar una velocidad de vuelo de 97 km [60 millas] por hora.</p><p><strong>Agotamiento:</strong> 1 en 1d20</p>",
+    "archived": false,
+    "favorite": false,
+    "basic": {
+      "level": "1d6+1",
+      "depletion": "1 en [[/r 1d20 # Depletion roll]]",
+      "identified": true
+    },
+    "settings": {
+      "general": {
+        "nameUnidentified": ""
+      }
+    },
+    "rollButton": {
+      "pool": "Pool",
+      "skill": "Practiced",
+      "assets": 0,
+      "effort1": 0,
+      "effort2": 0,
+      "effort3": 0,
+      "stepModifier": "eased",
+      "additionalSteps": 0,
+      "additionalCost": 0,
+      "damage": 0,
+      "damagePerLOE": 3,
+      "teen": "",
+      "bonus": 0
+    }
+  },
+  "_stats": {
+    "systemId": "cyphersystem",
+    "systemVersion": "2.3.0",
+    "coreVersion": "12.328",
+    "createdTime": 1676367597889,
+    "modifiedTime": 1676451418965,
+    "lastModifiedBy": "yThCrv1jSfPXOC2U",
+    "compendiumSource": "Compendium.drsc-es-compendio-foundry.artifacts-fantasy.FFpfzbqL6noB2kXx",
+    "duplicateSource": null
+  },
+  "folder": null,
+  "sort": 0,
+  "ownership": {
+    "default": 0,
+    "yThCrv1jSfPXOC2U": 3
+  },
+  "_id": "J8W0tKf4eZR7V7Ek",
+  "_key": "!items!J8W0tKf4eZR7V7Ek"
+}

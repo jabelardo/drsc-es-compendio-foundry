@@ -1,0 +1,41 @@
+{
+  "name": "Creativo",
+  "_id": "utqyEbq6EgUhJmuf",
+  "folder": null,
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {},
+  "categories": [],
+  "_key": "!journal!utqyEbq6EgUhJmuf",
+  "pages": [
+    {
+      "name": "Creativo",
+      "type": "text",
+      "_id": "BJ3yAOZWILiWeqsO",
+      "sort": 0,
+      "title": {
+        "show": true,
+        "level": 1
+      },
+      "image": {},
+      "text": {
+        "format": 1,
+        "content": "<p>@descriptor</p><p>@UUID[Compendium.drsc-es-compendio-foundry.cypher-journals.JournalEntry.6Ql7mKUBM7evgCNf.JournalEntryPage.YJBSzky7SnsFJVp1]{Creativo}</p><p>Tal vez tengas un cuaderno donde apuntar las ideas para poder desarrollarlas más tarde. Tal vez te envíes por correo electrónico las ideas que te surgen de la nada para ordenarlas en un documento electrónico. O tal vez te sientas, miras fijamente tu pantalla y, con una fuerza de voluntad indomable, produces algo de la nada. Sea cual sea tu don, eres creativo: codificas, escribes, compones, esculpes, diseñas, diriges o creas narrativas que cautivan a otras personas con tu visión.</p><p>Obtienes las siguientes características:</p><ul><li><p><strong>Inventiva:</strong> +2 a tu Reserva de Intelecto.</p></li><li><p><strong>Original:</strong> Siempre se te ocurre algo nuevo. Eres competente en cualquier tarea relacionada con la creación de una narrativa (como una historia, una obra de teatro o un escenario). Esto incluye el engaño, si el engaño implica una narrativa que seas capaz de contar.</p></li><li><p><strong>Habilidad:</strong> Eres ingenioso por naturaleza. Eres competente en una habilidad creativa específica de tu elección: escribir, programación informática, componer música, pintar, dibujar, etc.</p></li><li><p><strong>Habilidad:</strong> Te encanta resolver acertijos y similares. Eres competente en las tareas de resolución de rompecabezas.</p></li><li><p><strong>Habilidad:</strong> Para ser creativo es necesario estar siempre aprendiendo. Eres competente en cualquier tarea que implique descubrir algo nuevo, como cuando rebuscas en una biblioteca, un banco de datos, un archivo de noticias o una colección de conocimientos similar.</p></li><li><p><strong>Incapacidad:</strong> Eres ingenioso pero no encantador. Todas las tareas relacionadas con una interacción social agradable se ven obstaculizadas.</p></li><li><p><strong>Vínculo con la aventura inicial:</strong> De la siguiente lista, elige cómo te involucraste en la primera aventura.</p></li></ul><ol><li>Estabas investigando para un proyecto y convenciste a los PJs para que te llevaran.</li><li>Buscas nuevos mercados para los resultados de tu producción creativa.</li><li>Te has equivocado de grupo, pero te han convencido.</li><li>Una vida creativa suele estar plagada de obstáculos financieros. Te uniste al PJ porque esperabas que fuera rentable.</li></ol><p>@intellect +2</p>",
+        "markdown": ""
+      },
+      "video": {
+        "controls": true,
+        "volume": 0.5
+      },
+      "src": null,
+      "system": {},
+      "ownership": {
+        "default": -1
+      },
+      "flags": {},
+      "_key": "!journal.pages!utqyEbq6EgUhJmuf.BJ3yAOZWILiWeqsO"
+    }
+  ]
+}

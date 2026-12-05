@@ -1,0 +1,44 @@
+{
+  "name": "Longevidad decapitativa",
+  "type": "cypher",
+  "img": "systems/cyphersystem/icons/items/cypher.svg",
+  "system": {
+    "version": 2,
+    "description": "<p><strong>Nivel:</strong> 1d6 + 4</p><p><strong>Aspecto:</strong> Inyección o poción</p><p><strong>Efecto:</strong> Devuelve la cabeza de una criatura muerta (pero no el cuerpo) a la vida durante un tiempo limitado como criatura no muerta. El Cypher puede usarse hasta una hora antes o después de la muerte (en anticipación o en respuesta a la muerte de alguien) y requiere hasta diez minutos para hacer efecto, momento en el cual la criatura recupera 1d6 + 6 puntos de sus Reservas. Debido a que sólo es una cabeza, un PJ reanimado de esta forma tiene Reservas de Vigor y Velocidad máximas de 3 cada una. La cabeza tiene todas las capacidades mentales que tenía cuando estaba viva (incluyendo capacidades psíquicas o telepáticas) y puede hablar, pero todas sus acciones se ven obstaculizadas. Tiene la misma apariencia que antes, excepto que las heridas que lo mataron siguen siendo visibles, y en general tiene un aspecto antinatural. No necesita comer, beber ni dormir, pero puede descansar si lo desea (por ejemplo, para hacer una tirada de recuperación). La cabeza permanece en este estado activo durante un dia por nivel del Cypher, tras el cual vuelve a morir y no puede ser reanimada con este Cypher.</p><p>Cuando se usa un Cypher de longevidad decapitativa para devolver una cabeza a la vida, se puede dejar unida al cuerpo inerte, o alguien puede separar cuidadosamente la cabeza del cuerpo, lo que no hace daño a la cabeza.</p>",
+    "archived": false,
+    "favorite": false,
+    "basic": {
+      "level": "1d6+4",
+      "type": [
+        2,
+        1
+      ],
+      "identified": true
+    },
+    "settings": {
+      "general": {
+        "nameUnidentified": ""
+      }
+    }
+  },
+  "effects": [],
+  "flags": {},
+  "_stats": {
+    "systemId": "cyphersystem",
+    "systemVersion": "3.0.0",
+    "coreVersion": "12.330",
+    "createdTime": 1683651186544,
+    "modifiedTime": 1723472791671,
+    "lastModifiedBy": "8a7UeBuE2Te4Qbf0",
+    "compendiumSource": null,
+    "duplicateSource": null
+  },
+  "_id": "IyXc8FqOHE3robtW",
+  "folder": null,
+  "sort": 0,
+  "ownership": {
+    "default": 0,
+    "yThCrv1jSfPXOC2U": 3
+  },
+  "_key": "!items!IyXc8FqOHE3robtW"
+}

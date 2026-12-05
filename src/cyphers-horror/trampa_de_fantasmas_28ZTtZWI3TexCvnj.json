@@ -1,0 +1,44 @@
+{
+  "name": "Trampa de fantasmas",
+  "type": "cypher",
+  "img": "systems/cyphersystem/icons/items/cypher.svg",
+  "system": {
+    "version": 2,
+    "description": "<p><strong>Nivel:</strong> 1d6 + 2</p><p><strong>Aspecto:</strong> Cristal o dispositivo</p><p><strong>Efecto:</strong> Puede lanzarse hasta una corta distancia, donde libera una ráfaga de energía transdimensional en un área inmediata que absorbe fantasmas (incluyendo espíritus, seres en fase y criaturas similares) pero no afecta a entidades corpóreas. Los PJs que cumplan estos criterios deben usar una acción basada en Intelecto (dificultad igual al nivel de Cypher) para evitar ser atrapados. Los PNJs fantasmas no se ven afectados si su nivel es superior al nivel del Cypher. La trampa retiene a los fantasmas hasta una hora por nivel de Cypher, tras lo cual se liberan automáticamente (y probablemente estén muy enfadados).</p><p>Los fantasmas en una trampa pueden almacenarse permanentemente en una bóveda de fantasmas.</p>",
+    "archived": false,
+    "favorite": false,
+    "basic": {
+      "level": "1d6+2",
+      "type": [
+        2,
+        1
+      ],
+      "identified": true
+    },
+    "settings": {
+      "general": {
+        "nameUnidentified": ""
+      }
+    }
+  },
+  "effects": [],
+  "flags": {},
+  "_stats": {
+    "systemId": "cyphersystem",
+    "systemVersion": "3.0.0",
+    "coreVersion": "12.330",
+    "createdTime": 1683651384150,
+    "modifiedTime": 1723472802905,
+    "lastModifiedBy": "8a7UeBuE2Te4Qbf0",
+    "compendiumSource": null,
+    "duplicateSource": null
+  },
+  "_id": "28ZTtZWI3TexCvnj",
+  "folder": null,
+  "sort": 0,
+  "ownership": {
+    "default": 0,
+    "yThCrv1jSfPXOC2U": 3
+  },
+  "_key": "!items!28ZTtZWI3TexCvnj"
+}

@@ -1,0 +1,42 @@
+{
+  "type": "artifact",
+  "name": "Tatuaje del filo del mañana",
+  "img": "systems/cyphersystem/icons/items/artifact.svg",
+  "system": {
+    "version": 2,
+    "description": "<p><strong>Nivel:</strong> 1d6 + 3</p><p><strong>Aspecto:</strong> Tatuaje de una calavera, unos huesos u otra parte del cuerpo hecho con tinta elaborada con cenizas de muertos</p><p><strong>Efecto:</strong> Cada vez que el usuario fuera a morir, el tatuaje lo devuelve a la vida y restaura 5 puntos en cada una de sus Reservas. Sin embargo, cada vez que ocurre, todas sus Reservas se reducen permanentemente en 1.</p><p><strong>Agotamiento:</strong> 1 en 1d6</p>",
+    "archived": false,
+    "favorite": false,
+    "basic": {
+      "level": "1d6 + 3",
+      "depletion": "1 en [[/r 1d6 # Depletion roll]]",
+      "identified": true
+    },
+    "settings": {
+      "general": {
+        "nameUnidentified": ""
+      }
+    }
+  },
+  "effects": [],
+  "folder": null,
+  "flags": {},
+  "_stats": {
+    "compendiumSource": null,
+    "duplicateSource": null,
+    "coreVersion": "12.331",
+    "systemId": "cyphersystem",
+    "systemVersion": "3.1.1",
+    "createdTime": 1728664313328,
+    "modifiedTime": 1728664427009,
+    "lastModifiedBy": "8a7UeBuE2Te4Qbf0"
+  },
+  "_id": "uQSaxgx71IEKO4Go",
+  "sort": 400000,
+  "ownership": {
+    "default": 0,
+    "Y5l4os2gH4UB8COB": 3,
+    "8a7UeBuE2Te4Qbf0": 3
+  },
+  "_key": "!items!uQSaxgx71IEKO4Go"
+}

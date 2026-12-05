@@ -1,0 +1,353 @@
+{
+  "name": "Vínculos de trasfondo del Guerrero",
+  "img": "icons/svg/d20-grey.svg",
+  "description": "",
+  "results": [
+    {
+      "type": "text",
+      "weight": 1,
+      "range": [
+        1,
+        1
+      ],
+      "drawn": false,
+      "documentCollection": "",
+      "_id": "QuWEuA6YoSUxXpwH",
+      "text": "Estuviste en el ejército y aún tienes amigos allí. Tu antiguo comandante te recuerda bien.",
+      "img": "icons/svg/d20-black.svg",
+      "documentId": null,
+      "flags": {},
+      "_key": "!tables.results!sEDd1gQiT9UHF023.QuWEuA6YoSUxXpwH"
+    },
+    {
+      "type": "text",
+      "weight": 1,
+      "range": [
+        2,
+        2
+      ],
+      "drawn": false,
+      "documentCollection": "",
+      "_id": "ut6O11aIukfgVPWQ",
+      "text": "Eras el guardaespaldas de una mujer rica que te acusó de robo. Dejaste su servicio en desgracia.",
+      "img": "icons/svg/d20-black.svg",
+      "documentId": null,
+      "flags": {},
+      "_key": "!tables.results!sEDd1gQiT9UHF023.ut6O11aIukfgVPWQ"
+    },
+    {
+      "type": "text",
+      "weight": 1,
+      "range": [
+        3,
+        3
+      ],
+      "drawn": false,
+      "documentCollection": "",
+      "_id": "a8NlTuYowI6im6U4",
+      "text": "Fuiste el portero de un bar local durante un tiempo, y los clientes de allí te recuerdan.",
+      "img": "icons/svg/d20-black.svg",
+      "documentId": null,
+      "flags": {},
+      "_key": "!tables.results!sEDd1gQiT9UHF023.a8NlTuYowI6im6U4"
+    },
+    {
+      "type": "text",
+      "weight": 1,
+      "range": [
+        4,
+        4
+      ],
+      "drawn": false,
+      "documentCollection": "",
+      "_id": "6GocVbOZazFZZXz4",
+      "text": "Entrenaste con un mentor muy respetado. Él te tiene estima, pero además tiene muchos enemigos.",
+      "img": "icons/svg/d20-black.svg",
+      "documentId": null,
+      "flags": {},
+      "_key": "!tables.results!sEDd1gQiT9UHF023.6GocVbOZazFZZXz4"
+    },
+    {
+      "type": "text",
+      "weight": 1,
+      "range": [
+        5,
+        5
+      ],
+      "drawn": false,
+      "documentCollection": "",
+      "_id": "UfJINsvnV8hsjPtu",
+      "text": "Entrenaste en un monasterio aislado. Los monjes te ven como un hermano, pero eres un extraño para los demás.",
+      "img": "icons/svg/d20-black.svg",
+      "documentId": null,
+      "flags": {},
+      "_key": "!tables.results!sEDd1gQiT9UHF023.UfJINsvnV8hsjPtu"
+    },
+    {
+      "type": "text",
+      "weight": 1,
+      "range": [
+        6,
+        6
+      ],
+      "drawn": false,
+      "documentCollection": "",
+      "_id": "enP8efOjS6OremTv",
+      "text": "No tienes un entrenamiento formal. Tus habilidades surgen de forma natural (o no).",
+      "img": "icons/svg/d20-black.svg",
+      "documentId": null,
+      "flags": {},
+      "_key": "!tables.results!sEDd1gQiT9UHF023.enP8efOjS6OremTv"
+    },
+    {
+      "type": "text",
+      "weight": 1,
+      "range": [
+        7,
+        7
+      ],
+      "drawn": false,
+      "documentCollection": "",
+      "_id": "NcjJ507RWSzsWze7",
+      "text": "Pasaste una época en la calle y estuviste en la cárcel durante un tiempo.",
+      "img": "icons/svg/d20-black.svg",
+      "documentId": null,
+      "flags": {},
+      "_key": "!tables.results!sEDd1gQiT9UHF023.NcjJ507RWSzsWze7"
+    },
+    {
+      "type": "text",
+      "weight": 1,
+      "range": [
+        8,
+        8
+      ],
+      "drawn": false,
+      "documentCollection": "",
+      "_id": "CAlQ9T57i2tLe70a",
+      "text": "Fuiste reclutado para el servicio militar, pero desertaste al poco tiempo.",
+      "img": "icons/svg/d20-black.svg",
+      "documentId": null,
+      "flags": {},
+      "_key": "!tables.results!sEDd1gQiT9UHF023.CAlQ9T57i2tLe70a"
+    },
+    {
+      "type": "text",
+      "weight": 1,
+      "range": [
+        9,
+        9
+      ],
+      "drawn": false,
+      "documentCollection": "",
+      "_id": "eKDQLEfaTbEdjppc",
+      "text": "Has servido de guardaespaldas a un poderoso criminal que ahora te debe la vida.",
+      "img": "icons/svg/d20-black.svg",
+      "documentId": null,
+      "flags": {},
+      "_key": "!tables.results!sEDd1gQiT9UHF023.eKDQLEfaTbEdjppc"
+    },
+    {
+      "type": "text",
+      "weight": 1,
+      "range": [
+        10,
+        10
+      ],
+      "drawn": false,
+      "documentCollection": "",
+      "_id": "psMTvlHPRGPI32Vc",
+      "text": "Trabajaste de policía o agente de algún tipo. Todos te conocen, mas sus opiniones sobre ti varían.",
+      "img": "icons/svg/d20-black.svg",
+      "documentId": null,
+      "flags": {},
+      "_key": "!tables.results!sEDd1gQiT9UHF023.psMTvlHPRGPI32Vc"
+    },
+    {
+      "type": "text",
+      "weight": 1,
+      "range": [
+        11,
+        11
+      ],
+      "drawn": false,
+      "documentCollection": "",
+      "_id": "Zs4j8FXdtY1AH6bW",
+      "text": "Tu hermano mayor es un personaje infame que ha caído en desgracia.",
+      "img": "icons/svg/d20-black.svg",
+      "documentId": null,
+      "flags": {},
+      "_key": "!tables.results!sEDd1gQiT9UHF023.Zs4j8FXdtY1AH6bW"
+    },
+    {
+      "type": "text",
+      "weight": 1,
+      "range": [
+        12,
+        12
+      ],
+      "drawn": false,
+      "documentCollection": "",
+      "_id": "uNG1eKaOS2ppVt3g",
+      "text": "Serviste de guardia para alguien que ha viajado mucho. Conoces a muchas personas y lugares.",
+      "img": "icons/svg/d20-black.svg",
+      "documentId": null,
+      "flags": {},
+      "_key": "!tables.results!sEDd1gQiT9UHF023.uNG1eKaOS2ppVt3g"
+    },
+    {
+      "type": "text",
+      "weight": 1,
+      "range": [
+        13,
+        13
+      ],
+      "drawn": false,
+      "documentCollection": "",
+      "_id": "w8DnjV09vZSDJGQ4",
+      "text": "Tu mejor amigo es un profesor o un erudito. Es una gran fuente de conocimiento.",
+      "img": "icons/svg/d20-black.svg",
+      "documentId": null,
+      "flags": {},
+      "_key": "!tables.results!sEDd1gQiT9UHF023.w8DnjV09vZSDJGQ4"
+    },
+    {
+      "type": "text",
+      "weight": 1,
+      "range": [
+        14,
+        14
+      ],
+      "drawn": false,
+      "documentCollection": "",
+      "_id": "SP8KOPQ9Pon0RuQH",
+      "text": "Tú y un amigo fuman el mismo tipo de tabaco raro y caro. Los dos se reúnen semanalmente para hablar y fumar.",
+      "img": "icons/svg/d20-black.svg",
+      "documentId": null,
+      "flags": {},
+      "_key": "!tables.results!sEDd1gQiT9UHF023.SP8KOPQ9Pon0RuQH"
+    },
+    {
+      "type": "text",
+      "weight": 1,
+      "range": [
+        15,
+        15
+      ],
+      "drawn": false,
+      "documentCollection": "",
+      "_id": "OToIoctRWGryWDY8",
+      "text": "Tu tío dirige un teatro en la ciudad. Conoces a todos los actores y ves todos los espectáculos gratis.",
+      "img": "icons/svg/d20-black.svg",
+      "documentId": null,
+      "flags": {},
+      "_key": "!tables.results!sEDd1gQiT9UHF023.OToIoctRWGryWDY8"
+    },
+    {
+      "type": "text",
+      "weight": 1,
+      "range": [
+        16,
+        16
+      ],
+      "drawn": false,
+      "documentCollection": "",
+      "_id": "GxV8FZN32iAMpiO5",
+      "text": "Tu amigo artesano a veces te pide ayuda. Sin embargo, te paga bien.",
+      "img": "icons/svg/d20-black.svg",
+      "documentId": null,
+      "flags": {},
+      "_key": "!tables.results!sEDd1gQiT9UHF023.GxV8FZN32iAMpiO5"
+    },
+    {
+      "type": "text",
+      "weight": 1,
+      "range": [
+        17,
+        17
+      ],
+      "drawn": false,
+      "documentCollection": "",
+      "_id": "OCjnLtpUAUxHHHer",
+      "text": "Tu mentor escribió un libro de artes marciales. A veces te buscan para preguntarte por sus pasajes más crípticos.",
+      "img": "icons/svg/d20-black.svg",
+      "documentId": null,
+      "flags": {},
+      "_key": "!tables.results!sEDd1gQiT9UHF023.OCjnLtpUAUxHHHer"
+    },
+    {
+      "type": "text",
+      "weight": 1,
+      "range": [
+        18,
+        18
+      ],
+      "drawn": false,
+      "documentCollection": "",
+      "_id": "frAeZUYmF1KMNsFI",
+      "text": "Alguien con quien luchaste en el ejército es ahora el alcalde de un pueblo cercano.",
+      "img": "icons/svg/d20-black.svg",
+      "documentId": null,
+      "flags": {},
+      "_key": "!tables.results!sEDd1gQiT9UHF023.frAeZUYmF1KMNsFI"
+    },
+    {
+      "type": "text",
+      "weight": 1,
+      "range": [
+        19,
+        19
+      ],
+      "drawn": false,
+      "documentCollection": "",
+      "_id": "01sDs3H2dkxGFLSk",
+      "text": "Salvaste la vida de una familia cuando su casa se incendió. Están en deuda contigo y sus vecinos te consideran un héroe.",
+      "img": "icons/svg/d20-black.svg",
+      "documentId": null,
+      "flags": {},
+      "_key": "!tables.results!sEDd1gQiT9UHF023.01sDs3H2dkxGFLSk"
+    },
+    {
+      "type": "text",
+      "weight": 1,
+      "range": [
+        20,
+        20
+      ],
+      "drawn": false,
+      "documentCollection": "",
+      "_id": "TNJQZzkZvPkAGLKV",
+      "text": "Tu antiguo entrenador todavía espera que vuelvas y limpies después de sus clases; cuando lo haces, de vez en cuando, comparte rumores interesantes.",
+      "img": "icons/svg/d20-black.svg",
+      "documentId": null,
+      "flags": {},
+      "_key": "!tables.results!sEDd1gQiT9UHF023.TNJQZzkZvPkAGLKV"
+    }
+  ],
+  "formula": "1d20",
+  "replacement": true,
+  "displayRoll": true,
+  "ownership": {
+    "default": 0,
+    "rLeavHPrdkq6xjNt": 3
+  },
+  "flags": {
+    "core": {
+      "sourceId": "RollTable.7sn2jGsWoUwevjwj"
+    }
+  },
+  "_stats": {
+    "systemId": "cyphersystem",
+    "systemVersion": "2.6.2",
+    "coreVersion": "12.328",
+    "createdTime": 1666770047616,
+    "modifiedTime": 1685560156930,
+    "lastModifiedBy": "7luxagQiisUFvSQn",
+    "compendiumSource": "RollTable.7sn2jGsWoUwevjwj",
+    "duplicateSource": null
+  },
+  "folder": "msIaT39hNVlursoR",
+  "sort": 150000,
+  "_id": "sEDd1gQiT9UHF023",
+  "_key": "!tables!sEDd1gQiT9UHF023"
+}

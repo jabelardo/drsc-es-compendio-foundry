@@ -1,0 +1,169 @@
+{
+  "name": "Liche",
+  "type": "npc",
+  "img": "modules/drsc-es-compendio-foundry/img/tokens/undead_sentient.webp",
+  "system": {
+    "version": 4,
+    "basic": {
+      "level": 8
+    },
+    "pools": {
+      "health": {
+        "value": 45,
+        "max": 45
+      }
+    },
+    "combat": {
+      "damage": 8,
+      "armor": 1
+    },
+    "description": "",
+    "notes": "<p>Un liche es un poderoso mago o sacerdote que ha utilizado sus conocimientos de nigromancia para atar su alma en un objeto mágico llamado filacteria, lo que le convierte en inmortal y no muerto a menos que su objeto alma sea encontrado y destruido. Habiendo corrompido su propia energía vital en un repugnante ritual, un liche puede perseguir sus otros objetivos mágicos, normalmente la adquisición de más riqueza, magia y poder. Un liche recién creado puede parecer un cadáver reciente, pero el mantenimiento de su recipiente físico se convierte en una prioridad menor a medida que pasan los siglos, por lo que con el tiempo tienden a parecer marchitos o incluso esqueléticos. Los liches suelen trabajar con o comandar a otros no muertos, como espectros, esqueletos, vampiros y zombis.</p><p><strong>Motivación:</strong> inmortalidad, poder</p><p><strong>Entorno:</strong> Donde puedan permanecer ocultos y trabajar sin ser molestados</p><p><strong>Salud:</strong> 45</p><p><strong>Daño que inflige:</strong> 8 puntos</p><p><strong>Armadura:</strong> 1</p><p><strong>Movimiento:</strong> Corto</p><p><strong>Ajustes:</strong> Nivel 10 para Defensa por Intelecto y conocimiento mágico</p><p><strong>Combate:</strong> Un liche puede disparar ráfagas de energía nigromántica que infligen 8 puntos de daño a un objetivo y 4 puntos a cualquier criatura dentro del alcance inmediato del objetivo. Un liche conoce muchos hechizos, como los siguientes:</p><ul><li><p><strong>Animar guardias:</strong> Anima a diez cadáveres como esqueletos o zombis, que obedecen al liche durante una hora antes de volver a convertirse en cadáveres.</p></li><li><p><strong>Armadura:</strong> Gana +5 de Armadura durante una hora.</p></li><li><p><strong>Muerte:</strong> Inflige 8 puntos de daño a una criatura a corto alcance; si la criatura falla una tirada de Defensa por Vigor, también desciende dos grados en el registro de daño.</p></li><li><p><strong>Volar:</strong> Durante una hora, se muéve por el aire tan fácilmente como si caminara.</p></li><li><p><strong>Paralizar:</strong> Un objetivo a corto alcance queda inmóvil durante dos rondas, incapaz de realizar ninguna acción física.</p></li><li><p><strong>Polimorfizar:</strong> Transforma a una criatura a corto alcance en una criatura inofensiva como un pez o una rana durante un minuto.</p></li><li><p><strong>Ojo clarividente:</strong> Visualiza cualquier lugar conocido en un radio de 1,5 km [1 milla] como si el liche lo estuviera observando directamente.</p></li><li><p><strong>Teletransporte:</strong> Se desplaza instantáneamente hasta 1,5 km [1 milla].</p></li></ul><p>Es probable que un liche también lleve varios Cyphers útiles en combate. Los liches son no-muertos, y por tanto inmunes a cualquier cosa que afecte sólo a criaturas vivas, como enfermedades y venenos. A menos que su filacteria bien oculta sea destruida, un liche que es asesinado reforma un nuevo cuerpo cerca de su filacteria durante la siguiente semana más o menos, volviendo a su plena salud y con todas sus habilidades y recuerdos.</p><p><strong>Interacción:</strong> Los liches odian ser interrumpidos y tienen cosas más importantes que hacer que responder a las preguntas de los débiles mortales. Se puede convencer a un liche para que enseñe un hechizo a un personaje, especialmente si se le da un hechizo, una Cypher o un artefacto a cambio.</p><p><strong>Uso:</strong> Un liche está planeando un ritual para levantar un ejército de esqueletos o zombis para atacar el reino. Un liche ha hecho un pacto con un demonio para desatar una plaga a cambio de oscuros conocimientos mágicos.</p><p><strong>Botín:</strong> Un liche tiene 1d6 Cyphers y normalmente un artefacto.</p><blockquote><p><strong>Intromisión del DJ:</strong> El liche lanza un hechizo además de realizar otras acciones en su turno. El liche utiliza un Cypher, hechizo u otra capacidad para anular un ataque que de otro modo le habría afectado.</p></blockquote>",
+    "settings": {
+      "general": {
+        "initiativeBonus": 0,
+        "hideArchive": false
+      },
+      "equipment": {
+        "ammo": {
+          "active": false
+        },
+        "attacks": {
+          "active": false
+        },
+        "armor": {
+          "active": false
+        },
+        "cyphers": {
+          "active": false,
+          "label": ""
+        },
+        "artifacts": {
+          "active": false,
+          "label": ""
+        },
+        "oddities": {
+          "active": false,
+          "label": ""
+        },
+        "materials": {
+          "active": false,
+          "label": ""
+        }
+      }
+    }
+  },
+  "prototypeToken": {
+    "name": "Liche",
+    "displayName": 50,
+    "actorLink": false,
+    "texture": {
+      "src": "modules/drsc-es-compendio-foundry/img/tokens/undead_sentient.webp",
+      "scaleX": 1,
+      "scaleY": 1,
+      "offsetX": 0,
+      "offsetY": 0,
+      "rotation": 0,
+      "tint": "#ffffff",
+      "anchorX": 0.5,
+      "anchorY": 0.5,
+      "fit": "contain",
+      "alphaThreshold": 0.75
+    },
+    "width": 1,
+    "height": 1,
+    "lockRotation": false,
+    "rotation": 0,
+    "alpha": 1,
+    "disposition": -1,
+    "displayBars": 20,
+    "bar1": {
+      "attribute": "pools.health"
+    },
+    "bar2": {
+      "attribute": "basic.level"
+    },
+    "light": {
+      "alpha": 0.5,
+      "angle": 360,
+      "bright": 0,
+      "color": null,
+      "coloration": 1,
+      "dim": 0,
+      "attenuation": 0.5,
+      "luminosity": 0.5,
+      "saturation": 0,
+      "contrast": 0,
+      "shadows": 0,
+      "animation": {
+        "type": null,
+        "speed": 5,
+        "intensity": 5,
+        "reverse": false
+      },
+      "darkness": {
+        "min": 0,
+        "max": 1
+      },
+      "negative": false,
+      "priority": 0
+    },
+    "sight": {
+      "enabled": false,
+      "range": 0,
+      "angle": 360,
+      "visionMode": "basic",
+      "color": null,
+      "attenuation": 0.1,
+      "brightness": 0,
+      "saturation": 0,
+      "contrast": 0
+    },
+    "detectionModes": [],
+    "flags": {},
+    "randomImg": false,
+    "appendNumber": false,
+    "prependAdjective": false,
+    "hexagonalShape": 0,
+    "occludable": {
+      "radius": 0
+    },
+    "ring": {
+      "enabled": false,
+      "colors": {
+        "ring": null,
+        "background": null
+      },
+      "effects": 1,
+      "subject": {
+        "scale": 1,
+        "texture": null
+      }
+    }
+  },
+  "items": [],
+  "effects": [],
+  "ownership": {
+    "default": 0,
+    "yThCrv1jSfPXOC2U": 3
+  },
+  "flags": {
+    "core": {
+      "sourceId": "Actor.euh0TzDN6UlnUxvm"
+    }
+  },
+  "_stats": {
+    "systemId": "cyphersystem",
+    "systemVersion": "2.11.1",
+    "coreVersion": "12.331",
+    "createdTime": 1676283133741,
+    "modifiedTime": 1744887846125,
+    "lastModifiedBy": "8a7UeBuE2Te4Qbf0",
+    "compendiumSource": "Actor.euh0TzDN6UlnUxvm",
+    "duplicateSource": null
+  },
+  "folder": null,
+  "sort": 7800000,
+  "_id": "IikKVlRYUaAzTdGB",
+  "_key": "!actors!IikKVlRYUaAzTdGB"
+}

@@ -1,0 +1,63 @@
+{
+  "name": "Repertorio mágico",
+  "type": "ability",
+  "img": "systems/cyphersystem/icons/items/ability.svg",
+  "system": {
+    "version": 2,
+    "description": "<p>El número de Cyphers sutiles que puedes llevar al mismo tiempo aumenta en dos. Si dedicas una hora a preparar tu magia, puedes rellenar cualquiera de tus espacios de Cypher libres con Cypher sutiles elegidos al azar por el DJ (esta hora puede formar parte de una acción de recuperación de una o diez horas si estás despierto durante todo ese tiempo). Como parte de este proceso de preparación, puedes descartar cualquier número de Cypher sutiles que lleves para abrir espacio para más Cypher sutiles. Capacitador.</p><p>Si un personaje tiene @UUID[Compendium.drsc-es-compendio-foundry.abilities.Item.Ub8NGsmH8NZcKguG]{Repertorio mágico}, el DJ debe dar al PJ oportunidades frecuentes de ganar nuevos Cypher sutiles, ya sea por preparación o ganándolos automáticamente como se explica en el capítulo de @UUID[Compendium.drsc-es-compendio-foundry.cypher-journals.JournalEntry.8cthEQQj2Mgbw6bt.JournalEntryPage.KdYlLAOQYDEJNLrg]{Cyphers}.</p>",
+    "archived": false,
+    "favorite": false,
+    "settings": {
+      "rollButton": {
+        "pool": "Pool",
+        "skill": "Practiced",
+        "assets": "0",
+        "effort1": "0",
+        "effort2": "0",
+        "effort3": "0",
+        "stepModifier": "eased",
+        "additionalSteps": 0,
+        "additionalCost": 0,
+        "damage": 0,
+        "damagePerLOE": 3,
+        "teen": "",
+        "bonus": 0,
+        "macroUuid": "",
+        "macroExecuteAsGM": false
+      },
+      "general": {
+        "sorting": "Ability",
+        "spellTier": "low",
+        "unmaskedForm": "Mask"
+      }
+    },
+    "basic": {
+      "cost": "0",
+      "pool": "Pool"
+    }
+  },
+  "effects": [],
+  "ownership": {
+    "default": 0,
+    "yThCrv1jSfPXOC2U": 3
+  },
+  "flags": {
+    "core": {
+      "sourceId": "Item.5NoLVk0t47z34H7W"
+    }
+  },
+  "_stats": {
+    "systemId": "cyphersystem",
+    "systemVersion": "2.3.0",
+    "coreVersion": "12.328",
+    "createdTime": 1676106326026,
+    "modifiedTime": 1676106495151,
+    "lastModifiedBy": "yThCrv1jSfPXOC2U",
+    "compendiumSource": "Item.5NoLVk0t47z34H7W",
+    "duplicateSource": null
+  },
+  "folder": null,
+  "sort": 0,
+  "_id": "Ub8NGsmH8NZcKguG",
+  "_key": "!items!Ub8NGsmH8NZcKguG"
+}

@@ -1,0 +1,41 @@
+{
+  "name": "Inferniano",
+  "_id": "MgTbJyldGYlFbDC7",
+  "folder": null,
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {},
+  "categories": [],
+  "_key": "!journal!MgTbJyldGYlFbDC7",
+  "pages": [
+    {
+      "name": "Inferniano",
+      "type": "text",
+      "_id": "KT7iXeVPllRVNqOR",
+      "sort": 0,
+      "title": {
+        "show": true,
+        "level": 1
+      },
+      "image": {},
+      "text": {
+        "format": 1,
+        "content": "<p>@descriptor</p><p>@UUID[Compendium.drsc-es-compendio-foundry.cypher-journals.JournalEntry.cTUDJ0NHtBbsccEs.JournalEntryPage.Q7POefaHzHX1U0Dj#inferniano-[helborn]]{Inferniano}</p><p>Los demonios del inframundo a veces se escapan. Cuando lo hacen, pueden manchar las líneas de sangre humanas. Cosas como tú son el resultado de tales uniones antinaturales. Parte humana y parte algo más, eres huérfano de un devaneo sobrenatural. Gracias a tu inquietante aspecto, probablemente te has visto obligado a abrirte camino en un mundo que a menudo te teme y te resiente. Algunos de tus parientes tienen grandes cuernos, colas y dientes puntiagudos. Otros son más sutiles o más obvios en sus diferencias -una sombra de un filo de cuchillo en su cara y un toque que marchita las plantas normales, un poco de fuego en sus ojos y un olor a ceniza en el aire, una lengua bífida, patas de cabra, o la incapacidad de proyectar una sombra. Trabaja con el DJ en tu apariencia particular de inferniano.</p><p>Obtienes las siguientes características:</p><p><strong>Desenvuelto:</strong> +2 a tu Reserva de Intelecto.</p><p><strong>Habilidad:</strong> Eres competente en las tareas relacionadas con el conocimiento mágico y el conocimiento del inframundo.</p><p><strong>Adaptado al fuego:</strong> +2 a la Armadura contra el daño del fuego solamente.</p><p><strong>Magia de Inferniano:</strong> Eres intrínsecamente mágico. Elige una capacidad de rango bajo del capítulo Capacidades. Si el DJ está de acuerdo, obtienes esa capacidad como parte de tu herencia inferniana, y puedes usarla como cualquier otra capacidad de tipo o rasgo.</p><p><strong>Maldad interior:</strong> A veces pierdes el control y corres el riesgo de dañar a tus aliados. Cuando sacas un 1, el DJ tiene la opción de entrometerse indicando que pierdes el control. Una vez que has perdido el control, atacas a todas las criaturas vivas que estén a corto alcance. No puedes gastar puntos de Intelecto por ningún motivo que no sea intentar recuperar el control (una tarea de dificultad 2). Después de recuperar el control, sufres una penalización de -1 a todas las tiradas durante una hora.</p><p><strong>Incapacidad:</strong> La gente desconfía de ti. Las tareas para persuadir o engañar se ven obstaculizadas.</p><p><strong>Vínculo con la aventura inicial:</strong> De la siguiente lista, elige cómo te involucraste en la primera aventura.</p><p>1. Estuviste a punto de morir a golpes por gente a la que no le gustaba tu aspecto, pero los PJs te encontraron y te revivieron.</p><p>2. Los PJs te contrataron por tus conocimientos de magia.</p><p>3. De vez en cuando tienes visiones de gente atrapada en el inframundo. Rastreaste a esas personas y encontraste a los PJs, que nunca han visitado el inframundo. Todavía.</p><p>4. Tu situación en casa se volvió insostenible por la reacción de la gente ante tu aspecto. Te uniste a los PJs para escapar.</p><p>@intellect +2</p>",
+        "markdown": ""
+      },
+      "video": {
+        "controls": true,
+        "volume": 0.5
+      },
+      "src": null,
+      "system": {},
+      "ownership": {
+        "default": -1
+      },
+      "flags": {},
+      "_key": "!journal.pages!MgTbJyldGYlFbDC7.KT7iXeVPllRVNqOR"
+    }
+  ]
+}

@@ -1,0 +1,42 @@
+{
+  "type": "artifact",
+  "name": "Carné del Ateneo de la Mente",
+  "img": "systems/cyphersystem/icons/items/artifact.svg",
+  "system": {
+    "version": 2,
+    "description": "<p><strong>Nivel:</strong> 1d6</p><p><strong>Aspecto:</strong> Tarjeta de metal y cristal del tamaño y la forma de un carné de biblioteca</p><p><strong>Efecto:</strong> Permite al usuario \"tomar prestada\" la mente de otras personas igual que se toma prestado un libro de la biblioteca. La persona debe estar dispuesta a compartir sus conocimientos y estar a corto alcance del usuario cuando se produce el intercambio. Durante las 24 horas siguientes, el usuario tiene acceso al cerebro de esa persona desde cualquier lugar, lo que le permite volverse competente en dos habilidades que no sean de combate o especialista en una. La habilidad que elija debe tener sentido para la persona cuyo cerebro está \"tomando prestado\" (por ejemplo, un profesor de literatura inglesa probablemente domine la lectura rápida y la narración, pero quizá no la carpintería ni la cocina). Sólo puede tomar prestada la mente de una persona al día.</p><p><strong>Agotamiento:</strong> 1 en 1d100</p>",
+    "archived": false,
+    "favorite": false,
+    "basic": {
+      "level": "1d6",
+      "depletion": "1 en [[/r 1d100 # Depletion roll]]",
+      "identified": true
+    },
+    "settings": {
+      "general": {
+        "nameUnidentified": ""
+      }
+    }
+  },
+  "effects": [],
+  "folder": null,
+  "flags": {},
+  "_stats": {
+    "compendiumSource": null,
+    "duplicateSource": null,
+    "coreVersion": "12.331",
+    "systemId": "cyphersystem",
+    "systemVersion": "3.1.1",
+    "createdTime": 1728664313328,
+    "modifiedTime": 1728664313328,
+    "lastModifiedBy": "8a7UeBuE2Te4Qbf0"
+  },
+  "_id": "ypl4jXqpYqDVvTRf",
+  "sort": 4100000,
+  "ownership": {
+    "default": 0,
+    "Y5l4os2gH4UB8COB": 3,
+    "8a7UeBuE2Te4Qbf0": 3
+  },
+  "_key": "!items!ypl4jXqpYqDVvTRf"
+}

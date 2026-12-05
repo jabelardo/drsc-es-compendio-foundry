@@ -1,0 +1,166 @@
+{
+  "folder": null,
+  "name": "Zorp",
+  "type": "npc",
+  "img": "modules/drsc-es-compendio-foundry/img/tokens/fey_faerie.webp",
+  "system": {
+    "version": 3,
+    "basic": {
+      "level": 1
+    },
+    "pools": {
+      "health": {
+        "value": 6,
+        "max": 6
+      }
+    },
+    "combat": {
+      "damage": 2,
+      "armor": 0
+    },
+    "description": "",
+    "notes": "<p>Los zorps son un tipo de gremlin insoportable, pero en general inofensivo. Nadie sabe muy bien de dónde vienen; suelen aparecer al azar sin motivo aparente, pero parecen sentirse atraídos por las personas que usan la magia. En cuanto hay uno causando problemas en algún sitio, no tardan en llegar más. Los zorps combinan los aspectos más destructivos de los cachorros y los niños pequeños: destrozan la ropa y la decoración para fabricarse \"disfraces\" sencillos, garabatean en las paredes y los papeles, se comen los ingredientes que se dejan en la encimera de la cocina, hacen pedorretas con el sobaco en los momentos sentimentales, susurran insultos a los invitados, vuelcan las macetas y dejan pequeñas cacas en mitad del suelo.</p><p>Los zorps se comunican eficazmente entre sí mediante gruñidos, palabras sin sentido, gestos y expresiones faciales. Tras oír cualquier idioma hablado, pueden hablarlo y entenderlo durante unos minutos, pero su gramática y su vocabulario son infantiles. Pueden imitar con facilidad la voz de una persona, pero sólo parecen hacerlo para burlarse de ella o para engañar a otros.</p><blockquote><p>Cuando los zorps usan su \"idioma\" nativo, suenan vagamente a francés. \"¡Zagree goo!\" \"¡Zoot lorz!\" \"¡Encroy!\" \"¡Stoopy fohn!\" \"¡Say tee nowee!\"</p><p>Los zorps también suelen \"morir\" si se asustan o sufren daño: es su reacción automática ante una posible amenaza, como cuando una zarigüeya \"se hace la muerta\".</p></blockquote><p><strong>Motivación:</strong> Travesuras y curiosidad</p><p><strong>Entorno:</strong> Cualquier lugar donde puedan surgir problemas</p><p><strong>Salud:</strong> 6</p><p><strong>Daño que inflige:</strong> 2 puntos</p><p><strong>Movimiento:</strong> Corto; inmediato al trepar o saltar</p><p><strong>Ajustes:</strong> Nivel 2 para ataques; nivel 3 para Defensa por Velocidad debido a su tamaño y rapidez; nivel 4 para robar y sigilo</p><p><strong>Combate:</strong> Los zorps sólo atacan cuando se sienten amenazados, normalmente mordiendo o apuñalando con un objeto afilado improvisado, pero también pueden herir a sus enemigos dejando caer cosas pesadas desde arriba, activando dispositivos peligrosos de la zona o haciendo tropezar a sus oponentes contra bordes y esquinas puntiagudos. Cualquiera de estos ataques inflige 2 puntos de daño.</p><p>Es famoso lo difícil que es matar a los zorps. Si un ataque fuera a reducir la salud de un zorp a 0, sólo lo hace si el número sacado en el ataque es par; si no, el zorp no sufre daño, pero parece \"morir\" en un estallido de líquido morado parecido a la pintura, sin dejar cuerpo. (En realidad, el zorp se ha escabullido a un escondite dentro del alcance inmediato y se alejará más en cuanto pueda hacerlo sin peligro, para volver más tarde después de recuperar salud o cuando la curiosidad pueda con él.)</p><p><strong>Interacción:</strong> Los zorps parecen tener la inteligencia de un perro listo o de un niño pequeño típico, pero se distraen con facilidad cuando se intenta comunicarse con ellos. Los sobornos de caramelos, papel de regalo y juguetes ruidosos pueden mantener su atención durante un minuto o así.</p><p><strong>Uso:</strong> Los zorps son caóticos y traviesos, y no les importan las consecuencias de sus actos ni los sentimientos de los demás. No son maliciosos a propósito, pero pueden causar problemas y daños reales simplemente por \"jugar\" demasiado fuerte con cosas importantes.</p><p><strong>Botín:</strong> Los zorps rara vez conservan algo más de unos minutos, pero a veces pueden tener un Cypher manifiesto robado.</p>",
+    "settings": {
+      "general": {
+        "initiativeBonus": 0,
+        "hideArchive": false
+      },
+      "equipment": {
+        "ammo": {
+          "active": false
+        },
+        "attacks": {
+          "active": false
+        },
+        "armor": {
+          "active": false
+        },
+        "cyphers": {
+          "active": false,
+          "label": ""
+        },
+        "artifacts": {
+          "active": false,
+          "label": ""
+        },
+        "oddities": {
+          "active": false,
+          "label": ""
+        },
+        "materials": {
+          "active": false,
+          "label": ""
+        }
+      }
+    }
+  },
+  "prototypeToken": {
+    "name": "Zorp",
+    "displayName": 50,
+    "actorLink": false,
+    "appendNumber": false,
+    "prependAdjective": false,
+    "width": 1,
+    "height": 1,
+    "texture": {
+      "src": "modules/drsc-es-compendio-foundry/img/tokens/fey_faerie.webp",
+      "anchorX": 0.5,
+      "anchorY": 0.5,
+      "offsetX": 0,
+      "offsetY": 0,
+      "fit": "contain",
+      "scaleX": 1,
+      "scaleY": 1,
+      "rotation": 0,
+      "tint": "#ffffff",
+      "alphaThreshold": 0.75
+    },
+    "hexagonalShape": 0,
+    "lockRotation": false,
+    "rotation": 0,
+    "alpha": 1,
+    "disposition": -1,
+    "displayBars": 20,
+    "bar1": {
+      "attribute": "pools.health"
+    },
+    "bar2": {
+      "attribute": "basic.level"
+    },
+    "light": {
+      "negative": false,
+      "priority": 0,
+      "alpha": 0.5,
+      "angle": 360,
+      "bright": 0,
+      "color": null,
+      "coloration": 1,
+      "dim": 0,
+      "attenuation": 0.5,
+      "luminosity": 0.5,
+      "saturation": 0,
+      "contrast": 0,
+      "shadows": 0,
+      "animation": {
+        "type": null,
+        "speed": 5,
+        "intensity": 5,
+        "reverse": false
+      },
+      "darkness": {
+        "min": 0,
+        "max": 1
+      }
+    },
+    "sight": {
+      "enabled": false,
+      "range": 0,
+      "angle": 360,
+      "visionMode": "basic",
+      "color": null,
+      "attenuation": 0.1,
+      "brightness": 0,
+      "saturation": 0,
+      "contrast": 0
+    },
+    "detectionModes": [],
+    "occludable": {
+      "radius": 0
+    },
+    "ring": {
+      "enabled": false,
+      "colors": {
+        "ring": null,
+        "background": null
+      },
+      "effects": 0,
+      "subject": {
+        "scale": 1,
+        "texture": null
+      }
+    },
+    "flags": {},
+    "randomImg": false
+  },
+  "items": [],
+  "effects": [],
+  "flags": {},
+  "_stats": {
+    "compendiumSource": null,
+    "duplicateSource": null,
+    "coreVersion": "12.331",
+    "systemId": "cyphersystem",
+    "systemVersion": "3.1.1",
+    "createdTime": 1728666672206,
+    "modifiedTime": 1744894370677,
+    "lastModifiedBy": "8a7UeBuE2Te4Qbf0"
+  },
+  "ownership": {
+    "default": 0,
+    "Y5l4os2gH4UB8COB": 3,
+    "8a7UeBuE2Te4Qbf0": 3
+  },
+  "_id": "DtlwsIQxj2Hm7koA",
+  "sort": 0,
+  "_key": "!actors!DtlwsIQxj2Hm7koA"
+}

@@ -1,0 +1,48 @@
+{
+  "name": "Potenciar dispositivo",
+  "type": "cypher",
+  "img": "systems/cyphersystem/icons/items/cypher.svg",
+  "system": {
+    "version": 2,
+    "description": "<p><strong>Nivel:</strong> 1d6 + 2</p><p><strong>Efecto:</strong> Potencia mágicamente un dispositivo que quepa en un área de corta distancia. El dispositivo está ahora completamente alimentado, cargado o repostado. Si se usa en un automóvil, por ejemplo, el depósito de gasolina está lleno. Si se utiliza en una linterna, la batería está completamente cargada.</p><p>Debido a que la magia funciona a niveles intuitivos más que científicos, los magos pueden tener hechizos que alteren la tecnología, incluso si la tecnología implicada no tiene principios comunes.</p>",
+    "archived": false,
+    "favorite": false,
+    "basic": {
+      "level": "1d6+2",
+      "type": [
+        2,
+        1
+      ],
+      "identified": true
+    },
+    "settings": {
+      "general": {
+        "nameUnidentified": ""
+      }
+    }
+  },
+  "effects": [],
+  "ownership": {
+    "default": 0,
+    "yThCrv1jSfPXOC2U": 3
+  },
+  "flags": {
+    "core": {
+      "sourceId": "Item.kxOyRUkAK9FmYJIV"
+    }
+  },
+  "_stats": {
+    "systemId": "cyphersystem",
+    "systemVersion": "3.0.0",
+    "coreVersion": "12.330",
+    "createdTime": 1676191132770,
+    "modifiedTime": 1723469558263,
+    "lastModifiedBy": "8a7UeBuE2Te4Qbf0",
+    "compendiumSource": "Item.kxOyRUkAK9FmYJIV",
+    "duplicateSource": null
+  },
+  "folder": null,
+  "sort": 0,
+  "_id": "iWX4I4S5Sf5ZCMak",
+  "_key": "!items!iWX4I4S5Sf5ZCMak"
+}

@@ -1,0 +1,41 @@
+{
+  "name": "Opera de forma encubierta",
+  "_id": "acNhD4ofQj03nebk",
+  "folder": null,
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {},
+  "categories": [],
+  "_key": "!journal!acNhD4ofQj03nebk",
+  "pages": [
+    {
+      "name": "Opera de forma encubierta",
+      "type": "text",
+      "_id": "jVUH1yALQog3IULE",
+      "sort": 0,
+      "title": {
+        "show": true,
+        "level": 1
+      },
+      "image": {},
+      "text": {
+        "format": 1,
+        "content": "<p>@focus</p><p>@UUID[Compendium.drsc-es-compendio-foundry.cypher-journals.JournalEntry.HU5p27cbP2MeMvJY.JournalEntryPage.8JepNYowMvlQdOIB]{Opera de forma encubierta}</p><p>Bajo la apariencia de otra persona, buscas encontrar respuestas que los poderosos no quieren que se divulguen.</p><blockquote><p>Alguien que opera de forma encubierta puede tener un equipo adicional que incluye un kit de disfraz.</p></blockquote><p>@ability @Compendium[drsc-es-compendio-foundry.abilities.PK6oiYXgdP7KaGgi] @tier 1</p><p>@ability @Compendium[drsc-es-compendio-foundry.abilities.eYHlYyVDj3odrAFJ] @tier 2</p><p>Elige uno de:</p><p>@ability @Compendium[drsc-es-compendio-foundry.abilities.6ILcTvACqDdLVpc8] @tier 3</p><p>@ability @Compendium[drsc-es-compendio-foundry.abilities.ZuX6gykVtKxiBAxR] @tier 3</p><p>@ability @Compendium[drsc-es-compendio-foundry.abilities.MzKqElUHuTtHkV7D] @tier 4</p><p>@ability @Compendium[drsc-es-compendio-foundry.abilities.bgaCXtvlT0zWmAIA] @tier 5</p><p>Elige uno de:</p><p>@ability @Compendium[drsc-es-compendio-foundry.abilities.V7npSeuqG3JI4Dvv] @tier 6</p><p>@ability @Compendium[drsc-es-compendio-foundry.abilities.6P1CJvVMot3Y2xj0] @tier 6</p>",
+        "markdown": ""
+      },
+      "video": {
+        "controls": true,
+        "volume": 0.5
+      },
+      "src": null,
+      "system": {},
+      "ownership": {
+        "default": -1
+      },
+      "flags": {},
+      "_key": "!journal.pages!acNhD4ofQj03nebk.jVUH1yALQog3IULE"
+    }
+  ]
+}

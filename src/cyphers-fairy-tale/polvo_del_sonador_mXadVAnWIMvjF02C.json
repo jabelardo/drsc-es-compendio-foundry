@@ -1,0 +1,44 @@
+{
+  "name": "Polvo del soñador",
+  "type": "cypher",
+  "img": "systems/cyphersystem/icons/items/cypher.svg",
+  "system": {
+    "version": 2,
+    "description": "<p><strong>Nivel:</strong> 1d6</p><p><strong>Aspecto:</strong> Bolsa de polvo muy fino con los tonos del arco iris.</p><p><strong>Efecto:</strong> Cuando se espolvorea en los ojos, concede al receptor todos los beneficios de una tirada de recuperación de diez horas como acción única. Esto no consume ninguna de sus tiradas de recuperación.</p>",
+    "archived": false,
+    "favorite": false,
+    "basic": {
+      "level": "1d6",
+      "type": [
+        2,
+        1
+      ],
+      "identified": true
+    },
+    "settings": {
+      "general": {
+        "nameUnidentified": ""
+      }
+    }
+  },
+  "effects": [],
+  "flags": {},
+  "_stats": {
+    "systemId": "cyphersystem",
+    "systemVersion": "3.0.0",
+    "coreVersion": "12.330",
+    "createdTime": 1685277279276,
+    "modifiedTime": 1723474152022,
+    "lastModifiedBy": "8a7UeBuE2Te4Qbf0",
+    "compendiumSource": null,
+    "duplicateSource": null
+  },
+  "_id": "mXadVAnWIMvjF02C",
+  "folder": null,
+  "sort": 0,
+  "ownership": {
+    "default": 0,
+    "yThCrv1jSfPXOC2U": 3
+  },
+  "_key": "!items!mXadVAnWIMvjF02C"
+}

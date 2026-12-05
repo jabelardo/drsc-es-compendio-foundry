@@ -1,0 +1,41 @@
+{
+  "name": "Hizo un trato con la Muerte",
+  "_id": "66T5VYJMUWWspkrS",
+  "folder": null,
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {},
+  "categories": [],
+  "_key": "!journal!66T5VYJMUWWspkrS",
+  "pages": [
+    {
+      "name": "Hizo un trato con la Muerte",
+      "type": "text",
+      "_id": "ibptSOj2dOWVl90z",
+      "sort": 0,
+      "title": {
+        "show": true,
+        "level": 1
+      },
+      "image": {},
+      "text": {
+        "format": 1,
+        "content": "<p>@focus</p><p>@UUID[Compendium.drsc-es-compendio-foundry.cypher-journals.JournalEntry.HU5p27cbP2MeMvJY.JournalEntryPage.KavT4d4yGatzcip6]{Hizo un trato con la Muerte}</p><p>La Muerte recorre eternamente el laberinto del Heartwood y toca a quienes pasan a su lado, pero pocos reparan en esta figura siempre cambiante. Tú, en cambio, conoces íntimamente a la Muerte en todas sus formas. Quizá te atrae y te asusta a la vez. Quizá has pasado demasiado tiempo en su compañía y te has encaprichado de ella. Quizá has perdido amigos y seres queridos en su oscuro abrazo. Sean cuales sean tus sentimientos hacia la Muerte, has hecho un trato con ella, uno que esperas que te dé el cierre que buscas.</p><p>@ability @Compendium[drsc-es-compendio-foundry.abilities.I9m3nOdBZ2HoEmbj] @tier 1</p><p>@ability @Compendium[drsc-es-compendio-foundry.abilities.Z7CKGOQWnfdNO885] @tier 2</p><p>Elige uno de:</p><p>@ability @Compendium[drsc-es-compendio-foundry.abilities.7amEMbwK27v31Lt9] @tier 3</p><p>@ability @Compendium[drsc-es-compendio-foundry.abilities.y2eUnbkzxOeoe9w6] @tier 3</p><p>@ability @Compendium[drsc-es-compendio-foundry.abilities.iroL3TcKD9dpulhW] @tier 4</p><p>@ability @Compendium[drsc-es-compendio-foundry.abilities.KGzAHs3qln0fNDjt] @tier 5</p><p>Elige uno de:</p><p>@ability @Compendium[drsc-es-compendio-foundry.abilities.AsmIgvoIRPEtuzkh] @tier 6</p><p>@ability @Compendium[drsc-es-compendio-foundry.abilities.5HNZcrij9mgEmvAR] @tier 6</p>",
+        "markdown": ""
+      },
+      "video": {
+        "controls": true,
+        "volume": 0.5
+      },
+      "src": null,
+      "system": {},
+      "ownership": {
+        "default": -1
+      },
+      "flags": {},
+      "_key": "!journal.pages!66T5VYJMUWWspkrS.ibptSOj2dOWVl90z"
+    }
+  ]
+}

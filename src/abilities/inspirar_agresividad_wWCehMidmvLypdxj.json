@@ -1,0 +1,63 @@
+{
+  "_id": "wWCehMidmvLypdxj",
+  "name": "Inspirar agresividad",
+  "type": "ability",
+  "img": "systems/cyphersystem/icons/items/ability.svg",
+  "effects": [],
+  "folder": null,
+  "sort": 0,
+  "flags": {
+    "core": {
+      "sourceId": "Compendium.drsc-es-compendio-foundry.abilities.wWCehMidmvLypdxj"
+    }
+  },
+  "system": {
+    "version": 2,
+    "description": "<p>Tus palabras retuercen la mente de un personaje a corto alcance que sea capaz de entenderte, desbloqueando sus instintos más primitivos. Como resultado, gana un recurso en sus tiradas de ataque basadas en Vigor durante un minuto. Acción para iniciar.</p><blockquote><p><strong>Nota del editor:</strong> En el reglamento del Sistema Cypher de 2015, la capacidad @UUID[Compendium.drsc-es-compendio-foundry.abilities.Item.wWCehMidmvLypdxj]{Inspirar agresividad} se llama Aggression. Las dos capacidades solo se diferencian en los pronombres de la descripción.</p></blockquote>",
+    "archived": false,
+    "favorite": false,
+    "settings": {
+      "rollButton": {
+        "pool": "Pool",
+        "skill": "Practiced",
+        "assets": 0,
+        "effort1": 0,
+        "effort2": 0,
+        "effort3": 0,
+        "stepModifier": "eased",
+        "additionalSteps": 0,
+        "additionalCost": 0,
+        "damage": 0,
+        "damagePerLOE": 3,
+        "teen": "",
+        "bonus": 0,
+        "macroUuid": "",
+        "macroExecuteAsGM": false
+      },
+      "general": {
+        "sorting": "Ability",
+        "spellTier": "low",
+        "unmaskedForm": "Mask"
+      }
+    },
+    "basic": {
+      "cost": "2",
+      "pool": "Intellect"
+    }
+  },
+  "ownership": {
+    "default": 0,
+    "k2TkElLx959B0lm5": 3
+  },
+  "_stats": {
+    "systemId": "cyphersystem",
+    "systemVersion": "2.0.0-a1",
+    "coreVersion": "12.328",
+    "createdTime": null,
+    "modifiedTime": 1664959720297,
+    "lastModifiedBy": "rLeavHPrdkq6xjNt",
+    "compendiumSource": "Compendium.drsc-es-compendio-foundry.abilities.wWCehMidmvLypdxj",
+    "duplicateSource": null
+  },
+  "_key": "!items!wWCehMidmvLypdxj"
+}

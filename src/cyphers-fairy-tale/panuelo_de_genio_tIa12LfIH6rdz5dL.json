@@ -1,0 +1,44 @@
+{
+  "name": "Pañuelo de Genio",
+  "type": "cypher",
+  "img": "systems/cyphersystem/icons/items/cypher.svg",
+  "system": {
+    "version": 2,
+    "description": "<p><strong>Nivel:</strong> 1d6</p><p><strong>Aspecto:</strong> Pañuelo extremadamente grande con una esquina recubierta de mercurio.</p><p><strong>Efecto:</strong> Frotar el pañuelo sobre una herida la cura (restaura todos los puntos de las Reservas del personaje), pero también gasta una tirada de recuperación del día.</p><blockquote><p>Los pañuelos de genio vienen en muchos colores y materiales. Algunas personas descubren que, una vez agotada su magia, se convierten en buenas mantas, cortinas o capas. Por supuesto, la exposición prolongada al mercurio tiene sus inconvenientes.</p></blockquote>",
+    "archived": false,
+    "favorite": false,
+    "basic": {
+      "level": "1d6",
+      "type": [
+        2,
+        1
+      ],
+      "identified": true
+    },
+    "settings": {
+      "general": {
+        "nameUnidentified": ""
+      }
+    }
+  },
+  "effects": [],
+  "flags": {},
+  "_stats": {
+    "systemId": "cyphersystem",
+    "systemVersion": "3.0.0",
+    "coreVersion": "12.330",
+    "createdTime": 1685277713437,
+    "modifiedTime": 1723474152146,
+    "lastModifiedBy": "8a7UeBuE2Te4Qbf0",
+    "compendiumSource": null,
+    "duplicateSource": null
+  },
+  "_id": "tIa12LfIH6rdz5dL",
+  "folder": null,
+  "sort": 0,
+  "ownership": {
+    "default": 0,
+    "yThCrv1jSfPXOC2U": 3
+  },
+  "_key": "!items!tIa12LfIH6rdz5dL"
+}

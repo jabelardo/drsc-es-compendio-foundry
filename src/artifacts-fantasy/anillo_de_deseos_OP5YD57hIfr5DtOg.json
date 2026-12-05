@@ -1,0 +1,60 @@
+{
+  "name": "Anillo de deseos",
+  "type": "artifact",
+  "img": "systems/cyphersystem/icons/items/artifact.svg",
+  "effects": [],
+  "flags": {
+    "core": {
+      "sourceId": "Compendium.drsc-es-compendio-foundry.artifacts-fantasy.9d4guP2lo8z1lnmN"
+    }
+  },
+  "system": {
+    "version": 2,
+    "description": "<p><strong>Nivel:</strong> 1d6 + 4</p><p><strong>Aspecto:</strong> Anillo de oro liso</p><p><strong>Efecto:</strong> El usuario pide un deseo, y se le concede, dentro de unos límites. El nivel del efecto concedido no es mayor que el nivel del artefacto, según determine el DJ, que puede modificar el efecto en consecuencia. (Cuanto mayor sea el deseo, más probable es que el DJ limite su efecto).</p><p><strong>Agotamiento:</strong> 1-3 en 1d6</p>",
+    "archived": false,
+    "favorite": false,
+    "basic": {
+      "level": "1d6+4",
+      "depletion": "1–3 en [[/r 1d6 # Depletion roll]]",
+      "identified": true
+    },
+    "settings": {
+      "general": {
+        "nameUnidentified": ""
+      }
+    },
+    "rollButton": {
+      "pool": "Pool",
+      "skill": "Practiced",
+      "assets": 0,
+      "effort1": 0,
+      "effort2": 0,
+      "effort3": 0,
+      "stepModifier": "eased",
+      "additionalSteps": 0,
+      "additionalCost": 0,
+      "damage": 0,
+      "damagePerLOE": 3,
+      "teen": "",
+      "bonus": 0
+    }
+  },
+  "_stats": {
+    "systemId": "cyphersystem",
+    "systemVersion": "2.3.0",
+    "coreVersion": "12.328",
+    "createdTime": 1676367597888,
+    "modifiedTime": 1676451419051,
+    "lastModifiedBy": "yThCrv1jSfPXOC2U",
+    "compendiumSource": "Compendium.drsc-es-compendio-foundry.artifacts-fantasy.9d4guP2lo8z1lnmN",
+    "duplicateSource": null
+  },
+  "folder": null,
+  "sort": 0,
+  "ownership": {
+    "default": 0,
+    "yThCrv1jSfPXOC2U": 3
+  },
+  "_id": "OP5YD57hIfr5DtOg",
+  "_key": "!items!OP5YD57hIfr5DtOg"
+}

@@ -1,0 +1,41 @@
+{
+  "name": "Vive en la naturaleza",
+  "_id": "Zkoi5zmJ9LMzOVAy",
+  "folder": null,
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {},
+  "categories": [],
+  "_key": "!journal!Zkoi5zmJ9LMzOVAy",
+  "pages": [
+    {
+      "name": "Vive en la naturaleza",
+      "type": "text",
+      "_id": "eomLpiqdYnOqQIkn",
+      "sort": 0,
+      "title": {
+        "show": true,
+        "level": 1
+      },
+      "image": {},
+      "text": {
+        "format": 1,
+        "content": "<p>@focus</p><p>@UUID[Compendium.drsc-es-compendio-foundry.cypher-journals.JournalEntry.HU5p27cbP2MeMvJY.JournalEntryPage.vibxIFIKZTuvI0vQ]{Vive en la naturaleza}</p><p>Puedes sobrevivir en las tierras malas donde otros perecen.</p><p>@ability @Compendium[drsc-es-compendio-foundry.abilities.KqV5RSzOU3S3NK51] @tier 1</p><p>@ability @Compendium[drsc-es-compendio-foundry.abilities.wHcuP6T7Ti6j5Y8C] @tier 1</p><p>@ability @Compendium[drsc-es-compendio-foundry.abilities.vFQaDsHzJpTSV8Tw] @tier 2</p><p>@ability @Compendium[drsc-es-compendio-foundry.abilities.Db7aRY4t1mwRpcoL] @tier 2</p><p>Elige uno de:</p><p>@ability @Compendium[drsc-es-compendio-foundry.abilities.KAAezRI2l8rdp1NS] @tier 3</p><p>@ability @Compendium[drsc-es-compendio-foundry.abilities.Ja8ebgq2RDQryN62] @tier 3</p><p>@ability @Compendium[drsc-es-compendio-foundry.abilities.CBdIPMJ2oOOesmod] @tier 4</p><p>@ability @Compendium[drsc-es-compendio-foundry.abilities.pfZzabIIEuU4kSH3] @tier 5</p><p>Elige uno de:</p><p>@ability @Compendium[drsc-es-compendio-foundry.abilities.Wj6oHOvnZkZjulwI] @tier 6</p><p>@ability @Compendium[drsc-es-compendio-foundry.abilities.TRdK7RJBkq8WW4np] @tier 6</p>",
+        "markdown": ""
+      },
+      "video": {
+        "controls": true,
+        "volume": 0.5
+      },
+      "src": null,
+      "system": {},
+      "ownership": {
+        "default": -1
+      },
+      "flags": {},
+      "_key": "!journal.pages!Zkoi5zmJ9LMzOVAy.eomLpiqdYnOqQIkn"
+    }
+  ]
+}

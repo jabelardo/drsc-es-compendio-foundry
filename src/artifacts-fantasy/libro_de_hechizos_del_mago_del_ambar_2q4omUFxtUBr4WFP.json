@@ -1,0 +1,56 @@
+{
+  "name": "Libro de hechizos del mago del ámbar",
+  "type": "artifact",
+  "img": "systems/cyphersystem/icons/items/artifact.svg",
+  "effects": [],
+  "folder": null,
+  "sort": 0,
+  "flags": {},
+  "_id": "2q4omUFxtUBr4WFP",
+  "system": {
+    "version": 2,
+    "description": "<p><strong>Nivel:</strong> 1d6</p><p><strong>Aspecto:</strong> Un pesado tomo encuadernado en ámbar lleno de páginas de runas de hechizos</p><p><strong>Efecto:</strong> Cuando el usuario conjura desde el libro de hechizos y tiene éxito en una tarea de nivel 3 basada en Intelecto, el usuario puede intentar atrapar a una criatura a largo alcance dentro de un bloque de ámbar. Sólo las criaturas cuyo nivel es igual o inferior al nivel del artefacto pueden ser el objetivo. Una criatura atrapada con éxito se conserva en perfecta estasis hasta que el ámbar que la envuelve se rompa (el ámbar tiene 10 puntos de salud por nivel del artefacto).</p><p><strong>Agotamiento:</strong> 1 en 1d20</p>",
+    "archived": false,
+    "favorite": false,
+    "basic": {
+      "level": "1d6",
+      "depletion": "1 en [[/r 1d20]]",
+      "identified": true
+    },
+    "settings": {
+      "general": {
+        "nameUnidentified": ""
+      }
+    },
+    "rollButton": {
+      "pool": "Pool",
+      "skill": "Practiced",
+      "assets": 0,
+      "effort1": 0,
+      "effort2": 0,
+      "effort3": 0,
+      "stepModifier": "eased",
+      "additionalSteps": 0,
+      "additionalCost": 0,
+      "damage": 0,
+      "damagePerLOE": 3,
+      "teen": "",
+      "bonus": 0
+    }
+  },
+  "ownership": {
+    "default": 0,
+    "k2TkElLx959B0lm5": 3
+  },
+  "_stats": {
+    "systemId": "cyphersystem",
+    "systemVersion": "2.0.0-a1",
+    "coreVersion": "12.328",
+    "createdTime": null,
+    "modifiedTime": 1664959727530,
+    "lastModifiedBy": "rLeavHPrdkq6xjNt",
+    "compendiumSource": null,
+    "duplicateSource": null
+  },
+  "_key": "!items!2q4omUFxtUBr4WFP"
+}

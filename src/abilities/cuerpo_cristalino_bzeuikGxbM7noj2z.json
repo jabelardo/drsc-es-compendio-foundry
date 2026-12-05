@@ -1,0 +1,63 @@
+{
+  "_id": "bzeuikGxbM7noj2z",
+  "name": "Cuerpo cristalino",
+  "type": "ability",
+  "img": "systems/cyphersystem/icons/items/ability.svg",
+  "effects": [],
+  "folder": null,
+  "sort": 0,
+  "flags": {
+    "core": {
+      "sourceId": "Compendium.drsc-es-compendio-foundry.abilities.bzeuikGxbM7noj2z"
+    }
+  },
+  "system": {
+    "version": 2,
+    "description": "<p>Estás compuesto por un cristal animado y translúcido del color del ámbar. Trabaja con tu DJ para decidir tu forma exacta, aunque es probable que tenga la forma y el tamaño de un humanoide. Tu cuerpo de cristal te otorga +2 a la Armadura y +4 a tu Reserva de Vigor. Sin embargo, no eres rápido y tus tareas de Defensa por Velocidad se ven obstaculizadas. Ciertas condiciones, como las enfermedades mundanas y los venenos, no te afectan. Tu cuerpo cristalino se repara más lentamente de lo que lo haría un cuerpo de carne viva. Sólo tienes disponibles las Tiradas de Recuperación de una ronda, una hora y diez horas cada día; no tienes disponible una Tirada de Recuperación de diez minutos. Cualquier capacidad que tengas que requiera una Tirada de Recuperación de diez minutos requiere en cambio una Tirada de Recuperación de una hora. Capacitador.</p>",
+    "archived": false,
+    "favorite": false,
+    "settings": {
+      "rollButton": {
+        "pool": "Pool",
+        "skill": "Practiced",
+        "assets": 0,
+        "effort1": 0,
+        "effort2": 0,
+        "effort3": 0,
+        "stepModifier": "eased",
+        "additionalSteps": 0,
+        "additionalCost": 0,
+        "damage": 0,
+        "damagePerLOE": 3,
+        "teen": "",
+        "bonus": 0,
+        "macroUuid": "",
+        "macroExecuteAsGM": false
+      },
+      "general": {
+        "sorting": "Ability",
+        "spellTier": "low",
+        "unmaskedForm": "Mask"
+      }
+    },
+    "basic": {
+      "cost": "0",
+      "pool": "Pool"
+    }
+  },
+  "ownership": {
+    "default": 0,
+    "k2TkElLx959B0lm5": 3
+  },
+  "_stats": {
+    "systemId": "cyphersystem",
+    "systemVersion": "2.0.0-a1",
+    "coreVersion": "12.328",
+    "createdTime": null,
+    "modifiedTime": 1664959715677,
+    "lastModifiedBy": "rLeavHPrdkq6xjNt",
+    "compendiumSource": "Compendium.drsc-es-compendio-foundry.abilities.bzeuikGxbM7noj2z",
+    "duplicateSource": null
+  },
+  "_key": "!items!bzeuikGxbM7noj2z"
+}

@@ -1,0 +1,44 @@
+{
+  "name": "Ojo horrible",
+  "type": "cypher",
+  "img": "systems/cyphersystem/icons/items/cypher.svg",
+  "system": {
+    "version": 2,
+    "description": "<p><strong>Nivel:</strong> 1d6 + 1</p><p><strong>Aspecto:</strong> Inyección o hechizo</p><p><strong>Efecto:</strong> El cuerpo del usuario hace crecer rápidamente un ojo monstruoso (incluyendo un tallo ocular retráctil si el nivel de Cypher es 6 o superior) en el lugar donde el Cypher es aplicado a su cuerpo. El usuario puede ver a través de este ojo como si fuera uno de los suyos propios (incluyendo cualquier sentido extraordinario basado en la visión que el usuario tenga normalmente). El ojo proporciona al usuario un recurso en las tiradas de percepción basadas en la visión y, dependiendo de dónde esté situado, puede permitirle mirar furtivamente por las esquinas. El daño al ojo no afecta al usuario (el ojo puede recibir 1 punto de daño dirigido a él antes de dejar de funcionar). El ojo dura un día por nivel de Cypher.</p>",
+    "archived": false,
+    "favorite": false,
+    "basic": {
+      "level": "1d6+1",
+      "type": [
+        2,
+        1
+      ],
+      "identified": true
+    },
+    "settings": {
+      "general": {
+        "nameUnidentified": ""
+      }
+    }
+  },
+  "effects": [],
+  "flags": {},
+  "_stats": {
+    "systemId": "cyphersystem",
+    "systemVersion": "3.0.0",
+    "coreVersion": "12.330",
+    "createdTime": 1683653597089,
+    "modifiedTime": 1723472816086,
+    "lastModifiedBy": "8a7UeBuE2Te4Qbf0",
+    "compendiumSource": null,
+    "duplicateSource": null
+  },
+  "_id": "WHqwXgm1nOjb6Mve",
+  "folder": null,
+  "sort": 0,
+  "ownership": {
+    "default": 0,
+    "yThCrv1jSfPXOC2U": 3
+  },
+  "_key": "!items!WHqwXgm1nOjb6Mve"
+}

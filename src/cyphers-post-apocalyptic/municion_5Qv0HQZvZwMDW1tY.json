@@ -1,0 +1,44 @@
+{
+  "folder": "9KhWeMCONc74aWu5",
+  "name": "Munición",
+  "type": "cypher",
+  "_id": "5Qv0HQZvZwMDW1tY",
+  "img": "systems/cyphersystem/icons/items/cypher.svg",
+  "system": {
+    "version": 2,
+    "description": "<p><strong>Nivel:</strong> 1d6 + 1</p><p><strong>Efecto:</strong> El personaje obtiene diez cartuchos o balas adecuados para un arma de fuego de alguien del grupo. Si nadie tiene un arma de fuego, se encuentran diez cartuchos de escopeta. Si el nivel del Cypher es 6 o superior, se encuentran treinta cartuchos o balas.</p>",
+    "archived": false,
+    "favorite": false,
+    "basic": {
+      "level": "1d6 + 1",
+      "type": [
+        1,
+        0
+      ],
+      "identified": true
+    },
+    "settings": {
+      "general": {
+        "nameUnidentified": ""
+      }
+    }
+  },
+  "effects": [],
+  "flags": {},
+  "_stats": {
+    "compendiumSource": null,
+    "duplicateSource": null,
+    "coreVersion": "12.331",
+    "systemId": "cyphersystem",
+    "systemVersion": "3.0.0",
+    "createdTime": 1725121493727,
+    "modifiedTime": 1725121493727,
+    "lastModifiedBy": "8a7UeBuE2Te4Qbf0"
+  },
+  "sort": 0,
+  "ownership": {
+    "default": 0,
+    "8a7UeBuE2Te4Qbf0": 3
+  },
+  "_key": "!items!5Qv0HQZvZwMDW1tY"
+}

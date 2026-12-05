@@ -1,0 +1,172 @@
+{
+  "_id": "mIkMohVYFvaiNwZB",
+  "name": "Ocultista",
+  "type": "npc",
+  "img": "modules/drsc-es-compendio-foundry/img/tokens/humanoid_magical.webp",
+  "items": [],
+  "effects": [],
+  "folder": null,
+  "sort": 2000000,
+  "flags": {},
+  "system": {
+    "version": 4,
+    "basic": {
+      "level": 5
+    },
+    "pools": {
+      "health": {
+        "value": 15,
+        "max": 15
+      }
+    },
+    "combat": {
+      "damage": 5,
+      "armor": 0
+    },
+    "description": "",
+    "notes": "<p>Los investigadores de lo paranormal, los cultistas, los practicantes secretos de magia blanca y los miembros de aquelarres pueden ser ocultistas. Gracias a su estudio de la metafísica, los ocultistas aprenden varios trucos mágicos, incluida la capacidad de invocar o desterrar a los muertos.</p><p><strong>Salud:</strong> 15</p><p><strong>Daño que inflige:</strong> 5 puntos</p><p><strong>Movimiento:</strong> Corto</p><p><strong>Ajustes:</strong> Nivel 8 para Conocimiento de temas y rituales ocultos; nivel 2 para capacidad de detectar mentiras y trucos</p><p><strong>Combate:</strong> Un ocultista tiene un amuleto o dispositivo para invocar un espíritu o demonio de nivel 5 que cumplirá sus órdenes durante diez minutos. Algunos también tienen (o en su lugar tienen) un hechizo, objeto o dispositivo que inflige 5 puntos de daño a las criaturas normales a largo alcance, y 10 puntos de daño a un demonio o espíritu (o, en lugar de infligir daño extra, el efecto confina al demonio o espíritu de alguna manera).</p><p><strong>Interacción:</strong> Los ocultistas están profundamente preocupados por los asuntos espirituales o demoníacos y ven esas influencias en todas las cosas, existan o no esas influencias. Esto los hace susceptibles de ser persuadidos y engañados, si se les hace pasar por el lenguaje de la influencia espiritual.</p><p><strong>Uso:</strong> Para encontrar una respuesta necesaria, hay que interrogar al espíritu de una persona muerta. O bien, hay que desterrar una presencia inquietante. En cualquier caso, la tarea requiere un ocultista.</p><p><strong>Botín:</strong> Además de sus ropas y armas mundanas, los ocultistas tienen una moneda equivalente a un objeto barato, un Cypher y posiblemente un artefacto relacionado con su poder sobre los espíritus o demonios.</p><blockquote><p><strong>Intromisión del DJ:</strong> Una mano huesuda surge del suelo a los pies del personaje. Si se falla la tirada de Defensa por Velocidad, el personaje queda retenido en su sitio hasta que tenga éxito en una tarea basada en el Vigor para escapar. Cada ronda en la que el personaje falle en su intento de escapar, la mano aprieta para causar 3 puntos de daño.</p></blockquote>",
+    "settings": {
+      "general": {
+        "initiativeBonus": 0,
+        "hideArchive": false
+      },
+      "equipment": {
+        "ammo": {
+          "active": false
+        },
+        "attacks": {
+          "active": false
+        },
+        "armor": {
+          "active": false
+        },
+        "cyphers": {
+          "active": false,
+          "label": ""
+        },
+        "artifacts": {
+          "active": false,
+          "label": ""
+        },
+        "oddities": {
+          "active": false,
+          "label": ""
+        },
+        "materials": {
+          "active": false,
+          "label": ""
+        }
+      },
+      "skills": {},
+      "abilities": {}
+    },
+    "teen": {
+      "pools": {},
+      "basic": {},
+      "settings": {}
+    }
+  },
+  "ownership": {
+    "default": 0,
+    "N1n5f3sdQOJFmoJe": 3
+  },
+  "prototypeToken": {
+    "name": "Ocultista",
+    "displayName": 50,
+    "actorLink": false,
+    "width": 1,
+    "height": 1,
+    "lockRotation": false,
+    "rotation": 0,
+    "alpha": 1,
+    "light": {
+      "alpha": 0.5,
+      "angle": 360,
+      "bright": 0,
+      "coloration": 1,
+      "dim": 0,
+      "luminosity": 0.5,
+      "saturation": 0,
+      "contrast": 0,
+      "shadows": 0,
+      "animation": {
+        "speed": 5,
+        "intensity": 5,
+        "reverse": false,
+        "type": null
+      },
+      "darkness": {
+        "min": 0,
+        "max": 1
+      },
+      "attenuation": 0.5,
+      "color": null,
+      "negative": false,
+      "priority": 0
+    },
+    "disposition": -1,
+    "displayBars": 40,
+    "bar1": {
+      "attribute": "pools.health"
+    },
+    "bar2": {
+      "attribute": "basic.level"
+    },
+    "flags": {},
+    "randomImg": false,
+    "texture": {
+      "src": "modules/drsc-es-compendio-foundry/img/tokens/humanoid_magical.webp",
+      "scaleX": 1,
+      "scaleY": 1,
+      "offsetX": 0,
+      "offsetY": 0,
+      "rotation": 0,
+      "tint": "#ffffff",
+      "anchorX": 0.5,
+      "anchorY": 0.5,
+      "fit": "contain",
+      "alphaThreshold": 0.75
+    },
+    "sight": {
+      "angle": 360,
+      "enabled": false,
+      "range": 0,
+      "brightness": 1,
+      "visionMode": "basic",
+      "color": null,
+      "attenuation": 0.1,
+      "saturation": 0,
+      "contrast": 0
+    },
+    "detectionModes": [],
+    "appendNumber": false,
+    "prependAdjective": false,
+    "hexagonalShape": 0,
+    "occludable": {
+      "radius": 0
+    },
+    "ring": {
+      "enabled": false,
+      "colors": {
+        "ring": null,
+        "background": null
+      },
+      "effects": 1,
+      "subject": {
+        "scale": 1,
+        "texture": null
+      }
+    }
+  },
+  "_stats": {
+    "systemId": "cyphersystem",
+    "systemVersion": "2.11.1",
+    "coreVersion": "12.331",
+    "createdTime": null,
+    "modifiedTime": 1744894683115,
+    "lastModifiedBy": "8a7UeBuE2Te4Qbf0",
+    "compendiumSource": null,
+    "duplicateSource": null
+  },
+  "_key": "!actors!mIkMohVYFvaiNwZB"
+}

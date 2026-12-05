@@ -1,0 +1,41 @@
+{
+  "name": "Inteligente",
+  "_id": "7pTop3qYdR8oXWBY",
+  "folder": null,
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {},
+  "categories": [],
+  "_key": "!journal!7pTop3qYdR8oXWBY",
+  "pages": [
+    {
+      "name": "Inteligente",
+      "type": "text",
+      "_id": "ZV78kmIsjgqmsOD1",
+      "sort": 0,
+      "title": {
+        "show": true,
+        "level": 1
+      },
+      "image": {},
+      "text": {
+        "format": 1,
+        "content": "<p>@descriptor</p><p>@UUID[Compendium.drsc-es-compendio-foundry.cypher-journals.JournalEntry.6Ql7mKUBM7evgCNf.JournalEntryPage.yt9xp1olgoqbbEff]{Inteligente}</p><p>Eres bastante inteligente. Tu memoria es aguda y comprendes con facilidad conceptos que a otros les resultan difíciles. Esta aptitud no significa necesariamente que hayas recibido años de educación formal, pero has aprendido mucho en tu vida, principalmente porque captas las cosas rápidamente y retienes mucho.</p><p>Obtienes las siguientes características:</p><ul><li><p><strong>Inteligente:</strong> +2 a tu Reserva de Intelecto.</p></li><li><p><strong>Habilidad:</strong> Eres competente en un área de conocimiento de tu elección.</p></li><li><p><strong>Habilidad:</strong> Eres competente en todas las acciones que implican recordar o memorizar cosas que experimentas directamente. Por ejemplo, en lugar de ser bueno recordando detalles de la geografía que has leído en un libro, puedes recordar un camino a través de un conjunto de túneles que has explorado antes.</p></li><li><p><strong>Vínculo con la aventura inicial:</strong> De la siguiente lista, elige cómo te involucraste en la primera aventura.</p></li></ul><ol><li>Uno de los otros PJs le preguntó su opinión sobre la misión, sabiendo que si pensaba que era una buena idea, probablemente lo era.</li><li>Viste el valor de lo que hacían los otros PJs.</li><li>Crees que la tarea podría conducir a descubrimientos importantes e interesantes.</li><li>Un colega le pidió que participara en la misión como un favor.</li></ol><p>@intellect +2</p>",
+        "markdown": ""
+      },
+      "video": {
+        "controls": true,
+        "volume": 0.5
+      },
+      "src": null,
+      "system": {},
+      "ownership": {
+        "default": -1
+      },
+      "flags": {},
+      "_key": "!journal.pages!7pTop3qYdR8oXWBY.ZV78kmIsjgqmsOD1"
+    }
+  ]
+}

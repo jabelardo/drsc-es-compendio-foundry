@@ -1,0 +1,20 @@
+{
+  "name": "Contemporáneo",
+  "sorting": "a",
+  "folder": null,
+  "type": "Actor",
+  "_id": "RTyT8zilF5sSXGqF",
+  "sort": 200000,
+  "color": null,
+  "flags": {},
+  "_stats": {
+    "systemId": "cyphersystem",
+    "systemVersion": "2.6.2",
+    "coreVersion": "11.299",
+    "createdTime": null,
+    "modifiedTime": 1685562726875,
+    "lastModifiedBy": "7luxagQiisUFvSQn"
+  },
+  "_key": "!folders!RTyT8zilF5sSXGqF",
+  "img": null
+}

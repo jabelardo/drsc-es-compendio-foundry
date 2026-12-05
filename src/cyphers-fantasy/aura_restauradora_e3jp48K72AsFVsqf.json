@@ -1,0 +1,48 @@
+{
+  "name": "Aura restauradora",
+  "type": "cypher",
+  "img": "systems/cyphersystem/icons/items/cypher.svg",
+  "system": {
+    "version": 2,
+    "description": "<p><strong>Nivel:</strong> 1d6</p><p><strong>Efecto:</strong> Crea un área inmediata llena de humo aromático, sonidos tranquilizadores, luz suave u otras sensaciones placenteras que duran una hora. Las criaturas que descansen dentro del área ganan +2 a sus tiradas de recuperación (o +4 para Cyphers de nivel 5 o superior). En cambio, los PNJs recuperan 2 puntos de salud si pasan al menos diez minutos dentro del área (o 4 puntos de salud para nivel de Cypher 5 o superior). Para que una criatura obtenga este beneficio, todo su descanso debe producirse mientras el Cypher está activa.</p>",
+    "archived": false,
+    "favorite": false,
+    "basic": {
+      "level": "1d6",
+      "type": [
+        2,
+        1
+      ],
+      "identified": true
+    },
+    "settings": {
+      "general": {
+        "nameUnidentified": ""
+      }
+    }
+  },
+  "effects": [],
+  "flags": {
+    "core": {
+      "sourceId": "Item.maBLgVh0syYE86pC"
+    }
+  },
+  "_stats": {
+    "systemId": "cyphersystem",
+    "systemVersion": "3.0.0",
+    "coreVersion": "12.330",
+    "createdTime": 1676300184371,
+    "modifiedTime": 1723469563796,
+    "lastModifiedBy": "8a7UeBuE2Te4Qbf0",
+    "compendiumSource": "Item.maBLgVh0syYE86pC",
+    "duplicateSource": null
+  },
+  "_id": "e3jp48K72AsFVsqf",
+  "folder": null,
+  "sort": 0,
+  "ownership": {
+    "default": 0,
+    "yThCrv1jSfPXOC2U": 3
+  },
+  "_key": "!items!e3jp48K72AsFVsqf"
+}

@@ -1,0 +1,60 @@
+{
+  "name": "Varita de telaraña",
+  "type": "artifact",
+  "img": "systems/cyphersystem/icons/items/artifact.svg",
+  "effects": [],
+  "flags": {
+    "core": {
+      "sourceId": "Compendium.drsc-es-compendio-foundry.artifacts-fantasy.TAaDf07Z4kcSO4YL"
+    }
+  },
+  "system": {
+    "version": 2,
+    "description": "<p><strong>Nivel:</strong> 1d6 + 1</p><p><strong>Aspecto:</strong> Varita de roble blanco</p><p><strong>Efecto:</strong> Esta varita produce un chorro de telaraña gris de largo alcance que enreda a un objetivo y lo mantiene pegado a las superficies cercanas. Las víctimas enredadas no pueden moverse ni realizar acciones que requieran movimiento. Los objetivos cuyo nivel sea superior al de la varita normalmente pueden liberarse en una o dos rondas. La telaraña es altamente inflamable, y si se enciende arde en el transcurso de una ronda, pero el intenso calor inflige un daño igual al nivel del artefacto a lo que estuviera atrapado en ella.</p><p><strong>Agotamiento:</strong> 1 en 1d20</p>",
+    "archived": false,
+    "favorite": false,
+    "basic": {
+      "level": "1d6+1",
+      "depletion": "1 en [[/r 1d20 # Depletion roll]]",
+      "identified": true
+    },
+    "settings": {
+      "general": {
+        "nameUnidentified": ""
+      }
+    },
+    "rollButton": {
+      "pool": "Pool",
+      "skill": "Practiced",
+      "assets": 0,
+      "effort1": 0,
+      "effort2": 0,
+      "effort3": 0,
+      "stepModifier": "eased",
+      "additionalSteps": 0,
+      "additionalCost": 0,
+      "damage": 0,
+      "damagePerLOE": 3,
+      "teen": "",
+      "bonus": 0
+    }
+  },
+  "_stats": {
+    "systemId": "cyphersystem",
+    "systemVersion": "2.3.0",
+    "coreVersion": "12.328",
+    "createdTime": 1676367597891,
+    "modifiedTime": 1676451419164,
+    "lastModifiedBy": "yThCrv1jSfPXOC2U",
+    "compendiumSource": "Compendium.drsc-es-compendio-foundry.artifacts-fantasy.TAaDf07Z4kcSO4YL",
+    "duplicateSource": null
+  },
+  "folder": null,
+  "sort": 0,
+  "ownership": {
+    "default": 0,
+    "yThCrv1jSfPXOC2U": 3
+  },
+  "_id": "rCSLy8wddYOssv5W",
+  "_key": "!items!rCSLy8wddYOssv5W"
+}

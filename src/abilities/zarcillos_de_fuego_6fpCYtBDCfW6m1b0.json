@@ -1,0 +1,63 @@
+{
+  "_id": "6fpCYtBDCfW6m1b0",
+  "name": "Zarcillos de fuego",
+  "type": "ability",
+  "img": "systems/cyphersystem/icons/items/ability.svg",
+  "effects": [],
+  "folder": null,
+  "sort": 0,
+  "flags": {
+    "core": {
+      "sourceId": "Compendium.drsc-es-compendio-foundry.abilities.6fpCYtBDCfW6m1b0"
+    }
+  },
+  "system": {
+    "version": 2,
+    "description": "<p>Cuando lo deseas, de tu halo (de tu capacidad @UUID[Compendium.drsc-es-compendio-foundry.abilities.Item.AzMtxh562JfrPdKZ]{Manto de llamas}) brotan tres zarcillos de fuego que duran hasta diez minutos. Como acción, puedes usar los zarcillos para atacar, haciendo una tirada de ataque distinta para cada uno. Cada zarcillo inflige 4 puntos de daño. Por lo demás, los ataques funcionan como ataques estándar. Si no usas los zarcillos para atacar, permanecen pero no hacen nada. Capacitador.</p>",
+    "archived": false,
+    "favorite": false,
+    "settings": {
+      "rollButton": {
+        "pool": "Pool",
+        "skill": "Practiced",
+        "assets": 0,
+        "effort1": 0,
+        "effort2": 0,
+        "effort3": 0,
+        "stepModifier": "eased",
+        "additionalSteps": 0,
+        "additionalCost": 0,
+        "damage": 0,
+        "damagePerLOE": 3,
+        "teen": "",
+        "bonus": 0,
+        "macroUuid": "",
+        "macroExecuteAsGM": false
+      },
+      "general": {
+        "sorting": "Ability",
+        "spellTier": "low",
+        "unmaskedForm": "Mask"
+      }
+    },
+    "basic": {
+      "cost": "5",
+      "pool": "Intellect"
+    }
+  },
+  "ownership": {
+    "default": 0,
+    "k2TkElLx959B0lm5": 3
+  },
+  "_stats": {
+    "systemId": "cyphersystem",
+    "systemVersion": "2.0.0-a1",
+    "coreVersion": "12.328",
+    "createdTime": null,
+    "modifiedTime": 1664959718214,
+    "lastModifiedBy": "rLeavHPrdkq6xjNt",
+    "compendiumSource": "Compendium.drsc-es-compendio-foundry.abilities.6fpCYtBDCfW6m1b0",
+    "duplicateSource": null
+  },
+  "_key": "!items!6fpCYtBDCfW6m1b0"
+}

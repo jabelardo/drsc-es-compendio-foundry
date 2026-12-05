@@ -1,0 +1,44 @@
+{
+  "name": "Flores para la abuela",
+  "type": "cypher",
+  "img": "systems/cyphersystem/icons/items/cypher.svg",
+  "system": {
+    "version": 2,
+    "description": "<p><strong>Nivel:</strong> 1d6 + 2</p><p><strong>Aspecto:</strong> Ramo de flores frescas atadas con una cinta roja.</p><p><strong>Efecto:</strong> Dar las flores a otra persona proporciona tanto al receptor como al dador un recurso en defensa contra daños de un tipo específico durante una hora. Tira un d6 para determinar el efecto.</p><table><thead><tr><th>d6</th><th>Efecto</th></tr></thead><tbody><tr><td>1</td><td>Maldición</td></tr><tr><td>2</td><td>Fuego/calor</td></tr><tr><td>3</td><td>Hielo/frío</td></tr><tr><td>4</td><td>Veneno</td></tr><tr><td>5</td><td>Intelecto</td></tr><tr><td>6</td><td>Cortante y penetrante</td></tr></tbody></table>",
+    "archived": false,
+    "favorite": false,
+    "basic": {
+      "level": "1d6+2",
+      "type": [
+        2,
+        1
+      ],
+      "identified": true
+    },
+    "settings": {
+      "general": {
+        "nameUnidentified": ""
+      }
+    }
+  },
+  "effects": [],
+  "flags": {},
+  "_stats": {
+    "systemId": "cyphersystem",
+    "systemVersion": "3.0.0",
+    "coreVersion": "12.330",
+    "createdTime": 1685277532548,
+    "modifiedTime": 1723474537803,
+    "lastModifiedBy": "8a7UeBuE2Te4Qbf0",
+    "compendiumSource": null,
+    "duplicateSource": null
+  },
+  "_id": "18XOBziHsU5vvQfO",
+  "folder": null,
+  "sort": 0,
+  "ownership": {
+    "default": 0,
+    "yThCrv1jSfPXOC2U": 3
+  },
+  "_key": "!items!18XOBziHsU5vvQfO"
+}

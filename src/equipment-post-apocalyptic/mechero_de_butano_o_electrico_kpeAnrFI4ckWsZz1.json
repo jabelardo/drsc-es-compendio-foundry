@@ -1,0 +1,40 @@
+{
+  "name": "Mechero (de butano o eléctrico)",
+  "type": "equipment",
+  "_id": "kpeAnrFI4ckWsZz1",
+  "img": "systems/cyphersystem/icons/items/equipment.svg",
+  "system": {
+    "version": 2,
+    "description": "<p>Se agota tras [[/r 1d100]] usos (pero puede rellenarse o recargarse).</p>",
+    "archived": false,
+    "favorite": false,
+    "basic": {
+      "level": null,
+      "quantity": 1
+    },
+    "settings": {
+      "general": {
+        "sorting": "Equipment"
+      }
+    }
+  },
+  "effects": [],
+  "folder": null,
+  "sort": 1200000,
+  "ownership": {
+    "default": 0,
+    "8a7UeBuE2Te4Qbf0": 3
+  },
+  "flags": {},
+  "_stats": {
+    "compendiumSource": null,
+    "duplicateSource": null,
+    "coreVersion": "12.330",
+    "systemId": "cyphersystem",
+    "systemVersion": "3.0.0",
+    "createdTime": 1723554893214,
+    "modifiedTime": 1723555702864,
+    "lastModifiedBy": "8a7UeBuE2Te4Qbf0"
+  },
+  "_key": "!items!kpeAnrFI4ckWsZz1"
+}

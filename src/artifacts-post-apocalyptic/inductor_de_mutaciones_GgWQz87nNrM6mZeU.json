@@ -1,0 +1,41 @@
+{
+  "folder": "gntQbrBVqkOzpLNt",
+  "name": "Inductor de mutaciones",
+  "type": "artifact",
+  "img": "systems/cyphersystem/icons/items/artifact.svg",
+  "system": {
+    "version": 2,
+    "description": "<p><strong>Nivel:</strong> 1d6 + 1</p><p><strong>Aspecto:</strong> Dispositivo reflectante de mano con texturas fractales que evolucionan poco a poco</p><p><strong>Efecto:</strong> Una criatura dispuesta o indefensa a alcance inmediato a la que se apunte se transforma a lo largo de un minuto y obtiene una @UUID[Compendium.drsc-es-compendio-foundry.cypher-journals.JournalEntry.AZ8fCQfABo24O0Mj.JournalEntryPage.cQPBmXQh4PvWSqww#mutaciones-beneficiosas]{mutación beneficiosa} determinada al azar. Si el artefacto es de nivel 6 o superior, el objetivo obtiene en su lugar una @UUID[Compendium.drsc-es-compendio-foundry.cypher-journals.JournalEntry.AZ8fCQfABo24O0Mj.JournalEntryPage.cQPBmXQh4PvWSqww#mutaciones-poderosas]{mutación poderosa}. Las mutaciones obtenidas con el inductor se desvanecen en más o menos un día.</p><p><strong>Agotamiento:</strong> 1 en 1d10 (al agotarse, el objetivo también obtiene una @UUID[Compendium.drsc-es-compendio-foundry.cypher-journals.JournalEntry.AZ8fCQfABo24O0Mj.JournalEntryPage.cQPBmXQh4PvWSqww#mutaciones-perjudiciales]{mutación perjudicial})</p>",
+    "archived": false,
+    "favorite": false,
+    "basic": {
+      "level": "1d6 + 1",
+      "depletion": "1 en [[/r d10]]",
+      "identified": true
+    },
+    "settings": {
+      "general": {
+        "nameUnidentified": ""
+      }
+    }
+  },
+  "effects": [],
+  "ownership": {
+    "default": 0,
+    "8a7UeBuE2Te4Qbf0": 3
+  },
+  "flags": {},
+  "_stats": {
+    "compendiumSource": null,
+    "duplicateSource": null,
+    "coreVersion": "12.331",
+    "systemId": "cyphersystem",
+    "systemVersion": "3.0.0",
+    "createdTime": 1725177552712,
+    "modifiedTime": 1725177691463,
+    "lastModifiedBy": "8a7UeBuE2Te4Qbf0"
+  },
+  "_id": "GgWQz87nNrM6mZeU",
+  "sort": 400000,
+  "_key": "!items!GgWQz87nNrM6mZeU"
+}

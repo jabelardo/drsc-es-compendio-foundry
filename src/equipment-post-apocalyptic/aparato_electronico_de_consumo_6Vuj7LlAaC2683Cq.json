@@ -1,0 +1,23 @@
+{
+  "name": "Aparato electrónico de consumo",
+  "sorting": "a",
+  "folder": "u7K3R8ti02bJNsID",
+  "type": "Item",
+  "_id": "6Vuj7LlAaC2683Cq",
+  "description": "",
+  "sort": 0,
+  "color": null,
+  "flags": {},
+  "_stats": {
+    "compendiumSource": null,
+    "duplicateSource": null,
+    "coreVersion": "12.330",
+    "systemId": "cyphersystem",
+    "systemVersion": "3.0.0",
+    "createdTime": null,
+    "modifiedTime": null,
+    "lastModifiedBy": null
+  },
+  "_key": "!folders!6Vuj7LlAaC2683Cq",
+  "img": null
+}

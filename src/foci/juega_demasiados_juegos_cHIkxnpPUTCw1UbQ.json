@@ -1,0 +1,41 @@
+{
+  "name": "Juega demasiados juegos",
+  "_id": "cHIkxnpPUTCw1UbQ",
+  "folder": null,
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {},
+  "categories": [],
+  "_key": "!journal!cHIkxnpPUTCw1UbQ",
+  "pages": [
+    {
+      "name": "Juega demasiados juegos",
+      "type": "text",
+      "_id": "caXyy9BZlpRm62V0",
+      "sort": 0,
+      "title": {
+        "show": true,
+        "level": 1
+      },
+      "image": {},
+      "text": {
+        "format": 1,
+        "content": "<p>@focus</p><p>@UUID[Compendium.drsc-es-compendio-foundry.cypher-journals.JournalEntry.HU5p27cbP2MeMvJY.JournalEntryPage.DDbAdedpdfqJIc3p]{Juega demasiados juegos}</p><p>Las lecciones, los reflejos y las estrategias que has aprendido jugando demasiado tienen aplicaciones en el mundo real, donde las personas que no juegan lo suficiente se afanan y viven sus tristes vidas.</p><p>@ability @Compendium[drsc-es-compendio-foundry.abilities.qpBv7OxAcMAAtY2M] @tier 1</p><p>@ability @Compendium[drsc-es-compendio-foundry.abilities.p3kh3XKzetkJTG1J] @tier 1</p><p>@ability @Compendium[drsc-es-compendio-foundry.abilities.qEzcqbNhuJQuBagn] @tier 2</p><p>@ability @Compendium[drsc-es-compendio-foundry.abilities.pMQT2QIL38XlhkxB] @tier 2</p><p>Elige uno de:</p><p>@ability @Compendium[drsc-es-compendio-foundry.abilities.QDSSTe5EGrBHjtnL] @tier 3</p><p>@ability @Compendium[drsc-es-compendio-foundry.abilities.QH3l6ojVnasZm5U8] @tier 3</p><p>@ability @Compendium[drsc-es-compendio-foundry.abilities.R9WffstnihzBuuvW] @tier 4</p><p>@ability @Compendium[drsc-es-compendio-foundry.abilities.7GsuhcRTpDX0d1em] @tier 4</p><p>@ability @Compendium[drsc-es-compendio-foundry.abilities.W0Jw19mWIycjIgmo] @tier 5</p><p>Elige uno de:</p><p>@ability @Compendium[drsc-es-compendio-foundry.abilities.laxdkyrDuOhxfWKc] @tier 6</p><p>@ability @Compendium[drsc-es-compendio-foundry.abilities.dIUTe5O1jeA47zps] @tier 6</p>",
+        "markdown": ""
+      },
+      "video": {
+        "controls": true,
+        "volume": 0.5
+      },
+      "src": null,
+      "system": {},
+      "ownership": {
+        "default": -1
+      },
+      "flags": {},
+      "_key": "!journal.pages!cHIkxnpPUTCw1UbQ.caXyy9BZlpRm62V0"
+    }
+  ]
+}

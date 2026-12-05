@@ -1,0 +1,60 @@
+{
+  "name": "Martillo de relámpagos",
+  "type": "artifact",
+  "img": "systems/cyphersystem/icons/items/artifact.svg",
+  "effects": [],
+  "flags": {
+    "core": {
+      "sourceId": "Compendium.drsc-es-compendio-foundry.artifacts-fantasy.Wt0nBpirmyhD7GTz"
+    }
+  },
+  "system": {
+    "version": 2,
+    "description": "<p><strong>Nivel:</strong> 1d6 + 2</p><p><strong>Aspecto:</strong> Gran martillo plateado que crepita con electricidad.</p><p><strong>Efecto:</strong> Este martillo funciona como un arma pesada normal. Sin embargo, si el portador utiliza una acción para activarla, el arma irradia electricidad durante una ronda. Si se utiliza para atacar en la siguiente ronda, el martillo inflige 10 puntos adicionales de daño por electricidad. El usuario puede elegir golpear el suelo en su lugar, enviando ondas de choque eléctrico hacia fuera que infligen 5 puntos de daño a todo aquel que se encuentre a corto alcance.</p><p><strong>Agotamiento:</strong> 1 en 1d6 (aún utilizable como arma pesada normal tras agotarse).</p>",
+    "archived": false,
+    "favorite": false,
+    "basic": {
+      "level": "1d6+2",
+      "depletion": "1 en [[/r 1d6 # Depletion roll]]",
+      "identified": true
+    },
+    "settings": {
+      "general": {
+        "nameUnidentified": ""
+      }
+    },
+    "rollButton": {
+      "pool": "Pool",
+      "skill": "Practiced",
+      "assets": 0,
+      "effort1": 0,
+      "effort2": 0,
+      "effort3": 0,
+      "stepModifier": "eased",
+      "additionalSteps": 0,
+      "additionalCost": 0,
+      "damage": 0,
+      "damagePerLOE": 3,
+      "teen": "",
+      "bonus": 0
+    }
+  },
+  "_stats": {
+    "systemId": "cyphersystem",
+    "systemVersion": "2.3.0",
+    "coreVersion": "12.328",
+    "createdTime": 1676367597895,
+    "modifiedTime": 1676451419002,
+    "lastModifiedBy": "yThCrv1jSfPXOC2U",
+    "compendiumSource": "Compendium.drsc-es-compendio-foundry.artifacts-fantasy.Wt0nBpirmyhD7GTz",
+    "duplicateSource": null
+  },
+  "folder": null,
+  "sort": 0,
+  "ownership": {
+    "default": 0,
+    "yThCrv1jSfPXOC2U": 3
+  },
+  "_id": "RvY8TRb1xZjy2qPo",
+  "_key": "!items!RvY8TRb1xZjy2qPo"
+}

@@ -1,0 +1,41 @@
+{
+  "name": "Huye",
+  "_id": "yr0oKilLfD6eRmNF",
+  "folder": null,
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {},
+  "categories": [],
+  "_key": "!journal!yr0oKilLfD6eRmNF",
+  "pages": [
+    {
+      "name": "Huye",
+      "type": "text",
+      "_id": "A14pqZ4hgxuKNvzS",
+      "sort": 0,
+      "title": {
+        "show": true,
+        "level": 1
+      },
+      "image": {},
+      "text": {
+        "format": 1,
+        "content": "<p>@focus</p><p>@UUID[Compendium.drsc-es-compendio-foundry.cypher-journals.JournalEntry.HU5p27cbP2MeMvJY.JournalEntryPage.HBQskEQ2amuJaFXn]{Huye}</p><p>Tu primer instinto es huir del peligro, y se te ha dado muy bien.</p><p>@ability @Compendium[drsc-es-compendio-foundry.abilities.10EqPrn9aONinEfm] @tier 1</p><p>@ability @Compendium[drsc-es-compendio-foundry.abilities.tuofJSTVjOEwRUem] @tier 2</p><p>@ability @Compendium[drsc-es-compendio-foundry.abilities.QVPmLa6CKwmH6vJZ] @tier 2</p><p>Elige uno de:</p><p>@ability @Compendium[drsc-es-compendio-foundry.abilities.0wVk3CszKCJQfp0Q] @tier 3</p><p>@ability @Compendium[drsc-es-compendio-foundry.abilities.Qsi6Iw5YCcY8jmNx] @tier 3</p><p>@ability @Compendium[drsc-es-compendio-foundry.abilities.iyM2N9G0RLlj6BZ7] @tier 4</p><p>@ability @Compendium[drsc-es-compendio-foundry.abilities.Mac5S0sQe9Muf4Mv] @tier 4</p><p>@ability @Compendium[drsc-es-compendio-foundry.abilities.U33DbRwloywFlYfi] @tier 5</p><p>Elige uno de:</p><p>@ability @Compendium[drsc-es-compendio-foundry.abilities.hKhwP85QeRGPW03G] @tier 6</p><p>@ability @Compendium[drsc-es-compendio-foundry.abilities.CtRvLxfUlCynJv1B] @tier 6</p>",
+        "markdown": ""
+      },
+      "video": {
+        "controls": true,
+        "volume": 0.5
+      },
+      "src": null,
+      "system": {},
+      "ownership": {
+        "default": -1
+      },
+      "flags": {},
+      "_key": "!journal.pages!yr0oKilLfD6eRmNF.A14pqZ4hgxuKNvzS"
+    }
+  ]
+}

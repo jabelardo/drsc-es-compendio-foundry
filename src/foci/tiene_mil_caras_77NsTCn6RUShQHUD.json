@@ -1,0 +1,41 @@
+{
+  "name": "Tiene mil caras",
+  "_id": "77NsTCn6RUShQHUD",
+  "folder": null,
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {},
+  "categories": [],
+  "_key": "!journal!77NsTCn6RUShQHUD",
+  "pages": [
+    {
+      "name": "Tiene mil caras",
+      "type": "text",
+      "_id": "uFQ4aJOT38kBQcdv",
+      "sort": 0,
+      "title": {
+        "show": true,
+        "level": 1
+      },
+      "image": {},
+      "text": {
+        "format": 1,
+        "content": "<p>@focus</p><p>@UUID[Compendium.drsc-es-compendio-foundry.cypher-journals.JournalEntry.HU5p27cbP2MeMvJY.JournalEntryPage.vBVP8ICWAJLmbF0c]{Tiene mil caras}</p><p>Puedes cambiar tu aspecto para parecerte a cualquier otra persona.</p><p>@ability @Compendium[drsc-es-compendio-foundry.abilities.Tgmrh8dyGqqCfnU5] @tier 1</p><p>@ability @Compendium[drsc-es-compendio-foundry.abilities.V765JZKDKQ00Buyn] @tier 1</p><p>@ability @Compendium[drsc-es-compendio-foundry.abilities.HjYAqesGxwlqu9Ry] @tier 2</p><p>@ability @Compendium[drsc-es-compendio-foundry.abilities.dtCymgkdQSy8Oll5] @tier 2</p><p>Elige uno de:</p><p>@ability @Compendium[drsc-es-compendio-foundry.abilities.NzRnWhbbZGjco13V] @tier 3</p><p>@ability @Compendium[drsc-es-compendio-foundry.abilities.GvYXLPdpaFEMGuQR] @tier 3</p><p>@ability @Compendium[drsc-es-compendio-foundry.abilities.lFC5fCfY5kQtsjU9] @tier 4</p><p>@ability @Compendium[drsc-es-compendio-foundry.abilities.wpA3GB5yJq9NI8QN] @tier 4</p><p>@ability @Compendium[drsc-es-compendio-foundry.abilities.Updbtx8HV4rn4h6N] @tier 5</p><p>Elige uno de:</p><p>@ability @Compendium[drsc-es-compendio-foundry.abilities.P3Ha3GoJlM8EHf5j] @tier 6</p><p>@ability @Compendium[drsc-es-compendio-foundry.abilities.cpJY8qkTAmSvXoFM] @tier 6</p>",
+        "markdown": ""
+      },
+      "video": {
+        "controls": true,
+        "volume": 0.5
+      },
+      "src": null,
+      "system": {},
+      "ownership": {
+        "default": -1
+      },
+      "flags": {},
+      "_key": "!journal.pages!77NsTCn6RUShQHUD.uFQ4aJOT38kBQcdv"
+    }
+  ]
+}

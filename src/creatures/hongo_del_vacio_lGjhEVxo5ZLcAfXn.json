@@ -1,0 +1,169 @@
+{
+  "name": "Hongo del vacío",
+  "type": "npc",
+  "img": "modules/drsc-es-compendio-foundry/img/tokens/plant.webp",
+  "system": {
+    "version": 4,
+    "basic": {
+      "level": 5
+    },
+    "pools": {
+      "health": {
+        "value": 22,
+        "max": 22
+      }
+    },
+    "combat": {
+      "damage": 6,
+      "armor": 0
+    },
+    "description": "",
+    "notes": "<p>El hongo del vacío se encuentra a veces en forma de exudado verdoso en el exterior de naves espaciales o estaciones espaciales, crece en finas líneas a través del hielo de lunas heladas e infesta el centro de pequeños asteroides y objetos cercanos a la Tierra (OCTs). Aunque es capaz de sobrevivir en el vacío, el hongo adopta una nueva morfología cuando una cantidad suficiente de esporas se abre camino en espacios habitables de gravedad cero. Entonces se fusionan y crecen formando un cuerpo maduro bulboso, de color esmeralda, que suele alcanzar un diámetro aproximado de 1 m [3 pies], aunque los individuos pueden crecer mucho más si no son descubiertos. Pegajosos y suaves al tacto, son capaces de crecer sin ser detectados en los rincones oscuros de las bodegas de carga, en los conductos, colgando del techo de los camarotes de la tripulación no utilizados, etc.</p><p>Los hongos del vacío pueden ser la prueba de que existe vida extraterrestre, pero ese triunfo del descubrimiento científico puede parecer menos importante para quienes encuentran un terrón, porque son increíblemente tóxicos para los seres vivos.</p><p><strong>Motivación:</strong> Reproducción</p><p><strong>Entorno:</strong> En cualquier lugar en G cero, como un exudado no reactivo en el vacío, o como un cuerpo maduro en la atmósfera, solo o en un grupo de tres a cinco</p><p><strong>Salud:</strong> 22</p><p><strong>Daño que inflige:</strong> 6 puntos</p><p><strong>Movimiento:</strong> Escala (se adhiere) una distancia inmediata cada ronda</p><p><strong>Combate:</strong> Un cuerpo maduro puede detonar selectivamente vainas de esporas a lo largo de su superficie una vez por ronda. Cuando una vaina detona, un fluido verde se esparce por todas partes dentro de su alcance inmediato. Las criaturas vivas que fallan una tirada de Defensa por Velocidad reciben 6 puntos de daño del fluido pegajoso. Un objetivo afectado también debe tener éxito en una tirada de Defensa por Vigor. Si falla, una sección de carne afectada se inflama rápidamente, convirtiéndose en un bulto verde bilioso, y explota una ronda después, teniendo el mismo efecto que una vaina detonante.</p><p><strong>Interacción:</strong> No es posible ninguna interacción real con el hongo del vacío.</p><p><strong>Uso:</strong> Los científicos están muy emocionados al descubrir que el extraño exudado que han visto manchando el exterior de sus cúpulas de investigación es en realidad una variedad de vida fúngica. Probablemente se emocionen menos cuando descubran los grandes crecimientos que crecen secretamente en la cavidad bajo el suelo de su cúpula de investigación en un armario de almacenamiento poco utilizado.</p><blockquote><p><strong>Intromisión del DJ:</strong> Golpear la aglomeración de hongos del vacío hace que una de las vainas de esporas detone inmediatamente, aunque esté fuera de turno.</p></blockquote>",
+    "settings": {
+      "general": {
+        "initiativeBonus": 0,
+        "hideArchive": false
+      },
+      "equipment": {
+        "ammo": {
+          "active": false
+        },
+        "attacks": {
+          "active": false
+        },
+        "armor": {
+          "active": false
+        },
+        "cyphers": {
+          "active": false,
+          "label": ""
+        },
+        "artifacts": {
+          "active": false,
+          "label": ""
+        },
+        "oddities": {
+          "active": false,
+          "label": ""
+        },
+        "materials": {
+          "active": false,
+          "label": ""
+        }
+      }
+    }
+  },
+  "prototypeToken": {
+    "name": "Hongo del vacío",
+    "displayName": 50,
+    "actorLink": false,
+    "texture": {
+      "src": "modules/drsc-es-compendio-foundry/img/tokens/plant.webp",
+      "scaleX": 1,
+      "scaleY": 1,
+      "offsetX": 0,
+      "offsetY": 0,
+      "rotation": 0,
+      "tint": "#ffffff",
+      "anchorX": 0.5,
+      "anchorY": 0.5,
+      "fit": "contain",
+      "alphaThreshold": 0.75
+    },
+    "width": 1,
+    "height": 1,
+    "lockRotation": false,
+    "rotation": 0,
+    "alpha": 1,
+    "disposition": -1,
+    "displayBars": 20,
+    "bar1": {
+      "attribute": "pools.health"
+    },
+    "bar2": {
+      "attribute": "basic.level"
+    },
+    "light": {
+      "alpha": 0.5,
+      "angle": 360,
+      "bright": 0,
+      "color": null,
+      "coloration": 1,
+      "dim": 0,
+      "attenuation": 0.5,
+      "luminosity": 0.5,
+      "saturation": 0,
+      "contrast": 0,
+      "shadows": 0,
+      "animation": {
+        "type": null,
+        "speed": 5,
+        "intensity": 5,
+        "reverse": false
+      },
+      "darkness": {
+        "min": 0,
+        "max": 1
+      },
+      "negative": false,
+      "priority": 0
+    },
+    "sight": {
+      "enabled": false,
+      "range": 0,
+      "angle": 360,
+      "visionMode": "basic",
+      "color": null,
+      "attenuation": 0.1,
+      "brightness": 0,
+      "saturation": 0,
+      "contrast": 0
+    },
+    "detectionModes": [],
+    "flags": {},
+    "randomImg": false,
+    "appendNumber": false,
+    "prependAdjective": false,
+    "hexagonalShape": 0,
+    "occludable": {
+      "radius": 0
+    },
+    "ring": {
+      "enabled": false,
+      "colors": {
+        "ring": null,
+        "background": null
+      },
+      "effects": 1,
+      "subject": {
+        "scale": 1,
+        "texture": null
+      }
+    }
+  },
+  "items": [],
+  "effects": [],
+  "ownership": {
+    "default": 0,
+    "yThCrv1jSfPXOC2U": 3
+  },
+  "flags": {
+    "core": {
+      "sourceId": "Actor.jeGvKwD0ZX5gEIFQ"
+    }
+  },
+  "_stats": {
+    "systemId": "cyphersystem",
+    "systemVersion": "2.11.1",
+    "coreVersion": "12.331",
+    "createdTime": 1676462203019,
+    "modifiedTime": 1744893955326,
+    "lastModifiedBy": "8a7UeBuE2Te4Qbf0",
+    "compendiumSource": "Actor.jeGvKwD0ZX5gEIFQ",
+    "duplicateSource": null
+  },
+  "folder": null,
+  "sort": 13900000,
+  "_id": "lGjhEVxo5ZLcAfXn",
+  "_key": "!actors!lGjhEVxo5ZLcAfXn"
+}

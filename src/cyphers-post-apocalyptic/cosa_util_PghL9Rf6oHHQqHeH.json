@@ -1,0 +1,44 @@
+{
+  "folder": "9KhWeMCONc74aWu5",
+  "name": "Cosa útil",
+  "type": "cypher",
+  "img": "systems/cyphersystem/icons/items/cypher.svg",
+  "system": {
+    "version": 2,
+    "description": "<p><strong>Nivel:</strong> 1d6 + 1</p><p><strong>Efecto:</strong> Se obtiene un objeto de la tabla de @UUID[Compendium.drsc-es-compendio-foundry.cypher-journals.JournalEntry.KA91wsmAhFpK0XmD.JournalEntryPage.Um4FEIpniQqa6Y4t#cosas-utiles]{Cosas útiles}; tira al azar. Si el nivel del Cypher es 6 o superior, el personaje puede elegir qué objeto de la tabla obtiene.</p>",
+    "archived": false,
+    "favorite": false,
+    "basic": {
+      "level": "1d6 + 1",
+      "type": [
+        1,
+        0
+      ],
+      "identified": true
+    },
+    "settings": {
+      "general": {
+        "nameUnidentified": ""
+      }
+    }
+  },
+  "effects": [],
+  "flags": {},
+  "_stats": {
+    "compendiumSource": null,
+    "duplicateSource": null,
+    "coreVersion": "12.331",
+    "systemId": "cyphersystem",
+    "systemVersion": "3.0.0",
+    "createdTime": 1725121493727,
+    "modifiedTime": 1725121493727,
+    "lastModifiedBy": "8a7UeBuE2Te4Qbf0"
+  },
+  "_id": "PghL9Rf6oHHQqHeH",
+  "sort": 0,
+  "ownership": {
+    "default": 0,
+    "8a7UeBuE2Te4Qbf0": 3
+  },
+  "_key": "!items!PghL9Rf6oHHQqHeH"
+}

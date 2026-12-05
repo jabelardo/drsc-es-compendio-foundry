@@ -1,0 +1,172 @@
+{
+  "_id": "EX0RBWZzdGetaDK9",
+  "name": "Soldado mecánico",
+  "type": "npc",
+  "img": "modules/drsc-es-compendio-foundry/img/tokens/construct_technological.webp",
+  "items": [],
+  "effects": [],
+  "folder": null,
+  "sort": 6700000,
+  "flags": {},
+  "system": {
+    "version": 4,
+    "basic": {
+      "level": 4
+    },
+    "pools": {
+      "health": {
+        "value": 15,
+        "max": 15
+      }
+    },
+    "combat": {
+      "damage": 4,
+      "armor": 3
+    },
+    "description": "",
+    "notes": "<p>Autómatas de relojería accionados por vapor, estos hombres mecánicos patrullan y vigilan lugares importantes para sus creadores. Larguiruchos y torpes en sus movimientos, estos autómatas casi humanoides miden casi 2 m [8 pies] de altura. En sus manos de tres dedos empuñan diversas armas.</p><p>Algunas personas se han preguntado si un soldado accionado por engranajes podría llegar a sentir de verdad. La mayoría se burla de la sugerencia, pero ¿se trata de un brillo en la lente de cristal de su ojo?</p><p><strong>Motivación:</strong> Incomprensible</p><p><strong>Entorno:</strong> En cualquier lugar, normalmente en grupos de tres a ocho</p><p><strong>Salud:</strong> 15</p><p><strong>Daño que inflige:</strong> 4 puntos</p><p><strong>Armadura:</strong> 3</p><p><strong>Movimiento:</strong> Corto</p><p><strong>Ajustes:</strong> Nivel 5 para percepción; nivel 3 para saltos, carreras y equilibrio</p><p><strong>Combate:</strong> Los soldados mecánicos atacan en grupos utilizando tácticas bien organizadas. Aunque pueden hablar, se transmiten información entre sí de forma silenciosa e instantánea en un radio de acción de 160 km [100 millas] mediante transmisiones de radio inalámbricas.</p><p>Los soldados mecánicos armados con armamento avanzado suelen llevar armas de fuego tipo rifle que pueden realizar varios disparos rápidos sin necesidad de recargar. Los soldados disparan a un máximo de tres objetivos (todos juntos) a la vez. Por cada objetivo después del primero, las tiradas de defensa se alivian.</p><p>Además, uno de cada cuatro soldados lleva un dispositivo montado en la espalda que lanza bombas a largo alcance con una precisión mortal. Explotan dentro del alcance inmediato para 4 puntos de daño. Cada dispositivo contiene 1d6 bombas de este tipo.</p><p>Un soldado mecánico que ha perdido su armamento original rebusca en cualquier cosa disponible.</p><p>Ciertas frecuencias de sonido confunden a estos soldados mecánicos, obstaculizando todas sus acciones en dos grados, y otras frecuencias les impiden actuar en absoluto durante 1d6 + 1 rondas.</p><p><strong>Interacción:</strong> Por sí solos, los soldados mecánicos actúan siguiendo órdenes previas. Por lo demás, escuchan y obedecen a su creador, y sólo a su creador.</p><p><strong>Uso:</strong> Un bandido emprendedor ha capturado y reutilizado varios soldados mecánicos, probablemente utilizando el sonido. Estos soldados no recuerdan nada de sus antiguos deberes y trabajan para su nuevo amo como bandidos y piratas de alta tecnología. El bandido no tiene ni idea de cómo repararlos si se dañan, y mucho menos de cómo hacer nuevos soldados.</p><p><strong>Botín:</strong> Un científico decidido podría hurgar en el cuerpo de uno de estos autómatas para encontrar un Cypher.</p><blockquote><p><strong>Intromisión del DJ:</strong> El soldado destruido explota en un chorro de llamas, humo negro y vapor, infligiendo 6 puntos de daño a todos los que estén dentro del alcance inmediato.</p></blockquote>",
+    "settings": {
+      "general": {
+        "initiativeBonus": 0,
+        "hideArchive": false
+      },
+      "equipment": {
+        "ammo": {
+          "active": false
+        },
+        "attacks": {
+          "active": false
+        },
+        "armor": {
+          "active": false
+        },
+        "cyphers": {
+          "active": false,
+          "label": ""
+        },
+        "artifacts": {
+          "active": false,
+          "label": ""
+        },
+        "oddities": {
+          "active": false,
+          "label": ""
+        },
+        "materials": {
+          "active": false,
+          "label": ""
+        }
+      },
+      "skills": {},
+      "abilities": {}
+    },
+    "teen": {
+      "pools": {},
+      "basic": {},
+      "settings": {}
+    }
+  },
+  "ownership": {
+    "default": 0,
+    "N1n5f3sdQOJFmoJe": 3
+  },
+  "prototypeToken": {
+    "name": "Soldado mecánico",
+    "displayName": 50,
+    "actorLink": false,
+    "width": 1,
+    "height": 1,
+    "lockRotation": false,
+    "rotation": 0,
+    "alpha": 1,
+    "light": {
+      "alpha": 0.5,
+      "angle": 360,
+      "bright": 0,
+      "coloration": 1,
+      "dim": 0,
+      "luminosity": 0.5,
+      "saturation": 0,
+      "contrast": 0,
+      "shadows": 0,
+      "animation": {
+        "speed": 5,
+        "intensity": 5,
+        "reverse": false,
+        "type": null
+      },
+      "darkness": {
+        "min": 0,
+        "max": 1
+      },
+      "attenuation": 0.5,
+      "color": null,
+      "negative": false,
+      "priority": 0
+    },
+    "disposition": -1,
+    "displayBars": 20,
+    "bar1": {
+      "attribute": "pools.health"
+    },
+    "bar2": {
+      "attribute": "basic.level"
+    },
+    "flags": {},
+    "randomImg": false,
+    "texture": {
+      "src": "modules/drsc-es-compendio-foundry/img/tokens/construct_technological.webp",
+      "scaleX": 1,
+      "scaleY": 1,
+      "offsetX": 0,
+      "offsetY": 0,
+      "rotation": 0,
+      "tint": "#ffffff",
+      "anchorX": 0.5,
+      "anchorY": 0.5,
+      "fit": "contain",
+      "alphaThreshold": 0.75
+    },
+    "sight": {
+      "angle": 360,
+      "enabled": false,
+      "range": 0,
+      "brightness": 1,
+      "visionMode": "basic",
+      "color": null,
+      "attenuation": 0.1,
+      "saturation": 0,
+      "contrast": 0
+    },
+    "detectionModes": [],
+    "appendNumber": false,
+    "prependAdjective": false,
+    "hexagonalShape": 0,
+    "occludable": {
+      "radius": 0
+    },
+    "ring": {
+      "enabled": false,
+      "colors": {
+        "ring": null,
+        "background": null
+      },
+      "effects": 1,
+      "subject": {
+        "scale": 1,
+        "texture": null
+      }
+    }
+  },
+  "_stats": {
+    "systemId": "cyphersystem",
+    "systemVersion": "2.11.1",
+    "coreVersion": "12.331",
+    "createdTime": null,
+    "modifiedTime": 1744893025449,
+    "lastModifiedBy": "8a7UeBuE2Te4Qbf0",
+    "compendiumSource": null,
+    "duplicateSource": null
+  },
+  "_key": "!actors!EX0RBWZzdGetaDK9"
+}

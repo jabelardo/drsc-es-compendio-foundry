@@ -1,0 +1,63 @@
+{
+  "_id": "o7kTUAFonv5HPi07",
+  "name": "Luz cortante",
+  "type": "ability",
+  "img": "systems/cyphersystem/icons/items/ability.svg",
+  "effects": [],
+  "folder": null,
+  "sort": 0,
+  "flags": {
+    "core": {
+      "sourceId": "Compendium.drsc-es-compendio-foundry.abilities.o7kTUAFonv5HPi07"
+    }
+  },
+  "system": {
+    "version": 2,
+    "description": "<p>Emites un fino rayo de luz energizada desde tu mano. Este rayo inflige 5 puntos de daño a un solo enemigo en el alcance inmediato. El rayo es aún más efectivo contra objetivos inmóviles y no vivos, cortando hasta 30 cm [1 pie] de cualquier material de nivel 6 o inferior. El material puede tener un grosor de hasta 30 cm [1 pie]. Acción.</p>",
+    "archived": false,
+    "favorite": false,
+    "settings": {
+      "rollButton": {
+        "pool": "Pool",
+        "skill": "Practiced",
+        "assets": 0,
+        "effort1": 0,
+        "effort2": 0,
+        "effort3": 0,
+        "stepModifier": "eased",
+        "additionalSteps": 0,
+        "additionalCost": 0,
+        "damage": 0,
+        "damagePerLOE": 3,
+        "teen": "",
+        "bonus": 0,
+        "macroUuid": "",
+        "macroExecuteAsGM": false
+      },
+      "general": {
+        "sorting": "Ability",
+        "spellTier": "low",
+        "unmaskedForm": "Mask"
+      }
+    },
+    "basic": {
+      "cost": "2",
+      "pool": "Intellect"
+    }
+  },
+  "ownership": {
+    "default": 0,
+    "k2TkElLx959B0lm5": 3
+  },
+  "_stats": {
+    "systemId": "cyphersystem",
+    "systemVersion": "2.0.0-a1",
+    "coreVersion": "12.328",
+    "createdTime": null,
+    "modifiedTime": 1664959715709,
+    "lastModifiedBy": "rLeavHPrdkq6xjNt",
+    "compendiumSource": "Compendium.drsc-es-compendio-foundry.abilities.o7kTUAFonv5HPi07",
+    "duplicateSource": null
+  },
+  "_key": "!items!o7kTUAFonv5HPi07"
+}

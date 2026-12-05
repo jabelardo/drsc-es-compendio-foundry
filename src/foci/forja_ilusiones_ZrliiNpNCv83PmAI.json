@@ -1,0 +1,41 @@
+{
+  "name": "Forja ilusiones",
+  "_id": "ZrliiNpNCv83PmAI",
+  "folder": null,
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {},
+  "categories": [],
+  "_key": "!journal!ZrliiNpNCv83PmAI",
+  "pages": [
+    {
+      "name": "Forja ilusiones",
+      "type": "text",
+      "_id": "fCByzJSgPQ5CkZXS",
+      "sort": 0,
+      "title": {
+        "show": true,
+        "level": 1
+      },
+      "image": {},
+      "text": {
+        "format": 1,
+        "content": "<p>@focus</p><p>@UUID[Compendium.drsc-es-compendio-foundry.cypher-journals.JournalEntry.HU5p27cbP2MeMvJY.JournalEntryPage.8u7moKuMQOf0VxOL]{Forja ilusiones}</p><p>Creas imágenes a partir de la luz que son tan perfectas que parecen reales.</p><p>@ability @Compendium[drsc-es-compendio-foundry.abilities.l60mmJrF1GupXLJB] @tier 1</p><p>@ability @Compendium[drsc-es-compendio-foundry.abilities.asQqC0DepYcsPxRV] @tier 2</p><p>Elige uno de:</p><p>@ability @Compendium[drsc-es-compendio-foundry.abilities.JwG4lCSZIG3qUQAi] @tier 3</p><p>@ability @Compendium[drsc-es-compendio-foundry.abilities.hNsph7BRwllVSUre] @tier 3</p><p>@ability @Compendium[drsc-es-compendio-foundry.abilities.hJV3hrSYcq3Zbzl5] @tier 4</p><p>@ability @Compendium[drsc-es-compendio-foundry.abilities.9cJ6gJZc7datpQwJ] @tier 5</p><p>Elige uno de:</p><p>@ability @Compendium[drsc-es-compendio-foundry.abilities.lCWWUQ0vYH2odiDv] @tier 6</p><p>@ability @Compendium[drsc-es-compendio-foundry.abilities.RNJbp1eAcMqSnYvb] @tier 6</p>",
+        "markdown": ""
+      },
+      "video": {
+        "controls": true,
+        "volume": 0.5
+      },
+      "src": null,
+      "system": {},
+      "ownership": {
+        "default": -1
+      },
+      "flags": {},
+      "_key": "!journal.pages!ZrliiNpNCv83PmAI.fCByzJSgPQ5CkZXS"
+    }
+  ]
+}

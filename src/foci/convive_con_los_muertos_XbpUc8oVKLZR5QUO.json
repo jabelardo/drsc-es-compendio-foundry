@@ -1,0 +1,41 @@
+{
+  "name": "Convive con los muertos",
+  "_id": "XbpUc8oVKLZR5QUO",
+  "folder": null,
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {},
+  "categories": [],
+  "_key": "!journal!XbpUc8oVKLZR5QUO",
+  "pages": [
+    {
+      "name": "Convive con los muertos",
+      "type": "text",
+      "_id": "azWi7UBSbFJDTmZq",
+      "sort": 0,
+      "title": {
+        "show": true,
+        "level": 1
+      },
+      "image": {},
+      "text": {
+        "format": 1,
+        "content": "<p>@focus</p><p>@UUID[Compendium.drsc-es-compendio-foundry.cypher-journals.JournalEntry.HU5p27cbP2MeMvJY.JournalEntryPage.wbgFPBldSjXrM005]{Convive con los muertos}</p><p>Los muertos responden a tus preguntas y sus cadáveres reanimados te sirven.</p><p>@ability @Compendium[drsc-es-compendio-foundry.abilities.nvA3LwoSP7jf4h8G] @tier 1</p><p>@ability @Compendium[drsc-es-compendio-foundry.abilities.yaLHxRtVBhveqHJA] @tier 2</p><p>Elige uno de:</p><p>@ability @Compendium[drsc-es-compendio-foundry.abilities.uPvNopNWTgHGIPyR] @tier 3</p><p>@ability @Compendium[drsc-es-compendio-foundry.abilities.rRDSzPJtUCwRVXFR] @tier 3</p><p>@ability @Compendium[drsc-es-compendio-foundry.abilities.vEVmBgz2TxOH3aSk] @tier 4</p><p>@ability @Compendium[drsc-es-compendio-foundry.abilities.kKYyGbrQxDRSOh37] @tier 5</p><p>Elige uno de:</p><p>@ability @Compendium[drsc-es-compendio-foundry.abilities.GDphyYXSfjKE5BST] @tier 6</p><p>@ability @Compendium[drsc-es-compendio-foundry.abilities.Gsre3acJaxhGBa0S] @tier 6</p>",
+        "markdown": ""
+      },
+      "video": {
+        "controls": true,
+        "volume": 0.5
+      },
+      "src": null,
+      "system": {},
+      "ownership": {
+        "default": -1
+      },
+      "flags": {},
+      "_key": "!journal.pages!XbpUc8oVKLZR5QUO.azWi7UBSbFJDTmZq"
+    }
+  ]
+}

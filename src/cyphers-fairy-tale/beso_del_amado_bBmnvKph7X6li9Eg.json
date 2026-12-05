@@ -1,0 +1,44 @@
+{
+  "name": "Beso del amado",
+  "type": "cypher",
+  "img": "systems/cyphersystem/icons/items/cypher.svg",
+  "system": {
+    "version": 2,
+    "description": "<p><strong>Nivel:</strong> 1d6 + 3</p><p><strong>Aspecto:</strong> Anillo rojo rubí</p><p><strong>Efecto:</strong> Cuando es presionado en los labios de un personaje, el beso del amado previene la ocurrencia de una condición específica del nivel del Cypher o inferior. Además, pone fin a cualquier efecto en curso de este tipo, si lo hubiera, en el sistema del usuario. Tira un d6 para determinar el resultado.</p><table><thead><tr><th>d6</th><th>Condición</th></tr></thead><tbody><tr><td>1-2</td><td>Hace al personaje inmune a los venenos durante una hora por nivel del Cypher (y acaba con cualquier efecto en curso).</td></tr><tr><td>3-4</td><td>Hace al personaje inmune a maldiciones durante una hora por nivel del Cypher (y acaba con cualquier efecto en curso)</td></tr><tr><td>5-6</td><td>Hace al personaje inmune a los efectos mentales durante una hora por nivel del Cypher (y acaba con cualquier efecto en curso).</td></tr></tbody></table>",
+    "archived": false,
+    "favorite": false,
+    "basic": {
+      "level": "1d6+3",
+      "type": [
+        2,
+        1
+      ],
+      "identified": true
+    },
+    "settings": {
+      "general": {
+        "nameUnidentified": ""
+      }
+    }
+  },
+  "effects": [],
+  "flags": {},
+  "_stats": {
+    "systemId": "cyphersystem",
+    "systemVersion": "3.0.0",
+    "coreVersion": "12.330",
+    "createdTime": 1685276035768,
+    "modifiedTime": 1723474354224,
+    "lastModifiedBy": "8a7UeBuE2Te4Qbf0",
+    "compendiumSource": null,
+    "duplicateSource": null
+  },
+  "_id": "bBmnvKph7X6li9Eg",
+  "folder": null,
+  "sort": 0,
+  "ownership": {
+    "default": 0,
+    "yThCrv1jSfPXOC2U": 3
+  },
+  "_key": "!items!bBmnvKph7X6li9Eg"
+}

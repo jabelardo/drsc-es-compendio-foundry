@@ -1,0 +1,172 @@
+{
+  "_id": "v5KdQP0xAVsoznyE",
+  "name": "Gris",
+  "type": "npc",
+  "img": "modules/drsc-es-compendio-foundry/img/tokens/humanoid_alien.webp",
+  "items": [],
+  "effects": [],
+  "folder": null,
+  "sort": 16600000,
+  "flags": {},
+  "system": {
+    "version": 4,
+    "basic": {
+      "level": 4
+    },
+    "pools": {
+      "health": {
+        "value": 12,
+        "max": 12
+      }
+    },
+    "combat": {
+      "damage": 6,
+      "armor": 1
+    },
+    "description": "",
+    "notes": "<p>Los grises son enigmáticas criaturas nacidas de estrellas (o dimensiones) alienígenas que han aprendido a moverse a través de las vastas distancias que unen los sistemas estelares vecinos. Las criaturas descienden a través de la atmósfera al amparo de la noche para abducir especímenes para su estudio y devolver a las víctimas más tarde, tras un examen exhaustivo. Los abducidos que regresan suelen estar aturdidos y confundidos, y conservan pocos recuerdos de lo que les ocurrió. Las víctimas del examen de los grises suelen presentar extrañas marcas en la carne, heridas de formas extrañas, huecos donde antes había dientes y metales extraños o desconocidos alojados en algún lugar bajo la piel.</p><p>Un gris mide 1 m [3 pies] de altura, con un cuerpo estrecho con extremidades delgadas y una cabeza grande y bulbosa. Dos grandes ojos negros almendrados, un rostro que sólo tiene una sugerencia de nariz y una boca estrecha. Los grises visten uniformes ceñidos, llevan numerosos instrumentos para estudiar su entorno y una o dos armas para protegerse.</p><p><strong>Motivación:</strong> Conocimiento</p><p><strong>Entorno:</strong> Los grises aterrizan sus naves en zonas remotas, donde tienen un riesgo mínimo de ser descubiertos.</p><p><strong>Salud:</strong> 12</p><p><strong>Daño que inflige:</strong> 6 puntos</p><p><strong>Armadura:</strong> 1</p><p><strong>Movimiento:</strong> Corto</p><p><strong>Ajustes:</strong> Nivel 6 para todas las tareas relacionadas con el conocimiento; nivel 5 para Defensa por Velocidad debido al tamaño y la rapidez</p><p><strong>Combate:</strong> Un gris lleva un potente emisor de rayos que puede agujerear el acero sólido. El gris puede utilizar el emisor para atacar a objetivos a largo alcance. Contra oponentes peligrosos, un gris puede utilizar una acción para activar un escudo personal que lo encapsula en una burbuja de fuerza. El escudo le da +3 a la Armadura, pero mientras el escudo está activo, el gris no puede disparar su emisor de rayos.</p><p>Los grises son científicos, pero cautelosos. Dejar un rastro de cadáveres como prueba de su existencia no es su modo de operar preferido. Por ello, un gris de cada grupo tiene un borrador de memoria. Si se activa éste dispositivo, cada objetivo que no sea un gris a corto alcance debe tener éxito en una tirada de Defensa por Intelecto o quedar aturdido durante un minuto, sin realizar ninguna acción (a menos que sea atacado, lo que saca a la víctima de la condición). Cuando el efecto desaparece de forma natural, el objetivo no recuerda haber encontrado a las pequeñas criaturas grises.</p><p><strong>Interacción:</strong> Los grises sienten curiosidad por los lugares que visitan, pero son reacios a moverse o actuar al descubierto. Reservados y misteriosos, prefieren observar a las criaturas desde lejos y, en ocasiones, cogerlas para inspeccionarlas más de cerca. Alguien que ofrezca a un gris un conocimiento verdadero puede ser tratado como un igual y no como un animal de laboratorio.</p><p><strong>Uso:</strong> Los PJs son llamados a investigar una serie de desapariciones de animales y personas. Uno a uno, los secuestrados regresan, normalmente en lugares extraños, y siempre con marcas físicas que sugieren que fueron sometidos a procedimientos invasivos. Para proteger a otros de un destino similar, los PJs deben atrapar a los secuestradores en el acto.</p><p><strong>Botín:</strong> Un gris tiene uno o dos Cyphers y puede tener un borrador de memoria que funciona como se describe en Combate (tirada de agotamiento de 1-2 en un 1d10).</p><blockquote><p><strong>Intromisión del DJ:</strong> El emisor de rayos de un gris sufre un terrible desperfecto y explota, matando al gris y destruyendo su cuerpo por completo. Al día siguiente, las criaturas que se acerquen a una corta distancia del lugar donde murió el gris reciben 4 puntos de daño ambiental por la radiación psíquica cada ronda que permanezcan allí.</p></blockquote>",
+    "settings": {
+      "general": {
+        "initiativeBonus": 0,
+        "hideArchive": false
+      },
+      "equipment": {
+        "ammo": {
+          "active": false
+        },
+        "attacks": {
+          "active": false
+        },
+        "armor": {
+          "active": false
+        },
+        "cyphers": {
+          "active": false,
+          "label": ""
+        },
+        "artifacts": {
+          "active": false,
+          "label": ""
+        },
+        "oddities": {
+          "active": false,
+          "label": ""
+        },
+        "materials": {
+          "active": false,
+          "label": ""
+        }
+      },
+      "skills": {},
+      "abilities": {}
+    },
+    "teen": {
+      "pools": {},
+      "basic": {},
+      "settings": {}
+    }
+  },
+  "ownership": {
+    "default": 0,
+    "N1n5f3sdQOJFmoJe": 3
+  },
+  "prototypeToken": {
+    "name": "Gris",
+    "displayName": 50,
+    "actorLink": false,
+    "width": 1,
+    "height": 1,
+    "lockRotation": false,
+    "rotation": 0,
+    "alpha": 1,
+    "light": {
+      "alpha": 0.5,
+      "angle": 360,
+      "bright": 0,
+      "coloration": 1,
+      "dim": 0,
+      "luminosity": 0.5,
+      "saturation": 0,
+      "contrast": 0,
+      "shadows": 0,
+      "animation": {
+        "speed": 5,
+        "intensity": 5,
+        "reverse": false,
+        "type": null
+      },
+      "darkness": {
+        "min": 0,
+        "max": 1
+      },
+      "attenuation": 0.5,
+      "color": null,
+      "negative": false,
+      "priority": 0
+    },
+    "disposition": -1,
+    "displayBars": 20,
+    "bar1": {
+      "attribute": "pools.health"
+    },
+    "bar2": {
+      "attribute": "basic.level"
+    },
+    "flags": {},
+    "randomImg": false,
+    "texture": {
+      "src": "modules/drsc-es-compendio-foundry/img/tokens/humanoid_alien.webp",
+      "scaleX": 1,
+      "scaleY": 1,
+      "offsetX": 0,
+      "offsetY": 0,
+      "rotation": 0,
+      "tint": "#ffffff",
+      "anchorX": 0.5,
+      "anchorY": 0.5,
+      "fit": "contain",
+      "alphaThreshold": 0.75
+    },
+    "sight": {
+      "angle": 360,
+      "enabled": false,
+      "range": 0,
+      "brightness": 1,
+      "visionMode": "basic",
+      "color": null,
+      "attenuation": 0.1,
+      "saturation": 0,
+      "contrast": 0
+    },
+    "detectionModes": [],
+    "appendNumber": false,
+    "prependAdjective": false,
+    "hexagonalShape": 0,
+    "occludable": {
+      "radius": 0
+    },
+    "ring": {
+      "enabled": false,
+      "colors": {
+        "ring": null,
+        "background": null
+      },
+      "effects": 1,
+      "subject": {
+        "scale": 1,
+        "texture": null
+      }
+    }
+  },
+  "_stats": {
+    "systemId": "cyphersystem",
+    "systemVersion": "2.11.1",
+    "coreVersion": "12.331",
+    "createdTime": null,
+    "modifiedTime": 1744887585722,
+    "lastModifiedBy": "8a7UeBuE2Te4Qbf0",
+    "compendiumSource": null,
+    "duplicateSource": null
+  },
+  "_key": "!actors!v5KdQP0xAVsoznyE"
+}

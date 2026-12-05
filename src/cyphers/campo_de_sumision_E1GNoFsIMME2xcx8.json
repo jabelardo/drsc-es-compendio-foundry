@@ -1,0 +1,59 @@
+{
+  "name": "Campo de sumisión",
+  "type": "cypher",
+  "img": "systems/cyphersystem/icons/items/cypher.svg",
+  "effects": [],
+  "folder": null,
+  "sort": 0,
+  "flags": {},
+  "_id": "E1GNoFsIMME2xcx8",
+  "system": {
+    "version": 2,
+    "description": "<p><strong>Nivel:</strong> 1d6 + 3</p><p><strong>Efecto:</strong> Dos rondas después de ser activado, el dispositivo crea un campo invisible que cubre un área especificada (como un cubo de una corta distancia de ancho) dentro de un largo alcance. El campo dura un minuto. Afecta a las mentes de los seres pensantes dentro del campo, impidiéndoles realizar acciones hostiles. El efecto dura mientras permanezcan en el campo y durante 1d6 rondas después, aunque se permite una tirada de Defensa por Intelecto cada ronda para actuar normalmente (tanto en el campo como después de salir de él).</p>",
+    "archived": false,
+    "favorite": false,
+    "basic": {
+      "level": "1d6 + 3",
+      "type": [
+        2,
+        1
+      ],
+      "identified": true
+    },
+    "settings": {
+      "general": {
+        "nameUnidentified": ""
+      }
+    },
+    "rollButton": {
+      "pool": "Pool",
+      "skill": "Practiced",
+      "assets": 0,
+      "effort1": 0,
+      "effort2": 0,
+      "effort3": 0,
+      "stepModifier": "eased",
+      "additionalSteps": 0,
+      "additionalCost": 0,
+      "damage": 0,
+      "damagePerLOE": 3,
+      "teen": "",
+      "bonus": 0
+    }
+  },
+  "ownership": {
+    "default": 0,
+    "k2TkElLx959B0lm5": 3
+  },
+  "_stats": {
+    "systemId": "cyphersystem",
+    "systemVersion": "3.0.0",
+    "coreVersion": "12.330",
+    "createdTime": null,
+    "modifiedTime": 1723463378154,
+    "lastModifiedBy": "8a7UeBuE2Te4Qbf0",
+    "compendiumSource": null,
+    "duplicateSource": null
+  },
+  "_key": "!items!E1GNoFsIMME2xcx8"
+}

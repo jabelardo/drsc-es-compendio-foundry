@@ -1,0 +1,41 @@
+{
+  "name": "Aspecto de Magia",
+  "_id": "NRBbG7oVKbXJWG7j",
+  "folder": null,
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {},
+  "categories": [],
+  "_key": "!journal!NRBbG7oVKbXJWG7j",
+  "pages": [
+    {
+      "name": "Aspecto de Magia",
+      "type": "text",
+      "_id": "cDqWgNZR0F6UtLZ6",
+      "sort": 0,
+      "title": {
+        "show": true,
+        "level": 1
+      },
+      "image": {},
+      "text": {
+        "format": 1,
+        "content": "<p>@additional</p><p>@UUID[Compendium.drsc-es-compendio-foundry.cypher-journals.JournalEntry.nljou9QFHTRpm5EJ.JournalEntryPage.eLSJNXdxqqIZUfN5]{Aspecto de Magia}</p><p>Sabes un poco de magia. Puede que no seas un mago, pero sabes lo básico: cómo funciona y cómo lograr algunas cosas maravillosas.</p><p>En tu entorno, \"magia\" puede significar poderes psíquicos o mutantes, tecnología alienígena o cualquier otra cosa que produzca efectos interesantes y útiles.</p><p>Un Explorador con aspecto de magia podría ser un mago-cazador, y un Orador con aspecto de magia podría ser un hechicero-bardo. Aunque un Adepto con aspecto de magia sigue siendo un Adepto, puedes encontrar que cambiar algunas de las habilidades básicas del tipo con las que se dan aquí acerca su PJ al concepto que quiere.</p><h2>Capacidades mágicas de primer rango</h2><p>@ability @Compendium[drsc-es-compendio-foundry.abilities.zArjjFcf9tHQvJTx] @tier 1</p><p>@ability @Compendium[drsc-es-compendio-foundry.abilities.I9m3nOdBZ2HoEmbj] @tier 1</p><p>@ability @Compendium[drsc-es-compendio-foundry.abilities.TPEcyzCeC3z5FyyQ] @tier 1</p><p>@ability @Compendium[drsc-es-compendio-foundry.abilities.XQxN55rl0f5HFxEM] @tier 1</p><p>@ability @Compendium[drsc-es-compendio-foundry.abilities.bM2Y62eaUKYKdcwq] @tier 1</p><p>@ability @Compendium[drsc-es-compendio-foundry.abilities.SQ4RTDwdA0yiZ81b] @tier 1</p><p>@ability @Compendium[drsc-es-compendio-foundry.abilities.ZsI6553CPbGi0wtx] @tier 1</p><h2>Capacidades mágicas de segundo rango</h2><p>@ability @Compendium[drsc-es-compendio-foundry.abilities.4fcns7ANpZF7pHaz] @tier 2</p><p>@ability @Compendium[drsc-es-compendio-foundry.abilities.wNQ3q7VXtPHlPzqb] @tier 2</p><p>@ability @Compendium[drsc-es-compendio-foundry.abilities.Mfebb42AE5xt7k85] @tier 2</p><p>@ability @Compendium[drsc-es-compendio-foundry.abilities.rRDSzPJtUCwRVXFR] @tier 2</p><p>@ability @Compendium[drsc-es-compendio-foundry.abilities.21Bi8yur01DCYz5f] @tier 2</p><h2>Capacidades mágicas de tercer rango</h2><p>@ability @Compendium[drsc-es-compendio-foundry.abilities.CAh0KStmP03kgv62] @tier 3</p><p>@ability @Compendium[drsc-es-compendio-foundry.abilities.NgHLZq3tZ3CFJvYv] @tier 3</p><p>@ability @Compendium[drsc-es-compendio-foundry.abilities.dDhnZrzAxDvK7QYa] @tier 3</p><p>@ability @Compendium[drsc-es-compendio-foundry.abilities.wEWyNKnVgVOjsyms] @tier 3</p><p>@ability @Compendium[drsc-es-compendio-foundry.abilities.MvyXo0ZUsxu8QQ22] @tier 3</p><h2>Capacidades mágicas de cuarto rango</h2><p>@ability @Compendium[drsc-es-compendio-foundry.abilities.blm1Z8JxvWOiFf0b] @tier 4</p><p>@ability @Compendium[drsc-es-compendio-foundry.abilities.LLvJZvzbGQOrlqoE] @tier 4</p><p>@ability @Compendium[drsc-es-compendio-foundry.abilities.XR8WeRW3OlbCIjlJ] @tier 4</p><h2>Capacidades mágicas de quinto rango</h2><p>@ability @Compendium[drsc-es-compendio-foundry.abilities.HuhNjMfMxPkTlERH] @tier 5</p><p>@ability @Compendium[drsc-es-compendio-foundry.abilities.M1FHIlVPVv8O02LV] @tier 5</p><p>@ability @Compendium[drsc-es-compendio-foundry.abilities.OkKNmMvLFwHxUv2r] @tier 5</p><p>@ability @Compendium[drsc-es-compendio-foundry.abilities.MGzAkRaGd4LgfQti] @tier 5</p><p>@ability @Compendium[drsc-es-compendio-foundry.abilities.IKicLElFbkRx5IaM] @tier 5</p><h2>Capacidades mágicas de sexto rango</h2><p>@ability @Compendium[drsc-es-compendio-foundry.abilities.PlKwEwo6ilGqwxwI] @tier 6</p><p>@ability @Compendium[drsc-es-compendio-foundry.abilities.LnZkUlKUuuD7iW3P] @tier 6</p><p>@ability @Compendium[drsc-es-compendio-foundry.abilities.Gsre3acJaxhGBa0S] @tier 6</p><p>@ability @Compendium[drsc-es-compendio-foundry.abilities.RBOc2zxAI9xMoWqW] @tier 6</p>",
+        "markdown": ""
+      },
+      "video": {
+        "controls": true,
+        "volume": 0.5
+      },
+      "src": null,
+      "system": {},
+      "ownership": {
+        "default": -1
+      },
+      "flags": {},
+      "_key": "!journal.pages!NRBbG7oVKbXJWG7j.cDqWgNZR0F6UtLZ6"
+    }
+  ]
+}

@@ -1,0 +1,68 @@
+{
+  "name": "Piel de batalla",
+  "type": "ability",
+  "img": "systems/cyphersystem/icons/items/ability.svg",
+  "system": {
+    "version": 2,
+    "description": "<p>Puedes transformar instantáneamente tus manos y pies en garras, y tus dientes humanos en colmillos, o volver a tu apariencia humana normal. Cuando realizas ataques con tus garras o colmillos, cuentan como armas medias en lugar de ligeras. Capacitador.</p>",
+    "archived": false,
+    "favorite": false,
+    "settings": {
+      "rollButton": {
+        "pool": "Pool",
+        "skill": "Practiced",
+        "assets": "0",
+        "effort1": "0",
+        "effort2": "0",
+        "effort3": "0",
+        "stepModifier": "eased",
+        "additionalSteps": 0,
+        "additionalCost": 0,
+        "damage": 0,
+        "damagePerLOE": 3,
+        "teen": "",
+        "bonus": 0,
+        "macroUuid": "",
+        "macroExecuteAsGM": false
+      },
+      "general": {
+        "sorting": "Ability",
+        "spellTier": "low",
+        "unmaskedForm": "Mask"
+      },
+      "linkedItems": {
+        "ability": "",
+        "attack": "",
+        "skill": ""
+      }
+    },
+    "basic": {
+      "cost": "0",
+      "pool": "Pool"
+    }
+  },
+  "effects": [],
+  "ownership": {
+    "default": 0,
+    "yThCrv1jSfPXOC2U": 3
+  },
+  "flags": {
+    "core": {
+      "sourceId": "Item.kWHsYJRRb6Ng9hFq"
+    }
+  },
+  "_stats": {
+    "systemId": "cyphersystem",
+    "systemVersion": "2.5.0",
+    "coreVersion": "12.328",
+    "createdTime": 1681933052013,
+    "modifiedTime": 1681933773115,
+    "lastModifiedBy": "yThCrv1jSfPXOC2U",
+    "compendiumSource": "Item.kWHsYJRRb6Ng9hFq",
+    "duplicateSource": null
+  },
+  "folder": null,
+  "sort": 0,
+  "_id": "dtCymgkdQSy8Oll5",
+  "_key": "!items!dtCymgkdQSy8Oll5"
+}

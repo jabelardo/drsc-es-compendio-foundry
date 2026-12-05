@@ -1,0 +1,44 @@
+{
+  "name": "Dientes de dragón",
+  "type": "cypher",
+  "img": "systems/cyphersystem/icons/items/cypher.svg",
+  "system": {
+    "version": 2,
+    "description": "<p><strong>Nivel:</strong> 1d6</p><p><strong>Aspecto:</strong> Puñado de dientes de dragón</p><p><strong>Efecto:</strong> Al plantarlos, los dientes de dragón se convierten en tres guerreros completamente armados. Los guerreros pueden entender las órdenes verbales de la persona que los plantó. Una vez crecidos, darles órdenes no es una acción. Pueden realizar ataques y acciones en la medida de sus posibilidades. Los guerreros no pueden alejarse más que a largo alcance del personaje que los plantó.</p><p>Plantar los dientes es una acción. Los dientes tardan dos rondas en convertirse en guerreros. Los guerreros duran una hora por nivel del Cypher.</p><blockquote><p><strong>Guerreros:</strong> nivel 3; Armadura 1; las espadas infligen 3 puntos de daño</p></blockquote>",
+    "archived": false,
+    "favorite": false,
+    "basic": {
+      "level": "1d6",
+      "type": [
+        2,
+        1
+      ],
+      "identified": true
+    },
+    "settings": {
+      "general": {
+        "nameUnidentified": ""
+      }
+    }
+  },
+  "effects": [],
+  "flags": {},
+  "_stats": {
+    "systemId": "cyphersystem",
+    "systemVersion": "3.0.0",
+    "coreVersion": "12.330",
+    "createdTime": 1685277029020,
+    "modifiedTime": 1723474150609,
+    "lastModifiedBy": "8a7UeBuE2Te4Qbf0",
+    "compendiumSource": null,
+    "duplicateSource": null
+  },
+  "_id": "CuLwgUqCO3QYb9Ww",
+  "folder": null,
+  "sort": 0,
+  "ownership": {
+    "default": 0,
+    "yThCrv1jSfPXOC2U": 3
+  },
+  "_key": "!items!CuLwgUqCO3QYb9Ww"
+}

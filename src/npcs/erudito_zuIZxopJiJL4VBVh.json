@@ -1,0 +1,173 @@
+{
+  "name": "Erudito",
+  "type": "npc",
+  "img": "modules/drsc-es-compendio-foundry/img/tokens/humanoid_mundane.webp",
+  "system": {
+    "version": 4,
+    "basic": {
+      "level": 2
+    },
+    "pools": {
+      "health": {
+        "value": 6,
+        "max": 6
+      }
+    },
+    "combat": {
+      "damage": 3,
+      "armor": 0
+    },
+    "description": "",
+    "notes": "<p>Los eruditos pueden ser bibliotecarios, sabios, mujeres sabias, arpías, expertos o adivinos. Normalmente, los eruditos buscan el conocimiento por encima de todo, y muchos también están dispuestos a compartirlo con los demás (a veces por un precio, a veces sólo por el placer de compartir el conocimiento). La experiencia de un erudito puede ser general o específica: puede estudiar el mundo en general o centrarse en un tipo específico de magia o ser feérico, por ejemplo.</p><p><strong>Motivación:</strong> Encontrar respuestas, buscar conocimiento</p><p><strong>Entorno:</strong> Escuelas, bibliotecas, el estudio real, laboratorios y otros lugares donde haya fuentes de información.</p><p><strong>Salud:</strong> 6</p><p><strong>Daño que inflige:</strong> 3 puntos</p><p><strong>Movimiento:</strong> Corto</p><p><strong>Ajustes:</strong> Nivel 4 para intuición, persuasión, detectar falsedades y la mayoría de las tareas de conocimiento</p><p><strong>Combate:</strong> Los eruditos prefieren evitar la lucha. Si deben luchar, un erudito intenta deducir las debilidades de un enemigo (si las hay) y explotarlas en combate. Algunos eruditos pueden haber aprendido hechizos o capacidades de aquellos a los que han estudiado. Otros pueden estar examinando un Cypher o artefacto útil, y lo usarán contra sus atacantes.</p><p><strong>Interacción:</strong> La mayoría de los eruditos son serviciales y están llenos de información (que sea útil o verdadera varía de un erudito a otro). Lo que no saben, pueden estar dispuestos a aprenderlo o estudiarlo, si se les dan las herramientas y el incentivo adecuados. Sin embargo, algunos eruditos son reservados y acaparan sus conocimientos para su uso personal.</p><p><strong>Uso:</strong> Los eruditos pueden ser aliados increíbles, ofreciendo pistas, indicios e información que pueden ayudar a los personajes. Sin embargo, pueden ser reservados y difíciles de encontrar, escondidos en antiguas bibliotecas o laboratorios secretos.</p><p><strong>Botín:</strong> La mayoría de los eruditos tienen dinero equivalente a un objeto muy caro y uno o dos Cyphers.</p><blockquote><p><strong>Intromisión del DJ:</strong> Algo que el erudito está estudiando cobra vida, creando el caos y la confusión por doquier.</p></blockquote>",
+    "settings": {
+      "general": {
+        "initiativeBonus": 0,
+        "hideArchive": false
+      },
+      "equipment": {
+        "ammo": {
+          "active": false
+        },
+        "attacks": {
+          "active": false
+        },
+        "armor": {
+          "active": false
+        },
+        "cyphers": {
+          "active": false,
+          "label": ""
+        },
+        "artifacts": {
+          "active": false,
+          "label": ""
+        },
+        "oddities": {
+          "active": false,
+          "label": ""
+        },
+        "materials": {
+          "active": false,
+          "label": ""
+        }
+      }
+    }
+  },
+  "prototypeToken": {
+    "name": "Erudito",
+    "displayName": 50,
+    "actorLink": false,
+    "texture": {
+      "src": "modules/drsc-es-compendio-foundry/img/tokens/humanoid_mundane.webp",
+      "scaleX": 1,
+      "scaleY": 1,
+      "offsetX": 0,
+      "offsetY": 0,
+      "rotation": 0,
+      "tint": "#ffffff",
+      "anchorX": 0.5,
+      "anchorY": 0.5,
+      "fit": "contain",
+      "alphaThreshold": 0.75
+    },
+    "width": 1,
+    "height": 1,
+    "lockRotation": false,
+    "rotation": 0,
+    "alpha": 1,
+    "disposition": -1,
+    "displayBars": 40,
+    "bar1": {
+      "attribute": "pools.health"
+    },
+    "bar2": {
+      "attribute": "basic.level"
+    },
+    "light": {
+      "alpha": 0.5,
+      "angle": 360,
+      "bright": 0,
+      "color": null,
+      "coloration": 1,
+      "dim": 0,
+      "attenuation": 0.5,
+      "luminosity": 0.5,
+      "saturation": 0,
+      "contrast": 0,
+      "shadows": 0,
+      "animation": {
+        "type": null,
+        "speed": 5,
+        "intensity": 5,
+        "reverse": false
+      },
+      "darkness": {
+        "min": 0,
+        "max": 1
+      },
+      "negative": false,
+      "priority": 0
+    },
+    "sight": {
+      "enabled": false,
+      "range": 0,
+      "angle": 360,
+      "visionMode": "basic",
+      "color": null,
+      "attenuation": 0.1,
+      "brightness": 0,
+      "saturation": 0,
+      "contrast": 0
+    },
+    "detectionModes": [],
+    "flags": {
+      "barbrawl": {
+        "resourceBars": {}
+      }
+    },
+    "randomImg": false,
+    "appendNumber": false,
+    "prependAdjective": false,
+    "hexagonalShape": 0,
+    "occludable": {
+      "radius": 0
+    },
+    "ring": {
+      "enabled": false,
+      "colors": {
+        "ring": null,
+        "background": null
+      },
+      "effects": 1,
+      "subject": {
+        "scale": 1,
+        "texture": null
+      }
+    }
+  },
+  "items": [],
+  "effects": [],
+  "ownership": {
+    "default": 0,
+    "yThCrv1jSfPXOC2U": 3
+  },
+  "flags": {
+    "core": {
+      "sourceId": "Actor.7iCLTlGw9LLIxj2E"
+    }
+  },
+  "_stats": {
+    "systemId": "cyphersystem",
+    "systemVersion": "2.11.1",
+    "coreVersion": "12.331",
+    "createdTime": 1685376534197,
+    "modifiedTime": 1744894749999,
+    "lastModifiedBy": "8a7UeBuE2Te4Qbf0",
+    "compendiumSource": "Actor.7iCLTlGw9LLIxj2E",
+    "duplicateSource": null
+  },
+  "folder": null,
+  "sort": 2500000,
+  "_id": "zuIZxopJiJL4VBVh",
+  "_key": "!actors!zuIZxopJiJL4VBVh"
+}

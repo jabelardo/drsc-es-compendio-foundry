@@ -1,0 +1,44 @@
+{
+  "folder": "4rw4pMmZFp5elvM5",
+  "name": "Polvo inteligente",
+  "type": "cypher",
+  "img": "systems/cyphersystem/icons/items/cypher.svg",
+  "system": {
+    "version": 2,
+    "description": "<p><strong>Nivel:</strong> 1d6 + 2</p><p><strong>Efecto:</strong> Cubre un área de hasta una corta distancia de diámetro con una película de nanotecnología casi invisible que dura un número de meses igual al nivel del Cypher. A partir de entonces, el usuario puede ver, oír, oler y sentir las vibraciones de cualquier actividad que ocurra en ese lugar, por muy lejos que esté de él.</p>",
+    "archived": false,
+    "favorite": false,
+    "basic": {
+      "level": "1d6 + 2",
+      "type": [
+        2,
+        0
+      ],
+      "identified": true
+    },
+    "settings": {
+      "general": {
+        "nameUnidentified": ""
+      }
+    }
+  },
+  "effects": [],
+  "ownership": {
+    "default": 0,
+    "8a7UeBuE2Te4Qbf0": 3
+  },
+  "flags": {},
+  "_stats": {
+    "compendiumSource": null,
+    "duplicateSource": null,
+    "coreVersion": "12.331",
+    "systemId": "cyphersystem",
+    "systemVersion": "3.0.0",
+    "createdTime": 1725174063362,
+    "modifiedTime": 1725174063362,
+    "lastModifiedBy": "8a7UeBuE2Te4Qbf0"
+  },
+  "_id": "BMA8xlbVqLkQvyLp",
+  "sort": 0,
+  "_key": "!items!BMA8xlbVqLkQvyLp"
+}

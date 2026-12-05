@@ -1,0 +1,173 @@
+{
+  "_id": "0NEyK7k8eNvN9oRt",
+  "name": "Semidiós",
+  "type": "npc",
+  "img": "modules/drsc-es-compendio-foundry/img/tokens/outsider_celestial.webp",
+  "items": [],
+  "effects": [],
+  "folder": null,
+  "sort": 1900000,
+  "flags": {},
+  "system": {
+    "version": 4,
+    "basic": {
+      "level": 9,
+      "biography": ""
+    },
+    "pools": {
+      "health": {
+        "value": 99,
+        "max": 99
+      }
+    },
+    "combat": {
+      "damage": 12,
+      "armor": 5
+    },
+    "description": "",
+    "notes": "<p>Los dioses menores, los hijos divinos de los dioses y de los mortales y otros seres dotados de un poder parcialmente divino se denominan semidioses. Sus capacidades superan tan radicalmente las de las personas normales que han trascendido la humanidad. Los semidioses son tan poderosos física y mentalmente que les resulta difícil ocultar su apariencia semidivina a las criaturas mortales, aunque la mayoría no haría el esfuerzo.</p><p><strong>Motivación:</strong> Inefable</p><p><strong>Entorno:</strong> Cualquier lugar en el que existan (o hayan existido) otras entidades divinas.</p><p><strong>Salud:</strong> 99</p><p><strong>Daño que inflige:</strong> 12 puntos</p><p><strong>Armadura:</strong> 5</p><p><strong>Movimiento:</strong> Corto; largo cuando vuela</p><p><strong>Combate:</strong> Los semidioses pueden atacar a sus enemigos hasta media milla (1 km) de distancia con rayos de energía divina (normalmente en forma de relámpago). Un semidiós puede aumentar el nivel de destrucción si lo desea, de modo que en lugar de afectar a un solo objetivo, un rayo inflige 9 puntos de daño a todos los objetivos que se encuentren a corto alcance del objetivo principal. Los objetivos atrapados en la conflagración que tengan éxito en una tirada de Defensa por Velocidad siguen sufriendo 5 puntos de daño.</p><p>Los semidioses son igual de temibles en el combate melé y pueden atacar a todos los objetivos dentro del alcance inmediato como acción. También pueden invocar una variedad de otras habilidades que parecen mágicas para los enemigos menores e imitan el efecto de cualquier Cypher de nivel 5 o inferior.</p><p>Un semidiós no necesita alterar la realidad para curarse, ya que recupera automáticamente 2 puntos de salud por ronda.</p><p><strong>Interacción:</strong> A pesar de su poder, los semidioses comparten la mayoría de los rasgos y debilidades humanas. Esto significa que es posible negociar con uno, aunque las consecuencias de enfadar a un semidiós en el proceso son nefastas.</p><p><strong>Uso:</strong> Un semidiós fue expulsado del reino superior de su nacimiento por razones desconocidas. Ahora busca demostrar su valía emprendiendo una gran búsqueda en el mundo de los mortales, y busca reunir a un grupo de camaradas mortales (¿sicofantes?) que le ayuden.</p><p><strong>Botín:</strong> Los semidioses pueden llevar un artefacto relacionado con algún aspecto de su dominio (como el viento, los mensajes o la muerte), si lo tienen, y 1d6 Cyphers.</p><blockquote><p><strong>Intromisión del DJ:</strong> La naturaleza divina del semidiós le permite actuar fuera de su turno, tomar el control de un objeto (como un artefacto o un Cypher) que el PJ está a punto de usar contra él, y desactivar el objeto o volverlo contra el personaje.</p></blockquote>",
+    "settings": {
+      "general": {
+        "initiativeBonus": 0,
+        "hideArchive": false
+      },
+      "equipment": {
+        "ammo": {
+          "active": false
+        },
+        "attacks": {
+          "active": false
+        },
+        "armor": {
+          "active": false
+        },
+        "cyphers": {
+          "active": false,
+          "label": ""
+        },
+        "artifacts": {
+          "active": false,
+          "label": ""
+        },
+        "oddities": {
+          "active": false,
+          "label": ""
+        },
+        "materials": {
+          "active": false,
+          "label": ""
+        }
+      },
+      "skills": {},
+      "abilities": {}
+    },
+    "teen": {
+      "pools": {},
+      "basic": {},
+      "settings": {}
+    }
+  },
+  "ownership": {
+    "default": 0,
+    "N1n5f3sdQOJFmoJe": 3
+  },
+  "prototypeToken": {
+    "name": "Semidiós",
+    "displayName": 50,
+    "actorLink": false,
+    "width": 1,
+    "height": 1,
+    "lockRotation": false,
+    "rotation": 0,
+    "alpha": 1,
+    "light": {
+      "alpha": 0.5,
+      "angle": 360,
+      "bright": 0,
+      "coloration": 1,
+      "dim": 0,
+      "luminosity": 0.5,
+      "saturation": 0,
+      "contrast": 0,
+      "shadows": 0,
+      "animation": {
+        "speed": 5,
+        "intensity": 5,
+        "reverse": false,
+        "type": null
+      },
+      "darkness": {
+        "min": 0,
+        "max": 1
+      },
+      "attenuation": 0.5,
+      "color": null,
+      "negative": false,
+      "priority": 0
+    },
+    "disposition": -1,
+    "displayBars": 20,
+    "bar1": {
+      "attribute": "pools.health"
+    },
+    "bar2": {
+      "attribute": "basic.level"
+    },
+    "flags": {},
+    "randomImg": false,
+    "texture": {
+      "src": "modules/drsc-es-compendio-foundry/img/tokens/outsider_celestial.webp",
+      "scaleX": 1,
+      "scaleY": 1,
+      "offsetX": 0,
+      "offsetY": 0,
+      "rotation": 0,
+      "tint": "#ffffff",
+      "anchorX": 0.5,
+      "anchorY": 0.5,
+      "fit": "contain",
+      "alphaThreshold": 0.75
+    },
+    "sight": {
+      "angle": 360,
+      "enabled": false,
+      "range": 0,
+      "brightness": 1,
+      "visionMode": "basic",
+      "color": null,
+      "attenuation": 0.1,
+      "saturation": 0,
+      "contrast": 0
+    },
+    "detectionModes": [],
+    "appendNumber": false,
+    "prependAdjective": false,
+    "hexagonalShape": 0,
+    "occludable": {
+      "radius": 0
+    },
+    "ring": {
+      "enabled": false,
+      "colors": {
+        "ring": null,
+        "background": null
+      },
+      "effects": 1,
+      "subject": {
+        "scale": 1,
+        "texture": null
+      }
+    }
+  },
+  "_stats": {
+    "systemId": "cyphersystem",
+    "systemVersion": "2.11.1",
+    "coreVersion": "12.331",
+    "createdTime": null,
+    "modifiedTime": 1744887064368,
+    "lastModifiedBy": "8a7UeBuE2Te4Qbf0",
+    "compendiumSource": null,
+    "duplicateSource": null
+  },
+  "_key": "!actors!0NEyK7k8eNvN9oRt"
+}

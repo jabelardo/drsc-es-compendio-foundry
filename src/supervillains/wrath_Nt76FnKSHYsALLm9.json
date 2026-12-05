@@ -1,0 +1,172 @@
+{
+  "_id": "Nt76FnKSHYsALLm9",
+  "name": "Wrath",
+  "type": "npc",
+  "img": "modules/drsc-es-compendio-foundry/img/tokens/humanoid_super.webp",
+  "items": [],
+  "effects": [],
+  "folder": null,
+  "sort": 0,
+  "flags": {},
+  "system": {
+    "version": 4,
+    "basic": {
+      "level": 6
+    },
+    "pools": {
+      "health": {
+        "value": 36,
+        "max": 36
+      }
+    },
+    "combat": {
+      "damage": 8,
+      "armor": 1
+    },
+    "description": "",
+    "notes": "<p>Jefa de un grupo de asesinos de élite, Wrath quiere salvar el mundo matando a todos los que impidan su visión de la perfección, que resulta ser la mayoría de la humanidad. Además de ser una de las artistas marciales más consumadas que han pisado la tierra (gracias a su conexión con una entidad mística llamada el Demon), Wrath es también una mente criminal cuyos asesinos son sólo una capa de la organización que controla.</p><p>Nacida hace más de doscientos cincuenta años en China con un nombre perdido en la historia, Wrath fue acogida en un monasterio y entrenada en los caminos del puño y la espada. Todo cambió cuando unos asaltantes atacaron y mataron a todos los miembros de su monasterio, dejándola como única superviviente. Jurando vengarse de los asaltantes y del mundo que permitía la existencia de animales como ellos, adquirió un amuleto mágico que contiene al Demon. éste, a su vez, le legó una velocidad, fuerza y longevidad extraordinarias.</p><p>Wrath se contenta con dejar que sus asesinos (y los mafiosos, abogados y políticos) logren muchos de sus objetivos, aunque disfruta estando presente cuando se derriba a adversarios especialmente importantes.</p><blockquote><p><strong>Asesino de Wrath:</strong> nivel 4, nivel 7 para sigilo</p></blockquote><blockquote><p>Asume que Wrath tiene dos @UUID[Compendium.drsc-es-compendio-foundry.cypher-journals.JournalEntry.nxXGu7lt6zRZ4ERd.JournalEntryPage.NdiYklSbC0qWcsbf]{mejoras de poder} en destreza, dos en precisión y una en resistencia. Estos cambios ya están incluidos en sus ajustes y otros atributos.</p></blockquote><p><strong>Motivación:</strong> Salvar el mundo</p><p><strong>Entorno:</strong> Dondequiera que los errores (a la manera de pensar de Wrath) deben ser corregidos</p><p><strong>Salud:</strong> 36</p><p><strong>Daño que inflige:</strong> 8 puntos</p><p><strong>Armadura:</strong> 1</p><p><strong>Movimiento:</strong> Corto</p><p><strong>Ajustes:</strong> Nivel 8 para sigilo, ataques y Defensa por Velocidad</p><p><strong>Combate:</strong> Wrath prefiere una espada, aunque es igualmente hábil con una ballesta o, en raras ocasiones, con armas modernas. En el combate melé puede atacar a dos enemigos como una sola acción en cada ronda.</p><p>Gracias a la influencia del Demon, Wrath recupera 3 puntos de salud cada ronda, incluso si se reduce a 0 de salud. La única forma de matarla permanentemente es reducirla a 0 de salud y mantenerla así el tiempo suficiente para quemar el tatuaje del Demon que lleva grabado en la espalda.</p><p><strong>Interacción:</strong> Wrath es arrogante y segura de sí misma, aunque no tanto como para dejarse engañar fácilmente por los halagos. Suele estar dispuesta a negociar, ya que puede anticiparse a los planes de los demás y suele ganar mucho más para ella al final. Sin embargo, no es de las que traicionan su palabra.</p><p><strong>Uso:</strong> Wrath está intentando formar un grupo de supervillanos -todos ellos responderán ante ella, por supuesto- y parece que las conversaciones iniciales van bien. El único que se resiste es Mister Genocide, que se siente amenazado por la organización más grande de Wrath, y esta tensión ha provocado una guerra continua en las calles mientras los asesinos luchan contra los mafiosos.</p><p><strong>Botín:</strong> Además de armas y armaduras, Wrath probablemente posee el equivalente a cinco objetos exorbitantes, 1d6 Cyphers y posiblemente uno o dos artefactos.</p><blockquote><p><strong>Intromisión del DJ:</strong> Justo cuando las cosas parecen más sombrías para ella, Wrath convoca a un grupo de asesinos que esperan entre bastidores para rodear a los PJs y exigir su rendición.</p></blockquote>",
+    "settings": {
+      "general": {
+        "initiativeBonus": 0,
+        "hideArchive": false
+      },
+      "equipment": {
+        "ammo": {
+          "active": false
+        },
+        "attacks": {
+          "active": false
+        },
+        "armor": {
+          "active": false
+        },
+        "cyphers": {
+          "active": false,
+          "label": ""
+        },
+        "artifacts": {
+          "active": false,
+          "label": ""
+        },
+        "oddities": {
+          "active": false,
+          "label": ""
+        },
+        "materials": {
+          "active": false,
+          "label": ""
+        }
+      },
+      "skills": {},
+      "abilities": {}
+    },
+    "teen": {
+      "pools": {},
+      "basic": {},
+      "settings": {}
+    }
+  },
+  "ownership": {
+    "default": 0,
+    "N1n5f3sdQOJFmoJe": 3
+  },
+  "prototypeToken": {
+    "name": "Wrath",
+    "displayName": 20,
+    "actorLink": false,
+    "width": 1,
+    "height": 1,
+    "lockRotation": false,
+    "rotation": 0,
+    "alpha": 1,
+    "light": {
+      "alpha": 0.5,
+      "angle": 360,
+      "bright": 0,
+      "coloration": 1,
+      "dim": 0,
+      "luminosity": 0.5,
+      "saturation": 0,
+      "contrast": 0,
+      "shadows": 0,
+      "animation": {
+        "speed": 5,
+        "intensity": 5,
+        "reverse": false,
+        "type": null
+      },
+      "darkness": {
+        "min": 0,
+        "max": 1
+      },
+      "attenuation": 0.5,
+      "color": null,
+      "negative": false,
+      "priority": 0
+    },
+    "disposition": 0,
+    "displayBars": 40,
+    "bar1": {
+      "attribute": "health"
+    },
+    "bar2": {
+      "attribute": "level"
+    },
+    "flags": {},
+    "randomImg": false,
+    "texture": {
+      "src": "modules/drsc-es-compendio-foundry/img/tokens/humanoid_super.webp",
+      "scaleX": 1,
+      "scaleY": 1,
+      "offsetX": 0,
+      "offsetY": 0,
+      "rotation": 0,
+      "tint": "#ffffff",
+      "anchorX": 0.5,
+      "anchorY": 0.5,
+      "fit": "contain",
+      "alphaThreshold": 0.75
+    },
+    "sight": {
+      "angle": 360,
+      "enabled": false,
+      "range": 0,
+      "brightness": 1,
+      "visionMode": "basic",
+      "color": null,
+      "attenuation": 0.1,
+      "saturation": 0,
+      "contrast": 0
+    },
+    "detectionModes": [],
+    "appendNumber": false,
+    "prependAdjective": false,
+    "hexagonalShape": 0,
+    "occludable": {
+      "radius": 0
+    },
+    "ring": {
+      "enabled": false,
+      "colors": {
+        "ring": null,
+        "background": null
+      },
+      "effects": 1,
+      "subject": {
+        "scale": 1,
+        "texture": null
+      }
+    }
+  },
+  "_stats": {
+    "systemId": "cyphersystem",
+    "systemVersion": "2.11.1",
+    "coreVersion": "12.331",
+    "createdTime": null,
+    "modifiedTime": 1744894866881,
+    "lastModifiedBy": "8a7UeBuE2Te4Qbf0",
+    "compendiumSource": null,
+    "duplicateSource": null
+  },
+  "_key": "!actors!Nt76FnKSHYsALLm9"
+}

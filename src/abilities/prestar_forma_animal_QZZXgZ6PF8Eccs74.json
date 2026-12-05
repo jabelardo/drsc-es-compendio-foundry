@@ -1,0 +1,63 @@
+{
+  "name": "Prestar forma animal",
+  "type": "ability",
+  "img": "systems/cyphersystem/icons/items/ability.svg",
+  "system": {
+    "version": 2,
+    "description": "<p>Te transformas en un animal, y una criatura dispuesta dentro del alcance inmediato también se transforma en un animal de ese tipo (oso, tigre, lobo, etc.) durante diez minutos, como si estuviera usando tu capacidad @UUID[Compendium.drsc-es-compendio-foundry.abilities.Item.rJ4ZXuIcz0knY41H]{Forma animal}. Por cada nivel de Esfuerzo aplicado, puedes afectar a una criatura adicional. Todas las criaturas que se transformen contigo deben ser de tu tamaño o más pequeñas. Una criatura puede volver a su forma normal como acción, pero no puede volver a transformarse en la @UUID[Compendium.drsc-es-compendio-foundry.abilities.Item.rJ4ZXuIcz0knY41H]{Forma animal}. Una criatura (ya seas tú u otra persona) que cambie de forma no afecta a ninguna otra criatura afectada con esta capacidad. Acción.</p><p>Una criatura que toma @UUID[Compendium.drsc-es-compendio-foundry.abilities.Item.rJ4ZXuIcz0knY41H]{Forma animal} con @UUID[Compendium.drsc-es-compendio-foundry.abilities.Item.QZZXgZ6PF8Eccs74]{Prestar forma animal} cuenta como un animal para el uso de Clarividencia animal.</p><p>Un personaje podría ser capaz de tomar la forma de una criatura que es similar a un animal común, como un unicornio en lugar de un caballo o un basilisco en lugar de un lagarto, pero hacerlo requeriría aplicar al menos un nivel de Esfuerzo al cambio, y el personaje no ganaría ninguna de las capacidades mágicas de la criatura.</p>",
+    "archived": false,
+    "favorite": false,
+    "settings": {
+      "rollButton": {
+        "pool": "Pool",
+        "skill": "Practiced",
+        "assets": "0",
+        "effort1": "0",
+        "effort2": "0",
+        "effort3": "0",
+        "stepModifier": "eased",
+        "additionalSteps": 0,
+        "additionalCost": 0,
+        "damage": 0,
+        "damagePerLOE": 3,
+        "teen": "",
+        "bonus": 0,
+        "macroUuid": "",
+        "macroExecuteAsGM": false
+      },
+      "general": {
+        "sorting": "Ability",
+        "spellTier": "low",
+        "unmaskedForm": "Mask"
+      }
+    },
+    "basic": {
+      "cost": "6+",
+      "pool": "Intellect"
+    }
+  },
+  "effects": [],
+  "ownership": {
+    "default": 0,
+    "yThCrv1jSfPXOC2U": 3
+  },
+  "flags": {
+    "core": {
+      "sourceId": "Item.iYHmYrQuMKL2Z51O"
+    }
+  },
+  "_stats": {
+    "systemId": "cyphersystem",
+    "systemVersion": "2.3.0",
+    "coreVersion": "12.328",
+    "createdTime": 1676106216630,
+    "modifiedTime": 1676106309520,
+    "lastModifiedBy": "yThCrv1jSfPXOC2U",
+    "compendiumSource": "Item.iYHmYrQuMKL2Z51O",
+    "duplicateSource": null
+  },
+  "folder": null,
+  "sort": 0,
+  "_id": "QZZXgZ6PF8Eccs74",
+  "_key": "!items!QZZXgZ6PF8Eccs74"
+}

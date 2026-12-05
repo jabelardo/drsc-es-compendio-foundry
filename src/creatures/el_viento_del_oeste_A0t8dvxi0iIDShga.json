@@ -1,0 +1,173 @@
+{
+  "name": "El Viento del Oeste",
+  "type": "npc",
+  "img": "modules/drsc-es-compendio-foundry/img/dominio-publico/creature_west-wind.webp",
+  "system": {
+    "version": 4,
+    "basic": {
+      "level": 9
+    },
+    "pools": {
+      "health": {
+        "value": 40,
+        "max": 40
+      }
+    },
+    "combat": {
+      "damage": 6,
+      "armor": 0
+    },
+    "description": "",
+    "notes": "<p>El Viento del Oeste no tiene amo, ni grilletes, ni cadenas. Va donde quiere, y pobre de aquel que intente capturarle o retenerle. Cuando no sopla en el cielo, adopta la forma de una mujer vestida con un esmoquin azul reluciente, con el pelo corto y plateado retirado de la cara.</p><p>No todos los vientos son seres vivos. A veces el viento es sólo el viento. Pero no sabrás cuál es cuál hasta que le intentes hablar.</p><p><strong>Motivación:</strong> Evitar el aburrimiento gastando bromas, viajando, causando problemas y ayudando a los demás.</p><p><strong>Entorno:</strong> Donde ella quiera</p><p><strong>Salud:</strong> 40</p><p><strong>Daño que inflige:</strong> 6 puntos</p><p><strong>Movimiento:</strong> Muy largo</p><p><strong>Ajustes:</strong> Nivel 10 para Defensa por Velocidad; nivel 10 para ver a través de engaños, mentiras e intimidaciones.</p><p><strong>Combate:</strong> Inflige 6 puntos de daño a todas las criaturas y objetos que elige a una muy larga distancia, y los tumba.</p><p><strong>Interacción:</strong> Algunos dicen que Viento del Oeste es fría, pero en realidad es introvertida y prefiere pasar la mayor parte del tiempo viajando sola. Sin embargo, tiene un corazón muy cálido y suele ayudar a los necesitados. No responde bien a los engaños, trampas o intentos de forzar su mano (a menos que sean terriblemente astutos o inteligentes, y entonces admite un respeto a regañadientes por los perpetradores).</p><p><strong>Uso:</strong> Los personajes necesitan la ayuda del Viento del Oeste para viajar a algún lugar, derribar algo o recuperar algo de un lugar oculto. Alguien necesita una cita elegante para un baile real o un festival de hadas.</p><p><strong>Botín:</strong> A veces el Viento del Oeste recoge cosas interesantes en sus viajes. Puede regalar a sus aliados estos objetos, incluyendo Cyphers, artefactos e incluso criaturas.</p><blockquote><p><strong>Intromisión del DJ:</strong> El Viento del Oeste levanta a un personaje en el aire y amenaza con dejarlo caer.</p></blockquote>",
+    "settings": {
+      "general": {
+        "initiativeBonus": 0,
+        "hideArchive": false
+      },
+      "equipment": {
+        "ammo": {
+          "active": false
+        },
+        "attacks": {
+          "active": false
+        },
+        "armor": {
+          "active": false
+        },
+        "cyphers": {
+          "active": false,
+          "label": ""
+        },
+        "artifacts": {
+          "active": false,
+          "label": ""
+        },
+        "oddities": {
+          "active": false,
+          "label": ""
+        },
+        "materials": {
+          "active": false,
+          "label": ""
+        }
+      }
+    }
+  },
+  "prototypeToken": {
+    "name": "El Viento del Oeste",
+    "displayName": 50,
+    "actorLink": false,
+    "texture": {
+      "src": "modules/drsc-es-compendio-foundry/img/dominio-publico/creature_west-wind.webp",
+      "scaleX": 1,
+      "scaleY": 1,
+      "offsetX": 0,
+      "offsetY": 0,
+      "rotation": 0,
+      "tint": "#ffffff",
+      "anchorX": 0.5,
+      "anchorY": 0.5,
+      "fit": "contain",
+      "alphaThreshold": 0.75
+    },
+    "width": 1,
+    "height": 1,
+    "lockRotation": false,
+    "rotation": 0,
+    "alpha": 1,
+    "disposition": -1,
+    "displayBars": 20,
+    "bar1": {
+      "attribute": "pools.health"
+    },
+    "bar2": {
+      "attribute": "basic.level"
+    },
+    "light": {
+      "alpha": 0.5,
+      "angle": 360,
+      "bright": 0,
+      "color": null,
+      "coloration": 1,
+      "dim": 0,
+      "attenuation": 0.5,
+      "luminosity": 0.5,
+      "saturation": 0,
+      "contrast": 0,
+      "shadows": 0,
+      "animation": {
+        "type": null,
+        "speed": 5,
+        "intensity": 5,
+        "reverse": false
+      },
+      "darkness": {
+        "min": 0,
+        "max": 1
+      },
+      "negative": false,
+      "priority": 0
+    },
+    "sight": {
+      "enabled": false,
+      "range": 0,
+      "angle": 360,
+      "visionMode": "basic",
+      "color": null,
+      "attenuation": 0.1,
+      "brightness": 0,
+      "saturation": 0,
+      "contrast": 0
+    },
+    "detectionModes": [],
+    "flags": {
+      "barbrawl": {
+        "resourceBars": {}
+      }
+    },
+    "randomImg": false,
+    "appendNumber": false,
+    "prependAdjective": false,
+    "hexagonalShape": 0,
+    "occludable": {
+      "radius": 0
+    },
+    "ring": {
+      "enabled": false,
+      "colors": {
+        "ring": null,
+        "background": null
+      },
+      "effects": 1,
+      "subject": {
+        "scale": 1,
+        "texture": null
+      }
+    }
+  },
+  "items": [],
+  "effects": [],
+  "ownership": {
+    "default": 0,
+    "yThCrv1jSfPXOC2U": 3
+  },
+  "flags": {
+    "core": {
+      "sourceId": "Actor.CL5MV3PpfNEObrdh"
+    }
+  },
+  "_stats": {
+    "systemId": "cyphersystem",
+    "systemVersion": "2.11.1",
+    "coreVersion": "12.331",
+    "createdTime": 1685373484599,
+    "modifiedTime": 1744893883611,
+    "lastModifiedBy": "8a7UeBuE2Te4Qbf0",
+    "compendiumSource": "Actor.CL5MV3PpfNEObrdh",
+    "duplicateSource": null
+  },
+  "folder": null,
+  "sort": 5100000,
+  "_id": "A0t8dvxi0iIDShga",
+  "_key": "!actors!A0t8dvxi0iIDShga"
+}

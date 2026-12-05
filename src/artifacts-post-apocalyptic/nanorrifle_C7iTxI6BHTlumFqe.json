@@ -1,0 +1,41 @@
+{
+  "folder": "gntQbrBVqkOzpLNt",
+  "name": "Nanorrifle",
+  "type": "artifact",
+  "img": "systems/cyphersystem/icons/items/artifact.svg",
+  "system": {
+    "version": 2,
+    "description": "<p><strong>Nivel:</strong> 1d6 + 2</p><p><strong>Aspecto:</strong> Elegante dispositivo reflectante a dos manos con texturas fractales que evolucionan poco a poco</p><p><strong>Efecto:</strong> Esta arma contiene una IA integrada que ayuda al usuario y le concede un recurso en cualquier ataque que haga con ella. El arma dispara una ráfaga de proyectiles de nanomáquinas contra un objetivo a largo alcance e inflige un daño igual al nivel del artefacto. Además, si el objetivo falla una tirada de Defensa por Intelecto, queda afectado como por el peligro de @UUID[Compendium.drsc-es-compendio-foundry.cypher-journals.JournalEntry.KA91wsmAhFpK0XmD.JournalEntryPage.bpN7bH9xBFuVZaxS#amenazas-y-peligros-fantasticos]{instancia de IA menor}, pero queda bajo el control de la IA alojada en el nanorrifle en lugar de una inteligencia artificial cualquiera. La IA suele colaborar con el usuario para ejercer el control sobre el objetivo. El control dura alrededor de un minuto.</p><p><strong>Agotamiento:</strong> 1 en 1d100</p>",
+    "archived": false,
+    "favorite": false,
+    "basic": {
+      "level": "1d6 + 2",
+      "depletion": "1 en [[/r d100]]",
+      "identified": true
+    },
+    "settings": {
+      "general": {
+        "nameUnidentified": ""
+      }
+    }
+  },
+  "effects": [],
+  "ownership": {
+    "default": 0,
+    "8a7UeBuE2Te4Qbf0": 3
+  },
+  "flags": {},
+  "_stats": {
+    "compendiumSource": null,
+    "duplicateSource": null,
+    "coreVersion": "12.331",
+    "systemId": "cyphersystem",
+    "systemVersion": "3.0.0",
+    "createdTime": 1725177622247,
+    "modifiedTime": 1725177691463,
+    "lastModifiedBy": "8a7UeBuE2Te4Qbf0"
+  },
+  "_id": "C7iTxI6BHTlumFqe",
+  "sort": 500000,
+  "_key": "!items!C7iTxI6BHTlumFqe"
+}

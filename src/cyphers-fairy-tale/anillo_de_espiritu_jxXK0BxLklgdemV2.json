@@ -1,0 +1,44 @@
+{
+  "name": "Anillo de espíritu",
+  "type": "cypher",
+  "img": "systems/cyphersystem/icons/items/cypher.svg",
+  "system": {
+    "version": 2,
+    "description": "<p><strong>Nivel:</strong> 1d6</p><p><strong>Aspecto:</strong> Anillo, collar, horquilla o brazalete</p><p><strong>Efecto:</strong> Invoca a un grupo de hadas serviciales que proporcionan ayuda durante diez minutos. Durante este tiempo, hacen lo que el portador ordene siempre que estén a largo alcance. Pueden obstaculizar cualquiera o todas las tareas de los oponentes, proporcionar información, ayudar en pequeñas tareas, etc. Los hadas no harán nada que vaya en contra de su naturaleza básica y su seguridad (como autolesionarse, atacar a sus amigos u obvias misiones suicidas).</p><blockquote><p>Las hadas son seres volubles. Aunque los anillos de espíritu y similares permiten a alguien tener poder sobre ellas, éste depende en gran medida del beneplácito del hada. Enfadar a las hadas puede hacer que se marchen en cualquier momento (incluso en medio de algo importante), y pueden tomarse un tiempo para maldecir o gastar bromas a los personajes antes de desaparecer.</p></blockquote>",
+    "archived": false,
+    "favorite": false,
+    "basic": {
+      "level": "1d6",
+      "type": [
+        2,
+        1
+      ],
+      "identified": true
+    },
+    "settings": {
+      "general": {
+        "nameUnidentified": ""
+      }
+    }
+  },
+  "effects": [],
+  "flags": {},
+  "_stats": {
+    "systemId": "cyphersystem",
+    "systemVersion": "3.0.0",
+    "coreVersion": "12.330",
+    "createdTime": 1685280526682,
+    "modifiedTime": 1723474151985,
+    "lastModifiedBy": "8a7UeBuE2Te4Qbf0",
+    "compendiumSource": null,
+    "duplicateSource": null
+  },
+  "_id": "jxXK0BxLklgdemV2",
+  "folder": null,
+  "sort": 0,
+  "ownership": {
+    "default": 0,
+    "yThCrv1jSfPXOC2U": 3
+  },
+  "_key": "!items!jxXK0BxLklgdemV2"
+}

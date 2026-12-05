@@ -1,0 +1,63 @@
+{
+  "_id": "wrPVUnJauasIH886",
+  "name": "Absorción de energía cinética mejorada",
+  "type": "ability",
+  "img": "systems/cyphersystem/icons/items/ability.svg",
+  "effects": [],
+  "folder": null,
+  "sort": 0,
+  "flags": {
+    "core": {
+      "sourceId": "Compendium.drsc-es-compendio-foundry.abilities.wrPVUnJauasIH886"
+    }
+  },
+  "system": {
+    "version": 2,
+    "description": "<p>Cuando usas @UUID[Compendium.drsc-es-compendio-foundry.abilities.Item.62zBqhQoPk6IV8lF]{Absorción de energía cinética}, en lugar de poder absorber 1 punto de daño de un ataque o impacto físico, puedes absorber 2 puntos. También puedes almacenar hasta 2 puntos de energía de cualquier fuente. Sin embargo, sólo puedes liberar 1 punto de energía cada vez. Capacitador.</p>",
+    "archived": false,
+    "favorite": false,
+    "settings": {
+      "rollButton": {
+        "pool": "Pool",
+        "skill": "Practiced",
+        "assets": "0",
+        "effort1": "0",
+        "effort2": "0",
+        "effort3": "0",
+        "stepModifier": "eased",
+        "additionalSteps": 0,
+        "additionalCost": 0,
+        "damage": 0,
+        "damagePerLOE": 3,
+        "teen": "",
+        "bonus": 0,
+        "macroUuid": "",
+        "macroExecuteAsGM": false
+      },
+      "general": {
+        "sorting": "Ability",
+        "spellTier": "low",
+        "unmaskedForm": "Mask"
+      }
+    },
+    "basic": {
+      "cost": "0",
+      "pool": "Pool"
+    }
+  },
+  "ownership": {
+    "default": 0,
+    "k2TkElLx959B0lm5": 3
+  },
+  "_stats": {
+    "systemId": "cyphersystem",
+    "systemVersion": "2.10.3",
+    "coreVersion": "12.328",
+    "createdTime": null,
+    "modifiedTime": 1698391908206,
+    "lastModifiedBy": "8a7UeBuE2Te4Qbf0",
+    "compendiumSource": "Compendium.drsc-es-compendio-foundry.abilities.wrPVUnJauasIH886",
+    "duplicateSource": null
+  },
+  "_key": "!items!wrPVUnJauasIH886"
+}

@@ -1,0 +1,63 @@
+{
+  "_id": "xxavxLEaiVFug1D6",
+  "name": "Muro protector",
+  "type": "ability",
+  "img": "systems/cyphersystem/icons/items/ability.svg",
+  "effects": [],
+  "folder": null,
+  "sort": 0,
+  "flags": {
+    "core": {
+      "sourceId": "Compendium.drsc-es-compendio-foundry.abilities.xxavxLEaiVFug1D6"
+    }
+  },
+  "system": {
+    "version": 2,
+    "description": "<p>Cuando participas en un combate relacionado directamente con la defensa de una comunidad a la que estás asociado, puedes atacar hasta a cinco enemigos diferentes en una sola acción, siempre que estén todos dentro del alcance inmediato. Si golpeas a un atacante, éste retrocede una distancia inmediata. Todos los ataques tienen que ser del mismo tipo (melé o a distancia). Haz una tirada de ataque distinta para cada enemigo. Sigues estando limitado por la cantidad de Esfuerzo que puedes aplicar en una acción. Cualquier cosa que modifique tu ataque o daño se aplica a todos estos ataques. Además de las opciones normales para usar Esfuerzo, puedes elegir usar Esfuerzo para aumentar el número de enemigos que puedes atacar con esta capacidad, un enemigo adicional por nivel de Esfuerzo. Capacitador.</p>",
+    "archived": false,
+    "favorite": false,
+    "settings": {
+      "rollButton": {
+        "pool": "Pool",
+        "skill": "Practiced",
+        "assets": 0,
+        "effort1": 0,
+        "effort2": 0,
+        "effort3": 0,
+        "stepModifier": "eased",
+        "additionalSteps": 0,
+        "additionalCost": 0,
+        "damage": 0,
+        "damagePerLOE": 3,
+        "teen": "",
+        "bonus": 0,
+        "macroUuid": "",
+        "macroExecuteAsGM": false
+      },
+      "general": {
+        "sorting": "Ability",
+        "spellTier": "low",
+        "unmaskedForm": "Mask"
+      }
+    },
+    "basic": {
+      "cost": "6+",
+      "pool": "Might"
+    }
+  },
+  "ownership": {
+    "default": 0,
+    "k2TkElLx959B0lm5": 3
+  },
+  "_stats": {
+    "systemId": "cyphersystem",
+    "systemVersion": "2.0.0-a1",
+    "coreVersion": "12.328",
+    "createdTime": null,
+    "modifiedTime": 1664959722729,
+    "lastModifiedBy": "rLeavHPrdkq6xjNt",
+    "compendiumSource": "Compendium.drsc-es-compendio-foundry.abilities.xxavxLEaiVFug1D6",
+    "duplicateSource": null
+  },
+  "_key": "!items!xxavxLEaiVFug1D6"
+}

@@ -1,0 +1,63 @@
+{
+  "_id": "tvlNZboSbKCHttjs",
+  "name": "Controlar el clima",
+  "type": "ability",
+  "img": "systems/cyphersystem/icons/items/ability.svg",
+  "effects": [],
+  "folder": null,
+  "sort": 0,
+  "flags": {
+    "core": {
+      "sourceId": "Compendium.drsc-es-compendio-foundry.abilities.tvlNZboSbKCHttjs"
+    }
+  },
+  "system": {
+    "version": 2,
+    "description": "<p>Cambias el clima general en tu área. Si se realiza en interiores, crea efectos menores, como niebla, cambios leves de temperatura, etc. En el exterior, puedes crear lluvia, niebla, nieve, viento o cualquier otro tipo de clima normal (no demasiado severo). El cambio dura un tiempo natural, de modo que una tormenta puede durar una hora, la niebla dos o tres horas y la nieve unas horas (o diez minutos si está fuera de temporada). Durante los primeros diez minutos después de activar esta capacidad, puedes crear efectos más dramáticos y específicos, como rayos, granizo gigante, tornados, vientos huracanados, etc. Estos efectos deben producirse a menos de 300 m [1000 pies] de tu ubicación. Debes pasar tu turno concentrándote para crear un efecto o mantenerlo en una nueva ronda. Estos efectos infligen 6 puntos de daño cada ronda. Si tienes esta capacidad de otra fuente, el coste de la capacidad es de 7 puntos de Intelecto en lugar de 10. Si ya tienes la capacidad @UUID[Compendium.drsc-es-compendio-foundry.abilities.Item.wAQ7a5JSjp01x1Eg]{Semilla de tormenta}, puedes sustituirla inmediatamente por una nueva capacidad del mismo rango. Acción para iniciar.</p>",
+    "archived": false,
+    "favorite": false,
+    "settings": {
+      "rollButton": {
+        "pool": "Pool",
+        "skill": "Practiced",
+        "assets": 0,
+        "effort1": 0,
+        "effort2": 0,
+        "effort3": 0,
+        "stepModifier": "eased",
+        "additionalSteps": 0,
+        "additionalCost": 0,
+        "damage": 0,
+        "damagePerLOE": 3,
+        "teen": "",
+        "bonus": 0,
+        "macroUuid": "",
+        "macroExecuteAsGM": false
+      },
+      "general": {
+        "sorting": "Ability",
+        "spellTier": "low",
+        "unmaskedForm": "Mask"
+      }
+    },
+    "basic": {
+      "cost": "10",
+      "pool": "Intellect"
+    }
+  },
+  "ownership": {
+    "default": 0,
+    "k2TkElLx959B0lm5": 3
+  },
+  "_stats": {
+    "systemId": "cyphersystem",
+    "systemVersion": "2.0.0-a1",
+    "coreVersion": "12.328",
+    "createdTime": null,
+    "modifiedTime": 1664959715476,
+    "lastModifiedBy": "rLeavHPrdkq6xjNt",
+    "compendiumSource": "Compendium.drsc-es-compendio-foundry.abilities.tvlNZboSbKCHttjs",
+    "duplicateSource": null
+  },
+  "_key": "!items!tvlNZboSbKCHttjs"
+}

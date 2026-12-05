@@ -1,0 +1,169 @@
+{
+  "name": "Gárgola",
+  "type": "npc",
+  "img": "modules/drsc-es-compendio-foundry/img/tokens/monstrous-humanoid.webp",
+  "system": {
+    "version": 4,
+    "basic": {
+      "level": 3
+    },
+    "pools": {
+      "health": {
+        "value": 9,
+        "max": 9
+      }
+    },
+    "combat": {
+      "damage": 5,
+      "armor": 5
+    },
+    "description": "",
+    "notes": "<p>Las gárgolas son seres de piedra de muchas formas y tamaños que a menudo empiezan su vida como elementos decorativos inanimados. Sin embargo, pocas siguen así para siempre. La mayoría alterna entre el letargo y la vida animada a lo largo de su larga existencia.</p><p>Aunque su propósito original era vigilar lugares, se les da muy bien proteger casi cualquier cosa, incluidos otros seres vivos. Pueden encariñarse profundamente con esos lugares y personas, y su lealtad también las convierte en buenas amigas, compañeras e incluso familiares.</p><p>Las gárgolas pueden parecer ranas, conejitos, demonios, dragones o cualquier otra criatura real o imaginaria. A menudo (aunque no siempre) tienen alas.</p><p><strong>Motivación:</strong> Proteger</p><p><strong>Entorno:</strong> Ciudades, sobre todo en edificios antiguos</p><p><strong>Salud:</strong> 12</p><p><strong>Daño que inflige:</strong> 4 puntos</p><p><strong>Armadura:</strong> 3</p><p><strong>Movimiento:</strong> Corto; largo durante el vuelo</p><p><strong>Ajustes:</strong> Nivel 6 para ver a través del engaño, sigilo, esconderse y moverse a hurtadillas</p><p><strong>Combate:</strong> La mayoría de las gárgolas no desean luchar y sólo lo hacen a regañadientes o si algo o alguien a quien protegen se ve amenazado. Su ataque más básico es lanzarse o volar con todo su cuerpo contra el enemigo, golpeándolo con todo su peso e infligiéndole 4 puntos de @UUID[Compendium.drsc-es-compendio-foundry.cypher-journals.JournalEntry.mgiS3RdzS6b5sIPJ.JournalEntryPage.Bp8D4zn2J0CsrqaP#dano-ambiental]{daño ambiental} (ignora la Armadura), pero también pueden arañar dos veces e infligir 4 puntos de daño con cada ataque.</p><p>Las gárgolas pueden ver en la oscuridad como si fuera de día.</p><p>Las gárgolas tienen a su disposición varias opciones de combate adicionales y otras capacidades, entre ellas las siguientes:</p><ul><li><p><strong>Despertar a un amigo:</strong> Despierta a otra gárgola de su estado inanimado y le pide ayuda. Esta otra gárgola debe estar a corto alcance, actúa en el mismo turno de iniciativa que la gárgola que la ha despertado y puede realizar acciones a partir del turno siguiente al de despertar.</p></li><li><p><strong>Baluarte:</strong> Crece hasta el doble de su tamaño para impedir que otros pasen por una puerta u otra abertura. Puede extender las alas, las extremidades e incluso otras partes del cuerpo para ocupar todo el espacio. Mientras está en esta forma no puede moverse ni atacar, pero puede volver a su tamaño normal como parte de otra acción.</p></li><li><p><strong>Tomar el ataque:</strong> Se mueve hasta una distancia corta en el turno de otra criatura para recibir un ataque dirigido a la persona, el lugar o el objeto que protege. Aparte de la distancia recorrida, funciona como la acción cooperativa @UUID[Compendium.drsc-es-compendio-foundry.cypher-journals.JournalEntry.mgiS3RdzS6b5sIPJ.JournalEntryPage.0Ri05fnvAX6PU1Zv#acciones-cooperativas]{Tomar el ataque}. (Normalmente, la gárgola confía en su Armadura para absorber la mayor parte de este daño.)</p></li><li><p><strong>Chorro de agua:</strong> Abre la boca y lanza un potente chorro de agua a corta distancia que inflige 4 puntos de daño a todos los que estén en su trayectoria.</p></li></ul><p><strong>Interacción:</strong> Aunque se puede obligar a las gárgolas a vigilar algo o engañarlas para que lo hagan, es mucho más probable que se entreguen a la tarea si alguien se toma el tiempo de ganarse su lealtad. No siempre son las más listas, pero son muy \"gruñonas adorables\" y a menudo bastante graciosas.</p><p><strong>Uso:</strong> Las gárgolas funcionan mejor cuando se usan para defender algo. Los PJs pueden acabar enfrentados a una gárgola que cree (con razón o sin ella) que su querido edificio está en peligro, o tener que encontrar a una gárgola que, por algún motivo, ha desaparecido de su posición habitual.</p><blockquote><p><strong>Nombres de las gárgolas:</strong> Todas las gárgolas tienen un nombre, incluso las que todavía no han despertado nunca de su letargo. Sin embargo, pocas le dicen a alguien su verdadero nombre, porque temen, con razón, que ese conocimiento se use para el mal. En su lugar, ofrecen un apodo, normalmente algo parecido, al menos hasta que aprenden a confiar plenamente en alguien.</p></blockquote>",
+    "settings": {
+      "general": {
+        "initiativeBonus": 0,
+        "hideArchive": false
+      },
+      "equipment": {
+        "ammo": {
+          "active": false
+        },
+        "attacks": {
+          "active": false
+        },
+        "armor": {
+          "active": false
+        },
+        "cyphers": {
+          "active": false,
+          "label": ""
+        },
+        "artifacts": {
+          "active": false,
+          "label": ""
+        },
+        "oddities": {
+          "active": false,
+          "label": ""
+        },
+        "materials": {
+          "active": false,
+          "label": ""
+        }
+      }
+    }
+  },
+  "prototypeToken": {
+    "name": "Gárgola",
+    "displayName": 50,
+    "actorLink": false,
+    "texture": {
+      "src": "modules/drsc-es-compendio-foundry/img/tokens/monstrous-humanoid.webp",
+      "scaleX": 1,
+      "scaleY": 1,
+      "offsetX": 0,
+      "offsetY": 0,
+      "rotation": 0,
+      "tint": "#ffffff",
+      "anchorX": 0.5,
+      "anchorY": 0.5,
+      "fit": "contain",
+      "alphaThreshold": 0.75
+    },
+    "width": 1,
+    "height": 1,
+    "lockRotation": false,
+    "rotation": 0,
+    "alpha": 1,
+    "disposition": -1,
+    "displayBars": 40,
+    "bar1": {
+      "attribute": "pools.health"
+    },
+    "bar2": {
+      "attribute": "basic.level"
+    },
+    "light": {
+      "alpha": 0.5,
+      "angle": 360,
+      "bright": 0,
+      "color": null,
+      "coloration": 1,
+      "dim": 0,
+      "attenuation": 0.5,
+      "luminosity": 0.5,
+      "saturation": 0,
+      "contrast": 0,
+      "shadows": 0,
+      "animation": {
+        "type": null,
+        "speed": 5,
+        "intensity": 5,
+        "reverse": false
+      },
+      "darkness": {
+        "min": 0,
+        "max": 1
+      },
+      "negative": false,
+      "priority": 0
+    },
+    "sight": {
+      "enabled": false,
+      "range": 0,
+      "angle": 360,
+      "visionMode": "basic",
+      "color": null,
+      "attenuation": 0.1,
+      "brightness": 0,
+      "saturation": 0,
+      "contrast": 0
+    },
+    "detectionModes": [],
+    "flags": {},
+    "randomImg": false,
+    "appendNumber": false,
+    "prependAdjective": false,
+    "hexagonalShape": 0,
+    "occludable": {
+      "radius": 0
+    },
+    "ring": {
+      "enabled": false,
+      "colors": {
+        "ring": null,
+        "background": null
+      },
+      "effects": 1,
+      "subject": {
+        "scale": 1,
+        "texture": null
+      }
+    }
+  },
+  "items": [],
+  "effects": [],
+  "ownership": {
+    "default": 0,
+    "yThCrv1jSfPXOC2U": 3
+  },
+  "flags": {
+    "core": {
+      "sourceId": "Actor.M39WGlbAfbCCfy0X"
+    }
+  },
+  "_stats": {
+    "systemId": "cyphersystem",
+    "systemVersion": "2.11.1",
+    "coreVersion": "12.331",
+    "createdTime": 1676298176516,
+    "modifiedTime": 1725196366349,
+    "lastModifiedBy": "8a7UeBuE2Te4Qbf0",
+    "compendiumSource": "Actor.M39WGlbAfbCCfy0X",
+    "duplicateSource": null
+  },
+  "folder": null,
+  "sort": 12300000,
+  "_id": "nLba26W2pq5Kesxr",
+  "_key": "!actors!nLba26W2pq5Kesxr"
+}

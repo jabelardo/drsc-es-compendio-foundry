@@ -1,0 +1,41 @@
+{
+  "name": "Se hace amigo del perro negro",
+  "_id": "j8LbRZNOiUmkDipK",
+  "folder": null,
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {},
+  "categories": [],
+  "_key": "!journal!j8LbRZNOiUmkDipK",
+  "pages": [
+    {
+      "name": "Se hace amigo del perro negro",
+      "type": "text",
+      "_id": "vgmmifIHClV32Fz8",
+      "sort": 0,
+      "title": {
+        "show": true,
+        "level": 1
+      },
+      "image": {},
+      "text": {
+        "format": 1,
+        "content": "<p>@focus</p><p>@UUID[Compendium.drsc-es-compendio-foundry.cypher-journals.JournalEntry.HU5p27cbP2MeMvJY.JournalEntryPage.WNd7EoPr8xMtmb62]{Se hace amigo del perro negro}</p><p>Vayas donde vayas, tu perro negro va contigo. Es tu mejor amigo y tu mayor debilidad. Su presencia sombría te llena de oscuridad, pero es dentro de esa oscuridad donde encuentras la fuerza para brillar.</p><p>@ability @Compendium[drsc-es-compendio-foundry.abilities.bOohoEcDegDBinFc] @tier 1</p><p>@ability @Compendium[drsc-es-compendio-foundry.abilities.7aCeBDGZqu8A9hMQ] @tier 2</p><p>Elige uno de:</p><p>@ability @Compendium[drsc-es-compendio-foundry.abilities.XYbtbbVKFYmDfmjO] @tier 3</p><p>@ability @Compendium[drsc-es-compendio-foundry.abilities.h1rn92kIqG5VVYd6] @tier 3</p><p>@ability @Compendium[drsc-es-compendio-foundry.abilities.0IlHHY1ktkN2L5Sp] @tier 4</p><p>@ability @Compendium[drsc-es-compendio-foundry.abilities.JUn27j5YI3dRh2jJ] @tier 5</p><p>Elige uno de:</p><p>@ability @Compendium[drsc-es-compendio-foundry.abilities.Qm31Nw2SkBpVcv9M] @tier 6</p><p>@ability @Compendium[drsc-es-compendio-foundry.abilities.2asT0zvk1kw5hC1v] @tier 6</p>",
+        "markdown": ""
+      },
+      "video": {
+        "controls": true,
+        "volume": 0.5
+      },
+      "src": null,
+      "system": {},
+      "ownership": {
+        "default": -1
+      },
+      "flags": {},
+      "_key": "!journal.pages!j8LbRZNOiUmkDipK.vgmmifIHClV32Fz8"
+    }
+  ]
+}

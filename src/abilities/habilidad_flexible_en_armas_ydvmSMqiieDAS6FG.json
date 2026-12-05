@@ -1,0 +1,68 @@
+{
+  "name": "Habilidad flexible en armas",
+  "type": "ability",
+  "img": "systems/cyphersystem/icons/items/ability.svg",
+  "system": {
+    "version": 2,
+    "description": "<p>Al principio de cada día, elige un tipo de ataque: contundente ligero, cortante ligero, a distancia ligero, contundente medio, cortante medio, a distancia medio, contundente pesado, cortante pesado o a distancia pesado. Durante el resto del día, estás entrenado en ataques con ese tipo de arma. No puedes utilizar esta capacidad con una habilidad de ataque en la que ya seas competente para ser especialista. Capacitador.</p>",
+    "archived": false,
+    "favorite": false,
+    "settings": {
+      "rollButton": {
+        "pool": "Pool",
+        "skill": "Practiced",
+        "assets": "0",
+        "effort1": "0",
+        "effort2": "0",
+        "effort3": "0",
+        "stepModifier": "eased",
+        "additionalSteps": 0,
+        "additionalCost": 0,
+        "damage": 0,
+        "damagePerLOE": 3,
+        "teen": "",
+        "bonus": 0,
+        "macroUuid": "",
+        "macroExecuteAsGM": false
+      },
+      "general": {
+        "sorting": "Ability",
+        "spellTier": "low",
+        "unmaskedForm": "Mask"
+      },
+      "linkedItems": {
+        "ability": "",
+        "attack": "",
+        "skill": ""
+      }
+    },
+    "basic": {
+      "cost": "0",
+      "pool": "Pool"
+    }
+  },
+  "effects": [],
+  "ownership": {
+    "default": 0,
+    "yThCrv1jSfPXOC2U": 3
+  },
+  "flags": {
+    "core": {
+      "sourceId": "Item.mQE3lSq34gkSCjFR"
+    }
+  },
+  "_stats": {
+    "systemId": "cyphersystem",
+    "systemVersion": "2.5.0",
+    "coreVersion": "12.328",
+    "createdTime": 1681931944049,
+    "modifiedTime": 1681934758795,
+    "lastModifiedBy": "yThCrv1jSfPXOC2U",
+    "compendiumSource": "Item.mQE3lSq34gkSCjFR",
+    "duplicateSource": null
+  },
+  "folder": null,
+  "sort": 0,
+  "_id": "ydvmSMqiieDAS6FG",
+  "_key": "!items!ydvmSMqiieDAS6FG"
+}

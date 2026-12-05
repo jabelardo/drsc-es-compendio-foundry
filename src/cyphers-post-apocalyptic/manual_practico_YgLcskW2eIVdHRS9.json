@@ -1,0 +1,44 @@
+{
+  "folder": "9KhWeMCONc74aWu5",
+  "name": "Manual práctico",
+  "type": "cypher",
+  "img": "systems/cyphersystem/icons/items/cypher.svg",
+  "system": {
+    "version": 2,
+    "description": "<p><strong>Nivel:</strong> 1d6 + 1</p><p><strong>Efecto:</strong> Se obtiene uno de los siguientes objetos; tira al azar. Si el nivel del Cypher es 6 o superior, el personaje puede elegir qué objeto obtiene. Si se estudia el manual durante una hora más o menos, el personaje obtiene un recurso en una tarea de conocimiento relacionada.</p><table><thead><tr><th>d10</th><th>Temas</th></tr></thead><tbody><tr><td>1</td><td>Fontanería</td></tr><tr><td>2</td><td>Electrónica</td></tr><tr><td>3</td><td>Jardinería</td></tr><tr><td>4</td><td>Agricultura</td></tr><tr><td>5</td><td>Ingeniería civil</td></tr><tr><td>6</td><td>Robótica</td></tr><tr><td>7</td><td>Salud</td></tr><tr><td>8</td><td>Energías renovables (solar, eólica)</td></tr><tr><td>9</td><td>Herrería</td></tr><tr><td>10</td><td>Química</td></tr></tbody></table>",
+    "archived": false,
+    "favorite": false,
+    "basic": {
+      "level": "1d6 + 1",
+      "type": [
+        1,
+        0
+      ],
+      "identified": true
+    },
+    "settings": {
+      "general": {
+        "nameUnidentified": ""
+      }
+    }
+  },
+  "effects": [],
+  "flags": {},
+  "_stats": {
+    "compendiumSource": null,
+    "duplicateSource": null,
+    "coreVersion": "12.331",
+    "systemId": "cyphersystem",
+    "systemVersion": "3.0.0",
+    "createdTime": 1725121493727,
+    "modifiedTime": 1725121493727,
+    "lastModifiedBy": "8a7UeBuE2Te4Qbf0"
+  },
+  "_id": "YgLcskW2eIVdHRS9",
+  "sort": 0,
+  "ownership": {
+    "default": 0,
+    "8a7UeBuE2Te4Qbf0": 3
+  },
+  "_key": "!items!YgLcskW2eIVdHRS9"
+}

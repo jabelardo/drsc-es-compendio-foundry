@@ -1,0 +1,41 @@
+{
+  "name": "Jovial",
+  "_id": "syIONukMqseKmPKt",
+  "folder": null,
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {},
+  "categories": [],
+  "_key": "!journal!syIONukMqseKmPKt",
+  "pages": [
+    {
+      "name": "Jovial",
+      "type": "text",
+      "_id": "XtfLkd8D1u3Z4jxc",
+      "sort": 0,
+      "title": {
+        "show": true,
+        "level": 1
+      },
+      "image": {},
+      "text": {
+        "format": 1,
+        "content": "<p>@descriptor</p><p>@UUID[Compendium.drsc-es-compendio-foundry.cypher-journals.JournalEntry.6Ql7mKUBM7evgCNf.JournalEntryPage.XnCa39gSrtCeDHKQ]{Jovial}</p><p>Eres alegre, amable y extrovertido. Pones a los demás a gusto con una gran sonrisa y un chiste, posiblemente uno a tu costa, aunque bromear ligeramente con tus compañeros que pueden soportarlo es también uno de tus pasatiempos favoritos. A veces se dice que nunca te tomas nada en serio. Eso no es cierto, por supuesto, pero has aprendido que detenerse en lo malo demasiado tiempo le roba al mundo la alegría. Siempre tienes un chiste nuevo en el bolsillo porque los coleccionas como algunas personas coleccionan botellas de vino.</p><p>Obtienes las siguientes características:</p><ul><li><p><strong>Ingenioso:</strong> +2 a tu Reserva de Intelecto.</p></li><li><p><strong>Habilidad:</strong> Eres cordial y haces que la mayoría de la gente se sienta cómoda con tu actitud. Eres competente en todas las tareas relacionadas con la interacción social agradable.</p></li><li><p><strong>Habilidad:</strong> Tienes facilidad para predecir el final de chistes que nunca has oído antes. Eres competente en todas las tareas relacionadas con la resolución de rompecabezas y acertijos.</p></li><li><p><strong>Vínculo con la aventura inicial:</strong> De la siguiente lista, elige cómo te involucraste en la primera aventura.</p></li></ul><ol><li>Has resuelto un acertijo antes de darte cuenta de que responderlo te lanzaría a la aventura.</li><li>Los otros PJs pensaron que aportarías la tan necesaria ligereza al equipo.</li><li>Decidiste que todo diversión y nada de trabajo no era la mejor manera de pasar por la vida, así que te uniste a los PJs.</li><li>Era ir con los PJs o enfrentarse a una circunstancia que era de todo menos jovial.</li></ol><p>@intellect +2</p>",
+        "markdown": ""
+      },
+      "video": {
+        "controls": true,
+        "volume": 0.5
+      },
+      "src": null,
+      "system": {},
+      "ownership": {
+        "default": -1
+      },
+      "flags": {},
+      "_key": "!journal.pages!syIONukMqseKmPKt.XtfLkd8D1u3Z4jxc"
+    }
+  ]
+}

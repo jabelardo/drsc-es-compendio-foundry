@@ -1,0 +1,45 @@
+{
+  "type": "cypher",
+  "name": "Recuerdo compasivo",
+  "img": "systems/cyphersystem/icons/items/cypher.svg",
+  "system": {
+    "version": 2,
+    "description": "<p><strong>Nivel:</strong> 1d6</p><p><strong>Aspecto:</strong> Vela, amuleto, gafas 3D</p><p><strong>Efecto:</strong> En un objetivo dispuesto (incluido el propio usuario), el usuario puede transformar un recuerdo negativo en otro más positivo. Alterar el recuerdo lleva unas rondas, según lo intrincado y difícil que sea. Una vez alterado, el recuerdo se queda así durante un día. Durante ese tiempo, el objetivo obtiene +5 a su Reserva de Intelecto, y todas las tareas relacionadas con el recuerdo (como hablar con la persona de la que trata) se alivian.</p>",
+    "archived": false,
+    "favorite": false,
+    "basic": {
+      "level": "1d6 + 4",
+      "type": [
+        2,
+        1
+      ],
+      "identified": true
+    },
+    "settings": {
+      "general": {
+        "nameUnidentified": ""
+      }
+    }
+  },
+  "effects": [],
+  "folder": null,
+  "flags": {},
+  "_stats": {
+    "compendiumSource": null,
+    "duplicateSource": null,
+    "coreVersion": "12.331",
+    "systemId": "cyphersystem",
+    "systemVersion": "3.1.1",
+    "createdTime": 1728664733345,
+    "modifiedTime": 1728665547215,
+    "lastModifiedBy": "8a7UeBuE2Te4Qbf0"
+  },
+  "_id": "f89AhJvhBKQmHdqJ",
+  "sort": 3200000,
+  "ownership": {
+    "default": 0,
+    "Y5l4os2gH4UB8COB": 3,
+    "8a7UeBuE2Te4Qbf0": 3
+  },
+  "_key": "!items!f89AhJvhBKQmHdqJ"
+}

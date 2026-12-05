@@ -1,0 +1,41 @@
+{
+  "name": "Convierte la putrefacción en crecimiento",
+  "_id": "HubyMuWmNDL8hRUx",
+  "folder": null,
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {},
+  "categories": [],
+  "_key": "!journal!HubyMuWmNDL8hRUx",
+  "pages": [
+    {
+      "name": "Convierte la putrefacción en crecimiento",
+      "type": "text",
+      "_id": "Jp4DRTs00uV9PBoY",
+      "sort": 0,
+      "title": {
+        "show": true,
+        "level": 1
+      },
+      "image": {},
+      "text": {
+        "format": 1,
+        "content": "<p>@focus</p><p>@UUID[Compendium.drsc-es-compendio-foundry.cypher-journals.JournalEntry.HU5p27cbP2MeMvJY.JournalEntryPage.hC05YDqFmfeEzW62]{Convierte la putrefacción en crecimiento}</p><p>Te sientes a gusto con la descomposición: las bacterias y los hongos que descomponen la materia orgánica son seres vivos, y tú extraes magia de la interacción entre la vida y la muerte. Para ti, la podredumbre no es motivo de repulsión, sino una oportunidad para construir algo nuevo. Los gusanos, las setas y el moho son actores de tu proceso, no muy distintos de los familiares. Probablemente cuidas un huerto, nutrido por tu pila de compost meticulosamente mantenida. Puede que tu comunidad muestre incomodidad con tus métodos, lo que genera fricciones. Si reaccionas a las críticas aislándote, no estarás solo mucho tiempo: lo que tienes que ofrecer es vital y escaso, y es inevitable que alguien te pida ayuda.</p><p><strong>Conexión:</strong> Elige una de las siguientes, o una de las @UUID[Compendium.drsc-es-compendio-foundry.cypher-journals.JournalEntry.HU5p27cbP2MeMvJY.JournalEntryPage.j3jT3E4N9w3FCeaw]{conexiones del rasgo}.</p><p>1. Elige a otro PJ. A este personaje le desagrada el olor que producen tus hechizos e intenta estar al menos a una distancia inmediata cuando los lanzas.</p><p>2. Elige a otro PJ. Este personaje está fascinado por tus poderes y quiere aprovecharlos (o simplemente cree que puedes conseguirle setas medicinales).</p><p>3. Elige a otro PJ. Este personaje cree que perteneces a una secta de las setas (lo que para él podría ser algo bueno, malo o neutral).</p><p>4. Elige a otro PJ. Tú y este personaje tienen una conexión mágica, y cada uno suma +1 a sus tiradas de recuperación cuando están a corta distancia el uno del otro.</p><p>@ability @Compendium[drsc-es-compendio-foundry.abilities.8KYjSKp6ieQ8YXUy] @tier 1</p><p>@ability @Compendium[drsc-es-compendio-foundry.abilities.lklNWzcUfK4G5Wtw] @tier 1</p><p>@ability @Compendium[drsc-es-compendio-foundry.abilities.Db7aRY4t1mwRpcoL] @tier 2</p><p>Elige uno de:</p><p>@ability @Compendium[drsc-es-compendio-foundry.abilities.iIaiJHEXDRrtCHFi] @tier 3</p><p>@ability @Compendium[drsc-es-compendio-foundry.abilities.zW0cZJQTR0tHUmn3] @tier 3</p><p>@ability @Compendium[drsc-es-compendio-foundry.abilities.yaLHxRtVBhveqHJA] @tier 3</p><p>Elige uno de:</p><p>@ability @Compendium[drsc-es-compendio-foundry.abilities.vEVmBgz2TxOH3aSk] @tier 4</p><p>@ability @Compendium[drsc-es-compendio-foundry.abilities.yaLHxRtVBhveqHJA] @tier 4</p><p>Elige uno de:</p><p>@ability @Compendium[drsc-es-compendio-foundry.abilities.Ia1RgMroOh7eCO5g] @tier 4</p><p>@ability @Compendium[drsc-es-compendio-foundry.abilities.iIaiJHEXDRrtCHFi] @tier 4</p><p>@ability @Compendium[drsc-es-compendio-foundry.abilities.UJpMPRD25O7HvhbV] @tier 5</p><p>Elige uno de:</p><p>@ability @Compendium[drsc-es-compendio-foundry.abilities.ydmPM9m8nmmgvlXc] @tier 6</p><p>@ability @Compendium[drsc-es-compendio-foundry.abilities.Gsre3acJaxhGBa0S] @tier 6</p>",
+        "markdown": ""
+      },
+      "video": {
+        "controls": true,
+        "volume": 0.5
+      },
+      "src": null,
+      "system": {},
+      "ownership": {
+        "default": -1
+      },
+      "flags": {},
+      "_key": "!journal.pages!HubyMuWmNDL8hRUx.Jp4DRTs00uV9PBoY"
+    }
+  ]
+}

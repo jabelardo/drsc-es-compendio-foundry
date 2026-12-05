@@ -1,0 +1,45 @@
+{
+  "name": "Prismáticos de la verdad",
+  "type": "artifact",
+  "img": "systems/cyphersystem/icons/items/artifact.svg",
+  "system": {
+    "version": 2,
+    "description": "<p><strong>Nivel:</strong> 1d6 + 2</p><p><strong>Aspecto:</strong> Par de prismáticos con un gran símbolo rúnico en ellos</p><p><strong>Efecto:</strong> No sólo facilitan ver cosas lejanas, sino que mirar a través de ellos también permite al espectador ver a través de ilusiones y ver cosas que normalmente son invisibles, suponiendo que el efecto tenga un nivel inferior al de los prismáticos.</p><p><strong>Agotamiento:</strong> 1-2 en 1d100 (comprobar cada uso)</p>",
+    "archived": false,
+    "favorite": false,
+    "basic": {
+      "level": "1d6+2",
+      "depletion": "1-2 en [[/r 1d100]]",
+      "identified": true
+    },
+    "settings": {
+      "general": {
+        "nameUnidentified": ""
+      }
+    }
+  },
+  "effects": [],
+  "ownership": {
+    "default": 0,
+    "yThCrv1jSfPXOC2U": 3
+  },
+  "flags": {
+    "core": {
+      "sourceId": "Item.GqJN2vMblKxyIxA5"
+    }
+  },
+  "_stats": {
+    "systemId": "cyphersystem",
+    "systemVersion": "2.3.0",
+    "coreVersion": "12.328",
+    "createdTime": 1676187522362,
+    "modifiedTime": 1676367259059,
+    "lastModifiedBy": "yThCrv1jSfPXOC2U",
+    "compendiumSource": "Item.GqJN2vMblKxyIxA5",
+    "duplicateSource": null
+  },
+  "folder": null,
+  "sort": 0,
+  "_id": "bLKVabzVVrrGhZJW",
+  "_key": "!items!bLKVabzVVrrGhZJW"
+}

@@ -1,0 +1,353 @@
+{
+  "name": "Formas de los Cyphers de cuentos de hadas",
+  "img": "icons/svg/d20-grey.svg",
+  "description": "",
+  "results": [
+    {
+      "type": "text",
+      "weight": 1,
+      "range": [
+        1,
+        1
+      ],
+      "drawn": false,
+      "documentCollection": "",
+      "_id": "eUQLO7kIQaUFmoZ4",
+      "text": "Manzana u ovillo",
+      "img": "icons/svg/d20-black.svg",
+      "documentId": null,
+      "flags": {},
+      "_key": "!tables.results!hy0jsSmX6GtsL6Ky.eUQLO7kIQaUFmoZ4"
+    },
+    {
+      "type": "text",
+      "weight": 1,
+      "range": [
+        2,
+        2
+      ],
+      "drawn": false,
+      "documentCollection": "",
+      "_id": "SLGBX3yivI3fRbDa",
+      "text": "Guijarro o seta",
+      "img": "icons/svg/d20-black.svg",
+      "documentId": null,
+      "flags": {},
+      "_key": "!tables.results!hy0jsSmX6GtsL6Ky.SLGBX3yivI3fRbDa"
+    },
+    {
+      "type": "text",
+      "weight": 1,
+      "range": [
+        3,
+        3
+      ],
+      "drawn": false,
+      "documentCollection": "",
+      "_id": "pBOQtPlj5ZWK8aUB",
+      "text": "Pergamino o trébol de cuatro hojas",
+      "img": "icons/svg/d20-black.svg",
+      "documentId": null,
+      "flags": {},
+      "_key": "!tables.results!hy0jsSmX6GtsL6Ky.pBOQtPlj5ZWK8aUB"
+    },
+    {
+      "type": "text",
+      "weight": 1,
+      "range": [
+        4,
+        4
+      ],
+      "drawn": false,
+      "documentCollection": "",
+      "_id": "zPzE1U29oX95Amsx",
+      "text": "Mechón de cabello o espejo de mano",
+      "img": "icons/svg/d20-black.svg",
+      "documentId": null,
+      "flags": {},
+      "_key": "!tables.results!hy0jsSmX6GtsL6Ky.zPzE1U29oX95Amsx"
+    },
+    {
+      "type": "text",
+      "weight": 1,
+      "range": [
+        5,
+        5
+      ],
+      "drawn": false,
+      "documentCollection": "",
+      "_id": "GbfxAD8lZPH3LgxP",
+      "text": "Cerilla o peine",
+      "img": "icons/svg/d20-black.svg",
+      "documentId": null,
+      "flags": {},
+      "_key": "!tables.results!hy0jsSmX6GtsL6Ky.GbfxAD8lZPH3LgxP"
+    },
+    {
+      "type": "text",
+      "weight": 1,
+      "range": [
+        6,
+        6
+      ],
+      "drawn": false,
+      "documentCollection": "",
+      "_id": "U7MJNO1ccoNXAUZj",
+      "text": "Pluma o bellota",
+      "img": "icons/svg/d20-black.svg",
+      "documentId": null,
+      "flags": {},
+      "_key": "!tables.results!hy0jsSmX6GtsL6Ky.U7MJNO1ccoNXAUZj"
+    },
+    {
+      "type": "text",
+      "weight": 1,
+      "range": [
+        7,
+        7
+      ],
+      "drawn": false,
+      "documentCollection": "",
+      "_id": "T6kmKJrYWMAkn7I4",
+      "text": "Huevo o semillas de manzana",
+      "img": "icons/svg/d20-black.svg",
+      "documentId": null,
+      "flags": {},
+      "_key": "!tables.results!hy0jsSmX6GtsL6Ky.T6kmKJrYWMAkn7I4"
+    },
+    {
+      "type": "text",
+      "weight": 1,
+      "range": [
+        8,
+        8
+      ],
+      "drawn": false,
+      "documentCollection": "",
+      "_id": "xTQvePTdxxZu43W5",
+      "text": "Té o escamas de pescado",
+      "img": "icons/svg/d20-black.svg",
+      "documentId": null,
+      "flags": {},
+      "_key": "!tables.results!hy0jsSmX6GtsL6Ky.xTQvePTdxxZu43W5"
+    },
+    {
+      "type": "text",
+      "weight": 1,
+      "range": [
+        9,
+        9
+      ],
+      "drawn": false,
+      "documentCollection": "",
+      "_id": "yYrFWVa6I2iA9AmN",
+      "text": "Recortes de uñas o tiza",
+      "img": "icons/svg/d20-black.svg",
+      "documentId": null,
+      "flags": {},
+      "_key": "!tables.results!hy0jsSmX6GtsL6Ky.yYrFWVa6I2iA9AmN"
+    },
+    {
+      "type": "text",
+      "weight": 1,
+      "range": [
+        10,
+        10
+      ],
+      "drawn": false,
+      "documentCollection": "",
+      "_id": "odS7i1dBhtNNiYhK",
+      "text": "Habichuelas mágicas o llave",
+      "img": "icons/svg/d20-black.svg",
+      "documentId": null,
+      "flags": {},
+      "_key": "!tables.results!hy0jsSmX6GtsL6Ky.odS7i1dBhtNNiYhK"
+    },
+    {
+      "type": "text",
+      "weight": 1,
+      "range": [
+        11,
+        11
+      ],
+      "drawn": false,
+      "documentCollection": "",
+      "_id": "QA3nqczT7qHEstRG",
+      "text": "Rosa o campana",
+      "img": "icons/svg/d20-black.svg",
+      "documentId": null,
+      "flags": {},
+      "_key": "!tables.results!hy0jsSmX6GtsL6Ky.QA3nqczT7qHEstRG"
+    },
+    {
+      "type": "text",
+      "weight": 1,
+      "range": [
+        12,
+        12
+      ],
+      "drawn": false,
+      "documentCollection": "",
+      "_id": "mN8MFryUI4EUmjQm",
+      "text": "Pastel pequeño o talismán",
+      "img": "icons/svg/d20-black.svg",
+      "documentId": null,
+      "flags": {},
+      "_key": "!tables.results!hy0jsSmX6GtsL6Ky.mN8MFryUI4EUmjQm"
+    },
+    {
+      "type": "text",
+      "weight": 1,
+      "range": [
+        13,
+        13
+      ],
+      "drawn": false,
+      "documentCollection": "",
+      "_id": "Nd7h6Jn99HWtNQsT",
+      "text": "Diente de lobo o espejo de mano",
+      "img": "icons/svg/d20-black.svg",
+      "documentId": null,
+      "flags": {},
+      "_key": "!tables.results!hy0jsSmX6GtsL6Ky.Nd7h6Jn99HWtNQsT"
+    },
+    {
+      "type": "text",
+      "weight": 1,
+      "range": [
+        14,
+        14
+      ],
+      "drawn": false,
+      "documentCollection": "",
+      "_id": "GgM13H1rpGmctE14",
+      "text": "Frasco de líquido o secreto",
+      "img": "icons/svg/d20-black.svg",
+      "documentId": null,
+      "flags": {},
+      "_key": "!tables.results!hy0jsSmX6GtsL6Ky.GgM13H1rpGmctE14"
+    },
+    {
+      "type": "text",
+      "weight": 1,
+      "range": [
+        15,
+        15
+      ],
+      "drawn": false,
+      "documentCollection": "",
+      "_id": "3eEJJ8b1uBlareyC",
+      "text": "Moneda mágica o flecha rota",
+      "img": "icons/svg/d20-black.svg",
+      "documentId": null,
+      "flags": {},
+      "_key": "!tables.results!hy0jsSmX6GtsL6Ky.3eEJJ8b1uBlareyC"
+    },
+    {
+      "type": "text",
+      "weight": 1,
+      "range": [
+        16,
+        16
+      ],
+      "drawn": false,
+      "documentCollection": "",
+      "_id": "rhknOMRALtDk1FxA",
+      "text": "Deseo o polvo de hadas",
+      "img": "icons/svg/d20-black.svg",
+      "documentId": null,
+      "flags": {},
+      "_key": "!tables.results!hy0jsSmX6GtsL6Ky.rhknOMRALtDk1FxA"
+    },
+    {
+      "type": "text",
+      "weight": 1,
+      "range": [
+        17,
+        17
+      ],
+      "drawn": false,
+      "documentCollection": "",
+      "_id": "k0X22X8Ux1c8FEMZ",
+      "text": "Palabra mágica o huso",
+      "img": "icons/svg/d20-black.svg",
+      "documentId": null,
+      "flags": {},
+      "_key": "!tables.results!hy0jsSmX6GtsL6Ky.k0X22X8Ux1c8FEMZ"
+    },
+    {
+      "type": "text",
+      "weight": 1,
+      "range": [
+        18,
+        18
+      ],
+      "drawn": false,
+      "documentCollection": "",
+      "_id": "99lvkqFpJVZiUgro",
+      "text": "Maldición o pañuelo",
+      "img": "icons/svg/d20-black.svg",
+      "documentId": null,
+      "flags": {},
+      "_key": "!tables.results!hy0jsSmX6GtsL6Ky.99lvkqFpJVZiUgro"
+    },
+    {
+      "type": "text",
+      "weight": 1,
+      "range": [
+        19,
+        19
+      ],
+      "drawn": false,
+      "documentCollection": "",
+      "_id": "dlJ79VzdpjkEYUFw",
+      "text": "Hechizo o abanico",
+      "img": "icons/svg/d20-black.svg",
+      "documentId": null,
+      "flags": {},
+      "_key": "!tables.results!hy0jsSmX6GtsL6Ky.dlJ79VzdpjkEYUFw"
+    },
+    {
+      "type": "text",
+      "weight": 1,
+      "range": [
+        20,
+        20
+      ],
+      "drawn": false,
+      "documentCollection": "",
+      "_id": "muxh8ZLqXtumTFxd",
+      "text": "Estrella caída o naipe",
+      "img": "icons/svg/d20-black.svg",
+      "documentId": null,
+      "flags": {},
+      "_key": "!tables.results!hy0jsSmX6GtsL6Ky.muxh8ZLqXtumTFxd"
+    }
+  ],
+  "formula": "1d20",
+  "replacement": true,
+  "displayRoll": true,
+  "ownership": {
+    "default": 0,
+    "yThCrv1jSfPXOC2U": 3
+  },
+  "flags": {
+    "core": {
+      "sourceId": "RollTable.LxtiGsfnRpMeGS60"
+    }
+  },
+  "_stats": {
+    "systemId": "cyphersystem",
+    "systemVersion": "2.6.2",
+    "coreVersion": "12.328",
+    "createdTime": 1685274616085,
+    "modifiedTime": 1685560307099,
+    "lastModifiedBy": "7luxagQiisUFvSQn",
+    "compendiumSource": "RollTable.LxtiGsfnRpMeGS60",
+    "duplicateSource": null
+  },
+  "folder": "0RS7WhapO2MR1n3V",
+  "sort": 150000,
+  "_id": "hy0jsSmX6GtsL6Ky",
+  "_key": "!tables!hy0jsSmX6GtsL6Ky"
+}

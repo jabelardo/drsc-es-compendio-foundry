@@ -1,0 +1,63 @@
+{
+  "name": "Arma encantada",
+  "type": "ability",
+  "img": "systems/cyphersystem/icons/items/ability.svg",
+  "system": {
+    "version": 2,
+    "description": "<p>Te sintonizas con un arma física, como una espada, un martillo o un arco. Sabes exactamente dónde está si se encuentra a corta distancia de ti, y conoces su dirección general y distancia si está más lejos. El resto de tus capacidades de rasgo requieren que sostengas o empuñes esta arma. Sólo puedes estar en sintonía con un arma a la vez; si te sintonizas con una segunda arma, pierdes la sintonía con la primera. Acción para iniciar, diez minutos para completar. Capacitador.</p><p>Si te sintonizas con un arma diferente, inventa una historia que explique por qué puedes hacerlo y por qué has elegido esta nueva arma.</p>",
+    "archived": false,
+    "favorite": false,
+    "settings": {
+      "rollButton": {
+        "pool": "Pool",
+        "skill": "Practiced",
+        "assets": "0",
+        "effort1": "0",
+        "effort2": "0",
+        "effort3": "0",
+        "stepModifier": "eased",
+        "additionalSteps": 0,
+        "additionalCost": 0,
+        "damage": 0,
+        "damagePerLOE": 3,
+        "teen": "",
+        "bonus": 0,
+        "macroUuid": "",
+        "macroExecuteAsGM": false
+      },
+      "general": {
+        "sorting": "Ability",
+        "spellTier": "low",
+        "unmaskedForm": "Mask"
+      }
+    },
+    "basic": {
+      "cost": "1",
+      "pool": "Intellect"
+    }
+  },
+  "effects": [],
+  "ownership": {
+    "default": 0,
+    "yThCrv1jSfPXOC2U": 3
+  },
+  "flags": {
+    "core": {
+      "sourceId": "Item.Mu4wh0GKt3oVVozH"
+    }
+  },
+  "_stats": {
+    "systemId": "cyphersystem",
+    "systemVersion": "2.3.0",
+    "coreVersion": "12.328",
+    "createdTime": 1676106017866,
+    "modifiedTime": 1676106054688,
+    "lastModifiedBy": "yThCrv1jSfPXOC2U",
+    "compendiumSource": "Item.Mu4wh0GKt3oVVozH",
+    "duplicateSource": null
+  },
+  "folder": null,
+  "sort": 0,
+  "_id": "OUOVkf3edHhnyRPk",
+  "_key": "!items!OUOVkf3edHhnyRPk"
+}

@@ -1,0 +1,63 @@
+{
+  "name": "Defensa por Intelecto",
+  "type": "skill",
+  "img": "systems/cyphersystem/icons/macros/defense-intellect.svg",
+  "effects": [],
+  "flags": {
+    "core": {
+      "sourceId": "Item.iVKJfD4AS3YWZer5"
+    }
+  },
+  "system": {
+    "version": 2,
+    "description": "",
+    "archived": false,
+    "favorite": false,
+    "settings": {
+      "rollButton": {
+        "pool": "Intellect",
+        "skill": "Practiced",
+        "assets": "0",
+        "effort1": "0",
+        "effort2": "0",
+        "effort3": "0",
+        "stepModifier": "eased",
+        "additionalSteps": 0,
+        "additionalCost": 0,
+        "damage": 0,
+        "damagePerLOE": 3,
+        "teen": "",
+        "bonus": 0,
+        "macroUuid": "",
+        "macroExecuteAsGM": false
+      },
+      "general": {
+        "sorting": "Skill",
+        "initiative": false,
+        "unmaskedForm": "Mask"
+      }
+    },
+    "basic": {
+      "rating": "Inability"
+    }
+  },
+  "ownership": {
+    "default": 0,
+    "PuTLyROJQSt4BKQW": 3,
+    "rLeavHPrdkq6xjNt": 3
+  },
+  "_stats": {
+    "systemId": "cyphersystem",
+    "systemVersion": "2.0.0-b3",
+    "coreVersion": "12.330",
+    "createdTime": 1666951888116,
+    "modifiedTime": 1721997201567,
+    "lastModifiedBy": "8a7UeBuE2Te4Qbf0",
+    "compendiumSource": "Item.iVKJfD4AS3YWZer5",
+    "duplicateSource": null
+  },
+  "folder": null,
+  "sort": 1400000,
+  "_id": "OHgyIguDuF48QMDD",
+  "_key": "!items!OHgyIguDuF48QMDD"
+}

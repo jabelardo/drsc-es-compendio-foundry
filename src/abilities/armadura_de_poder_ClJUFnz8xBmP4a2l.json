@@ -1,0 +1,68 @@
+{
+  "_id": "ClJUFnz8xBmP4a2l",
+  "name": "Armadura de poder",
+  "type": "ability",
+  "img": "systems/cyphersystem/icons/items/ability.svg",
+  "effects": [],
+  "folder": null,
+  "sort": 0,
+  "flags": {
+    "core": {
+      "sourceId": "Compendium.drsc-es-compendio-foundry.abilities.ClJUFnz8xBmP4a2l"
+    }
+  },
+  "system": {
+    "version": 2,
+    "description": "<p>Tienes un traje de armadura de poder. Es una armadura media (+2 a la Armadura); sin embargo, no sufres penalizaciones de Velocidad por llevarla. Además, tu traje otorga otros beneficios: proporciona aire respirable hasta ocho horas y un ambiente confortable en condiciones de calor o frío intenso, vacío o bajo el agua hasta profundidades de 6 km [4 millas]; y te permite ver en la oscuridad hasta una corta distancia. Ponerse el traje requiere una acción (y, por supuesto, el acceso al traje). Capacitador.</p>",
+    "archived": false,
+    "favorite": false,
+    "settings": {
+      "rollButton": {
+        "pool": "Pool",
+        "skill": "Practiced",
+        "assets": "0",
+        "effort1": "0",
+        "effort2": "0",
+        "effort3": "0",
+        "stepModifier": "eased",
+        "additionalSteps": 0,
+        "additionalCost": 0,
+        "damage": 0,
+        "damagePerLOE": 3,
+        "teen": "",
+        "bonus": 0,
+        "macroUuid": "",
+        "macroExecuteAsGM": false
+      },
+      "general": {
+        "sorting": "Ability",
+        "spellTier": "low",
+        "unmaskedForm": "Mask"
+      },
+      "linkedItems": {
+        "ability": "",
+        "attack": "",
+        "skill": ""
+      }
+    },
+    "basic": {
+      "cost": "0",
+      "pool": "Pool"
+    }
+  },
+  "ownership": {
+    "default": 0,
+    "k2TkElLx959B0lm5": 3
+  },
+  "_stats": {
+    "systemId": "cyphersystem",
+    "systemVersion": "2.5.0",
+    "coreVersion": "12.328",
+    "createdTime": null,
+    "modifiedTime": 1682359106087,
+    "lastModifiedBy": "yThCrv1jSfPXOC2U",
+    "compendiumSource": "Compendium.drsc-es-compendio-foundry.abilities.ClJUFnz8xBmP4a2l",
+    "duplicateSource": null
+  },
+  "_key": "!items!ClJUFnz8xBmP4a2l"
+}

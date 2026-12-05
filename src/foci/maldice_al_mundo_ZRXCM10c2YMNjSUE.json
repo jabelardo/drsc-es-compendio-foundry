@@ -1,0 +1,41 @@
+{
+  "name": "Maldice al mundo",
+  "_id": "ZRXCM10c2YMNjSUE",
+  "folder": null,
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {},
+  "categories": [],
+  "_key": "!journal!ZRXCM10c2YMNjSUE",
+  "pages": [
+    {
+      "name": "Maldice al mundo",
+      "type": "text",
+      "_id": "lNKc8N3Qx7gMiKk8",
+      "sort": 0,
+      "title": {
+        "show": true,
+        "level": 1
+      },
+      "image": {},
+      "text": {
+        "format": 1,
+        "content": "<p>@focus</p><p>@UUID[Compendium.drsc-es-compendio-foundry.cypher-journals.JournalEntry.HU5p27cbP2MeMvJY.JournalEntryPage.dcq0XzIAFuoU99tN]{Maldice al mundo}</p><p>A la mierda el mundo y sus horrores. Llevas dentro una vena cruel que no puedes controlar, y la verdad es que tampoco quieres. Nunca harías daño a tus amigos ni a tu familia, claro. Pero ¿a todos los demás y a todo lo demás? Malditos sean.</p><p>@ability @Compendium[drsc-es-compendio-foundry.abilities.qVlbJjB7X8R78rz0] @tier 1</p><p>@ability @Compendium[drsc-es-compendio-foundry.abilities.TmWjWp4iWk4GMLN0] @tier 2</p><p>Elige uno de:</p><p>@ability @Compendium[drsc-es-compendio-foundry.abilities.Je1MitN21L3lqWVF] @tier 3</p><p>@ability @Compendium[drsc-es-compendio-foundry.abilities.NnlGdSiR9GbiTJyZ] @tier 3</p><p>@ability @Compendium[drsc-es-compendio-foundry.abilities.R9WffstnihzBuuvW] @tier 4</p><p>@ability @Compendium[drsc-es-compendio-foundry.abilities.xCUKzmoBKzN9gIut] @tier 5</p><p>Elige uno de:</p><p>@ability @Compendium[drsc-es-compendio-foundry.abilities.ZTp4SZ673tDJpmuS] @tier 6</p><p>@ability @Compendium[drsc-es-compendio-foundry.abilities.lID9ke0vHX2r2CC8] @tier 6</p>",
+        "markdown": ""
+      },
+      "video": {
+        "controls": true,
+        "volume": 0.5
+      },
+      "src": null,
+      "system": {},
+      "ownership": {
+        "default": -1
+      },
+      "flags": {},
+      "_key": "!journal.pages!ZRXCM10c2YMNjSUE.lNKc8N3Qx7gMiKk8"
+    }
+  ]
+}

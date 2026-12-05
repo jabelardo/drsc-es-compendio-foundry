@@ -1,0 +1,41 @@
+{
+  "name": "Félido",
+  "_id": "9kW1UYlfygfzB7kn",
+  "folder": null,
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {},
+  "categories": [],
+  "_key": "!journal!9kW1UYlfygfzB7kn",
+  "pages": [
+    {
+      "name": "Félido",
+      "type": "text",
+      "_id": "XhV1aERJNviOr2Qm",
+      "sort": 0,
+      "title": {
+        "show": true,
+        "level": 1
+      },
+      "image": {},
+      "text": {
+        "format": 1,
+        "content": "<p>@descriptor</p><p>@UUID[Compendium.drsc-es-compendio-foundry.cypher-journals.JournalEntry.cTUDJ0NHtBbsccEs.JournalEntryPage.Q7POefaHzHX1U0Dj#felido-[catfolk]]{Félido}</p><p>Eres inconfundiblemente felino. Tu gente tiene pelaje; orejas grandes y puntiagudas; dientes y garras afilados; e incluso cola. Son ágiles, elegantes y rápidos. Tu pueblo, una cultura antigua y sofisticada, tiene su propia lengua, costumbres y tradiciones desarrolladas en relativo aislamiento a lo largo de los siglos. Ni conquistadores ni conquistados, el éxito de su sociedad se debe al hecho de que han dado la espalda a la mayoría de las demás. Como pueblo, casi nunca se involucran en guerras o asuntos similares, lo que ha dado a otras culturas la idea de que son distantes, inaccesibles o misteriosos. Si te dejen en paz, lo que piensen está bien para ti.</p><p>Obtienes las siguientes características:</p><p><strong>Agilidad:</strong> +4 a tu Reserva de Velocidad.</p><p><strong>Habilidad:</strong> Eres competente en tareas de escalada y equilibrio.</p><p><strong>Garras descubiertas:</strong> Incluso desarmado, tus garras son armas ligeras que infligen 4 puntos de daño.</p><p><strong>Vínculo con la aventura inicial:</strong> De la siguiente lista, elige cómo te involucraste en la primera aventura.</p><p>1. Tenías curiosidad por saber qué hacían los otros PJ.</p><p>2. Necesitabas salir de la ciudad, y los PJs iban en la misma dirección que tú.</p><p>3. Estás interesado en obtener ganancias, y los otros PJ parecen tener una pista para precisamente hacer eso.</p><p>4. Parecía divertido.</p><p>@speed +4</p>",
+        "markdown": ""
+      },
+      "video": {
+        "controls": true,
+        "volume": 0.5
+      },
+      "src": null,
+      "system": {},
+      "ownership": {
+        "default": -1
+      },
+      "flags": {},
+      "_key": "!journal.pages!9kW1UYlfygfzB7kn.XhV1aERJNviOr2Qm"
+    }
+  ]
+}

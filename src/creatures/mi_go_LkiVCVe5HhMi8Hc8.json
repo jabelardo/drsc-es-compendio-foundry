@@ -1,0 +1,172 @@
+{
+  "_id": "LkiVCVe5HhMi8Hc8",
+  "name": "Mi-Go",
+  "type": "npc",
+  "img": "modules/drsc-es-compendio-foundry/img/tokens/aberration.webp",
+  "items": [],
+  "effects": [],
+  "folder": null,
+  "sort": 8300000,
+  "flags": {},
+  "system": {
+    "version": 4,
+    "basic": {
+      "level": 5
+    },
+    "pools": {
+      "health": {
+        "value": 19,
+        "max": 19
+      }
+    },
+    "combat": {
+      "damage": 5,
+      "armor": 1
+    },
+    "description": "",
+    "notes": "<p>Estas criaturas extraterrestres son conocidas como los Hongos de Yuggoth o los Abominables. Son una extraña amalgama de insecto y entidad fúngica, con muchas extremidades y alas que pueden llevarlos a lo alto. A veces esclavizan a los humanos para que trabajen para ellos en extrañas fábricas, minas u otras instalaciones de trabajo intensivo.</p><p><strong>Motivación:</strong> Conocimiento y poder</p><p><strong>Entorno:</strong> Normalmente colinas o montañas frías o templadas</p><p><strong>Salud:</strong> 19</p><p><strong>Daño que inflige:</strong> 5 puntos</p><p><strong>Armadura:</strong> 1</p><p><strong>Movimiento:</strong> Corto; largo cuando vuela</p><p><strong>Ajustes:</strong> Nivel 6 para todas las tareas de conocimiento</p><p><strong>Combate:</strong> Los mi-go se defienden con pinzas y garras, pero es más probable que utilicen dispositivos tecnológicos como armas. Asume que un mi-go tiene una de las siguientes habilidades de un dispositivo:</p><p>Proyecta una ráfaga de electricidad a largo alcance que inflige 6 puntos de daño</p><p>Emite gas venenoso en una nube que se llena a corto alcance e inflige 4 puntos de daño de Intelecto si la víctima falla una tirada de Defensa por Vigor (el mi-go es inmune)</p><p>Proyecta una imagen holográfica de sí mismo a un lado que obstaculiza los ataques dirigidos al mi-go real en dos grados</p><p>Proyecta un campo sónico que proporciona +2 a la Armadura</p><p>Los mi-go también tienen acceso a otros dispositivos, como traductores, cilindros que pueden conservar el cerebro de un humano sin su cuerpo, herramientas sofisticadas, collares que controlan las acciones de sus portadores y vehículos extraños. Los mi-go no sufren daños por el frío y no necesitan respirar.</p><p><strong>Interacción:</strong> Aunque muy pocos mi-go hablan idiomas humanos, la interacción pacífica con estas criaturas no es imposible. Solo es muy difícil (nivel 7), ya que ven a la mayoría de los humanos como poco más que animales.</p><p><strong>Uso:</strong> Los personajes son atacados por mi-go que intentan capturarlos y esclavizarlos. Si son capturados, los PJs son enviados a hurgar en las ruinas primordiales en busca de inquietantes reliquias tecnológicas.</p><p><strong>Botín:</strong> Los mi-go siempre tienen 1d6 Cyphers, así como muchos objetos curiosos que no tienen una función humana evidente.</p><blockquote><p><strong>Intromisión del DJ:</strong> Las esporas fúngicas del cuerpo del mi-go superan al personaje, que debe tener éxito en una tirada de Defensa por Vigor o perder su siguiente turno. El personaje se enfrenta a este riesgo cada ronda que se encuentre a una distancia inmediata de la criatura.</p></blockquote>",
+    "settings": {
+      "general": {
+        "initiativeBonus": 0,
+        "hideArchive": false
+      },
+      "equipment": {
+        "ammo": {
+          "active": false
+        },
+        "attacks": {
+          "active": false
+        },
+        "armor": {
+          "active": false
+        },
+        "cyphers": {
+          "active": false,
+          "label": ""
+        },
+        "artifacts": {
+          "active": false,
+          "label": ""
+        },
+        "oddities": {
+          "active": false,
+          "label": ""
+        },
+        "materials": {
+          "active": false,
+          "label": ""
+        }
+      },
+      "skills": {},
+      "abilities": {}
+    },
+    "teen": {
+      "pools": {},
+      "basic": {},
+      "settings": {}
+    }
+  },
+  "ownership": {
+    "default": 0,
+    "N1n5f3sdQOJFmoJe": 3
+  },
+  "prototypeToken": {
+    "name": "Mi-Go",
+    "displayName": 50,
+    "actorLink": false,
+    "width": 1,
+    "height": 1,
+    "lockRotation": false,
+    "rotation": 0,
+    "alpha": 1,
+    "light": {
+      "alpha": 0.5,
+      "angle": 360,
+      "bright": 0,
+      "coloration": 1,
+      "dim": 0,
+      "luminosity": 0.5,
+      "saturation": 0,
+      "contrast": 0,
+      "shadows": 0,
+      "animation": {
+        "speed": 5,
+        "intensity": 5,
+        "reverse": false,
+        "type": null
+      },
+      "darkness": {
+        "min": 0,
+        "max": 1
+      },
+      "attenuation": 0.5,
+      "color": null,
+      "negative": false,
+      "priority": 0
+    },
+    "disposition": -1,
+    "displayBars": 20,
+    "bar1": {
+      "attribute": "pools.health"
+    },
+    "bar2": {
+      "attribute": "basic.level"
+    },
+    "flags": {},
+    "randomImg": false,
+    "texture": {
+      "src": "modules/drsc-es-compendio-foundry/img/tokens/aberration.webp",
+      "scaleX": 1,
+      "scaleY": 1,
+      "offsetX": 0,
+      "offsetY": 0,
+      "rotation": 0,
+      "tint": "#ffffff",
+      "anchorX": 0.5,
+      "anchorY": 0.5,
+      "fit": "contain",
+      "alphaThreshold": 0.75
+    },
+    "sight": {
+      "angle": 360,
+      "enabled": false,
+      "range": 0,
+      "brightness": 1,
+      "visionMode": "basic",
+      "color": null,
+      "attenuation": 0.1,
+      "saturation": 0,
+      "contrast": 0
+    },
+    "detectionModes": [],
+    "appendNumber": false,
+    "prependAdjective": false,
+    "hexagonalShape": 0,
+    "occludable": {
+      "radius": 0
+    },
+    "ring": {
+      "enabled": false,
+      "colors": {
+        "ring": null,
+        "background": null
+      },
+      "effects": 1,
+      "subject": {
+        "scale": 1,
+        "texture": null
+      }
+    }
+  },
+  "_stats": {
+    "systemId": "cyphersystem",
+    "systemVersion": "2.11.1",
+    "coreVersion": "12.331",
+    "createdTime": null,
+    "modifiedTime": 1744893064358,
+    "lastModifiedBy": "8a7UeBuE2Te4Qbf0",
+    "compendiumSource": null,
+    "duplicateSource": null
+  },
+  "_key": "!actors!LkiVCVe5HhMi8Hc8"
+}

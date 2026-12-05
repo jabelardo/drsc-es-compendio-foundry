@@ -1,0 +1,60 @@
+{
+  "name": "Toque del envenenador",
+  "type": "artifact",
+  "img": "systems/cyphersystem/icons/items/artifact.svg",
+  "effects": [],
+  "flags": {
+    "core": {
+      "sourceId": "Compendium.drsc-es-compendio-foundry.artifacts-fantasy.elLk9SypW5JP57bB"
+    }
+  },
+  "system": {
+    "version": 2,
+    "description": "<p><strong>Nivel:</strong> 1d6 + 1</p><p><strong>Aspecto:</strong> Guante transparente muy fino con marcas tenues</p><p><strong>Efecto:</strong> Cuando el portador activa el guante (lo que puede requerir pronunciar una palabra de comando o trazar un patrón específico en su superficie), segrega una pequeña cantidad de veneno. La siguiente criatura a la que el portador toque con el guante sufre daño por Velocidad igual al nivel del artefacto (ignora Armadura) y debe hacer una nueva tirada de Defensa por Vigor cada ronda o sufrir de nuevo el daño hasta que tenga éxito en la tirada de defensa o pasen cinco rondas, lo que ocurra primero.</p><p><strong>Agotamiento:</strong> 1 en 1d10</p>",
+    "archived": false,
+    "favorite": false,
+    "basic": {
+      "level": "1d6+1",
+      "depletion": "1 en [[/r 1d10 # Depletion roll]]",
+      "identified": true
+    },
+    "settings": {
+      "general": {
+        "nameUnidentified": ""
+      }
+    },
+    "rollButton": {
+      "pool": "Pool",
+      "skill": "Practiced",
+      "assets": 0,
+      "effort1": 0,
+      "effort2": 0,
+      "effort3": 0,
+      "stepModifier": "eased",
+      "additionalSteps": 0,
+      "additionalCost": 0,
+      "damage": 0,
+      "damagePerLOE": 3,
+      "teen": "",
+      "bonus": 0
+    }
+  },
+  "_stats": {
+    "systemId": "cyphersystem",
+    "systemVersion": "2.3.0",
+    "coreVersion": "12.328",
+    "createdTime": 1676367597896,
+    "modifiedTime": 1676451419026,
+    "lastModifiedBy": "yThCrv1jSfPXOC2U",
+    "compendiumSource": "Compendium.drsc-es-compendio-foundry.artifacts-fantasy.elLk9SypW5JP57bB",
+    "duplicateSource": null
+  },
+  "folder": null,
+  "sort": 0,
+  "ownership": {
+    "default": 0,
+    "yThCrv1jSfPXOC2U": 3
+  },
+  "_id": "2xelcmhAyXFhVnCB",
+  "_key": "!items!2xelcmhAyXFhVnCB"
+}

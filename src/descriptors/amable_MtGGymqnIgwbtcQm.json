@@ -1,0 +1,41 @@
+{
+  "name": "Amable",
+  "_id": "MtGGymqnIgwbtcQm",
+  "folder": null,
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {},
+  "categories": [],
+  "_key": "!journal!MtGGymqnIgwbtcQm",
+  "pages": [
+    {
+      "name": "Amable",
+      "type": "text",
+      "_id": "pSyqZj00zJAYNcgx",
+      "sort": 0,
+      "title": {
+        "show": true,
+        "level": 1
+      },
+      "image": {},
+      "text": {
+        "format": 1,
+        "content": "<p>@descriptor</p><p>@UUID[Compendium.drsc-es-compendio-foundry.cypher-journals.JournalEntry.6Ql7mKUBM7evgCNf.JournalEntryPage.UJbzVrMIAEg3aI8I]{Amable}</p><p>Siempre te ha resultado fácil ver las cosas desde el punto de vista de los demás. Esa capacidad te ha hecho comprender lo que realmente quieren o necesitan. Desde tu perspectiva, sólo estás aplicando el viejo proverbio de que \"es más fácil atrapar moscas con miel que con vinagre\", pero los demás simplemente ven tu comportamiento como amabilidad. Por supuesto, ser amable requiere tiempo, y el tuyo es limitado. Has aprendido que una pequeña parte de la gente no merece tu tiempo ni tu amabilidad. Los verdaderos sádicos, los narcisistas y similares sólo te harán perder energía. Así que te ocupas de ellos rápidamente, reservando tu amabilidad para aquellos que la merecen y pueden beneficiarse de tu atención.</p><p>Obtienes las siguientes características:</p><ul><li><p><strong>Intuición emocional:</strong> +2 a tu Reserva de Intelecto.</p></li><li><p><strong>Habilidad:</strong> Sabes lo que es ponerte en los zapatos de otra persona. Eres competente en todas las tareas relacionadas con la interacción social agradable y el discernimiento de las disposiciones de los demás.</p></li><li><p><strong>Karma:</strong> A veces, los desconocidos simplemente te ayudan. Para obtener la ayuda de un extraño, debes utilizar una Tirada de Recuperación de una acción, diez minutos o una hora (sin obtener su beneficio curativo), y el DJ determina la naturaleza de la ayuda que obtienes. Normalmente, el acto de amabilidad no es suficiente para dar la vuelta a una mala situación por completo, pero puede moderar una mala situación y conducir a nuevas oportunidades. Por ejemplo, si te capturan, un guardia afloja un poco tus ataduras, te trae agua o te entrega un mensaje.</p></li><li><p><strong>Incapacidad:</strong> Ser amable conlleva algunos riesgos. Todas las tareas relacionadas con detectar falsedades se ven obstaculizadas.</p></li><li><p><strong>Vínculo con la aventura inicial:</strong> De la siguiente lista, elige cómo te involucraste en la primera aventura.</p></li></ul><ol><li>Un PJ necesitaba tu ayuda y tú aceptaste venir por amabilidad.</li><li>Le diste a la persona equivocada acceso a tu dinero, y ahora necesitas recuperar algo.</li><li>Estás listo para llevar tu benevolencia a la carretera y ayudar a más personas de las que podrías si no te unieras a los PJs.</li><li>Tu trabajo, que parecía que iba a ser personalmente gratificante, es todo lo contrario. Te unes a los PJs para escapar de la monotonía.</li></ol><p>@intellect +2</p>",
+        "markdown": ""
+      },
+      "video": {
+        "controls": true,
+        "volume": 0.5
+      },
+      "src": null,
+      "system": {},
+      "ownership": {
+        "default": -1
+      },
+      "flags": {},
+      "_key": "!journal.pages!MtGGymqnIgwbtcQm.pSyqZj00zJAYNcgx"
+    }
+  ]
+}

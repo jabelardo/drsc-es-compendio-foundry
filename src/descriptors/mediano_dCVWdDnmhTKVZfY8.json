@@ -1,0 +1,41 @@
+{
+  "name": "Mediano",
+  "_id": "dCVWdDnmhTKVZfY8",
+  "folder": null,
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {},
+  "categories": [],
+  "_key": "!journal!dCVWdDnmhTKVZfY8",
+  "pages": [
+    {
+      "name": "Mediano",
+      "type": "text",
+      "_id": "TjN1MuEGstSfUF3u",
+      "sort": 0,
+      "title": {
+        "show": true,
+        "level": 1
+      },
+      "image": {},
+      "text": {
+        "format": 1,
+        "content": "<p>@descriptor</p><p>@UUID[Compendium.drsc-es-compendio-foundry.cypher-journals.JournalEntry.cTUDJ0NHtBbsccEs.JournalEntryPage.Q7POefaHzHX1U0Dj#mediano-[halfling]]{Mediano}</p><p>Con un metro [3 pies] de altura y orgulloso, te gustan las comodidades del hogar, pero de vez en cuando te apetece un poco de aventura. Pequeño y rápido, sabes llevarte bien con todo el mundo. Puede que te hayas criado en una aldea de medianos, una comunidad mixta donde humanos y medianos trabajan y comen codo con codo como amigos, o en un entorno menos acogedor donde tu gente hace las cosas mediante el engaño y la actividad criminal. Los humanos y ustedes tienen mucho en común, pero ustedes son más compactos y eficientes.</p><p>Obtienes las siguientes características:</p><p><strong>Agilidad:</strong> +2 a tu Reserva de Velocidad.</p><p><strong>Habilidad:</strong> Eres competente en interacciones sociales agradables.</p><p><strong>Habilidad:</strong> Eres competente en el sigilo.</p><p><strong>Habilidad:</strong> Eres competente en Defensa por Intelecto.</p><p><strong>Ventaja:</strong> Cuando uses 1 PX para repetir una tirada de d20 que sólo te afecte a ti, suma 3 a la repetición.</p><p><strong>Incapacidad:</strong> Tu pequeño tamaño dificulta algunas tareas físicas. Las tareas basadas en Vigor se ven obstaculizadas.</p><p><strong>Vínculo con la aventura inicial:</strong> De la siguiente lista, elige cómo te involucraste en la primera aventura.</p><p>1. Estabas huyendo de alguien y literalmente te encontraste con los otros PJs.</p><p>2. Te invitaron (o te invitaste a ti mismo) como amuleto de buena suerte.</p><p>3. Te engañaron para que fueras con los otros PJs o te trajeron a pesar de tus muy razonables objeciones.</p><p>4. Eres muy protector con otro PJs y quieres asegurarte de que supere sus próximos retos.</p><p>@speed +2</p>",
+        "markdown": ""
+      },
+      "video": {
+        "controls": true,
+        "volume": 0.5
+      },
+      "src": null,
+      "system": {},
+      "ownership": {
+        "default": -1
+      },
+      "flags": {},
+      "_key": "!journal.pages!dCVWdDnmhTKVZfY8.TjN1MuEGstSfUF3u"
+    }
+  ]
+}

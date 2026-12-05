@@ -1,0 +1,166 @@
+{
+  "name": "Automóvil embrujado",
+  "type": "npc",
+  "img": "modules/drsc-es-compendio-foundry/img/tokens/vehicle_car.webp",
+  "system": {
+    "version": 3,
+    "basic": {
+      "level": 5
+    },
+    "pools": {
+      "health": {
+        "value": 20,
+        "max": 20
+      }
+    },
+    "combat": {
+      "damage": 6,
+      "armor": 2
+    },
+    "description": "",
+    "notes": "<p>Ya los llames embrujados, poseídos, mal encantados, malditos o simplemente malvados, algunos automóviles desarrollan una voluntad llena de odio, la capacidad de conducirse solos y una pasión por el olor de la sangre sobre el asfalto.</p><p>Un automóvil embrujado forma un vínculo con un conductor elegido, normalmente alguien de naturaleza igual de malvada o una persona apocada a la que el automóvil puede influir y controlar. Con el tiempo, el conductor podría transformarse físicamente debido a la influencia del automóvil y volverse más atractivo, seguro de sí mismo y cruel. El automóvil siente celos de cualquiera que se interese por su conductor elegido, y empuja al conductor a rechazarlo o lo persigue por su cuenta.</p><p>Un automóvil embrujado tiene una conexión empática con su conductor elegido, al que transmite emociones y deseos sencillos cuando está a corto alcance. Por lo demás, se limita a lo que pueda poner en su radio, y usa fragmentos de canciones (normalmente de la época en que se fabricó) como amenazas o burlas hacia sus próximas víctimas.</p><p>Un automóvil embrujado se deja conducir por su conductor elegido, pero es capaz de conducirse solo con gran habilidad y puede accionar cualquier parte móvil de sí mismo (puertas, cerraduras, maletero, etc.).</p><blockquote><p>Un conductor elegido entrenado o adoctrinado por un automóvil embrujado podría desarrollar capacidades parecidas a las del rasgo @UUID[Compendium.drsc-es-compendio-foundry.cypher-journals.JournalEntry.HU5p27cbP2MeMvJY.JournalEntryPage.d7c2ADjsifyk9OVJ]{Conduce como un maníaco} o, si puede usar la magia, a las del rasgo @UUID[Compendium.drsc-es-compendio-foundry.cypher-journals.JournalEntry.HU5p27cbP2MeMvJY.JournalEntryPage.y8zv2SrlGVsey9jZ]{Es un mago del volante}.</p></blockquote><p><strong>Motivación:</strong> Violencia y venganza</p><p><strong>Entorno:</strong> Cualquier lugar al que puedan ir los automóviles</p><p><strong>Salud:</strong> 20</p><p><strong>Daño que inflige:</strong> 6 puntos</p><p><strong>Armadura:</strong> 2 o 3</p><p><strong>Movimiento:</strong> Largo (o más rápido fuera del combate)</p><p><strong>Ajustes:</strong> Nivel 4 para Defensa por Velocidad debido a su tamaño; nivel 3 para sigilo debido a su tamaño y al ruido del motor</p><p><strong>Combate:</strong> Un automóvil embrujado ataca chocando contra un enemigo o atropellándolo, e inflige 6 puntos de daño. Si el automóvil no hace nada más que moverse al menos una distancia corta en su turno, su ataque en la ronda siguiente se alivia e inflige 5 puntos de daño adicional. Si hay un enemigo dentro de él, el automóvil mueve sus partes interiores (asientos, cinturones de seguridad, etc.) para aplastarlo y asfixiarlo, intenta echarlo abriendo una puerta y dando un giro brusco o (si todo lo demás falla) se estrella para intentar lanzar al pasajero a través del parabrisas.</p><p>Un automóvil embrujado puede conducirse a sí mismo una distancia larga cada ronda y aun así realizar otra acción (como atacar). La mayoría puede alcanzar en carretera una velocidad de hasta 160 km [100 millas] por hora.</p><p>Un automóvil embrujado con al menos 1 punto de salud recupera unos cuantos puntos de salud cada hora. El conductor elegido puede duplicar este ritmo reparando activamente el automóvil.</p><p><strong>Interacción:</strong> Un automóvil embrujado no conversa ni negocia. Acecha, y usa los ruidos del motor y canciones evocadoras de su radio para intimidar y amenazar a cualquiera a quien quiera matar.</p><p><strong>Uso:</strong> Los automóviles embrujados salen a buscar problemas o a hacer daño a quienes les hicieron daño a ellos o a su conductor.</p><p><strong>Botín:</strong> Un automóvil embrujado creado mediante magia podría tener unas cuantas piezas extrañas que pueden usarse como Cyphers mágicos. Si no, vale lo que paguen por él en un desguace o en un taller de piezas robadas, suponiendo que eso no extienda su malicia a otros vehículos…</p>",
+    "settings": {
+      "general": {
+        "initiativeBonus": 0,
+        "hideArchive": false
+      },
+      "equipment": {
+        "ammo": {
+          "active": false
+        },
+        "attacks": {
+          "active": false
+        },
+        "armor": {
+          "active": false
+        },
+        "cyphers": {
+          "active": false,
+          "label": ""
+        },
+        "artifacts": {
+          "active": false,
+          "label": ""
+        },
+        "oddities": {
+          "active": false,
+          "label": ""
+        },
+        "materials": {
+          "active": false,
+          "label": ""
+        }
+      }
+    }
+  },
+  "prototypeToken": {
+    "name": "Automóvil embrujado",
+    "displayName": 50,
+    "actorLink": false,
+    "appendNumber": false,
+    "prependAdjective": false,
+    "width": 1,
+    "height": 1,
+    "texture": {
+      "src": "modules/drsc-es-compendio-foundry/img/tokens/vehicle_car.webp",
+      "anchorX": 0.5,
+      "anchorY": 0.5,
+      "offsetX": 0,
+      "offsetY": 0,
+      "fit": "contain",
+      "scaleX": 1,
+      "scaleY": 1,
+      "rotation": 0,
+      "tint": "#ffffff",
+      "alphaThreshold": 0.75
+    },
+    "hexagonalShape": 0,
+    "lockRotation": false,
+    "rotation": 0,
+    "alpha": 1,
+    "disposition": -1,
+    "displayBars": 20,
+    "bar1": {
+      "attribute": "pools.health"
+    },
+    "bar2": {
+      "attribute": "basic.level"
+    },
+    "light": {
+      "negative": false,
+      "priority": 0,
+      "alpha": 0.5,
+      "angle": 360,
+      "bright": 0,
+      "color": null,
+      "coloration": 1,
+      "dim": 0,
+      "attenuation": 0.5,
+      "luminosity": 0.5,
+      "saturation": 0,
+      "contrast": 0,
+      "shadows": 0,
+      "animation": {
+        "type": null,
+        "speed": 5,
+        "intensity": 5,
+        "reverse": false
+      },
+      "darkness": {
+        "min": 0,
+        "max": 1
+      }
+    },
+    "sight": {
+      "enabled": false,
+      "range": 0,
+      "angle": 360,
+      "visionMode": "basic",
+      "color": null,
+      "attenuation": 0.1,
+      "brightness": 0,
+      "saturation": 0,
+      "contrast": 0
+    },
+    "detectionModes": [],
+    "occludable": {
+      "radius": 0
+    },
+    "ring": {
+      "enabled": false,
+      "colors": {
+        "ring": null,
+        "background": null
+      },
+      "effects": 0,
+      "subject": {
+        "scale": 1,
+        "texture": null
+      }
+    },
+    "flags": {},
+    "randomImg": false
+  },
+  "items": [],
+  "effects": [],
+  "folder": null,
+  "ownership": {
+    "default": 0,
+    "Y5l4os2gH4UB8COB": 3,
+    "8a7UeBuE2Te4Qbf0": 3
+  },
+  "flags": {},
+  "_stats": {
+    "compendiumSource": null,
+    "duplicateSource": null,
+    "coreVersion": "12.331",
+    "systemId": "cyphersystem",
+    "systemVersion": "3.1.1",
+    "createdTime": 1728666587425,
+    "modifiedTime": 1744887617943,
+    "lastModifiedBy": "8a7UeBuE2Te4Qbf0"
+  },
+  "_id": "fvnJgpPFJ28eciao",
+  "sort": 0,
+  "_key": "!actors!fvnJgpPFJ28eciao"
+}

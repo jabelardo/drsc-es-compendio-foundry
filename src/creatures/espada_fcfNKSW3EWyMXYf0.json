@@ -1,0 +1,165 @@
+{
+  "folder": null,
+  "name": "Espada",
+  "type": "npc",
+  "img": "modules/drsc-es-compendio-foundry/img/tokens/outsider_fiend.webp",
+  "system": {
+    "version": 3,
+    "basic": {
+      "level": 6
+    },
+    "pools": {
+      "health": {
+        "value": 24,
+        "max": 24
+      }
+    },
+    "combat": {
+      "damage": 6,
+      "armor": 3
+    },
+    "description": "",
+    "notes": "<p>Espada (también llamada \"Guerra\") nunca anda lejos de los conflictos a gran escala. Se deleita en la batalla y la guerra y, antes de que el mundo se acabara, fue provocadora, mercenaria, soldado y, a veces, general. Sin embargo, una vez que una guerra ya ha empezado de verdad, prefiere luchar a mirar. Entonces y ahora, viste de rojo, con preferencia por la indumentaria militar roja y una espada enorme (o un rifle de asalto) del color de la sangre.</p><p><strong>Motivación:</strong> Ansia de combate; incitar a la guerra</p><p><strong>Entorno:</strong> Casi en cualquier parte donde se libre una guerra o con uno o más de los Cuatro</p><p><strong>Salud:</strong> 24</p><p><strong>Daño que inflige:</strong> 6 puntos</p><p><strong>Armadura:</strong> 3</p><p><strong>Movimiento:</strong> Corto; normalmente tiene cerca una montura o un vehículo rojos</p><p><strong>Ajustes:</strong> Nivel 8 para atacar</p><p><strong>Combate:</strong> El arma del color de la sangre de Espada es un mandoble o un rifle de asalto, lo que necesite en cada momento. Con la espada, ataca tres veces como acción. Con el rifle, puede hacer un ataque a muy largo alcance (sin obstaculización pese al alcance) o dos ataques a largo alcance.</p><p>Como parte de su ataque, puede imbuir una bala cada ronda con una carga explosiva. Si el ataque alcanza, además del daño normal, el objetivo y todos los que estén a alcance inmediato de él deben tener éxito en una tirada de Defensa por Velocidad o sufrir 6 puntos de daño por la metralla, o 2 puntos aunque tengan éxito.</p><p>Como uno de los Cuatro, Espada puede ver en la oscuridad, recupera 1 punto de salud cada ronda y, si muere, reaparece en 1d10 días en el lugar más cercano que haya sufrido una guerra.</p><p><strong>Interacción:</strong> Espada rebosa fanfarronería y a menudo provoca peleas con insultos mordaces. Sin embargo, si no consigue provocar una pelea, está igual de contenta empezándola ella misma, sobre todo como parte de una operación de falsa bandera.</p><p><strong>Uso:</strong> En el horizonte aparece una banda de saqueadores de varias docenas de miembros. Los dirige una mujer a lomos de un caballo rojo.</p>",
+    "settings": {
+      "general": {
+        "initiativeBonus": 0,
+        "hideArchive": false
+      },
+      "equipment": {
+        "ammo": {
+          "active": false
+        },
+        "attacks": {
+          "active": false
+        },
+        "armor": {
+          "active": false
+        },
+        "cyphers": {
+          "active": false,
+          "label": ""
+        },
+        "artifacts": {
+          "active": false,
+          "label": ""
+        },
+        "oddities": {
+          "active": false,
+          "label": ""
+        },
+        "materials": {
+          "active": false,
+          "label": ""
+        }
+      }
+    }
+  },
+  "prototypeToken": {
+    "name": "Espada",
+    "displayName": 0,
+    "actorLink": false,
+    "appendNumber": false,
+    "prependAdjective": false,
+    "width": 1,
+    "height": 1,
+    "texture": {
+      "src": "modules/drsc-es-compendio-foundry/img/tokens/outsider_fiend.webp",
+      "anchorX": 0.5,
+      "anchorY": 0.5,
+      "offsetX": 0,
+      "offsetY": 0,
+      "fit": "contain",
+      "scaleX": 1,
+      "scaleY": 1,
+      "rotation": 0,
+      "tint": "#ffffff",
+      "alphaThreshold": 0.75
+    },
+    "hexagonalShape": 0,
+    "lockRotation": false,
+    "rotation": 0,
+    "alpha": 1,
+    "disposition": -1,
+    "displayBars": 0,
+    "bar1": {
+      "attribute": "pools.health"
+    },
+    "bar2": {
+      "attribute": "basic.level"
+    },
+    "light": {
+      "negative": false,
+      "priority": 0,
+      "alpha": 0.5,
+      "angle": 360,
+      "bright": 0,
+      "color": null,
+      "coloration": 1,
+      "dim": 0,
+      "attenuation": 0.5,
+      "luminosity": 0.5,
+      "saturation": 0,
+      "contrast": 0,
+      "shadows": 0,
+      "animation": {
+        "type": null,
+        "speed": 5,
+        "intensity": 5,
+        "reverse": false
+      },
+      "darkness": {
+        "min": 0,
+        "max": 1
+      }
+    },
+    "sight": {
+      "enabled": false,
+      "range": 0,
+      "angle": 360,
+      "visionMode": "basic",
+      "color": null,
+      "attenuation": 0.1,
+      "brightness": 0,
+      "saturation": 0,
+      "contrast": 0
+    },
+    "detectionModes": [],
+    "occludable": {
+      "radius": 0
+    },
+    "ring": {
+      "enabled": false,
+      "colors": {
+        "ring": null,
+        "background": null
+      },
+      "effects": 0,
+      "subject": {
+        "scale": 1,
+        "texture": null
+      }
+    },
+    "flags": {},
+    "randomImg": false
+  },
+  "items": [],
+  "effects": [],
+  "ownership": {
+    "default": 0,
+    "8a7UeBuE2Te4Qbf0": 3
+  },
+  "flags": {},
+  "_stats": {
+    "compendiumSource": null,
+    "duplicateSource": null,
+    "coreVersion": "12.331",
+    "systemId": "cyphersystem",
+    "systemVersion": "3.0.0",
+    "createdTime": 1725191381670,
+    "modifiedTime": 1744893816317,
+    "lastModifiedBy": "8a7UeBuE2Te4Qbf0"
+  },
+  "_id": "fcfNKSW3EWyMXYf0",
+  "sort": 1300000,
+  "_key": "!actors!fcfNKSW3EWyMXYf0"
+}

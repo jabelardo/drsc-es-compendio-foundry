@@ -1,0 +1,41 @@
+{
+  "name": "Deshonroso",
+  "_id": "Szo7bCrsbafA7hd8",
+  "folder": null,
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {},
+  "categories": [],
+  "_key": "!journal!Szo7bCrsbafA7hd8",
+  "pages": [
+    {
+      "name": "Deshonroso",
+      "type": "text",
+      "_id": "1QqVql0VlVYapnzh",
+      "sort": 0,
+      "title": {
+        "show": true,
+        "level": 1
+      },
+      "image": {},
+      "text": {
+        "format": 1,
+        "content": "<p>@descriptor</p><p>@UUID[Compendium.drsc-es-compendio-foundry.cypher-journals.JournalEntry.6Ql7mKUBM7evgCNf.JournalEntryPage.mlcWRDzAOYbRjSAy]{Deshonroso}</p><p>No hay honor entre ladrones, ni traidores, ni los que apuñalan por la espalda, ni mentirosos, ni tramposos. Tú eres todo eso, y o bien no pierdes el sueño por ello, o bien niegas la verdad a los demás o a ti mismo. En todo caso, estás dispuesto a hacer lo que sea necesario para salirte con la tuya. Honor, ética y principios no son más que palabras. En tu opinión, no tienen cabida en el mundo real.</p><p>Obtienes las siguientes características:</p><ul><li><p><strong>Sigiloso:</strong> +4 a tu Reserva de Velocidad.</p></li><li><p><strong>Sólo postres:</strong> Cuando el DJ da a otro jugador 1 PX para otorgar a alguien por una intromisión del DJ, ese jugador no puede dártela a ti.</p></li><li><p><strong>Habilidad:</strong> Eres competente en el engaño.</p></li><li><p><strong>Habilidad:</strong> Eres competente en el sigilo.</p></li><li><p><strong>Habilidad:</strong> Eres competente en la intimidación.</p></li><li><p><strong>Incapacidad:</strong> La gente no te quiere ni confía en ti. Las interacciones sociales agradables se ven obstaculizadas.</p></li><li><p><strong>Vínculo con la aventura inicial:</strong> De la siguiente lista, elige cómo te involucraste en la primera aventura.</p></li></ul><ol><li>Te interesa lo que hacen los PJs, así que les mientes para entrar en su grupo.</li><li>Mientras merodeabas, escuchaste los planes de los PJs y te diste cuenta de que querías participar.</li><li>Uno de los otros PJs te invitó, sin tener idea de cómo eres realmente.</li><li>Te abriste paso con intimidación y fanfarronería.</li></ol><p>@speed +4</p>",
+        "markdown": ""
+      },
+      "video": {
+        "controls": true,
+        "volume": 0.5
+      },
+      "src": null,
+      "system": {},
+      "ownership": {
+        "default": -1
+      },
+      "flags": {},
+      "_key": "!journal.pages!Szo7bCrsbafA7hd8.1QqVql0VlVYapnzh"
+    }
+  ]
+}

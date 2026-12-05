@@ -1,0 +1,60 @@
+{
+  "name": "Cuerno de trueno",
+  "type": "artifact",
+  "img": "systems/cyphersystem/icons/items/artifact.svg",
+  "effects": [],
+  "flags": {
+    "core": {
+      "sourceId": "Compendium.drsc-es-compendio-foundry.artifacts-fantasy.HzfkUGXZ5XFaSYed"
+    }
+  },
+  "system": {
+    "version": 2,
+    "description": "<p><strong>Nivel:</strong> 1d6 + 4</p><p><strong>Aspecto:</strong> Gran cuerno de señales anillado con metal y tallado con runas</p><p><strong>Efecto:</strong> Este enorme instrumento apenas puede ser sostenido o transportado por una sola persona. Cuando se activa, emite un cono de 15 m [50 pies] de ancho de pura fuerza sónica a largo alcance. Cualquier criatura que se encuentre en esa zona queda tendida y aturdida durante una ronda, perdiendo su acción. Los objetos inmóviles del tamaño de un humano o más pequeños son derribados y/o desplazados al menos 1,5 m [5 pies]. Objetos más grandes también pueden ser derribados.</p><p><strong>Agotamiento:</strong> 1 en 1d10</p>",
+    "archived": false,
+    "favorite": false,
+    "basic": {
+      "level": "1d6+4",
+      "depletion": "1 en [[/r 1d10 # Depletion roll]]",
+      "identified": true
+    },
+    "settings": {
+      "general": {
+        "nameUnidentified": ""
+      }
+    },
+    "rollButton": {
+      "pool": "Pool",
+      "skill": "Practiced",
+      "assets": 0,
+      "effort1": 0,
+      "effort2": 0,
+      "effort3": 0,
+      "stepModifier": "eased",
+      "additionalSteps": 0,
+      "additionalCost": 0,
+      "damage": 0,
+      "damagePerLOE": 3,
+      "teen": "",
+      "bonus": 0
+    }
+  },
+  "_stats": {
+    "systemId": "cyphersystem",
+    "systemVersion": "2.3.0",
+    "coreVersion": "12.328",
+    "createdTime": 1676367597889,
+    "modifiedTime": 1676451418997,
+    "lastModifiedBy": "yThCrv1jSfPXOC2U",
+    "compendiumSource": "Compendium.drsc-es-compendio-foundry.artifacts-fantasy.HzfkUGXZ5XFaSYed",
+    "duplicateSource": null
+  },
+  "folder": null,
+  "sort": 0,
+  "ownership": {
+    "default": 0,
+    "yThCrv1jSfPXOC2U": 3
+  },
+  "_id": "Phm793z28n7TSrMU",
+  "_key": "!items!Phm793z28n7TSrMU"
+}

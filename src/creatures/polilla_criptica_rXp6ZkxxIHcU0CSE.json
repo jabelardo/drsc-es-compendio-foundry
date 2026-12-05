@@ -1,0 +1,165 @@
+{
+  "name": "Polilla críptica",
+  "type": "npc",
+  "img": "modules/drsc-es-compendio-foundry/img/tokens/magical-beast.webp",
+  "system": {
+    "version": 4,
+    "basic": {
+      "level": 5
+    },
+    "pools": {
+      "health": {
+        "value": 23,
+        "max": 23
+      }
+    },
+    "combat": {
+      "damage": 5,
+      "armor": 0
+    },
+    "description": "",
+    "notes": "<p>Las polillas normales son enigmáticas y translúcidas fantasmas del crepúsculo. El roce plumoso de sus alas en la cara puede sobresaltar, incluso asustar. Esto es de esperar, ya que las polillas son hijas de las polillas crípticas, entidades malignas e inteligentes de otro reino. A veces llamadas hombres polilla, otras veces hadas de sombra, las polillas crípticas son ciertamente alienígenas. Cada una posee un patrón de alas y una coloración y, hasta cierto punto, una forma de cuerpo únicos. Estos patrones y colores pueden indicar en qué lugar de la jerarquía se encuentra una polilla críptica concreta entre sus hermanas de la noche, pero para quienes no hablan el lenguaje de las polillas, la complejidad de su estructura social es abrumadora.</p><p><strong>Motivación:</strong> Capturar humanos, posiblemente para alimentarse, posiblemente para reproducirse.</p><p><strong>Entorno:</strong> Casi cualquier lugar, normalmente de noche</p><p><strong>Salud:</strong> 23</p><p>Daño infligido 5 puntos</p><p><strong>Movimiento:</strong> Corto; largo al volar</p><p><strong>Ajustes:</strong> Nivel 6 para todas las tareas de conocimiento; nivel 7 para tareas de sigilo mientras es invisible</p><p><strong>Combate:</strong> Las polillas crípticas suelen entrar en combate sólo cuando lo desean, ya que hasta que atacan y se hacen visibles, pueden permanecer ocultas e invisibles a la mayoría de los ojos. El toque del ala de una polilla críptica extrae vida y energía de los objetivos, infligiendo 5 puntos de daño de Velocidad (ignora Armadura).</p><p>Las polillas crípticas recuperan 1 punto de Salud por ronda mientras su Salud esté por encima de 0, a menos que hayan sido dañadas con un arma argentadas o de hierro frío, o por ataques eléctricos.</p><p>Una vez cada hora aproximadamente, una polilla críptica puede invocar un enjambre de polillas normales para que le ayuden en combate o, más a menudo, le sirvan como accesorio de moda o componente de una obra de arte viviente.</p><blockquote><p><strong>Enjambre de polillas:</strong> nivel 2</p></blockquote><p>Si una polilla críptica está preparada, puede llevar Cyphers útiles en combate, y quizás incluso un artefacto.</p><p><strong>Interacción:</strong> Aunque muy pocas polillas crípticas hablan lenguas humanas, la interacción pacífica con estas criaturas no es imposible. Sólo es extremadamente difícil, ya que ven a la mayoría de los humanos como una fuente de comida o cuerpos en los que poner sus huevos.</p><p><strong>Uso:</strong> Un personaje es seguido por una polilla críptica con la intención de capturarlo y esclavizarlo.</p><p><strong>Botín:</strong> Una polilla críptica suele tener unos cuantos Cyphers, y posiblemente un artefacto delicado.</p><blockquote><p><strong>Intromisión del DJ:</strong> La polilla críptica agarra al personaje y vuela, llevándose a la víctima con ella.</p></blockquote>",
+    "settings": {
+      "general": {
+        "initiativeBonus": 0,
+        "hideArchive": false
+      },
+      "equipment": {
+        "ammo": {
+          "active": false
+        },
+        "attacks": {
+          "active": false
+        },
+        "armor": {
+          "active": false
+        },
+        "cyphers": {
+          "active": false,
+          "label": ""
+        },
+        "artifacts": {
+          "active": false,
+          "label": ""
+        },
+        "oddities": {
+          "active": false,
+          "label": ""
+        },
+        "materials": {
+          "active": false,
+          "label": ""
+        }
+      }
+    }
+  },
+  "prototypeToken": {
+    "name": "Polilla críptica",
+    "displayName": 50,
+    "actorLink": false,
+    "texture": {
+      "src": "modules/drsc-es-compendio-foundry/img/tokens/magical-beast.webp",
+      "scaleX": 1,
+      "scaleY": 1,
+      "offsetX": 0,
+      "offsetY": 0,
+      "rotation": 0,
+      "tint": "#ffffff",
+      "anchorX": 0.5,
+      "anchorY": 0.5,
+      "fit": "contain",
+      "alphaThreshold": 0.75
+    },
+    "width": 1,
+    "height": 1,
+    "lockRotation": false,
+    "rotation": 0,
+    "alpha": 1,
+    "disposition": -1,
+    "displayBars": 20,
+    "bar1": {
+      "attribute": "pools.health"
+    },
+    "bar2": {
+      "attribute": "basic.level"
+    },
+    "light": {
+      "alpha": 0.5,
+      "angle": 360,
+      "bright": 0,
+      "color": null,
+      "coloration": 1,
+      "dim": 0,
+      "attenuation": 0.5,
+      "luminosity": 0.5,
+      "saturation": 0,
+      "contrast": 0,
+      "shadows": 0,
+      "animation": {
+        "type": null,
+        "speed": 5,
+        "intensity": 5,
+        "reverse": false
+      },
+      "darkness": {
+        "min": 0,
+        "max": 1
+      },
+      "negative": false,
+      "priority": 0
+    },
+    "sight": {
+      "enabled": false,
+      "range": 0,
+      "angle": 360,
+      "visionMode": "basic",
+      "color": null,
+      "attenuation": 0.1,
+      "brightness": 0,
+      "saturation": 0,
+      "contrast": 0
+    },
+    "detectionModes": [],
+    "flags": {},
+    "randomImg": false,
+    "appendNumber": false,
+    "prependAdjective": false,
+    "hexagonalShape": 0,
+    "occludable": {
+      "radius": 0
+    },
+    "ring": {
+      "enabled": false,
+      "colors": {
+        "ring": null,
+        "background": null
+      },
+      "effects": 1,
+      "subject": {
+        "scale": 1,
+        "texture": null
+      }
+    }
+  },
+  "items": [],
+  "effects": [],
+  "flags": {},
+  "_stats": {
+    "systemId": "cyphersystem",
+    "systemVersion": "2.11.1",
+    "coreVersion": "12.331",
+    "createdTime": 1682437775757,
+    "modifiedTime": 1744886743885,
+    "lastModifiedBy": "8a7UeBuE2Te4Qbf0",
+    "compendiumSource": null,
+    "duplicateSource": null
+  },
+  "_id": "rXp6ZkxxIHcU0CSE",
+  "folder": null,
+  "sort": 15500000,
+  "ownership": {
+    "default": 0,
+    "yThCrv1jSfPXOC2U": 3
+  },
+  "_key": "!actors!rXp6ZkxxIHcU0CSE"
+}

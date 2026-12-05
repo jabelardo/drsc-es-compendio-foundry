@@ -1,0 +1,189 @@
+{
+  "name": "Chatarra",
+  "img": "icons/svg/d20-grey.svg",
+  "description": "",
+  "results": [
+    {
+      "type": "pack",
+      "documentCollection": "drsc-es-compendio-foundry.equipment-post-apocalyptic",
+      "weight": 1,
+      "range": [
+        1,
+        1
+      ],
+      "drawn": false,
+      "text": "Chatarra electrónica",
+      "documentId": "USv9eHe1RuEVu4XW",
+      "img": "systems/cyphersystem/icons/items/material.svg",
+      "_id": "reRzLG4hKIirxTt7",
+      "flags": {},
+      "_key": "!tables.results!pRr4SVVdpJ87Oxfd.reRzLG4hKIirxTt7"
+    },
+    {
+      "type": "pack",
+      "documentCollection": "drsc-es-compendio-foundry.equipment-post-apocalyptic",
+      "weight": 1,
+      "range": [
+        2,
+        2
+      ],
+      "drawn": false,
+      "text": "Chatarra de plástico",
+      "documentId": "Ldb5IKUklwqEIYIB",
+      "img": "systems/cyphersystem/icons/items/material.svg",
+      "_id": "yRFiNGcUo0BFVA02",
+      "flags": {},
+      "_key": "!tables.results!pRr4SVVdpJ87Oxfd.yRFiNGcUo0BFVA02"
+    },
+    {
+      "type": "pack",
+      "documentCollection": "drsc-es-compendio-foundry.equipment-post-apocalyptic",
+      "weight": 1,
+      "range": [
+        3,
+        3
+      ],
+      "drawn": false,
+      "text": "Chatarra química",
+      "documentId": "GHlyiwONYr9DCzVR",
+      "img": "systems/cyphersystem/icons/items/material.svg",
+      "_id": "QJVfpSn6gMyG9SL6",
+      "flags": {},
+      "_key": "!tables.results!pRr4SVVdpJ87Oxfd.QJVfpSn6gMyG9SL6"
+    },
+    {
+      "type": "pack",
+      "documentCollection": "drsc-es-compendio-foundry.equipment-post-apocalyptic",
+      "weight": 1,
+      "range": [
+        4,
+        4
+      ],
+      "drawn": false,
+      "text": "Chatarra de metal",
+      "documentId": "wuTlaiye9QHN37jN",
+      "img": "systems/cyphersystem/icons/items/material.svg",
+      "_id": "jUYq1GFg0a4xZtmS",
+      "flags": {},
+      "_key": "!tables.results!pRr4SVVdpJ87Oxfd.jUYq1GFg0a4xZtmS"
+    },
+    {
+      "type": "pack",
+      "documentCollection": "drsc-es-compendio-foundry.equipment-post-apocalyptic",
+      "weight": 1,
+      "range": [
+        5,
+        5
+      ],
+      "drawn": false,
+      "text": "Chatarra de vidrio",
+      "documentId": "f5dORNuzBrFpSfP6",
+      "img": "systems/cyphersystem/icons/items/material.svg",
+      "_id": "ciqSNpurWG890LRL",
+      "flags": {},
+      "_key": "!tables.results!pRr4SVVdpJ87Oxfd.ciqSNpurWG890LRL"
+    },
+    {
+      "type": "pack",
+      "documentCollection": "drsc-es-compendio-foundry.equipment-post-apocalyptic",
+      "weight": 1,
+      "range": [
+        6,
+        6
+      ],
+      "drawn": false,
+      "text": "Chatarra textil",
+      "documentId": "lRzqMamO1mZB2r1h",
+      "img": "systems/cyphersystem/icons/items/material.svg",
+      "_id": "BhgpzxO4A8N7vsc4",
+      "flags": {},
+      "_key": "!tables.results!pRr4SVVdpJ87Oxfd.BhgpzxO4A8N7vsc4"
+    },
+    {
+      "type": "pack",
+      "documentCollection": "drsc-es-compendio-foundry.equipment-post-apocalyptic",
+      "weight": 1,
+      "range": [
+        7,
+        7
+      ],
+      "drawn": false,
+      "text": "Chatarra de vehículo",
+      "documentId": "mgJFt078lwTDPepi",
+      "img": "systems/cyphersystem/icons/items/material.svg",
+      "_id": "OPtOQaaevNg1Qcc5",
+      "flags": {},
+      "_key": "!tables.results!pRr4SVVdpJ87Oxfd.OPtOQaaevNg1Qcc5"
+    },
+    {
+      "type": "pack",
+      "documentCollection": "drsc-es-compendio-foundry.equipment-post-apocalyptic",
+      "weight": 1,
+      "range": [
+        8,
+        8
+      ],
+      "drawn": false,
+      "text": "Chatarra de construcción",
+      "documentId": "KkBb3hAWmjCEqbtN",
+      "img": "systems/cyphersystem/icons/items/material.svg",
+      "_id": "0zBvYNo94b9nnLGn",
+      "flags": {},
+      "_key": "!tables.results!pRr4SVVdpJ87Oxfd.0zBvYNo94b9nnLGn"
+    },
+    {
+      "type": "pack",
+      "documentCollection": "drsc-es-compendio-foundry.equipment-post-apocalyptic",
+      "weight": 1,
+      "range": [
+        9,
+        9
+      ],
+      "drawn": false,
+      "text": "Chatarra médica",
+      "documentId": "tgXpSQH1iwem1E2k",
+      "img": "systems/cyphersystem/icons/items/material.svg",
+      "_id": "UByZs3n863JQ5ka8",
+      "flags": {},
+      "_key": "!tables.results!pRr4SVVdpJ87Oxfd.UByZs3n863JQ5ka8"
+    },
+    {
+      "type": "pack",
+      "documentCollection": "drsc-es-compendio-foundry.equipment-post-apocalyptic",
+      "weight": 1,
+      "range": [
+        10,
+        10
+      ],
+      "drawn": false,
+      "text": "Chatarra de otro mundo",
+      "documentId": "DUKAscZ5Afj7hfai",
+      "img": "systems/cyphersystem/icons/items/material.svg",
+      "_id": "h1gHIuCicq5L4dUf",
+      "flags": {},
+      "_key": "!tables.results!pRr4SVVdpJ87Oxfd.h1gHIuCicq5L4dUf"
+    }
+  ],
+  "replacement": true,
+  "displayRoll": true,
+  "folder": "WpWKTPoG7btyBOce",
+  "ownership": {
+    "default": 0,
+    "8a7UeBuE2Te4Qbf0": 3
+  },
+  "flags": {},
+  "_stats": {
+    "compendiumSource": null,
+    "duplicateSource": null,
+    "coreVersion": "12.330",
+    "systemId": "cyphersystem",
+    "systemVersion": "3.0.0",
+    "createdTime": 1723562426789,
+    "modifiedTime": 1723562426789,
+    "lastModifiedBy": "8a7UeBuE2Te4Qbf0"
+  },
+  "formula": "1d10",
+  "_id": "pRr4SVVdpJ87Oxfd",
+  "sort": 0,
+  "_key": "!tables!pRr4SVVdpJ87Oxfd"
+}

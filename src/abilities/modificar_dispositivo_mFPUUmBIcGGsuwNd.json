@@ -1,0 +1,63 @@
+{
+  "_id": "mFPUUmBIcGGsuwNd",
+  "name": "Modificar dispositivo",
+  "type": "ability",
+  "img": "systems/cyphersystem/icons/items/ability.svg",
+  "effects": [],
+  "folder": null,
+  "sort": 0,
+  "flags": {
+    "core": {
+      "sourceId": "Compendium.drsc-es-compendio-foundry.abilities.mFPUUmBIcGGsuwNd"
+    }
+  },
+  "system": {
+    "version": 2,
+    "description": "<p>Modificas una pieza de equipo mecánico o eléctrico para que funcione por encima de sus especificaciones durante un tiempo muy limitado. Para ello, debes utilizar piezas de repuesto iguales a las de un objeto caro, tener un equipo científico de campo (o un laboratorio permanente, si tienes acceso a uno) y tener éxito en una tarea de dificultad 3 basada en Intelecto. Una vez completada, el uso del dispositivo alivia todas las tareas que se realicen junto con él, hasta que el dispositivo se dañe inevitablemente. Por ejemplo, se puede overclockear un ordenador para que las tareas de investigación que se realicen con él sean más fáciles, modificar una cafetera para que cada taza de café que se haga con ella sea mejor, modificar el motor de un automóvil para que vaya más rápido (o modificar su dirección para que se maneje mejor), etc. Cada uso del aparato modificado requiere una tirada de agotamiento de 1-5 en un d20. Acción para iniciar, una hora para completar.</p>",
+    "archived": false,
+    "favorite": false,
+    "settings": {
+      "rollButton": {
+        "pool": "Pool",
+        "skill": "Practiced",
+        "assets": 0,
+        "effort1": 0,
+        "effort2": 0,
+        "effort3": 0,
+        "stepModifier": "eased",
+        "additionalSteps": 0,
+        "additionalCost": 0,
+        "damage": 0,
+        "damagePerLOE": 3,
+        "teen": "",
+        "bonus": 0,
+        "macroUuid": "",
+        "macroExecuteAsGM": false
+      },
+      "general": {
+        "sorting": "Ability",
+        "spellTier": "low",
+        "unmaskedForm": "Mask"
+      }
+    },
+    "basic": {
+      "cost": "4",
+      "pool": "Intellect"
+    }
+  },
+  "ownership": {
+    "default": 0,
+    "k2TkElLx959B0lm5": 3
+  },
+  "_stats": {
+    "systemId": "cyphersystem",
+    "systemVersion": "2.0.0-a1",
+    "coreVersion": "12.328",
+    "createdTime": null,
+    "modifiedTime": 1664959721658,
+    "lastModifiedBy": "rLeavHPrdkq6xjNt",
+    "compendiumSource": "Compendium.drsc-es-compendio-foundry.abilities.mFPUUmBIcGGsuwNd",
+    "duplicateSource": null
+  },
+  "_key": "!items!mFPUUmBIcGGsuwNd"
+}

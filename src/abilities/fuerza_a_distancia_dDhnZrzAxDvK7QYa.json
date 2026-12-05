@@ -1,0 +1,63 @@
+{
+  "_id": "dDhnZrzAxDvK7QYa",
+  "name": "Fuerza a distancia",
+  "type": "ability",
+  "img": "systems/cyphersystem/icons/items/ability.svg",
+  "effects": [],
+  "folder": null,
+  "sort": 0,
+  "flags": {
+    "core": {
+      "sourceId": "Compendium.drsc-es-compendio-foundry.abilities.dDhnZrzAxDvK7QYa"
+    }
+  },
+  "system": {
+    "version": 2,
+    "description": "<p>Desvías temporalmente la ley fundamental de la gravedad en torno a una criatura u objeto (hasta el doble de tu masa) a corto alcance. El objetivo queda atrapado en tu agarre telequinético, y puedes moverlo hasta una corta distancia en cualquier dirección cada ronda que mantengas tu agarre. Una criatura en tu agarre puede realizar acciones, pero no puede moverse por sus propios medios. Cada ronda después del ataque inicial, puedes intentar mantener tu agarre sobre el objetivo gastando 2 puntos de Intelecto adicionales y teniendo éxito en una tarea de Intelecto de dificultad 2. Si pierdes la concentración, el objetivo vuelve a caer al suelo. Además de las opciones normales para usar Esfuerzo, puedes elegir usar Esfuerzo para aumentar la cantidad de masa que puedes afectar. Cada nivel te permite afectar a una criatura u objeto con el doble de masa que antes. Por ejemplo, aplicar un nivel de Esfuerzo afectaría a una criatura cuatro veces más masiva que tú, dos niveles afectarían a una criatura ocho veces más masiva, tres niveles afectarían a una criatura dieciséis veces más masiva, y así sucesivamente. Acción para iniciar.</p>",
+    "archived": false,
+    "favorite": false,
+    "settings": {
+      "rollButton": {
+        "pool": "Pool",
+        "skill": "Practiced",
+        "assets": 0,
+        "effort1": 0,
+        "effort2": 0,
+        "effort3": 0,
+        "stepModifier": "eased",
+        "additionalSteps": 0,
+        "additionalCost": 0,
+        "damage": 0,
+        "damagePerLOE": 3,
+        "teen": "",
+        "bonus": 0,
+        "macroUuid": "",
+        "macroExecuteAsGM": false
+      },
+      "general": {
+        "sorting": "Ability",
+        "spellTier": "low",
+        "unmaskedForm": "Mask"
+      }
+    },
+    "basic": {
+      "cost": "4+",
+      "pool": "Intellect"
+    }
+  },
+  "ownership": {
+    "default": 0,
+    "k2TkElLx959B0lm5": 3
+  },
+  "_stats": {
+    "systemId": "cyphersystem",
+    "systemVersion": "2.0.0-a1",
+    "coreVersion": "12.328",
+    "createdTime": null,
+    "modifiedTime": 1664959718577,
+    "lastModifiedBy": "rLeavHPrdkq6xjNt",
+    "compendiumSource": "Compendium.drsc-es-compendio-foundry.abilities.dDhnZrzAxDvK7QYa",
+    "duplicateSource": null
+  },
+  "_key": "!items!dDhnZrzAxDvK7QYa"
+}

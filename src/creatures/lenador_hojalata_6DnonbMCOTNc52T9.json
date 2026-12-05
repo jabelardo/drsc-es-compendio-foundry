@@ -1,0 +1,169 @@
+{
+  "name": "Leñador Hojalata",
+  "type": "npc",
+  "img": "modules/drsc-es-compendio-foundry/img/tokens/construct_magical.webp",
+  "system": {
+    "version": 4,
+    "basic": {
+      "level": 7
+    },
+    "pools": {
+      "health": {
+        "value": 21,
+        "max": 21
+      }
+    },
+    "combat": {
+      "damage": 7,
+      "armor": 4
+    },
+    "description": "",
+    "notes": "<p>Antaño un leñador de carne y hueso llamado Nick Chopper, la historia del Leñador Hojalata es triste. Su amada hacha fue encantada por una bruja malvada para alejarle de su otro amor verdadero (es una larga historia, pero baste decir que las brujas malvadas hacen cosas malvadas). Su querida hacha se volvió contra Nick Chopper, arrancándole un miembro tras otro. Un hojalatero tuvo la amabilidad de sustituir las partes del cuerpo que le faltaban a Nick (excepto el corazón) por prótesis de hojalata, pero al final no quedó nada del humano original y se convirtió en el Leñador de Hojalata.</p><p>Ten en cuenta que el hombre de hojalata nunca te contará esta historia, porque no tiene corazón y sólo busca venganza: venganza contra la bruja que lo maldijo, contra el hojalatero que no le reemplazó el corazón, contra la lluvia que lo oxida. Algún día, encontrará todas las partes originales de sí mismo, sin importar a quién pertenezcan actualmente, para poder volver a su forma original.</p><p><strong>Motivación:</strong> Venganza, encontrar las partes originales de su cuerpo</p><p><strong>Entorno:</strong> Cualquier lugar</p><p><strong>Salud:</strong> 21</p><p><strong>Daño que inflige:</strong> 4 puntos</p><p><strong>Armadura:</strong> 4</p><p><strong>Movimiento:</strong> Corto; inmediato si está oxidado</p><p><strong>Ajustes:</strong> Nivel 5 para Defensa por Velocidad debido al óxido</p><p><strong>Combate:</strong> Inflige 7 puntos de daño con su hacha encantada.</p><p><strong>Interacción:</strong> El Leñador Hojalata tiene una concentración singular, y sólo le importan las pistas que conducen a la venganza o a las partes originales de su cuerpo. No come, bebe ni duerme, y a menudo parece frenético.</p><p><strong>Uso:</strong> Los PJs están cazando al mismo enemigo que el Leñador Hojalata, y o bien se unen, o el Leñador Hojalata intenta evitar que alcancen al enemigo antes que él.</p><p><strong>Botín:</strong> Hacha encantada</p><blockquote><p><strong>Hacha encantada (artefacto):</strong> nivel 7; inflige 7 puntos de daño; puede activarse para moverse una larga distancia del que la empuña y atacar a un enemigo como acción.</p><p><strong>Agotamiento:</strong> 1 en 1d20 (comprobar cada activación)</p></blockquote><blockquote><p><strong>Intromisión del DJ:</strong> El arma de un personaje queda atrapada en el cuerpo metálico del Leñador Hojalata, arrancándole el arma de las manos.</p></blockquote>",
+    "settings": {
+      "general": {
+        "initiativeBonus": 0,
+        "hideArchive": false
+      },
+      "equipment": {
+        "ammo": {
+          "active": false
+        },
+        "attacks": {
+          "active": false
+        },
+        "armor": {
+          "active": false
+        },
+        "cyphers": {
+          "active": false,
+          "label": ""
+        },
+        "artifacts": {
+          "active": false,
+          "label": ""
+        },
+        "oddities": {
+          "active": false,
+          "label": ""
+        },
+        "materials": {
+          "active": false,
+          "label": ""
+        }
+      }
+    }
+  },
+  "prototypeToken": {
+    "name": "Leñador Hojalata",
+    "displayName": 50,
+    "actorLink": true,
+    "texture": {
+      "src": "modules/drsc-es-compendio-foundry/img/tokens/construct_magical.webp",
+      "scaleX": 1,
+      "scaleY": 1,
+      "offsetX": 0,
+      "offsetY": 0,
+      "rotation": 0,
+      "tint": "#ffffff",
+      "anchorX": 0.5,
+      "anchorY": 0.5,
+      "fit": "contain",
+      "alphaThreshold": 0.75
+    },
+    "width": 1,
+    "height": 1,
+    "lockRotation": false,
+    "rotation": 0,
+    "alpha": 1,
+    "disposition": -1,
+    "displayBars": 20,
+    "bar1": {
+      "attribute": "pools.health"
+    },
+    "bar2": {
+      "attribute": "basic.level"
+    },
+    "light": {
+      "alpha": 0.5,
+      "angle": 360,
+      "bright": 0,
+      "color": null,
+      "coloration": 1,
+      "dim": 0,
+      "attenuation": 0.5,
+      "luminosity": 0.5,
+      "saturation": 0,
+      "contrast": 0,
+      "shadows": 0,
+      "animation": {
+        "type": null,
+        "speed": 5,
+        "intensity": 5,
+        "reverse": false
+      },
+      "darkness": {
+        "min": 0,
+        "max": 1
+      },
+      "negative": false,
+      "priority": 0
+    },
+    "sight": {
+      "enabled": false,
+      "range": 0,
+      "angle": 360,
+      "visionMode": "basic",
+      "color": null,
+      "attenuation": 0.1,
+      "brightness": 0,
+      "saturation": 0,
+      "contrast": 0
+    },
+    "detectionModes": [],
+    "flags": {
+      "barbrawl": {
+        "resourceBars": {}
+      }
+    },
+    "randomImg": false,
+    "appendNumber": false,
+    "prependAdjective": false,
+    "hexagonalShape": 0,
+    "occludable": {
+      "radius": 0
+    },
+    "ring": {
+      "enabled": false,
+      "colors": {
+        "ring": null,
+        "background": null
+      },
+      "effects": 1,
+      "subject": {
+        "scale": 1,
+        "texture": null
+      }
+    }
+  },
+  "items": [],
+  "effects": [],
+  "flags": {},
+  "_stats": {
+    "systemId": "cyphersystem",
+    "systemVersion": "2.11.1",
+    "coreVersion": "12.331",
+    "createdTime": 1685354078810,
+    "modifiedTime": 1744893918511,
+    "lastModifiedBy": "8a7UeBuE2Te4Qbf0",
+    "compendiumSource": null,
+    "duplicateSource": null
+  },
+  "_id": "6DnonbMCOTNc52T9",
+  "folder": null,
+  "sort": 4200000,
+  "ownership": {
+    "default": 0,
+    "yThCrv1jSfPXOC2U": 3
+  },
+  "_key": "!actors!6DnonbMCOTNc52T9"
+}

@@ -1,0 +1,44 @@
+{
+  "name": "Hoja de Rapunzel",
+  "type": "cypher",
+  "img": "systems/cyphersystem/icons/items/cypher.svg",
+  "system": {
+    "version": 2,
+    "description": "<p><strong>Nivel:</strong> 1d6 + 3</p><p><strong>Aspecto:</strong> Pequeña hoja verde de una planta rapunzel</p><p><strong>Efecto:</strong> Tras ser enterrada bajo una roca, la hoja de rapunzel comienza a crecer hasta convertirse en una torre de piedra de 30 m [100 pies] de altura. La torre, que tarda diez minutos en formarse por completo, tiene un gran número de ventanas, pero sólo una puerta exterior, que sólo puede ser desbloqueada por el usuario.</p><p>El nivel de la torre es igual al nivel del Cypher, y la estructura es permanente e inmóvil.</p>",
+    "archived": false,
+    "favorite": false,
+    "basic": {
+      "level": "1d6+3",
+      "type": [
+        2,
+        1
+      ],
+      "identified": true
+    },
+    "settings": {
+      "general": {
+        "nameUnidentified": ""
+      }
+    }
+  },
+  "effects": [],
+  "flags": {},
+  "_stats": {
+    "systemId": "cyphersystem",
+    "systemVersion": "3.0.0",
+    "coreVersion": "12.330",
+    "createdTime": 1685280069210,
+    "modifiedTime": 1723474151923,
+    "lastModifiedBy": "8a7UeBuE2Te4Qbf0",
+    "compendiumSource": null,
+    "duplicateSource": null
+  },
+  "_id": "gfzpcNr5DryyOEVL",
+  "folder": null,
+  "sort": 0,
+  "ownership": {
+    "default": 0,
+    "yThCrv1jSfPXOC2U": 3
+  },
+  "_key": "!items!gfzpcNr5DryyOEVL"
+}

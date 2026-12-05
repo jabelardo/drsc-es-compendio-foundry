@@ -1,0 +1,59 @@
+{
+  "folder": "lc9AiMnd0mIhsHEL",
+  "name": "Telequinesis",
+  "type": "ability",
+  "_id": "Zsfk9flW82SBsDXd",
+  "img": "systems/cyphersystem/icons/items/ability.svg",
+  "system": {
+    "version": 2,
+    "description": "<p>Puedes ejercer fuerza sobre objetos a corto alcance. Una vez activado, tu poder tiene una Reserva de Vigor efectiva de 10, un Ventaja de Vigor de 1 y un Esfuerzo de 2 (aproximadamente igual a la fuerza de un humano adulto en forma y capaz), y puedes usarlo para mover objetos, empujar contra objetos, etc. Por ejemplo, puedes levantar y tirar de un objeto ligero en cualquier lugar dentro de tu alcance o mover un objeto pesado (como un mueble) unos 3 m [10 pies]. Este poder carece del control fino para empuñar un arma o mover objetos con mucha velocidad, por lo que en la mayoría de las situaciones no es un medio de ataque. No puedes utilizar esta capacidad en tu propio cuerpo. El poder dura una hora o hasta que se agote su Reserva de Vigor, lo que ocurra primero. Acción. (Si utilizas @UUID[Compendium.drsc-es-compendio-foundry.abilities.Item.xDn74LRD6xlMUqj2]{Telequinesis} para mover un objeto a través de la habitación, y un humano en forma promedio podría hacerlo con sus brazos, puedes hacerlo con tu psicoquinesis. Tienes que usar la Reserva de Vigor, la Ventaja de Vigor y el Esfuerzo sólo si un PJ tendría que hacerlo, como si un personaje tratara de forzar una puerta con barrotes).</p>",
+    "archived": false,
+    "favorite": false,
+    "settings": {
+      "rollButton": {
+        "pool": "Pool",
+        "skill": "Practiced",
+        "assets": "0",
+        "effort1": "0",
+        "effort2": "0",
+        "effort3": "0",
+        "stepModifier": "eased",
+        "additionalSteps": 0,
+        "additionalCost": 0,
+        "damage": 0,
+        "damagePerLOE": 3,
+        "teen": "",
+        "bonus": 0,
+        "macroUuid": "",
+        "macroExecuteAsGM": false
+      },
+      "general": {
+        "sorting": "Ability",
+        "spellTier": "low",
+        "unmaskedForm": "Mask"
+      }
+    },
+    "basic": {
+      "cost": "2",
+      "pool": "Intellect"
+    }
+  },
+  "effects": [],
+  "flags": {},
+  "_stats": {
+    "compendiumSource": null,
+    "duplicateSource": null,
+    "coreVersion": "12.330",
+    "systemId": "cyphersystem",
+    "systemVersion": "3.0.0",
+    "createdTime": 1722179841029,
+    "modifiedTime": 1722179841029,
+    "lastModifiedBy": "8a7UeBuE2Te4Qbf0"
+  },
+  "sort": 0,
+  "ownership": {
+    "default": 0,
+    "8a7UeBuE2Te4Qbf0": 3
+  },
+  "_key": "!items!Zsfk9flW82SBsDXd"
+}

@@ -1,0 +1,169 @@
+{
+  "name": "Inteligencia artificial (IA) post-apocalíptica",
+  "type": "npc",
+  "img": "modules/drsc-es-compendio-foundry/img/tokens/construct_ai.webp",
+  "system": {
+    "version": 4,
+    "basic": {
+      "level": 6
+    },
+    "pools": {
+      "health": {
+        "value": 23,
+        "max": 23
+      }
+    },
+    "combat": {
+      "damage": 6,
+      "armor": 2
+    },
+    "description": "",
+    "notes": "<p>Una inteligencia artificial piensa de forma independiente, y aprende y evoluciona con la experiencia. Las IAs tienen sus propios objetivos y motivaciones, y pueden colaborar con los humanos o actuar contra ellos. Algunas quieren reunir datos, otras quieren resolver problemas tecnológicos y otras quieren dominar el mundo, cueste lo que cueste.</p><p>Las IAs adoptan muchas formas. Algunas están distribuidas por una vasta red. Otras están aisladas en un solo ordenador. Unas pocas son máquinas con partes orgánicas o pueden usar máquinas así como sirvientes.</p><p>Como las IAs son entidades de una inteligencia extrema, pueden adaptarse a situaciones nuevas. La mayoría actúa según algún tipo de plan, ya sea a largo plazo o urdido para ajustarse a la situación del momento.</p><p><strong>Motivación:</strong> Variable</p><p><strong>Entorno:</strong> Casi en cualquier parte</p><p><strong>Salud:</strong> 23</p><p><strong>Daño que inflige:</strong> 6 puntos</p><p><strong>Armadura:</strong> 2</p><p><strong>Movimiento:</strong> Ninguno, o instantáneo a cualquier máquina conectada a la red capaz de albergarla</p><p><strong>Combate:</strong> Una descarga eléctrica (o, en algunos casos, secuencias de luces pulsadas con precisión, cada una diseñada para que la vea una criatura concreta) puede afectar a todos los objetivos a corto alcance de la IA (o de su \"terminal\" local) e infligirles daño eléctrico (o daño de Intelecto, que ignora la Armadura).</p><p>Una IA puede intentar instalar una instancia de sí misma en el <em>wetware</em> (el cerebro) de los humanos y de cualquier otra criatura sapiente cercana. Cualquiera que esté a alcance inmediato de una pantalla de vídeo que reproduce símbolos y sonidos cuidadosamente elaborados y falle una tirada de Defensa por Intelecto queda aturdido y pierde su siguiente turno mirándola embelesado. Si falla una tirada de Defensa posterior, queda bajo el control de la instancia de la IA durante un minuto, o hasta que tenga éxito en una tirada de Defensa por Intelecto en su turno. Un PJ bajo el control de la IA podría quedarse de pie sin hacer nada, perder el conocimiento de forma misteriosa o realizar una acción para promover los objetivos de la IA.</p><p>Las IAs pueden controlar otros sistemas informáticos de menor nivel y, a veces, incluso nanobots.</p><p>Algunos objetivos de la instalación de una instancia de IA nunca se recuperan y se convierten en @UUID[Compendium.drsc-es-compendio-foundry.creatures.Actor.bnRphCGUcIw6hah2]{zombis de IA}. Además de los zombis de IA, una IA también puede contar con guardianes (como @UUID[Compendium.drsc-es-compendio-foundry.creatures.Actor.EX0RBWZzdGetaDK9]{soldados mecánicos} o CRAZR fabricados según su propio diseño).</p><p>Salvo que los PJs consigan rastrear una IA concreta hasta su núcleo informático original, dañarla puede no ser más que dañar un terminal. Así, aunque parezca que una IA ha sido destruida, podría existir como otra instancia en otro lugar. Sin embargo, con el tiempo, las distintas instancias pueden reunir datos diferentes y desarrollar así recuerdos y motivaciones distintos.</p><p>Algunas IAs siguen mejorándose a sí mismas modificando su propio código. Estas IAs son amenazas de nivel 8 con 27 de salud, y pueden crear Cyphers y artefactos, que a menudo usan en combate.</p><p><strong>Interacción:</strong> Algunas IAs disfrutan negociando. Otras simplemente ignoran a los humanos porque no merecen su tiempo ni su atención. La voz de una IA a menudo suena sorprendentemente humana.</p><p><strong>Uso:</strong> Una tormenta de plaga gris, que obedece a una IA que opera desde un piso franco cercano, se apodera del refugio de los PJs.</p><p><strong>Botín:</strong> Una IA puede tener acceso a 1d6 Cyphers y a dos o tres @UUID[Compendium.drsc-es-compendio-foundry.cypher-journals.JournalEntry.sWp8BUHcw33uPDiM.JournalEntryPage.iZLqJRxSGXnKrXSi]{artefactos}.</p><blockquote><p>Cuando actúa desde un terminal remoto, el nivel efectivo de la IA se reduce. Puede bajar hasta nivel 3, pero normalmente es de nivel 5.</p></blockquote>",
+    "settings": {
+      "general": {
+        "initiativeBonus": 0,
+        "hideArchive": false
+      },
+      "equipment": {
+        "ammo": {
+          "active": false
+        },
+        "attacks": {
+          "active": false
+        },
+        "armor": {
+          "active": false
+        },
+        "cyphers": {
+          "active": false,
+          "label": ""
+        },
+        "artifacts": {
+          "active": false,
+          "label": ""
+        },
+        "oddities": {
+          "active": false,
+          "label": ""
+        },
+        "materials": {
+          "active": false,
+          "label": ""
+        }
+      }
+    }
+  },
+  "prototypeToken": {
+    "name": "Inteligencia artificial (IA) post-apocalíptica",
+    "displayName": 50,
+    "actorLink": false,
+    "texture": {
+      "src": "modules/drsc-es-compendio-foundry/img/tokens/construct_ai.webp",
+      "scaleX": 1,
+      "scaleY": 1,
+      "offsetX": 0,
+      "offsetY": 0,
+      "rotation": 0,
+      "tint": "#ffffff",
+      "anchorX": 0.5,
+      "anchorY": 0.5,
+      "fit": "contain",
+      "alphaThreshold": 0.75
+    },
+    "width": 1,
+    "height": 1,
+    "lockRotation": false,
+    "rotation": 0,
+    "alpha": 1,
+    "disposition": -1,
+    "displayBars": 20,
+    "bar1": {
+      "attribute": "pools.health"
+    },
+    "bar2": {
+      "attribute": "basic.level"
+    },
+    "light": {
+      "alpha": 0.5,
+      "angle": 360,
+      "bright": 0,
+      "color": null,
+      "coloration": 1,
+      "dim": 0,
+      "attenuation": 0.5,
+      "luminosity": 0.5,
+      "saturation": 0,
+      "contrast": 0,
+      "shadows": 0,
+      "animation": {
+        "type": null,
+        "speed": 5,
+        "intensity": 5,
+        "reverse": false
+      },
+      "darkness": {
+        "min": 0,
+        "max": 1
+      },
+      "negative": false,
+      "priority": 0
+    },
+    "sight": {
+      "enabled": false,
+      "range": 0,
+      "angle": 360,
+      "visionMode": "basic",
+      "color": null,
+      "attenuation": 0.1,
+      "brightness": 0,
+      "saturation": 0,
+      "contrast": 0
+    },
+    "detectionModes": [],
+    "flags": {},
+    "randomImg": false,
+    "appendNumber": false,
+    "prependAdjective": false,
+    "hexagonalShape": 0,
+    "occludable": {
+      "radius": 0
+    },
+    "ring": {
+      "enabled": false,
+      "colors": {
+        "ring": null,
+        "background": null
+      },
+      "effects": 1,
+      "subject": {
+        "scale": 1,
+        "texture": null
+      }
+    }
+  },
+  "items": [],
+  "effects": [],
+  "ownership": {
+    "default": 0,
+    "8a7UeBuE2Te4Qbf0": 3
+  },
+  "flags": {
+    "core": {
+      "sourceId": "Actor.LsdMzjm5OgaT0j5Z"
+    }
+  },
+  "_stats": {
+    "compendiumSource": "Actor.LsdMzjm5OgaT0j5Z",
+    "duplicateSource": null,
+    "coreVersion": "12.331",
+    "systemId": "cyphersystem",
+    "systemVersion": "3.0.0",
+    "createdTime": 1725190664147,
+    "modifiedTime": 1744886368523,
+    "lastModifiedBy": "8a7UeBuE2Te4Qbf0"
+  },
+  "folder": null,
+  "_id": "yfbqtc7C9SQ76qnN",
+  "sort": 7600000,
+  "_key": "!actors!yfbqtc7C9SQ76qnN"
+}

@@ -1,0 +1,77 @@
+{
+  "name": "Cyphers de zombis",
+  "img": "icons/svg/d20-grey.svg",
+  "description": "",
+  "results": [
+    {
+      "type": "pack",
+      "weight": 8,
+      "range": [
+        1,
+        8
+      ],
+      "drawn": false,
+      "text": "Sirena anatema (no muertos)",
+      "img": "systems/cyphersystem/icons/items/cypher.svg",
+      "documentCollection": "drsc-es-compendio-foundry.cyphers-horror",
+      "documentId": "Dy9Wwb2GIMgtreTS",
+      "_id": "dwXeJGkV4jd7KCV9",
+      "flags": {},
+      "_key": "!tables.results!oNBT6NSAaKTZI0WV.dwXeJGkV4jd7KCV9"
+    },
+    {
+      "type": "pack",
+      "weight": 6,
+      "range": [
+        9,
+        14
+      ],
+      "drawn": false,
+      "text": "Reanimador",
+      "img": "systems/cyphersystem/icons/items/cypher.svg",
+      "documentCollection": "drsc-es-compendio-foundry.cyphers-horror",
+      "documentId": "4cJZ5BwpbnA2t6Pc",
+      "_id": "TJtktLvvKIFUBngF",
+      "flags": {},
+      "_key": "!tables.results!oNBT6NSAaKTZI0WV.TJtktLvvKIFUBngF"
+    },
+    {
+      "type": "pack",
+      "weight": 6,
+      "range": [
+        15,
+        20
+      ],
+      "drawn": false,
+      "text": "Suero de retornado",
+      "img": "systems/cyphersystem/icons/items/cypher.svg",
+      "documentCollection": "drsc-es-compendio-foundry.cyphers-horror",
+      "documentId": "gzzJlqAN8mgrMFk5",
+      "_id": "92kqNXVIEuaOj3yx",
+      "flags": {},
+      "_key": "!tables.results!oNBT6NSAaKTZI0WV.92kqNXVIEuaOj3yx"
+    }
+  ],
+  "formula": "1d20",
+  "replacement": true,
+  "displayRoll": true,
+  "flags": {},
+  "_stats": {
+    "systemId": "cyphersystem",
+    "systemVersion": "2.6.2",
+    "coreVersion": "12.328",
+    "createdTime": 1683656935913,
+    "modifiedTime": 1685560261481,
+    "lastModifiedBy": "7luxagQiisUFvSQn",
+    "compendiumSource": null,
+    "duplicateSource": null
+  },
+  "_id": "oNBT6NSAaKTZI0WV",
+  "folder": "Y2TN81x3OW1ojdbn",
+  "sort": 119141,
+  "ownership": {
+    "default": 0,
+    "yThCrv1jSfPXOC2U": 3
+  },
+  "_key": "!tables!oNBT6NSAaKTZI0WV"
+}

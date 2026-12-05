@@ -1,0 +1,23 @@
+{
+  "name": "Post-apocalíptico",
+  "sorting": "a",
+  "folder": null,
+  "type": "RollTable",
+  "_id": "NV5YGw19yfPB1kTD",
+  "description": "",
+  "sort": 500000,
+  "color": null,
+  "flags": {},
+  "_stats": {
+    "compendiumSource": null,
+    "duplicateSource": null,
+    "coreVersion": "12.330",
+    "systemId": "cyphersystem",
+    "systemVersion": "3.0.0",
+    "createdTime": 1725028556727,
+    "modifiedTime": 1725028618216,
+    "lastModifiedBy": "8a7UeBuE2Te4Qbf0"
+  },
+  "_key": "!folders!NV5YGw19yfPB1kTD",
+  "img": null
+}

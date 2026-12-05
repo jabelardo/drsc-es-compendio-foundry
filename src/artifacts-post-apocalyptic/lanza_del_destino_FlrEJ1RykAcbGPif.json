@@ -1,0 +1,41 @@
+{
+  "folder": "gntQbrBVqkOzpLNt",
+  "name": "Lanza del Destino",
+  "type": "artifact",
+  "img": "systems/cyphersystem/icons/items/artifact.svg",
+  "system": {
+    "version": 2,
+    "description": "<p><strong>Nivel:</strong> 7</p><p><strong>Aspecto:</strong> Lanza pesada de factura antigua</p><p><strong>Efecto:</strong> Los ataques con esta lanza se alivian. Si se usa contra una criatura sobrenatural, como un demonio, un @UUID[Compendium.drsc-es-compendio-foundry.cypher-journals.JournalEntry.HLkrlUR8mVISdZ26.JournalEntryPage.fkTsDysQKE10wrQ7]{Jinete del Apocalipsis} o un ángel, ignora la Armadura e inflige 4 puntos de daño adicionales (10 puntos en total). Si un ataque con la lanza mata a un objetivo que normalmente puede volver a la existencia (como un Jinete), el objetivo queda destruido de verdad.</p><p><strong>Agotamiento:</strong> —</p><blockquote><p><strong>Intromisión del DJ de la Lanza del Destino:</strong> El corazón de quien la empuña no es lo bastante puro para permitirle usar la lanza, que quema al personaje con 7 puntos de @UUID[Compendium.drsc-es-compendio-foundry.cypher-journals.JournalEntry.mgiS3RdzS6b5sIPJ.JournalEntryPage.Bp8D4zn2J0CsrqaP#dano-ambiental]{daño ambiental} cada ronda que la usa.</p></blockquote>",
+    "archived": false,
+    "favorite": false,
+    "basic": {
+      "level": "7",
+      "depletion": "—",
+      "identified": true
+    },
+    "settings": {
+      "general": {
+        "nameUnidentified": ""
+      }
+    }
+  },
+  "effects": [],
+  "ownership": {
+    "default": 0,
+    "8a7UeBuE2Te4Qbf0": 3
+  },
+  "flags": {},
+  "_stats": {
+    "compendiumSource": null,
+    "duplicateSource": null,
+    "coreVersion": "12.331",
+    "systemId": "cyphersystem",
+    "systemVersion": "3.0.0",
+    "createdTime": 1725177782613,
+    "modifiedTime": 1725177782613,
+    "lastModifiedBy": "8a7UeBuE2Te4Qbf0"
+  },
+  "_id": "FlrEJ1RykAcbGPif",
+  "sort": 0,
+  "_key": "!items!FlrEJ1RykAcbGPif"
+}

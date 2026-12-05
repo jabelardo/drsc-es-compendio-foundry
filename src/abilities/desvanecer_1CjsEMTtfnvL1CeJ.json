@@ -1,0 +1,63 @@
+{
+  "_id": "1CjsEMTtfnvL1CeJ",
+  "name": "Desvanecer",
+  "type": "ability",
+  "img": "systems/cyphersystem/icons/items/ability.svg",
+  "effects": [],
+  "folder": null,
+  "sort": 0,
+  "flags": {
+    "core": {
+      "sourceId": "Compendium.drsc-es-compendio-foundry.abilities.1CjsEMTtfnvL1CeJ"
+    }
+  },
+  "system": {
+    "version": 2,
+    "description": "<p>Te vuelves invisible durante un breve periodo de tiempo. Mientras eres invisible, tienes un recurso en las tareas de sigilo y de Defensa por Velocidad. La invisibilidad termina al final de tu siguiente turno, o si haces algo que revele tu presencia o posición -atacando, usando una capacidad, moviendo un objeto grande, etc. Acción.</p>",
+    "archived": false,
+    "favorite": false,
+    "settings": {
+      "rollButton": {
+        "pool": "Pool",
+        "skill": "Practiced",
+        "assets": 0,
+        "effort1": 0,
+        "effort2": 0,
+        "effort3": 0,
+        "stepModifier": "eased",
+        "additionalSteps": 0,
+        "additionalCost": 0,
+        "damage": 0,
+        "damagePerLOE": 3,
+        "teen": "",
+        "bonus": 0,
+        "macroUuid": "",
+        "macroExecuteAsGM": false
+      },
+      "general": {
+        "sorting": "Ability",
+        "spellTier": "low",
+        "unmaskedForm": "Mask"
+      }
+    },
+    "basic": {
+      "cost": "2",
+      "pool": "Intellect"
+    }
+  },
+  "ownership": {
+    "default": 0,
+    "k2TkElLx959B0lm5": 3
+  },
+  "_stats": {
+    "systemId": "cyphersystem",
+    "systemVersion": "2.0.0-a1",
+    "coreVersion": "12.328",
+    "createdTime": null,
+    "modifiedTime": 1664959726087,
+    "lastModifiedBy": "rLeavHPrdkq6xjNt",
+    "compendiumSource": "Compendium.drsc-es-compendio-foundry.abilities.1CjsEMTtfnvL1CeJ",
+    "duplicateSource": null
+  },
+  "_key": "!items!1CjsEMTtfnvL1CeJ"
+}

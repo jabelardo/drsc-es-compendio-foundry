@@ -1,0 +1,169 @@
+{
+  "name": "Minotáuro",
+  "type": "npc",
+  "img": "modules/drsc-es-compendio-foundry/img/tokens/monstrous-humanoid.webp",
+  "system": {
+    "version": 4,
+    "basic": {
+      "level": 4
+    },
+    "pools": {
+      "health": {
+        "value": 19,
+        "max": 19
+      }
+    },
+    "combat": {
+      "damage": 6,
+      "armor": 1
+    },
+    "description": "",
+    "notes": "<p>Los minotauros son toros-humanoides agresivos que disfrutan de la carne humana. Algunas leyendas dicen que el primer minotauro fue el resultado de la maldición de un dios, y otras sugieren que fue creado por un demonio, pero la verdad se pierde en la antigüedad. A los minotauros les importa poco la historia o su origen, prefieren cazar carne y enfrentarse entre ellos por el dominio y los trofeos. Los minotauros viven en pequeñas tribus de hasta una docena de adultos. Los minotauros solitarios son exiliados, los últimos supervivientes de su tribu o individuos más jóvenes que reclaman su propio territorio.</p><p><strong>Motivación:</strong> Alimentación (carne)</p><p><strong>Entorno:</strong> Cuevas, llanuras y laberintos</p><p><strong>Salud:</strong> 19</p><p><strong>Daño que inflige:</strong> 6 puntos</p><p><strong>Armadura:</strong> 1</p><p><strong>Movimiento:</strong> Corto</p><p><strong>Ajustes:</strong> Nivel 5 para caza y rastreo</p><p><strong>Combate:</strong> Los minotauros atacan con sus cuernos o utilizan armas grandes. Un minotauro puede cargar hasta una corta distancia y luego realizar un ataque, que inflige 3 puntos de daño adicionales.</p><p>A los minotauros les interesan los laberintos y espacios laberínticos y les gusta vagar por ellos, memorizando los caminos y encontrando buenos lugares para tender emboscadas. Dejan montones de equipo y tesoros inútiles de víctimas anteriores para atraer a la gente al laberinto y dar tiempo al minotauro a acorralar a su presa. En algunas ocasiones, uno de los minotauros de una tribu desarrolla poderes mágicos simples y es capaz de crear ilusiones de humo o niebla en un área de corta distancia, volverse invisible durante unos instantes o encantar armas para infligir heridas sangrantes.</p><p><strong>Interacción:</strong> Los minotauros pueden hablar, normalmente en su propia lengua o en otra lengua humanoide rudimentaria. Sin embargo, no suelen hablar con criaturas más débiles (como los humanos).</p><p><strong>Uso:</strong> Una banda errante de minotauros ha estado robando ganado de una aldea local y está dispuesta a empezar a cazar humanos. Un gladiador minotauro ha escapado de una arena subterránea secreta y acecha a sus presas en la ciudad. Algo acecha en un maizal laberíntico, sin dejar más que huesos y manchas de sangre.</p><p><strong>Botín:</strong> A los minotauros no les sirven de mucho el dinero, pero guardan algunos trofeos pequeños, como dados de marfil, gemas o joyas sencillas. El minotauro más poderoso de la tribu puede tener un Cypher o incluso un arma magistral.</p><blockquote><p><strong>Intromisión del DJ:</strong> Un minotauro destroza una pared cercana, haciendo que parte del techo se derrumbe sobre uno o más personajes, infligiendo 6 puntos de daño y atrapándolos hasta que puedan escapar de los escombros. Un minotauro agarra a un personaje, que puede resistirse con una tirada de Defensa por Vigor o Velocidad; si falla, el minotauro se lo lleva hasta una corta distancia y desaparece (detrás de un obstáculo, en un laberinto o en algún otro escondite).</p></blockquote><h6>Minotauro, el [Minotaur, the]</h6><p>El minotauro más famoso es el Minotauro, la bestia singular de la que descienden todos los mitos de minotauros menores. Producto de una unión maldita entre un humano y un toro, el Minotauro es monstruoso, y sólo la carne de las personas puede alimentarlo. Suele estar perdido en un laberinto creado para contenerlo. Pero de vez en cuando se libera para cazar en el resto del mundo antes de que el laberinto lo atrape de nuevo. Algunos semidioses afirman haber matado al Minotauro, pero éste siempre regresa.</p><p><strong>Motivación:</strong> Alimentación (carne)</p><p><strong>Entorno:</strong> Normalmente en laberintos mitológicos, pero a veces metafóricos</p><p><strong>Salud:</strong> 33</p><p><strong>Daño que inflige:</strong> 10 puntos</p><p><strong>Armadura:</strong> 3</p><p><strong>Movimiento:</strong> Corto</p><p><strong>Ajustes:</strong> Romper barreras a nivel 9</p><p><strong>Combate:</strong> El Minotauro ataca corneando a los enemigos con sus cuernos, infligiendo 10 puntos de daño con un ataque exitoso. Si el Minotauro carga a corta distancia, puede atacar como parte de la misma acción e infligir 5 puntos de daño adicional.</p><p>El Minotauro está atrapado por el laberinto, pero también forma parte de él. Cuando un personaje ataca Cuando un personaje ataca al Minotauro, debe tener éxito en una tarea de Defensa por Intelecto o ser reclamado por el propio laberinto hasta que pueda escapar con una tarea de Intelecto de dificultad 7 con éxito. Aquellos que son reclamados por el laberinto parecen desaparecer y se encuentran vagando por un oscuro laberinto. Una vez que un personaje escapa con éxito, deja de ser reclamado por el laberinto durante varios días.</p><p>Si muere, el cuerpo del Minotauro es reclamado por el laberinto. Treinta y tres días después, el Minotauro resucita.</p><p><strong>Interacción:</strong> El Minotauro puede hablar, pero normalmente decide no hacerlo. Es beligerante y cruel, y siempre está hambriento.</p><p><strong>Uso:</strong> El Minotauro ha escapado del laberinto y ahora vaga por las estrechas calles de una metrópolis, tratando los sinuosos callejones y retorcidas carreteras como su nuevo laberinto.</p><blockquote><p><strong>Intromisión del DJ:</strong> El Minotauro choca contra la pared, haciendo que una sección del túnel o pasillo se derrumbe sobre el personaje(s), infligiendo 10 puntos de daño y atrapándolos hasta que puedan escapar de los escombros.</p></blockquote>",
+    "settings": {
+      "general": {
+        "initiativeBonus": 0,
+        "hideArchive": false
+      },
+      "equipment": {
+        "ammo": {
+          "active": false
+        },
+        "attacks": {
+          "active": false
+        },
+        "armor": {
+          "active": false
+        },
+        "cyphers": {
+          "active": false,
+          "label": ""
+        },
+        "artifacts": {
+          "active": false,
+          "label": ""
+        },
+        "oddities": {
+          "active": false,
+          "label": ""
+        },
+        "materials": {
+          "active": false,
+          "label": ""
+        }
+      }
+    }
+  },
+  "prototypeToken": {
+    "name": "Minotáuro",
+    "displayName": 50,
+    "actorLink": false,
+    "texture": {
+      "src": "modules/drsc-es-compendio-foundry/img/tokens/monstrous-humanoid.webp",
+      "scaleX": 1,
+      "scaleY": 1,
+      "offsetX": 0,
+      "offsetY": 0,
+      "rotation": 0,
+      "tint": "#ffffff",
+      "anchorX": 0.5,
+      "anchorY": 0.5,
+      "fit": "contain",
+      "alphaThreshold": 0.75
+    },
+    "width": 1,
+    "height": 1,
+    "lockRotation": false,
+    "rotation": 0,
+    "alpha": 1,
+    "disposition": -1,
+    "displayBars": 20,
+    "bar1": {
+      "attribute": "pools.health"
+    },
+    "bar2": {
+      "attribute": "basic.level"
+    },
+    "light": {
+      "alpha": 0.5,
+      "angle": 360,
+      "bright": 0,
+      "color": null,
+      "coloration": 1,
+      "dim": 0,
+      "attenuation": 0.5,
+      "luminosity": 0.5,
+      "saturation": 0,
+      "contrast": 0,
+      "shadows": 0,
+      "animation": {
+        "type": null,
+        "speed": 5,
+        "intensity": 5,
+        "reverse": false
+      },
+      "darkness": {
+        "min": 0,
+        "max": 1
+      },
+      "negative": false,
+      "priority": 0
+    },
+    "sight": {
+      "enabled": false,
+      "range": 0,
+      "angle": 360,
+      "visionMode": "basic",
+      "color": null,
+      "attenuation": 0.1,
+      "brightness": 0,
+      "saturation": 0,
+      "contrast": 0
+    },
+    "detectionModes": [],
+    "flags": {},
+    "randomImg": false,
+    "appendNumber": false,
+    "prependAdjective": false,
+    "hexagonalShape": 0,
+    "occludable": {
+      "radius": 0
+    },
+    "ring": {
+      "enabled": false,
+      "colors": {
+        "ring": null,
+        "background": null
+      },
+      "effects": 1,
+      "subject": {
+        "scale": 1,
+        "texture": null
+      }
+    }
+  },
+  "items": [],
+  "effects": [],
+  "ownership": {
+    "default": 0,
+    "yThCrv1jSfPXOC2U": 3
+  },
+  "flags": {
+    "core": {
+      "sourceId": "Actor.w7xgJKUUUwwHjA84"
+    }
+  },
+  "_stats": {
+    "systemId": "cyphersystem",
+    "systemVersion": "2.11.1",
+    "coreVersion": "12.331",
+    "createdTime": 1676286173284,
+    "modifiedTime": 1744893077141,
+    "lastModifiedBy": "8a7UeBuE2Te4Qbf0",
+    "compendiumSource": "Actor.w7xgJKUUUwwHjA84",
+    "duplicateSource": null
+  },
+  "folder": null,
+  "sort": 10400000,
+  "_id": "TAoB5iG59oAv3uFC",
+  "_key": "!actors!TAoB5iG59oAv3uFC"
+}

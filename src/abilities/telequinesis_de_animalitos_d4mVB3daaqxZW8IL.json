@@ -1,0 +1,60 @@
+{
+  "type": "ability",
+  "name": "Telequinesis de animalitos",
+  "img": "systems/cyphersystem/icons/items/ability.svg",
+  "system": {
+    "version": 2,
+    "description": "<p>Mueves telequinéticamente una criatura pequeña (no más grande que un perro mediano) una distancia inmediata en la dirección que quieras. Debes poder ver a la criatura, que debe ser de tu tamaño o más pequeña, no debe estar sujeta a nada y debe estar a corto alcance. La criatura llega sana y salva al lugar que elijas, sin ningún impulso residual. Si la criatura te conoce y tienes una mano libre, puedes agarrarla automáticamente como parte de la acción de usar esta capacidad. Esta capacidad carece del control fino necesario para mover algo a gran velocidad, así que en la mayoría de las situaciones se usa para sacar a un animal (como una mascota) de un lugar peligroso o inoportuno. Por ejemplo, podrías sacar sin peligro a un gato asustado de debajo de una cama, rescatar a un cachorro de una alcantarilla o reubicar a un pájaro salvaje que se ha metido en tu casa. Acción.</p>",
+    "archived": false,
+    "favorite": false,
+    "settings": {
+      "rollButton": {
+        "pool": "Pool",
+        "skill": "Practiced",
+        "assets": "0",
+        "effort1": "0",
+        "effort2": "0",
+        "effort3": "0",
+        "stepModifier": "eased",
+        "additionalSteps": 0,
+        "additionalCost": 0,
+        "damage": 0,
+        "damagePerLOE": 3,
+        "teen": "",
+        "bonus": 0,
+        "macroUuid": "",
+        "macroExecuteAsGM": false
+      },
+      "general": {
+        "sorting": "Ability",
+        "spellTier": "low",
+        "unmaskedForm": "Mask"
+      }
+    },
+    "basic": {
+      "cost": "1",
+      "pool": "Intellect"
+    }
+  },
+  "effects": [],
+  "folder": null,
+  "flags": {},
+  "_stats": {
+    "compendiumSource": null,
+    "duplicateSource": null,
+    "coreVersion": "12.331",
+    "systemId": "cyphersystem",
+    "systemVersion": "3.1.1",
+    "createdTime": 1728663366998,
+    "modifiedTime": 1728663366998,
+    "lastModifiedBy": "8a7UeBuE2Te4Qbf0"
+  },
+  "_id": "d4mVB3daaqxZW8IL",
+  "sort": 6600000,
+  "ownership": {
+    "default": 0,
+    "Y5l4os2gH4UB8COB": 3,
+    "8a7UeBuE2Te4Qbf0": 3
+  },
+  "_key": "!items!d4mVB3daaqxZW8IL"
+}

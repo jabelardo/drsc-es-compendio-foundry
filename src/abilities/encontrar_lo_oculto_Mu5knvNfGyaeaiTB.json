@@ -1,0 +1,63 @@
+{
+  "_id": "Mu5knvNfGyaeaiTB",
+  "name": "Encontrar lo oculto",
+  "type": "ability",
+  "img": "systems/cyphersystem/icons/items/ability.svg",
+  "effects": [],
+  "folder": null,
+  "sort": 0,
+  "flags": {
+    "core": {
+      "sourceId": "Compendium.drsc-es-compendio-foundry.abilities.Mu5knvNfGyaeaiTB"
+    }
+  },
+  "system": {
+    "version": 2,
+    "description": "<p>Ves los rastros de los objetos mientras se mueven por el espacio y el tiempo. Puedes sentir la distancia y la dirección de cualquier objeto inanimado específico que hayas tocado alguna vez. Esto requiere desde una acción hasta horas de concentración, dependiendo de lo que el DJ considere apropiado debido al tiempo, la distancia u otras circunstancias atenuantes. Sin embargo, no sabes de antemano cuánto tiempo te llevará. Si utilizas al menos dos niveles de Esfuerzo, una vez que hayas establecido la distancia y la dirección, permanecerás en contacto con el objeto durante una hora por cada nivel de Esfuerzo utilizado. Así, si se mueve, eres consciente de su nueva posición. Acción para iniciar; acción cada ronda para concentrarse.</p>",
+    "archived": false,
+    "favorite": false,
+    "settings": {
+      "rollButton": {
+        "pool": "Pool",
+        "skill": "Practiced",
+        "assets": 0,
+        "effort1": 0,
+        "effort2": 0,
+        "effort3": 0,
+        "stepModifier": "eased",
+        "additionalSteps": 0,
+        "additionalCost": 0,
+        "damage": 0,
+        "damagePerLOE": 3,
+        "teen": "",
+        "bonus": 0,
+        "macroUuid": "",
+        "macroExecuteAsGM": false
+      },
+      "general": {
+        "sorting": "Ability",
+        "spellTier": "low",
+        "unmaskedForm": "Mask"
+      }
+    },
+    "basic": {
+      "cost": "4+",
+      "pool": "Intellect"
+    }
+  },
+  "ownership": {
+    "default": 0,
+    "k2TkElLx959B0lm5": 3
+  },
+  "_stats": {
+    "systemId": "cyphersystem",
+    "systemVersion": "2.0.0-a1",
+    "coreVersion": "12.328",
+    "createdTime": null,
+    "modifiedTime": 1664959718119,
+    "lastModifiedBy": "rLeavHPrdkq6xjNt",
+    "compendiumSource": "Compendium.drsc-es-compendio-foundry.abilities.Mu5knvNfGyaeaiTB",
+    "duplicateSource": null
+  },
+  "_key": "!items!Mu5knvNfGyaeaiTB"
+}

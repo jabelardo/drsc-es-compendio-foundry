@@ -1,0 +1,41 @@
+{
+  "name": "Es un mago del volante",
+  "_id": "qN3AsYqvaYaeOKha",
+  "folder": null,
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {},
+  "categories": [],
+  "_key": "!journal!qN3AsYqvaYaeOKha",
+  "pages": [
+    {
+      "name": "Es un mago del volante",
+      "type": "text",
+      "_id": "nurFva1P1aLyXXYg",
+      "sort": 0,
+      "title": {
+        "show": true,
+        "level": 1
+      },
+      "image": {},
+      "text": {
+        "format": 1,
+        "content": "<p>@focus</p><p>@UUID[Compendium.drsc-es-compendio-foundry.cypher-journals.JournalEntry.HU5p27cbP2MeMvJY.JournalEntryPage.y8zv2SrlGVsey9jZ]{Es un mago del volante}</p><p>Tu habilidad al volante es legendaria: combinas talento natural y magia especializada para hacer acrobacias y trucos imposibles para la gente corriente. Nada supera la sensación del viento en el pelo, salvo quizá el intenso ronroneo de un motor bien ajustado y potenciado con hechicería. Te encanta llevarte (y llevar a tu vehículo) al límite, aunque sea peligroso: mejor morir siendo una leyenda que vivir una vida larga y aburrida conduciendo algo soso. Te gusta llamar la atención, así que sueles llevar ropa elegante, gafas de sol con estilo y joyas al borde de lo hortera, pero nunca nada que interfiera con tu capacidad para controlar un automóvil o lanzar un hechizo.</p><p><strong>Equipo adicional:</strong> Un automóvil razonablemente rápido.</p><p><strong>Conexión:</strong> Elige una de las siguientes, o una de las @UUID[Compendium.drsc-es-compendio-foundry.cypher-journals.JournalEntry.HU5p27cbP2MeMvJY.JournalEntryPage.j3jT3E4N9w3FCeaw]{conexiones del rasgo}.</p><p>1. Elige a otro PJ. Para devolverle un favor que te hizo hace un tiempo, le prometiste llevarlo a algún sitio. Todavía no te lo ha pedido.</p><p>2. Elige a otro PJ. Una vez fuiste su conductor de huida, quizá por algo delictivo, por una acrobacia con el automóvil para un vídeo viral o para escapar de una mala situación.</p><p>3. Elige a otro PJ. Sabes que una vez tuvo un accidente de tráfico muy grave que dejó el vehículo destrozado, pero que por algún motivo no sufrió ni un rasguño.</p><p>4. Elige a otro PJ. Antes se relacionaba con alguien que intentaba darte caza, pero hace tiempo que no tiene contacto con esa persona.</p><p>@ability @Compendium[drsc-es-compendio-foundry.abilities.DCuOpij3sNomBe1a] @tier 1</p><p>@ability @Compendium[drsc-es-compendio-foundry.abilities.4y96xgqdDcuwSqMu] @tier 2</p><p>@ability @Compendium[drsc-es-compendio-foundry.abilities.IJNz3PkjCh4pcRtq] @tier 2</p><p>Elige uno de:</p><p>@ability @Compendium[drsc-es-compendio-foundry.abilities.hQx9SoUhY6jzUeTW] @tier 3</p><p>@ability @Compendium[drsc-es-compendio-foundry.abilities.OCirKOSHOIUWCZs2] @tier 3</p><p>@ability @Compendium[drsc-es-compendio-foundry.abilities.7GsuhcRTpDX0d1em] @tier 4</p><p>@ability @Compendium[drsc-es-compendio-foundry.abilities.S5tZRYQRCK3WVjKt] @tier 5</p><p>Elige uno de:</p><p>@ability @Compendium[drsc-es-compendio-foundry.abilities.PV6UXPMIoJoo3qW2] @tier 6</p><p>@ability @Compendium[drsc-es-compendio-foundry.abilities.qKDngpAWNEzhdRj5] @tier 6</p>",
+        "markdown": ""
+      },
+      "video": {
+        "controls": true,
+        "volume": 0.5
+      },
+      "src": null,
+      "system": {},
+      "ownership": {
+        "default": -1
+      },
+      "flags": {},
+      "_key": "!journal.pages!qN3AsYqvaYaeOKha.nurFva1P1aLyXXYg"
+    }
+  ]
+}

@@ -1,0 +1,41 @@
+{
+  "name": "Aspecto de Combate",
+  "_id": "cTWvaXkTRvrA9F01",
+  "folder": null,
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {},
+  "categories": [],
+  "_key": "!journal!cTWvaXkTRvrA9F01",
+  "pages": [
+    {
+      "name": "Aspecto de Combate",
+      "type": "text",
+      "_id": "IPswP8jjBaOhdhGH",
+      "sort": 0,
+      "title": {
+        "show": true,
+        "level": 1
+      },
+      "image": {},
+      "text": {
+        "format": 1,
+        "content": "<p>@additional</p><p>@UUID[Compendium.drsc-es-compendio-foundry.cypher-journals.JournalEntry.nljou9QFHTRpm5EJ.JournalEntryPage.T36znYXBqoUaxiBB]{Aspecto de Combate}</p><p>El aspecto de combate hace que un personaje sea más marcial. Un Orador con aspecto de combate en una ambientación de fantasía sería un bardo de batalla. Un Explorador con aspecto de combate en un juego histórico podría ser un pirata. Un Adepto con aspecto de combate en una ambientación de ciencia ficción podría ser un veterano de mil guerras psíquicas.</p><h2>Capacidades de combate de primer rango</h2><p>@ability @Compendium[drsc-es-compendio-foundry.abilities.o2ZDoteWQsFsqTJr] @tier 1</p><p>@ability @Compendium[drsc-es-compendio-foundry.abilities.NhijFGxYepJtaa0r] @tier 1</p><p>@ability @Compendium[drsc-es-compendio-foundry.abilities.UyQTRi5ZwWU5tMO0] @tier 1</p><h2>Capacidades de combate de segundo rango</h2><p>@ability @Compendium[drsc-es-compendio-foundry.abilities.2x7nMe9ZGp3VjI8B] @tier 2</p><p>@ability @Compendium[drsc-es-compendio-foundry.abilities.uatcX3o1oB2Stc4u] @tier 2</p><p>@ability @Compendium[drsc-es-compendio-foundry.abilities.wyUQ3Atl3V1ItCFH] @tier 2</p><h2>Capacidades de combate de tercer rango</h2><p>@ability @Compendium[drsc-es-compendio-foundry.abilities.36nlDXhOP5e5dfns] @tier 3</p><p>@ability @Compendium[drsc-es-compendio-foundry.abilities.CtRvLxfUlCynJv1B] @tier 3</p><p>@ability @Compendium[drsc-es-compendio-foundry.abilities.HHQzosgWahaIYPwk] @tier 3</p><p>@ability @Compendium[drsc-es-compendio-foundry.abilities.yl2zo179wXZW5Xxc] @tier 3</p><h2>Capacidades de combate de cuarto rango</h2><p>@ability @Compendium[drsc-es-compendio-foundry.abilities.lwJAowJa4eKlcDjb] @tier 4</p><p>@ability @Compendium[drsc-es-compendio-foundry.abilities.73miZT5kYFyxnPOT] @tier 4</p><p>@ability @Compendium[drsc-es-compendio-foundry.abilities.gNRMG3mJTzWaCGph] @tier 4</p><p>@ability @Compendium[drsc-es-compendio-foundry.abilities.Rr4oB1lUzuzFHNHQ] @tier 4</p><p>@ability @Compendium[drsc-es-compendio-foundry.abilities.YIzrA5i8eBSPMFzj] @tier 4</p><h2>Capacidades de combate de quinto rango</h2><p>@ability @Compendium[drsc-es-compendio-foundry.abilities.GlXd4oFI9Fqq3rAX] @tier 5</p><p>@ability @Compendium[drsc-es-compendio-foundry.abilities.S9QxUr8u2gtwY7ya] @tier 5</p><p>@ability @Compendium[drsc-es-compendio-foundry.abilities.AmZDmnmP7CxSSN4h] @tier 5</p><h2>Capacidades de combate de sexto rango</h2><p>@ability @Compendium[drsc-es-compendio-foundry.abilities.oroWEBbp3cvrYwH9] @tier 6</p><p>@ability @Compendium[drsc-es-compendio-foundry.abilities.LTqgcoprvBF2ZkdH] @tier 6</p><p>@ability @Compendium[drsc-es-compendio-foundry.abilities.4k5JFV78A5SiPjFo] @tier 6</p>",
+        "markdown": ""
+      },
+      "video": {
+        "controls": true,
+        "volume": 0.5
+      },
+      "src": null,
+      "system": {},
+      "ownership": {
+        "default": -1
+      },
+      "flags": {},
+      "_key": "!journal.pages!cTWvaXkTRvrA9F01.IPswP8jjBaOhdhGH"
+    }
+  ]
+}

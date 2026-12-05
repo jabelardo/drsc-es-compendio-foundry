@@ -1,0 +1,44 @@
+{
+  "folder": "4rw4pMmZFp5elvM5",
+  "name": "Detonación (priónica)",
+  "type": "cypher",
+  "img": "systems/cyphersystem/icons/items/cypher.svg",
+  "system": {
+    "version": 2,
+    "description": "<p><strong>Nivel:</strong> 1d6 + 2</p><p><strong>Efecto:</strong> Proyecta un pequeño explosivo físico hasta una larga distancia que estalla en un radio inmediato e inflige un daño igual al nivel del Cypher. Si impacta, el tejido vivo de los objetivos cuyo nivel sea inferior al del Cypher empieza a deshacerse por una reacción en cadena de desplegamiento de priones. Esos objetivos sufren un daño igual al nivel del Cypher en la primera ronda y después 1 punto de daño en cada ronda siguiente, hasta que sólo queda un fluido rosa y turbio. Los PJs pueden hacer una tirada de Defensa por Vigor cada ronda para poner fin al efecto; dos tiradas de Defensa con éxito detienen la reacción en cadena. Los PNJs cuyo nivel sea igual o superior al del Cypher sólo sufren el daño del Cypher durante una ronda.</p>",
+    "archived": false,
+    "favorite": false,
+    "basic": {
+      "level": "1d6 + 2",
+      "type": [
+        2,
+        0
+      ],
+      "identified": true
+    },
+    "settings": {
+      "general": {
+        "nameUnidentified": ""
+      }
+    }
+  },
+  "effects": [],
+  "ownership": {
+    "default": 0,
+    "8a7UeBuE2Te4Qbf0": 3
+  },
+  "flags": {},
+  "_stats": {
+    "compendiumSource": null,
+    "duplicateSource": null,
+    "coreVersion": "12.331",
+    "systemId": "cyphersystem",
+    "systemVersion": "3.0.0",
+    "createdTime": 1725173986110,
+    "modifiedTime": 1725173994411,
+    "lastModifiedBy": "8a7UeBuE2Te4Qbf0"
+  },
+  "_id": "Xbwy0KlpvX8wUxTD",
+  "sort": 100000,
+  "_key": "!items!Xbwy0KlpvX8wUxTD"
+}

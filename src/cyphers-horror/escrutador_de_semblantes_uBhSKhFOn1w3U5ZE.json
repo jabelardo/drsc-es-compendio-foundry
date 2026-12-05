@@ -1,0 +1,44 @@
+{
+  "name": "Escrutador de semblantes",
+  "type": "cypher",
+  "img": "systems/cyphersystem/icons/items/cypher.svg",
+  "system": {
+    "version": 2,
+    "description": "<p><strong>Nivel:</strong> 1d6 + 2</p><p><strong>Aspecto:</strong> Dispositivo, cristal, inyección o píldora</p><p><strong>Efecto:</strong> Otorga al usuario una capacidad aumentada para ver a las personas y criaturas disfrazadas por lo que realmente son. Las tareas para ver a través de disfraces convencionales (maquillaje, prótesis, pelucas, etc.) se alivian en tres grados. Si el disfraz es un cambio completo, como una ilusión de cuerpo entero, una proyección mental o un holograma, el usuario puede ver a través de él automáticamente si el nivel del disfraz es inferior al nivel del Cypher. El Cypher dura una hora.</p>",
+    "archived": false,
+    "favorite": false,
+    "basic": {
+      "level": "1d6+2",
+      "type": [
+        2,
+        1
+      ],
+      "identified": true
+    },
+    "settings": {
+      "general": {
+        "nameUnidentified": ""
+      }
+    }
+  },
+  "effects": [],
+  "flags": {},
+  "_stats": {
+    "systemId": "cyphersystem",
+    "systemVersion": "3.0.0",
+    "coreVersion": "12.330",
+    "createdTime": 1683654941877,
+    "modifiedTime": 1723472926968,
+    "lastModifiedBy": "8a7UeBuE2Te4Qbf0",
+    "compendiumSource": null,
+    "duplicateSource": null
+  },
+  "_id": "uBhSKhFOn1w3U5ZE",
+  "folder": null,
+  "sort": 0,
+  "ownership": {
+    "default": 0,
+    "yThCrv1jSfPXOC2U": 3
+  },
+  "_key": "!items!uBhSKhFOn1w3U5ZE"
+}

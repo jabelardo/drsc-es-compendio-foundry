@@ -1,0 +1,41 @@
+{
+  "name": "Trabaja el sistema",
+  "_id": "AJldC3myikSr2bEp",
+  "folder": null,
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {},
+  "categories": [],
+  "_key": "!journal!AJldC3myikSr2bEp",
+  "pages": [
+    {
+      "name": "Trabaja el sistema",
+      "type": "text",
+      "_id": "P0PmdLI6hWA8JMhh",
+      "sort": 0,
+      "title": {
+        "show": true,
+        "level": 1
+      },
+      "image": {},
+      "text": {
+        "format": 1,
+        "content": "<p>@focus</p><p>@UUID[Compendium.drsc-es-compendio-foundry.cypher-journals.JournalEntry.HU5p27cbP2MeMvJY.JournalEntryPage.EwI28WxPrjTpubGV]{Trabaja el sistema}</p><p>Puede explotar los defectos de los sistemas artificiales, incluyendo, códigos informáticos.</p><p>@ability @Compendium[drsc-es-compendio-foundry.abilities.0V2NE0905wwYPRVo] @tier 1</p><p>@ability @Compendium[drsc-es-compendio-foundry.abilities.JkiG6hpsfj1h6XRR] @tier 1</p><p>@ability @Compendium[drsc-es-compendio-foundry.abilities.2CekF2lqwNrMyio0] @tier 2</p><p>Elige uno de:</p><p>@ability @Compendium[drsc-es-compendio-foundry.abilities.TmDavAL4vDxKjLBK] @tier 3</p><p>@ability @Compendium[drsc-es-compendio-foundry.abilities.HHQzosgWahaIYPwk] @tier 3</p><p>@ability @Compendium[drsc-es-compendio-foundry.abilities.1fYBYD1EfA5z1NFl] @tier 4</p><p>@ability @Compendium[drsc-es-compendio-foundry.abilities.jTiOQKW2QtXK8dmF] @tier 5</p><p>Elige uno de:</p><p>@ability @Compendium[drsc-es-compendio-foundry.abilities.HUVY2MA2CBegFhLY] @tier 6</p><p>@ability @Compendium[drsc-es-compendio-foundry.abilities.4necR0YTsaij4ojD] @tier 6</p>",
+        "markdown": ""
+      },
+      "video": {
+        "controls": true,
+        "volume": 0.5
+      },
+      "src": null,
+      "system": {},
+      "ownership": {
+        "default": -1
+      },
+      "flags": {},
+      "_key": "!journal.pages!AJldC3myikSr2bEp.P0PmdLI6hWA8JMhh"
+    }
+  ]
+}

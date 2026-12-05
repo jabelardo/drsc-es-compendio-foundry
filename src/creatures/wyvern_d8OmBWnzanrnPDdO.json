@@ -1,0 +1,169 @@
+{
+  "name": "Wyvern",
+  "type": "npc",
+  "img": "modules/drsc-es-compendio-foundry/img/tokens/dragon.webp",
+  "system": {
+    "version": 4,
+    "basic": {
+      "level": 6
+    },
+    "pools": {
+      "health": {
+        "value": 35,
+        "max": 35
+      }
+    },
+    "combat": {
+      "damage": 5,
+      "armor": 1
+    },
+    "description": "",
+    "notes": "<p>Los wyverns son primos menores agresivos de los dragones. Su cuerpo es del tamaño de un caballo pesado, pero su envergadura les hace parecer mucho más grandes. Al carecer del aliento de fuego de los dragones u otras habilidades mágicas, los wyverns confían en su fuerte vuelo y su mortífero aguijón para atrapar y matar a sus presas, normalmente humanoides o animales grandes. Los wyverns tienen cuatro extremidades: dos patas que utilizan para caminar torpemente y dos brazos-ala que utilizan para volar y mantener el equilibrio.</p><p><strong>Motivación:</strong> Alimentación (carne)</p><p><strong>Entorno:</strong> Montañas, colinas y llanuras donde abundan las presas grandes.</p><p><strong>Salud:</strong> 35</p><p><strong>Daño que inflige:</strong> 5 puntos</p><p><strong>Armadura:</strong> 1</p><p><strong>Movimiento:</strong> Corto; largo al volar</p><p><strong>Ajustes:</strong> Nivel 7 para percepción; nivel 5 para Defensa por Velocidad debido al tamaño</p><p><strong>Combate:</strong> Los wyverns prefieren atacar desde el aire, desplazándose hasta una corta distancia y realizando tres ataques (mordisco, aguijón venenoso, garras) como acción. Si un wyvern tiene que luchar en el suelo, sólo puede atacar con su mordisco y su aguijón en su turno.</p><p>El aguijón inyecta veneno, infligiendo 5 puntos adicionales de daño por Velocidad (ignora Armadura) si el oponente falla una tirada de Defensa por Vigor. Como el wyvern caza principalmente por hambre, suele centrar sus ataques en una sola criatura, debilitando a la presa para que el wyvern pueda llevársela y comer en paz.</p><p><strong>Interacción:</strong> Los wyverns carecen de la inteligencia de los verdaderos dragones. Son animales relativamente inteligentes (a la altura de grandes reptiles como los cocodrilos), pero pueden distraerse con presas fáciles. Permitir que uno atrape a un cerdo, poni o caballo de montar puede dar a los personajes tiempo suficiente para alejarse con seguridad.</p><p><strong>Uso:</strong> Se sabe que los wyverns hambrientos se abalanzan y se llevan ganado y viajeros cerca de un camino o campo concreto. Una banda de astutos bandidos ha conseguido entrenar a un par de wyverns como monturas y utilizarlos como caballería voladora para sus tropas en tierra.</p><p><strong>Botín:</strong> Los wyverns no coleccionan tesoros, pero en su nido puede haber algunos Cyphers de víctimas anteriores. Si se extrae con cuidado, una glándula de veneno intacta de un wyvern muerto puede usarse para envenenar un arma (si se vende, equivale a un objeto caro).</p><blockquote><p><strong>Intromisión del DJ:</strong> Como parte de su ataque, el wyvern agarra al personaje y vuela a corta distancia. El personaje puede escapar con una tirada de Defensa por Vigor o Velocidad (lo que probablemente significa que cae al suelo y aterriza boca abajo). El wyvern utiliza un ala o su cola para golpear al personaje, que sale despedido a corta distancia y cae prono.</p></blockquote>",
+    "settings": {
+      "general": {
+        "initiativeBonus": 0,
+        "hideArchive": false
+      },
+      "equipment": {
+        "ammo": {
+          "active": false
+        },
+        "attacks": {
+          "active": false
+        },
+        "armor": {
+          "active": false
+        },
+        "cyphers": {
+          "active": false,
+          "label": ""
+        },
+        "artifacts": {
+          "active": false,
+          "label": ""
+        },
+        "oddities": {
+          "active": false,
+          "label": ""
+        },
+        "materials": {
+          "active": false,
+          "label": ""
+        }
+      }
+    }
+  },
+  "prototypeToken": {
+    "name": "Wyvern",
+    "displayName": 50,
+    "actorLink": false,
+    "texture": {
+      "src": "modules/drsc-es-compendio-foundry/img/tokens/dragon.webp",
+      "scaleX": 1,
+      "scaleY": 1,
+      "offsetX": 0,
+      "offsetY": 0,
+      "rotation": 0,
+      "tint": "#ffffff",
+      "anchorX": 0.5,
+      "anchorY": 0.5,
+      "fit": "contain",
+      "alphaThreshold": 0.75
+    },
+    "width": 1,
+    "height": 1,
+    "lockRotation": false,
+    "rotation": 0,
+    "alpha": 1,
+    "disposition": -1,
+    "displayBars": 20,
+    "bar1": {
+      "attribute": "pools.health"
+    },
+    "bar2": {
+      "attribute": "basic.level"
+    },
+    "light": {
+      "alpha": 0.5,
+      "angle": 360,
+      "bright": 0,
+      "color": null,
+      "coloration": 1,
+      "dim": 0,
+      "attenuation": 0.5,
+      "luminosity": 0.5,
+      "saturation": 0,
+      "contrast": 0,
+      "shadows": 0,
+      "animation": {
+        "type": null,
+        "speed": 5,
+        "intensity": 5,
+        "reverse": false
+      },
+      "darkness": {
+        "min": 0,
+        "max": 1
+      },
+      "negative": false,
+      "priority": 0
+    },
+    "sight": {
+      "enabled": false,
+      "range": 0,
+      "angle": 360,
+      "visionMode": "basic",
+      "color": null,
+      "attenuation": 0.1,
+      "brightness": 0,
+      "saturation": 0,
+      "contrast": 0
+    },
+    "detectionModes": [],
+    "flags": {},
+    "randomImg": false,
+    "appendNumber": false,
+    "prependAdjective": false,
+    "hexagonalShape": 0,
+    "occludable": {
+      "radius": 0
+    },
+    "ring": {
+      "enabled": false,
+      "colors": {
+        "ring": null,
+        "background": null
+      },
+      "effects": 1,
+      "subject": {
+        "scale": 1,
+        "texture": null
+      }
+    }
+  },
+  "items": [],
+  "effects": [],
+  "ownership": {
+    "default": 0,
+    "yThCrv1jSfPXOC2U": 3
+  },
+  "flags": {
+    "core": {
+      "sourceId": "Actor.N0Lp3M8bF1umY8nk"
+    }
+  },
+  "_stats": {
+    "systemId": "cyphersystem",
+    "systemVersion": "2.11.1",
+    "coreVersion": "12.331",
+    "createdTime": 1676288839780,
+    "modifiedTime": 1744894318333,
+    "lastModifiedBy": "8a7UeBuE2Te4Qbf0",
+    "compendiumSource": "Actor.N0Lp3M8bF1umY8nk",
+    "duplicateSource": null
+  },
+  "folder": null,
+  "sort": 12200000,
+  "_id": "d8OmBWnzanrnPDdO",
+  "_key": "!actors!d8OmBWnzanrnPDdO"
+}

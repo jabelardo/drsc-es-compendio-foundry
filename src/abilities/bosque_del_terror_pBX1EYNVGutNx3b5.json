@@ -1,0 +1,63 @@
+{
+  "name": "Bosque del terror",
+  "type": "ability",
+  "img": "systems/cyphersystem/icons/items/ability.svg",
+  "system": {
+    "version": 2,
+    "description": "<p>Manipulas el viento, la niebla y las sombras para encarnar el miedo primordial de los bosques misteriosos. Durante el siguiente minuto, obtienes un recurso en tareas de intimidación. Las criaturas a corto alcance pueden asustarse; haz una tirada de ataque de Intelecto por separado para cada criatura (si eres más grande de lo normal por usar @UUID[Compendium.drsc-es-compendio-foundry.abilities.Item.mAc6hl4jKLZz84VK]{Gran árbol} u otra fuente, estas tiradas se alivian). El éxito significa que quedan paralizados de miedo, sin moverse ni realizar acciones durante un minuto o hasta que sean atacados. Algunas criaturas sin mente pueden ser inmunes a este miedo. Acción.</p>",
+    "archived": false,
+    "favorite": false,
+    "settings": {
+      "rollButton": {
+        "pool": "Pool",
+        "skill": "Practiced",
+        "assets": "0",
+        "effort1": "0",
+        "effort2": "0",
+        "effort3": "0",
+        "stepModifier": "eased",
+        "additionalSteps": 0,
+        "additionalCost": 0,
+        "damage": 0,
+        "damagePerLOE": 3,
+        "teen": "",
+        "bonus": 0,
+        "macroUuid": "",
+        "macroExecuteAsGM": false
+      },
+      "general": {
+        "sorting": "Ability",
+        "spellTier": "low",
+        "unmaskedForm": "Mask"
+      }
+    },
+    "basic": {
+      "cost": "6",
+      "pool": "Intellect"
+    }
+  },
+  "effects": [],
+  "ownership": {
+    "default": 0,
+    "yThCrv1jSfPXOC2U": 3
+  },
+  "flags": {
+    "core": {
+      "sourceId": "Item.EQZdfNHTXHFectFr"
+    }
+  },
+  "_stats": {
+    "systemId": "cyphersystem",
+    "systemVersion": "2.3.0",
+    "coreVersion": "12.328",
+    "createdTime": 1676105954575,
+    "modifiedTime": 1676105977598,
+    "lastModifiedBy": "yThCrv1jSfPXOC2U",
+    "compendiumSource": "Item.EQZdfNHTXHFectFr",
+    "duplicateSource": null
+  },
+  "folder": null,
+  "sort": 0,
+  "_id": "pBX1EYNVGutNx3b5",
+  "_key": "!items!pBX1EYNVGutNx3b5"
+}

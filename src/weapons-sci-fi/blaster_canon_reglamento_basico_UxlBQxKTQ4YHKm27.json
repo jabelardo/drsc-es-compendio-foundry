@@ -1,0 +1,67 @@
+{
+  "name": "Blaster, cañón (reglamento básico)",
+  "type": "attack",
+  "img": "systems/cyphersystem/icons/items/attack.svg",
+  "effects": [],
+  "folder": "1mfD4NcUBNotKurs",
+  "flags": {},
+  "system": {
+    "version": 2,
+    "description": "<p><span style=\"font-family: Signika, sans-serif\">10 puntos de daño, 150 m [500 pies] de alcance, requiere un trípode y dos personas para operar</span></p>",
+    "archived": false,
+    "favorite": false,
+    "settings": {
+      "rollButton": {
+        "pool": "Pool",
+        "skill": "Practiced",
+        "assets": "0",
+        "effort1": "0",
+        "effort2": "0",
+        "effort3": "0",
+        "stepModifier": "eased",
+        "additionalSteps": 0,
+        "additionalCost": 0,
+        "damage": 0,
+        "damagePerLOE": 3,
+        "teen": "",
+        "bonus": 0,
+        "macroUuid": "",
+        "macroExecuteAsGM": false
+      },
+      "general": {
+        "unmaskedForm": "Mask"
+      },
+      "linkedItems": {
+        "ability": "",
+        "attack": "",
+        "skill": ""
+      }
+    },
+    "basic": {
+      "type": "heavy weapon",
+      "damage": 10,
+      "modifier": "eased",
+      "steps": 0,
+      "range": "500-foot (150 m) range",
+      "notes": "requiere un trípode y dos personas para operar",
+      "skillRating": "Practiced"
+    }
+  },
+  "ownership": {
+    "default": 0,
+    "8a7UeBuE2Te4Qbf0": 3
+  },
+  "_stats": {
+    "compendiumSource": null,
+    "duplicateSource": null,
+    "coreVersion": "12.330",
+    "systemId": "cyphersystem",
+    "systemVersion": "3.0.0",
+    "createdTime": 1723539151486,
+    "modifiedTime": 1723539151526,
+    "lastModifiedBy": "8a7UeBuE2Te4Qbf0"
+  },
+  "_id": "UxlBQxKTQ4YHKm27",
+  "sort": 200000,
+  "_key": "!items!UxlBQxKTQ4YHKm27"
+}

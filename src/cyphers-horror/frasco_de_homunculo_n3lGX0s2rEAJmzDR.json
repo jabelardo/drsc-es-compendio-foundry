@@ -1,0 +1,44 @@
+{
+  "name": "Frasco de homúnculo",
+  "type": "cypher",
+  "img": "systems/cyphersystem/icons/items/cypher.svg",
+  "system": {
+    "version": 2,
+    "description": "<p><strong>Nivel:</strong> 1d6 + 1</p><p><strong>Aspecto:</strong> Frasco alquímico ornamentado y opaco lleno de un fluido extraño</p><p><strong>Efecto:</strong> Para activar este Cypher, debes abrir el frasco, añadir unas gotas frescas de tu sangre (infligiéndote 1 punto de daño de Vigor), taparlo de nuevo y dejarlo solo durante un día. Cuando vuelvas a destapar el frasco, saldrá una criatura del tamaño de una mano llamada homúnculo; se parece vagamente a ti y te servirá durante un día por nivel de Cypher antes de disolverse en una sustancia viscosa inútil. Cada vez que le das una orden, debes hacer una tirada de Defensa por Intelecto contra ella; si fallas, queda libre para ignorar tus órdenes (pero puede fingir ser obediente para poder conspirar contra ti).</p><blockquote><p><strong>Homúnculo:</strong> nivel 2; nivel 3 para alquimia, todas las defensas y sigilo.</p></blockquote>",
+    "archived": false,
+    "favorite": false,
+    "basic": {
+      "level": "1d6+1",
+      "type": [
+        2,
+        1
+      ],
+      "identified": true
+    },
+    "settings": {
+      "general": {
+        "nameUnidentified": ""
+      }
+    }
+  },
+  "effects": [],
+  "flags": {},
+  "_stats": {
+    "systemId": "cyphersystem",
+    "systemVersion": "3.0.0",
+    "coreVersion": "12.330",
+    "createdTime": 1683651465735,
+    "modifiedTime": 1723472805788,
+    "lastModifiedBy": "8a7UeBuE2Te4Qbf0",
+    "compendiumSource": null,
+    "duplicateSource": null
+  },
+  "_id": "n3lGX0s2rEAJmzDR",
+  "folder": null,
+  "sort": 0,
+  "ownership": {
+    "default": 0,
+    "yThCrv1jSfPXOC2U": 3
+  },
+  "_key": "!items!n3lGX0s2rEAJmzDR"
+}

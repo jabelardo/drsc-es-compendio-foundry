@@ -1,0 +1,23 @@
+{
+  "name": "Mutaciones",
+  "sorting": "a",
+  "folder": "NV5YGw19yfPB1kTD",
+  "type": "RollTable",
+  "_id": "gdt026VFGyPB0bjs",
+  "description": "",
+  "sort": 100000,
+  "color": null,
+  "flags": {},
+  "_stats": {
+    "compendiumSource": null,
+    "duplicateSource": null,
+    "coreVersion": "12.330",
+    "systemId": "cyphersystem",
+    "systemVersion": "3.0.0",
+    "createdTime": 1722159639474,
+    "modifiedTime": 1725028668196,
+    "lastModifiedBy": "8a7UeBuE2Te4Qbf0"
+  },
+  "_key": "!folders!gdt026VFGyPB0bjs",
+  "img": null
+}

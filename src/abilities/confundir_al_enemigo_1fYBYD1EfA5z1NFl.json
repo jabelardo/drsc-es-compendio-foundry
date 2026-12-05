@@ -1,0 +1,63 @@
+{
+  "_id": "1fYBYD1EfA5z1NFl",
+  "name": "Confundir al enemigo",
+  "type": "ability",
+  "img": "systems/cyphersystem/icons/items/ability.svg",
+  "effects": [],
+  "folder": null,
+  "sort": 0,
+  "flags": {
+    "core": {
+      "sourceId": "Compendium.drsc-es-compendio-foundry.abilities.1fYBYD1EfA5z1NFl"
+    }
+  },
+  "system": {
+    "version": 2,
+    "description": "<p>Mediante una hábil maniobra de desvío que incluye una floritura de tu abrigo, agacharte en el momento justo o una estratagema similar, puedes intentar redirigir un ataque físico melé que de otro modo te golpearía. Cuando lo haces, el ataque desviado golpea a otra criatura que elijas dentro del alcance inmediato tuyo y del enemigo que te ataca. Esta capacidad es una tarea de dificultad 2 de Intelecto. Capacitador.</p>",
+    "archived": false,
+    "favorite": false,
+    "settings": {
+      "rollButton": {
+        "pool": "Pool",
+        "skill": "Practiced",
+        "assets": 0,
+        "effort1": 0,
+        "effort2": 0,
+        "effort3": 0,
+        "stepModifier": "eased",
+        "additionalSteps": 0,
+        "additionalCost": 0,
+        "damage": 0,
+        "damagePerLOE": 3,
+        "teen": "",
+        "bonus": 0,
+        "macroUuid": "",
+        "macroExecuteAsGM": false
+      },
+      "general": {
+        "sorting": "Ability",
+        "spellTier": "low",
+        "unmaskedForm": "Mask"
+      }
+    },
+    "basic": {
+      "cost": "4",
+      "pool": "Intellect"
+    }
+  },
+  "ownership": {
+    "default": 0,
+    "k2TkElLx959B0lm5": 3
+  },
+  "_stats": {
+    "systemId": "cyphersystem",
+    "systemVersion": "2.0.0-a1",
+    "coreVersion": "12.328",
+    "createdTime": null,
+    "modifiedTime": 1664959715387,
+    "lastModifiedBy": "rLeavHPrdkq6xjNt",
+    "compendiumSource": "Compendium.drsc-es-compendio-foundry.abilities.1fYBYD1EfA5z1NFl",
+    "duplicateSource": null
+  },
+  "_key": "!items!1fYBYD1EfA5z1NFl"
+}

@@ -1,0 +1,41 @@
+{
+  "name": "Cruel",
+  "_id": "XOhyBppfCNcdiAUv",
+  "folder": null,
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {},
+  "categories": [],
+  "_key": "!journal!XOhyBppfCNcdiAUv",
+  "pages": [
+    {
+      "name": "Cruel",
+      "type": "text",
+      "_id": "HRXyWSINEq88jrPG",
+      "sort": 0,
+      "title": {
+        "show": true,
+        "level": 1
+      },
+      "image": {},
+      "text": {
+        "format": 1,
+        "content": "<p>@descriptor</p><p>@UUID[Compendium.drsc-es-compendio-foundry.cypher-journals.JournalEntry.6Ql7mKUBM7evgCNf.JournalEntryPage.lurOP5wCH0tIKmUT]{Cruel}</p><p>La desgracia y el sufrimiento no te conmueven. Cuando otra persona soporta dificultades, te cuesta preocuparte, e incluso puedes disfrutar del dolor y las dificultades que experimenta la persona si te ha hecho mal en el pasado. Tu vena cruel puede derivar de la amargura provocada por tus propias luchas y decepciones. Podrías ser un pragmático duro, haciendo lo que crees que debes hacer aunque los demás sean peores por ello. O puede ser un sádico que se deleita con el dolor que inflige.</p><p>Ser cruel no te hace necesariamente un villano. Tu crueldad puede estar reservada para los que se oponen a ti o a los que te son útil. Puede que te hayas vuelto cruel por de una experiencia intensamente horrible. Los malos tratos y la tortura, por ejemplo, pueden quitarte la compasión por otros seres vivos.</p><p>Además, no es necesario ser siempre cruel. De hecho, los demás pueden verte como una persona agradable, amistosa e incluso servicial. Pero cuando te enfadas o frustras, tu naturaleza dual se revela, y los que se han ganado tu desprecio probablemente sufran por ello.</p><p>Obtienes las siguientes características:</p><ul><li><p><strong>Astucia:</strong> +2 a tu Reserva de Intelecto.</p></li><li><p><strong>Crueldad:</strong> Cuando usas la fuerza, puedes elegir mutilar o infligir heridas dolorosas para alargar el sufrimiento de tu enemigo. Siempre que inflijas daño, puedes elegir infligir 2 puntos menos de daño para aliviar tu siguiente ataque contra ese enemigo.</p></li><li><p><strong>Habilidad:</strong> Eres competente en tareas relacionadas con engaño, intimidación y persuasión cuando interactúas con personajes que experimentan dolor físico o emocional.</p></li><li><p><strong>Incapacidad:</strong> Te cuesta conectar con los demás, comprender sus motivos o compartir sus sentimientos. Cualquier tarea para averiguar los motivos, los sentimientos o la disposición de otro personaje se ve obstaculizada.</p></li><li><p><strong>Equipo adicional:</strong> Tienes un valioso recuerdo de la última persona que destruiste. El recuerdo tiene un precio moderado, y puedes venderlo o cambiarlo por un objeto de igual o menor valor.</p></li><li><p><strong>Vínculo con la aventura inicial:</strong> De la siguiente lista, elige cómo te involucraste en la primera aventura.</p></li></ul><ol><li>Sospechas que puedes obtener un ventaja a largo plazo al ayudar a los otros PJs y que puedes usar esa ventaja contra tus enemigos.</li><li>Al unirse a los PJs, ve una oportunidad para aumentar su poder y estatus personal a expensas de los demás.</li><li>Esperas hacer más difícil la vida de otro PJ al unirte al grupo.</li><li>Unirte a los PJs te da la oportunidad de escapar de la justicia por un crimen que cometiste.</li></ol><p>@intellect +2</p>",
+        "markdown": ""
+      },
+      "video": {
+        "controls": true,
+        "volume": 0.5
+      },
+      "src": null,
+      "system": {},
+      "ownership": {
+        "default": -1
+      },
+      "flags": {},
+      "_key": "!journal.pages!XOhyBppfCNcdiAUv.HRXyWSINEq88jrPG"
+    }
+  ]
+}

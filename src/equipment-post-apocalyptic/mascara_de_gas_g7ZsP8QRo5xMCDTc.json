@@ -1,0 +1,44 @@
+{
+  "name": "Máscara de gas",
+  "type": "equipment",
+  "img": "systems/cyphersystem/icons/items/equipment.svg",
+  "system": {
+    "version": 2,
+    "description": "<p>Aire respirable durante cuatro horas.</p>",
+    "archived": false,
+    "favorite": false,
+    "basic": {
+      "level": null,
+      "quantity": 1
+    },
+    "settings": {
+      "general": {
+        "sorting": "Equipment"
+      }
+    }
+  },
+  "effects": [],
+  "ownership": {
+    "default": 0,
+    "rLeavHPrdkq6xjNt": 3
+  },
+  "flags": {
+    "core": {
+      "sourceId": "Item.DIs86WkUfXQerZvi"
+    }
+  },
+  "_stats": {
+    "systemId": "cyphersystem",
+    "systemVersion": "3.0.0",
+    "coreVersion": "12.330",
+    "createdTime": 1667122447461,
+    "modifiedTime": 1723555702864,
+    "lastModifiedBy": "8a7UeBuE2Te4Qbf0",
+    "compendiumSource": "Item.DIs86WkUfXQerZvi",
+    "duplicateSource": null
+  },
+  "folder": null,
+  "sort": 3800000,
+  "_id": "g7ZsP8QRo5xMCDTc",
+  "_key": "!items!g7ZsP8QRo5xMCDTc"
+}

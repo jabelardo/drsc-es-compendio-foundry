@@ -1,0 +1,60 @@
+{
+  "type": "ability",
+  "name": "Ampliación",
+  "img": "systems/cyphersystem/icons/items/ability.svg",
+  "system": {
+    "version": 2,
+    "description": "<p>Creas un marco rectangular, visible sólo para ti, que duplica el aumento de todo lo que ves a través de él. Por defecto, el marco flota delante de tu cara a la distancia de un brazo, pero puedes usar tu acción para moverlo arriba, abajo o a cualquiera de los lados. El marco dura diez minutos y otorga un recurso en tareas de percepción a distancia. Por cada nivel de Esfuerzo que apliques a esta capacidad, puedes aumentar el aumento en un grado más (×3 con un nivel de Esfuerzo, ×4 con dos niveles, etc.). Acción.</p><blockquote><p>La capacidad Ampliación la usan sobre todo espías, observadores de aves y aficionados al deporte para ver con más claridad cosas lejanas.</p></blockquote>",
+    "archived": false,
+    "favorite": false,
+    "settings": {
+      "rollButton": {
+        "pool": "Pool",
+        "skill": "Practiced",
+        "assets": "0",
+        "effort1": "0",
+        "effort2": "0",
+        "effort3": "0",
+        "stepModifier": "eased",
+        "additionalSteps": 0,
+        "additionalCost": 0,
+        "damage": 0,
+        "damagePerLOE": 3,
+        "teen": "",
+        "bonus": 0,
+        "macroUuid": "",
+        "macroExecuteAsGM": false
+      },
+      "general": {
+        "sorting": "Ability",
+        "spellTier": "low",
+        "unmaskedForm": "Mask"
+      }
+    },
+    "basic": {
+      "cost": "1+",
+      "pool": "Intellect"
+    }
+  },
+  "effects": [],
+  "folder": null,
+  "flags": {},
+  "_stats": {
+    "compendiumSource": null,
+    "duplicateSource": null,
+    "coreVersion": "12.331",
+    "systemId": "cyphersystem",
+    "systemVersion": "3.1.1",
+    "createdTime": 1728663366998,
+    "modifiedTime": 1728663366998,
+    "lastModifiedBy": "8a7UeBuE2Te4Qbf0"
+  },
+  "_id": "Ir2CBWhxqSz7r3n9",
+  "sort": 7000000,
+  "ownership": {
+    "default": 0,
+    "Y5l4os2gH4UB8COB": 3,
+    "8a7UeBuE2Te4Qbf0": 3
+  },
+  "_key": "!items!Ir2CBWhxqSz7r3n9"
+}

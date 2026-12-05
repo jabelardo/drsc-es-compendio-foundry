@@ -1,0 +1,172 @@
+{
+  "_id": "U508Iiym5DOrLbCP",
+  "name": "Rata gigante",
+  "type": "npc",
+  "img": "modules/drsc-es-compendio-foundry/img/tokens/animal_mundane.webp",
+  "items": [],
+  "effects": [],
+  "folder": null,
+  "sort": 10500000,
+  "flags": {},
+  "system": {
+    "version": 4,
+    "basic": {
+      "level": 3
+    },
+    "pools": {
+      "health": {
+        "value": 18,
+        "max": 18
+      }
+    },
+    "combat": {
+      "damage": 4,
+      "armor": 0
+    },
+    "description": "",
+    "notes": "<p>Las ratas gigantes son tan grandes como los grandes perros de ataque, igual de feroces y más astutas. Algunas ratas gigantes son las matriarcas solitarias de una manada de ratas normales de nivel 1, y otras son sólo una de las varias que componen una colonia de roedores de gran tamaño. Al igual que sus primos más pequeños, las ratas gigantes son conocidas por albergar virulentas enfermedades.</p><p><strong>Motivación:</strong> Defensa, reproducción</p><p><strong>Entorno:</strong> En cualquier lugar de las ruinas o alcantarillas, en grupos de uno a siete</p><p><strong>Salud:</strong> 18</p><p><strong>Daño que inflige:</strong> 4 puntos</p><p><strong>Movimiento:</strong> Corto; largo al saltar</p><p><strong>Ajustes:</strong> Nivel 4 para percepción; nivel 5 para tareas relacionadas con la superación de obstáculos y rompecabezas</p><p><strong>Combate:</strong> Las víctimas dañadas por los dientes y garras enfermas de una rata gigante reciben 4 puntos de daño y, al fallar la tirada de Defensa por Vigor, se infectan con una enfermedad de nivel 5. En un plazo de doce horas, las glándulas linfáticas de la víctima se hinchan, creando burbujas visibles. Cada doce horas a partir de entonces, la víctima debe tener éxito en una tirada de Defensa por Vigor o recibir 5 puntos de daño ambiental.</p><p><strong>Interacción:</strong> Las ratas gigantes persiguen obstinadamente a sus presas, pero huyen si éstas resultan ser demasiado fuertes.</p><p><strong>Uso:</strong> Un contacto de los PJs muere de peste antes de poder entregar un mensaje importante. Los PJs tendrán que retroceder en los movimientos del contacto para descubrir lo que quería decir, lo que les lleva a una colonia de ratas gigantes.</p><blockquote><p><strong>Intromisión del DJ:</strong> Un enjambre de doce ratas ordinarias -cada una de nivel 1, pero que actúa como un enjambre de nivel 3- es convocado por el agudo chillido de una rata gigante.</p></blockquote>",
+    "settings": {
+      "general": {
+        "initiativeBonus": 0,
+        "hideArchive": false
+      },
+      "equipment": {
+        "ammo": {
+          "active": false
+        },
+        "attacks": {
+          "active": false
+        },
+        "armor": {
+          "active": false
+        },
+        "cyphers": {
+          "active": false,
+          "label": ""
+        },
+        "artifacts": {
+          "active": false,
+          "label": ""
+        },
+        "oddities": {
+          "active": false,
+          "label": ""
+        },
+        "materials": {
+          "active": false,
+          "label": ""
+        }
+      },
+      "skills": {},
+      "abilities": {}
+    },
+    "teen": {
+      "pools": {},
+      "basic": {},
+      "settings": {}
+    }
+  },
+  "ownership": {
+    "default": 0,
+    "N1n5f3sdQOJFmoJe": 3
+  },
+  "prototypeToken": {
+    "name": "Rata gigante",
+    "displayName": 50,
+    "actorLink": false,
+    "width": 1,
+    "height": 1,
+    "lockRotation": false,
+    "rotation": 0,
+    "alpha": 1,
+    "light": {
+      "alpha": 0.5,
+      "angle": 360,
+      "bright": 0,
+      "coloration": 1,
+      "dim": 0,
+      "luminosity": 0.5,
+      "saturation": 0,
+      "contrast": 0,
+      "shadows": 0,
+      "animation": {
+        "speed": 5,
+        "intensity": 5,
+        "reverse": false,
+        "type": null
+      },
+      "darkness": {
+        "min": 0,
+        "max": 1
+      },
+      "attenuation": 0.5,
+      "color": null,
+      "negative": false,
+      "priority": 0
+    },
+    "disposition": -1,
+    "displayBars": 20,
+    "bar1": {
+      "attribute": "pools.health"
+    },
+    "bar2": {
+      "attribute": "basic.level"
+    },
+    "flags": {},
+    "randomImg": false,
+    "texture": {
+      "src": "modules/drsc-es-compendio-foundry/img/tokens/animal_mundane.webp",
+      "scaleX": 1,
+      "scaleY": 1,
+      "offsetX": 0,
+      "offsetY": 0,
+      "rotation": 0,
+      "tint": "#ffffff",
+      "anchorX": 0.5,
+      "anchorY": 0.5,
+      "fit": "contain",
+      "alphaThreshold": 0.75
+    },
+    "sight": {
+      "angle": 360,
+      "enabled": false,
+      "range": 0,
+      "brightness": 1,
+      "visionMode": "basic",
+      "color": null,
+      "attenuation": 0.1,
+      "saturation": 0,
+      "contrast": 0
+    },
+    "detectionModes": [],
+    "appendNumber": false,
+    "prependAdjective": false,
+    "hexagonalShape": 0,
+    "occludable": {
+      "radius": 0
+    },
+    "ring": {
+      "enabled": false,
+      "colors": {
+        "ring": null,
+        "background": null
+      },
+      "effects": 1,
+      "subject": {
+        "scale": 1,
+        "texture": null
+      }
+    }
+  },
+  "_stats": {
+    "systemId": "cyphersystem",
+    "systemVersion": "2.11.1",
+    "coreVersion": "12.331",
+    "createdTime": null,
+    "modifiedTime": 1744887462025,
+    "lastModifiedBy": "8a7UeBuE2Te4Qbf0",
+    "compendiumSource": null,
+    "duplicateSource": null
+  },
+  "_key": "!actors!U508Iiym5DOrLbCP"
+}

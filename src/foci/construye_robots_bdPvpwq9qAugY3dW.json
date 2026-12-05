@@ -1,0 +1,41 @@
+{
+  "name": "Construye robots",
+  "_id": "bdPvpwq9qAugY3dW",
+  "folder": null,
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {},
+  "categories": [],
+  "_key": "!journal!bdPvpwq9qAugY3dW",
+  "pages": [
+    {
+      "name": "Construye robots",
+      "type": "text",
+      "_id": "6NkTgX6oMjadCQD7",
+      "sort": 0,
+      "title": {
+        "show": true,
+        "level": 1
+      },
+      "image": {},
+      "text": {
+        "format": 1,
+        "content": "<p>@focus</p><p>@UUID[Compendium.drsc-es-compendio-foundry.cypher-journals.JournalEntry.HU5p27cbP2MeMvJY.JournalEntryPage.EPddgbIcR5iNjHn5]{Construye robots}</p><p>Tus creaciones robóticas hacen lo que les ordenas.</p><blockquote><p>La palabra \"robot\" se utiliza en este Rasgo, aunque el robot que crees puede tener un aspecto muy diferente de uno creado por otra persona, dependiendo del género. Los robots steampunk, los robots orgánicos o incluso los gólems mágicos son todos \"robots\" factibles.</p></blockquote><p>@ability @Compendium[drsc-es-compendio-foundry.abilities.paIv2etaqLqY76y0] @tier 1</p><p>@ability @Compendium[drsc-es-compendio-foundry.abilities.pUliR2uWpIcE6jQX] @tier 1</p><p>@ability @Compendium[drsc-es-compendio-foundry.abilities.kgCuCmU8kn0UMy8v] @tier 2</p><p>Elige uno de:</p><p>@ability @Compendium[drsc-es-compendio-foundry.abilities.ETGBAqAc1ApFH5cx] @tier 3</p><p>@ability @Compendium[drsc-es-compendio-foundry.abilities.CtRvLxfUlCynJv1B] @tier 3</p><p>@ability @Compendium[drsc-es-compendio-foundry.abilities.BSx4qB29VwRUISm6] @tier 4</p><p>@ability @Compendium[drsc-es-compendio-foundry.abilities.yqhUXLWMSNn5IYOn] @tier 5</p><p>Elige uno de:</p><p>@ability @Compendium[drsc-es-compendio-foundry.abilities.HAVNfVKAdwtJF6Jj] @tier 6</p><p>@ability @Compendium[drsc-es-compendio-foundry.abilities.BSx4qB29VwRUISm6] @tier 6</p>",
+        "markdown": ""
+      },
+      "video": {
+        "controls": true,
+        "volume": 0.5
+      },
+      "src": null,
+      "system": {},
+      "ownership": {
+        "default": -1
+      },
+      "flags": {},
+      "_key": "!journal.pages!bdPvpwq9qAugY3dW.6NkTgX6oMjadCQD7"
+    }
+  ]
+}

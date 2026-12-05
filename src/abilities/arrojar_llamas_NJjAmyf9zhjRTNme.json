@@ -1,0 +1,63 @@
+{
+  "_id": "NJjAmyf9zhjRTNme",
+  "name": "Arrojar llamas",
+  "type": "ability",
+  "img": "systems/cyphersystem/icons/items/ability.svg",
+  "effects": [],
+  "folder": null,
+  "sort": 0,
+  "flags": {
+    "core": {
+      "sourceId": "Compendium.drsc-es-compendio-foundry.abilities.NJjAmyf9zhjRTNme"
+    }
+  },
+  "system": {
+    "version": 2,
+    "description": "<p>Mientras tu @UUID[Compendium.drsc-es-compendio-foundry.abilities.Item.AzMtxh562JfrPdKZ]{Manto de llamas} está activo, puedes alcanzar tu halo y lanzar un puñado de fuego a un objetivo. Este es un ataque a distancia de corto alcance que inflige 4 puntos de daño de fuego. Acción.</p><blockquote><p><strong>Nota del editor:</strong> Comparada en coste con @UUID[Compendium.drsc-es-compendio-foundry.abilities.Item.FE1Ge8CbJxQcCo0b]{Arremetida}, @UUID[Compendium.drsc-es-compendio-foundry.abilities.Item.NJjAmyf9zhjRTNme]{Arrojar llamas} puede parecer deslucida. Los PJs que ataquen con @UUID[Compendium.drsc-es-compendio-foundry.abilities.Item.NJjAmyf9zhjRTNme]{Arrojar llamas} podrían de vez en cuando infligir daño adicional a lo largo del tiempo a un objetivo en llamas, ignorar la @UUID[Compendium.drsc-es-compendio-foundry.cypher-journals.JournalEntry.mgiS3RdzS6b5sIPJ.JournalEntryPage.Bp8D4zn2J0CsrqaP#armadura]{Armadura} del objetivo, destruir un escudo de madera o sembrar el caos prendiendo fuego a objetos. También podría ser interesante permitirles aprender a usar el @UUID[Compendium.drsc-es-compendio-foundry.cypher-journals.JournalEntry.Dm0BRkeX6cIWXlAH.JournalEntryPage.16RLuSBjbmrUxJEI#esfuerzo]{Esfuerzo} para añadir otro objetivo como @UUID[Compendium.drsc-es-compendio-foundry.cypher-journals.JournalEntry.nxXGu7lt6zRZ4ERd.JournalEntryPage.OrHJkWMXE5BqOFKn]{proeza de poder}.</p></blockquote>",
+    "archived": false,
+    "favorite": false,
+    "settings": {
+      "rollButton": {
+        "pool": "Pool",
+        "skill": "Practiced",
+        "assets": 0,
+        "effort1": 0,
+        "effort2": 0,
+        "effort3": 0,
+        "stepModifier": "eased",
+        "additionalSteps": 0,
+        "additionalCost": 0,
+        "damage": 0,
+        "damagePerLOE": 3,
+        "teen": "",
+        "bonus": 0,
+        "macroUuid": "",
+        "macroExecuteAsGM": false
+      },
+      "general": {
+        "sorting": "Ability",
+        "spellTier": "low",
+        "unmaskedForm": "Mask"
+      }
+    },
+    "basic": {
+      "cost": "2",
+      "pool": "Intellect"
+    }
+  },
+  "ownership": {
+    "default": 0,
+    "k2TkElLx959B0lm5": 3
+  },
+  "_stats": {
+    "systemId": "cyphersystem",
+    "systemVersion": "2.0.0-a1",
+    "coreVersion": "12.328",
+    "createdTime": null,
+    "modifiedTime": 1664959719635,
+    "lastModifiedBy": "rLeavHPrdkq6xjNt",
+    "compendiumSource": "Compendium.drsc-es-compendio-foundry.abilities.NJjAmyf9zhjRTNme",
+    "duplicateSource": null
+  },
+  "_key": "!items!NJjAmyf9zhjRTNme"
+}

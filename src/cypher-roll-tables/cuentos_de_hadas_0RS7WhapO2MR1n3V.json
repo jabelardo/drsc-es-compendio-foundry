@@ -1,0 +1,23 @@
+{
+  "name": "Cuentos de hadas",
+  "sorting": "a",
+  "folder": null,
+  "type": "RollTable",
+  "_id": "0RS7WhapO2MR1n3V",
+  "sort": 100000,
+  "color": null,
+  "flags": {},
+  "_stats": {
+    "systemId": null,
+    "systemVersion": null,
+    "coreVersion": "12.330",
+    "createdTime": null,
+    "modifiedTime": 1725028592173,
+    "lastModifiedBy": "8a7UeBuE2Te4Qbf0",
+    "compendiumSource": null,
+    "duplicateSource": null
+  },
+  "description": "",
+  "_key": "!folders!0RS7WhapO2MR1n3V",
+  "img": null
+}

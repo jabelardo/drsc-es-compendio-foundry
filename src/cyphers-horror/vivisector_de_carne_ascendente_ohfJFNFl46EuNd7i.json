@@ -1,0 +1,44 @@
+{
+  "name": "Vivisector de carne ascendente",
+  "type": "cypher",
+  "img": "systems/cyphersystem/icons/items/cypher.svg",
+  "system": {
+    "version": 2,
+    "description": "<p><strong>Nivel:</strong> 1d6 + 4</p><p><strong>Aspecto:</strong> Dispositivo, inyección o píldora</p><p><strong>Efecto:</strong> Si se usa en una bestia de tamaño no superior al humano cuyo nivel sea inferior al nivel del Cypher, esto altera radicalmente la forma de la bestia para que se parezca a un ser humano. La bestia-humana sigue pensando y actuando como una bestia, pero tiene aspecto humano y puede realizar acciones utilizando su destreza humana (como girar el pomo de una puerta o caminar erguido). Esta transformación dura un día por nivel de Cypher, pero transcurrido el mismo tiempo la bestia vuelve a su forma normal (de la forma descrita para el Cypher @UUID[Compendium.drsc-es-compendio-foundry.cyphers-horror.Item.EuX5466nLH7L4gmw]{Vivisector cerebral ascendente}). Los usos adicionales del Cypher tienden a tener rendimientos decrecientes.</p><p>Usar este Cypher en una bestia cuyo nivel es demasiado alto puede acabar transformándola temporalmente en un humano con rasgos bestiales.</p>",
+    "archived": false,
+    "favorite": false,
+    "basic": {
+      "level": "1d6+4",
+      "type": [
+        2,
+        1
+      ],
+      "identified": true
+    },
+    "settings": {
+      "general": {
+        "nameUnidentified": ""
+      }
+    }
+  },
+  "effects": [],
+  "flags": {},
+  "_stats": {
+    "systemId": "cyphersystem",
+    "systemVersion": "3.0.0",
+    "coreVersion": "12.330",
+    "createdTime": 1683650996993,
+    "modifiedTime": 1723472784836,
+    "lastModifiedBy": "8a7UeBuE2Te4Qbf0",
+    "compendiumSource": null,
+    "duplicateSource": null
+  },
+  "_id": "ohfJFNFl46EuNd7i",
+  "folder": null,
+  "sort": 0,
+  "ownership": {
+    "default": 0,
+    "yThCrv1jSfPXOC2U": 3
+  },
+  "_key": "!items!ohfJFNFl46EuNd7i"
+}

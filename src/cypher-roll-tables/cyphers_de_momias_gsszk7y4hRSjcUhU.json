@@ -1,0 +1,93 @@
+{
+  "name": "Cyphers de momias",
+  "img": "icons/svg/d20-grey.svg",
+  "description": "",
+  "results": [
+    {
+      "type": "pack",
+      "weight": 6,
+      "range": [
+        1,
+        6
+      ],
+      "drawn": false,
+      "text": "Sirena anatema (momias)",
+      "img": "systems/cyphersystem/icons/items/cypher.svg",
+      "documentCollection": "drsc-es-compendio-foundry.cyphers-horror",
+      "documentId": "XgCPT7ToRpfuVEMm",
+      "_id": "RGZhn5OBSBU98aMp",
+      "flags": {},
+      "_key": "!tables.results!gsszk7y4hRSjcUhU.RGZhn5OBSBU98aMp"
+    },
+    {
+      "type": "pack",
+      "weight": 6,
+      "range": [
+        7,
+        12
+      ],
+      "drawn": false,
+      "text": "Vaso canopo corrupto",
+      "img": "systems/cyphersystem/icons/items/cypher.svg",
+      "documentCollection": "drsc-es-compendio-foundry.cyphers-horror",
+      "documentId": "sNTD3ATn9TzL3iKk",
+      "_id": "DZ3LoSClJVkfB3p7",
+      "flags": {},
+      "_key": "!tables.results!gsszk7y4hRSjcUhU.DZ3LoSClJVkfB3p7"
+    },
+    {
+      "type": "pack",
+      "weight": 4,
+      "range": [
+        13,
+        16
+      ],
+      "drawn": false,
+      "text": "Reanimador",
+      "img": "systems/cyphersystem/icons/items/cypher.svg",
+      "documentCollection": "drsc-es-compendio-foundry.cyphers-horror",
+      "documentId": "4cJZ5BwpbnA2t6Pc",
+      "_id": "vIvTzphX0o0rW4HF",
+      "flags": {},
+      "_key": "!tables.results!gsszk7y4hRSjcUhU.vIvTzphX0o0rW4HF"
+    },
+    {
+      "type": "pack",
+      "weight": 4,
+      "range": [
+        17,
+        20
+      ],
+      "drawn": false,
+      "text": "Suero de retornado",
+      "img": "systems/cyphersystem/icons/items/cypher.svg",
+      "documentCollection": "drsc-es-compendio-foundry.cyphers-horror",
+      "documentId": "gzzJlqAN8mgrMFk5",
+      "_id": "uOnPqmnu4He9Pm22",
+      "flags": {},
+      "_key": "!tables.results!gsszk7y4hRSjcUhU.uOnPqmnu4He9Pm22"
+    }
+  ],
+  "formula": "1d20",
+  "replacement": true,
+  "displayRoll": true,
+  "flags": {},
+  "_stats": {
+    "systemId": "cyphersystem",
+    "systemVersion": "2.6.2",
+    "coreVersion": "12.328",
+    "createdTime": 1683656698547,
+    "modifiedTime": 1685560232026,
+    "lastModifiedBy": "7luxagQiisUFvSQn",
+    "compendiumSource": null,
+    "duplicateSource": null
+  },
+  "_id": "gsszk7y4hRSjcUhU",
+  "folder": "Y2TN81x3OW1ojdbn",
+  "sort": 118750,
+  "ownership": {
+    "default": 0,
+    "yThCrv1jSfPXOC2U": 3
+  },
+  "_key": "!tables!gsszk7y4hRSjcUhU"
+}

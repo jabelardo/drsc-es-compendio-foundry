@@ -1,0 +1,41 @@
+{
+  "name": "Obra milagros",
+  "_id": "ADQKPhpiCLdxHnph",
+  "folder": null,
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {},
+  "categories": [],
+  "_key": "!journal!ADQKPhpiCLdxHnph",
+  "pages": [
+    {
+      "name": "Obra milagros",
+      "type": "text",
+      "_id": "YkxecJYzfr5XDb0a",
+      "sort": 0,
+      "title": {
+        "show": true,
+        "level": 1
+      },
+      "image": {},
+      "text": {
+        "format": 1,
+        "content": "<p>@focus</p><p>@UUID[Compendium.drsc-es-compendio-foundry.cypher-journals.JournalEntry.HU5p27cbP2MeMvJY.JournalEntryPage.O2owhFLofKWjTrIL]{Obra milagros}</p><p>Puedes curar a otros con un toque, alterar el tiempo para ayudar a los demás y, en general, eres querido por todos.</p><p>@ability @Compendium[drsc-es-compendio-foundry.abilities.igGttY1Y2XbAx3qY] @tier 1</p><p>@ability @Compendium[drsc-es-compendio-foundry.abilities.8mP69InEXQ4TB5BL] @tier 2</p><p>Elige uno de:</p><p>@ability @Compendium[drsc-es-compendio-foundry.abilities.rAmIxY5G1BK4ZMm7] @tier 3</p><p>@ability @Compendium[drsc-es-compendio-foundry.abilities.7amEMbwK27v31Lt9] @tier 3</p><p>@ability @Compendium[drsc-es-compendio-foundry.abilities.FiSwskgQGBjp4IhZ] @tier 4</p><p>@ability @Compendium[drsc-es-compendio-foundry.abilities.IN9qNZDx4sBKNr8n] @tier 5</p><p>Elige uno de:</p><p>@ability @Compendium[drsc-es-compendio-foundry.abilities.O2XHxUa2QNrliDMG] @tier 6</p><p>@ability @Compendium[drsc-es-compendio-foundry.abilities.ydmPM9m8nmmgvlXc] @tier 6</p>",
+        "markdown": ""
+      },
+      "video": {
+        "controls": true,
+        "volume": 0.5
+      },
+      "src": null,
+      "system": {},
+      "ownership": {
+        "default": -1
+      },
+      "flags": {},
+      "_key": "!journal.pages!ADQKPhpiCLdxHnph.YkxecJYzfr5XDb0a"
+    }
+  ]
+}

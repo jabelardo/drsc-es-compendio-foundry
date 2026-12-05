@@ -1,0 +1,45 @@
+{
+  "type": "cypher",
+  "name": "Piedra portal",
+  "img": "systems/cyphersystem/icons/items/cypher.svg",
+  "system": {
+    "version": 2,
+    "description": "<p><strong>Nivel:</strong> 1d6</p><p><strong>Aspecto:</strong> Piedra, canica, pelota de béisbol</p><p><strong>Efecto:</strong> Si se coloca un objeto bajo la piedra portal y se deja ahí durante una ronda, el objeto se desplaza a un lugar imposible de descubrir, como otra dimensión u otro mundo (según el escenario). Sólo se puede recuperar sosteniendo la piedra portal y susurrando el nombre del objeto.</p>",
+    "archived": false,
+    "favorite": false,
+    "basic": {
+      "level": "1d6 + 1",
+      "type": [
+        2,
+        1
+      ],
+      "identified": true
+    },
+    "settings": {
+      "general": {
+        "nameUnidentified": ""
+      }
+    }
+  },
+  "effects": [],
+  "folder": null,
+  "flags": {},
+  "_stats": {
+    "compendiumSource": null,
+    "duplicateSource": null,
+    "coreVersion": "12.331",
+    "systemId": "cyphersystem",
+    "systemVersion": "3.1.1",
+    "createdTime": 1728664733345,
+    "modifiedTime": 1728665565131,
+    "lastModifiedBy": "8a7UeBuE2Te4Qbf0"
+  },
+  "_id": "QlJza1cLrZ6hQ7WG",
+  "sort": 2200000,
+  "ownership": {
+    "default": 0,
+    "Y5l4os2gH4UB8COB": 3,
+    "8a7UeBuE2Te4Qbf0": 3
+  },
+  "_key": "!items!QlJza1cLrZ6hQ7WG"
+}

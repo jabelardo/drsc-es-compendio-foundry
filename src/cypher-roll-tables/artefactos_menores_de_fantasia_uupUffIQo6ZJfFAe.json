@@ -1,0 +1,513 @@
+{
+  "name": "Artefactos menores de fantasía",
+  "img": "icons/svg/d20-grey.svg",
+  "description": "",
+  "results": [
+    {
+      "type": "pack",
+      "weight": 2,
+      "range": [
+        1,
+        2
+      ],
+      "drawn": false,
+      "text": "Cuerda adamantina",
+      "img": "systems/cyphersystem/icons/items/artifact.svg",
+      "documentCollection": "drsc-es-compendio-foundry.artifacts-fantasy",
+      "documentId": "irB5C5Ms3wvV59Uf",
+      "_id": "aeWdhV9LpyJqg1q0",
+      "flags": {},
+      "_key": "!tables.results!uupUffIQo6ZJfFAe.aeWdhV9LpyJqg1q0"
+    },
+    {
+      "type": "pack",
+      "weight": 4,
+      "range": [
+        3,
+        6
+      ],
+      "drawn": false,
+      "text": "Bolsa alquimista",
+      "img": "systems/cyphersystem/icons/items/artifact.svg",
+      "documentCollection": "drsc-es-compendio-foundry.artifacts-fantasy",
+      "documentId": "u0VAx3RXu5GKDl7v",
+      "_id": "cmXHaTGxUzXfz866",
+      "flags": {},
+      "_key": "!tables.results!uupUffIQo6ZJfFAe.cmXHaTGxUzXfz866"
+    },
+    {
+      "type": "pack",
+      "weight": 3,
+      "range": [
+        7,
+        9
+      ],
+      "drawn": false,
+      "text": "Ropa blindada",
+      "img": "systems/cyphersystem/icons/items/artifact.svg",
+      "documentCollection": "drsc-es-compendio-foundry.artifacts-fantasy",
+      "documentId": "EN1HKt6uXt2Ctw5p",
+      "_id": "XRkQwWo77qdPyzTe",
+      "flags": {},
+      "_key": "!tables.results!uupUffIQo6ZJfFAe.XRkQwWo77qdPyzTe"
+    },
+    {
+      "type": "pack",
+      "weight": 6,
+      "range": [
+        10,
+        15
+      ],
+      "drawn": false,
+      "text": "Cinturón de fuerza",
+      "img": "systems/cyphersystem/icons/items/artifact.svg",
+      "documentCollection": "drsc-es-compendio-foundry.artifacts-fantasy",
+      "documentId": "zG7vXWsEuiMqPYVm",
+      "_id": "87NaGJ0R5smz1YmR",
+      "flags": {},
+      "_key": "!tables.results!uupUffIQo6ZJfFAe.87NaGJ0R5smz1YmR"
+    },
+    {
+      "type": "pack",
+      "weight": 3,
+      "range": [
+        16,
+        18
+      ],
+      "drawn": false,
+      "text": "Botas de saltar",
+      "img": "systems/cyphersystem/icons/items/artifact.svg",
+      "documentCollection": "drsc-es-compendio-foundry.artifacts-fantasy",
+      "documentId": "2p5KaOeKDJHW3cDY",
+      "_id": "lwCi8647AjEvGRSU",
+      "flags": {},
+      "_key": "!tables.results!uupUffIQo6ZJfFAe.lwCi8647AjEvGRSU"
+    },
+    {
+      "type": "pack",
+      "weight": 3,
+      "range": [
+        19,
+        21
+      ],
+      "drawn": false,
+      "text": "Gafas de ojo de gato",
+      "img": "systems/cyphersystem/icons/items/artifact.svg",
+      "documentCollection": "drsc-es-compendio-foundry.artifacts-fantasy",
+      "documentId": "AOL090YU6gsu3jVr",
+      "_id": "qSWeU3mPLd3XcMJs",
+      "flags": {},
+      "_key": "!tables.results!uupUffIQo6ZJfFAe.qSWeU3mPLd3XcMJs"
+    },
+    {
+      "type": "pack",
+      "weight": 3,
+      "range": [
+        22,
+        24
+      ],
+      "drawn": false,
+      "text": "Capa de elfos",
+      "img": "systems/cyphersystem/icons/items/artifact.svg",
+      "documentCollection": "drsc-es-compendio-foundry.artifacts-fantasy",
+      "documentId": "0HCYErRes17aIYsN",
+      "_id": "DtejVCef5jn6INmu",
+      "flags": {},
+      "_key": "!tables.results!uupUffIQo6ZJfFAe.DtejVCef5jn6INmu"
+    },
+    {
+      "type": "pack",
+      "weight": 2,
+      "range": [
+        25,
+        26
+      ],
+      "drawn": false,
+      "text": "Bobina de cuerda sin fin",
+      "img": "systems/cyphersystem/icons/items/artifact.svg",
+      "documentCollection": "drsc-es-compendio-foundry.artifacts-fantasy",
+      "documentId": "qvpWdqX0Qeu355gL",
+      "_id": "6uwhRGZLG9LMutF5",
+      "flags": {},
+      "_key": "!tables.results!uupUffIQo6ZJfFAe.6uwhRGZLG9LMutF5"
+    },
+    {
+      "type": "pack",
+      "weight": 7,
+      "range": [
+        27,
+        33
+      ],
+      "drawn": false,
+      "text": "Corona de la mente",
+      "img": "systems/cyphersystem/icons/items/artifact.svg",
+      "documentCollection": "drsc-es-compendio-foundry.artifacts-fantasy",
+      "documentId": "d1OyUWs8FlhipNLF",
+      "_id": "wsg9LT32c13QtF5a",
+      "flags": {},
+      "_key": "!tables.results!uupUffIQo6ZJfFAe.wsg9LT32c13QtF5a"
+    },
+    {
+      "type": "pack",
+      "weight": 1,
+      "range": [
+        34,
+        34
+      ],
+      "drawn": false,
+      "text": "Bola de cristal",
+      "img": "systems/cyphersystem/icons/items/artifact.svg",
+      "documentCollection": "drsc-es-compendio-foundry.artifacts-fantasy",
+      "documentId": "zlxX0ECz2ehhSXNU",
+      "_id": "QPDtEccQfSW69jXZ",
+      "flags": {},
+      "_key": "!tables.results!uupUffIQo6ZJfFAe.QPDtEccQfSW69jXZ"
+    },
+    {
+      "type": "pack",
+      "weight": 3,
+      "range": [
+        35,
+        37
+      ],
+      "drawn": false,
+      "text": "Escudo deflector",
+      "img": "systems/cyphersystem/icons/items/artifact.svg",
+      "documentCollection": "drsc-es-compendio-foundry.artifacts-fantasy",
+      "documentId": "kKeisD2Jgm7211Mp",
+      "_id": "4SqUl8ZEoPaxSZI9",
+      "flags": {},
+      "_key": "!tables.results!uupUffIQo6ZJfFAe.4SqUl8ZEoPaxSZI9"
+    },
+    {
+      "type": "pack",
+      "weight": 3,
+      "range": [
+        38,
+        40
+      ],
+      "drawn": false,
+      "text": "Hoja elfa",
+      "img": "systems/cyphersystem/icons/items/artifact.svg",
+      "documentCollection": "drsc-es-compendio-foundry.artifacts-fantasy",
+      "documentId": "a1tGaXiLIcAV9c2c",
+      "_id": "0X5DS9Csm1ieXVoY",
+      "flags": {},
+      "_key": "!tables.results!uupUffIQo6ZJfFAe.0X5DS9Csm1ieXVoY"
+    },
+    {
+      "type": "pack",
+      "weight": 3,
+      "range": [
+        41,
+        43
+      ],
+      "drawn": false,
+      "text": "Armadura encantada",
+      "img": "systems/cyphersystem/icons/items/artifact.svg",
+      "documentCollection": "drsc-es-compendio-foundry.artifacts-fantasy",
+      "documentId": "lQrFKe5Krk3MsQEq",
+      "_id": "MNaTRxFHkGkfqgTq",
+      "flags": {},
+      "_key": "!tables.results!uupUffIQo6ZJfFAe.MNaTRxFHkGkfqgTq"
+    },
+    {
+      "type": "pack",
+      "weight": 6,
+      "range": [
+        44,
+        49
+      ],
+      "drawn": false,
+      "text": "Flecha explosiva",
+      "img": "systems/cyphersystem/icons/items/artifact.svg",
+      "documentCollection": "drsc-es-compendio-foundry.artifacts-fantasy",
+      "documentId": "aeN1onGpUxj0hSl4",
+      "_id": "wM0hXl6I40NsruHZ",
+      "flags": {},
+      "_key": "!tables.results!uupUffIQo6ZJfFAe.wM0hXl6I40NsruHZ"
+    },
+    {
+      "type": "pack",
+      "weight": 6,
+      "range": [
+        50,
+        55
+      ],
+      "drawn": false,
+      "text": "Guantes de agilidad",
+      "img": "systems/cyphersystem/icons/items/artifact.svg",
+      "documentCollection": "drsc-es-compendio-foundry.artifacts-fantasy",
+      "documentId": "8lZbwIYLbAZI50fE",
+      "_id": "j1Aan4QtYvyFT7aR",
+      "flags": {},
+      "_key": "!tables.results!uupUffIQo6ZJfFAe.j1Aan4QtYvyFT7aR"
+    },
+    {
+      "type": "pack",
+      "weight": 3,
+      "range": [
+        56,
+        58
+      ],
+      "drawn": false,
+      "text": "Hacepotaje",
+      "img": "systems/cyphersystem/icons/items/artifact.svg",
+      "documentCollection": "drsc-es-compendio-foundry.artifacts-fantasy",
+      "documentId": "FUXfgN14VwjP8t75",
+      "_id": "7AVdKOVal6mEUpL6",
+      "flags": {},
+      "_key": "!tables.results!uupUffIQo6ZJfFAe.7AVdKOVal6mEUpL6"
+    },
+    {
+      "type": "pack",
+      "weight": 2,
+      "range": [
+        59,
+        60
+      ],
+      "drawn": false,
+      "text": "Yelmo de respiración acuática",
+      "img": "systems/cyphersystem/icons/items/artifact.svg",
+      "documentCollection": "drsc-es-compendio-foundry.artifacts-fantasy",
+      "documentId": "G9mgq1BsElCYFm63",
+      "_id": "gSXijCrMBFe6O2nS",
+      "flags": {},
+      "_key": "!tables.results!uupUffIQo6ZJfFAe.gSXijCrMBFe6O2nS"
+    },
+    {
+      "type": "pack",
+      "weight": 6,
+      "range": [
+        61,
+        66
+      ],
+      "drawn": false,
+      "text": "Armadura de fabricación maestra",
+      "img": "systems/cyphersystem/icons/items/artifact.svg",
+      "documentCollection": "drsc-es-compendio-foundry.artifacts-fantasy",
+      "documentId": "NsnIohveLZ13SC7b",
+      "_id": "LKGJSB7f1neasoRG",
+      "flags": {},
+      "_key": "!tables.results!uupUffIQo6ZJfFAe.LKGJSB7f1neasoRG"
+    },
+    {
+      "type": "pack",
+      "weight": 6,
+      "range": [
+        67,
+        72
+      ],
+      "drawn": false,
+      "text": "Arma de fabricación maestra",
+      "img": "systems/cyphersystem/icons/items/artifact.svg",
+      "documentCollection": "drsc-es-compendio-foundry.artifacts-fantasy",
+      "documentId": "0u00LSwbnF234c5W",
+      "_id": "KNfmXCustyBTbVde",
+      "flags": {},
+      "_key": "!tables.results!uupUffIQo6ZJfFAe.KNfmXCustyBTbVde"
+    },
+    {
+      "type": "pack",
+      "weight": 3,
+      "range": [
+        73,
+        75
+      ],
+      "drawn": false,
+      "text": "Casco de escudo mental",
+      "img": "systems/cyphersystem/icons/items/artifact.svg",
+      "documentCollection": "drsc-es-compendio-foundry.artifacts-fantasy",
+      "documentId": "uJcBalDKhMRuhoda",
+      "_id": "racP9UxIaJg0HLEm",
+      "flags": {},
+      "_key": "!tables.results!uupUffIQo6ZJfFAe.racP9UxIaJg0HLEm"
+    },
+    {
+      "type": "pack",
+      "weight": 2,
+      "range": [
+        76,
+        77
+      ],
+      "drawn": false,
+      "text": "Mochila de almacenaje",
+      "img": "systems/cyphersystem/icons/items/artifact.svg",
+      "documentCollection": "drsc-es-compendio-foundry.artifacts-fantasy",
+      "documentId": "Nzvz96LVshJFWWzE",
+      "_id": "ynIIf92zgb3VIZ41",
+      "flags": {},
+      "_key": "!tables.results!uupUffIQo6ZJfFAe.ynIIf92zgb3VIZ41"
+    },
+    {
+      "type": "pack",
+      "weight": 2,
+      "range": [
+        78,
+        79
+      ],
+      "drawn": false,
+      "text": "Toque del envenenador",
+      "img": "systems/cyphersystem/icons/items/artifact.svg",
+      "documentCollection": "drsc-es-compendio-foundry.artifacts-fantasy",
+      "documentId": "2xelcmhAyXFhVnCB",
+      "_id": "lb7wsaAHMalwsCY4",
+      "flags": {},
+      "_key": "!tables.results!uupUffIQo6ZJfFAe.lb7wsaAHMalwsCY4"
+    },
+    {
+      "type": "pack",
+      "weight": 6,
+      "range": [
+        80,
+        85
+      ],
+      "drawn": false,
+      "text": "Amuleto de protección",
+      "img": "systems/cyphersystem/icons/items/artifact.svg",
+      "documentCollection": "drsc-es-compendio-foundry.artifacts-fantasy",
+      "documentId": "zPXmgd2Y9C29OOYE",
+      "_id": "Omdwe2trAx55D3xH",
+      "flags": {},
+      "_key": "!tables.results!uupUffIQo6ZJfFAe.Omdwe2trAx55D3xH"
+    },
+    {
+      "type": "pack",
+      "weight": 2,
+      "range": [
+        86,
+        87
+      ],
+      "drawn": false,
+      "text": "Escudo de dos cielos",
+      "img": "systems/cyphersystem/icons/items/artifact.svg",
+      "documentCollection": "drsc-es-compendio-foundry.artifacts-fantasy",
+      "documentId": "J3KbCzJhvurVEmEm",
+      "_id": "7avuxymXDSSgmpmg",
+      "flags": {},
+      "_key": "!tables.results!uupUffIQo6ZJfFAe.7avuxymXDSSgmpmg"
+    },
+    {
+      "type": "pack",
+      "weight": 5,
+      "range": [
+        88,
+        92
+      ],
+      "drawn": false,
+      "text": "Anillo de habilidad",
+      "img": "systems/cyphersystem/icons/items/artifact.svg",
+      "documentCollection": "drsc-es-compendio-foundry.artifacts-fantasy",
+      "documentId": "Dej4N6FtxJBpdyFM",
+      "_id": "xIRzAJCCc21AomcM",
+      "flags": {},
+      "_key": "!tables.results!uupUffIQo6ZJfFAe.xIRzAJCCc21AomcM"
+    },
+    {
+      "type": "pack",
+      "weight": 1,
+      "range": [
+        93,
+        93
+      ],
+      "drawn": false,
+      "text": "Arma desgarradora de almas",
+      "img": "systems/cyphersystem/icons/items/artifact.svg",
+      "documentCollection": "drsc-es-compendio-foundry.artifacts-fantasy",
+      "documentId": "lZy9XOFTIPBKjr5z",
+      "_id": "spar3rzZBfUeQpmf",
+      "flags": {},
+      "_key": "!tables.results!uupUffIQo6ZJfFAe.spar3rzZBfUeQpmf"
+    },
+    {
+      "type": "pack",
+      "weight": 3,
+      "range": [
+        94,
+        96
+      ],
+      "drawn": false,
+      "text": "Llave soberana",
+      "img": "systems/cyphersystem/icons/items/artifact.svg",
+      "documentCollection": "drsc-es-compendio-foundry.artifacts-fantasy",
+      "documentId": "OTCMXkSBX4Eqomx2",
+      "_id": "XQZY60KJMZ4cezzb",
+      "flags": {},
+      "_key": "!tables.results!uupUffIQo6ZJfFAe.XQZY60KJMZ4cezzb"
+    },
+    {
+      "type": "pack",
+      "weight": 2,
+      "range": [
+        97,
+        98
+      ],
+      "drawn": false,
+      "text": "Guanteletes tuneladores",
+      "img": "systems/cyphersystem/icons/items/artifact.svg",
+      "documentCollection": "drsc-es-compendio-foundry.artifacts-fantasy",
+      "documentId": "naUOrC1fR4ObGkIJ",
+      "_id": "uv4qDrOKYJKfR5Ge",
+      "flags": {},
+      "_key": "!tables.results!uupUffIQo6ZJfFAe.uv4qDrOKYJKfR5Ge"
+    },
+    {
+      "type": "pack",
+      "weight": 1,
+      "range": [
+        99,
+        99
+      ],
+      "drawn": false,
+      "text": "Espada vorpal",
+      "img": "systems/cyphersystem/icons/items/artifact.svg",
+      "documentCollection": "drsc-es-compendio-foundry.artifacts-fantasy",
+      "documentId": "rdlb9VWpqe5yZtzM",
+      "_id": "yumTcxGKRn1xUZ67",
+      "flags": {},
+      "_key": "!tables.results!uupUffIQo6ZJfFAe.yumTcxGKRn1xUZ67"
+    },
+    {
+      "type": "pack",
+      "weight": 1,
+      "range": [
+        100,
+        100
+      ],
+      "drawn": false,
+      "text": "Susurrador en el éter",
+      "img": "systems/cyphersystem/icons/items/artifact.svg",
+      "documentCollection": "drsc-es-compendio-foundry.artifacts-fantasy",
+      "documentId": "I1Yu9OBjZYCeOyBP",
+      "_id": "nT3W5chuw5Mtprjp",
+      "flags": {},
+      "_key": "!tables.results!uupUffIQo6ZJfFAe.nT3W5chuw5Mtprjp"
+    }
+  ],
+  "formula": "1d100",
+  "replacement": true,
+  "displayRoll": true,
+  "ownership": {
+    "default": 0,
+    "yThCrv1jSfPXOC2U": 3
+  },
+  "flags": {
+    "core": {
+      "sourceId": "RollTable.Im372x157ar0rq9h"
+    }
+  },
+  "_stats": {
+    "systemId": "cyphersystem",
+    "systemVersion": "2.6.2",
+    "coreVersion": "12.328",
+    "createdTime": 1676367933961,
+    "modifiedTime": 1685560325402,
+    "lastModifiedBy": "7luxagQiisUFvSQn",
+    "compendiumSource": "RollTable.Im372x157ar0rq9h",
+    "duplicateSource": null
+  },
+  "folder": "JweOQy0aXtGJREvQ",
+  "sort": 125000,
+  "_id": "uupUffIQo6ZJfFAe",
+  "_key": "!tables!uupUffIQo6ZJfFAe"
+}

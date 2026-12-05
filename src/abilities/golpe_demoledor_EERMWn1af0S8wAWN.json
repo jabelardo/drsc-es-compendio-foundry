@@ -1,0 +1,63 @@
+{
+  "_id": "EERMWn1af0S8wAWN",
+  "name": "Golpe demoledor",
+  "type": "ability",
+  "img": "systems/cyphersystem/icons/items/ability.svg",
+  "effects": [],
+  "folder": null,
+  "sort": 0,
+  "flags": {
+    "core": {
+      "sourceId": "Compendium.drsc-es-compendio-foundry.abilities.EERMWn1af0S8wAWN"
+    }
+  },
+  "system": {
+    "version": 2,
+    "description": "<p>Si usas un arma contundente o de hoja con ambas manos y aplicas Esfuerzo en el ataque, obtienes un nivel de Esfuerzo gratis en el daño. (Si luchas sin armas, el ataque se hace con ambos puños o ambos pies juntos). Acción.</p><blockquote><p><strong>Nota del editor:</strong> @UUID[Compendium.drsc-es-compendio-foundry.abilities.Item.EERMWn1af0S8wAWN]{Golpe demoledor} concede un @UUID[Compendium.drsc-es-compendio-foundry.cypher-journals.JournalEntry.Dm0BRkeX6cIWXlAH.JournalEntryPage.16RLuSBjbmrUxJEI#esfuerzo]{nivel de Esfuerzo gratuito} al daño, siempre que el PJ use al menos un nivel de @UUID[Compendium.drsc-es-compendio-foundry.cypher-journals.JournalEntry.Dm0BRkeX6cIWXlAH.JournalEntryPage.16RLuSBjbmrUxJEI#esfuerzo]{Esfuerzo} para aliviar el ataque y pague 2 puntos de @UUID[Compendium.drsc-es-compendio-foundry.cypher-journals.JournalEntry.Dm0BRkeX6cIWXlAH.JournalEntryPage.xaQMS0p5h6hNHKcY#vigor]{Vigor} para usar la capacidad, el mismo coste que usar otro nivel de Esfuerzo. En la práctica, esta capacidad permite al PJ superar su puntuación de Esfuerzo en un aspecto: el daño de los ataques con armas. Es una capacidad poderosa en los rangos bajos, pero al llegar a rangos superiores quizá convenga cambiarla por otra capacidad de rango bajo de @UUID[Compendium.drsc-es-compendio-foundry.cypher-journals.JournalEntry.kAW8N0FzrRiXZmDB.JournalEntryPage.aDiqxJRuQAbhZ3cy]{Guerrero}. Tampoco tendría cabida en partidas que usen reglas opcionales como la de @UUID[Compendium.drsc-es-compendio-foundry.cypher-journals.JournalEntry.mgiS3RdzS6b5sIPJ.JournalEntryPage.Bp8D4zn2J0CsrqaP#regla-opcional:-dano-definitivo]{daño definitivo}.</p><p>El reglamento del Sistema Cypher de 2015 presenta dos capacidades parecidas que dependen del tipo de arma: Tajo y Aplastar.</p><p>Para hacer que el tipo de arma sea una elección importante, consulta la regla opcional de añadir @UUID[Compendium.drsc-es-compendio-foundry.cypher-journals.JournalEntry.7Ihgd5WyQWeu13h3.JournalEntryPage.9Si2uMHchclN4kKG#regla-opcional:-propiedades-de-las-armas]{propiedades de las armas}.</p></blockquote>",
+    "archived": false,
+    "favorite": false,
+    "settings": {
+      "rollButton": {
+        "pool": "Pool",
+        "skill": "Practiced",
+        "assets": 0,
+        "effort1": 0,
+        "effort2": 0,
+        "effort3": 0,
+        "stepModifier": "eased",
+        "additionalSteps": 0,
+        "additionalCost": 0,
+        "damage": 0,
+        "damagePerLOE": 3,
+        "teen": "",
+        "bonus": 0,
+        "macroUuid": "",
+        "macroExecuteAsGM": false
+      },
+      "general": {
+        "sorting": "Ability",
+        "spellTier": "low",
+        "unmaskedForm": "Mask"
+      }
+    },
+    "basic": {
+      "cost": "2",
+      "pool": "Might"
+    }
+  },
+  "ownership": {
+    "default": 0,
+    "k2TkElLx959B0lm5": 3
+  },
+  "_stats": {
+    "systemId": "cyphersystem",
+    "systemVersion": "2.0.0-a1",
+    "coreVersion": "12.328",
+    "createdTime": null,
+    "modifiedTime": 1664959715641,
+    "lastModifiedBy": "rLeavHPrdkq6xjNt",
+    "compendiumSource": "Compendium.drsc-es-compendio-foundry.abilities.EERMWn1af0S8wAWN",
+    "duplicateSource": null
+  },
+  "_key": "!items!EERMWn1af0S8wAWN"
+}

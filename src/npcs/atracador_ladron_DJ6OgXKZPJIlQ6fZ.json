@@ -1,0 +1,173 @@
+{
+  "name": "Atracador/ladrón",
+  "type": "npc",
+  "img": "modules/drsc-es-compendio-foundry/img/tokens/humanoid_mundane.webp",
+  "system": {
+    "version": 4,
+    "basic": {
+      "level": 4
+    },
+    "pools": {
+      "health": {
+        "value": 12,
+        "max": 12
+      }
+    },
+    "combat": {
+      "damage": 2,
+      "armor": 1
+    },
+    "description": "",
+    "notes": "<p>Atracadores, ladrones, salteadores de caminos, robin hoods: los llames como los llames, quieren lo que tienes y están dispuestos a conseguirlo como sea. Algunos ladrones son honorables y sólo roban a los ricos o a los malvados. Otros se llevan cualquier cosa que no esté clavada o protegida mágicamente.</p><p>Los ladrones suelen viajar en parejas o en pequeños grupos de amigos y compañeros dedicados al robo.</p><p><strong>Motivación:</strong> Lo que es tuyo es mío</p><p><strong>Entorno:</strong> Cualquier lugar donde haya algo que robar</p><p><strong>Salud:</strong> 12</p><p><strong>Daño que inflige:</strong> 2 puntos</p><p><strong>Armadura:</strong> 1</p><p><strong>Movimiento:</strong> Corto</p><p><strong>Ajustes:</strong> Nivel 5 para sigilo, incluyendo escabullirse, robar, esconderse y engañar; nivel 5 para atacar escondido</p><p><strong>Combate:</strong> Los ladrones suelen preferir las armas ligeras y medias, en particular los arcos y las espadas pequeñas.</p><p><strong>Interacción:</strong> La mayoría de los ladrones tienen algún tipo de código moral, sólo que puede que no sea el código que siguen los demás. Aun así, están dispuestos a atender a razones (y, en particular, al sonido de las monedas al deslizarse). Los ladrones suelen estar dispuestos a ser contratados para trabajos que son demasiado difíciles para los demás.</p><p><strong>Uso:</strong> Los ladrones se encuentran por casualidad en el lugar donde los personajes han acampado y piden unirse a ellos. Un grupo de ladrones llega para robar algo que los personajes están a punto de robar ellos mismos.</p><p><strong>Botín:</strong> Dependiendo de si acaban de robar a alguien o no, los ladrones pueden tener desde nada (aparte de sus armas y ropa) hasta el equivalente en dinero de un objeto muy caro.</p><blockquote><p><strong>Intromisión del DJ:</strong> La flecha del ladrón consigue alcanzar a dos enemigos en un solo ataque, o el ladrón dispara dos flechas a varios enemigos.</p></blockquote><blockquote><p><strong>Nota del editor:</strong> En <a href=\"https://www.montecookgames.com/store/product/we-are-all-mad-here/\"><em>We Are All Mad Here</em></a>, este PNJ aparece como <em>Ladrón/Atracador</em>. Aquí se identifica por su propio nombre para no confundirlo con el @UUID[Compendium.drsc-es-compendio-foundry.npcs.Actor.304aXmNe69L41vJm]{Ladrón}.</p></blockquote>",
+    "settings": {
+      "general": {
+        "initiativeBonus": 0,
+        "hideArchive": false
+      },
+      "equipment": {
+        "ammo": {
+          "active": false
+        },
+        "attacks": {
+          "active": false
+        },
+        "armor": {
+          "active": false
+        },
+        "cyphers": {
+          "active": false,
+          "label": ""
+        },
+        "artifacts": {
+          "active": false,
+          "label": ""
+        },
+        "oddities": {
+          "active": false,
+          "label": ""
+        },
+        "materials": {
+          "active": false,
+          "label": ""
+        }
+      }
+    }
+  },
+  "prototypeToken": {
+    "name": "Atracador/ladrón",
+    "displayName": 50,
+    "actorLink": false,
+    "texture": {
+      "src": "modules/drsc-es-compendio-foundry/img/tokens/humanoid_mundane.webp",
+      "scaleX": 1,
+      "scaleY": 1,
+      "offsetX": 0,
+      "offsetY": 0,
+      "rotation": 0,
+      "tint": "#ffffff",
+      "anchorX": 0.5,
+      "anchorY": 0.5,
+      "fit": "contain",
+      "alphaThreshold": 0.75
+    },
+    "width": 1,
+    "height": 1,
+    "lockRotation": false,
+    "rotation": 0,
+    "alpha": 1,
+    "disposition": -1,
+    "displayBars": 40,
+    "bar1": {
+      "attribute": "pools.health"
+    },
+    "bar2": {
+      "attribute": "basic.level"
+    },
+    "light": {
+      "alpha": 0.5,
+      "angle": 360,
+      "bright": 0,
+      "color": null,
+      "coloration": 1,
+      "dim": 0,
+      "attenuation": 0.5,
+      "luminosity": 0.5,
+      "saturation": 0,
+      "contrast": 0,
+      "shadows": 0,
+      "animation": {
+        "type": null,
+        "speed": 5,
+        "intensity": 5,
+        "reverse": false
+      },
+      "darkness": {
+        "min": 0,
+        "max": 1
+      },
+      "negative": false,
+      "priority": 0
+    },
+    "sight": {
+      "enabled": false,
+      "range": 0,
+      "angle": 360,
+      "visionMode": "basic",
+      "color": null,
+      "attenuation": 0.1,
+      "brightness": 0,
+      "saturation": 0,
+      "contrast": 0
+    },
+    "detectionModes": [],
+    "flags": {
+      "barbrawl": {
+        "resourceBars": {}
+      }
+    },
+    "randomImg": false,
+    "appendNumber": false,
+    "prependAdjective": false,
+    "hexagonalShape": 0,
+    "occludable": {
+      "radius": 0
+    },
+    "ring": {
+      "enabled": false,
+      "colors": {
+        "ring": null,
+        "background": null
+      },
+      "effects": 1,
+      "subject": {
+        "scale": 1,
+        "texture": null
+      }
+    }
+  },
+  "items": [],
+  "effects": [],
+  "ownership": {
+    "default": 0,
+    "yThCrv1jSfPXOC2U": 3
+  },
+  "flags": {
+    "core": {
+      "sourceId": "Actor.hFj1fLrDquRCYa9z"
+    }
+  },
+  "_stats": {
+    "systemId": "cyphersystem",
+    "systemVersion": "2.11.1",
+    "coreVersion": "12.331",
+    "createdTime": 1685376412380,
+    "modifiedTime": 1744894758397,
+    "lastModifiedBy": "8a7UeBuE2Te4Qbf0",
+    "compendiumSource": "Actor.hFj1fLrDquRCYa9z",
+    "duplicateSource": null
+  },
+  "folder": null,
+  "sort": 300000,
+  "_id": "DJ6OgXKZPJIlQ6fZ",
+  "_key": "!actors!DJ6OgXKZPJIlQ6fZ"
+}

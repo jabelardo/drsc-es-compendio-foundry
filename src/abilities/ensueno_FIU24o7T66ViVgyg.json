@@ -1,0 +1,63 @@
+{
+  "_id": "FIU24o7T66ViVgyg",
+  "name": "Ensueño",
+  "type": "ability",
+  "img": "systems/cyphersystem/icons/items/ability.svg",
+  "effects": [],
+  "folder": null,
+  "sort": 0,
+  "flags": {
+    "core": {
+      "sourceId": "Compendium.drsc-es-compendio-foundry.abilities.FIU24o7T66ViVgyg"
+    }
+  },
+  "system": {
+    "version": 2,
+    "description": "<p>Haces que alguien entre en una ensoñación, sustituyendo la realidad del objetivo por un sueño de tu propia creación durante un minuto. Puedes afectar a un objetivo a largo alcance que puedas ver, o a un objetivo en un radio de 16 km [10 millas] del que tengas muestras de pelo o piel. En apariencia, el objetivo afectado permanece (o yace) inmóvil. Pero por dentro, la realidad sustituida (o el sueño dentro del sueño, si el objetivo estaba durmiendo) es lo que experimenta el objetivo. Si el objetivo está bajo presión, puede intentar otra tirada de Defensa por Intelecto cada ronda para liberarse, aunque el objetivo puede no darse cuenta de su estado. El sueño ocurre de acuerdo a un guion preparado cuando inicias esta capacidad, o si usas tus propias acciones (forzándote a un estado similar al del objetivo), puedes dirigir el desarrollo del sueño ronda por ronda. Usar esta capacidad en un objetivo dormido alivia el ataque inicial. Acción para iniciar; si diriges el sueño, acción para dirigir por ronda.</p>",
+    "archived": false,
+    "favorite": false,
+    "settings": {
+      "rollButton": {
+        "pool": "Pool",
+        "skill": "Practiced",
+        "assets": 0,
+        "effort1": 0,
+        "effort2": 0,
+        "effort3": 0,
+        "stepModifier": "eased",
+        "additionalSteps": 0,
+        "additionalCost": 0,
+        "damage": 0,
+        "damagePerLOE": 3,
+        "teen": "",
+        "bonus": 0,
+        "macroUuid": "",
+        "macroExecuteAsGM": false
+      },
+      "general": {
+        "sorting": "Ability",
+        "spellTier": "low",
+        "unmaskedForm": "Mask"
+      }
+    },
+    "basic": {
+      "cost": "4",
+      "pool": "Intellect"
+    }
+  },
+  "ownership": {
+    "default": 0,
+    "k2TkElLx959B0lm5": 3
+  },
+  "_stats": {
+    "systemId": "cyphersystem",
+    "systemVersion": "2.0.0-a1",
+    "coreVersion": "12.328",
+    "createdTime": null,
+    "modifiedTime": 1664959715905,
+    "lastModifiedBy": "rLeavHPrdkq6xjNt",
+    "compendiumSource": "Compendium.drsc-es-compendio-foundry.abilities.FIU24o7T66ViVgyg",
+    "duplicateSource": null
+  },
+  "_key": "!items!FIU24o7T66ViVgyg"
+}

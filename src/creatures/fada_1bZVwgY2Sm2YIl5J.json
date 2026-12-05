@@ -1,0 +1,169 @@
+{
+  "name": "Fada",
+  "type": "npc",
+  "img": "modules/drsc-es-compendio-foundry/img/tokens/monstrous-humanoid.webp",
+  "system": {
+    "version": 4,
+    "basic": {
+      "level": 6
+    },
+    "pools": {
+      "health": {
+        "value": 25,
+        "max": 25
+      }
+    },
+    "combat": {
+      "damage": 6,
+      "armor": 1
+    },
+    "description": "",
+    "notes": "<p>Las fadas son criaturas mágicas malignas emparentadas a los seres feéricos. Se parecen a humanos ancianos marchitos con rasgos inhumanos evidentes: ojos muertos, piel verde o púrpura, dientes metálicos, dedos palmeados y pelo parecido a las algas son rasgos comunes. Les encanta corromper las cosas puras e inocentes, y se dan un festín con los sueños y la carne de sus víctimas.</p><p><strong>Motivación:</strong> Poder, traición</p><p><strong>Entorno:</strong> Bosques, pantanos, montañas y lugares naturales desagradables</p><p><strong>Salud:</strong> 25</p><p><strong>Daño que inflige:</strong> 6 puntos</p><p><strong>Armadura:</strong> 1</p><p><strong>Movimiento:</strong> Corto</p><p><strong>Ajustes:</strong> Nivel 7 para mentir, regatear, saber mágico, imitar voces y Defensa por Intelecto</p><p><strong>Combate:</strong> Las fadas pueden atacar con sus garras y dientes duros como el hierro, pero a menudo confían en sus habilidades mágicas en combate. Las fadas pueden respirar agua y suelen tener tres o más de las siguientes habilidades:</p><ul><li><p><strong>Explosión arcana:</strong> Utiliza energía mágica para lanzar una ráfaga a un enemigo a corto alcance e infligirle 6 puntos de daño, o repartir esta energía (y el daño) entre varios enemigos como la fada considere oportuno (cada enemigo realiza su propia tirada de Defensa por Velocidad contra este ataque).</p></li><li><p><strong>Cambiar de forma:</strong> Transformarse en un humanoide o animal común, o volver a su propia forma.</p></li><li><p><strong>Maldición:</strong> Maldice a una criatura dentro de un radio de largo alcance, obstaculizando todas las acciones físicas en dos grados.</p></li><li><p><strong>Miedo:</strong> Aterroriza a todas las criaturas a corto alcance que la miren, haciendo que las criaturas huyan durante un minuto si fallan una tirada de Defensa por Intelecto.</p></li><li><p><strong>Ilusión:</strong> Crean una ilusión que afecta a un área pequeña y que incluye luz, sonido y olor. Pueden usarla para disfrazarse de cualquier criatura humanoide (como un humano, un enano o un elfo). Cambiar o mantener la ilusión no es una acción.</p></li><li><p><strong>Invisibilidad:</strong> Se vuelven invisibles durante diez minutos. Cuando son invisibles, son especialistas en tareas de sigilo y Defensa por Velocidad.</p></li><li><p><strong>Mirada asesina:</strong> Mirada un oponente, causando heridas sangrientas que infligen 6 puntos de daño si la criatura está a corto alcance (3 puntos si está a largo alcance).</p></li><li><p><strong>Pregunta:</strong> Obtiene respuesta a una pregunta muy simple y general sobre una criatura o lugar en un radio de 1,5 km [1 milla].</p></li><li><p><strong>Ojo clarividente:</strong> Ve cualquier lugar conocido en un radio de 1,5 km [1 milla] como si lo observara directamente.</p></li><li><p><strong>Sueño:</strong> Hace que una criatura se duerma durante un minuto. El daño o los ruidos fuertes despertarán a la criatura.</p></li></ul><p>Tres o más fadas aliadas forman un aquelarre, lo que les permite utilizar las habilidades mágicas de las demás, y normalmente otorga al aquelarre (cuando trabajan juntas) una o dos habilidades adicionales.</p><p><strong>Interacción:</strong> Las fadas son malvadas, codiciosas, odiosas y crueles. Rara vez hacen cosas por los demás a menos que se beneficien de alguna manera, y les gusta engañar a los tontos para que realicen tareas peligrosas que terminan beneficiando a la fada en lugar de a cualquier otra persona. Si se les muestra el debido respeto y se les soborna o paga, las fadas pueden ser una valiosa fuente de conocimiento.</p><p><strong>Uso:</strong> El olor de los pasteles atrae a los niños a una misteriosa cabaña del bosque. Se dice que la fada del pantano mata a cualquiera que entre en su territorio sin llevar un regalo específico.</p><p><strong>Botín:</strong> Además de dinero y joyas, una fada suele tener varios pergaminos o pociones y puede tener un artefacto.</p><blockquote><p><strong>Intromisión del DJ:</strong> Una criatura se vuelve temerosa y reacia a oponerse a la fada, obstaculizando todas las acciones contra ella en dos grados durante un día.</p></blockquote>",
+    "settings": {
+      "general": {
+        "initiativeBonus": 0,
+        "hideArchive": false
+      },
+      "equipment": {
+        "ammo": {
+          "active": false
+        },
+        "attacks": {
+          "active": false
+        },
+        "armor": {
+          "active": false
+        },
+        "cyphers": {
+          "active": false,
+          "label": ""
+        },
+        "artifacts": {
+          "active": false,
+          "label": ""
+        },
+        "oddities": {
+          "active": false,
+          "label": ""
+        },
+        "materials": {
+          "active": false,
+          "label": ""
+        }
+      }
+    }
+  },
+  "prototypeToken": {
+    "name": "Fada",
+    "displayName": 50,
+    "actorLink": false,
+    "texture": {
+      "src": "modules/drsc-es-compendio-foundry/img/tokens/monstrous-humanoid.webp",
+      "scaleX": 1,
+      "scaleY": 1,
+      "offsetX": 0,
+      "offsetY": 0,
+      "rotation": 0,
+      "tint": "#ffffff",
+      "anchorX": 0.5,
+      "anchorY": 0.5,
+      "fit": "contain",
+      "alphaThreshold": 0.75
+    },
+    "width": 1,
+    "height": 1,
+    "lockRotation": false,
+    "rotation": 0,
+    "alpha": 1,
+    "disposition": -1,
+    "displayBars": 20,
+    "bar1": {
+      "attribute": "pools.health"
+    },
+    "bar2": {
+      "attribute": "basic.level"
+    },
+    "light": {
+      "alpha": 0.5,
+      "angle": 360,
+      "bright": 0,
+      "color": null,
+      "coloration": 1,
+      "dim": 0,
+      "attenuation": 0.5,
+      "luminosity": 0.5,
+      "saturation": 0,
+      "contrast": 0,
+      "shadows": 0,
+      "animation": {
+        "type": null,
+        "speed": 5,
+        "intensity": 5,
+        "reverse": false
+      },
+      "darkness": {
+        "min": 0,
+        "max": 1
+      },
+      "negative": false,
+      "priority": 0
+    },
+    "sight": {
+      "enabled": false,
+      "range": 0,
+      "angle": 360,
+      "visionMode": "basic",
+      "color": null,
+      "attenuation": 0.1,
+      "brightness": 0,
+      "saturation": 0,
+      "contrast": 0
+    },
+    "detectionModes": [],
+    "flags": {},
+    "randomImg": false,
+    "appendNumber": false,
+    "prependAdjective": false,
+    "hexagonalShape": 0,
+    "occludable": {
+      "radius": 0
+    },
+    "ring": {
+      "enabled": false,
+      "colors": {
+        "ring": null,
+        "background": null
+      },
+      "effects": 1,
+      "subject": {
+        "scale": 1,
+        "texture": null
+      }
+    }
+  },
+  "items": [],
+  "effects": [],
+  "ownership": {
+    "default": 0,
+    "yThCrv1jSfPXOC2U": 3
+  },
+  "flags": {
+    "core": {
+      "sourceId": "Actor.jmlRAnNFPOSc6SPH"
+    }
+  },
+  "_stats": {
+    "systemId": "cyphersystem",
+    "systemVersion": "2.11.1",
+    "coreVersion": "12.331",
+    "createdTime": 1676279517301,
+    "modifiedTime": 1744887596929,
+    "lastModifiedBy": "8a7UeBuE2Te4Qbf0",
+    "compendiumSource": "Actor.jmlRAnNFPOSc6SPH",
+    "duplicateSource": null
+  },
+  "folder": null,
+  "sort": 2300000,
+  "_id": "1bZVwgY2Sm2YIl5J",
+  "_key": "!actors!1bZVwgY2Sm2YIl5J"
+}

@@ -1,0 +1,56 @@
+{
+  "name": "Arma desgarradora de almas",
+  "type": "artifact",
+  "img": "systems/cyphersystem/icons/items/artifact.svg",
+  "effects": [],
+  "folder": null,
+  "sort": 0,
+  "flags": {},
+  "_id": "lZy9XOFTIPBKjr5z",
+  "system": {
+    "version": 2,
+    "description": "<p><strong>Nivel:</strong> 1d6 + 1</p><p><strong>Aspecto:</strong> Arma de cualquier tipo, con runas brillantes grabadas que denotan el desvanecimiento del alma</p><p><strong>Efecto:</strong> Esta arma funciona como un arma normal de su clase. El portador puede utilizar una acción para activar su magia de desgarro de almas durante un minuto. Durante ese tiempo, si el arma acierta, inflige el daño normal, más 3 puntos adicionales de daño de Intelecto a todas las criaturas que tengan alma (no autómatas, no muertos sin mente o similares).</p><p><strong>Agotamiento:</strong> 1 en 1d100</p>",
+    "archived": false,
+    "favorite": false,
+    "basic": {
+      "level": "1d6 + 1",
+      "depletion": "1 en [[/r 1d100]]",
+      "identified": true
+    },
+    "settings": {
+      "general": {
+        "nameUnidentified": ""
+      }
+    },
+    "rollButton": {
+      "pool": "Pool",
+      "skill": "Practiced",
+      "assets": 0,
+      "effort1": 0,
+      "effort2": 0,
+      "effort3": 0,
+      "stepModifier": "eased",
+      "additionalSteps": 0,
+      "additionalCost": 0,
+      "damage": 0,
+      "damagePerLOE": 3,
+      "teen": "",
+      "bonus": 0
+    }
+  },
+  "ownership": {
+    "default": 0,
+    "k2TkElLx959B0lm5": 3
+  },
+  "_stats": {
+    "systemId": "cyphersystem",
+    "systemVersion": "2.0.0-a1",
+    "coreVersion": "12.328",
+    "createdTime": null,
+    "modifiedTime": 1664959727520,
+    "lastModifiedBy": "rLeavHPrdkq6xjNt",
+    "compendiumSource": null,
+    "duplicateSource": null
+  },
+  "_key": "!items!lZy9XOFTIPBKjr5z"
+}

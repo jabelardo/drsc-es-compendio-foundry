@@ -1,0 +1,41 @@
+{
+  "folder": "1xRpWOt4At9ZPtE8",
+  "name": "Filtro de agua",
+  "type": "artifact",
+  "img": "systems/cyphersystem/icons/items/artifact.svg",
+  "system": {
+    "version": 2,
+    "description": "<p><strong>Nivel:</strong> 1d6 + 1</p><p><strong>Aspecto:</strong> Jarra grande con filtro incorporado</p><p><strong>Efecto:</strong> Purifica cada día agua potable suficiente para un personaje por cada nivel del artefacto.</p><p><strong>Agotamiento:</strong> 1 en 1d20 (se comprueba cada día de uso)</p>",
+    "archived": false,
+    "favorite": false,
+    "basic": {
+      "level": "1d6 + 1",
+      "depletion": "1 en [[/r d20]]",
+      "identified": true
+    },
+    "settings": {
+      "general": {
+        "nameUnidentified": ""
+      }
+    }
+  },
+  "effects": [],
+  "ownership": {
+    "default": 0,
+    "8a7UeBuE2Te4Qbf0": 3
+  },
+  "flags": {},
+  "_stats": {
+    "compendiumSource": null,
+    "duplicateSource": null,
+    "coreVersion": "12.331",
+    "systemId": "cyphersystem",
+    "systemVersion": "3.0.0",
+    "createdTime": 1725174751488,
+    "modifiedTime": 1725174751488,
+    "lastModifiedBy": "8a7UeBuE2Te4Qbf0"
+  },
+  "_id": "FL7zcNq21HyxQTfM",
+  "sort": 0,
+  "_key": "!items!FL7zcNq21HyxQTfM"
+}

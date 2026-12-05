@@ -1,0 +1,44 @@
+{
+  "name": "Cuchillo reluciente",
+  "type": "cypher",
+  "img": "systems/cyphersystem/icons/items/cypher.svg",
+  "system": {
+    "version": 2,
+    "description": "<p><strong>Nivel:</strong> 1d6 + 3</p><p><strong>Aspecto:</strong> Cuchillo reluciente</p><p><strong>Efecto:</strong> Cuando se clava en un objeto, como un árbol o el lateral de una casa, el cuchillo conecta al que lo empuña y a alguien que elija. Si uno de ellos quiere saber cómo le va al otro, sólo tiene que volver al lugar donde está clavado el cuchillo. Si a ambos les va bien, el cuchillo brilla con un color dorado. Si uno de los dos ha sufrido algún daño, el cuchillo está oxidado y sin filo.</p>",
+    "archived": false,
+    "favorite": false,
+    "basic": {
+      "level": "1d6+3",
+      "type": [
+        2,
+        1
+      ],
+      "identified": true
+    },
+    "settings": {
+      "general": {
+        "nameUnidentified": ""
+      }
+    }
+  },
+  "effects": [],
+  "flags": {},
+  "_stats": {
+    "systemId": "cyphersystem",
+    "systemVersion": "3.0.0",
+    "coreVersion": "12.330",
+    "createdTime": 1685280278267,
+    "modifiedTime": 1723474150932,
+    "lastModifiedBy": "8a7UeBuE2Te4Qbf0",
+    "compendiumSource": null,
+    "duplicateSource": null
+  },
+  "_id": "MfnnzMwiUIqR0PlC",
+  "folder": null,
+  "sort": 0,
+  "ownership": {
+    "default": 0,
+    "yThCrv1jSfPXOC2U": 3
+  },
+  "_key": "!items!MfnnzMwiUIqR0PlC"
+}

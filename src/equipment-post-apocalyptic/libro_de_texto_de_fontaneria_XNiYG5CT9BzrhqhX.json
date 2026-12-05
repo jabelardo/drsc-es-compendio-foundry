@@ -1,0 +1,40 @@
+{
+  "folder": "ZUKUVCNc6tNFePUt",
+  "name": "Libro de texto de fontanería",
+  "type": "equipment",
+  "_id": "XNiYG5CT9BzrhqhX",
+  "img": "systems/cyphersystem/icons/items/equipment.svg",
+  "system": {
+    "version": 2,
+    "description": "<p>Recurso para una tarea de conocimiento relacionada si se estudia durante una hora más o menos.</p>",
+    "archived": false,
+    "favorite": false,
+    "basic": {
+      "level": null,
+      "quantity": 1
+    },
+    "settings": {
+      "general": {
+        "sorting": "Equipment"
+      }
+    }
+  },
+  "effects": [],
+  "flags": {},
+  "_stats": {
+    "compendiumSource": null,
+    "duplicateSource": null,
+    "coreVersion": "12.330",
+    "systemId": "cyphersystem",
+    "systemVersion": "3.0.0",
+    "createdTime": 1723561832973,
+    "modifiedTime": 1723561832973,
+    "lastModifiedBy": "8a7UeBuE2Te4Qbf0"
+  },
+  "sort": 0,
+  "ownership": {
+    "default": 0,
+    "8a7UeBuE2Te4Qbf0": 3
+  },
+  "_key": "!items!XNiYG5CT9BzrhqhX"
+}

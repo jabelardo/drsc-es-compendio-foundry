@@ -1,0 +1,172 @@
+{
+  "_id": "gc0tYELtVAJRfFL6",
+  "name": "Gigante",
+  "type": "npc",
+  "img": "modules/drsc-es-compendio-foundry/img/tokens/giant.webp",
+  "items": [],
+  "effects": [],
+  "folder": null,
+  "sort": 13100000,
+  "flags": {},
+  "system": {
+    "version": 4,
+    "basic": {
+      "level": 7
+    },
+    "pools": {
+      "health": {
+        "value": 40,
+        "max": 40
+      }
+    },
+    "combat": {
+      "damage": 9,
+      "armor": 1
+    },
+    "description": "",
+    "notes": "<p>Las tormentas violentas, los terremotos, los tifones y otros desastres naturales atraen a los gigantes. Con una altura de entre 6 y 9 m [20 a 30 pies], los gigantes se deleitan arrasando en medio de estas calamidades, creando aún más destrucción. Algunos gigantes son tan poderosos que pueden desencadenar catástrofes naturales por sí mismos.</p><p><strong>Motivación:</strong> Destrucción</p><p><strong>Entorno:</strong> Subterráneo, desiertos, cimas de montañas y zonas desoladas similares</p><p><strong>Salud:</strong> 40</p><p><strong>Daño que inflige:</strong> 9 puntos</p><p><strong>Armadura:</strong> 1</p><p><strong>Movimiento:</strong> Corto</p><p><strong>Ajustes:</strong> Nivel 5 para Defensa por Velocidad debido al tamaño; nivel 8 para romper y lanzar objetos; nivel 3 para ver a través de trucos y engaños</p><p><strong>Combate:</strong> Los gigantes aplastan a los enemigos con sus puños, pudiendo alcanzar hasta tres objetivos de tamaño humano con el mismo ataque si todos los objetivos están al alcance inmediato.</p><p>Si un gigante ataca a un solo objetivo, puede elegir entre hacer el daño normal o agarrar a la víctima, infligiendo 4 puntos de daño en su lugar. En su turno, la víctima puede intentar una tirada de Defensa por Vigor para zafarse del agarre, una tirada de Defensa por Velocidad para escabullirse o una tarea basada en Intelecto para distraer al gigante. Si la víctima falla, el gigante la lanza tan alto y tan lejos como pueda en su siguiente turno. El daño por impacto varía, dependiendo del entorno, pero la víctima recibe una media de 10 puntos de daño ambiental.</p><p>Unos pocos gigantes pueden generar tormentas, maremotos, terremotos y fenómenos similares que pueden azotar un área de hasta 300 m [1000 pies] de ancho por un minuto, infligiendo 3 puntos de daño en cada ronda a todas las criaturas y objetos que no estén protegidos en un refugio que pueda resistir tormentas (aunque pocos refugios protegen contra terremotos).</p><p><strong>Interacción:</strong> La mayoría de los gigantes no son muy brillantes. Cuando un gigante está arrasando, alguien podría intentar distraerlo cantando, haciendo malabares o algún otro truco, que algunos gigantes se detendrán a observar durante al menos una o dos rondas.</p><p><strong>Uso:</strong> Un gigante bajó de las montañas y arrasó la mitad del pueblo cercano. Los supervivientes pagarán a alguien para que se adentre en la guarida del gigante en la montaña y destruya a la criatura.</p><p><strong>Botín:</strong> Los gigantes individuales llevan poco, pero las guaridas de los gigantes pueden contener dinero equivalente a 1d6 objetos caros, 1d6 Cyphers y un par de artefactos.</p><blockquote><p><strong>Intromisión del DJ:</strong> El golpe del gigante es un esguince en una de las extremidades del personaje, dejándola inútil durante diez minutos.</p></blockquote>",
+    "settings": {
+      "general": {
+        "initiativeBonus": 0,
+        "hideArchive": false
+      },
+      "equipment": {
+        "ammo": {
+          "active": false
+        },
+        "attacks": {
+          "active": false
+        },
+        "armor": {
+          "active": false
+        },
+        "cyphers": {
+          "active": false,
+          "label": ""
+        },
+        "artifacts": {
+          "active": false,
+          "label": ""
+        },
+        "oddities": {
+          "active": false,
+          "label": ""
+        },
+        "materials": {
+          "active": false,
+          "label": ""
+        }
+      },
+      "skills": {},
+      "abilities": {}
+    },
+    "teen": {
+      "pools": {},
+      "basic": {},
+      "settings": {}
+    }
+  },
+  "ownership": {
+    "default": 0,
+    "N1n5f3sdQOJFmoJe": 3
+  },
+  "prototypeToken": {
+    "name": "Gigante",
+    "displayName": 50,
+    "actorLink": false,
+    "width": 1,
+    "height": 1,
+    "lockRotation": false,
+    "rotation": 0,
+    "alpha": 1,
+    "light": {
+      "alpha": 0.5,
+      "angle": 360,
+      "bright": 0,
+      "coloration": 1,
+      "dim": 0,
+      "luminosity": 0.5,
+      "saturation": 0,
+      "contrast": 0,
+      "shadows": 0,
+      "animation": {
+        "speed": 5,
+        "intensity": 5,
+        "reverse": false,
+        "type": null
+      },
+      "darkness": {
+        "min": 0,
+        "max": 1
+      },
+      "attenuation": 0.5,
+      "color": null,
+      "negative": false,
+      "priority": 0
+    },
+    "disposition": -1,
+    "displayBars": 20,
+    "bar1": {
+      "attribute": "pools.health"
+    },
+    "bar2": {
+      "attribute": "basic.level"
+    },
+    "flags": {},
+    "randomImg": false,
+    "texture": {
+      "src": "modules/drsc-es-compendio-foundry/img/tokens/giant.webp",
+      "scaleX": 1,
+      "scaleY": 1,
+      "offsetX": 0,
+      "offsetY": 0,
+      "rotation": 0,
+      "tint": "#ffffff",
+      "anchorX": 0.5,
+      "anchorY": 0.5,
+      "fit": "contain",
+      "alphaThreshold": 0.75
+    },
+    "sight": {
+      "angle": 360,
+      "enabled": false,
+      "range": 0,
+      "brightness": 1,
+      "visionMode": "basic",
+      "color": null,
+      "attenuation": 0.1,
+      "saturation": 0,
+      "contrast": 0
+    },
+    "detectionModes": [],
+    "appendNumber": false,
+    "prependAdjective": false,
+    "hexagonalShape": 0,
+    "occludable": {
+      "radius": 0
+    },
+    "ring": {
+      "enabled": false,
+      "colors": {
+        "ring": null,
+        "background": null
+      },
+      "effects": 1,
+      "subject": {
+        "scale": 1,
+        "texture": null
+      }
+    }
+  },
+  "_stats": {
+    "systemId": "cyphersystem",
+    "systemVersion": "2.11.1",
+    "coreVersion": "12.331",
+    "createdTime": null,
+    "modifiedTime": 1744887452227,
+    "lastModifiedBy": "8a7UeBuE2Te4Qbf0",
+    "compendiumSource": null,
+    "duplicateSource": null
+  },
+  "_key": "!actors!gc0tYELtVAJRfFL6"
+}

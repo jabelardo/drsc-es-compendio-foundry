@@ -1,0 +1,59 @@
+{
+  "folder": "r1Yqf1Hl0mNLRhUG",
+  "name": "Brazo de serpiente",
+  "type": "ability",
+  "_id": "suRtdbilIWet7QHp",
+  "img": "systems/cyphersystem/icons/items/ability.svg",
+  "system": {
+    "version": 2,
+    "description": "<p>Uno de tus brazos acaba en una boca con colmillos. Puedes usarlo para atacar e infligir 3 puntos de daño. Si haces un segundo ataque con éxito con el brazo, también inyectas un veneno que inflige 4 puntos de daño de Velocidad (ignora la Armadura). No puedes usar el brazo de serpiente para nada más que morder. Capacitador.</p>",
+    "archived": false,
+    "favorite": false,
+    "settings": {
+      "rollButton": {
+        "pool": "Pool",
+        "skill": "Practiced",
+        "assets": "0",
+        "effort1": "0",
+        "effort2": "0",
+        "effort3": "0",
+        "stepModifier": "eased",
+        "additionalSteps": 0,
+        "additionalCost": 0,
+        "damage": 3,
+        "damagePerLOE": 3,
+        "teen": "",
+        "bonus": 0,
+        "macroUuid": "",
+        "macroExecuteAsGM": false
+      },
+      "general": {
+        "sorting": "Ability",
+        "spellTier": "low",
+        "unmaskedForm": "Mask"
+      }
+    },
+    "basic": {
+      "cost": "0",
+      "pool": "Might"
+    }
+  },
+  "effects": [],
+  "flags": {},
+  "_stats": {
+    "compendiumSource": null,
+    "duplicateSource": null,
+    "coreVersion": "12.330",
+    "systemId": "cyphersystem",
+    "systemVersion": "3.0.0",
+    "createdTime": 1722182055909,
+    "modifiedTime": 1722182055909,
+    "lastModifiedBy": "8a7UeBuE2Te4Qbf0"
+  },
+  "sort": 0,
+  "ownership": {
+    "default": 0,
+    "8a7UeBuE2Te4Qbf0": 3
+  },
+  "_key": "!items!suRtdbilIWet7QHp"
+}

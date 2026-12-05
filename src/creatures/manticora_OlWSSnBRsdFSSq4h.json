@@ -1,0 +1,169 @@
+{
+  "name": "Mantícora",
+  "type": "npc",
+  "img": "modules/drsc-es-compendio-foundry/img/tokens/magical-beast.webp",
+  "system": {
+    "version": 4,
+    "basic": {
+      "level": 6
+    },
+    "pools": {
+      "health": {
+        "value": 22,
+        "max": 22
+      }
+    },
+    "combat": {
+      "damage": 8,
+      "armor": 1
+    },
+    "description": "",
+    "notes": "<p>La mantícora es un temible depredador parecido a un león rojo con crin, cabeza humana y cola de escorpión. La cabeza tiene barba y tres filas de dientes en las mandíbulas superior e inferior, como un tiburón. La cola de escorpión está cubierta de múltiples púas y la criatura puede moverla para lanzarlas contra su presa. Las mantícoras se comen toda su presa, incluidos los huesos, la ropa y el equipo, sin dejar nada más que una mancha de sangre como prueba de su caza.</p><p><strong>Motivación:</strong> Alimentación (carne, especialmente humana)</p><p><strong>Entorno:</strong> Montañas y llanuras</p><p><strong>Salud:</strong> 22</p><p><strong>Daño que inflige:</strong> 8 puntos</p><p><strong>Armadura:</strong> 1</p><p><strong>Movimiento:</strong> Largo</p><p><strong>Ajustes:</strong> Nivel 5 para ataques a distancia</p><p><strong>Combate:</strong> Las mantícoras atacan con su poderoso mordisco, buscando incapacitar o matar rápidamente a un oponente para poder comer. Algunas se contentan con atacar y consumir a un único objetivo, pero una mantícora grande y hambrienta prefiere esperar a que haya dos o tres criaturas cerca antes de atacar. Una mantícora tiene patas poderosas y puede saltar hasta una corta distancia en cualquier dirección, y a menudo sorprende a su presa saltando desde su escondite.</p><p>En lugar de morder, una mantícora puede utilizar su cola venenosa parecida a la de un escorpión para golpear a una criatura melé con un racimo de púas, infligiendo 4 puntos de daño (más 4 puntos adicionales de daño por Velocidad si el objetivo falla una tirada de Defensa por Vigor). Con un movimiento de su cola, puede lanzar hasta cuatro púas a corta distancia, golpeando a una o más criaturas en un área inmediata. Cada púa inflige 1 punto de daño, y el objetivo debe tener éxito en una tirada de Defensa por Vigor o recibir 1 punto adicional de daño de Velocidad.</p><p><strong>Interacción:</strong> Las mantícoras pueden emitir ruidos similares a los de una trompeta, pero parecen ser un truco para atraer a sus presas. La mayoría de ellas no son lo bastante inteligentes como para saber hablar idiomas humanos.</p><p><strong>Uso:</strong> En las colinas cercanas se oyen extraños ruidos musicales parecidos al habla. La gente desaparece en los campos y en los caminos, y sólo las manchas de sangre en el suelo sugieren que han sufrido daños.</p><p><strong>Botín:</strong> El estómago de una mantícora puede contener un trozo de tesoro o un Cypher de una comida reciente, y su guarida puede tener uno o dos objetos pequeños que no pudo digerir.</p><blockquote><p><strong>Intromisión del DJ:</strong> La mantícora ataca con su mordisco, luego gira para azotar a su oponente con su cola de púas.</p></blockquote>",
+    "settings": {
+      "general": {
+        "initiativeBonus": 0,
+        "hideArchive": false
+      },
+      "equipment": {
+        "ammo": {
+          "active": false
+        },
+        "attacks": {
+          "active": false
+        },
+        "armor": {
+          "active": false
+        },
+        "cyphers": {
+          "active": false,
+          "label": ""
+        },
+        "artifacts": {
+          "active": false,
+          "label": ""
+        },
+        "oddities": {
+          "active": false,
+          "label": ""
+        },
+        "materials": {
+          "active": false,
+          "label": ""
+        }
+      }
+    }
+  },
+  "prototypeToken": {
+    "name": "Mantícora",
+    "displayName": 50,
+    "actorLink": false,
+    "texture": {
+      "src": "modules/drsc-es-compendio-foundry/img/tokens/magical-beast.webp",
+      "scaleX": 1,
+      "scaleY": 1,
+      "offsetX": 0,
+      "offsetY": 0,
+      "rotation": 0,
+      "tint": "#ffffff",
+      "anchorX": 0.5,
+      "anchorY": 0.5,
+      "fit": "contain",
+      "alphaThreshold": 0.75
+    },
+    "width": 1,
+    "height": 1,
+    "lockRotation": false,
+    "rotation": 0,
+    "alpha": 1,
+    "disposition": -1,
+    "displayBars": 20,
+    "bar1": {
+      "attribute": "pools.health"
+    },
+    "bar2": {
+      "attribute": "basic.level"
+    },
+    "light": {
+      "alpha": 0.5,
+      "angle": 360,
+      "bright": 0,
+      "color": null,
+      "coloration": 1,
+      "dim": 0,
+      "attenuation": 0.5,
+      "luminosity": 0.5,
+      "saturation": 0,
+      "contrast": 0,
+      "shadows": 0,
+      "animation": {
+        "type": null,
+        "speed": 5,
+        "intensity": 5,
+        "reverse": false
+      },
+      "darkness": {
+        "min": 0,
+        "max": 1
+      },
+      "negative": false,
+      "priority": 0
+    },
+    "sight": {
+      "enabled": false,
+      "range": 0,
+      "angle": 360,
+      "visionMode": "basic",
+      "color": null,
+      "attenuation": 0.1,
+      "brightness": 0,
+      "saturation": 0,
+      "contrast": 0
+    },
+    "detectionModes": [],
+    "flags": {},
+    "randomImg": false,
+    "appendNumber": false,
+    "prependAdjective": false,
+    "hexagonalShape": 0,
+    "occludable": {
+      "radius": 0
+    },
+    "ring": {
+      "enabled": false,
+      "colors": {
+        "ring": null,
+        "background": null
+      },
+      "effects": 1,
+      "subject": {
+        "scale": 1,
+        "texture": null
+      }
+    }
+  },
+  "items": [],
+  "effects": [],
+  "ownership": {
+    "default": 0,
+    "yThCrv1jSfPXOC2U": 3
+  },
+  "flags": {
+    "core": {
+      "sourceId": "Actor.RjCPP3UGueoVtu86"
+    }
+  },
+  "_stats": {
+    "systemId": "cyphersystem",
+    "systemVersion": "2.11.1",
+    "coreVersion": "12.331",
+    "createdTime": 1676283835304,
+    "modifiedTime": 1744892996302,
+    "lastModifiedBy": "8a7UeBuE2Te4Qbf0",
+    "compendiumSource": "Actor.RjCPP3UGueoVtu86",
+    "duplicateSource": null
+  },
+  "folder": null,
+  "sort": 9200000,
+  "_id": "OlWSSnBRsdFSSq4h",
+  "_key": "!actors!OlWSSnBRsdFSSq4h"
+}

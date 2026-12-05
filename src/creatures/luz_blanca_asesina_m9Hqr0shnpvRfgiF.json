@@ -1,0 +1,232 @@
+{
+  "_id": "m9Hqr0shnpvRfgiF",
+  "name": "Luz blanca asesina",
+  "type": "npc",
+  "img": "modules/drsc-es-compendio-foundry/img/tokens/elemental_energy.webp",
+  "items": [],
+  "effects": [],
+  "folder": null,
+  "sort": 14300000,
+  "flags": {},
+  "system": {
+    "version": 4,
+    "basic": {
+      "level": 5
+    },
+    "pools": {
+      "health": {
+        "value": 15,
+        "max": 15
+      }
+    },
+    "combat": {
+      "damage": 5,
+      "armor": 1
+    },
+    "description": "",
+    "notes": "<p>Una luz blanca asesina no es un cazador sutil. A distancia, la criatura es un punto de brillo que hace agua a los ojos. Cuando se acerca, es nada menos que cegadora, aunque su emanación no es cálida. A pesar de su intensidad abrasadora, una luz blanca asesina es tan fría como la luz de las estrellas en una noche de diciembre, y mina el calor y la vida de los seres vivos atrapados en su resplandor.</p><p>De día, una luz blanca asesina suele estar inactiva. Durante este periodo, la criatura hiberna en zonas oscuras, como si no quisiera o no pudiera competir con el sol.</p><p><strong>Motivación:</strong> Eliminar la vida orgánica</p><p><strong>Entorno:</strong> Casi cualquier lugar oscuro</p><p><strong>Salud:</strong> 15</p><p><strong>Daño que inflige:</strong> 5 puntos</p><p><strong>Armadura:</strong> 1</p><p><strong>Movimiento:</strong> Corto al volar</p><p><strong>Combate:</strong> Una luz blanca asesina activa (resplandeciente) puede atacar a un objetivo dentro del alcance inmediato cada ronda con un pulso de su nimbo brillante. Un personaje que falle una tirada de Defensa por Velocidad contra el ataque recibe daño y experimenta un entumecimiento refrigerante. Una víctima asesinada por la criatura queda convertida en ceniza soplada, aunque su ropa y equipo quedan ilesos.</p><p>Cuando ataca, una luz blanca asesina emite un nimbo cegador de iluminación que afecta a todas las criaturas a corto alcance. Los objetivos en el área deben tener éxito en una tirada de Defensa por Vigor cada ronda o quedar cegados durante una ronda. Un personaje en el área puede apartar la vista cuando lucha contra una luz blanca asesina para evitar ser cegado, pero los ataques y las defensas se ven obstaculizados para aquellos que lo hacen.</p><p>Una luz blanca asesina es vulnerable a otras fuentes de luz fuertes que no sean la suya. Si se expone a la luz del día o queda atrapada en un haz de luz de alta intensidad (como un rasgo), la luz blanca asesina vacila y no realiza ninguna acción durante una ronda, tras el cual puede actuar con normalidad. Sin embargo, si la luz competidora persiste durante más de tres o cuatro rondas, la criatura suele retirarse a un lugar oscuro y seguro.</p><p><strong>Interacción:</strong> Una luz blanca asesina es demasiado extraña para la interacción y puede no ser inteligente de una manera que los humanos puedan entender.</p><p><strong>Uso:</strong> Una luz blanca asesina inactiva (que parece algo así como un bulto albino de vidrio volcánico) se confunde a veces con una criatura cuyas propiedades no pueden identificarse del todo, hasta que la criatura se activa, momento en el que se revela su verdadera naturaleza.</p><blockquote><p><strong>Intromisión del DJ:</strong> Normalmente resistente a la interacción, una luz blanca asesina utiliza su nimbo ardiente para quemar un glifo alienígena de significado incierto en la carne del personaje antes de que la criatura se desvanezca como una bombilla apagada.</p></blockquote>",
+    "settings": {
+      "general": {
+        "initiativeBonus": 0,
+        "hideArchive": false
+      },
+      "equipment": {
+        "ammo": {
+          "active": false
+        },
+        "attacks": {
+          "active": false
+        },
+        "armor": {
+          "active": false
+        },
+        "cyphers": {
+          "active": false,
+          "label": ""
+        },
+        "artifacts": {
+          "active": false,
+          "label": ""
+        },
+        "oddities": {
+          "active": false,
+          "label": ""
+        },
+        "materials": {
+          "active": false,
+          "label": ""
+        }
+      },
+      "skills": {},
+      "abilities": {}
+    },
+    "teen": {
+      "pools": {},
+      "basic": {},
+      "settings": {}
+    }
+  },
+  "ownership": {
+    "default": 0,
+    "N1n5f3sdQOJFmoJe": 3
+  },
+  "prototypeToken": {
+    "name": "Luz blanca asesina",
+    "displayName": 50,
+    "actorLink": false,
+    "width": 1,
+    "height": 1,
+    "lockRotation": false,
+    "rotation": 0,
+    "alpha": 1,
+    "light": {
+      "alpha": 0.5,
+      "angle": 360,
+      "bright": 0,
+      "coloration": 1,
+      "dim": 0,
+      "luminosity": 0.5,
+      "saturation": 0,
+      "contrast": 0,
+      "shadows": 0,
+      "animation": {
+        "speed": 5,
+        "intensity": 5,
+        "reverse": false,
+        "type": null
+      },
+      "darkness": {
+        "min": 0,
+        "max": 1
+      },
+      "attenuation": 0.5,
+      "color": null,
+      "negative": false,
+      "priority": 0
+    },
+    "disposition": -1,
+    "displayBars": 20,
+    "bar1": {
+      "attribute": "pools.health"
+    },
+    "bar2": {
+      "attribute": "basic.level"
+    },
+    "flags": {
+      "barbrawl": {
+        "resourceBars": {
+          "bar1": {
+            "order": 0,
+            "id": "bar1",
+            "attribute": "pools.health",
+            "mincolor": "#FF0000",
+            "maxcolor": "#80FF00",
+            "position": "bottom-inner",
+            "otherVisibility": 0,
+            "ownerVisibility": 50,
+            "gmVisibility": -1,
+            "hideFull": false,
+            "hideEmpty": false,
+            "hideCombat": false,
+            "hideNoCombat": false,
+            "indentLeft": null,
+            "indentRight": null,
+            "shareHeight": false,
+            "style": "user",
+            "label": "",
+            "invert": false,
+            "invertDirection": false,
+            "subdivisions": null,
+            "subdivisionsOwner": false,
+            "fgImage": "",
+            "bgImage": "",
+            "opacity": null
+          },
+          "bar2": {
+            "order": 1,
+            "id": "bar2",
+            "attribute": "basic.level",
+            "max": null,
+            "mincolor": "#000080",
+            "maxcolor": "#80B3FF",
+            "position": "top-inner",
+            "otherVisibility": 0,
+            "ownerVisibility": 50,
+            "gmVisibility": -1,
+            "hideFull": false,
+            "hideEmpty": false,
+            "hideCombat": false,
+            "hideNoCombat": false,
+            "indentLeft": null,
+            "indentRight": null,
+            "shareHeight": false,
+            "style": "user",
+            "label": "",
+            "invert": false,
+            "invertDirection": false,
+            "subdivisions": null,
+            "subdivisionsOwner": false,
+            "fgImage": "",
+            "bgImage": "",
+            "opacity": null
+          }
+        }
+      }
+    },
+    "randomImg": false,
+    "texture": {
+      "src": "modules/drsc-es-compendio-foundry/img/tokens/elemental_energy.webp",
+      "scaleX": 1,
+      "scaleY": 1,
+      "offsetX": 0,
+      "offsetY": 0,
+      "rotation": 0,
+      "tint": "#ffffff",
+      "anchorX": 0.5,
+      "anchorY": 0.5,
+      "fit": "contain",
+      "alphaThreshold": 0.75
+    },
+    "sight": {
+      "angle": 360,
+      "enabled": false,
+      "range": 0,
+      "brightness": 1,
+      "visionMode": "basic",
+      "color": null,
+      "attenuation": 0.1,
+      "saturation": 0,
+      "contrast": 0
+    },
+    "detectionModes": [],
+    "appendNumber": false,
+    "prependAdjective": false,
+    "hexagonalShape": 0,
+    "occludable": {
+      "radius": 0
+    },
+    "ring": {
+      "enabled": false,
+      "colors": {
+        "ring": null,
+        "background": null
+      },
+      "effects": 1,
+      "subject": {
+        "scale": 1,
+        "texture": null
+      }
+    }
+  },
+  "_stats": {
+    "systemId": "cyphersystem",
+    "systemVersion": "2.11.1",
+    "coreVersion": "12.331",
+    "createdTime": null,
+    "modifiedTime": 1744887838247,
+    "lastModifiedBy": "8a7UeBuE2Te4Qbf0",
+    "compendiumSource": null,
+    "duplicateSource": null
+  },
+  "_key": "!actors!m9Hqr0shnpvRfgiF"
+}

@@ -1,0 +1,60 @@
+{
+  "name": "Guadaña de la muerte",
+  "type": "artifact",
+  "img": "systems/cyphersystem/icons/items/artifact.svg",
+  "effects": [],
+  "flags": {
+    "core": {
+      "sourceId": "Compendium.drsc-es-compendio-foundry.artifacts-fantasy.y1Ge1KX83ufE3OM6"
+    }
+  },
+  "system": {
+    "version": 2,
+    "description": "<p><strong>Nivel:</strong> 1d6 + 4</p><p><strong>Aspecto:</strong> Guadaña de doble mano</p><p><strong>Efecto:</strong> Esta guadaña funciona como un arma pesada. Además, mata instantáneamente a las criaturas de nivel 1 o 2 que golpea. Además de las opciones normales para usar Esfuerzo, el usuario puede elegir usar un nivel de Esfuerzo para afectar a un objetivo de nivel superior; cada nivel de Esfuerzo aplicado aumenta el nivel de criatura que puede ser matada instantáneamente por la guadaña. Así, para matar instantáneamente a un objetivo de nivel 5 (tres niveles por encima del límite normal), el portador debe aplicar tres niveles de Esfuerzo.</p><p><strong>Agotamiento:</strong> 1 en 1d20 (chequeo por efecto de matar; al agotarse, una manifestación de la Muerte aparece para reclamar su hoja)</p><p><strong>Manifestación de la Muerte:</strong> nivel 7</p>",
+    "archived": false,
+    "favorite": false,
+    "basic": {
+      "level": "1d6+4",
+      "depletion": "1 en [[/r 1d20 # Depletion roll]]",
+      "identified": true
+    },
+    "settings": {
+      "general": {
+        "nameUnidentified": ""
+      }
+    },
+    "rollButton": {
+      "pool": "Pool",
+      "skill": "Practiced",
+      "assets": 0,
+      "effort1": 0,
+      "effort2": 0,
+      "effort3": 0,
+      "stepModifier": "eased",
+      "additionalSteps": 0,
+      "additionalCost": 0,
+      "damage": 0,
+      "damagePerLOE": 3,
+      "teen": "",
+      "bonus": 0
+    }
+  },
+  "_stats": {
+    "systemId": "cyphersystem",
+    "systemVersion": "2.3.0",
+    "coreVersion": "12.328",
+    "createdTime": 1676367597898,
+    "modifiedTime": 1676451418890,
+    "lastModifiedBy": "yThCrv1jSfPXOC2U",
+    "compendiumSource": "Compendium.drsc-es-compendio-foundry.artifacts-fantasy.y1Ge1KX83ufE3OM6",
+    "duplicateSource": null
+  },
+  "folder": null,
+  "sort": 0,
+  "ownership": {
+    "default": 0,
+    "yThCrv1jSfPXOC2U": 3
+  },
+  "_id": "FJztB0enBQZvHIrI",
+  "_key": "!items!FJztB0enBQZvHIrI"
+}

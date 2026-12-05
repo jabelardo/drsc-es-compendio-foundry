@@ -1,0 +1,48 @@
+{
+  "name": "Tamaño diminuto",
+  "type": "cypher",
+  "img": "systems/cyphersystem/icons/items/cypher.svg",
+  "system": {
+    "version": 2,
+    "description": "<p><strong>Nivel:</strong> 1d6</p><p><strong>Efecto:</strong> El usuario se reduce a una décima parte de su tamaño normal. Mientras está en este tamaño más pequeño, añade 4 puntos a su Reserva de Velocidad y +2 a su Ventaja de Velocidad, pero todas sus acciones de Vigor se ven obstaculizas en dos grados. Vuelve a su tamaño normal al cabo de un minuto. Cuando el efecto termina, su Ventaja de Velocidad vuelve a ser normal, pierde la penalización a las acciones de Vigor, y resta 4 puntos de su Reserva de Velocidad (si esto lleva la Reserva a 0, resta el exceso primero de su Reserva de Intelecto y luego, si es necesario, de su Reserva de Vigor).</p><p>Si el usuario es un PNJ, el Cypher alivia sus tareas basadas en la Velocidad y dificulta sus tareas basadas en el Vigor. Cuando el efecto termina, pierde todas las ventajas y penalizaciones de el Cypher.</p>",
+    "archived": false,
+    "favorite": false,
+    "basic": {
+      "level": "1d6",
+      "type": [
+        2,
+        1
+      ],
+      "identified": true
+    },
+    "settings": {
+      "general": {
+        "nameUnidentified": ""
+      }
+    }
+  },
+  "effects": [],
+  "flags": {
+    "core": {
+      "sourceId": "Item.maBLgVh0syYE86pC"
+    }
+  },
+  "_stats": {
+    "systemId": "cyphersystem",
+    "systemVersion": "3.0.0",
+    "coreVersion": "12.330",
+    "createdTime": 1676300184371,
+    "modifiedTime": 1723469577911,
+    "lastModifiedBy": "8a7UeBuE2Te4Qbf0",
+    "compendiumSource": "Item.maBLgVh0syYE86pC",
+    "duplicateSource": null
+  },
+  "_id": "lcmPEqEWePkJelKQ",
+  "folder": null,
+  "sort": 0,
+  "ownership": {
+    "default": 0,
+    "yThCrv1jSfPXOC2U": 3
+  },
+  "_key": "!items!lcmPEqEWePkJelKQ"
+}

@@ -1,0 +1,44 @@
+{
+  "name": "Overclock cerebral",
+  "type": "cypher",
+  "_id": "QmJVnP4nn6YH6Cac",
+  "img": "systems/cyphersystem/icons/items/cypher.svg",
+  "system": {
+    "version": 2,
+    "description": "<p><strong>Nivel:</strong> 1d6 + 3</p><p><strong>Aspecto:</strong> App, seta, pasador de pelo</p><p><strong>Efecto:</strong> Amplifica las capacidades mentales del usuario, de modo que sus sentidos se agudizan y su cerebro funciona muy por encima de su capacidad normal.</p><p>Tira para determinar el efecto:</p><table><thead><tr><th>d6</th><th>Efecto</th></tr></thead><tbody><tr><td>1</td><td>Aumenta en 1 la Ventaja de Intelecto durante una hora</td></tr><tr><td>2</td><td>Competente en Defensa por Intelecto durante una hora</td></tr><tr><td>3</td><td>+1 al daño de todos los ataques basados en el Intelecto durante una hora</td></tr><tr><td>4</td><td>Alivia todos los ataques basados en el Intelecto durante una hora</td></tr><tr><td>5</td><td>Restaura por completo la Reserva de Intelecto</td></tr><tr><td>6</td><td>Se vuelve competente en dos habilidades de Intelecto que no sean de combate durante una hora</td></tr></tbody></table>",
+    "archived": false,
+    "favorite": false,
+    "basic": {
+      "level": "1d6 + 3 ",
+      "type": [
+        2,
+        1
+      ],
+      "identified": true
+    },
+    "settings": {
+      "general": {
+        "nameUnidentified": ""
+      }
+    }
+  },
+  "effects": [],
+  "folder": null,
+  "sort": 0,
+  "ownership": {
+    "default": 0,
+    "8a7UeBuE2Te4Qbf0": 3
+  },
+  "flags": {},
+  "_stats": {
+    "compendiumSource": null,
+    "duplicateSource": null,
+    "coreVersion": "12.331",
+    "systemId": "cyphersystem",
+    "systemVersion": "3.1.1",
+    "createdTime": 1728664956157,
+    "modifiedTime": 1728665302716,
+    "lastModifiedBy": "8a7UeBuE2Te4Qbf0"
+  },
+  "_key": "!items!QmJVnP4nn6YH6Cac"
+}

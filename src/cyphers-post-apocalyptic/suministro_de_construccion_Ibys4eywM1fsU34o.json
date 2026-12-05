@@ -1,0 +1,44 @@
+{
+  "folder": "9KhWeMCONc74aWu5",
+  "name": "Suministro de construcción",
+  "type": "cypher",
+  "img": "systems/cyphersystem/icons/items/cypher.svg",
+  "system": {
+    "version": 2,
+    "description": "<p><strong>Nivel:</strong> 1d6 + 1</p><p><strong>Efecto:</strong> Se obtiene uno de los siguientes objetos; tira al azar. Si el nivel del Cypher es 6 o superior, el personaje puede elegir qué objeto obtiene. El componente o la sustancia adecuados para el trabajo proporcionan un recurso en las tareas relacionadas.</p><table><thead><tr><th>d6</th><th>Componente o sustancia</th></tr></thead><tbody><tr><td>1</td><td>Cola para madera, para cerámica o pegamento instantáneo</td></tr><tr><td>2</td><td>Resina epoxi para soldar metal</td></tr><tr><td>3</td><td>Clavos, tornillos, fijaciones</td></tr><tr><td>4</td><td>Cinta aislante</td></tr><tr><td>5–6</td><td>Cinta americana</td></tr></tbody></table>",
+    "archived": false,
+    "favorite": false,
+    "basic": {
+      "level": "1d6 + 1",
+      "type": [
+        1,
+        0
+      ],
+      "identified": true
+    },
+    "settings": {
+      "general": {
+        "nameUnidentified": ""
+      }
+    }
+  },
+  "effects": [],
+  "flags": {},
+  "_stats": {
+    "compendiumSource": null,
+    "duplicateSource": null,
+    "coreVersion": "12.331",
+    "systemId": "cyphersystem",
+    "systemVersion": "3.0.0",
+    "createdTime": 1725121493727,
+    "modifiedTime": 1725121493727,
+    "lastModifiedBy": "8a7UeBuE2Te4Qbf0"
+  },
+  "_id": "Ibys4eywM1fsU34o",
+  "sort": 0,
+  "ownership": {
+    "default": 0,
+    "8a7UeBuE2Te4Qbf0": 3
+  },
+  "_key": "!items!Ibys4eywM1fsU34o"
+}

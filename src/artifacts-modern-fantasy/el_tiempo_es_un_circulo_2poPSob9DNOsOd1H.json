@@ -1,0 +1,42 @@
+{
+  "type": "artifact",
+  "name": "El tiempo es un círculo",
+  "img": "systems/cyphersystem/icons/items/artifact.svg",
+  "system": {
+    "version": 2,
+    "description": "<p><strong>Nivel:</strong> 1d6 + 4</p><p><strong>Aspecto:</strong> Reloj sin esfera ni agujas</p><p><strong>Efecto:</strong> El usuario puede decirle al reloj qué hora es, y será esa hora para él y sólo para él. El reloj le muestra un vídeo de lo que estaba viviendo en el pasado o de lo que vivirá en el futuro (según la hora que haya elegido). El usuario no puede cambiar nada de lo que ve, pero puede repetir el vídeo y ralentizarlo. El vídeo dura un número de minutos igual al nivel del artefacto y después desaparece. Ten en cuenta que, aunque el vídeo del pasado siempre es exacto, el del futuro muestra uno de muchos futuros posibles y puede que no se haga realidad.</p><p><strong>Agotamiento:</strong> 1 en 1d6 (tira en cada uso)</p>",
+    "archived": false,
+    "favorite": false,
+    "basic": {
+      "level": "1d6 + 4",
+      "depletion": "1 en [[/r 1d6 # Depletion roll]]",
+      "identified": true
+    },
+    "settings": {
+      "general": {
+        "nameUnidentified": ""
+      }
+    }
+  },
+  "effects": [],
+  "folder": null,
+  "flags": {},
+  "_stats": {
+    "compendiumSource": null,
+    "duplicateSource": null,
+    "coreVersion": "12.331",
+    "systemId": "cyphersystem",
+    "systemVersion": "3.1.1",
+    "createdTime": 1728664313328,
+    "modifiedTime": 1728664313328,
+    "lastModifiedBy": "8a7UeBuE2Te4Qbf0"
+  },
+  "_id": "2poPSob9DNOsOd1H",
+  "sort": 600000,
+  "ownership": {
+    "default": 0,
+    "Y5l4os2gH4UB8COB": 3,
+    "8a7UeBuE2Te4Qbf0": 3
+  },
+  "_key": "!items!2poPSob9DNOsOd1H"
+}

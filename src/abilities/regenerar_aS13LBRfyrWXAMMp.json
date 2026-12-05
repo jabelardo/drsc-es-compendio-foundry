@@ -1,0 +1,63 @@
+{
+  "_id": "aS13LBRfyrWXAMMp",
+  "name": "Regenerar",
+  "type": "ability",
+  "img": "systems/cyphersystem/icons/items/ability.svg",
+  "effects": [],
+  "folder": null,
+  "sort": 0,
+  "flags": {
+    "core": {
+      "sourceId": "Compendium.drsc-es-compendio-foundry.abilities.aS13LBRfyrWXAMMp"
+    }
+  },
+  "system": {
+    "version": 2,
+    "description": "<p>Tu capacidad de curar (ya sea por un potente hechizo, una mutación única o un injerto cibernético) sigue funcionando aunque mueras de forma violenta, siempre que tu cuerpo esté intacto en su mayor parte. Un minuto después de tu muerte, esta capacidad se activa y te devuelve a la vida; sin embargo, vuelves con una deducción permanente de 2 puntos de tu Reserva de Intelecto. Capacitador. (Un personaje puede descubrir que @UUID[Compendium.drsc-es-compendio-foundry.abilities.Item.aS13LBRfyrWXAMMp]{Regenerar} es a la vez una bendición y una maldición, porque depender demasiado de ella conduce a una especie de malestar que la vitalidad por sí sola no puede arreglar).</p>",
+    "archived": false,
+    "favorite": false,
+    "settings": {
+      "rollButton": {
+        "pool": "Pool",
+        "skill": "Practiced",
+        "assets": 0,
+        "effort1": 0,
+        "effort2": 0,
+        "effort3": 0,
+        "stepModifier": "eased",
+        "additionalSteps": 0,
+        "additionalCost": 0,
+        "damage": 0,
+        "damagePerLOE": 3,
+        "teen": "",
+        "bonus": 0,
+        "macroUuid": "",
+        "macroExecuteAsGM": false
+      },
+      "general": {
+        "sorting": "Ability",
+        "spellTier": "low",
+        "unmaskedForm": "Mask"
+      }
+    },
+    "basic": {
+      "cost": "0",
+      "pool": "Pool"
+    }
+  },
+  "ownership": {
+    "default": 0,
+    "k2TkElLx959B0lm5": 3
+  },
+  "_stats": {
+    "systemId": "cyphersystem",
+    "systemVersion": "2.0.0-a1",
+    "coreVersion": "12.328",
+    "createdTime": null,
+    "modifiedTime": 1664959723218,
+    "lastModifiedBy": "rLeavHPrdkq6xjNt",
+    "compendiumSource": "Compendium.drsc-es-compendio-foundry.abilities.aS13LBRfyrWXAMMp",
+    "duplicateSource": null
+  },
+  "_key": "!items!aS13LBRfyrWXAMMp"
+}

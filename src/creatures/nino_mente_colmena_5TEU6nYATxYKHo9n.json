@@ -1,0 +1,225 @@
+{
+  "name": "Niño mente colmena",
+  "type": "npc",
+  "img": "modules/drsc-es-compendio-foundry/img/tokens/humanoid_alien.webp",
+  "system": {
+    "version": 4,
+    "basic": {
+      "level": 2
+    },
+    "pools": {
+      "health": {
+        "value": 6,
+        "max": 6
+      }
+    },
+    "combat": {
+      "damage": 2,
+      "armor": 0
+    },
+    "description": "",
+    "notes": "<p>Una familia mente colmena es una expedición de reconocimiento de criaturas parcialmente alienígenas enviadas para estudiar e infiltrarse en la sociedad humana, ya sea por curiosidad científica o como un plan a largo plazo para la dominación del mundo o la extinción de la humanidad. Algunas entidades pueden interceptar a astronautas humanos, reprogramando su ADN o adhiriendo un parásito a su mente o alma. Otras podrían enviar una máquina a una comunidad aislada, fecundando a distancia a algunos de sus habitantes para que gesten y den a luz al mismo tiempo. El resultado final es un grupo de niños mente colmena que tienen un vínculo psíquico, poderes inusuales y lealtad a sus creadores inhumanos.</p><p>Los niños mente colmena suelen tener un aspecto muy similar aunque sus padres sean diferentes: todos pueden tener el pelo rubio claro, ojos inusualmente grandes, seis dedos en una mano o una postura extraña. Sus expresiones y movimientos son inquietantemente parecidos. Piensan y hablan como niños años mayores de lo que parecen. Sus respuestas emocionales están atenuadas hasta un punto casi sociopático.</p><p>Dependiendo de su origen, los niños mente colmena podrían estar tutelados o protegidos por un adulto alterado, o por padres humanos que niegan la existencia de los monstruos que cuidan.</p><p><strong>Motivos:</strong> Conquista, exploración, infiltración.</p><p><strong>Entorno:</strong> Asentamientos humanos</p><p><strong>Salud:</strong> 6</p><p><strong>Daño que inflige:</strong> 2 puntos</p><p><strong>Movimiento:</strong> Corto</p><p><strong>Ajustes:</strong> Nivel 3 para ataques mentales y Defensa por Intelecto; nivel 3 para Defensa contra ataques de criaturas vivas debido a la lectura de la mente; nivel 4 para percepción y conocimiento científico.</p><p><strong>Combate:</strong> Individualmente, los niños mente colmena no son físicamente más fuertes ni más resistentes que un humano normal. Su verdadera fuerza reside en su capacidad para leer y controlar mentes. Su vínculo telepático implica que si uno de ellos sabe algo, todos los demás en un largo alcance lo saben automáticamente.</p><p>Los niños mente colmena pueden leer automáticamente los pensamientos superficiales de cualquier persona que puedan ver a corto alcance, incluso si el objetivo no está dispuesto. Como acción, pueden obligar a una criatura viva inteligente que se encuentre a corto alcance a realizar una acción física, incluyendo algo que pudiera causar daño al objetivo, como obligar a un objetivo a meter la mano en agua hirviendo, conducir un coche en marcha por un precipicio o dispararse a sí mismo con una pistola (si se utiliza como ataque, esto inflige un daño igual al nivel del niño mente colmena o al nivel de la criatura controlada, el que sea mayor).</p><p>Dos niños mente colmena a corto alcance entre sí aumentan automáticamente sus poderes mentales, lo que les permite leer o controlar las mentes de dos objetivos a la vez como una criatura de nivel 4. Cuatro a corto alcance entre sí pueden leer o controlar la mente de cuatro objetivos a la vez como una criatura de nivel 5, y ocho o más pueden trabajar juntos para leer o controlar la mente de ocho personas como una criatura de nivel 6.</p><p><strong>Interacción:</strong> Los niños mente colmena quieren protegerse y observar a los humanos e intentarán hacerlo hasta que parezcan adultos. Sus objetivos a largo plazo no están claros, pero probablemente no tengan en mente los mejores intereses de la humanidad.</p><p><strong>Uso:</strong> Los niños nacidos tras una expedición científica son extraños y diferentes. Múltiples pequeños pueblos de todo el mundo experimentan nacimientos de niños con extrañas habilidades.</p><p><strong>Botín:</strong> Los niños mente colmena pueden no tener objetos útiles o tener un extraño artefacto científico que han construido con sus conocimientos inhumanos.</p><blockquote><p><strong>Intromisión del DJ:</strong> Un grupo de niños mente colmena manifiesta brevemente una habilidad de teletransporte o telequinesis al mismo nivel que su control mental.</p></blockquote><p>La herida o muerte de un niño mente colmena enfurece al resto, aumentando su nivel y daño en +2 durante una ronda.</p>",
+    "settings": {
+      "general": {
+        "initiativeBonus": 0,
+        "hideArchive": false
+      },
+      "equipment": {
+        "ammo": {
+          "active": false
+        },
+        "attacks": {
+          "active": false
+        },
+        "armor": {
+          "active": false
+        },
+        "cyphers": {
+          "active": false,
+          "label": ""
+        },
+        "artifacts": {
+          "active": false,
+          "label": ""
+        },
+        "oddities": {
+          "active": false,
+          "label": ""
+        },
+        "materials": {
+          "active": false,
+          "label": ""
+        }
+      }
+    }
+  },
+  "prototypeToken": {
+    "name": "Niño mente colmena",
+    "displayName": 50,
+    "actorLink": false,
+    "texture": {
+      "src": "modules/drsc-es-compendio-foundry/img/tokens/humanoid_alien.webp",
+      "scaleX": 1,
+      "scaleY": 1,
+      "offsetX": 0,
+      "offsetY": 0,
+      "rotation": 0,
+      "tint": "#ffffff",
+      "anchorX": 0.5,
+      "anchorY": 0.5,
+      "fit": "contain",
+      "alphaThreshold": 0.75
+    },
+    "width": 1,
+    "height": 1,
+    "lockRotation": false,
+    "rotation": 0,
+    "alpha": 1,
+    "disposition": -1,
+    "displayBars": 20,
+    "bar1": {
+      "attribute": "pools.health"
+    },
+    "bar2": {
+      "attribute": "basic.level"
+    },
+    "light": {
+      "alpha": 0.5,
+      "angle": 360,
+      "bright": 0,
+      "color": null,
+      "coloration": 1,
+      "dim": 0,
+      "attenuation": 0.5,
+      "luminosity": 0.5,
+      "saturation": 0,
+      "contrast": 0,
+      "shadows": 0,
+      "animation": {
+        "type": null,
+        "speed": 5,
+        "intensity": 5,
+        "reverse": false
+      },
+      "darkness": {
+        "min": 0,
+        "max": 1
+      },
+      "negative": false,
+      "priority": 0
+    },
+    "sight": {
+      "enabled": false,
+      "range": 0,
+      "angle": 360,
+      "visionMode": "basic",
+      "color": null,
+      "attenuation": 0.1,
+      "brightness": 0,
+      "saturation": 0,
+      "contrast": 0
+    },
+    "detectionModes": [],
+    "flags": {
+      "barbrawl": {
+        "resourceBars": {
+          "bar1": {
+            "order": 0,
+            "id": "bar1",
+            "attribute": "pools.health",
+            "mincolor": "#FF0000",
+            "maxcolor": "#80FF00",
+            "position": "bottom-inner",
+            "otherVisibility": 0,
+            "ownerVisibility": 50,
+            "gmVisibility": -1,
+            "hideFull": false,
+            "hideEmpty": false,
+            "hideCombat": false,
+            "hideNoCombat": false,
+            "indentLeft": null,
+            "indentRight": null,
+            "shareHeight": false,
+            "style": "user",
+            "label": "",
+            "invert": false,
+            "invertDirection": false,
+            "subdivisions": null,
+            "subdivisionsOwner": false,
+            "fgImage": "",
+            "bgImage": "",
+            "opacity": null
+          },
+          "bar2": {
+            "order": 1,
+            "id": "bar2",
+            "attribute": "basic.level",
+            "max": null,
+            "mincolor": "#000080",
+            "maxcolor": "#80B3FF",
+            "position": "top-inner",
+            "otherVisibility": 0,
+            "ownerVisibility": 50,
+            "gmVisibility": -1,
+            "hideFull": false,
+            "hideEmpty": false,
+            "hideCombat": false,
+            "hideNoCombat": false,
+            "indentLeft": null,
+            "indentRight": null,
+            "shareHeight": false,
+            "style": "user",
+            "label": "",
+            "invert": false,
+            "invertDirection": false,
+            "subdivisions": null,
+            "subdivisionsOwner": false,
+            "fgImage": "",
+            "bgImage": "",
+            "opacity": null
+          }
+        }
+      }
+    },
+    "randomImg": false,
+    "appendNumber": false,
+    "prependAdjective": false,
+    "hexagonalShape": 0,
+    "occludable": {
+      "radius": 0
+    },
+    "ring": {
+      "enabled": false,
+      "colors": {
+        "ring": null,
+        "background": null
+      },
+      "effects": 0,
+      "subject": {
+        "scale": 1,
+        "texture": null
+      }
+    }
+  },
+  "items": [],
+  "effects": [],
+  "flags": {},
+  "_stats": {
+    "systemId": "cyphersystem",
+    "systemVersion": "2.11.1",
+    "coreVersion": "12.331",
+    "createdTime": 1683044590640,
+    "modifiedTime": 1744887636497,
+    "lastModifiedBy": "8a7UeBuE2Te4Qbf0",
+    "compendiumSource": null,
+    "duplicateSource": null
+  },
+  "_id": "5TEU6nYATxYKHo9n",
+  "folder": null,
+  "sort": 3900000,
+  "ownership": {
+    "default": 0,
+    "yThCrv1jSfPXOC2U": 3
+  },
+  "_key": "!actors!5TEU6nYATxYKHo9n"
+}

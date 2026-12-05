@@ -1,0 +1,68 @@
+{
+  "name": "Salto asombroso",
+  "type": "ability",
+  "img": "systems/cyphersystem/icons/items/ability.svg",
+  "system": {
+    "version": 2,
+    "description": "<p>Saltas por los aires y aterrizas de forma segura a cierta distancia. Puedes saltar hacia arriba, abajo o a través de cualquier lugar que elijas dentro de un radio de largo alcance si tienes un camino despejado y sin obstáculos hasta ese lugar. Si tienes tres o más mejoras de poder en fuerza, el alcance de tus saltos aumenta a muy largo. Si tienes cinco o más mejoras de poder, tu alcance de salto aumenta a 300 m [1.000 pies]. Acción.</p>",
+    "archived": false,
+    "favorite": false,
+    "settings": {
+      "rollButton": {
+        "pool": "Pool",
+        "skill": "Practiced",
+        "assets": "0",
+        "effort1": "0",
+        "effort2": "0",
+        "effort3": "0",
+        "stepModifier": "eased",
+        "additionalSteps": 0,
+        "additionalCost": 0,
+        "damage": 0,
+        "damagePerLOE": 3,
+        "teen": "",
+        "bonus": 0,
+        "macroUuid": "",
+        "macroExecuteAsGM": false
+      },
+      "general": {
+        "sorting": "Ability",
+        "spellTier": "low",
+        "unmaskedForm": "Mask"
+      },
+      "linkedItems": {
+        "ability": "",
+        "attack": "",
+        "skill": ""
+      }
+    },
+    "basic": {
+      "cost": "2",
+      "pool": "Might"
+    }
+  },
+  "effects": [],
+  "ownership": {
+    "default": 0,
+    "yThCrv1jSfPXOC2U": 3
+  },
+  "flags": {
+    "core": {
+      "sourceId": "Item.vKRrpEMEoX9yypS3"
+    }
+  },
+  "_stats": {
+    "systemId": "cyphersystem",
+    "systemVersion": "2.5.0",
+    "coreVersion": "12.328",
+    "createdTime": 1681929665052,
+    "modifiedTime": 1681934575096,
+    "lastModifiedBy": "yThCrv1jSfPXOC2U",
+    "compendiumSource": "Item.vKRrpEMEoX9yypS3",
+    "duplicateSource": null
+  },
+  "folder": null,
+  "sort": 0,
+  "_id": "XT2N25jiu3e34IZh",
+  "_key": "!items!XT2N25jiu3e34IZh"
+}

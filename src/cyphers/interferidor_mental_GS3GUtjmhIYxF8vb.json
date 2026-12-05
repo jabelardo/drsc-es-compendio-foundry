@@ -1,0 +1,59 @@
+{
+  "name": "Interferidor mental",
+  "type": "cypher",
+  "img": "systems/cyphersystem/icons/items/cypher.svg",
+  "effects": [],
+  "folder": null,
+  "sort": 0,
+  "flags": {},
+  "_id": "GS3GUtjmhIYxF8vb",
+  "system": {
+    "version": 2,
+    "description": "<p><strong>Nivel:</strong> 1d6 + 2</p><p><strong>Efecto:</strong> Dos rondas después de ser activado, el dispositivo crea un campo invisible que llena un área dentro de un corto alcance y dura un minuto. El campo interfiere los procesos mentales de todas las criaturas pensantes. El efecto dura mientras permanecen en el campo y durante 1d6 rondas después, aunque se permite una tirada de Defensa por Intelecto cada ronda para actuar normalmente (tanto en el campo como después de salir de él). Cada interferidor mental tiene un efecto específico.</p><table><thead></thead><tbody><tr><td>01-30</td><td>Las víctimas no pueden actuar.</td></tr><tr><td>31-40</td><td>Las víctimas no pueden hablar.</td></tr><tr><td>41-50</td><td>Las víctimas se mueven lentamente (alcance inmediato) y con torpeza.</td></tr><tr><td>51-60</td><td>Las víctimas no pueden ver ni oír.</td></tr><tr><td>61-70</td><td>Las víctimas pierden todo el sentido de la dirección, la profundidad y la proporción.</td></tr><tr><td>71-80</td><td>Las víctimas no reconocen a nadie conocido.</td></tr><tr><td>81-88</td><td>Las víctimas sufren amnesia parcial.</td></tr><tr><td>89-94</td><td><p>Las víctimas sufren amnesia total.</p></td></tr><tr><td>95-98</td><td>Las víctimas pierden todas las inhibiciones, revelando secretos y realizando acciones sorprendentes.</td></tr><tr><td>99-00</td><td>La ética de las víctimas se invierte.</td></tr></tbody></table>",
+    "archived": false,
+    "favorite": false,
+    "basic": {
+      "level": "1d6 + 2",
+      "type": [
+        2,
+        1
+      ],
+      "identified": true
+    },
+    "settings": {
+      "general": {
+        "nameUnidentified": ""
+      }
+    },
+    "rollButton": {
+      "pool": "Pool",
+      "skill": "Practiced",
+      "assets": 0,
+      "effort1": 0,
+      "effort2": 0,
+      "effort3": 0,
+      "stepModifier": "eased",
+      "additionalSteps": 0,
+      "additionalCost": 0,
+      "damage": 0,
+      "damagePerLOE": 3,
+      "teen": "",
+      "bonus": 0
+    }
+  },
+  "ownership": {
+    "default": 0,
+    "k2TkElLx959B0lm5": 3
+  },
+  "_stats": {
+    "systemId": "cyphersystem",
+    "systemVersion": "3.0.0",
+    "coreVersion": "12.330",
+    "createdTime": null,
+    "modifiedTime": 1723472459445,
+    "lastModifiedBy": "8a7UeBuE2Te4Qbf0",
+    "compendiumSource": null,
+    "duplicateSource": null
+  },
+  "_key": "!items!GS3GUtjmhIYxF8vb"
+}

@@ -1,0 +1,44 @@
+{
+  "name": "Reforzador de proeza",
+  "type": "cypher",
+  "img": "systems/cyphersystem/icons/items/cypher.svg",
+  "system": {
+    "version": 2,
+    "description": "<p><strong>Nivel:</strong> 1d6 + 2</p><p><strong>Efecto:</strong> Este Cypher alivia la siguiente tarea difícil, formidable o imposible del usuario en cuatro grados (cinco grados si el Cypher es de nivel 7 o superior). No tiene efecto en las proezas de poder que no requieren una tarea de proeza de poder exitosa.</p>",
+    "archived": false,
+    "favorite": false,
+    "basic": {
+      "level": "1d6+2",
+      "identified": true
+    },
+    "settings": {
+      "general": {
+        "nameUnidentified": ""
+      }
+    }
+  },
+  "effects": [],
+  "ownership": {
+    "default": 0,
+    "yThCrv1jSfPXOC2U": 3
+  },
+  "flags": {
+    "core": {
+      "sourceId": "Item.8gzZR252dtGa1kvA"
+    }
+  },
+  "_stats": {
+    "systemId": "cyphersystem",
+    "systemVersion": "2.5.0",
+    "coreVersion": "12.328",
+    "createdTime": 1682098090265,
+    "modifiedTime": 1682098371716,
+    "lastModifiedBy": "yThCrv1jSfPXOC2U",
+    "compendiumSource": "Item.8gzZR252dtGa1kvA",
+    "duplicateSource": null
+  },
+  "folder": null,
+  "sort": 0,
+  "_id": "FL2j9ds7SdfsJchP",
+  "_key": "!items!FL2j9ds7SdfsJchP"
+}

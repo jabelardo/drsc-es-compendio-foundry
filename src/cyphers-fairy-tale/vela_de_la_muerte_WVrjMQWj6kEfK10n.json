@@ -1,0 +1,44 @@
+{
+  "name": "Vela de la muerte",
+  "type": "cypher",
+  "img": "systems/cyphersystem/icons/items/cypher.svg",
+  "system": {
+    "version": 2,
+    "description": "<p><strong>Nivel:</strong> 1d6 + 4</p><p><strong>Aspecto:</strong> Pequeña vela negra medio quemada</p><p><strong>Efecto:</strong> Una vez encendida la vela, arde durante un número de rondas igual al nivel del Cypher. Durante ese tiempo, el usuario que la encendió está protegido de la muerte o de descender en el registro de daño. Mientras la vela arde, si el personaje normalmente moriría, no lo hace y en su lugar rechaza todo el daño. Por ejemplo, si a un personaje le quedan 5 puntos en su última Reserva, y un enemigo le inflige 5 puntos de daño, poniendo todas sus Reservas a 0, el usuario no recibe ningún daño. Sin embargo, si un enemigo inflige 4 puntos de daño, que no son suficientes para matar al usuario, el usuario recibe los 4 puntos de daño.</p>",
+    "archived": false,
+    "favorite": false,
+    "basic": {
+      "level": "1d6+4",
+      "type": [
+        2,
+        1
+      ],
+      "identified": true
+    },
+    "settings": {
+      "general": {
+        "nameUnidentified": ""
+      }
+    }
+  },
+  "effects": [],
+  "flags": {},
+  "_stats": {
+    "systemId": "cyphersystem",
+    "systemVersion": "3.0.0",
+    "coreVersion": "12.330",
+    "createdTime": 1685276782857,
+    "modifiedTime": 1723474151793,
+    "lastModifiedBy": "8a7UeBuE2Te4Qbf0",
+    "compendiumSource": null,
+    "duplicateSource": null
+  },
+  "_id": "WVrjMQWj6kEfK10n",
+  "folder": null,
+  "sort": 0,
+  "ownership": {
+    "default": 0,
+    "yThCrv1jSfPXOC2U": 3
+  },
+  "_key": "!items!WVrjMQWj6kEfK10n"
+}

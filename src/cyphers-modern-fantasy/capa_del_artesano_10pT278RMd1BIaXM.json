@@ -1,0 +1,45 @@
+{
+  "type": "cypher",
+  "name": "Capa del artesano",
+  "img": "systems/cyphersystem/icons/items/cypher.svg",
+  "system": {
+    "version": 2,
+    "description": "<p><strong>Nivel:</strong> 1d6</p><p><strong>Aspecto:</strong> Aceite, musgo, cuadrado de ganchillo</p><p><strong>Efecto:</strong> Al activarse, envuelve al usuario en lo que parece una prenda hecha a mano, como un chal, una bufanda o una capa, durante una hora por nivel del Cypher. Durante ese tiempo, las tareas de fabricación del usuario se alivian, y todo lo que fabrica es de un nivel más alto de lo normal. Además, el usuario puede encontrar en los bolsillos de la capa hasta dos ingredientes que necesite (hasta el nivel del Cypher).</p>",
+    "archived": false,
+    "favorite": false,
+    "basic": {
+      "level": "1d6",
+      "type": [
+        2,
+        1
+      ],
+      "identified": true
+    },
+    "settings": {
+      "general": {
+        "nameUnidentified": ""
+      }
+    }
+  },
+  "effects": [],
+  "folder": null,
+  "flags": {},
+  "_stats": {
+    "compendiumSource": null,
+    "duplicateSource": null,
+    "coreVersion": "12.331",
+    "systemId": "cyphersystem",
+    "systemVersion": "3.1.1",
+    "createdTime": 1728664733345,
+    "modifiedTime": 1728665406443,
+    "lastModifiedBy": "8a7UeBuE2Te4Qbf0"
+  },
+  "_id": "10pT278RMd1BIaXM",
+  "sort": 5800000,
+  "ownership": {
+    "default": 0,
+    "Y5l4os2gH4UB8COB": 3,
+    "8a7UeBuE2Te4Qbf0": 3
+  },
+  "_key": "!items!10pT278RMd1BIaXM"
+}

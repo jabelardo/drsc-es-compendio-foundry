@@ -1,0 +1,44 @@
+{
+  "name": "Aguja de zurcir",
+  "type": "cypher",
+  "img": "systems/cyphersystem/icons/items/cypher.svg",
+  "system": {
+    "version": 2,
+    "description": "<p><strong>Nivel:</strong> 1d6</p><p><strong>Aspecto:</strong> Aguja con un gran ojo</p><p><strong>Efecto:</strong> Cuando se activa, crece hasta convertirse en una versión más grande de sí misma que actúa como arma media. Inflige 4 puntos de daño y hace que cualquier cosa que golpee con éxito se encoja a la mitad de su tamaño. La aguja dura un número de horas igual al nivel del Cypher.</p>",
+    "archived": false,
+    "favorite": false,
+    "basic": {
+      "level": "1d6",
+      "type": [
+        2,
+        1
+      ],
+      "identified": true
+    },
+    "settings": {
+      "general": {
+        "nameUnidentified": ""
+      }
+    }
+  },
+  "effects": [],
+  "flags": {},
+  "_stats": {
+    "systemId": "cyphersystem",
+    "systemVersion": "3.0.0",
+    "coreVersion": "12.330",
+    "createdTime": 1685276646265,
+    "modifiedTime": 1723474150767,
+    "lastModifiedBy": "8a7UeBuE2Te4Qbf0",
+    "compendiumSource": null,
+    "duplicateSource": null
+  },
+  "_id": "IR3jkz9cLxkpLmLQ",
+  "folder": null,
+  "sort": 0,
+  "ownership": {
+    "default": 0,
+    "yThCrv1jSfPXOC2U": 3
+  },
+  "_key": "!items!IR3jkz9cLxkpLmLQ"
+}

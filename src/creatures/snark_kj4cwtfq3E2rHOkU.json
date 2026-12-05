@@ -1,0 +1,169 @@
+{
+  "name": "Snark",
+  "type": "npc",
+  "img": "modules/drsc-es-compendio-foundry/img/tokens/aberration.webp",
+  "system": {
+    "version": 4,
+    "basic": {
+      "level": 7
+    },
+    "pools": {
+      "health": {
+        "value": 21,
+        "max": 21
+      }
+    },
+    "combat": {
+      "damage": 5,
+      "armor": 2
+    },
+    "description": "",
+    "notes": "<p>El Snark es inimaginable. Es un Boojum, ya ves. Una agonía en ocho partes. Es parte caracol y tiburón y ladrido y serpiente y gruñido. Tiene plumas que muerden, garras que atrapan y fauces que arrancan. Se desvanece suave y repentinamente, para no volver a encontrarse jamás. Huele a fuego fatuo, duerme hasta tarde en el día y echa fuego cuando encuentra algo divertido (lo que casi nunca ocurre).</p><p><strong>Motivación:</strong> Insondable</p><p><strong>Entorno:</strong> En islas llenas de abismos y peñascos, cerca de máquinas de baño y alrededor de aquellos cuyos abrigos aprietan demasiado en la cintura.</p><p><strong>Salud:</strong> 21</p><p><strong>Daño que inflige:</strong> 5 puntos</p><p><strong>Armadura:</strong> 2</p><p><strong>Movimiento:</strong> Corto cuando se mueve perpendicularmente; largo cuando se mueve lateralmente</p><p><strong>Ajustes:</strong> Nivel 8 para invisibilidad, cambio de forma, confusión y mimetismo</p><p><strong>Combate:</strong> Inflige 5 puntos de daño con plumas que muerden, garras que atrapan y fauces que arrancan. También lanza un chorro de fuego que puede encender una cerilla o infligir 3 puntos de daño a cualquiera que se encuentre a alcance inmediato.</p><p><strong>Interacción:</strong> No recomendada.</p><p><strong>Uso:</strong> Los personajes reciben la tarea imposible de cazar un snark. Tanto si lo encuentran como si no, vivirán grandes aventuras por el camino.</p><p><strong>Botín:</strong> La frágil alegría de cazar al imposible, improbable e inimaginable snark.</p><blockquote><p><strong>Intromisión del DJ:</strong> Todo lo relacionado con el snark es una intromisión del DJ.</p></blockquote>",
+    "settings": {
+      "general": {
+        "initiativeBonus": 0,
+        "hideArchive": false
+      },
+      "equipment": {
+        "ammo": {
+          "active": false
+        },
+        "attacks": {
+          "active": false
+        },
+        "armor": {
+          "active": false
+        },
+        "cyphers": {
+          "active": false,
+          "label": ""
+        },
+        "artifacts": {
+          "active": false,
+          "label": ""
+        },
+        "oddities": {
+          "active": false,
+          "label": ""
+        },
+        "materials": {
+          "active": false,
+          "label": ""
+        }
+      }
+    }
+  },
+  "prototypeToken": {
+    "name": "Snark",
+    "displayName": 50,
+    "actorLink": false,
+    "texture": {
+      "src": "modules/drsc-es-compendio-foundry/img/tokens/aberration.webp",
+      "scaleX": 1,
+      "scaleY": 1,
+      "offsetX": 0,
+      "offsetY": 0,
+      "rotation": 0,
+      "tint": "#ffffff",
+      "anchorX": 0.5,
+      "anchorY": 0.5,
+      "fit": "contain",
+      "alphaThreshold": 0.75
+    },
+    "width": 1,
+    "height": 1,
+    "lockRotation": false,
+    "rotation": 0,
+    "alpha": 1,
+    "disposition": -1,
+    "displayBars": 20,
+    "bar1": {
+      "attribute": "pools.health"
+    },
+    "bar2": {
+      "attribute": "basic.level"
+    },
+    "light": {
+      "alpha": 0.5,
+      "angle": 360,
+      "bright": 0,
+      "color": null,
+      "coloration": 1,
+      "dim": 0,
+      "attenuation": 0.5,
+      "luminosity": 0.5,
+      "saturation": 0,
+      "contrast": 0,
+      "shadows": 0,
+      "animation": {
+        "type": null,
+        "speed": 5,
+        "intensity": 5,
+        "reverse": false
+      },
+      "darkness": {
+        "min": 0,
+        "max": 1
+      },
+      "negative": false,
+      "priority": 0
+    },
+    "sight": {
+      "enabled": false,
+      "range": 0,
+      "angle": 360,
+      "visionMode": "basic",
+      "color": null,
+      "attenuation": 0.1,
+      "brightness": 0,
+      "saturation": 0,
+      "contrast": 0
+    },
+    "detectionModes": [],
+    "flags": {
+      "barbrawl": {
+        "resourceBars": {}
+      }
+    },
+    "randomImg": false,
+    "appendNumber": false,
+    "prependAdjective": false,
+    "hexagonalShape": 0,
+    "occludable": {
+      "radius": 0
+    },
+    "ring": {
+      "enabled": false,
+      "colors": {
+        "ring": null,
+        "background": null
+      },
+      "effects": 1,
+      "subject": {
+        "scale": 1,
+        "texture": null
+      }
+    }
+  },
+  "items": [],
+  "effects": [],
+  "flags": {},
+  "_stats": {
+    "systemId": "cyphersystem",
+    "systemVersion": "2.11.1",
+    "coreVersion": "12.331",
+    "createdTime": 1685353115448,
+    "modifiedTime": 1744893727669,
+    "lastModifiedBy": "8a7UeBuE2Te4Qbf0",
+    "compendiumSource": null,
+    "duplicateSource": null
+  },
+  "_id": "kj4cwtfq3E2rHOkU",
+  "folder": null,
+  "sort": 13800000,
+  "ownership": {
+    "default": 0,
+    "yThCrv1jSfPXOC2U": 3
+  },
+  "_key": "!actors!kj4cwtfq3E2rHOkU"
+}

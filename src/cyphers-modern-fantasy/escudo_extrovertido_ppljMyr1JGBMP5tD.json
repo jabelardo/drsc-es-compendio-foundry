@@ -1,0 +1,45 @@
+{
+  "type": "cypher",
+  "name": "Escudo extrovertido",
+  "img": "systems/cyphersystem/icons/items/cypher.svg",
+  "system": {
+    "version": 2,
+    "description": "<p><strong>Nivel:</strong> 1d6 + 1</p><p><strong>Aspecto:</strong> Figura tallada, huesos, piezas de construcción</p><p><strong>Efecto:</strong> Crea la apariencia de un ser que elija el usuario, como un humano que camina a su lado, un pájaro posado en su hombro o un robot, para que actúe como su escudo en las situaciones sociales. La primera vez que el usuario fuera a recibir daño de un ataque mental, el ser absorbe ese daño (hasta el nivel del Cypher) y lo devuelve al atacante; el usuario hace una tirada de ataque basada en el Intelecto para este daño reflejado. Después, el ser desaparece.</p>",
+    "archived": false,
+    "favorite": false,
+    "basic": {
+      "level": "1d6 + 1",
+      "type": [
+        2,
+        1
+      ],
+      "identified": true
+    },
+    "settings": {
+      "general": {
+        "nameUnidentified": ""
+      }
+    }
+  },
+  "effects": [],
+  "folder": null,
+  "flags": {},
+  "_stats": {
+    "compendiumSource": null,
+    "duplicateSource": null,
+    "coreVersion": "12.331",
+    "systemId": "cyphersystem",
+    "systemVersion": "3.1.1",
+    "createdTime": 1728664733345,
+    "modifiedTime": 1728665444128,
+    "lastModifiedBy": "8a7UeBuE2Te4Qbf0"
+  },
+  "_id": "ppljMyr1JGBMP5tD",
+  "sort": 4300000,
+  "ownership": {
+    "default": 0,
+    "Y5l4os2gH4UB8COB": 3,
+    "8a7UeBuE2Te4Qbf0": 3
+  },
+  "_key": "!items!ppljMyr1JGBMP5tD"
+}

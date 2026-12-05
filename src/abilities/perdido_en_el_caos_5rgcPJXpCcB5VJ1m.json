@@ -1,0 +1,63 @@
+{
+  "_id": "5rgcPJXpCcB5VJ1m",
+  "name": "Perdido en el caos",
+  "type": "ability",
+  "img": "systems/cyphersystem/icons/items/ability.svg",
+  "effects": [],
+  "folder": null,
+  "sort": 0,
+  "flags": {
+    "core": {
+      "sourceId": "Compendium.drsc-es-compendio-foundry.abilities.5rgcPJXpCcB5VJ1m"
+    }
+  },
+  "system": {
+    "version": 2,
+    "description": "<p>Cuando te enfrentas a varios enemigos a la vez, has desarrollado tácticas para utilizar su número en su contra. Cuando dos o más enemigos te atacan a la vez melé, logras que se estorben entre ellos. Las tiradas de Defensa por Velocidad o las tiradas de ataque (a tu elección) contra ellos se alivian. Capacitador.</p>",
+    "archived": false,
+    "favorite": false,
+    "settings": {
+      "rollButton": {
+        "pool": "Pool",
+        "skill": "Practiced",
+        "assets": 0,
+        "effort1": 0,
+        "effort2": 0,
+        "effort3": 0,
+        "stepModifier": "eased",
+        "additionalSteps": 0,
+        "additionalCost": 0,
+        "damage": 0,
+        "damagePerLOE": 3,
+        "teen": "",
+        "bonus": 0,
+        "macroUuid": "",
+        "macroExecuteAsGM": false
+      },
+      "general": {
+        "sorting": "Ability",
+        "spellTier": "low",
+        "unmaskedForm": "Mask"
+      }
+    },
+    "basic": {
+      "cost": "0",
+      "pool": "Pool"
+    }
+  },
+  "ownership": {
+    "default": 0,
+    "k2TkElLx959B0lm5": 3
+  },
+  "_stats": {
+    "systemId": "cyphersystem",
+    "systemVersion": "2.0.0-a1",
+    "coreVersion": "12.328",
+    "createdTime": null,
+    "modifiedTime": 1664959720965,
+    "lastModifiedBy": "rLeavHPrdkq6xjNt",
+    "compendiumSource": "Compendium.drsc-es-compendio-foundry.abilities.5rgcPJXpCcB5VJ1m",
+    "duplicateSource": null
+  },
+  "_key": "!items!5rgcPJXpCcB5VJ1m"
+}

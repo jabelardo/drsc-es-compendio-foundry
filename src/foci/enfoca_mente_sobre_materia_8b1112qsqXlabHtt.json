@@ -1,0 +1,41 @@
+{
+  "name": "Enfoca mente sobre materia",
+  "_id": "8b1112qsqXlabHtt",
+  "folder": null,
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {},
+  "categories": [],
+  "_key": "!journal!8b1112qsqXlabHtt",
+  "pages": [
+    {
+      "name": "Enfoca mente sobre materia",
+      "type": "text",
+      "_id": "vpS9qc7dFq6NLsZC",
+      "sort": 0,
+      "title": {
+        "show": true,
+        "level": 1
+      },
+      "image": {},
+      "text": {
+        "format": 1,
+        "content": "<p>@focus</p><p>@UUID[Compendium.drsc-es-compendio-foundry.cypher-journals.JournalEntry.HU5p27cbP2MeMvJY.JournalEntryPage.RWwqSWk1qbDtrPUM]{Enfoca mente sobre materia}</p><p>Puedes mover objetos telequinéticamente con tu mente sin tocarlos físicamente.</p><p>Elige uno de:</p><p>@ability @Compendium[drsc-es-compendio-foundry.abilities.LODZEYtmmBN5D9zZ] @tier 1</p><p>@ability @Compendium[drsc-es-compendio-foundry.abilities.YcDF62pED8waUtry] @tier 1</p><p>@ability @Compendium[drsc-es-compendio-foundry.abilities.xDn74LRD6xlMUqj2] @tier 2</p><p>Elige uno de:</p><p>@ability @Compendium[drsc-es-compendio-foundry.abilities.gyZd83dgvZnQrmbb] @tier 3</p><p>@ability @Compendium[drsc-es-compendio-foundry.abilities.bvqDafTBMB7Uo9Qj] @tier 3</p><p>@ability @Compendium[drsc-es-compendio-foundry.abilities.loOJI9ZakIwGrmW1] @tier 4</p><p>@ability @Compendium[drsc-es-compendio-foundry.abilities.8wSx2qtKXq0dWxId] @tier 5</p><p>Elige uno de:</p><p>@ability @Compendium[drsc-es-compendio-foundry.abilities.iEOf9IkbHU8oBOMm] @tier 6</p><p>@ability @Compendium[drsc-es-compendio-foundry.abilities.YFbC1HRis4SpZgrS] @tier 6</p>",
+        "markdown": ""
+      },
+      "video": {
+        "controls": true,
+        "volume": 0.5
+      },
+      "src": null,
+      "system": {},
+      "ownership": {
+        "default": -1
+      },
+      "flags": {},
+      "_key": "!journal.pages!8b1112qsqXlabHtt.vpS9qc7dFq6NLsZC"
+    }
+  ]
+}

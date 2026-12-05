@@ -1,0 +1,62 @@
+{
+  "name": "Tareas relacionadas con la piedra, incluyendo la detección de trampas de cantería, el conocimiento de la historia de una pieza concreta de cantería y el conocimiento de tu distancia bajo la superficie",
+  "type": "skill",
+  "img": "systems/cyphersystem/icons/items/skill.svg",
+  "system": {
+    "version": 2,
+    "description": "",
+    "archived": false,
+    "favorite": false,
+    "settings": {
+      "rollButton": {
+        "pool": "Intellect",
+        "skill": "Practiced",
+        "assets": "0",
+        "effort1": "0",
+        "effort2": "0",
+        "effort3": "0",
+        "stepModifier": "eased",
+        "additionalSteps": 0,
+        "additionalCost": 0,
+        "damage": 0,
+        "damagePerLOE": 3,
+        "teen": "",
+        "bonus": 0,
+        "macroUuid": "",
+        "macroExecuteAsGM": false
+      },
+      "general": {
+        "sorting": "Skill",
+        "initiative": false,
+        "unmaskedForm": "Mask"
+      }
+    },
+    "basic": {
+      "rating": "Trained"
+    }
+  },
+  "effects": [],
+  "ownership": {
+    "default": 0,
+    "rLeavHPrdkq6xjNt": 3
+  },
+  "flags": {
+    "core": {
+      "sourceId": "Item.VAt09gppigolXq93"
+    }
+  },
+  "_stats": {
+    "systemId": "cyphersystem",
+    "systemVersion": "2.0.0-b3",
+    "coreVersion": "12.330",
+    "createdTime": 1666970628521,
+    "modifiedTime": 1721997107849,
+    "lastModifiedBy": "8a7UeBuE2Te4Qbf0",
+    "compendiumSource": "Item.VAt09gppigolXq93",
+    "duplicateSource": null
+  },
+  "folder": null,
+  "sort": 8700000,
+  "_id": "kOe6eKWNKZ0rlIbt",
+  "_key": "!items!kOe6eKWNKZ0rlIbt"
+}

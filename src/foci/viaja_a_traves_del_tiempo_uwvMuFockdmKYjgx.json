@@ -1,0 +1,41 @@
+{
+  "name": "Viaja a través del tiempo",
+  "_id": "uwvMuFockdmKYjgx",
+  "folder": null,
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {},
+  "categories": [],
+  "_key": "!journal!uwvMuFockdmKYjgx",
+  "pages": [
+    {
+      "name": "Viaja a través del tiempo",
+      "type": "text",
+      "_id": "43pC8YLk9I8IFjTJ",
+      "sort": 0,
+      "title": {
+        "show": true,
+        "level": 1
+      },
+      "image": {},
+      "text": {
+        "format": 1,
+        "content": "<p>@focus</p><p>@UUID[Compendium.drsc-es-compendio-foundry.cypher-journals.JournalEntry.HU5p27cbP2MeMvJY.JournalEntryPage.ktso3PBKs1RE5aQ3]{Viaja a través del tiempo}</p><p>Puedes ver a través del tiempo, tratar de alcanzarlo y, eventualmente, incluso viajar a través de él.</p><blockquote><p>Aunque todas las elecciones de los personajes están sujetas a la aprobación del DJ, éste es un rasgo sobre el que el DJ y el jugador deberían tener una larga conversación por adelantado, para que el jugador conozca las reglas de los viajes en el tiempo (si las hay) que existen en la ambientación del DJ. Un PJ con este rasgo puede alterar mucho una ambientación, si las reglas lo permiten.</p></blockquote><p>@ability @Compendium[drsc-es-compendio-foundry.abilities.YD5gm0w3lqTSyO3V] @tier 1</p><p>@ability @Compendium[drsc-es-compendio-foundry.abilities.83y32UMQWshRvbDG] @tier 2</p><p>Elige uno de:</p><p>@ability @Compendium[drsc-es-compendio-foundry.abilities.3wxiRMTCBZ4iNCHp] @tier 3</p><p>@ability @Compendium[drsc-es-compendio-foundry.abilities.l5vgtPP0LcsqGrzn] @tier 3</p><p>@ability @Compendium[drsc-es-compendio-foundry.abilities.0EhZzYdEhtCRnV4c] @tier 4</p><p>@ability @Compendium[drsc-es-compendio-foundry.abilities.OWRsjlf3ahyH9eez] @tier 5</p><p>Elige uno de:</p><p>@ability @Compendium[drsc-es-compendio-foundry.abilities.U58ZQ1X3byfANn4W] @tier 6</p><p>@ability @Compendium[drsc-es-compendio-foundry.abilities.lkO9VJhfOrgLY4g1] @tier 6</p>",
+        "markdown": ""
+      },
+      "video": {
+        "controls": true,
+        "volume": 0.5
+      },
+      "src": null,
+      "system": {},
+      "ownership": {
+        "default": -1
+      },
+      "flags": {},
+      "_key": "!journal.pages!uwvMuFockdmKYjgx.43pC8YLk9I8IFjTJ"
+    }
+  ]
+}

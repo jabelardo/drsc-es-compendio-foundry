@@ -1,0 +1,41 @@
+{
+  "name": "Caótico",
+  "_id": "L9mFlWm1lAVJrKVO",
+  "folder": null,
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {},
+  "categories": [],
+  "_key": "!journal!L9mFlWm1lAVJrKVO",
+  "pages": [
+    {
+      "name": "Caótico",
+      "type": "text",
+      "_id": "Q4hHLri5VCmByxed",
+      "sort": 0,
+      "title": {
+        "show": true,
+        "level": 1
+      },
+      "image": {},
+      "text": {
+        "format": 1,
+        "content": "<p>@descriptor</p><p>@UUID[Compendium.drsc-es-compendio-foundry.cypher-journals.JournalEntry.6Ql7mKUBM7evgCNf.JournalEntryPage.iTJSwtHwSPM6hePp]{Caótico}</p><p>El peligro no significa mucho para ti, principalmente porque no piensas mucho en las repercusiones. De hecho, disfrutas sembrando sorpresas, sólo para ver qué pasa. Cuanto más inesperado sea el resultado, más feliz serás. A veces eres especialmente maniático y, por el bien de tus compañeros, te abstienes de realizar acciones que sabes que te llevarán al desastre.</p><p>Obtienes las siguientes características:</p><ul><li><p><strong>Tumultuoso:</strong> +4 a tu Reserva de Velocidad.</p></li><li><p><strong>Habilidad:</strong> Eres competente en acciones de Defensa por Intelecto.</p></li><li><p><strong>Caótico:</strong> Una vez después de cada Tirada de Recuperación de diez horas, si no te gusta el primer resultado, puedes volver a tirar un dado a tu elección. Si lo haces, e independientemente del resultado, el DJ te presenta una intromisión del DJ.</p></li><li><p><strong>Incapacidad:</strong> Tu cuerpo está un poco desgastado por los excesos ocasionales. Las tareas de Defensa por Vigor se ven obstaculizadas.</p></li><li><p><strong>Vínculo con la aventura inicial:</strong> De la siguiente lista, elige cómo te involucraste en la primera aventura.</p></li></ul><ol><li>Otro PJ te reclutó mientras te portabas bien, antes de darse cuenta de lo caótico que eras.</li><li>Tienes razones para creer que estar con los otros PJs te ayudará a ganar control sobre tu comportamiento errático.</li><li>Otro PJ te ha liberado de tu cautiverio y, para agradecérselo, te has ofrecido a ayudar.</li><li>No tienes ni idea de cómo te uniste a los PJs. Por ahora, sigues la corriente hasta que se presenten las respuestas.</li></ol><p>@speed +4</p>",
+        "markdown": ""
+      },
+      "video": {
+        "controls": true,
+        "volume": 0.5
+      },
+      "src": null,
+      "system": {},
+      "ownership": {
+        "default": -1
+      },
+      "flags": {},
+      "_key": "!journal.pages!L9mFlWm1lAVJrKVO.Q4hHLri5VCmByxed"
+    }
+  ]
+}

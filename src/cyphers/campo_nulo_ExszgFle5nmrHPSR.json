@@ -1,0 +1,59 @@
+{
+  "name": "Campo nulo",
+  "type": "cypher",
+  "img": "systems/cyphersystem/icons/items/cypher.svg",
+  "effects": [],
+  "folder": null,
+  "sort": 0,
+  "flags": {},
+  "_id": "ExszgFle5nmrHPSR",
+  "system": {
+    "version": 2,
+    "description": "<p><strong>Nivel:</strong> 1d6 + 3</p><p><strong>Efecto:</strong> El usuario y todas las criaturas dentro de su alcance inmediato ganan +3 a la Armadura (+5 si el Cypher es de nivel 8 o superior) contra el daño de un tipo específico durante una hora. Tira un d100 para determinar el efecto.</p><table><thead></thead><tbody><tr><td>01-12</td><td>Fuego</td></tr><tr><td>13-27</td><td>Frío</td></tr><tr><td>28-39</td><td>ácido</td></tr><tr><td>40-52</td><td>Psíquico</td></tr><tr><td>53-65</td><td>Sónico</td></tr><tr><td>66-72</td><td>Eléctrico</td></tr><tr><td>73-84</td><td>Veneno</td></tr><tr><td>85-95</td><td>Fuerza bruta</td></tr><tr><td>96-00</td><td>Cortante y punzante</td></tr></tbody></table>",
+    "archived": false,
+    "favorite": false,
+    "basic": {
+      "level": "1d6 + 3",
+      "type": [
+        2,
+        1
+      ],
+      "identified": true
+    },
+    "settings": {
+      "general": {
+        "nameUnidentified": ""
+      }
+    },
+    "rollButton": {
+      "pool": "Pool",
+      "skill": "Practiced",
+      "assets": 0,
+      "effort1": 0,
+      "effort2": 0,
+      "effort3": 0,
+      "stepModifier": "eased",
+      "additionalSteps": 0,
+      "additionalCost": 0,
+      "damage": 0,
+      "damagePerLOE": 3,
+      "teen": "",
+      "bonus": 0
+    }
+  },
+  "ownership": {
+    "default": 0,
+    "k2TkElLx959B0lm5": 3
+  },
+  "_stats": {
+    "systemId": "cyphersystem",
+    "systemVersion": "3.0.0",
+    "coreVersion": "12.330",
+    "createdTime": null,
+    "modifiedTime": 1723472474691,
+    "lastModifiedBy": "8a7UeBuE2Te4Qbf0",
+    "compendiumSource": null,
+    "duplicateSource": null
+  },
+  "_key": "!items!ExszgFle5nmrHPSR"
+}

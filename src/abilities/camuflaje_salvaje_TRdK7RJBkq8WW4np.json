@@ -1,0 +1,63 @@
+{
+  "_id": "TRdK7RJBkq8WW4np",
+  "name": "Camuflaje salvaje",
+  "type": "ability",
+  "img": "systems/cyphersystem/icons/items/ability.svg",
+  "effects": [],
+  "folder": null,
+  "sort": 0,
+  "flags": {
+    "core": {
+      "sourceId": "Compendium.drsc-es-compendio-foundry.abilities.TRdK7RJBkq8WW4np"
+    }
+  },
+  "system": {
+    "version": 2,
+    "description": "<p>Colocandote la ropa de manera especial y utilizando varios trucos y tu profundo conocimiento del entorno, te vuelves invisible en la naturaleza por diez minutos. Mientras eres invisible, este recurso alivia tus tareas de sigilo y Defensa por Velocidad en dos grados. Este efecto finaliza si haces algo que revele tu presencia o posición: atacar, usar una capacidad, mover un objeto grande, etc. Si esto ocurre, puedes recuperar el efecto de invisibilidad restante realizando una acción para concentrarte en ocultarte. Acción para iniciar o reiniciar.</p>",
+    "archived": false,
+    "favorite": false,
+    "settings": {
+      "rollButton": {
+        "pool": "Pool",
+        "skill": "Practiced",
+        "assets": 0,
+        "effort1": 0,
+        "effort2": 0,
+        "effort3": 0,
+        "stepModifier": "eased",
+        "additionalSteps": 0,
+        "additionalCost": 0,
+        "damage": 0,
+        "damagePerLOE": 3,
+        "teen": "",
+        "bonus": 0,
+        "macroUuid": "",
+        "macroExecuteAsGM": false
+      },
+      "general": {
+        "sorting": "Ability",
+        "spellTier": "low",
+        "unmaskedForm": "Mask"
+      }
+    },
+    "basic": {
+      "cost": "4",
+      "pool": "Intellect"
+    }
+  },
+  "ownership": {
+    "default": 0,
+    "k2TkElLx959B0lm5": 3
+  },
+  "_stats": {
+    "systemId": "cyphersystem",
+    "systemVersion": "2.0.0-a1",
+    "coreVersion": "12.328",
+    "createdTime": null,
+    "modifiedTime": 1664959726423,
+    "lastModifiedBy": "rLeavHPrdkq6xjNt",
+    "compendiumSource": "Compendium.drsc-es-compendio-foundry.abilities.TRdK7RJBkq8WW4np",
+    "duplicateSource": null
+  },
+  "_key": "!items!TRdK7RJBkq8WW4np"
+}

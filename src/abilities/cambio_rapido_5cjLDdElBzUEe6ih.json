@@ -1,0 +1,68 @@
+{
+  "name": "Cambio rápido",
+  "type": "ability",
+  "img": "systems/cyphersystem/icons/items/ability.svg",
+  "system": {
+    "version": 2,
+    "description": "<p>Puedes activar @UUID[Compendium.drsc-es-compendio-foundry.abilities.Item.okgZVdHSgDVo4BhP]{Encogerse} como parte de otra acción (la capacidad es ahora un capacitador para ti en lugar de una acción). Mientras la duración de un minuto de @UUID[Compendium.drsc-es-compendio-foundry.abilities.Item.okgZVdHSgDVo4BhP]{Encogerse} esté activa, en tu turno puedes cambiar de tamaño una vez antes de realizar una acción y una vez después de realizarla. Por ejemplo, en tu turno puedes cambiar a tamaño pequeño, realizar un ataque y luego volver a tu tamaño normal, o puedes cambiar a tu tamaño normal, utilizar tu acción para moverte una corta distancia y luego volver a tamaño pequeño. Capacitador.</p>",
+    "archived": false,
+    "favorite": false,
+    "settings": {
+      "rollButton": {
+        "pool": "Pool",
+        "skill": "Practiced",
+        "assets": "0",
+        "effort1": "0",
+        "effort2": "0",
+        "effort3": "0",
+        "stepModifier": "eased",
+        "additionalSteps": 0,
+        "additionalCost": 0,
+        "damage": 0,
+        "damagePerLOE": 3,
+        "teen": "",
+        "bonus": 0,
+        "macroUuid": "",
+        "macroExecuteAsGM": false
+      },
+      "general": {
+        "sorting": "Ability",
+        "spellTier": "low",
+        "unmaskedForm": "Mask"
+      },
+      "linkedItems": {
+        "ability": "",
+        "attack": "",
+        "skill": ""
+      }
+    },
+    "basic": {
+      "cost": "0",
+      "pool": "Pool"
+    }
+  },
+  "effects": [],
+  "ownership": {
+    "default": 0,
+    "yThCrv1jSfPXOC2U": 3
+  },
+  "flags": {
+    "core": {
+      "sourceId": "Item.kZgHoshB0GMfMlVk"
+    }
+  },
+  "_stats": {
+    "systemId": "cyphersystem",
+    "systemVersion": "2.5.0",
+    "coreVersion": "12.328",
+    "createdTime": 1681932542046,
+    "modifiedTime": 1681933304301,
+    "lastModifiedBy": "yThCrv1jSfPXOC2U",
+    "compendiumSource": "Item.kZgHoshB0GMfMlVk",
+    "duplicateSource": null
+  },
+  "folder": null,
+  "sort": 0,
+  "_id": "5cjLDdElBzUEe6ih",
+  "_key": "!items!5cjLDdElBzUEe6ih"
+}

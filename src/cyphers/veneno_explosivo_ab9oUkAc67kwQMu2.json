@@ -1,0 +1,59 @@
+{
+  "name": "Veneno (explosivo)",
+  "type": "cypher",
+  "img": "systems/cyphersystem/icons/items/cypher.svg",
+  "effects": [],
+  "folder": null,
+  "sort": 0,
+  "flags": {},
+  "_id": "ab9oUkAc67kwQMu2",
+  "system": {
+    "version": 2,
+    "description": "<p><strong>Nivel:</strong> 1d6 + 1</p><p><strong>Efecto:</strong> Una vez que esta sustancia entra en el torrente sanguíneo, viaja hasta el cerebro y se reorganiza en un explosivo que detona cuando se activa, infligiendo 10 puntos de daño (ignora la Armadura). Tira 1d100 para determinar el veneno.</p><table><thead></thead><tbody><tr><td>01-25</td><td>El detonador se activa (debe estar a largo alcance).</td></tr><tr><td>26-40</td><td>Pasa un tiempo determinado.</td></tr><tr><td>41-50</td><td>La víctima realiza una acción específica.</td></tr><tr><td>51-55</td><td>Se canta o se toca una nota específica en un instrumento a corto alcance.</td></tr><tr><td>56-60</td><td>La víctima huele un olor específico dentro de su alcance inmediato.</td></tr><tr><td>61-80</td><td><p>La víctima se acerca a un largo alcance del detonador.</p></td></tr><tr><td>81-00</td><td>La víctima ya no está a largo alcance del detonador.</td></tr></tbody></table>",
+    "archived": false,
+    "favorite": false,
+    "basic": {
+      "level": "1d6 + 1",
+      "type": [
+        2,
+        1
+      ],
+      "identified": true
+    },
+    "settings": {
+      "general": {
+        "nameUnidentified": ""
+      }
+    },
+    "rollButton": {
+      "pool": "Pool",
+      "skill": "Practiced",
+      "assets": 0,
+      "effort1": 0,
+      "effort2": 0,
+      "effort3": 0,
+      "stepModifier": "eased",
+      "additionalSteps": 0,
+      "additionalCost": 0,
+      "damage": 0,
+      "damagePerLOE": 3,
+      "teen": "",
+      "bonus": 0
+    }
+  },
+  "ownership": {
+    "default": 0,
+    "k2TkElLx959B0lm5": 3
+  },
+  "_stats": {
+    "systemId": "cyphersystem",
+    "systemVersion": "3.0.0",
+    "coreVersion": "12.330",
+    "createdTime": null,
+    "modifiedTime": 1723472526857,
+    "lastModifiedBy": "8a7UeBuE2Te4Qbf0",
+    "compendiumSource": null,
+    "duplicateSource": null
+  },
+  "_key": "!items!ab9oUkAc67kwQMu2"
+}

@@ -1,0 +1,172 @@
+{
+  "_id": "xbzQuHZksxluwy30",
+  "name": "Mister Genocide",
+  "type": "npc",
+  "img": "modules/drsc-es-compendio-foundry/img/tokens/humanoid_super.webp",
+  "items": [],
+  "effects": [],
+  "folder": null,
+  "sort": 0,
+  "flags": {},
+  "system": {
+    "version": 4,
+    "basic": {
+      "level": 5
+    },
+    "pools": {
+      "health": {
+        "value": 15,
+        "max": 15
+      }
+    },
+    "combat": {
+      "damage": 5,
+      "armor": 1
+    },
+    "description": "",
+    "notes": "<p>De nombre real Alfred Webster, Mister Genocide tiene la desafortunada habilidad de sintetizar veneno mortal de su piel. Su tacto puede matar, pero si lo desea, también puede hacerlo su saliva o incluso su aliento.</p><p>Cualquiera que pase demasiado tiempo en presencia de Mister Genocide se pone enfermo, incluso si el villano no está usando activamente su poder. Por ello, sus secuaces suelen llevar máscaras de gas y ropa protectora. Mister Genocide se ha ascendido a sí mismo a jefe de la mafia de la ciudad en la que reside y siempre busca ampliar sus operaciones, a veces a costa de otros criminales.</p><p>Cuando las víctimas mueren por el veneno de Mister Genocide, su piel y el blanco de sus ojos adquieren un tono verde brillante, lo que aumenta el terror que la gente normal siente hacia él. Incluso los superhéroes han sido abatidos por sus toxinas.</p><p>Mister Genocide a veces forma equipo con Anathema, porque la montaña roja es el único villano que puede resistir el veneno que emite constantemente Genocide.</p><blockquote><p>Asume que Mister Genocide tiene dos @UUID[Compendium.drsc-es-compendio-foundry.cypher-journals.JournalEntry.nxXGu7lt6zRZ4ERd.JournalEntryPage.NdiYklSbC0qWcsbf]{mejoras de poder} en su poder de veneno, una en inteligencia y dos en resistencia. Estos cambios ya están incluidos en sus ajustes y otros atributos.</p></blockquote><p><strong>Motivación:</strong> Acumular poder</p><p><strong>Entorno:</strong> Cualquier lugar donde se reúnan los señores del crimen</p><p><strong>Salud:</strong> 15</p><p><strong>Daño que inflige:</strong> 5 puntos; ver Combate</p><p><strong>Armadura:</strong> 1</p><p><strong>Movimiento:</strong> Corto</p><p><strong>Ajustes:</strong> Nivel 7 para ataque de aliento venenoso y Defensa por Vigor; nivel 6 para Defensa por Intelecto y genio maligno</p><p><strong>Combate:</strong> Los objetivos tocados por Mister Genocide deben realizar una tirada de Defensa por Vigor de dificultad 7 o recibirán 5 puntos de daño de Velocidad (ignora la Armadura) por el veneno transmitido. Y lo que es peor, el veneno sigue infligiendo 2 puntos de daño de Velocidad cada ronda hasta que la víctima tenga éxito en una tirada de Defensa por Vigor.</p><p>Cada dos rondas, Mister Genocide puede realizar un ataque de veneno de nivel 7 que puede afectar a hasta diez víctimas a corto alcance como única acción Los que fallan una tirada de Defensa por Vigor reciben 7 puntos de daño de Velocidad (ignora la Armadura) y pasan una ronda indefensos mientras tosen y tienen arcadas. El veneno inhalado no sigue infligiendo daño cada ronda.</p><p>Mister Genocide es inmune a la mayoría de las toxinas y venenos.</p><p><strong>Interacción:</strong> Loco de atar, a Mister Genocide le gusta matar gente. Puede negociar durante un tiempo, pero si no hay suficiente ganancia, puede que mate a todos con un soplo sólo por la diversión de verlos asfixiarse y ponerse verdes.</p><p><strong>Uso:</strong> Una guerra de bandas entre dos organizaciones criminales está llenando de tiroteos el centro de la ciudad, y muchos transeúntes inocentes atrapados en el fuego cruzado acaban acribillados o envenenados (con la piel verde). Alguien tiene que poner fin a Mister Genocide.</p><p><strong>Botín:</strong> El supervillano lleva dinero equivalente a 1d6 objetos caros, uno o dos Cyphers, y una variedad de cuchillos, agujas y viales envenenados.</p><blockquote><p><strong>Intromisión del DJ:</strong> Un personaje afectado por el veneno debe hacer una segunda tirada de Defensa por Vigor o caer inconsciente por el shock. La inconsciencia dura hasta un minuto, o hasta que la víctima se despierte.</p></blockquote>",
+    "settings": {
+      "general": {
+        "initiativeBonus": 0,
+        "hideArchive": false
+      },
+      "equipment": {
+        "ammo": {
+          "active": false
+        },
+        "attacks": {
+          "active": false
+        },
+        "armor": {
+          "active": false
+        },
+        "cyphers": {
+          "active": false,
+          "label": ""
+        },
+        "artifacts": {
+          "active": false,
+          "label": ""
+        },
+        "oddities": {
+          "active": false,
+          "label": ""
+        },
+        "materials": {
+          "active": false,
+          "label": ""
+        }
+      },
+      "skills": {},
+      "abilities": {}
+    },
+    "teen": {
+      "pools": {},
+      "basic": {},
+      "settings": {}
+    }
+  },
+  "ownership": {
+    "default": 0,
+    "N1n5f3sdQOJFmoJe": 3
+  },
+  "prototypeToken": {
+    "name": "Mister Genocide",
+    "displayName": 20,
+    "actorLink": false,
+    "width": 1,
+    "height": 1,
+    "lockRotation": false,
+    "rotation": 0,
+    "alpha": 1,
+    "light": {
+      "alpha": 0.5,
+      "angle": 360,
+      "bright": 0,
+      "coloration": 1,
+      "dim": 0,
+      "luminosity": 0.5,
+      "saturation": 0,
+      "contrast": 0,
+      "shadows": 0,
+      "animation": {
+        "speed": 5,
+        "intensity": 5,
+        "reverse": false,
+        "type": null
+      },
+      "darkness": {
+        "min": 0,
+        "max": 1
+      },
+      "attenuation": 0.5,
+      "color": null,
+      "negative": false,
+      "priority": 0
+    },
+    "disposition": 0,
+    "displayBars": 40,
+    "bar1": {
+      "attribute": "pools.health"
+    },
+    "bar2": {
+      "attribute": "basic.level"
+    },
+    "flags": {},
+    "randomImg": false,
+    "texture": {
+      "src": "modules/drsc-es-compendio-foundry/img/tokens/humanoid_super.webp",
+      "scaleX": 1,
+      "scaleY": 1,
+      "offsetX": 0,
+      "offsetY": 0,
+      "rotation": 0,
+      "tint": "#ffffff",
+      "anchorX": 0.5,
+      "anchorY": 0.5,
+      "fit": "contain",
+      "alphaThreshold": 0.75
+    },
+    "sight": {
+      "angle": 360,
+      "enabled": false,
+      "range": 0,
+      "brightness": 1,
+      "visionMode": "basic",
+      "color": null,
+      "attenuation": 0.1,
+      "saturation": 0,
+      "contrast": 0
+    },
+    "detectionModes": [],
+    "appendNumber": false,
+    "prependAdjective": false,
+    "hexagonalShape": 0,
+    "occludable": {
+      "radius": 0
+    },
+    "ring": {
+      "enabled": false,
+      "colors": {
+        "ring": null,
+        "background": null
+      },
+      "effects": 1,
+      "subject": {
+        "scale": 1,
+        "texture": null
+      }
+    }
+  },
+  "_stats": {
+    "systemId": "cyphersystem",
+    "systemVersion": "2.11.1",
+    "coreVersion": "12.331",
+    "createdTime": null,
+    "modifiedTime": 1744894858067,
+    "lastModifiedBy": "8a7UeBuE2Te4Qbf0",
+    "compendiumSource": null,
+    "duplicateSource": null
+  },
+  "_key": "!actors!xbzQuHZksxluwy30"
+}

@@ -1,0 +1,35 @@
+{
+  "folder": "wIWJDv983HYSTEwy",
+  "name": "Chatarra de metal",
+  "type": "material",
+  "img": "systems/cyphersystem/icons/items/material.svg",
+  "system": {
+    "version": 2,
+    "description": "<p>Viejos columpios, parrillas, barriles vacíos, sartenes, revestimientos metálicos, etc.</p>",
+    "archived": false,
+    "favorite": false,
+    "basic": {
+      "level": null,
+      "quantity": 1
+    }
+  },
+  "effects": [],
+  "flags": {},
+  "_stats": {
+    "compendiumSource": null,
+    "duplicateSource": null,
+    "coreVersion": "12.330",
+    "systemId": "cyphersystem",
+    "systemVersion": "3.0.0",
+    "createdTime": 1723562164107,
+    "modifiedTime": 1723562164107,
+    "lastModifiedBy": "8a7UeBuE2Te4Qbf0"
+  },
+  "_id": "wuTlaiye9QHN37jN",
+  "sort": 0,
+  "ownership": {
+    "default": 0,
+    "8a7UeBuE2Te4Qbf0": 3
+  },
+  "_key": "!items!wuTlaiye9QHN37jN"
+}

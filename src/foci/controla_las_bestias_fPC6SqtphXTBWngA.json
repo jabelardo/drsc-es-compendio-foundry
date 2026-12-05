@@ -1,0 +1,41 @@
+{
+  "name": "Controla las bestias",
+  "_id": "fPC6SqtphXTBWngA",
+  "folder": null,
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {},
+  "categories": [],
+  "_key": "!journal!fPC6SqtphXTBWngA",
+  "pages": [
+    {
+      "name": "Controla las bestias",
+      "type": "text",
+      "_id": "fBTZr05Ii9NOb7x5",
+      "sort": 0,
+      "title": {
+        "show": true,
+        "level": 1
+      },
+      "image": {},
+      "text": {
+        "format": 1,
+        "content": "<p>@focus</p><p>@UUID[Compendium.drsc-es-compendio-foundry.cypher-journals.JournalEntry.HU5p27cbP2MeMvJY.JournalEntryPage.aKz60falgTAJETLQ]{Controla las bestias}</p><p>Su capacidad para comunicarse y dirigir a las bestias es asombrosa.</p><p>@ability @Compendium[drsc-es-compendio-foundry.abilities.bOohoEcDegDBinFc] @tier 1</p><p>@ability @Compendium[drsc-es-compendio-foundry.abilities.gT21nqWZ9Es576oC] @tier 2</p><p>@ability @Compendium[drsc-es-compendio-foundry.abilities.OIk4usP2NFT0tDu7] @tier 2</p><p>Elige uno de:</p><p>@ability @Compendium[drsc-es-compendio-foundry.abilities.cGcblQ2qvyHM02kY] @tier 3</p><p>@ability @Compendium[drsc-es-compendio-foundry.abilities.h1rn92kIqG5VVYd6] @tier 3</p><p>@ability @Compendium[drsc-es-compendio-foundry.abilities.zstBkLwRduC7vgGT] @tier 4</p><p>@ability @Compendium[drsc-es-compendio-foundry.abilities.0IlHHY1ktkN2L5Sp] @tier 4</p><p>@ability @Compendium[drsc-es-compendio-foundry.abilities.pFWDdnTXCiPfwsWv] @tier 5</p><p>Elige uno de:</p><p>@ability @Compendium[drsc-es-compendio-foundry.abilities.Qm31Nw2SkBpVcv9M] @tier 6</p><p>@ability @Compendium[drsc-es-compendio-foundry.abilities.LvoH43SKKtr3urKo] @tier 6</p>",
+        "markdown": ""
+      },
+      "video": {
+        "controls": true,
+        "volume": 0.5
+      },
+      "src": null,
+      "system": {},
+      "ownership": {
+        "default": -1
+      },
+      "flags": {},
+      "_key": "!journal.pages!fPC6SqtphXTBWngA.fBTZr05Ii9NOb7x5"
+    }
+  ]
+}

@@ -1,0 +1,93 @@
+{
+  "name": "Cyphers de hombre lobo",
+  "img": "icons/svg/d20-grey.svg",
+  "description": "",
+  "results": [
+    {
+      "type": "pack",
+      "weight": 5,
+      "range": [
+        1,
+        5
+      ],
+      "drawn": false,
+      "text": "Sirena anatema (hombres lobo)",
+      "img": "systems/cyphersystem/icons/items/cypher.svg",
+      "documentCollection": "drsc-es-compendio-foundry.cyphers-horror",
+      "documentId": "qqBrauJkPHI5qG0S",
+      "_id": "D8AazgRrVIRY8oIP",
+      "flags": {},
+      "_key": "!tables.results!HYaOe0Q4N9yYsH7s.D8AazgRrVIRY8oIP"
+    },
+    {
+      "type": "pack",
+      "weight": 5,
+      "range": [
+        6,
+        10
+      ],
+      "drawn": false,
+      "text": "Vivisector cerebral ascendente",
+      "img": "systems/cyphersystem/icons/items/cypher.svg",
+      "documentCollection": "drsc-es-compendio-foundry.cyphers-horror",
+      "documentId": "EuX5466nLH7L4gmw",
+      "_id": "MUf0c5MSZ1p3ujVt",
+      "flags": {},
+      "_key": "!tables.results!HYaOe0Q4N9yYsH7s.MUf0c5MSZ1p3ujVt"
+    },
+    {
+      "type": "pack",
+      "weight": 5,
+      "range": [
+        11,
+        15
+      ],
+      "drawn": false,
+      "text": "Reanimador",
+      "img": "systems/cyphersystem/icons/items/cypher.svg",
+      "documentCollection": "drsc-es-compendio-foundry.cyphers-horror",
+      "documentId": "4cJZ5BwpbnA2t6Pc",
+      "_id": "ZvvtbUhf22Ow1I4W",
+      "flags": {},
+      "_key": "!tables.results!HYaOe0Q4N9yYsH7s.ZvvtbUhf22Ow1I4W"
+    },
+    {
+      "type": "pack",
+      "weight": 5,
+      "range": [
+        16,
+        20
+      ],
+      "drawn": false,
+      "text": "Poción de acónito",
+      "img": "systems/cyphersystem/icons/items/cypher.svg",
+      "documentCollection": "drsc-es-compendio-foundry.cyphers-horror",
+      "documentId": "wmiEyaKwbCXR2v5m",
+      "_id": "YSn1Y5SRslFFHDGo",
+      "flags": {},
+      "_key": "!tables.results!HYaOe0Q4N9yYsH7s.YSn1Y5SRslFFHDGo"
+    }
+  ],
+  "formula": "1d20",
+  "replacement": true,
+  "displayRoll": true,
+  "flags": {},
+  "_stats": {
+    "systemId": "cyphersystem",
+    "systemVersion": "2.6.2",
+    "coreVersion": "12.328",
+    "createdTime": 1683656903803,
+    "modifiedTime": 1685560257459,
+    "lastModifiedBy": "7luxagQiisUFvSQn",
+    "compendiumSource": null,
+    "duplicateSource": null
+  },
+  "_id": "HYaOe0Q4N9yYsH7s",
+  "folder": "Y2TN81x3OW1ojdbn",
+  "sort": 119532,
+  "ownership": {
+    "default": 0,
+    "yThCrv1jSfPXOC2U": 3
+  },
+  "_key": "!tables!HYaOe0Q4N9yYsH7s"
+}

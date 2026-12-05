@@ -1,0 +1,45 @@
+{
+  "type": "cypher",
+  "name": "¿Quién mira?",
+  "img": "systems/cyphersystem/icons/items/cypher.svg",
+  "system": {
+    "version": 2,
+    "description": "<p><strong>Nivel:</strong> 1d6 + 3</p><p><strong>Aspecto:</strong> Mando a distancia, ojo de cristal, piedra con un agujero</p><p><strong>Efecto:</strong> Durante los diez minutos siguientes por nivel del Cypher, el Cypher vibra cada vez que algo del nivel del Cypher o inferior vigila, observa o rastrea al usuario. Esto incluye personas, dispositivos, sistemas de seguridad, cámaras, hechizos, etc.</p>",
+    "archived": false,
+    "favorite": false,
+    "basic": {
+      "level": "1d6 + 3",
+      "type": [
+        2,
+        1
+      ],
+      "identified": true
+    },
+    "settings": {
+      "general": {
+        "nameUnidentified": ""
+      }
+    }
+  },
+  "effects": [],
+  "folder": null,
+  "flags": {},
+  "_stats": {
+    "compendiumSource": null,
+    "duplicateSource": null,
+    "coreVersion": "12.331",
+    "systemId": "cyphersystem",
+    "systemVersion": "3.1.1",
+    "createdTime": 1728664733345,
+    "modifiedTime": 1728665631318,
+    "lastModifiedBy": "8a7UeBuE2Te4Qbf0"
+  },
+  "_id": "t0o1pm3A2vlywhUo",
+  "sort": 300000,
+  "ownership": {
+    "default": 0,
+    "Y5l4os2gH4UB8COB": 3,
+    "8a7UeBuE2Te4Qbf0": 3
+  },
+  "_key": "!items!t0o1pm3A2vlywhUo"
+}

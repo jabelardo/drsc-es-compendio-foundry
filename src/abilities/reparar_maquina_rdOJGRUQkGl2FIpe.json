@@ -1,0 +1,59 @@
+{
+  "name": "Reparar máquina",
+  "type": "ability",
+  "_id": "rdOJGRUQkGl2FIpe",
+  "img": "systems/cyphersystem/icons/items/ability.svg",
+  "system": {
+    "version": 2,
+    "description": "<p>Reparas automáticamente un dispositivo averiado de hasta nivel 4 que toques y lo devuelves a pleno funcionamiento. Esta capacidad sólo funciona si se conserva al menos el 80 por ciento del dispositivo original. Puede que el dispositivo siga necesitando combustible, aceite u otras sustancias que ayudan a su funcionamiento pero que no forman parte de la electrónica o del mecanismo. Esta capacidad sólo funciona de forma fiable con dispositivos fabricados por humanos y suele fallar con máquinas alienígenas, de alta tecnología u otras máquinas misteriosas. Además de las opciones normales para usar Esfuerzo, puedes usar Esfuerzo para aumentar en 1 el nivel del objetivo al que puedes afectar. Acción.</p>",
+    "archived": false,
+    "favorite": false,
+    "settings": {
+      "rollButton": {
+        "pool": "Pool",
+        "skill": "Practiced",
+        "assets": "0",
+        "effort1": "0",
+        "effort2": "0",
+        "effort3": "0",
+        "stepModifier": "eased",
+        "additionalSteps": 0,
+        "additionalCost": 0,
+        "damage": 0,
+        "damagePerLOE": 3,
+        "teen": "",
+        "bonus": 0,
+        "macroUuid": "",
+        "macroExecuteAsGM": false
+      },
+      "general": {
+        "sorting": "Ability",
+        "spellTier": "low",
+        "unmaskedForm": "Mask"
+      }
+    },
+    "basic": {
+      "cost": "3+",
+      "pool": "Intellect"
+    }
+  },
+  "effects": [],
+  "folder": null,
+  "sort": 0,
+  "ownership": {
+    "default": 0,
+    "8a7UeBuE2Te4Qbf0": 3
+  },
+  "flags": {},
+  "_stats": {
+    "compendiumSource": null,
+    "duplicateSource": null,
+    "coreVersion": "12.331",
+    "systemId": "cyphersystem",
+    "systemVersion": "3.2.1",
+    "createdTime": 1739971825335,
+    "modifiedTime": 1739971850887,
+    "lastModifiedBy": "8a7UeBuE2Te4Qbf0"
+  },
+  "_key": "!items!rdOJGRUQkGl2FIpe"
+}

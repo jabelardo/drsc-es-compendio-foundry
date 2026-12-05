@@ -1,0 +1,60 @@
+{
+  "name": "Bobina de cuerda sin fin",
+  "type": "artifact",
+  "img": "systems/cyphersystem/icons/items/artifact.svg",
+  "effects": [],
+  "flags": {
+    "core": {
+      "sourceId": "Compendium.drsc-es-compendio-foundry.artifacts-fantasy.JTE81o0WMFAf4PlZ"
+    }
+  },
+  "system": {
+    "version": 2,
+    "description": "<p><strong>Nivel:</strong> 1d6</p><p><strong>Aspecto:</strong> Bobina de cuerda</p><p><strong>Efecto:</strong> La bobina de cuerda puede soltarse a razón de 15 m [50 pies] por ronda; sin embargo, no puede encontrarse el final de la cuerda por mucho que el usuario la desenrolle. La cuerda conserva su increíble longitud hasta que se vuelve a enrollar o hasta que se agota. Si se corta, cualquier longitud superior a los 15 m [50 pies] iniciales de la bobina se convierte en polvo tras uno o dos rondas.</p><p><strong>Agotamiento:</strong> 1 en 1d20 (chequea cada uso que lo extienda más allá de 15 m [50 pies])</p>",
+    "archived": false,
+    "favorite": false,
+    "basic": {
+      "level": "1d6",
+      "depletion": "1 en [[/r 1d20 # Depletion roll]]",
+      "identified": true
+    },
+    "settings": {
+      "general": {
+        "nameUnidentified": ""
+      }
+    },
+    "rollButton": {
+      "pool": "Pool",
+      "skill": "Practiced",
+      "assets": 0,
+      "effort1": 0,
+      "effort2": 0,
+      "effort3": 0,
+      "stepModifier": "eased",
+      "additionalSteps": 0,
+      "additionalCost": 0,
+      "damage": 0,
+      "damagePerLOE": 3,
+      "teen": "",
+      "bonus": 0
+    }
+  },
+  "_stats": {
+    "systemId": "cyphersystem",
+    "systemVersion": "2.3.0",
+    "coreVersion": "12.328",
+    "createdTime": 1676367597889,
+    "modifiedTime": 1676451418864,
+    "lastModifiedBy": "yThCrv1jSfPXOC2U",
+    "compendiumSource": "Compendium.drsc-es-compendio-foundry.artifacts-fantasy.JTE81o0WMFAf4PlZ",
+    "duplicateSource": null
+  },
+  "folder": null,
+  "sort": 0,
+  "ownership": {
+    "default": 0,
+    "yThCrv1jSfPXOC2U": 3
+  },
+  "_id": "qvpWdqX0Qeu355gL",
+  "_key": "!items!qvpWdqX0Qeu355gL"
+}

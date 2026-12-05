@@ -1,0 +1,41 @@
+{
+  "name": "Se mueve como un gato",
+  "_id": "jLxuvrl1ei7uYWh2",
+  "folder": null,
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {},
+  "categories": [],
+  "_key": "!journal!jLxuvrl1ei7uYWh2",
+  "pages": [
+    {
+      "name": "Se mueve como un gato",
+      "type": "text",
+      "_id": "zdkbp1gZInOwEgZA",
+      "sort": 0,
+      "title": {
+        "show": true,
+        "level": 1
+      },
+      "image": {},
+      "text": {
+        "format": 1,
+        "content": "<p>@focus</p><p>@UUID[Compendium.drsc-es-compendio-foundry.cypher-journals.JournalEntry.HU5p27cbP2MeMvJY.JournalEntryPage.ux59nmJKGcBex2qQ]{Se mueve como un gato}</p><p>Liviano, flexible y grácil, te mueves con rapidez y fluidez, y parece que nunca estás donde está el peligro.</p><p>@ability @Compendium[drsc-es-compendio-foundry.abilities.Qsi6Iw5YCcY8jmNx] @tier 1</p><p>@ability @Compendium[drsc-es-compendio-foundry.abilities.tJiXzKX4gf0GNV6V] @tier 1</p><p>@ability @Compendium[drsc-es-compendio-foundry.abilities.tC7wmZwlZcQy5Vd0] @tier 2</p><p>@ability @Compendium[drsc-es-compendio-foundry.abilities.g0Ewv5wBooSFYOlH] @tier 2</p><p>@ability @Compendium[drsc-es-compendio-foundry.abilities.leUaFf4AxYJwwOHt] @tier 3</p><p>Elige uno de:</p><p>@ability @Compendium[drsc-es-compendio-foundry.abilities.QH3l6ojVnasZm5U8] @tier 3</p><p>@ability @Compendium[drsc-es-compendio-foundry.abilities.Qsi6Iw5YCcY8jmNx] @tier 3</p><p>@ability @Compendium[drsc-es-compendio-foundry.abilities.JlYk5UNZEUzzO8Js] @tier 4</p><p>@ability @Compendium[drsc-es-compendio-foundry.abilities.2CrV3a9S1yzOXBOJ] @tier 5</p><p>Elige uno de:</p><p>@ability @Compendium[drsc-es-compendio-foundry.abilities.mSNoWynky7DMz7ln] @tier 6</p><p>@ability @Compendium[drsc-es-compendio-foundry.abilities.Qsi6Iw5YCcY8jmNx] @tier 6</p>",
+        "markdown": ""
+      },
+      "video": {
+        "controls": true,
+        "volume": 0.5
+      },
+      "src": null,
+      "system": {},
+      "ownership": {
+        "default": -1
+      },
+      "flags": {},
+      "_key": "!journal.pages!jLxuvrl1ei7uYWh2.zdkbp1gZInOwEgZA"
+    }
+  ]
+}

@@ -1,0 +1,54 @@
+{
+  "_id": "ZcogTb12JEcKd8WK",
+  "name": "Poder",
+  "type": "power-shift",
+  "img": "systems/cyphersystem/icons/items/power-shift.svg",
+  "effects": [],
+  "folder": null,
+  "sort": 0,
+  "flags": {
+    "core": {
+      "sourceId": "Item.6FDdGvvSGXhMgPSn"
+    }
+  },
+  "system": {
+    "version": 2,
+    "description": "<p>Efectos de una capacidad específica del personaje, incluyendo el daño de esa capacidad (+3 puntos) si procede, pero no las tiradas de ataque con esa capacidad.</p>",
+    "archived": false,
+    "favorite": false,
+    "basic": {
+      "shifts": 1,
+      "temporary": false
+    },
+    "rollButton": {
+      "pool": "Pool",
+      "skill": "Practiced",
+      "assets": 0,
+      "effort1": 0,
+      "effort2": 0,
+      "effort3": 0,
+      "stepModifier": "eased",
+      "additionalSteps": 0,
+      "additionalCost": 0,
+      "damage": 0,
+      "damagePerLOE": 3,
+      "teen": "",
+      "bonus": 0
+    }
+  },
+  "ownership": {
+    "default": 0,
+    "PuTLyROJQSt4BKQW": 3
+  },
+  "_stats": {
+    "systemId": "cyphersystem",
+    "systemVersion": "2.5.0",
+    "coreVersion": "12.328",
+    "createdTime": null,
+    "modifiedTime": 1682092606975,
+    "lastModifiedBy": "yThCrv1jSfPXOC2U",
+    "compendiumSource": "Item.6FDdGvvSGXhMgPSn",
+    "duplicateSource": null
+  },
+  "_key": "!items!ZcogTb12JEcKd8WK"
+}

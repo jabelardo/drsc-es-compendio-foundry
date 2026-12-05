@@ -1,0 +1,20 @@
+{
+  "name": "Básico",
+  "sorting": "a",
+  "folder": null,
+  "type": "Actor",
+  "_id": "R8L4FPw7SGxzv8l1",
+  "sort": 100000,
+  "color": null,
+  "flags": {},
+  "_stats": {
+    "systemId": "cyphersystem",
+    "systemVersion": "2.6.2",
+    "coreVersion": "11.299",
+    "createdTime": null,
+    "modifiedTime": 1685562726875,
+    "lastModifiedBy": "7luxagQiisUFvSQn"
+  },
+  "_key": "!folders!R8L4FPw7SGxzv8l1",
+  "img": null
+}

@@ -1,0 +1,41 @@
+{
+  "name": "Fusiona mente y máquina",
+  "_id": "w0K4GuoUQl645Js4",
+  "folder": null,
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {},
+  "categories": [],
+  "_key": "!journal!w0K4GuoUQl645Js4",
+  "pages": [
+    {
+      "name": "Fusiona mente y máquina",
+      "type": "text",
+      "_id": "IEyhzrfdKfa032hi",
+      "sort": 0,
+      "title": {
+        "show": true,
+        "level": 1
+      },
+      "image": {},
+      "text": {
+        "format": 1,
+        "content": "<p>@focus</p><p>@UUID[Compendium.drsc-es-compendio-foundry.cypher-journals.JournalEntry.HU5p27cbP2MeMvJY.JournalEntryPage.97Wxcua6C1isyaK6]{Fusiona mente y máquina}</p><p>Las ayudas electrónicas implantadas en tu cerebro te convierten en una potencia mental.</p><p>@ability @Compendium[drsc-es-compendio-foundry.abilities.7GsuhcRTpDX0d1em] @tier 1</p><p>@ability @Compendium[drsc-es-compendio-foundry.abilities.eEGFknWQZUBNXn99] @tier 1</p><p>@ability @Compendium[drsc-es-compendio-foundry.abilities.2GicRKJcPO3hmlwD] @tier 2</p><p>Elige uno de:</p><p>@ability @Compendium[drsc-es-compendio-foundry.abilities.GK0o4fjCtxgAP269] @tier 3</p><p>@ability @Compendium[drsc-es-compendio-foundry.abilities.dLJ0B35UlB5wxCf4] @tier 3</p><p>@ability @Compendium[drsc-es-compendio-foundry.abilities.34Ycb9VK8JwHgSl4] @tier 4</p><p>@ability @Compendium[drsc-es-compendio-foundry.abilities.eEGFknWQZUBNXn99] @tier 4</p><p>@ability @Compendium[drsc-es-compendio-foundry.abilities.MA2Pwhbpbq2SSIQy] @tier 5</p><p>Elige uno de:</p><p>@ability @Compendium[drsc-es-compendio-foundry.abilities.teF5kZpAuRfZKfxn] @tier 6</p><p>@ability @Compendium[drsc-es-compendio-foundry.abilities.laxdkyrDuOhxfWKc] @tier 6</p>",
+        "markdown": ""
+      },
+      "video": {
+        "controls": true,
+        "volume": 0.5
+      },
+      "src": null,
+      "system": {},
+      "ownership": {
+        "default": -1
+      },
+      "flags": {},
+      "_key": "!journal.pages!w0K4GuoUQl645Js4.IEyhzrfdKfa032hi"
+    }
+  ]
+}

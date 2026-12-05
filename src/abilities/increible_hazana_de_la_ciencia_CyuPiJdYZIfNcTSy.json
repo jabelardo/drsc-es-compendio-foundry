@@ -1,0 +1,63 @@
+{
+  "_id": "CyuPiJdYZIfNcTSy",
+  "name": "Increíble hazaña de la ciencia",
+  "type": "ability",
+  "img": "systems/cyphersystem/icons/items/ability.svg",
+  "effects": [],
+  "folder": null,
+  "sort": 0,
+  "flags": {
+    "core": {
+      "sourceId": "Compendium.drsc-es-compendio-foundry.abilities.CyuPiJdYZIfNcTSy"
+    }
+  },
+  "system": {
+    "version": 2,
+    "description": "<p>Haces algo increíble en el laboratorio. Para ello se necesitan piezas y materiales equivalentes a tres objetos caros. Las posibles proezas increíbles incluyen:</p><ul><li><p>Reanimar y controlar un cadáver durante una hora.</p></li><li><p>Crea un motor que funcione con movimiento perpetuo.</p></li><li><p>Crea una puerta de teletransporte que permanezca abierta durante un minuto.</p></li><li><p>Transmutar una sustancia en otra.</p></li><li><p>Curar a una persona con una enfermedad o condición incurable.</p></li><li><p>Crea un arma diseñada para dañar algo que no puede ser dañado de otra manera.</p></li><li><p>Crear una defensa diseñada para proteger contra algo que no se puede detener de otra manera.</p></li></ul><p>Acción para iniciar; un día completo de trabajo para completar.</p>",
+    "archived": false,
+    "favorite": false,
+    "settings": {
+      "rollButton": {
+        "pool": "Pool",
+        "skill": "Practiced",
+        "assets": 0,
+        "effort1": 0,
+        "effort2": 0,
+        "effort3": 0,
+        "stepModifier": "eased",
+        "additionalSteps": 0,
+        "additionalCost": 0,
+        "damage": 0,
+        "damagePerLOE": 3,
+        "teen": "",
+        "bonus": 0,
+        "macroUuid": "",
+        "macroExecuteAsGM": false
+      },
+      "general": {
+        "sorting": "Ability",
+        "spellTier": "low",
+        "unmaskedForm": "Mask"
+      }
+    },
+    "basic": {
+      "cost": "12",
+      "pool": "Intellect"
+    }
+  },
+  "ownership": {
+    "default": 0,
+    "k2TkElLx959B0lm5": 3
+  },
+  "_stats": {
+    "systemId": "cyphersystem",
+    "systemVersion": "2.0.0-a1",
+    "coreVersion": "12.328",
+    "createdTime": null,
+    "modifiedTime": 1664959720125,
+    "lastModifiedBy": "rLeavHPrdkq6xjNt",
+    "compendiumSource": "Compendium.drsc-es-compendio-foundry.abilities.CyuPiJdYZIfNcTSy",
+    "duplicateSource": null
+  },
+  "_key": "!items!CyuPiJdYZIfNcTSy"
+}

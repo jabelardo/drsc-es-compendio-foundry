@@ -1,0 +1,169 @@
+{
+  "name": "Bardo",
+  "type": "npc",
+  "img": "modules/drsc-es-compendio-foundry/img/tokens/humanoid_mundane.webp",
+  "system": {
+    "version": 4,
+    "basic": {
+      "level": 3
+    },
+    "pools": {
+      "health": {
+        "value": 3,
+        "max": 10
+      }
+    },
+    "combat": {
+      "damage": 3,
+      "armor": 0
+    },
+    "description": "",
+    "notes": "<p>Un bardo utiliza el poder de las palabras y la música para crear magia que inspira e influye en los demás. Un bardo típico toca un instrumento musical y teje canciones-hechizos que rivalizan con la magia de magos y sacerdotes, pero algunos utilizan sus voces, creando fascinantes cuentos y dramáticos discursos.</p><p><strong>Motivación:</strong> Entretenimiento, interacción y experiencias novedosas.</p><p><strong>Salud:</strong> 10</p><p><strong>Daño que inflige:</strong> 3 puntos</p><p><strong>Movimiento:</strong> Corto</p><p><strong>Ajustes:</strong> Nivel 4 para música, oratoria, persuasión, sigilo y Defensa por Velocidad</p><p><strong>Combate:</strong> Los bardos prefieren armas que dependan de la velocidad y la agilidad, como dagas, estoques y arcos pequeños. Cada dos rondas, un bardo puede crear una ráfaga de sonido puro que inflige 3 puntos de daño (ignora Armadura) a un objetivo a corto alcance.</p><p>Un bardo conoce varios hechizos, como añadir +1 a las tiradas de recuperación de criaturas cercanas, hacer amistosa a una criatura indiferente (o indiferente a una hostil) durante unos minutos, ensordecer a un oponente durante horas, aliviar una tarea física en dos grados, volverse invisible durante un minuto o negar el sonido durante un minuto.</p><p><strong>Interacción:</strong> Los bardos son agradables y es fácil hablar con ellos, pero tienen un ingenio agudo y una lengua más afilada cuando se trata de críticos y tiranos. Un bardo prefiere escapar de una situación peligrosa que luchar hasta la muerte.</p><p><strong>Uso:</strong> Un bardo aliado suele tener información útil sobre la situación actual, extraída de canciones y cuentos populares. En caso de apuro, puede actuar como explorador o espía, especialmente en un entorno urbano. Un bardo hostil se burla de los personajes y vuelve la voluntad de la multitud contra ellos.</p><p><strong>Botín:</strong> Además de un instrumento musical y un bonito atuendo para actuar, los bardos suelen tener moneda equivalente a un objeto de precio moderado y uno o dos Cyphers.</p>",
+    "settings": {
+      "general": {
+        "initiativeBonus": 0,
+        "hideArchive": false
+      },
+      "equipment": {
+        "ammo": {
+          "active": false
+        },
+        "attacks": {
+          "active": false
+        },
+        "armor": {
+          "active": false
+        },
+        "cyphers": {
+          "active": false,
+          "label": ""
+        },
+        "artifacts": {
+          "active": false,
+          "label": ""
+        },
+        "oddities": {
+          "active": false,
+          "label": ""
+        },
+        "materials": {
+          "active": false,
+          "label": ""
+        }
+      }
+    }
+  },
+  "prototypeToken": {
+    "name": "Bardo",
+    "displayName": 50,
+    "actorLink": false,
+    "texture": {
+      "src": "modules/drsc-es-compendio-foundry/img/tokens/humanoid_mundane.webp",
+      "scaleX": 1,
+      "scaleY": 1,
+      "offsetX": 0,
+      "offsetY": 0,
+      "rotation": 0,
+      "tint": "#ffffff",
+      "anchorX": 0.5,
+      "anchorY": 0.5,
+      "fit": "contain",
+      "alphaThreshold": 0.75
+    },
+    "width": 1,
+    "height": 1,
+    "lockRotation": false,
+    "rotation": 0,
+    "alpha": 1,
+    "disposition": -1,
+    "displayBars": 40,
+    "bar1": {
+      "attribute": "pools.health"
+    },
+    "bar2": {
+      "attribute": "basic.level"
+    },
+    "light": {
+      "alpha": 0.5,
+      "angle": 360,
+      "bright": 0,
+      "color": null,
+      "coloration": 1,
+      "dim": 0,
+      "attenuation": 0.5,
+      "luminosity": 0.5,
+      "saturation": 0,
+      "contrast": 0,
+      "shadows": 0,
+      "animation": {
+        "type": null,
+        "speed": 5,
+        "intensity": 5,
+        "reverse": false
+      },
+      "darkness": {
+        "min": 0,
+        "max": 1
+      },
+      "negative": false,
+      "priority": 0
+    },
+    "sight": {
+      "enabled": false,
+      "range": 0,
+      "angle": 360,
+      "visionMode": "basic",
+      "color": null,
+      "attenuation": 0.1,
+      "brightness": 0,
+      "saturation": 0,
+      "contrast": 0
+    },
+    "detectionModes": [],
+    "flags": {},
+    "randomImg": false,
+    "appendNumber": false,
+    "prependAdjective": false,
+    "hexagonalShape": 0,
+    "occludable": {
+      "radius": 0
+    },
+    "ring": {
+      "enabled": false,
+      "colors": {
+        "ring": null,
+        "background": null
+      },
+      "effects": 1,
+      "subject": {
+        "scale": 1,
+        "texture": null
+      }
+    }
+  },
+  "items": [],
+  "effects": [],
+  "ownership": {
+    "default": 0,
+    "yThCrv1jSfPXOC2U": 3
+  },
+  "flags": {
+    "core": {
+      "sourceId": "Actor.Gu5otU5tu1FJpwFd"
+    }
+  },
+  "_stats": {
+    "systemId": "cyphersystem",
+    "systemVersion": "2.11.1",
+    "coreVersion": "12.331",
+    "createdTime": 1676289265473,
+    "modifiedTime": 1744894424000,
+    "lastModifiedBy": "8a7UeBuE2Te4Qbf0",
+    "compendiumSource": "Actor.Gu5otU5tu1FJpwFd",
+    "duplicateSource": null
+  },
+  "folder": null,
+  "sort": 1800000,
+  "_id": "h8EAo0zXOPo68NsR",
+  "_key": "!actors!h8EAo0zXOPo68NsR"
+}

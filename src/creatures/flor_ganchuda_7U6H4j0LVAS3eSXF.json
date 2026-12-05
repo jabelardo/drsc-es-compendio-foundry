@@ -1,0 +1,165 @@
+{
+  "folder": null,
+  "name": "Flor ganchuda",
+  "type": "npc",
+  "img": "modules/drsc-es-compendio-foundry/img/tokens/aberration.webp",
+  "system": {
+    "version": 3,
+    "basic": {
+      "level": 2
+    },
+    "pools": {
+      "health": {
+        "value": 6,
+        "max": 6
+      }
+    },
+    "combat": {
+      "damage": 3,
+      "armor": 2
+    },
+    "description": "",
+    "notes": "<p>Las flores ganchudas germinan casi como plantas normales, pero pueden echar raíces incluso en superficies construidas, como el cemento y a veces el metal. Las jóvenes arraigadas muestran flores rosadas (que algunos comparan con el color de una herida abierta) que desprenden un perfume seductor.</p><p>Si maduran, se desarraigan y revelan un cuerpo ambulante cubierto de una piel metálica de un gris apagado y extremidades que terminan en un único dedo en forma de gancho.</p><p>Ambas formas son peligrosas. La variedad más común de flores arraigadas trabaja en pequeños grupos para cocinar a sus presas con haces concentrados de energía de microondas. Las versiones ambulantes son del tamaño de un gato doméstico grande. Usan sus afiladas extremidades para engancharse a un objetivo y después usan sus flores para cocinar a su presa o, si no, para dormirla y consumirla más tarde.</p><p><strong>Flor joven arraigada:</strong> nivel 1; Armadura 1; un grupo de cinco flores ataca con un rayo de microondas de nivel 3 que inflige 3 puntos de @UUID[Compendium.drsc-es-compendio-foundry.cypher-journals.JournalEntry.mgiS3RdzS6b5sIPJ.JournalEntryPage.Bp8D4zn2J0CsrqaP#dano-ambiental]{daño ambiental}</p><p><strong>Motivación:</strong> Ansia de carne</p><p><strong>Entorno:</strong> En grupos de cinco o más en cualquier lugar tocado por la radiación, las mutaciones o la ingeniería genética y nanotecnológica de una IA</p><p><strong>Salud:</strong> 6</p><p><strong>Daño que inflige:</strong> 3 puntos</p><p><strong>Armadura:</strong> 2</p><p><strong>Movimiento:</strong> Corto; inmediato al trepar</p><p><strong>Ajustes:</strong> Nivel 4 para Defensa por Velocidad debido a su tamaño; nivel 6 para disfrazarse cuando no se mueve</p><p><strong>Combate:</strong> Una flor madura ataca dos veces con sus ganchos e inflige daño con cada golpe. Si una flor alcanza a un objetivo, este debe tener éxito en una segunda tirada de Defensa por Velocidad, que se obstaculiza. Si falla, la flor se engancha al objetivo hasta que este consiga soltarla con una tirada de Vigor con éxito como acción. Cada ronda que una flor está enganchada a un objetivo, este sufre automáticamente 3 puntos de @UUID[Compendium.drsc-es-compendio-foundry.cypher-journals.JournalEntry.mgiS3RdzS6b5sIPJ.JournalEntryPage.Bp8D4zn2J0CsrqaP#dano-ambiental]{daño ambiental} por la energía de microondas que emite la flor de la criatura. Algunas variedades de flores ganchudas producen un polen soporífero (trátalo como un veneno) en lugar de microondas. Si a un personaje se le engancha una de estas flores, en su lugar debe tener éxito en una tirada de Defensa por Intelecto cada ronda que siga enganchado o quedarse dormido. A un objetivo dormido tiene que despertarlo un aliado, o despierta al sufrir daño físico. Cada ronda que un objetivo sigue dormido, sufre automáticamente 3 puntos de daño de Intelecto (ignora la Armadura). En su forma joven y arraigada, una flor ganchuda parece una flor con un tallo metálico, que es peligrosa cuando está activa. A la luz directa del sol, una flor ganchuda arraigada recupera 1 punto de salud cada ronda.</p><p><strong>Interacción:</strong> Las flores ganchudas actúan de forma muy parecida a los depredadores animales, aunque no les preocupa su propia conservación.</p><p><strong>Uso:</strong> Mientras carroñean, los PJs divisan a lo lejos una colina cubierta de flores que brilla al sol. Incluso desde allí huelen el agradable perfume que trae la brisa.</p>",
+    "settings": {
+      "general": {
+        "initiativeBonus": 0,
+        "hideArchive": false
+      },
+      "equipment": {
+        "ammo": {
+          "active": false
+        },
+        "attacks": {
+          "active": false
+        },
+        "armor": {
+          "active": false
+        },
+        "cyphers": {
+          "active": false,
+          "label": ""
+        },
+        "artifacts": {
+          "active": false,
+          "label": ""
+        },
+        "oddities": {
+          "active": false,
+          "label": ""
+        },
+        "materials": {
+          "active": false,
+          "label": ""
+        }
+      }
+    }
+  },
+  "prototypeToken": {
+    "name": "Flor ganchuda",
+    "displayName": 0,
+    "actorLink": false,
+    "appendNumber": false,
+    "prependAdjective": false,
+    "width": 1,
+    "height": 1,
+    "texture": {
+      "src": "modules/drsc-es-compendio-foundry/img/tokens/aberration.webp",
+      "anchorX": 0.5,
+      "anchorY": 0.5,
+      "offsetX": 0,
+      "offsetY": 0,
+      "fit": "contain",
+      "scaleX": 1,
+      "scaleY": 1,
+      "rotation": 0,
+      "tint": "#ffffff",
+      "alphaThreshold": 0.75
+    },
+    "hexagonalShape": 0,
+    "lockRotation": false,
+    "rotation": 0,
+    "alpha": 1,
+    "disposition": -1,
+    "displayBars": 0,
+    "bar1": {
+      "attribute": "pools.health"
+    },
+    "bar2": {
+      "attribute": "basic.level"
+    },
+    "light": {
+      "negative": false,
+      "priority": 0,
+      "alpha": 0.5,
+      "angle": 360,
+      "bright": 0,
+      "color": null,
+      "coloration": 1,
+      "dim": 0,
+      "attenuation": 0.5,
+      "luminosity": 0.5,
+      "saturation": 0,
+      "contrast": 0,
+      "shadows": 0,
+      "animation": {
+        "type": null,
+        "speed": 5,
+        "intensity": 5,
+        "reverse": false
+      },
+      "darkness": {
+        "min": 0,
+        "max": 1
+      }
+    },
+    "sight": {
+      "enabled": false,
+      "range": 0,
+      "angle": 360,
+      "visionMode": "basic",
+      "color": null,
+      "attenuation": 0.1,
+      "brightness": 0,
+      "saturation": 0,
+      "contrast": 0
+    },
+    "detectionModes": [],
+    "occludable": {
+      "radius": 0
+    },
+    "ring": {
+      "enabled": false,
+      "colors": {
+        "ring": null,
+        "background": null
+      },
+      "effects": 1,
+      "subject": {
+        "scale": 1,
+        "texture": null
+      }
+    },
+    "flags": {},
+    "randomImg": false
+  },
+  "items": [],
+  "effects": [],
+  "ownership": {
+    "default": 0,
+    "8a7UeBuE2Te4Qbf0": 3
+  },
+  "flags": {},
+  "_stats": {
+    "compendiumSource": null,
+    "duplicateSource": null,
+    "coreVersion": "12.331",
+    "systemId": "cyphersystem",
+    "systemVersion": "3.0.0",
+    "createdTime": 1725194070716,
+    "modifiedTime": 1744887661898,
+    "lastModifiedBy": "8a7UeBuE2Te4Qbf0"
+  },
+  "_id": "7U6H4j0LVAS3eSXF",
+  "sort": 300000,
+  "_key": "!actors!7U6H4j0LVAS3eSXF"
+}

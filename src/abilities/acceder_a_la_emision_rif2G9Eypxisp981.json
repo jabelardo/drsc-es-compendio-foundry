@@ -1,0 +1,60 @@
+{
+  "type": "ability",
+  "name": "Acceder a la emisión",
+  "img": "systems/cyphersystem/icons/items/ability.svg",
+  "system": {
+    "version": 2,
+    "description": "<p>Creas una \"pantalla\" ilusoria, plana y rectangular, dentro del alcance inmediato, que puede mostrar cualquier señal de televisión que se emita en tu zona (como si usaras un televisor con antena) o cualquier transmisión de vídeo de la zona (como si te conectaras a una red inalámbrica). La pantalla mide entre 30 cm y 1 m [1 a 3 pies] de ancho, tiene sonido estéreo y dura una hora. Como acción, puedes cambiar el canal, el volumen o ambos. El efecto termina si te alejas más de una corta distancia de la pantalla. Por cada nivel de Esfuerzo que apliques a esta capacidad, puedes aumentar el ancho de la pantalla hasta 1 m [3 pies]. Acción.</p>",
+    "archived": false,
+    "favorite": false,
+    "settings": {
+      "rollButton": {
+        "pool": "Pool",
+        "skill": "Practiced",
+        "assets": "0",
+        "effort1": "0",
+        "effort2": "0",
+        "effort3": "0",
+        "stepModifier": "eased",
+        "additionalSteps": 0,
+        "additionalCost": 0,
+        "damage": 0,
+        "damagePerLOE": 3,
+        "teen": "",
+        "bonus": 0,
+        "macroUuid": "",
+        "macroExecuteAsGM": false
+      },
+      "general": {
+        "sorting": "Ability",
+        "spellTier": "low",
+        "unmaskedForm": "Mask"
+      }
+    },
+    "basic": {
+      "cost": "2+",
+      "pool": "Intellect"
+    }
+  },
+  "effects": [],
+  "folder": null,
+  "flags": {},
+  "_stats": {
+    "compendiumSource": null,
+    "duplicateSource": null,
+    "coreVersion": "12.331",
+    "systemId": "cyphersystem",
+    "systemVersion": "3.1.1",
+    "createdTime": 1728663366998,
+    "modifiedTime": 1728663366998,
+    "lastModifiedBy": "8a7UeBuE2Te4Qbf0"
+  },
+  "_id": "rif2G9Eypxisp981",
+  "sort": 7100000,
+  "ownership": {
+    "default": 0,
+    "Y5l4os2gH4UB8COB": 3,
+    "8a7UeBuE2Te4Qbf0": 3
+  },
+  "_key": "!items!rif2G9Eypxisp981"
+}

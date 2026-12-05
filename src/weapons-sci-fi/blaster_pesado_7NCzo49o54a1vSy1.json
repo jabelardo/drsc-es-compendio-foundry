@@ -1,0 +1,67 @@
+{
+  "name": "Blaster, pesado",
+  "type": "attack",
+  "img": "systems/cyphersystem/icons/items/attack.svg",
+  "effects": [],
+  "folder": "1mfD4NcUBNotKurs",
+  "sort": 800000,
+  "flags": {},
+  "_id": "7NCzo49o54a1vSy1",
+  "system": {
+    "version": 2,
+    "description": "<p>Gran pistola que proyecta un haz energético de plasma-partículas; arma pesada (6 de daño, ambas manos), largo alcance. Ignora 1 punto de valor de Armadura (excepto de campos de fuerza). Nivel 5.</p>",
+    "archived": false,
+    "favorite": false,
+    "settings": {
+      "rollButton": {
+        "pool": "Pool",
+        "skill": "Practiced",
+        "assets": "0",
+        "effort1": "0",
+        "effort2": "0",
+        "effort3": "0",
+        "stepModifier": "eased",
+        "additionalSteps": 0,
+        "additionalCost": 0,
+        "damage": 0,
+        "damagePerLOE": 3,
+        "teen": "",
+        "bonus": 0,
+        "macroUuid": "",
+        "macroExecuteAsGM": false
+      },
+      "general": {
+        "unmaskedForm": "Mask"
+      },
+      "linkedItems": {
+        "ability": "",
+        "attack": "",
+        "skill": ""
+      }
+    },
+    "basic": {
+      "type": "heavy weapon",
+      "damage": 6,
+      "modifier": "eased",
+      "steps": 0,
+      "range": "long range",
+      "notes": "requiere ambas manos, ignora 1 punto de Armadura",
+      "skillRating": "Practiced"
+    }
+  },
+  "ownership": {
+    "default": 0,
+    "k2TkElLx959B0lm5": 3
+  },
+  "_stats": {
+    "systemId": "cyphersystem",
+    "systemVersion": "2.6.2",
+    "coreVersion": "12.330",
+    "createdTime": null,
+    "modifiedTime": 1723539151526,
+    "lastModifiedBy": "8a7UeBuE2Te4Qbf0",
+    "compendiumSource": null,
+    "duplicateSource": null
+  },
+  "_key": "!items!7NCzo49o54a1vSy1"
+}

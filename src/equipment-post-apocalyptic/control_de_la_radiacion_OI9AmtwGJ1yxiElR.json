@@ -1,0 +1,23 @@
+{
+  "name": "Control de la radiación",
+  "sorting": "a",
+  "folder": "u7K3R8ti02bJNsID",
+  "type": "Item",
+  "_id": "OI9AmtwGJ1yxiElR",
+  "description": "",
+  "sort": 0,
+  "color": null,
+  "flags": {},
+  "_stats": {
+    "compendiumSource": null,
+    "duplicateSource": null,
+    "coreVersion": "12.330",
+    "systemId": "cyphersystem",
+    "systemVersion": "3.0.0",
+    "createdTime": null,
+    "modifiedTime": null,
+    "lastModifiedBy": null
+  },
+  "_key": "!folders!OI9AmtwGJ1yxiElR",
+  "img": null
+}

@@ -1,0 +1,172 @@
+{
+  "_id": "T49YQrtaJRk1stLD",
+  "name": "Mago poderoso",
+  "type": "npc",
+  "img": "modules/drsc-es-compendio-foundry/img/tokens/humanoid_magical.webp",
+  "items": [],
+  "effects": [],
+  "folder": null,
+  "sort": 1200000,
+  "flags": {},
+  "system": {
+    "version": 4,
+    "basic": {
+      "level": 8
+    },
+    "pools": {
+      "health": {
+        "value": 40,
+        "max": 40
+      }
+    },
+    "combat": {
+      "damage": 8,
+      "armor": 0
+    },
+    "description": "",
+    "notes": "<p>Algunos magos aprenden tantos hechizos y acumulan tanta sabiduría que se vuelven increíblemente poderosos. Algunos trabajan por un objetivo superior, mientras que otros sólo se preocupan por sí mismos.</p><p><strong>Motivación:</strong> Buscar fuentes poderosas de magia (para coleccionar o mantener a salvo)</p><p><strong>Salud:</strong> 40</p><p><strong>Daño que inflige:</strong> 8 puntos</p><p><strong>Movimiento:</strong> Corto</p><p><strong>Ajustes:</strong> Nivel 9 para todas las tareas relacionadas con el conocimiento de la sabiduría arcana</p><p><strong>Combate:</strong> Cuando un mago realiza un ataque a distancia con su báculo o golpea a alguien con él, la energía arcana daña al objetivo y, si lo desea, a todas las criaturas que el mago seleccione a corto alcance del objetivo. Los objetivos que están dentro del alcance inmediato del mago cuando reciben el daño son lanzados fuera del alcance inmediato.</p><p>Un mago poderoso conoce muchos hechizos, incluyendo hechizos que conceden +5 a la Armadura durante una hora, hechizos de teletransporte, hechizos de encontrar, etc. Un mago también suele llevar varios Cyphers útiles en el combate.</p><p><strong>Interacción:</strong> Hay que tener cuidado al negociar con los magos porque son sutiles y se enfadan rápidamente. Incluso cuando las negociaciones tienen éxito, las sugerencias de un mago suelen ser crípticas y están abiertas a la interpretación. Se puede convencer a un poderoso mago para que enseñe a un personaje a lanzar un hechizo.</p><p><strong>Uso:</strong> Un mago está reuniendo un equipo para desafiar a un gran enemigo, y los PJs encajan en el proyecto.</p><p><strong>Botín:</strong> Un mago poderoso tiene 1d6 Cyphers.</p><blockquote><p><strong>Intromisión del DJ:</strong> El mago lanza dos hechizos como una sola acción en lugar de uno solo.</p></blockquote>",
+    "settings": {
+      "general": {
+        "initiativeBonus": 0,
+        "hideArchive": false
+      },
+      "equipment": {
+        "ammo": {
+          "active": false
+        },
+        "attacks": {
+          "active": false
+        },
+        "armor": {
+          "active": false
+        },
+        "cyphers": {
+          "active": false,
+          "label": ""
+        },
+        "artifacts": {
+          "active": false,
+          "label": ""
+        },
+        "oddities": {
+          "active": false,
+          "label": ""
+        },
+        "materials": {
+          "active": false,
+          "label": ""
+        }
+      },
+      "skills": {},
+      "abilities": {}
+    },
+    "teen": {
+      "pools": {},
+      "basic": {},
+      "settings": {}
+    }
+  },
+  "ownership": {
+    "default": 0,
+    "N1n5f3sdQOJFmoJe": 3
+  },
+  "prototypeToken": {
+    "name": "Mago poderoso",
+    "displayName": 50,
+    "actorLink": false,
+    "width": 1,
+    "height": 1,
+    "lockRotation": false,
+    "rotation": 0,
+    "alpha": 1,
+    "light": {
+      "alpha": 0.5,
+      "angle": 360,
+      "bright": 0,
+      "coloration": 1,
+      "dim": 0,
+      "luminosity": 0.5,
+      "saturation": 0,
+      "contrast": 0,
+      "shadows": 0,
+      "animation": {
+        "speed": 5,
+        "intensity": 5,
+        "reverse": false,
+        "type": null
+      },
+      "darkness": {
+        "min": 0,
+        "max": 1
+      },
+      "attenuation": 0.5,
+      "color": null,
+      "negative": false,
+      "priority": 0
+    },
+    "disposition": -1,
+    "displayBars": 40,
+    "bar1": {
+      "attribute": "health"
+    },
+    "bar2": {
+      "attribute": "level"
+    },
+    "flags": {},
+    "randomImg": false,
+    "texture": {
+      "src": "modules/drsc-es-compendio-foundry/img/tokens/humanoid_magical.webp",
+      "scaleX": 1,
+      "scaleY": 1,
+      "offsetX": 0,
+      "offsetY": 0,
+      "rotation": 0,
+      "tint": "#ffffff",
+      "anchorX": 0.5,
+      "anchorY": 0.5,
+      "fit": "contain",
+      "alphaThreshold": 0.75
+    },
+    "sight": {
+      "angle": 360,
+      "enabled": false,
+      "range": 0,
+      "brightness": 1,
+      "visionMode": "basic",
+      "color": null,
+      "attenuation": 0.1,
+      "saturation": 0,
+      "contrast": 0
+    },
+    "detectionModes": [],
+    "appendNumber": false,
+    "prependAdjective": false,
+    "hexagonalShape": 0,
+    "occludable": {
+      "radius": 0
+    },
+    "ring": {
+      "enabled": false,
+      "colors": {
+        "ring": null,
+        "background": null
+      },
+      "effects": 1,
+      "subject": {
+        "scale": 1,
+        "texture": null
+      }
+    }
+  },
+  "_stats": {
+    "systemId": "cyphersystem",
+    "systemVersion": "2.11.1",
+    "coreVersion": "12.331",
+    "createdTime": null,
+    "modifiedTime": 1744894802578,
+    "lastModifiedBy": "8a7UeBuE2Te4Qbf0",
+    "compendiumSource": null,
+    "duplicateSource": null
+  },
+  "_key": "!actors!T49YQrtaJRk1stLD"
+}

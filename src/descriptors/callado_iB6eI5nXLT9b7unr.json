@@ -1,0 +1,41 @@
+{
+  "name": "Callado",
+  "_id": "iB6eI5nXLT9b7unr",
+  "folder": null,
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {},
+  "categories": [],
+  "_key": "!journal!iB6eI5nXLT9b7unr",
+  "pages": [
+    {
+      "name": "Callado",
+      "type": "text",
+      "_id": "q4tUBhGKy4HjYstD",
+      "sort": 0,
+      "title": {
+        "show": true,
+        "level": 1
+      },
+      "image": {},
+      "text": {
+        "format": 1,
+        "content": "<p>@descriptor</p><p>@UUID[Compendium.drsc-es-compendio-foundry.cypher-journals.JournalEntry.6Ql7mKUBM7evgCNf.JournalEntryPage.PV4YktrlFm3Dyhfq]{Callado}</p><p>Nunca has sido muy hablador. Cuando te ves obligado a interactuar con los demás, nunca sabes lo que tienes que decir: las palabras te fallan por completo o te salen mal. A menudo dices justo lo que no debes e insultas a alguien sin querer. Casi siempre te quedas callado. Esto te convierte en un oyente, en un observador atento. También significa que eres mejor haciendo cosas que hablando de ellas. Eres rápido en la acción.</p><p>Obtienes las siguientes características:</p><ul><li><p><strong>Acciones, no palabras:</strong> +2 a tu Reserva de Vigor y +2 a tu Reserva de Velocidad.</p></li><li><p><strong>Habilidad:</strong> Eres competente en la percepción.</p></li><li><p><strong>Habilidad:</strong> Eres competente en la iniciativa (a menos que se trate de una situación social).</p></li><li><p><strong>Incapacidad:</strong> Todas las tareas relacionadas con interacción social se ven obstaculizadas.</p></li><li><p><strong>Incapacidad:</strong> Todas las tareas que implican comunicación verbal o transmisión de información se ven obstaculizadas.</p></li><li><p><strong>Vínculo con la aventura inicial:</strong> De la siguiente lista, elige cómo te involucraste en la primera aventura.</p></li></ul><ol><li>Te has quedado en el camino y nadie te ha dicho que te vayas.</li><li>Has visto algo importante que los otros PJs no vieron y (con cierto esfuerzo) has conseguido relacionarlo con ellos.</li><li>Has intervenido para salvar a uno de los otros PJs cuando estaban en peligro.</li><li>Uno de los otros PJs te reclutó por tus talentos.</li></ol><p>@might +2</p><p>@speed +2</p>",
+        "markdown": ""
+      },
+      "video": {
+        "controls": true,
+        "volume": 0.5
+      },
+      "src": null,
+      "system": {},
+      "ownership": {
+        "default": -1
+      },
+      "flags": {},
+      "_key": "!journal.pages!iB6eI5nXLT9b7unr.q4tUBhGKy4HjYstD"
+    }
+  ]
+}

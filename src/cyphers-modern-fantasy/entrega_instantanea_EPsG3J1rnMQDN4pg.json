@@ -1,0 +1,45 @@
+{
+  "type": "cypher",
+  "name": "Entrega instantánea",
+  "img": "systems/cyphersystem/icons/items/cypher.svg",
+  "system": {
+    "version": 2,
+    "description": "<p><strong>Nivel:</strong> 1d6 + 3</p><p><strong>Aspecto:</strong> App, pluma, sello</p><p><strong>Efecto:</strong> Permite al usuario hacer que una carta, un paquete pequeño o cualquier objeto de hasta unos 4,5 kg [10 libras] se entregue casi al instante a alguien. Si el objeto es peligroso, como una bomba, el nivel del destinatario debe ser igual o inferior al del Cypher. El usuario debe saber el nombre de la persona y al menos un pequeño dato sobre ella, pero no necesita saber dónde está. Una ronda después de salir de manos del usuario, el paquete llega a corta distancia del destinatario.</p>",
+    "archived": false,
+    "favorite": false,
+    "basic": {
+      "level": "1d6 + 3",
+      "type": [
+        2,
+        1
+      ],
+      "identified": true
+    },
+    "settings": {
+      "general": {
+        "nameUnidentified": ""
+      }
+    }
+  },
+  "effects": [],
+  "folder": null,
+  "flags": {},
+  "_stats": {
+    "compendiumSource": null,
+    "duplicateSource": null,
+    "coreVersion": "12.331",
+    "systemId": "cyphersystem",
+    "systemVersion": "3.1.1",
+    "createdTime": 1728664733345,
+    "modifiedTime": 1728665516038,
+    "lastModifiedBy": "8a7UeBuE2Te4Qbf0"
+  },
+  "_id": "EPsG3J1rnMQDN4pg",
+  "sort": 3900000,
+  "ownership": {
+    "default": 0,
+    "Y5l4os2gH4UB8COB": 3,
+    "8a7UeBuE2Te4Qbf0": 3
+  },
+  "_key": "!items!EPsG3J1rnMQDN4pg"
+}

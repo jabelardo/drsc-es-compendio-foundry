@@ -1,0 +1,40 @@
+{
+  "name": "Traje de seguridad, espacio",
+  "type": "equipment",
+  "img": "systems/cyphersystem/icons/items/equipment.svg",
+  "system": {
+    "version": 2,
+    "description": "<p>Un &ldquo;traje&rdquo; de protección contra el vacío barato, fabricado en serie y de talla única (a veces parece más bien una bolsa) de polímero fino, adecuado para casos de descompresión de emergencia, pero no para un uso a largo plazo. Se puede poner y sellar con una sola acción, pero cualquier acción física que se realice mientras se lleva puesto está sujeta a intromisiones automáticas del DJ en una tirada de d20 de 1 o 2. Si una tirada desencadena una intromisión del DJ, el traje se rompe.</p>",
+    "archived": false,
+    "favorite": false,
+    "basic": {
+      "level": 2,
+      "quantity": 1
+    },
+    "settings": {
+      "general": {
+        "sorting": "Equipment"
+      }
+    }
+  },
+  "effects": [],
+  "flags": {},
+  "_stats": {
+    "systemId": "cyphersystem",
+    "systemVersion": "2.6.2",
+    "coreVersion": "12.328",
+    "createdTime": 1676538863145,
+    "modifiedTime": 1686393761194,
+    "lastModifiedBy": "ZyqFG5NpQtVrpwj7",
+    "compendiumSource": null,
+    "duplicateSource": null
+  },
+  "_id": "Z1phBcHN73wUnnBP",
+  "folder": "40FMwVrL57gMPm5j",
+  "sort": 1200000,
+  "ownership": {
+    "default": 0,
+    "yThCrv1jSfPXOC2U": 3
+  },
+  "_key": "!items!Z1phBcHN73wUnnBP"
+}

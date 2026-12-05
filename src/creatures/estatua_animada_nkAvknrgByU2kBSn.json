@@ -1,0 +1,172 @@
+{
+  "_id": "nkAvknrgByU2kBSn",
+  "name": "Estatua animada",
+  "type": "npc",
+  "img": "modules/drsc-es-compendio-foundry/img/tokens/construct_magical.webp",
+  "items": [],
+  "effects": [],
+  "folder": null,
+  "sort": 14700000,
+  "flags": {},
+  "system": {
+    "version": 4,
+    "basic": {
+      "level": 7
+    },
+    "pools": {
+      "health": {
+        "value": 33,
+        "max": 33
+      }
+    },
+    "combat": {
+      "damage": 9,
+      "armor": 4
+    },
+    "description": "",
+    "notes": "<p>Las estatuas talladas en piedra o fundidas en metal son a veces más que seres humanos representados en momentos de triunfo, celebración o sufrimiento. A veces, una estatua se mueve, normalmente al servicio de algún antiguo geas o mandato que la animó en primer lugar.</p><p>La mayoría de las estatuas animadas son recipientes que aprisionan la mente de una criatura sensible. Este aprisionamiento suele hacer caer a los espíritus en el abismo de la locura, aunque la mayoría descansa en un estado latente, con sus mentes perdidas en los recuerdos que conservan. Molestar a las estatuas animadas puede hacer que se despierten, normalmente con resultados desastrosos.</p><p><strong>Motivación:</strong> Liberación de la prisión; vigilar una zona</p><p><strong>Medio ambiente:</strong> En lugares apartados, especialmente ruinas antiguas</p><p><strong>Salud:</strong> 33</p><p><strong>Daño que inflige:</strong> 9 puntos</p><p><strong>Armadura:</strong> 4</p><p><strong>Movimiento:</strong> Corto</p><p><strong>Ajustes:</strong> Nivel 2 para todas las tareas que implican equilibrio; nivel 8 para Defensa por Vigor; nivel 5 para Defensa por Velocidad debido al tamaño</p><p><strong>Combate:</strong> Una estatua animada se eleva por encima de la mayoría de los enemigos, y puede aplastar o pisotear a un objetivo a corto alcance como ataque melé. El enorme tamaño de la estatua y el material de su cuerpo hacen que pueda atravesar casi cualquier obstáculo, rompiendo paredes de roca sólida, edificios y árboles. Cuando camina, no presta atención a lo que pisa. Cualquier cosa que se encuentre en su camino es probable que sea aplastada. Un personaje que sea pisado debe hacer una tirada de Defensa por Velocidad para esquivar o ser derribado y recibir 9 puntos de daño.</p><p>Las estatuas animadas son fuertes y difíciles de herir, pero a menudo son muy pesadas. Si una se cae o es derribada, tarda unas cuantas rondas en levantarse y reanudar lo que estaba haciendo.</p><p><strong>Interacción:</strong> Las estatuas pasan años inmovilizadas e insensibles, con sus mentes perdidas en experiencias medio recordadas y alucinaciones. Despertar a una estatua tiene resultados imprevisibles. Algunas pueden desbocarse. Otras se ríen, lloran o gritan sin sentido. En cualquier caso, si se le ha ordenado vigilar una zona o una entrada, también es probable que arremeta.</p><p><strong>Uso:</strong> Una estatua animada contiene un tesoro de conocimientos. Si los personajes consiguen mantenerla concentrada o derribada durante el tiempo suficiente, pueden extraer de ella la información que buscan.</p><blockquote><p><strong>Intromisión del DJ:</strong> La estatua animada golpea a un personaje con tanta fuerza que la víctima vuela una larga distancia y aterriza en un montón, posiblemente dejando caer equipo y armas por el camino.</p></blockquote>",
+    "settings": {
+      "general": {
+        "initiativeBonus": 0,
+        "hideArchive": false
+      },
+      "equipment": {
+        "ammo": {
+          "active": false
+        },
+        "attacks": {
+          "active": false
+        },
+        "armor": {
+          "active": false
+        },
+        "cyphers": {
+          "active": false,
+          "label": ""
+        },
+        "artifacts": {
+          "active": false,
+          "label": ""
+        },
+        "oddities": {
+          "active": false,
+          "label": ""
+        },
+        "materials": {
+          "active": false,
+          "label": ""
+        }
+      },
+      "skills": {},
+      "abilities": {}
+    },
+    "teen": {
+      "pools": {},
+      "basic": {},
+      "settings": {}
+    }
+  },
+  "ownership": {
+    "default": 0,
+    "N1n5f3sdQOJFmoJe": 3
+  },
+  "prototypeToken": {
+    "name": "Estatua animada",
+    "displayName": 50,
+    "actorLink": false,
+    "width": 1,
+    "height": 1,
+    "lockRotation": false,
+    "rotation": 0,
+    "alpha": 1,
+    "light": {
+      "alpha": 0.5,
+      "angle": 360,
+      "bright": 0,
+      "coloration": 1,
+      "dim": 0,
+      "luminosity": 0.5,
+      "saturation": 0,
+      "contrast": 0,
+      "shadows": 0,
+      "animation": {
+        "speed": 5,
+        "intensity": 5,
+        "reverse": false,
+        "type": null
+      },
+      "darkness": {
+        "min": 0,
+        "max": 1
+      },
+      "attenuation": 0.5,
+      "color": null,
+      "negative": false,
+      "priority": 0
+    },
+    "disposition": -1,
+    "displayBars": 20,
+    "bar1": {
+      "attribute": "pools.health"
+    },
+    "bar2": {
+      "attribute": "basic.level"
+    },
+    "flags": {},
+    "randomImg": false,
+    "texture": {
+      "src": "modules/drsc-es-compendio-foundry/img/tokens/construct_magical.webp",
+      "scaleX": 1,
+      "scaleY": 1,
+      "offsetX": 0,
+      "offsetY": 0,
+      "rotation": 0,
+      "tint": "#ffffff",
+      "anchorX": 0.5,
+      "anchorY": 0.5,
+      "fit": "contain",
+      "alphaThreshold": 0.75
+    },
+    "sight": {
+      "angle": 360,
+      "enabled": false,
+      "range": 0,
+      "brightness": 1,
+      "visionMode": "basic",
+      "color": null,
+      "attenuation": 0.1,
+      "saturation": 0,
+      "contrast": 0
+    },
+    "detectionModes": [],
+    "appendNumber": false,
+    "prependAdjective": false,
+    "hexagonalShape": 0,
+    "occludable": {
+      "radius": 0
+    },
+    "ring": {
+      "enabled": false,
+      "colors": {
+        "ring": null,
+        "background": null
+      },
+      "effects": 1,
+      "subject": {
+        "scale": 1,
+        "texture": null
+      }
+    }
+  },
+  "_stats": {
+    "systemId": "cyphersystem",
+    "systemVersion": "2.11.1",
+    "coreVersion": "12.331",
+    "createdTime": null,
+    "modifiedTime": 1744893786000,
+    "lastModifiedBy": "8a7UeBuE2Te4Qbf0",
+    "compendiumSource": null,
+    "duplicateSource": null
+  },
+  "_key": "!actors!nkAvknrgByU2kBSn"
+}

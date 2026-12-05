@@ -1,0 +1,45 @@
+{
+  "type": "cypher",
+  "name": "Quema tus puentes",
+  "img": "systems/cyphersystem/icons/items/cypher.svg",
+  "system": {
+    "version": 2,
+    "description": "<p><strong>Nivel:</strong> 1d6</p><p><strong>Aspecto:</strong> App, vela, huesos</p><p><strong>Efecto:</strong> Cubre y destruye el rastro del usuario de tal manera que resulta muy difícil seguirlo. Esto puede incluir ocultar su olor, destruir escaleras o puentes, distorsionar el reconocimiento facial, difuminar su matrícula o crear un rastro falso. Cualquiera que intente seguirlo o rastrearlo durante un día por nivel del Cypher ve sus acciones obstaculizadas en dos grados.</p>",
+    "archived": false,
+    "favorite": false,
+    "basic": {
+      "level": "1d6",
+      "type": [
+        2,
+        1
+      ],
+      "identified": true
+    },
+    "settings": {
+      "general": {
+        "nameUnidentified": ""
+      }
+    }
+  },
+  "effects": [],
+  "folder": null,
+  "flags": {},
+  "_stats": {
+    "compendiumSource": null,
+    "duplicateSource": null,
+    "coreVersion": "12.331",
+    "systemId": "cyphersystem",
+    "systemVersion": "3.1.1",
+    "createdTime": 1728664733345,
+    "modifiedTime": 1728665399368,
+    "lastModifiedBy": "8a7UeBuE2Te4Qbf0"
+  },
+  "_id": "2haoOzWloRm5UC7N",
+  "sort": 5600000,
+  "ownership": {
+    "default": 0,
+    "Y5l4os2gH4UB8COB": 3,
+    "8a7UeBuE2Te4Qbf0": 3
+  },
+  "_key": "!items!2haoOzWloRm5UC7N"
+}

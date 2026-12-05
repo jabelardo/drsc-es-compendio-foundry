@@ -1,0 +1,47 @@
+{
+  "name": "Armadura armada",
+  "type": "armor",
+  "img": "systems/cyphersystem/icons/items/armor.svg",
+  "system": {
+    "version": 2,
+    "description": "<p>Como la @UUID[Compendium.drsc-es-compendio-foundry.armor-sci-fi.CZxnMCkxx3bAemtm]{armadura de batalla}, pero la armadura incluye un arma de plasma de largo alcance integrada desplegable que inflige 6 puntos de daño. Es capaz de disparar de forma autónoma, permitiendo al portador realizar alguna otra acción (aunque si se configura para hacerlo, se producen intromisiones automáticas del DJ con 1&ndash;3 en un d20, y si ocurren, resultan en fuego amigo). Nivel 6.</p>",
+    "archived": false,
+    "favorite": false,
+    "basic": {
+      "type": "heavy armor",
+      "rating": 6,
+      "cost": 1,
+      "notes": "estorba como armadura ligera"
+    },
+    "settings": {
+      "general": {
+        "unmaskedForm": "Mask"
+      }
+    },
+    "active": true
+  },
+  "effects": [],
+  "ownership": {
+    "default": 0,
+    "yThCrv1jSfPXOC2U": 3
+  },
+  "flags": {
+    "core": {
+      "sourceId": "Item.vsi0wXtuvKrUz26b"
+    }
+  },
+  "_stats": {
+    "systemId": "cyphersystem",
+    "systemVersion": "2.6.2",
+    "coreVersion": "12.328",
+    "createdTime": 1676628962737,
+    "modifiedTime": 1685560974208,
+    "lastModifiedBy": "7luxagQiisUFvSQn",
+    "compendiumSource": "Item.vsi0wXtuvKrUz26b",
+    "duplicateSource": null
+  },
+  "folder": "EY56XoIdAFu930Uv",
+  "sort": 300000,
+  "_id": "SZzV0pkoDcOFcELL",
+  "_key": "!items!SZzV0pkoDcOFcELL"
+}

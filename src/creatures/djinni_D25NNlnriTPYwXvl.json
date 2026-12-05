@@ -1,0 +1,173 @@
+{
+  "_id": "D25NNlnriTPYwXvl",
+  "name": "Djinni",
+  "type": "npc",
+  "img": "modules/drsc-es-compendio-foundry/img/tokens/elemental_fire.webp",
+  "items": [],
+  "effects": [],
+  "folder": null,
+  "sort": 6000000,
+  "flags": {},
+  "system": {
+    "version": 4,
+    "basic": {
+      "level": 7,
+      "biography": ""
+    },
+    "pools": {
+      "health": {
+        "value": 35,
+        "max": 35
+      }
+    },
+    "combat": {
+      "damage": 9,
+      "armor": 0
+    },
+    "description": "",
+    "notes": "<p>Los djinn habitan en dimensiones invisibles más allá del universo visible. Al igual que las criaturas normales, los djinn son individuos, y pueden ser buenos, malos o despreocuparse de los destinos y las acciones de los demás.</p><p><strong>Motivación:</strong> Imprevisible</p><p><strong>Entorno:</strong> Prácticamente en cualquier lugar</p><p><strong>Salud:</strong> 35</p><p><strong>Daño que inflige:</strong> 9 puntos</p><p><strong>Movimiento:</strong> Corto; largo cuando vuela</p><p><strong>Ajustes:</strong> Nivel 8 para conocimiento de historia árabe</p><p><strong>Combate:</strong> Con un toque, un djinni puede deformar la carne de una víctima, infligiéndole daño. El djinni también puede utilizar una acción para enviar una \"ráfaga de PEM\" magitécnica que inutiliza todos los artefactos, máquinas y dispositivos mágicos menores dentro de un corto alcance durante un minuto. (Si el objeto forma parte del equipo de un personaje, éste puede evitar este resultado teniendo éxito en una tirada de Defensa por Velocidad). En lugar de inutilizar todos los dispositivos a su alcance, un djinni puede tomar el control de un objeto a su alcance durante un minuto, si procede.</p><p>Un djinni puede transformarse en un ser de humo y llamas como acción. Mientras está en esta forma, tiene +10 a la Armadura pero no puede atacar. Obtiene la capacidad de volar una larga distancia cada ronda y conserva la capacidad de comunicarse normalmente. La primera vez al día que un djinni vuelve a su forma física tras haberse convertido en humo, recupera 25 puntos de salud.</p><p>Algunos djinn tienen la capacidad de conceder deseos, y unos pocos están obligados a hacerlo gracias a un antiguo e inexplicable acuerdo con otros djinn. Los que conceden deseos los retuercen en contra de quién los pide, en especial si el deseo está mal redactado o hay múltiples formas de interpretarlo. El nivel del efecto concedido no es superior al nivel 7, según determine el DJ, que puede modificar el efecto del deseo en consecuencia. (Cuanto mayor sea el deseo, más probable será que el DJ limite su efecto).</p><p><strong>Interacción:</strong> Cuando un djinni interactúa con los personajes, es narcisista, seguro de su inmenso poder y poco propenso a dejar pasar desaires. Dicho esto, los personajes de rango bajo podrían negociar pacíficamente con uno, porque incluso los djinn tienen necesidades y deseos.</p><p><strong>Uso:</strong> Agentes de una potencia extranjera recuperaron una lámpara mágica de una antigua ruina árabe. Los PJs deben investigar si hay razones para alarmarse.</p><p><strong>Botín:</strong> La mayoría de los djinn llevan un par de Cyphers, y algunos tienen un artefacto mágico útil en combate.</p><blockquote><p><strong>Intromisión del DJ:</strong> Cuando un PJ es tocado por un djinni, en lugar de recibir daño, el PJ se convierte en humo y fuego y es enviado girando en una dirección aleatoria. Pierde su siguiente turno y vuelve a la normalidad a casi 90 m [300 pies] de donde estaba.</p></blockquote>",
+    "settings": {
+      "general": {
+        "initiativeBonus": 0,
+        "hideArchive": false
+      },
+      "equipment": {
+        "ammo": {
+          "active": false
+        },
+        "attacks": {
+          "active": false
+        },
+        "armor": {
+          "active": false
+        },
+        "cyphers": {
+          "active": false,
+          "label": ""
+        },
+        "artifacts": {
+          "active": false,
+          "label": ""
+        },
+        "oddities": {
+          "active": false,
+          "label": ""
+        },
+        "materials": {
+          "active": false,
+          "label": ""
+        }
+      },
+      "skills": {},
+      "abilities": {}
+    },
+    "teen": {
+      "pools": {},
+      "basic": {},
+      "settings": {}
+    }
+  },
+  "ownership": {
+    "default": 0,
+    "N1n5f3sdQOJFmoJe": 3
+  },
+  "prototypeToken": {
+    "name": "Djinni",
+    "displayName": 50,
+    "actorLink": false,
+    "width": 1,
+    "height": 1,
+    "lockRotation": false,
+    "rotation": 0,
+    "alpha": 1,
+    "light": {
+      "alpha": 0.5,
+      "angle": 360,
+      "bright": 0,
+      "coloration": 1,
+      "dim": 0,
+      "luminosity": 0.5,
+      "saturation": 0,
+      "contrast": 0,
+      "shadows": 0,
+      "animation": {
+        "speed": 5,
+        "intensity": 5,
+        "reverse": false,
+        "type": null
+      },
+      "darkness": {
+        "min": 0,
+        "max": 1
+      },
+      "attenuation": 0.5,
+      "color": null,
+      "negative": false,
+      "priority": 0
+    },
+    "disposition": -1,
+    "displayBars": 20,
+    "bar1": {
+      "attribute": "pools.health"
+    },
+    "bar2": {
+      "attribute": "basic.level"
+    },
+    "flags": {},
+    "randomImg": false,
+    "texture": {
+      "src": "modules/drsc-es-compendio-foundry/img/tokens/elemental_fire.webp",
+      "scaleX": 1,
+      "scaleY": 1,
+      "offsetX": 0,
+      "offsetY": 0,
+      "rotation": 0,
+      "tint": "#ffffff",
+      "anchorX": 0.5,
+      "anchorY": 0.5,
+      "fit": "contain",
+      "alphaThreshold": 0.75
+    },
+    "sight": {
+      "angle": 360,
+      "enabled": false,
+      "range": 0,
+      "brightness": 1,
+      "visionMode": "basic",
+      "color": null,
+      "attenuation": 0.1,
+      "saturation": 0,
+      "contrast": 0
+    },
+    "detectionModes": [],
+    "appendNumber": false,
+    "prependAdjective": false,
+    "hexagonalShape": 0,
+    "occludable": {
+      "radius": 0
+    },
+    "ring": {
+      "enabled": false,
+      "colors": {
+        "ring": null,
+        "background": null
+      },
+      "effects": 1,
+      "subject": {
+        "scale": 1,
+        "texture": null
+      }
+    }
+  },
+  "_stats": {
+    "systemId": "cyphersystem",
+    "systemVersion": "2.11.1",
+    "coreVersion": "12.331",
+    "createdTime": null,
+    "modifiedTime": 1744887151878,
+    "lastModifiedBy": "8a7UeBuE2Te4Qbf0",
+    "compendiumSource": null,
+    "duplicateSource": null
+  },
+  "_key": "!actors!D25NNlnriTPYwXvl"
+}

@@ -1,0 +1,165 @@
+{
+  "folder": null,
+  "name": "Fundido",
+  "type": "npc",
+  "img": "modules/drsc-es-compendio-foundry/img/tokens/humanoid_alien.webp",
+  "system": {
+    "version": 3,
+    "basic": {
+      "level": 4
+    },
+    "pools": {
+      "health": {
+        "value": 15,
+        "max": 15
+      }
+    },
+    "combat": {
+      "damage": 4,
+      "armor": 0
+    },
+    "description": "",
+    "notes": "<p>Los supervivientes dan por hecho que los fundidos son otra variedad de mutantes. Puede que sí, pero no son originarios de la Tierra. O, mejor dicho, no de esta Tierra. Los fundidos se filtraron desde el apocalipsis de un mundo paralelo, provocado por un desastre con un supercolisionador de alta energía. Docenas de líneas temporales distintas pero paralelas chocaron entre sí. Los pocos supervivientes eran seres fusionados compuestos de muchas versiones alternativas de la misma persona, todas todavía \"radiactivas\" con energía transdimensional latente.</p><p><strong>Motivación:</strong> Alivio de un dolor constante; absorber a más seres sapientes</p><p><strong>Entorno:</strong> Grupos de entre tres y cinco que vagan por las ruinas</p><p><strong>Salud:</strong> 15</p><p><strong>Daño que inflige:</strong> 4 puntos; consulta Combate</p><p><strong>Movimiento:</strong> Corto</p><p><strong>Ajustes:</strong> Nivel 5 para iniciativa y Defensa por Velocidad, porque ven un segundo en el futuro</p><p><strong>Combate:</strong> Los fundidos atacan con dos garras.</p><p>Si un fundido derrota a un enemigo, lo \"consume\" absorbiéndolo por completo en su cavidad corporal como acción, lo que le cura 10 puntos de salud y le da unas horas libres de dolor que le permiten despejar la mente.</p><p>Un fundido concreto también puede tener un rasgo asociado a la energía transdimensional con la que arde.</p><p><strong>Mejora de energía transdimensional</strong></p><table><thead><tr><th>d6</th><th>Efecto</th></tr></thead><tbody><tr><td>1</td><td>Fuerza mejorada: sus ataques infligen 6 puntos de daño (en lugar de 4)</td></tr><tr><td>2</td><td>Factor curativo: recupera 2 puntos de salud cada ronda</td></tr><tr><td>3</td><td>Mordisco: además de sus ataques con garras, hace un ataque de mordisco cada ronda que inflige 6 puntos de daño</td></tr><tr><td>4</td><td>Repulsión gravitatoria: vuela una larga distancia cada ronda</td></tr><tr><td>5</td><td>Inestabilidad dimensional: se teletransporta hasta una larga distancia antes o después de cada ataque</td></tr><tr><td>6</td><td>Explosión transdimensional: aproximadamente una vez por hora, emite energía transdimensional que llena un área corta adyacente; todas las criaturas de la zona sufren 6 puntos de @UUID[Compendium.drsc-es-compendio-foundry.cypher-journals.JournalEntry.mgiS3RdzS6b5sIPJ.JournalEntryPage.Bp8D4zn2J0CsrqaP#dano-ambiental]{daño ambiental} si fallan una tirada de Defensa por Vigor, porque partes de ellas se fusionan temporalmente con otras criaturas afectadas o con criaturas de dimensiones alternativas</td></tr></tbody></table><p><strong>Interacción:</strong> Unos pocos fundidos tienen momentos de lucidez, pero todos cargan con una angustia que nace de su estado fusionado. Desatan toda su furia contra quien sea y lo que sea que atrapen entre las ruinas, pero parecen especialmente empeñados en encontrar y absorber a científicos.</p><p><strong>Uso:</strong> Un grupo de fundidos busca unas instalaciones científicas que han sobrevivido e intenta consumir a todo el que esté cerca.</p><p><strong>Botín:</strong> Uno de cada tres fundidos puede llevar un Cypher manifiesto (en forma de tecnología militar de los tiempos de antes), como un @UUID[Compendium.drsc-es-compendio-foundry.cyphers.Item.KZ2X27pebWbEvQXQ]{refuerzo de armadura} o una @UUID[Compendium.drsc-es-compendio-foundry.cyphers.Item.hIxIA4943U1u3a9M]{detonación sónica}.</p>",
+    "settings": {
+      "general": {
+        "initiativeBonus": 0,
+        "hideArchive": false
+      },
+      "equipment": {
+        "ammo": {
+          "active": false
+        },
+        "attacks": {
+          "active": false
+        },
+        "armor": {
+          "active": false
+        },
+        "cyphers": {
+          "active": false,
+          "label": ""
+        },
+        "artifacts": {
+          "active": false,
+          "label": ""
+        },
+        "oddities": {
+          "active": false,
+          "label": ""
+        },
+        "materials": {
+          "active": false,
+          "label": ""
+        }
+      }
+    }
+  },
+  "prototypeToken": {
+    "name": "Fundido",
+    "displayName": 0,
+    "actorLink": false,
+    "appendNumber": false,
+    "prependAdjective": false,
+    "width": 1,
+    "height": 1,
+    "texture": {
+      "src": "modules/drsc-es-compendio-foundry/img/tokens/humanoid_alien.webp",
+      "anchorX": 0.5,
+      "anchorY": 0.5,
+      "offsetX": 0,
+      "offsetY": 0,
+      "fit": "contain",
+      "scaleX": 1,
+      "scaleY": 1,
+      "rotation": 0,
+      "tint": "#ffffff",
+      "alphaThreshold": 0.75
+    },
+    "hexagonalShape": 0,
+    "lockRotation": false,
+    "rotation": 0,
+    "alpha": 1,
+    "disposition": -1,
+    "displayBars": 0,
+    "bar1": {
+      "attribute": "pools.health"
+    },
+    "bar2": {
+      "attribute": "basic.level"
+    },
+    "light": {
+      "negative": false,
+      "priority": 0,
+      "alpha": 0.5,
+      "angle": 360,
+      "bright": 0,
+      "color": null,
+      "coloration": 1,
+      "dim": 0,
+      "attenuation": 0.5,
+      "luminosity": 0.5,
+      "saturation": 0,
+      "contrast": 0,
+      "shadows": 0,
+      "animation": {
+        "type": null,
+        "speed": 5,
+        "intensity": 5,
+        "reverse": false
+      },
+      "darkness": {
+        "min": 0,
+        "max": 1
+      }
+    },
+    "sight": {
+      "enabled": false,
+      "range": 0,
+      "angle": 360,
+      "visionMode": "basic",
+      "color": null,
+      "attenuation": 0.1,
+      "brightness": 0,
+      "saturation": 0,
+      "contrast": 0
+    },
+    "detectionModes": [],
+    "occludable": {
+      "radius": 0
+    },
+    "ring": {
+      "enabled": false,
+      "colors": {
+        "ring": null,
+        "background": null
+      },
+      "effects": 1,
+      "subject": {
+        "scale": 1,
+        "texture": null
+      }
+    },
+    "flags": {},
+    "randomImg": false
+  },
+  "items": [],
+  "effects": [],
+  "ownership": {
+    "default": 0,
+    "8a7UeBuE2Te4Qbf0": 3
+  },
+  "flags": {},
+  "_stats": {
+    "compendiumSource": null,
+    "duplicateSource": null,
+    "coreVersion": "12.331",
+    "systemId": "cyphersystem",
+    "systemVersion": "3.0.0",
+    "createdTime": 1725194686880,
+    "modifiedTime": 1744893041461,
+    "lastModifiedBy": "8a7UeBuE2Te4Qbf0"
+  },
+  "_id": "4P9cBcFUQ1znxpFX",
+  "sort": 200000,
+  "_key": "!actors!4P9cBcFUQ1znxpFX"
+}

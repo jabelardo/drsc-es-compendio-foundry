@@ -1,0 +1,44 @@
+{
+  "name": "La Llave de saber",
+  "type": "cypher",
+  "img": "systems/cyphersystem/icons/items/cypher.svg",
+  "system": {
+    "version": 2,
+    "description": "<p><strong>Nivel:</strong> 1d6 + 3</p><p><strong>Aspecto:</strong> Llave dorada manchada permanentemente de sangre</p><p><strong>Efecto:</strong> Cuando se usa para abrir una cerradura ( del nivel del Cypher o inferior), concede al usuario la oportunidad de hacer tres preguntas de sí o no sobre una persona, lugar o cosa. La llave responde lo mejor que puede y sabe, y no intenta mentir o engañar al usuario con su respuesta.</p><p>Después de usar la llave de esta forma, la sangre desaparece de su superficie y la llave se niega a abrir nada (o a hablar) nunca más.</p>",
+    "archived": false,
+    "favorite": false,
+    "basic": {
+      "level": "1d6+3",
+      "type": [
+        2,
+        1
+      ],
+      "identified": true
+    },
+    "settings": {
+      "general": {
+        "nameUnidentified": ""
+      }
+    }
+  },
+  "effects": [],
+  "flags": {},
+  "_stats": {
+    "systemId": "cyphersystem",
+    "systemVersion": "3.0.0",
+    "coreVersion": "12.330",
+    "createdTime": 1685278310243,
+    "modifiedTime": 1723474151892,
+    "lastModifiedBy": "8a7UeBuE2Te4Qbf0",
+    "compendiumSource": null,
+    "duplicateSource": null
+  },
+  "_id": "fcrubEnI1jyU5pZJ",
+  "folder": null,
+  "sort": 0,
+  "ownership": {
+    "default": 0,
+    "yThCrv1jSfPXOC2U": 3
+  },
+  "_key": "!items!fcrubEnI1jyU5pZJ"
+}

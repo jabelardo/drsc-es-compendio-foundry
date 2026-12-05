@@ -1,0 +1,41 @@
+{
+  "name": "Canoa de piedra",
+  "type": "artifact",
+  "img": "systems/cyphersystem/icons/items/artifact.svg",
+  "system": {
+    "version": 2,
+    "description": "<p><strong>Nivel:</strong> 1d6 + 3</p><p><strong>Aspecto:</strong> Guijarro gris brillante, lo bastante pequeño para caber en un bolsillo</p><p><strong>Efecto:</strong> Cuando se activa, se transforma en una canoa que puede transportar un número de seres (y su equipo) igual al nivel del artefacto. La canoa dura un día y luego vuelve a transformarse en un guijarro.</p><p><strong>Agotamiento:</strong> 1 en 1d6 (comprobar cada uso)</p>",
+    "archived": false,
+    "favorite": false,
+    "basic": {
+      "level": "1d6+3",
+      "depletion": "1 en [[/r d6]]",
+      "identified": true
+    },
+    "settings": {
+      "general": {
+        "nameUnidentified": ""
+      }
+    }
+  },
+  "effects": [],
+  "flags": {},
+  "_stats": {
+    "systemId": "cyphersystem",
+    "systemVersion": "2.6.0",
+    "coreVersion": "12.328",
+    "createdTime": 1685301523827,
+    "modifiedTime": 1685302332336,
+    "lastModifiedBy": "yThCrv1jSfPXOC2U",
+    "compendiumSource": null,
+    "duplicateSource": null
+  },
+  "_id": "GRED3fIiELUeMaA5",
+  "folder": null,
+  "sort": 0,
+  "ownership": {
+    "default": 0,
+    "yThCrv1jSfPXOC2U": 3
+  },
+  "_key": "!items!GRED3fIiELUeMaA5"
+}

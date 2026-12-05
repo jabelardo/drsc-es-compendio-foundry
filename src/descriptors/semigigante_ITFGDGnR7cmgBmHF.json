@@ -1,0 +1,41 @@
+{
+  "name": "Semigigante",
+  "_id": "ITFGDGnR7cmgBmHF",
+  "folder": null,
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {},
+  "categories": [],
+  "_key": "!journal!ITFGDGnR7cmgBmHF",
+  "pages": [
+    {
+      "name": "Semigigante",
+      "type": "text",
+      "_id": "w9gmKXBG4mbX5pyH",
+      "sort": 0,
+      "title": {
+        "show": true,
+        "level": 1
+      },
+      "image": {},
+      "text": {
+        "format": 1,
+        "content": "<p>@descriptor</p><p>@UUID[Compendium.drsc-es-compendio-foundry.cypher-journals.JournalEntry.cTUDJ0NHtBbsccEs.JournalEntryPage.Q7POefaHzHX1U0Dj#semigigante-[half-giant]]{Semigigante}</p><p>Mides al menos 4 metros [12 pies] de altura y sobresales por encima de todos los que te rodean. Tanto si eres un gigante de pura cepa como si sólo tienes la herencia de tus grandes antepasados, eres enorme. Siempre has sido grande para tu edad, pero sólo se convirtió en un problema cuando llegaste a la pubertad y superaste los 2 metros [7 pies] de altura, y seguiste creciendo desde entonces.</p><p>Obtienes las siguientes características:</p><p><strong>Duro:</strong> +4 a tu Reserva de Vigor.</p><p><strong>Masa y Fuerza:</strong> Infliges +1 punto de daño con tus ataques melé y ataques con armas arrojadizas.</p><p><strong>Rompedor:</strong> Se alivian las tareas relacionadas con la rotura de objetos aplastándolos.</p><p><strong>Incapacidad:</strong> Eres demasiado grande para realizar cosas normales. Las tareas relacionadas con iniciativa, sigilo y manipulación fina de cualquier tipo (como la apertura de cerraduras o las tareas de reparación) se ven obstaculizadas.</p><p><strong>Equipo adicional:</strong> Tienes un arma pesada de tu elección.</p><p><strong>Vínculo con la aventura inicial:</strong> De la siguiente lista, elige cómo te involucraste en la primera aventura.</p><p>1. Has sacado a los PJs de un profundo agujero en el que habían caído mientras exploraban.</p><p>2. Fuiste el guía de los PJs en la tierra de los gigantes y te quedaste con ellos después.</p><p>3. Los PJs te ayudaron a escapar de un reino inferior donde otros gigantes fueron encarcelados por los dioses.</p><p>4. Has evitado que los PJs sean descubiertos escondiéndolos detrás de tu bulto cuando estaban huyendo.</p><p>@might +4</p>",
+        "markdown": ""
+      },
+      "video": {
+        "controls": true,
+        "volume": 0.5
+      },
+      "src": null,
+      "system": {},
+      "ownership": {
+        "default": -1
+      },
+      "flags": {},
+      "_key": "!journal.pages!ITFGDGnR7cmgBmHF.w9gmKXBG4mbX5pyH"
+    }
+  ]
+}

@@ -1,0 +1,41 @@
+{
+  "name": "Repulsivo",
+  "_id": "0LUod8qatVqcSnS8",
+  "folder": null,
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {},
+  "categories": [],
+  "_key": "!journal!0LUod8qatVqcSnS8",
+  "pages": [
+    {
+      "name": "Repulsivo",
+      "type": "text",
+      "_id": "SllUEJpzSaiEWD05",
+      "sort": 0,
+      "title": {
+        "show": true,
+        "level": 1
+      },
+      "image": {},
+      "text": {
+        "format": 1,
+        "content": "<p>@descriptor</p><p>@UUID[Compendium.drsc-es-compendio-foundry.cypher-journals.JournalEntry.6Ql7mKUBM7evgCNf.JournalEntryPage.adiDLAV658nf73eW]{Repulsivo}</p><p>Eres físicamente repugnante para casi cualquier estándar humano. Puede que hayas tenido un accidente grave, una mutación perjudicial o simplemente mala suerte genética, pero eres incontrovertiblemente feo.</p><p>Sin embargo, has compensado con creces tu aspecto de otras maneras. Como tienes que ocultar tu aspecto, eres excelente pasando desapercibido o disfrazándote. Pero quizá lo más importante es que, al estar condenado al ostracismo mientras los demás socializaban, te tomaste tu tiempo para desarrollarte como mejor te pareciera: te hiciste fuerte o rápido, o perfeccionaste tu mente.</p><p>Obtienes las siguientes características:</p><ul><li><p><strong>Versátil:</strong> obtienes 4 puntos adicionales para repartir entre tus Reservas de atributo.</p></li><li><p><strong>Habilidad:</strong> Eres competente en la intimidación y cualquier otra interacción basada en el miedo, si muestras tu verdadera cara.</p></li><li><p><strong>Habilidad:</strong> Eres competente en las tareas de disfraz y sigilo.</p></li><li><p><strong>Incapacidad:</strong> Todas las tareas relacionadas con la interacción social agradable se ven obstaculizadas.</p></li><li><p><strong>Vínculo con la aventura inicial:</strong> De la siguiente lista, elige cómo te involucraste en la primera aventura.</p></li></ul><ol><li>Uno de los otros PJs se acercó a ti mientras estabas disfrazado, reclutándote mientras creías que eras otra persona.</li><li>Mientras merodeabas, escuchaste los planes de los otros PJs y te diste cuenta de que querías participar.</li><li>Uno de los otros PJs te invitó, pero te preguntas si fue por lástima.</li><li>Te abriste paso con intimidación y fanfarronería.</li></ol>",
+        "markdown": ""
+      },
+      "video": {
+        "controls": true,
+        "volume": 0.5
+      },
+      "src": null,
+      "system": {},
+      "ownership": {
+        "default": -1
+      },
+      "flags": {},
+      "_key": "!journal.pages!0LUod8qatVqcSnS8.SllUEJpzSaiEWD05"
+    }
+  ]
+}

@@ -1,0 +1,44 @@
+{
+  "name": "Polvo de vida",
+  "type": "cypher",
+  "img": "systems/cyphersystem/icons/items/cypher.svg",
+  "system": {
+    "version": 2,
+    "description": "<p><strong>Nivel:</strong> 1d6 + 3</p><p><strong>Aspecto:</strong> Polvo que se lleva en una caja de pimienta</p><p><strong>Efecto:</strong> Al rociar un objeto inanimado, el polvo le da vida. El objeto no cambia en nada: un pequeño gato de cristal sigue siendo un pequeño gato de cristal, salvo que ahora está vivo. El objeto vivo actúa como una criatura de nivel 2 con mente propia. Aunque tiene una afinidad u obligación con el que le dio vida, no obedece órdenes.</p><blockquote><p>Los objetos animados por el polvo de la vida deben tener atributos que representen su forma y naturaleza. Por ejemplo, un soldadito de plomo traído a la vida probablemente tenga Armadura 1 y tal vez un arma ligera, mientras que un conejo de peluche podría ser de nivel 3 en defensa por Velocidad, esconderse y escabullirse.</p></blockquote><blockquote><p><strong>Nota del editor:</strong> Instrucciones del <em>Increíble Polvo de la Vida del Dr. Pipt</em>:</p><ol><li>Espolvorea ligeramente una dosis sobre el objeto inmóvil al que quieras dar vida.</li><li>Levanta la mano izquierda, con el meñique hacia arriba, y di <em>«¡Weaugh!»</em>.</li><li>Levanta la mano derecha, con el pulgar hacia arriba, y di <em>«¡Teaugh!»</em>.</li><li>Levanta las dos manos, con los dedos y los pulgares bien separados, y di <em>«¡Peaugh!»</em>.</li><li>¡Intenta mantener una actitud positiva!</li></ol></blockquote>",
+    "archived": false,
+    "favorite": false,
+    "basic": {
+      "level": "1d6+3",
+      "type": [
+        2,
+        1
+      ],
+      "identified": true
+    },
+    "settings": {
+      "general": {
+        "nameUnidentified": ""
+      }
+    }
+  },
+  "effects": [],
+  "flags": {},
+  "_stats": {
+    "systemId": "cyphersystem",
+    "systemVersion": "3.0.0",
+    "coreVersion": "12.330",
+    "createdTime": 1685279500447,
+    "modifiedTime": 1723474150620,
+    "lastModifiedBy": "8a7UeBuE2Te4Qbf0",
+    "compendiumSource": null,
+    "duplicateSource": null
+  },
+  "_id": "FaZpmC7t8bzlAS0u",
+  "folder": null,
+  "sort": 0,
+  "ownership": {
+    "default": 0,
+    "yThCrv1jSfPXOC2U": 3
+  },
+  "_key": "!items!FaZpmC7t8bzlAS0u"
+}

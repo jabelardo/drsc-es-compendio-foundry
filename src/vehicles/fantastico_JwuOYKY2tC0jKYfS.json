@@ -1,0 +1,20 @@
+{
+  "name": "Fantástico",
+  "sorting": "a",
+  "folder": null,
+  "type": "Actor",
+  "_id": "JwuOYKY2tC0jKYfS",
+  "sort": 400000,
+  "color": null,
+  "flags": {},
+  "_stats": {
+    "systemId": "cyphersystem",
+    "systemVersion": "2.6.2",
+    "coreVersion": "11.299",
+    "createdTime": null,
+    "modifiedTime": 1685562728016,
+    "lastModifiedBy": "7luxagQiisUFvSQn"
+  },
+  "_key": "!folders!JwuOYKY2tC0jKYfS",
+  "img": null
+}

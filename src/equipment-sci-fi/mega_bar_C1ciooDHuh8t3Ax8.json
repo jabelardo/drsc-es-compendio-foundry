@@ -1,0 +1,40 @@
+{
+  "name": "Mega bar",
+  "type": "equipment",
+  "img": "systems/cyphersystem/icons/items/equipment.svg",
+  "system": {
+    "version": 2,
+    "description": "<p>Como las @UUID[Compendium.drsc-es-compendio-foundry.equipment-sci-fi.LyUOH2V2zQqlIcgG]{raciones de viaje (1 día)}, pero la barra proporciona suficiente nutrición para un día de comida o una tirada gratis de recuperación.</p>",
+    "archived": false,
+    "favorite": false,
+    "basic": {
+      "level": 3,
+      "quantity": 1
+    },
+    "settings": {
+      "general": {
+        "sorting": "Equipment"
+      }
+    }
+  },
+  "effects": [],
+  "flags": {},
+  "_stats": {
+    "systemId": "cyphersystem",
+    "systemVersion": "2.6.2",
+    "coreVersion": "12.328",
+    "createdTime": 1676540421816,
+    "modifiedTime": 1686393986579,
+    "lastModifiedBy": "ZyqFG5NpQtVrpwj7",
+    "compendiumSource": null,
+    "duplicateSource": null
+  },
+  "_id": "C1ciooDHuh8t3Ax8",
+  "folder": "40FMwVrL57gMPm5j",
+  "sort": 3500000,
+  "ownership": {
+    "default": 0,
+    "yThCrv1jSfPXOC2U": 3
+  },
+  "_key": "!items!C1ciooDHuh8t3Ax8"
+}

@@ -1,0 +1,48 @@
+{
+  "name": "Barco instantáneo",
+  "type": "cypher",
+  "img": "systems/cyphersystem/icons/items/cypher.svg",
+  "system": {
+    "version": 2,
+    "description": "<p><strong>Nivel:</strong> 1d6 + 2</p><p><strong>Efecto:</strong> Crea o se transforma en un pequeño velero que puede transportar hasta ocho personas. El usuario u otros personajes deben remar, dirigir y navegar el barco de forma normal. A nivel de Cypher 5 y superior, el barco concede un recurso en todas las tareas relacionadas con su movimiento, y a nivel de Cypher 7 y superior, el barco puede moverse una corta distancia cada ronda por su propia fuerza. El barco dura un día, tras el cual desaparece.</p>",
+    "archived": false,
+    "favorite": false,
+    "basic": {
+      "level": "1d6+2",
+      "type": [
+        2,
+        1
+      ],
+      "identified": true
+    },
+    "settings": {
+      "general": {
+        "nameUnidentified": ""
+      }
+    }
+  },
+  "effects": [],
+  "flags": {
+    "core": {
+      "sourceId": "Item.maBLgVh0syYE86pC"
+    }
+  },
+  "_stats": {
+    "systemId": "cyphersystem",
+    "systemVersion": "3.0.0",
+    "coreVersion": "12.330",
+    "createdTime": 1676300184371,
+    "modifiedTime": 1723469535846,
+    "lastModifiedBy": "8a7UeBuE2Te4Qbf0",
+    "compendiumSource": "Item.maBLgVh0syYE86pC",
+    "duplicateSource": null
+  },
+  "_id": "qrFpWE49JYEcwfZt",
+  "folder": null,
+  "sort": 0,
+  "ownership": {
+    "default": 0,
+    "yThCrv1jSfPXOC2U": 3
+  },
+  "_key": "!items!qrFpWE49JYEcwfZt"
+}

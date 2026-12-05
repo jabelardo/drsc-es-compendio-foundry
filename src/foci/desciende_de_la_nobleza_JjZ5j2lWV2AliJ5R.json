@@ -1,0 +1,41 @@
+{
+  "name": "Desciende de la nobleza",
+  "_id": "JjZ5j2lWV2AliJ5R",
+  "folder": null,
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {},
+  "categories": [],
+  "_key": "!journal!JjZ5j2lWV2AliJ5R",
+  "pages": [
+    {
+      "name": "Desciende de la nobleza",
+      "type": "text",
+      "_id": "HKOE61bRe9o6eR8w",
+      "sort": 0,
+      "title": {
+        "show": true,
+        "level": 1
+      },
+      "image": {},
+      "text": {
+        "format": 1,
+        "content": "<p>@focus</p><p>@UUID[Compendium.drsc-es-compendio-foundry.cypher-journals.JournalEntry.HU5p27cbP2MeMvJY.JournalEntryPage.KsamQKFXE1IhrxgR]{Desciende de la nobleza}</p><p>Descendiente de la riqueza y el poder, eres portador de un título nobiliario y de las habilidades otorgadas por una educación privilegiada.</p><p><strong>Opción de intercambio de tipo:</strong> @UUID[Compendium.drsc-es-compendio-foundry.abilities.Item.S2OZtm12S2YvxD7H]{Séquito}</p><p>@ability @Compendium[drsc-es-compendio-foundry.abilities.xMRRfjFF0POkxyea] @tier 1</p><p>@ability @Compendium[drsc-es-compendio-foundry.abilities.A8CGMbLGsJ3AHKMP] @tier 2</p><p>Elige uno de:</p><p>@ability @Compendium[drsc-es-compendio-foundry.abilities.zTsjsWVgzjQzl2MW] @tier 3</p><p>@ability @Compendium[drsc-es-compendio-foundry.abilities.AAUqaiWxC5V4e1VH] @tier 3</p><p>@ability @Compendium[drsc-es-compendio-foundry.abilities.ETGBAqAc1ApFH5cx] @tier 4</p><p>@ability @Compendium[drsc-es-compendio-foundry.abilities.T5tn7zItPyaRcYNC] @tier 5</p><p>Elige uno de:</p><p>@ability @Compendium[drsc-es-compendio-foundry.abilities.Eez3uExkDA20XJg3] @tier 6</p><p>@ability @Compendium[drsc-es-compendio-foundry.abilities.qbXP6HlN56bPt7cq] @tier 6</p>",
+        "markdown": ""
+      },
+      "video": {
+        "controls": true,
+        "volume": 0.5
+      },
+      "src": null,
+      "system": {},
+      "ownership": {
+        "default": -1
+      },
+      "flags": {},
+      "_key": "!journal.pages!JjZ5j2lWV2AliJ5R.HKOE61bRe9o6eR8w"
+    }
+  ]
+}

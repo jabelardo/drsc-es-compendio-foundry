@@ -1,0 +1,59 @@
+{
+  "name": "Monocuerno",
+  "type": "cypher",
+  "img": "systems/cyphersystem/icons/items/cypher.svg",
+  "effects": [],
+  "folder": null,
+  "sort": 0,
+  "flags": {},
+  "_id": "adjHowuCfAqznUtV",
+  "system": {
+    "version": 2,
+    "description": "<p><strong>Nivel:</strong> 1d6 + 3</p><p><strong>Efecto:</strong> El usuario obtiene un cuerno en el centro de su frente. El cuerno es mortalmente afilado y fuerte, y desciende en espiral hasta una base sólida donde se fusiona con su carne y sus huesos. El usuario es especialista en realizar ataques melé con el cuerno, que se considera un arma media. El cuerno dura un número de horas igual al nivel del Cypher.</p><blockquote><p>A veces, un Cypher monocuerno cubre al usuario con un fino brillo de material negro similar a la piel, que disfraza su identidad pero no interfiere con sus sentidos.</p></blockquote>",
+    "archived": false,
+    "favorite": false,
+    "basic": {
+      "level": "1d6 + 3",
+      "type": [
+        2,
+        1
+      ],
+      "identified": true
+    },
+    "settings": {
+      "general": {
+        "nameUnidentified": ""
+      }
+    },
+    "rollButton": {
+      "pool": "Pool",
+      "skill": "Practiced",
+      "assets": 0,
+      "effort1": 0,
+      "effort2": 0,
+      "effort3": 0,
+      "stepModifier": "eased",
+      "additionalSteps": 0,
+      "additionalCost": 0,
+      "damage": 0,
+      "damagePerLOE": 3,
+      "teen": "",
+      "bonus": 0
+    }
+  },
+  "ownership": {
+    "default": 0,
+    "k2TkElLx959B0lm5": 3
+  },
+  "_stats": {
+    "systemId": "cyphersystem",
+    "systemVersion": "3.0.0",
+    "coreVersion": "12.330",
+    "createdTime": null,
+    "modifiedTime": 1723462370704,
+    "lastModifiedBy": "8a7UeBuE2Te4Qbf0",
+    "compendiumSource": null,
+    "duplicateSource": null
+  },
+  "_key": "!items!adjHowuCfAqznUtV"
+}

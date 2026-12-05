@@ -1,0 +1,68 @@
+{
+  "_id": "kZ3LhhYZKrcnBplY",
+  "name": "Maestro artista",
+  "type": "ability",
+  "img": "systems/cyphersystem/icons/items/ability.svg",
+  "effects": [],
+  "folder": null,
+  "sort": 0,
+  "flags": {
+    "core": {
+      "sourceId": "Compendium.drsc-es-compendio-foundry.abilities.kZ3LhhYZKrcnBplY"
+    }
+  },
+  "system": {
+    "version": 2,
+    "description": "<p>Tu capacidad de @UUID[Compendium.drsc-es-compendio-foundry.abilities.Item.DLxDL49VjUEMAjxZ]{Inspirar alivio} funciona con mayor eficacia, aliviando las tareas de tus amigos en dos grados en lugar de uno. Capacitador.</p><blockquote><p><strong>Nota del editor:</strong> El CSRD corrige una errata del reglamento del Sistema Cypher en la capacidad @UUID[Compendium.drsc-es-compendio-foundry.abilities.Item.kZ3LhhYZKrcnBplY]{Maestro artista}, que vinculaba sus efectos a la capacidad @UUID[Compendium.drsc-es-compendio-foundry.abilities.Item.oilgQ4oM02Pa0eNp]{Inspiración} en lugar de a @UUID[Compendium.drsc-es-compendio-foundry.abilities.Item.DLxDL49VjUEMAjxZ]{Inspirar alivio}. La corrección también aparece en las ediciones de lujo del reglamento del Sistema Cypher.</p></blockquote>",
+    "archived": false,
+    "favorite": false,
+    "settings": {
+      "rollButton": {
+        "pool": "Pool",
+        "skill": "Practiced",
+        "assets": "0",
+        "effort1": "0",
+        "effort2": "0",
+        "effort3": "0",
+        "stepModifier": "eased",
+        "additionalSteps": 0,
+        "additionalCost": 0,
+        "damage": 0,
+        "damagePerLOE": 3,
+        "teen": "",
+        "bonus": 0,
+        "macroUuid": "",
+        "macroExecuteAsGM": false
+      },
+      "general": {
+        "sorting": "Ability",
+        "spellTier": "low",
+        "unmaskedForm": "Mask"
+      },
+      "linkedItems": {
+        "ability": "",
+        "attack": "",
+        "skill": ""
+      }
+    },
+    "basic": {
+      "cost": "0",
+      "pool": "Pool"
+    }
+  },
+  "ownership": {
+    "default": 0,
+    "k2TkElLx959B0lm5": 3
+  },
+  "_stats": {
+    "systemId": "cyphersystem",
+    "systemVersion": "2.5.0",
+    "coreVersion": "12.328",
+    "createdTime": null,
+    "modifiedTime": 1681932264946,
+    "lastModifiedBy": "yThCrv1jSfPXOC2U",
+    "compendiumSource": "Compendium.drsc-es-compendio-foundry.abilities.kZ3LhhYZKrcnBplY",
+    "duplicateSource": null
+  },
+  "_key": "!items!kZ3LhhYZKrcnBplY"
+}

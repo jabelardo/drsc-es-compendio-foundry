@@ -1,0 +1,41 @@
+{
+  "name": "Se yergue como un bastión",
+  "_id": "NFOppipot71tkjGW",
+  "folder": null,
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {},
+  "categories": [],
+  "_key": "!journal!NFOppipot71tkjGW",
+  "pages": [
+    {
+      "name": "Se yergue como un bastión",
+      "type": "text",
+      "_id": "sZQns1N08RlQAZrq",
+      "sort": 0,
+      "title": {
+        "show": true,
+        "level": 1
+      },
+      "image": {},
+      "text": {
+        "format": 1,
+        "content": "<p>@focus</p><p>@UUID[Compendium.drsc-es-compendio-foundry.cypher-journals.JournalEntry.HU5p27cbP2MeMvJY.JournalEntryPage.aTO4PqCvpqYfblin]{Se yergue como un bastión}</p><p>Tu armadura, junto a tu tamaño, fuerza, increíble entrenamiento o mejoras mecánicas, hace que sea difícil moverte o herirte.</p><blockquote><p>Algunos PJs de este rasgo pueden ser ya expertos en armaduras. Pueden elegir una habilidad de rango 1 diferente en lugar de @UUID[Compendium.drsc-es-compendio-foundry.abilities.Item.o2ZDoteWQsFsqTJr]{Práctica en armaduras}.</p></blockquote><p>@ability @Compendium[drsc-es-compendio-foundry.abilities.o2ZDoteWQsFsqTJr] @tier 1</p><p>@ability @Compendium[drsc-es-compendio-foundry.abilities.GlXd4oFI9Fqq3rAX] @tier 1</p><p>@ability @Compendium[drsc-es-compendio-foundry.abilities.mmg9XLzvfbP4ESGO] @tier 2</p><p>@ability @Compendium[drsc-es-compendio-foundry.abilities.27EOrq94WxqgBbWQ] @tier 3</p><p>Elige uno de:</p><p>@ability @Compendium[drsc-es-compendio-foundry.abilities.R9KnCCvGoEHvV1p0] @tier 3</p><p>@ability @Compendium[drsc-es-compendio-foundry.abilities.yl2zo179wXZW5Xxc] @tier 3</p><p>@ability @Compendium[drsc-es-compendio-foundry.abilities.YeOtzG5ksxonD5RS] @tier 4</p><p>@ability @Compendium[drsc-es-compendio-foundry.abilities.VsAP4JEe7W5gaGaG] @tier 5</p><p>@ability @Compendium[drsc-es-compendio-foundry.abilities.4k5JFV78A5SiPjFo] @tier 5</p><p>Elige uno de:</p><p>@ability @Compendium[drsc-es-compendio-foundry.abilities.58CLKxSLgaT6W6Cj] @tier 6</p><p>@ability @Compendium[drsc-es-compendio-foundry.abilities.NKvNEjx64CcS3l13] @tier 6</p>",
+        "markdown": ""
+      },
+      "video": {
+        "controls": true,
+        "volume": 0.5
+      },
+      "src": null,
+      "system": {},
+      "ownership": {
+        "default": -1
+      },
+      "flags": {},
+      "_key": "!journal.pages!NFOppipot71tkjGW.sZQns1N08RlQAZrq"
+    }
+  ]
+}

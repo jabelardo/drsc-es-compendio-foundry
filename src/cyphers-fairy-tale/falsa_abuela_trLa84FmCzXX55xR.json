@@ -1,0 +1,44 @@
+{
+  "name": "Falsa abuela",
+  "type": "cypher",
+  "img": "systems/cyphersystem/icons/items/cypher.svg",
+  "system": {
+    "version": 2,
+    "description": "<p><strong>Nivel:</strong> 1d6 + 2</p><p><strong>Aspecto:</strong> Par de gafas con montura de alambre</p><p><strong>Efecto:</strong> Mientras lleva las gafas, el usuario designa a una criatura viva que puede ver. Durante los siguientes diez minutos por nivel del Cypher, el usuario se disfraza de alguien que la criatura designada conoce bien. El usuario no tiene nada que decir sobre quién es esa persona, pero mientras el disfraz está activo, todas las interacciones con la criatura designada se alivian en dos grados. El usuario puede quitarse las gafas para volver a parecerse a sí mismo antes de que finalice la duración.</p>",
+    "archived": false,
+    "favorite": false,
+    "basic": {
+      "level": "1d6+2",
+      "type": [
+        2,
+        1
+      ],
+      "identified": true
+    },
+    "settings": {
+      "general": {
+        "nameUnidentified": ""
+      }
+    }
+  },
+  "effects": [],
+  "flags": {},
+  "_stats": {
+    "systemId": "cyphersystem",
+    "systemVersion": "3.0.0",
+    "coreVersion": "12.330",
+    "createdTime": 1685277421734,
+    "modifiedTime": 1723474152164,
+    "lastModifiedBy": "8a7UeBuE2Te4Qbf0",
+    "compendiumSource": null,
+    "duplicateSource": null
+  },
+  "_id": "trLa84FmCzXX55xR",
+  "folder": null,
+  "sort": 0,
+  "ownership": {
+    "default": 0,
+    "yThCrv1jSfPXOC2U": 3
+  },
+  "_key": "!items!trLa84FmCzXX55xR"
+}

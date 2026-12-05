@@ -1,0 +1,41 @@
+{
+  "name": "Cinta americana",
+  "type": "equipment",
+  "img": "systems/cyphersystem/icons/items/equipment.svg",
+  "effects": [],
+  "folder": "EK1ev0rOw0OymxpV",
+  "flags": {},
+  "system": {
+    "version": 2,
+    "description": "<p>La herramienta adecuada para el trabajo proporciona un recurso en las tareas de reparación y fabricación; cuenta como una carga de chatarra de construcción.</p>",
+    "archived": false,
+    "favorite": false,
+    "basic": {
+      "level": null,
+      "quantity": 1
+    },
+    "settings": {
+      "general": {
+        "sorting": "Equipment"
+      }
+    }
+  },
+  "ownership": {
+    "default": 0,
+    "k2TkElLx959B0lm5": 3,
+    "8a7UeBuE2Te4Qbf0": 3
+  },
+  "_stats": {
+    "compendiumSource": null,
+    "duplicateSource": null,
+    "coreVersion": "12.330",
+    "systemId": "cyphersystem",
+    "systemVersion": "3.0.0",
+    "createdTime": 1723554343115,
+    "modifiedTime": 1723561832932,
+    "lastModifiedBy": "8a7UeBuE2Te4Qbf0"
+  },
+  "_id": "GtPGWLJgZII11uDE",
+  "sort": 3100000,
+  "_key": "!items!GtPGWLJgZII11uDE"
+}

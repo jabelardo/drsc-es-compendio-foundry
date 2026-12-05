@@ -1,0 +1,59 @@
+{
+  "name": "Veneno (emoción)",
+  "type": "cypher",
+  "img": "systems/cyphersystem/icons/items/cypher.svg",
+  "effects": [],
+  "folder": null,
+  "sort": 0,
+  "flags": {},
+  "_id": "I1UIJPrkDAtfdvkn",
+  "system": {
+    "version": 2,
+    "description": "<p><strong>Nivel:</strong> 1d6 + 2</p><p><strong>Efecto:</strong> La víctima siente una emoción específica durante una hora. Tira un d100 para determinar la emoción.</p><blockquote><p>La mayoría de los venenos no se consideran Cyphers, salvo algunos que son únicos.</p></blockquote><table><thead></thead><tbody><tr><td>01-20</td><td>Ira. Es probable que ataque a cualquiera que esté en desacuerdo con él. Es muy difícil interactuar con él; todas las acciones de este tipo se ven obstaculizadas por dos grados.</td></tr><tr><td>21-40</td><td>Miedo. Huye aterrorizado durante un minuto cuando se ve amenazado.</td></tr><tr><td>41-60</td><td>Lujuria. No puede concentrarse en ninguna actividad no sexual.</td></tr><tr><td>61-75</td><td>Tristeza. Todas las tareas se ven obstaculizadas.</td></tr><tr><td>76-85</td><td>Complacencia. No tiene motivación. Todas las tareas se ven obstaculizadas por dos grados.</td></tr><tr><td>86-95</td><td>Alegría. Es fácil interactuar de forma agradable; todas las tareas de interacción agradables se ven aliviadas.</td></tr><tr><td>96-00</td><td>Amor. Mucho más fácil de interactuar; todas las tareas de interacción se alivian en dos grados, pero es probable que haya un apego temporal.</td></tr></tbody></table>",
+    "archived": false,
+    "favorite": false,
+    "basic": {
+      "level": "1d6 + 2",
+      "type": [
+        2,
+        0
+      ],
+      "identified": true
+    },
+    "settings": {
+      "general": {
+        "nameUnidentified": ""
+      }
+    },
+    "rollButton": {
+      "pool": "Pool",
+      "skill": "Practiced",
+      "assets": 0,
+      "effort1": 0,
+      "effort2": 0,
+      "effort3": 0,
+      "stepModifier": "eased",
+      "additionalSteps": 0,
+      "additionalCost": 0,
+      "damage": 0,
+      "damagePerLOE": 3,
+      "teen": "",
+      "bonus": 0
+    }
+  },
+  "ownership": {
+    "default": 0,
+    "k2TkElLx959B0lm5": 3
+  },
+  "_stats": {
+    "systemId": "cyphersystem",
+    "systemVersion": "3.0.0",
+    "coreVersion": "12.330",
+    "createdTime": null,
+    "modifiedTime": 1723472498759,
+    "lastModifiedBy": "8a7UeBuE2Te4Qbf0",
+    "compendiumSource": null,
+    "duplicateSource": null
+  },
+  "_key": "!items!I1UIJPrkDAtfdvkn"
+}

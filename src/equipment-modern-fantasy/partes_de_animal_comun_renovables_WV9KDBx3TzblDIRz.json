@@ -1,0 +1,39 @@
+{
+  "folder": "gRGfwO5l3ZgDNuSu",
+  "name": "Partes de animal común, renovables",
+  "type": "material",
+  "img": "systems/cyphersystem/icons/items/material.svg",
+  "system": {
+    "version": 2,
+    "description": "<p>Partes de un pollo, una vaca o un atún.</p><blockquote><p>Las partes animales renovables pueden obtenerse de forma humanitaria sin dañar al animal, como la sangre, el pelaje, las plumas mudadas o la leche.</p></blockquote>",
+    "archived": false,
+    "favorite": false,
+    "basic": {
+      "level": null,
+      "quantity": 1
+    },
+    "price": {
+      "category": "inexpensive",
+      "priceTag": ""
+    }
+  },
+  "effects": [],
+  "flags": {},
+  "_stats": {
+    "compendiumSource": null,
+    "duplicateSource": null,
+    "coreVersion": "12.331",
+    "systemId": "cyphersystem",
+    "systemVersion": "3.2.1",
+    "createdTime": 1744831691872,
+    "modifiedTime": 1744831824274,
+    "lastModifiedBy": "8a7UeBuE2Te4Qbf0"
+  },
+  "_id": "WV9KDBx3TzblDIRz",
+  "sort": 7900000,
+  "ownership": {
+    "default": 0,
+    "8a7UeBuE2Te4Qbf0": 3
+  },
+  "_key": "!items!WV9KDBx3TzblDIRz"
+}

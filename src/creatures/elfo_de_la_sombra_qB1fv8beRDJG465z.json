@@ -1,0 +1,172 @@
+{
+  "_id": "qB1fv8beRDJG465z",
+  "name": "Elfo de la sombra",
+  "type": "npc",
+  "img": "modules/drsc-es-compendio-foundry/img/tokens/humanoid_magical.webp",
+  "items": [],
+  "effects": [],
+  "folder": null,
+  "sort": 15200000,
+  "flags": {},
+  "system": {
+    "version": 4,
+    "basic": {
+      "level": 4
+    },
+    "pools": {
+      "health": {
+        "value": 15,
+        "max": 15
+      }
+    },
+    "combat": {
+      "damage": 5,
+      "armor": 1
+    },
+    "description": "",
+    "notes": "<p>Los elfos que se desvanecieron de la superficie para escapar de la justicia de sus primos feéricos por crímenes incontables se denominan a veces elfos de la sombra, elfos oscuros o simplemente trow. Se supone que los elfos de la sombra huyeron a nuevos reinos en las profundidades de la tierra y, de hecho, las rutas que llevan a sus verdaderas moradas son en su mayoría subterráneas e incluyen muchas grandes fortalezas subterráneas. Sin embargo, el corazón del reino de los elfos de la sombra se encuentra en la propia dimensión incolora de la Sombra, donde todas las cosas existen como un tenue reflejo del mundo real.</p><p>A veces, los elfos de la sombra aparecen en la superficie, saliendo de los túneles oscuros o, en algunos casos, de las propias sombras. Hacen incursiones en busca de botín, esclavos frescos y sacrificios. Los sacrificios se hacen a su diosa, una araña viuda negra de tamaño monstruoso que trama en la oscuridad.</p><p>Cuando un elfo de la sombra regresa al mundo de la luz, puede elegir aparecer sólo como una silueta: un esbelto contorno humanoide que acecha como si estuviera en el nadir de un pozo.</p><p><strong>Motivación:</strong> Torturar por placer, servir a la diosa elfa de la sombra</p><p><strong>Entorno:</strong> Prácticamente en cualquier lugar con luz tenue, individualmente o en grupos de hasta cuatro</p><p><strong>Salud:</strong> 15</p><p><strong>Daño que inflige:</strong> 5 puntos</p><p><strong>Armadura:</strong> 1</p><p><strong>Movimiento:</strong> Corto</p><p><strong>Ajustes:</strong> Nivel 6 para sigilo y percepción; nivel 6 para Defensa por Velocidad debido a la naturaleza sombría</p><p><strong>Combate:</strong> Los elfos de la sombra atacan con espadas cortas, cuchillos y ballestas de sombra dura como el acero. Pueden ver en la luz tenue y en la oscuridad absoluta como si fuera de día.</p><p>Algunos elfos de la sombra pueden lanzar hechizos, incluyendo los siguientes. Cada hechizo requiere una acción para ser lanzado.</p><table><thead><tr><th>d6</th><th>Hechizo de Elfo de la sombra</th></tr></thead><tbody><tr><td>1</td><td>Encantar el arma para infligir 3 puntos de daño adicional (8 en total)</td></tr><tr><td>2</td><td>El arma encantada inflige 1 punto adicional de daño de Velocidad (veneno, ignora la Armadura), más 2 puntos de daño de Velocidad cada ronda adicional hasta que la víctima tenga éxito en una tirada de Defensa por Vigor</td></tr><tr><td>3</td><td>Vuela a largo alcance cada ronda durante diez minutos</td></tr><tr><td>4</td><td>Gana +2 a la Armadura (total de 3 Armaduras) durante diez minutos</td></tr><tr><td>5</td><td>El hechizo de largo alcance deja al sujeto ciego durante diez minutos si falla la tirada de Defensa por Vigor</td></tr><tr><td>6</td><td>El hechizo de largo alcance se dirige a un máximo de tres criaturas contiguas; las mantiene inmóviles en una red de sombras durante un minuto si se fallan las tiradas de Defensa por Velocidad</td></tr></tbody></table><p>Si está sometido a la luz del día, un elfo de la sombra pierde sus ajustes de sigilo, percepción y Defensa por Velocidad, y es probable que se retire.</p><p><strong>Interacción:</strong> Los elfos de la sombra pueden negociar e incluso aliarse con otras criaturas durante un tiempo. Pero solo lo hacen hasta que se presenta la mejor oportunidad para una traición.</p><p><strong>Uso:</strong> Los elfos de la sombra han invadido un torreón periférico, e incluso a plena luz del día, el castillo está envuelto en la oscuridad y en redes de sombra. Los tesoros que se dice que hay en los cofres del torreón pueden estar ya en manos de los elfos oscuros.</p><p><strong>Botín:</strong> Un elfo de la sombra lleva una cantidad de dinero equivalente a un objeto caro, además de armas, armadura ligera y uno o dos Cyphers. Los líderes elfos de la sombra pueden llevar un artefacto.</p><blockquote><p><strong>Intromisión del DJ:</strong> El elfo de la sombra lanza un hechizo que encanta a un personaje con una tirada de Defensa por Intelecto fallida. El personaje lucha del lado del elfo de la sombra hasta un minuto, aunque puede hacer otra tirada de Defensa por Intelecto cada ronda para intentar romper la influencia.</p></blockquote><blockquote><p><strong>Nota del editor:</strong> Consulta también: @UUID[Compendium.drsc-es-compendio-foundry.npcs.Actor.TiYuIwshoqqT4Bfh]{Elfo}.</p></blockquote>",
+    "settings": {
+      "general": {
+        "initiativeBonus": 0,
+        "hideArchive": false
+      },
+      "equipment": {
+        "ammo": {
+          "active": false
+        },
+        "attacks": {
+          "active": false
+        },
+        "armor": {
+          "active": false
+        },
+        "cyphers": {
+          "active": false,
+          "label": ""
+        },
+        "artifacts": {
+          "active": false,
+          "label": ""
+        },
+        "oddities": {
+          "active": false,
+          "label": ""
+        },
+        "materials": {
+          "active": false,
+          "label": ""
+        }
+      },
+      "skills": {},
+      "abilities": {}
+    },
+    "teen": {
+      "pools": {},
+      "basic": {},
+      "settings": {}
+    }
+  },
+  "ownership": {
+    "default": 0,
+    "N1n5f3sdQOJFmoJe": 3
+  },
+  "prototypeToken": {
+    "name": "Elfo de la sombra",
+    "displayName": 50,
+    "actorLink": false,
+    "width": 1,
+    "height": 1,
+    "lockRotation": false,
+    "rotation": 0,
+    "alpha": 1,
+    "light": {
+      "alpha": 0.5,
+      "angle": 360,
+      "bright": 0,
+      "coloration": 1,
+      "dim": 0,
+      "luminosity": 0.5,
+      "saturation": 0,
+      "contrast": 0,
+      "shadows": 0,
+      "animation": {
+        "speed": 5,
+        "intensity": 5,
+        "reverse": false,
+        "type": null
+      },
+      "darkness": {
+        "min": 0,
+        "max": 1
+      },
+      "attenuation": 0.5,
+      "color": null,
+      "negative": false,
+      "priority": 0
+    },
+    "disposition": -1,
+    "displayBars": 20,
+    "bar1": {
+      "attribute": "pools.health"
+    },
+    "bar2": {
+      "attribute": "basic.level"
+    },
+    "flags": {},
+    "randomImg": false,
+    "texture": {
+      "src": "modules/drsc-es-compendio-foundry/img/tokens/humanoid_magical.webp",
+      "scaleX": 1,
+      "scaleY": 1,
+      "offsetX": 0,
+      "offsetY": 0,
+      "rotation": 0,
+      "tint": "#ffffff",
+      "anchorX": 0.5,
+      "anchorY": 0.5,
+      "fit": "contain",
+      "alphaThreshold": 0.75
+    },
+    "sight": {
+      "angle": 360,
+      "enabled": false,
+      "range": 0,
+      "brightness": 1,
+      "visionMode": "basic",
+      "color": null,
+      "attenuation": 0.1,
+      "saturation": 0,
+      "contrast": 0
+    },
+    "detectionModes": [],
+    "appendNumber": false,
+    "prependAdjective": false,
+    "hexagonalShape": 0,
+    "occludable": {
+      "radius": 0
+    },
+    "ring": {
+      "enabled": false,
+      "colors": {
+        "ring": null,
+        "background": null
+      },
+      "effects": 1,
+      "subject": {
+        "scale": 1,
+        "texture": null
+      }
+    }
+  },
+  "_stats": {
+    "systemId": "cyphersystem",
+    "systemVersion": "2.11.1",
+    "coreVersion": "12.331",
+    "createdTime": null,
+    "modifiedTime": 1744893540401,
+    "lastModifiedBy": "8a7UeBuE2Te4Qbf0",
+    "compendiumSource": null,
+    "duplicateSource": null
+  },
+  "_key": "!actors!qB1fv8beRDJG465z"
+}

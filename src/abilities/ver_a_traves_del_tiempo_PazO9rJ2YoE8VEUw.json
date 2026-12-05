@@ -1,0 +1,63 @@
+{
+  "_id": "PazO9rJ2YoE8VEUw",
+  "name": "Ver a través del tiempo",
+  "type": "ability",
+  "img": "systems/cyphersystem/icons/items/ability.svg",
+  "effects": [],
+  "folder": null,
+  "sort": 0,
+  "flags": {
+    "core": {
+      "sourceId": "Compendium.drsc-es-compendio-foundry.abilities.PazO9rJ2YoE8VEUw"
+    }
+  },
+  "system": {
+    "version": 2,
+    "description": "<p>El tiempo es una ilusión, ya que todo el tiempo es un solo tiempo. Con gran concentración, puedes ver en otro tiempo. Especifica un periodo de tiempo del lugar donde te encuentras ahora. Curiosamente, el tiempo más fácil de ver es unos cien años en el pasado o en el futuro. Ver más atrás o más adelante es una tarea casi imposible.</p><p>Esto lleva desde una acción hasta horas de concentración, dependiendo de lo que el DJ considere apropiado debido al tiempo, la distancia u otras circunstancias atenuantes. Sin embargo, no se sabe de antemano cuánto tiempo llevará. Acción para iniciar; acción cada ronda para concentrarse.</p>",
+    "archived": false,
+    "favorite": false,
+    "settings": {
+      "rollButton": {
+        "pool": "Pool",
+        "skill": "Practiced",
+        "assets": 0,
+        "effort1": 0,
+        "effort2": 0,
+        "effort3": 0,
+        "stepModifier": "eased",
+        "additionalSteps": 0,
+        "additionalCost": 0,
+        "damage": 0,
+        "damagePerLOE": 3,
+        "teen": "",
+        "bonus": 0,
+        "macroUuid": "",
+        "macroExecuteAsGM": false
+      },
+      "general": {
+        "sorting": "Ability",
+        "spellTier": "low",
+        "unmaskedForm": "Mask"
+      }
+    },
+    "basic": {
+      "cost": "7",
+      "pool": "Intellect"
+    }
+  },
+  "ownership": {
+    "default": 0,
+    "k2TkElLx959B0lm5": 3
+  },
+  "_stats": {
+    "systemId": "cyphersystem",
+    "systemVersion": "2.0.0-a1",
+    "coreVersion": "12.328",
+    "createdTime": null,
+    "modifiedTime": 1664959723891,
+    "lastModifiedBy": "rLeavHPrdkq6xjNt",
+    "compendiumSource": "Compendium.drsc-es-compendio-foundry.abilities.PazO9rJ2YoE8VEUw",
+    "duplicateSource": null
+  },
+  "_key": "!items!PazO9rJ2YoE8VEUw"
+}

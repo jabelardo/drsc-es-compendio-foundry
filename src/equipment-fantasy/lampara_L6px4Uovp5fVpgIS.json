@@ -1,0 +1,44 @@
+{
+  "name": "Lámpara",
+  "type": "equipment",
+  "img": "systems/cyphersystem/icons/items/equipment.svg",
+  "system": {
+    "version": 2,
+    "description": "<p>Recipiente hueco lleno de aceite que arde lentamente para proporcionar luz (a menudo se asemeja a una “lámpara de genio”). Una lámpara crea luz normal en un área inmediata y luz tenue en un área corta. Funciona de tres a cuatro horas con medio litro [1 pinta] de aceite. Si se cae, puede derramar aceite, romperse o ambas cosas.</p>",
+    "archived": false,
+    "favorite": false,
+    "basic": {
+      "level": null,
+      "quantity": 1
+    },
+    "settings": {
+      "general": {
+        "sorting": "Equipment"
+      }
+    }
+  },
+  "effects": [],
+  "ownership": {
+    "default": 0,
+    "yThCrv1jSfPXOC2U": 3
+  },
+  "flags": {
+    "core": {
+      "sourceId": "Item.qgNi1uduvZzVNauu"
+    }
+  },
+  "_stats": {
+    "systemId": "cyphersystem",
+    "systemVersion": "2.3.0",
+    "coreVersion": "12.328",
+    "createdTime": 1676110401889,
+    "modifiedTime": 1676110423634,
+    "lastModifiedBy": "yThCrv1jSfPXOC2U",
+    "compendiumSource": "Item.qgNi1uduvZzVNauu",
+    "duplicateSource": null
+  },
+  "folder": null,
+  "sort": 0,
+  "_id": "L6px4Uovp5fVpgIS",
+  "_key": "!items!L6px4Uovp5fVpgIS"
+}

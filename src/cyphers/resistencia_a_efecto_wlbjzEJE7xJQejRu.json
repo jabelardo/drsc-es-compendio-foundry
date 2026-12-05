@@ -1,0 +1,59 @@
+{
+  "name": "Resistencia a efecto",
+  "type": "cypher",
+  "img": "systems/cyphersystem/icons/items/cypher.svg",
+  "effects": [],
+  "folder": null,
+  "sort": 0,
+  "flags": {},
+  "_id": "wlbjzEJE7xJQejRu",
+  "system": {
+    "version": 2,
+    "description": "<p><strong>Nivel:</strong> 1d6 + 1</p><p><strong>Efecto:</strong> Proporciona una posibilidad de resistencia adicional a los efectos dañinos directos de todo tipo, como el fuego, el rayo y similares, durante un día. (No proporciona resistencia a los ataques de fuerza contundente, cortantes o perforantes). Si el nivel del efecto es del nivel del Cypher o inferior, el usuario obtiene una tirada de defensa adicional para evitarlo. Si la tirada de defensa tiene éxito, trata el ataque como si el usuario hubiera tenido éxito en su tirada de defensa normal. (Si el usuario es un PNJ, un PJ que lo ataque con este tipo de efecto debe tener éxito en dos tiradas de ataque para dañarlo).</p>",
+    "archived": false,
+    "favorite": false,
+    "basic": {
+      "level": "1d6 + 1",
+      "type": [
+        1,
+        0
+      ],
+      "identified": true
+    },
+    "settings": {
+      "general": {
+        "nameUnidentified": ""
+      }
+    },
+    "rollButton": {
+      "pool": "Pool",
+      "skill": "Practiced",
+      "assets": 0,
+      "effort1": 0,
+      "effort2": 0,
+      "effort3": 0,
+      "stepModifier": "eased",
+      "additionalSteps": 0,
+      "additionalCost": 0,
+      "damage": 0,
+      "damagePerLOE": 3,
+      "teen": "",
+      "bonus": 0
+    }
+  },
+  "ownership": {
+    "default": 0,
+    "k2TkElLx959B0lm5": 3
+  },
+  "_stats": {
+    "systemId": "cyphersystem",
+    "systemVersion": "3.0.0",
+    "coreVersion": "12.330",
+    "createdTime": null,
+    "modifiedTime": 1723461637420,
+    "lastModifiedBy": "8a7UeBuE2Te4Qbf0",
+    "compendiumSource": null,
+    "duplicateSource": null
+  },
+  "_key": "!items!wlbjzEJE7xJQejRu"
+}

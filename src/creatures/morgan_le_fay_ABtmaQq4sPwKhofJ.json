@@ -1,0 +1,169 @@
+{
+  "name": "Morgan Le Fay",
+  "type": "npc",
+  "img": "modules/drsc-es-compendio-foundry/img/dominio-publico/creature_morgan-le-fay.webp",
+  "system": {
+    "version": 4,
+    "basic": {
+      "level": 9
+    },
+    "pools": {
+      "health": {
+        "value": 27,
+        "max": 27
+      }
+    },
+    "combat": {
+      "damage": 5,
+      "armor": 2
+    },
+    "description": "",
+    "notes": "<p>Morgan le Fay (también conocida como Morgen, Margain, Morgant y varios otros nombres) es una poderosa hechicera de las leyendas del Rey Arturo. Tiene una dualidad impredecible en su naturaleza, con el potencial para el bien y el mal.</p><p><strong>Combate:</strong> Ataca con una variedad de armas, incluyendo una espada y un bastón. También puede usar</p><p>cualquiera de las siguientes capacidades: hechizar, encantar, glamour, curar, invisible, persuasión, proteger, revivir, seducir y marchitar.</p><p><strong>Interacción:</strong> Morgan le Fay es voluble y enigmática, y rara vez revela sus propósitos. Si accede a ayudar a los personajes de alguna manera, es absolutamente porque tiene un objetivo superior en mente.</p><p><strong>Uso:</strong> Los personajes son detenidos por una hermosa mujer en el bosque, que les pide que la ayuden a llevar a cabo una gran tarea. Un poderoso enemigo ha traído a Morgan le Fay a su confidencia, y ella le está ayudando contra los PJs.</p>",
+    "settings": {
+      "general": {
+        "initiativeBonus": 0,
+        "hideArchive": false
+      },
+      "equipment": {
+        "ammo": {
+          "active": false
+        },
+        "attacks": {
+          "active": false
+        },
+        "armor": {
+          "active": false
+        },
+        "cyphers": {
+          "active": false,
+          "label": ""
+        },
+        "artifacts": {
+          "active": false,
+          "label": ""
+        },
+        "oddities": {
+          "active": false,
+          "label": ""
+        },
+        "materials": {
+          "active": false,
+          "label": ""
+        }
+      }
+    }
+  },
+  "prototypeToken": {
+    "name": "Morgan Le Fay",
+    "displayName": 50,
+    "actorLink": true,
+    "texture": {
+      "src": "modules/drsc-es-compendio-foundry/img/dominio-publico/creature_morgan-le-fay.webp",
+      "scaleX": 1,
+      "scaleY": 1,
+      "offsetX": 0,
+      "offsetY": 0,
+      "rotation": 0,
+      "tint": "#ffffff",
+      "anchorX": 0.5,
+      "anchorY": 0.5,
+      "fit": "contain",
+      "alphaThreshold": 0.75
+    },
+    "width": 1,
+    "height": 1,
+    "lockRotation": false,
+    "rotation": 0,
+    "alpha": 1,
+    "disposition": -1,
+    "displayBars": 20,
+    "bar1": {
+      "attribute": "pools.health"
+    },
+    "bar2": {
+      "attribute": "basic.level"
+    },
+    "light": {
+      "alpha": 0.5,
+      "angle": 360,
+      "bright": 0,
+      "color": null,
+      "coloration": 1,
+      "dim": 0,
+      "attenuation": 0.5,
+      "luminosity": 0.5,
+      "saturation": 0,
+      "contrast": 0,
+      "shadows": 0,
+      "animation": {
+        "type": null,
+        "speed": 5,
+        "intensity": 5,
+        "reverse": false
+      },
+      "darkness": {
+        "min": 0,
+        "max": 1
+      },
+      "negative": false,
+      "priority": 0
+    },
+    "sight": {
+      "enabled": false,
+      "range": 0,
+      "angle": 360,
+      "visionMode": "basic",
+      "color": null,
+      "attenuation": 0.1,
+      "brightness": 0,
+      "saturation": 0,
+      "contrast": 0
+    },
+    "detectionModes": [],
+    "flags": {
+      "barbrawl": {
+        "resourceBars": {}
+      }
+    },
+    "randomImg": false,
+    "appendNumber": false,
+    "prependAdjective": false,
+    "hexagonalShape": 0,
+    "occludable": {
+      "radius": 0
+    },
+    "ring": {
+      "enabled": false,
+      "colors": {
+        "ring": null,
+        "background": null
+      },
+      "effects": 1,
+      "subject": {
+        "scale": 1,
+        "texture": null
+      }
+    }
+  },
+  "items": [],
+  "effects": [],
+  "flags": {},
+  "_stats": {
+    "systemId": "cyphersystem",
+    "systemVersion": "2.11.1",
+    "coreVersion": "12.331",
+    "createdTime": 1685356579240,
+    "modifiedTime": 1744893125835,
+    "lastModifiedBy": "8a7UeBuE2Te4Qbf0",
+    "compendiumSource": null,
+    "duplicateSource": null
+  },
+  "_id": "ABtmaQq4sPwKhofJ",
+  "folder": null,
+  "sort": 5200000,
+  "ownership": {
+    "default": 0,
+    "yThCrv1jSfPXOC2U": 3
+  },
+  "_key": "!actors!ABtmaQq4sPwKhofJ"
+}

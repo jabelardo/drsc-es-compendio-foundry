@@ -1,0 +1,63 @@
+{
+  "_id": "NVdx8QjmTP5eOjDh",
+  "name": "Siervo de fuego",
+  "type": "ability",
+  "img": "systems/cyphersystem/icons/items/ability.svg",
+  "effects": [],
+  "folder": null,
+  "sort": 0,
+  "flags": {
+    "core": {
+      "sourceId": "Compendium.drsc-es-compendio-foundry.abilities.NVdx8QjmTP5eOjDh"
+    }
+  },
+  "system": {
+    "version": 2,
+    "description": "<p>Mientras tu @UUID[Compendium.drsc-es-compendio-foundry.abilities.Item.AzMtxh562JfrPdKZ]{Manto de llamas} está activo, te conectas con tu halo y produces un autómata de fuego que tiene tu forma y tamaño general. Actúa según tus indicaciones en cada ronda. Dirigir al servidor es una acción, y sólo puedes controlarle cuando estás hasta largo alcance de él. Sin una orden, el siervo continúa siguiendo tu orden anterior. También puedes darle una simple acción programada, como \"Espera aquí, y ataca a cualquiera que se acerque a corto alcance hasta que esté muerto\". El siervo dura diez minutos, es una criatura de nivel 5 e inflige 1 punto de daño extra de fuego cuando ataca. Acción para crear; acción para dirigir.</p>",
+    "archived": false,
+    "favorite": false,
+    "settings": {
+      "rollButton": {
+        "pool": "Pool",
+        "skill": "Practiced",
+        "assets": 0,
+        "effort1": 0,
+        "effort2": 0,
+        "effort3": 0,
+        "stepModifier": "eased",
+        "additionalSteps": 0,
+        "additionalCost": 0,
+        "damage": 0,
+        "damagePerLOE": 3,
+        "teen": "",
+        "bonus": 0,
+        "macroUuid": "",
+        "macroExecuteAsGM": false
+      },
+      "general": {
+        "sorting": "Ability",
+        "spellTier": "low",
+        "unmaskedForm": "Mask"
+      }
+    },
+    "basic": {
+      "cost": "6",
+      "pool": "Intellect"
+    }
+  },
+  "ownership": {
+    "default": 0,
+    "k2TkElLx959B0lm5": 3
+  },
+  "_stats": {
+    "systemId": "cyphersystem",
+    "systemVersion": "2.0.0-a1",
+    "coreVersion": "12.328",
+    "createdTime": null,
+    "modifiedTime": 1664959718206,
+    "lastModifiedBy": "rLeavHPrdkq6xjNt",
+    "compendiumSource": "Compendium.drsc-es-compendio-foundry.abilities.NVdx8QjmTP5eOjDh",
+    "duplicateSource": null
+  },
+  "_key": "!items!NVdx8QjmTP5eOjDh"
+}

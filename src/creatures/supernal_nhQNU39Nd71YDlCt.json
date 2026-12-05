@@ -1,0 +1,169 @@
+{
+  "name": "Supernal",
+  "type": "npc",
+  "img": "modules/drsc-es-compendio-foundry/img/tokens/monstrous-humanoid.webp",
+  "system": {
+    "version": 4,
+    "basic": {
+      "level": 5
+    },
+    "pools": {
+      "health": {
+        "value": 23,
+        "max": 23
+      }
+    },
+    "combat": {
+      "damage": 6,
+      "armor": 0
+    },
+    "description": "",
+    "notes": "<p>Mitad humanoide y mitad libélula, los supernales son entidades hermosas, aunque ciertamente alienígenas. Cada supernal posee un patrón de alas y una coloración únicos y, hasta cierto punto, una forma corporal. Estos patrones y colores pueden significar en qué lugar de la jerarquía se sitúa un supernal concreto entre los de su especie, pero para aquellos que no hablan el lenguaje de los supernales (que es telepático), la complejidad de su estructura social es abrumadora. Tanto si son agentes de alguna civilización alienígena desconocida como si buscan sus propios objetivos, los supernales son misteriosos y crípticos. La mayoría teme el contacto con ellos, ya que tienen predilección por robar otras formas de vida, a las que rara vez vuelven a ver.</p><p><strong>Motivación:</strong> Capturar humanos y formas de vida similares, y llevarlos a algún lugar desconocido.</p><p><strong>Entorno:</strong> Casi cualquier lugar</p><p><strong>Salud:</strong> 23</p><p><strong>Daño que inflige:</strong> 6 puntos</p><p><strong>Movimiento:</strong> Corto; vuela una larga distancia (incluso a través del vacío sin aire); puede teletransportarse a cualquier lugar conocido una vez cada diez horas como acción</p><p><strong>Ajustes</strong>: Nivel 6 para todas las tareas de conocimiento; nivel 7 para tareas de sigilo mientras es invisible</p><p><strong>Combate:</strong> Por lo general, los supernales sólo entran en combate cuando lo desean, ya que esperan su momento en un estado de fase invisible. Pero cuando uno ataca con el toque de su ala, extrae la fuerza vital directamente del objetivo, infligiendo 6 puntos de daño de Velocidad (ignora Armadura).</p><p>Un supernal puede invocar un enjambre de pequeñas máquinas que parecen libélulas normales hechas de metal dorado. El enjambre sirve como accesorio de moda, al arrastrarse por el cuerpo del supernal, o como componentes de una obra de arte viva.</p><p>Los supernales recuperan 1 punto de salud por ronda (incluso en el vacío sin aire, al que pueden sobrevivir sin problemas), a menos que hayan sido dañados con ataques psíquicos. Pueden teletransportarse a cualquier lugar que conozcan como acción una vez cada diez horas.</p><p>Los Supernales suelen llevar Cyphers manifiestos útiles en combate, así como un artefacto.</p><blockquote><p><strong>Enjambre de libélulas:</strong> nivel 2; vuela una larga distancia cada ronda; alivia las tareas físicas, incluyendo ataques o defensa.</p></blockquote><p><strong>Interacción:</strong> Aunque los supernales sólo hablan telepáticamente, la interacción pacífica con estas criaturas no es imposible. Sólo es muy difícil, ya que ven a la mayoría de las demás criaturas como algo que hay que recoger y llevar a algún lugar no revelado, por razones desconocidas.</p><p><strong>Uso:</strong> Un supernal sigue a un personaje con la intención de coleccionarlo.</p><p><strong>Botín:</strong> Un supernal normalmente tiene unos cuantos Cyphers manifiestos, y posiblemente un artefacto.</p><blockquote><p><strong>Intromisión del DJ:</strong> El supernal agarra al personaje y vuela hacia arriba y se aleja, a menos que y/o hasta que el personaje escape del agarre.</p></blockquote>",
+    "settings": {
+      "general": {
+        "initiativeBonus": 0,
+        "hideArchive": false
+      },
+      "equipment": {
+        "ammo": {
+          "active": false
+        },
+        "attacks": {
+          "active": false
+        },
+        "armor": {
+          "active": false
+        },
+        "cyphers": {
+          "active": false,
+          "label": ""
+        },
+        "artifacts": {
+          "active": false,
+          "label": ""
+        },
+        "oddities": {
+          "active": false,
+          "label": ""
+        },
+        "materials": {
+          "active": false,
+          "label": ""
+        }
+      }
+    }
+  },
+  "prototypeToken": {
+    "name": "Supernal",
+    "displayName": 50,
+    "actorLink": false,
+    "texture": {
+      "src": "modules/drsc-es-compendio-foundry/img/tokens/monstrous-humanoid.webp",
+      "scaleX": 1,
+      "scaleY": 1,
+      "offsetX": 0,
+      "offsetY": 0,
+      "rotation": 0,
+      "tint": "#ffffff",
+      "anchorX": 0.5,
+      "anchorY": 0.5,
+      "fit": "contain",
+      "alphaThreshold": 0.75
+    },
+    "width": 1,
+    "height": 1,
+    "lockRotation": false,
+    "rotation": 0,
+    "alpha": 1,
+    "disposition": -1,
+    "displayBars": 20,
+    "bar1": {
+      "attribute": "pools.health"
+    },
+    "bar2": {
+      "attribute": "basic.level"
+    },
+    "light": {
+      "alpha": 0.5,
+      "angle": 360,
+      "bright": 0,
+      "color": null,
+      "coloration": 1,
+      "dim": 0,
+      "attenuation": 0.5,
+      "luminosity": 0.5,
+      "saturation": 0,
+      "contrast": 0,
+      "shadows": 0,
+      "animation": {
+        "type": null,
+        "speed": 5,
+        "intensity": 5,
+        "reverse": false
+      },
+      "darkness": {
+        "min": 0,
+        "max": 1
+      },
+      "negative": false,
+      "priority": 0
+    },
+    "sight": {
+      "enabled": false,
+      "range": 0,
+      "angle": 360,
+      "visionMode": "basic",
+      "color": null,
+      "attenuation": 0.1,
+      "brightness": 0,
+      "saturation": 0,
+      "contrast": 0
+    },
+    "detectionModes": [],
+    "flags": {},
+    "randomImg": false,
+    "appendNumber": false,
+    "prependAdjective": false,
+    "hexagonalShape": 0,
+    "occludable": {
+      "radius": 0
+    },
+    "ring": {
+      "enabled": false,
+      "colors": {
+        "ring": null,
+        "background": null
+      },
+      "effects": 1,
+      "subject": {
+        "scale": 1,
+        "texture": null
+      }
+    }
+  },
+  "items": [],
+  "effects": [],
+  "ownership": {
+    "default": 0,
+    "yThCrv1jSfPXOC2U": 3
+  },
+  "flags": {
+    "core": {
+      "sourceId": "Actor.nsrc0NCtD7GirN2b"
+    }
+  },
+  "_stats": {
+    "systemId": "cyphersystem",
+    "systemVersion": "2.11.1",
+    "coreVersion": "12.331",
+    "createdTime": 1676461780853,
+    "modifiedTime": 1744893808557,
+    "lastModifiedBy": "8a7UeBuE2Te4Qbf0",
+    "compendiumSource": "Actor.nsrc0NCtD7GirN2b",
+    "duplicateSource": null
+  },
+  "folder": null,
+  "sort": 14600000,
+  "_id": "nhQNU39Nd71YDlCt",
+  "_key": "!actors!nhQNU39Nd71YDlCt"
+}

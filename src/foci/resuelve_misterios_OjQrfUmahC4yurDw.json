@@ -1,0 +1,41 @@
+{
+  "name": "Resuelve misterios",
+  "_id": "OjQrfUmahC4yurDw",
+  "folder": null,
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {},
+  "categories": [],
+  "_key": "!journal!OjQrfUmahC4yurDw",
+  "pages": [
+    {
+      "name": "Resuelve misterios",
+      "type": "text",
+      "_id": "reIN7gO7cinijtrz",
+      "sort": 0,
+      "title": {
+        "show": true,
+        "level": 1
+      },
+      "image": {},
+      "text": {
+        "format": 1,
+        "content": "<p>@focus</p><p>@UUID[Compendium.drsc-es-compendio-foundry.cypher-journals.JournalEntry.HU5p27cbP2MeMvJY.JournalEntryPage.xafpqEMwWJVgocoR]{Resuelve misterios}</p><p>Eres un maestro de la deducción, utilizando pruebas para encontrar la respuesta.</p><p>@ability @Compendium[drsc-es-compendio-foundry.abilities.FzpkQwb1jA53bs1y] @tier 1</p><p>@ability @Compendium[drsc-es-compendio-foundry.abilities.HWZ8mwAfZEu6r778] @tier 1</p><p>@ability @Compendium[drsc-es-compendio-foundry.abilities.7BkWiUHcUrcRIKqO] @tier 2</p><p>Elige uno de:</p><p>@ability @Compendium[drsc-es-compendio-foundry.abilities.PlVEpuVxp9pGJSoa] @tier 3</p><p>@ability @Compendium[drsc-es-compendio-foundry.abilities.HHQzosgWahaIYPwk] @tier 3</p><p>@ability @Compendium[drsc-es-compendio-foundry.abilities.mL6Yae2CxgefOMHn] @tier 4</p><p>@ability @Compendium[drsc-es-compendio-foundry.abilities.0f2qoQlYGRqgu0Nj] @tier 5</p><p>Elige uno de:</p><p>@ability @Compendium[drsc-es-compendio-foundry.abilities.wqUItgrYzBeMiAoB] @tier 6</p><p>@ability @Compendium[drsc-es-compendio-foundry.abilities.nOuOE3EkrNr81pSq] @tier 6</p>",
+        "markdown": ""
+      },
+      "video": {
+        "controls": true,
+        "volume": 0.5
+      },
+      "src": null,
+      "system": {},
+      "ownership": {
+        "default": -1
+      },
+      "flags": {},
+      "_key": "!journal.pages!OjQrfUmahC4yurDw.reIN7gO7cinijtrz"
+    }
+  ]
+}

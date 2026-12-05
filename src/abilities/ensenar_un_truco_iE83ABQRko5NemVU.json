@@ -1,0 +1,63 @@
+{
+  "_id": "iE83ABQRko5NemVU",
+  "name": "Enseñar un truco",
+  "type": "ability",
+  "img": "systems/cyphersystem/icons/items/ability.svg",
+  "effects": [],
+  "folder": null,
+  "sort": 0,
+  "flags": {
+    "core": {
+      "sourceId": "Compendium.drsc-es-compendio-foundry.abilities.iE83ABQRko5NemVU"
+    }
+  },
+  "system": {
+    "version": 2,
+    "description": "<p>Dedicas una hora a instruir a alguien sobre cómo realizar una capacidad de tipo que conoces. La capacidad no debe ser superior al cuarto rango. Durante la siguente hora después de que le enseñes, tu alumno puede usar esa capacidad como si fuera natural para él. Debe pagar el coste de Vigor, Velocidad o Intelecto (si lo hay) para usar esa capacidad. El alumno debe ser capaz de entender tus instrucciones. Además de las opciones normales para usar Esfuerzo, puedes elegir usar Esfuerzo para aumentar el tiempo que el estudiante puede usar la capacidad o para enseñar a estudiantes adicionales al mismo tiempo; cada nivel de Esfuerzo usado de esta manera aumenta la duración en una hora o el número de estudiantes en uno. Una hora para iniciar. Acción; una hora para completar.</p>",
+    "archived": false,
+    "favorite": false,
+    "settings": {
+      "rollButton": {
+        "pool": "Pool",
+        "skill": "Practiced",
+        "assets": 0,
+        "effort1": 0,
+        "effort2": 0,
+        "effort3": 0,
+        "stepModifier": "eased",
+        "additionalSteps": 0,
+        "additionalCost": 0,
+        "damage": 0,
+        "damagePerLOE": 3,
+        "teen": "",
+        "bonus": 0,
+        "macroUuid": "",
+        "macroExecuteAsGM": false
+      },
+      "general": {
+        "sorting": "Ability",
+        "spellTier": "low",
+        "unmaskedForm": "Mask"
+      }
+    },
+    "basic": {
+      "cost": "5+",
+      "pool": "Intellect"
+    }
+  },
+  "ownership": {
+    "default": 0,
+    "k2TkElLx959B0lm5": 3
+  },
+  "_stats": {
+    "systemId": "cyphersystem",
+    "systemVersion": "2.0.0-a1",
+    "coreVersion": "12.328",
+    "createdTime": null,
+    "modifiedTime": 1664959725173,
+    "lastModifiedBy": "rLeavHPrdkq6xjNt",
+    "compendiumSource": "Compendium.drsc-es-compendio-foundry.abilities.iE83ABQRko5NemVU",
+    "duplicateSource": null
+  },
+  "_key": "!items!iE83ABQRko5NemVU"
+}

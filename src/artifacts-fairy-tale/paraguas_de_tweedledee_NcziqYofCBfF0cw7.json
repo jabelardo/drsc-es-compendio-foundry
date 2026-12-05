@@ -1,0 +1,41 @@
+{
+  "name": "Paraguas de Tweedledee",
+  "type": "artifact",
+  "img": "systems/cyphersystem/icons/items/artifact.svg",
+  "system": {
+    "version": 2,
+    "description": "<p><strong>Nivel:</strong> 1d6 + 2</p><p><strong>Aspecto:</strong> Paraguas grande con una punta afilada en el extremo</p><p><strong>Efecto:</strong> Toca a una criatura ( de hasta el nivel del artefacto) de cualquier tamaño y el paraguas se plegará a su alrededor, capturándola en su interior. Sostener el paraguas con el cautivo dentro es una acción. Un personaje atrapado queda retenido durante diez minutos o hasta que realice una tirada de Vigor exitosa para liberarse.</p><p><strong>Agotamiento:</strong> 1 en 1d10</p>",
+    "archived": false,
+    "favorite": false,
+    "basic": {
+      "level": "1d6+2",
+      "depletion": "1 en [[/r d10]]",
+      "identified": true
+    },
+    "settings": {
+      "general": {
+        "nameUnidentified": ""
+      }
+    }
+  },
+  "effects": [],
+  "flags": {},
+  "_stats": {
+    "systemId": "cyphersystem",
+    "systemVersion": "2.6.0",
+    "coreVersion": "12.328",
+    "createdTime": 1685302037378,
+    "modifiedTime": 1685302332337,
+    "lastModifiedBy": "yThCrv1jSfPXOC2U",
+    "compendiumSource": null,
+    "duplicateSource": null
+  },
+  "_id": "NcziqYofCBfF0cw7",
+  "folder": null,
+  "sort": 0,
+  "ownership": {
+    "default": 0,
+    "yThCrv1jSfPXOC2U": 3
+  },
+  "_key": "!items!NcziqYofCBfF0cw7"
+}

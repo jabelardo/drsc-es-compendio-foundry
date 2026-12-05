@@ -1,0 +1,189 @@
+{
+  "name": "Cyphers alienígenas",
+  "img": "icons/svg/d20-grey.svg",
+  "description": "",
+  "results": [
+    {
+      "type": "pack",
+      "weight": 2,
+      "range": [
+        1,
+        2
+      ],
+      "drawn": false,
+      "text": "Sirena anatema (alienígenas)",
+      "img": "systems/cyphersystem/icons/items/cypher.svg",
+      "documentCollection": "drsc-es-compendio-foundry.cyphers-horror",
+      "documentId": "fGiyt7f8UGuv4PBW",
+      "_id": "TxVCeoPLzQIV8WRE",
+      "flags": {},
+      "_key": "!tables.results!rL3KHz6F7aOs31tx.TxVCeoPLzQIV8WRE"
+    },
+    {
+      "type": "pack",
+      "weight": 2,
+      "range": [
+        3,
+        4
+      ],
+      "drawn": false,
+      "text": "Longevidad decapitativa",
+      "img": "systems/cyphersystem/icons/items/cypher.svg",
+      "documentCollection": "drsc-es-compendio-foundry.cyphers-horror",
+      "documentId": "IyXc8FqOHE3robtW",
+      "_id": "XVHfWn1UaAoH8vgf",
+      "flags": {},
+      "_key": "!tables.results!rL3KHz6F7aOs31tx.XVHfWn1UaAoH8vgf"
+    },
+    {
+      "type": "pack",
+      "weight": 2,
+      "range": [
+        5,
+        6
+      ],
+      "drawn": false,
+      "text": "Brazo horrible",
+      "img": "systems/cyphersystem/icons/items/cypher.svg",
+      "documentCollection": "drsc-es-compendio-foundry.cyphers-horror",
+      "documentId": "u4m0eQYRcBAtNF4Z",
+      "_id": "XMJTpgEniD9WaRfE",
+      "flags": {},
+      "_key": "!tables.results!rL3KHz6F7aOs31tx.XMJTpgEniD9WaRfE"
+    },
+    {
+      "type": "pack",
+      "weight": 2,
+      "range": [
+        7,
+        8
+      ],
+      "drawn": false,
+      "text": "Ojo horrible",
+      "img": "systems/cyphersystem/icons/items/cypher.svg",
+      "documentCollection": "drsc-es-compendio-foundry.cyphers-horror",
+      "documentId": "WHqwXgm1nOjb6Mve",
+      "_id": "z1YBeIPdIrkyE3uc",
+      "flags": {},
+      "_key": "!tables.results!rL3KHz6F7aOs31tx.z1YBeIPdIrkyE3uc"
+    },
+    {
+      "type": "pack",
+      "weight": 2,
+      "range": [
+        9,
+        10
+      ],
+      "drawn": false,
+      "text": "Arma integrada horrible",
+      "img": "systems/cyphersystem/icons/items/cypher.svg",
+      "documentCollection": "drsc-es-compendio-foundry.cyphers-horror",
+      "documentId": "uKEOYKOxp5stDhm5",
+      "_id": "SArdYg3ctRlZQ55z",
+      "flags": {},
+      "_key": "!tables.results!rL3KHz6F7aOs31tx.SArdYg3ctRlZQ55z"
+    },
+    {
+      "type": "pack",
+      "weight": 2,
+      "range": [
+        11,
+        12
+      ],
+      "drawn": false,
+      "text": "Tester de humanidad",
+      "img": "systems/cyphersystem/icons/items/cypher.svg",
+      "documentCollection": "drsc-es-compendio-foundry.cyphers-horror",
+      "documentId": "NlGBaIHC801ukhfN",
+      "_id": "gIsb1JojeIqq9aIZ",
+      "flags": {},
+      "_key": "!tables.results!rL3KHz6F7aOs31tx.gIsb1JojeIqq9aIZ"
+    },
+    {
+      "type": "pack",
+      "weight": 2,
+      "range": [
+        13,
+        14
+      ],
+      "drawn": false,
+      "text": "Revelador de invisibilidad",
+      "img": "systems/cyphersystem/icons/items/cypher.svg",
+      "documentCollection": "drsc-es-compendio-foundry.cyphers-horror",
+      "documentId": "r5QRL7OjGkDkUw7y",
+      "_id": "QmeoC13Ut2pAvLgU",
+      "flags": {},
+      "_key": "!tables.results!rL3KHz6F7aOs31tx.QmeoC13Ut2pAvLgU"
+    },
+    {
+      "type": "pack",
+      "weight": 2,
+      "range": [
+        15,
+        16
+      ],
+      "drawn": false,
+      "text": "Intercambiador de mentes",
+      "img": "systems/cyphersystem/icons/items/cypher.svg",
+      "documentCollection": "drsc-es-compendio-foundry.cyphers-horror",
+      "documentId": "ovaXKbgWjfNaP71X",
+      "_id": "M9ruU1bvPYQCexkJ",
+      "flags": {},
+      "_key": "!tables.results!rL3KHz6F7aOs31tx.M9ruU1bvPYQCexkJ"
+    },
+    {
+      "type": "pack",
+      "weight": 2,
+      "range": [
+        17,
+        18
+      ],
+      "drawn": false,
+      "text": "Doppelganger primitivo",
+      "img": "systems/cyphersystem/icons/items/cypher.svg",
+      "documentCollection": "drsc-es-compendio-foundry.cyphers-horror",
+      "documentId": "ttkuz5U0T9fcgpTQ",
+      "_id": "ZDsBbaOkTdutyv11",
+      "flags": {},
+      "_key": "!tables.results!rL3KHz6F7aOs31tx.ZDsBbaOkTdutyv11"
+    },
+    {
+      "type": "pack",
+      "weight": 2,
+      "range": [
+        19,
+        20
+      ],
+      "drawn": false,
+      "text": "Escrutador de semblantes",
+      "img": "systems/cyphersystem/icons/items/cypher.svg",
+      "documentCollection": "drsc-es-compendio-foundry.cyphers-horror",
+      "documentId": "uBhSKhFOn1w3U5ZE",
+      "_id": "jSSSYfsWAf2tNJYM",
+      "flags": {},
+      "_key": "!tables.results!rL3KHz6F7aOs31tx.jSSSYfsWAf2tNJYM"
+    }
+  ],
+  "formula": "1d20",
+  "replacement": true,
+  "displayRoll": true,
+  "flags": {},
+  "_stats": {
+    "systemId": "cyphersystem",
+    "systemVersion": "2.6.2",
+    "coreVersion": "12.328",
+    "createdTime": 1683655329098,
+    "modifiedTime": 1685560199060,
+    "lastModifiedBy": "7luxagQiisUFvSQn",
+    "compendiumSource": null,
+    "duplicateSource": null
+  },
+  "_id": "rL3KHz6F7aOs31tx",
+  "folder": "Y2TN81x3OW1ojdbn",
+  "sort": 100000,
+  "ownership": {
+    "default": 0,
+    "yThCrv1jSfPXOC2U": 3
+  },
+  "_key": "!tables!rL3KHz6F7aOs31tx"
+}

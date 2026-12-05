@@ -1,0 +1,41 @@
+{
+  "name": "Violín conmovedor",
+  "type": "artifact",
+  "img": "systems/cyphersystem/icons/items/artifact.svg",
+  "system": {
+    "version": 2,
+    "description": "<p><strong>Nivel:</strong> 1d6 + 2</p><p><strong>Aspecto:</strong> Violín hecho de hueso y tripas</p><p><strong>Efecto:</strong> Este instrumento actúa como un violín normal de su tipo. Si el que lo empuña está entrenado en su uso y toca una melodía apropiada, los que estén a corto alcance y lo oigan sufren uno de los siguientes efectos: se duermen, se vuelven sugestionables, siguen al que toca el violín en un ligero trance o realizan una acción similar.</p><p>El efecto deseado debe ser el mismo para todas las criaturas que lo oigan. El efecto dura diez minutos, pero las acciones de otros (como atacar a los oyentes o inmovilizarlos físicamente) pueden terminar el efecto antes de tiempo para una criatura.</p><p><strong>Agotamiento:</strong> 1 en 1d20</p>",
+    "archived": false,
+    "favorite": false,
+    "basic": {
+      "level": "1d6+2",
+      "depletion": "1 en [[/r d20]]",
+      "identified": true
+    },
+    "settings": {
+      "general": {
+        "nameUnidentified": ""
+      }
+    }
+  },
+  "effects": [],
+  "flags": {},
+  "_stats": {
+    "systemId": "cyphersystem",
+    "systemVersion": "2.6.0",
+    "coreVersion": "12.328",
+    "createdTime": 1685301394391,
+    "modifiedTime": 1685302332336,
+    "lastModifiedBy": "yThCrv1jSfPXOC2U",
+    "compendiumSource": null,
+    "duplicateSource": null
+  },
+  "_id": "UZA1PRnDRodhvzLV",
+  "folder": null,
+  "sort": 0,
+  "ownership": {
+    "default": 0,
+    "yThCrv1jSfPXOC2U": 3
+  },
+  "_key": "!items!UZA1PRnDRodhvzLV"
+}

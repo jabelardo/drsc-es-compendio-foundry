@@ -1,0 +1,20 @@
+{
+  "name": "Naves espaciales de la era de los pioneros (contemporáneo)",
+  "sorting": "a",
+  "folder": null,
+  "type": "Actor",
+  "_id": "QdhazNvCs5JlVGro",
+  "sort": 100000,
+  "color": null,
+  "flags": {},
+  "_stats": {
+    "systemId": "cyphersystem",
+    "systemVersion": "2.6.2",
+    "coreVersion": "11.301",
+    "createdTime": null,
+    "modifiedTime": 1686393371307,
+    "lastModifiedBy": "ZyqFG5NpQtVrpwj7"
+  },
+  "_key": "!folders!QdhazNvCs5JlVGro",
+  "img": null
+}

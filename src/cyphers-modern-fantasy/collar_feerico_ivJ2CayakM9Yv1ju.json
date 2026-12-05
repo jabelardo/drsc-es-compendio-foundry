@@ -1,0 +1,45 @@
+{
+  "type": "cypher",
+  "name": "Collar feérico",
+  "img": "systems/cyphersystem/icons/items/cypher.svg",
+  "system": {
+    "version": 2,
+    "description": "<p><strong>Nivel:</strong> 1d6 + 3</p><p><strong>Aspecto:</strong> Collar, bufanda de punto, colgante</p><p><strong>Efecto:</strong> Cuando se coloca alrededor del cuello de una criatura, el collar se cierra e impide que quien lo lleva use magia de ningún tipo (hasta el nivel del Cypher). Si la criatura es un PJ, cada vez que intenta usar magia debe tener éxito en una tirada basada en el Intelecto contra el nivel del Cypher; de lo contrario, ese intento queda bloqueado. El collar dura diez minutos por nivel del Cypher y después se desintegra.</p>",
+    "archived": false,
+    "favorite": false,
+    "basic": {
+      "level": "1d6 + 3",
+      "type": [
+        2,
+        1
+      ],
+      "identified": true
+    },
+    "settings": {
+      "general": {
+        "nameUnidentified": ""
+      }
+    }
+  },
+  "effects": [],
+  "folder": null,
+  "flags": {},
+  "_stats": {
+    "compendiumSource": null,
+    "duplicateSource": null,
+    "coreVersion": "12.331",
+    "systemId": "cyphersystem",
+    "systemVersion": "3.1.1",
+    "createdTime": 1728664733345,
+    "modifiedTime": 1728665458517,
+    "lastModifiedBy": "8a7UeBuE2Te4Qbf0"
+  },
+  "_id": "ivJ2CayakM9Yv1ju",
+  "sort": 4200000,
+  "ownership": {
+    "default": 0,
+    "Y5l4os2gH4UB8COB": 3,
+    "8a7UeBuE2Te4Qbf0": 3
+  },
+  "_key": "!items!ivJ2CayakM9Yv1ju"
+}

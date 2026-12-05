@@ -1,0 +1,45 @@
+{
+  "type": "cypher",
+  "name": "Control de pantalla",
+  "img": "systems/cyphersystem/icons/items/cypher.svg",
+  "system": {
+    "version": 2,
+    "description": "<p><strong>Nivel:</strong> 1d6 + 2</p><p><strong>Aspecto:</strong> App, espejo, cuadrado de ganchillo</p><p><strong>Efecto:</strong> Una pantalla tecnológica (un televisor, el monitor de un ordenador, un smartphone o similar) a corto alcance muestra lo que el usuario desee durante un máximo de un minuto por nivel del Cypher. Puede mostrar imágenes, texto o formas y colores sin sentido.</p>",
+    "archived": false,
+    "favorite": false,
+    "basic": {
+      "level": "1d6 + 2",
+      "type": [
+        2,
+        1
+      ],
+      "identified": true
+    },
+    "settings": {
+      "general": {
+        "nameUnidentified": ""
+      }
+    }
+  },
+  "effects": [],
+  "folder": null,
+  "flags": {},
+  "_stats": {
+    "compendiumSource": null,
+    "duplicateSource": null,
+    "coreVersion": "12.331",
+    "systemId": "cyphersystem",
+    "systemVersion": "3.1.1",
+    "createdTime": 1728664733345,
+    "modifiedTime": 1728665597439,
+    "lastModifiedBy": "8a7UeBuE2Te4Qbf0"
+  },
+  "_id": "293eVk73lmCOrnGZ",
+  "sort": 1600000,
+  "ownership": {
+    "default": 0,
+    "Y5l4os2gH4UB8COB": 3,
+    "8a7UeBuE2Te4Qbf0": 3
+  },
+  "_key": "!items!293eVk73lmCOrnGZ"
+}

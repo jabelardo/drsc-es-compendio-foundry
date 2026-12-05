@@ -1,0 +1,63 @@
+{
+  "_id": "ZOfmWQFbwSJQB4wm",
+  "name": "Conocimiento de ruinas",
+  "type": "ability",
+  "img": "systems/cyphersystem/icons/items/ability.svg",
+  "effects": [],
+  "folder": null,
+  "sort": 0,
+  "flags": {
+    "core": {
+      "sourceId": "Compendium.drsc-es-compendio-foundry.abilities.ZOfmWQFbwSJQB4wm"
+    }
+  },
+  "system": {
+    "version": 2,
+    "description": "<p>Eres competente en @UUID[Compendium.drsc-es-compendio-foundry.cypher-journals.JournalEntry.KA91wsmAhFpK0XmD.JournalEntryPage.Um4FEIpniQqa6Y4t]{carroñeo}, por lo cual es más probable que encuentres cosas útiles y chatarra que pueda convertirse en cosas útiles en las ruinas de lo que hubo antes. Capacitador.</p><blockquote><p><strong>Nota del editor:</strong> <em>Rust and Redemption</em> presenta esta capacidad de otra forma, pero los efectos son idénticos:</p><ul><li><strong>Conocimiento de ruinas [Ruin Lore]:</strong> Eres competente en @UUID[Compendium.drsc-es-compendio-foundry.cypher-journals.JournalEntry.KA91wsmAhFpK0XmD.JournalEntryPage.Um4FEIpniQqa6Y4t]{carroñeo}, lo que significa que tienes más probabilidades de encontrar cosas útiles (y chatarra que quizá pueda convertirse en cosas útiles) en las ruinas de lo que hubo antes. Capacitador.</li></ul></blockquote>",
+    "archived": false,
+    "favorite": false,
+    "settings": {
+      "rollButton": {
+        "pool": "Pool",
+        "skill": "Practiced",
+        "assets": "0",
+        "effort1": "0",
+        "effort2": "0",
+        "effort3": "0",
+        "stepModifier": "eased",
+        "additionalSteps": 0,
+        "additionalCost": 0,
+        "damage": 0,
+        "damagePerLOE": 3,
+        "teen": "",
+        "bonus": 0,
+        "macroUuid": "",
+        "macroExecuteAsGM": false
+      },
+      "general": {
+        "sorting": "Ability",
+        "spellTier": "low",
+        "unmaskedForm": "Mask"
+      }
+    },
+    "basic": {
+      "cost": "0",
+      "pool": "Pool"
+    }
+  },
+  "ownership": {
+    "default": 0,
+    "k2TkElLx959B0lm5": 3
+  },
+  "_stats": {
+    "systemId": "cyphersystem",
+    "systemVersion": "3.0.0",
+    "coreVersion": "12.330",
+    "createdTime": null,
+    "modifiedTime": 1723380216634,
+    "lastModifiedBy": "8a7UeBuE2Te4Qbf0",
+    "compendiumSource": "Compendium.drsc-es-compendio-foundry.abilities.ZOfmWQFbwSJQB4wm",
+    "duplicateSource": null
+  },
+  "_key": "!items!ZOfmWQFbwSJQB4wm"
+}

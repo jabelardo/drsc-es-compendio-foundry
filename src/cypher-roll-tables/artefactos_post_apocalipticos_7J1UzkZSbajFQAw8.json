@@ -1,0 +1,237 @@
+{
+  "name": "Artefactos post-apocalípticos",
+  "img": "icons/svg/d20-grey.svg",
+  "description": "",
+  "results": [
+    {
+      "type": "pack",
+      "documentCollection": "drsc-es-compendio-foundry.artifacts-post-apocalyptic",
+      "weight": 2,
+      "range": [
+        1,
+        2
+      ],
+      "drawn": false,
+      "text": "Autodoc",
+      "documentId": "RCr7oVmh9Lhk9jHG",
+      "img": "systems/cyphersystem/icons/items/artifact.svg",
+      "_id": "MigfSLPBhRpyaOd5",
+      "flags": {},
+      "_key": "!tables.results!7J1UzkZSbajFQAw8.MigfSLPBhRpyaOd5"
+    },
+    {
+      "type": "pack",
+      "documentCollection": "drsc-es-compendio-foundry.artifacts-post-apocalyptic",
+      "weight": 2,
+      "range": [
+        3,
+        4
+      ],
+      "drawn": false,
+      "text": "Carbonizador",
+      "documentId": "AZFFxOJ32vYlmTSG",
+      "img": "systems/cyphersystem/icons/items/artifact.svg",
+      "_id": "3EOwSZurlr3AviFS",
+      "flags": {},
+      "_key": "!tables.results!7J1UzkZSbajFQAw8.3EOwSZurlr3AviFS"
+    },
+    {
+      "type": "pack",
+      "documentCollection": "drsc-es-compendio-foundry.artifacts-post-apocalyptic",
+      "weight": 2,
+      "range": [
+        5,
+        6
+      ],
+      "drawn": false,
+      "text": "Enviroscáner",
+      "documentId": "54P9fzXQjgpQT1gZ",
+      "img": "systems/cyphersystem/icons/items/artifact.svg",
+      "_id": "odIHA9xFwNcpedoY",
+      "flags": {},
+      "_key": "!tables.results!7J1UzkZSbajFQAw8.odIHA9xFwNcpedoY"
+    },
+    {
+      "type": "pack",
+      "documentCollection": "drsc-es-compendio-foundry.artifacts-post-apocalyptic",
+      "weight": 1,
+      "range": [
+        7,
+        7
+      ],
+      "drawn": false,
+      "text": "Borrador de memoria",
+      "documentId": "Jf6ACSS82QiRsvtL",
+      "img": "systems/cyphersystem/icons/items/artifact.svg",
+      "_id": "PAWGe9Y5yvlQSJ22",
+      "flags": {},
+      "_key": "!tables.results!7J1UzkZSbajFQAw8.PAWGe9Y5yvlQSJ22"
+    },
+    {
+      "type": "pack",
+      "documentCollection": "drsc-es-compendio-foundry.artifacts-post-apocalyptic",
+      "weight": 1,
+      "range": [
+        8,
+        8
+      ],
+      "drawn": false,
+      "text": "Exoesqueleto militar",
+      "documentId": "xGGPXV5UufPD4m5F",
+      "img": "systems/cyphersystem/icons/items/artifact.svg",
+      "_id": "SmMlZHvuMVssv0l7",
+      "flags": {},
+      "_key": "!tables.results!7J1UzkZSbajFQAw8.SmMlZHvuMVssv0l7"
+    },
+    {
+      "type": "pack",
+      "documentCollection": "drsc-es-compendio-foundry.artifacts-post-apocalyptic",
+      "weight": 1,
+      "range": [
+        9,
+        9
+      ],
+      "drawn": false,
+      "text": "Inductor de mutaciones",
+      "documentId": "GgWQz87nNrM6mZeU",
+      "img": "systems/cyphersystem/icons/items/artifact.svg",
+      "_id": "O1VTsnAaddsPi5hm",
+      "flags": {},
+      "_key": "!tables.results!7J1UzkZSbajFQAw8.O1VTsnAaddsPi5hm"
+    },
+    {
+      "type": "pack",
+      "documentCollection": "drsc-es-compendio-foundry.artifacts-post-apocalyptic",
+      "weight": 3,
+      "range": [
+        10,
+        12
+      ],
+      "drawn": false,
+      "text": "Nanorrifle",
+      "documentId": "C7iTxI6BHTlumFqe",
+      "img": "systems/cyphersystem/icons/items/artifact.svg",
+      "_id": "aO3Z7RE1ESpff2oS",
+      "flags": {},
+      "_key": "!tables.results!7J1UzkZSbajFQAw8.aO3Z7RE1ESpff2oS"
+    },
+    {
+      "type": "pack",
+      "documentCollection": "drsc-es-compendio-foundry.artifacts-post-apocalyptic",
+      "weight": 1,
+      "range": [
+        13,
+        13
+      ],
+      "drawn": false,
+      "text": "Puño cohete",
+      "documentId": "T82EmpHsb9cNyyPX",
+      "img": "systems/cyphersystem/icons/items/artifact.svg",
+      "_id": "NGnRGgpUOogTMHln",
+      "flags": {},
+      "_key": "!tables.results!7J1UzkZSbajFQAw8.NGnRGgpUOogTMHln"
+    },
+    {
+      "type": "pack",
+      "documentCollection": "drsc-es-compendio-foundry.artifacts-post-apocalyptic",
+      "weight": 3,
+      "range": [
+        14,
+        16
+      ],
+      "drawn": false,
+      "text": "Granada propulsada por cohete",
+      "documentId": "rQg6ztpLMylwK5RB",
+      "img": "systems/cyphersystem/icons/items/artifact.svg",
+      "_id": "TS1Fiet2aC3BQ35A",
+      "flags": {},
+      "_key": "!tables.results!7J1UzkZSbajFQAw8.TS1Fiet2aC3BQ35A"
+    },
+    {
+      "type": "pack",
+      "documentCollection": "drsc-es-compendio-foundry.artifacts-post-apocalyptic",
+      "weight": 1,
+      "range": [
+        17,
+        17
+      ],
+      "drawn": false,
+      "text": "Sello de Salomón",
+      "documentId": "ijFAdAFJ8UMwGEF0",
+      "img": "systems/cyphersystem/icons/items/artifact.svg",
+      "_id": "R8uSPRq6is1ZvPMc",
+      "flags": {},
+      "_key": "!tables.results!7J1UzkZSbajFQAw8.R8uSPRq6is1ZvPMc"
+    },
+    {
+      "type": "pack",
+      "documentCollection": "drsc-es-compendio-foundry.artifacts-post-apocalyptic",
+      "weight": 1,
+      "range": [
+        18,
+        18
+      ],
+      "drawn": false,
+      "text": "Lanza del Destino",
+      "documentId": "FlrEJ1RykAcbGPif",
+      "img": "systems/cyphersystem/icons/items/artifact.svg",
+      "_id": "hsNSxj77AG9UT7Yu",
+      "flags": {},
+      "_key": "!tables.results!7J1UzkZSbajFQAw8.hsNSxj77AG9UT7Yu"
+    },
+    {
+      "type": "pack",
+      "documentCollection": "drsc-es-compendio-foundry.artifacts-post-apocalyptic",
+      "weight": 1,
+      "range": [
+        19,
+        19
+      ],
+      "drawn": false,
+      "text": "Escáner de terahercios",
+      "documentId": "lQDbPJOz1VYXe54s",
+      "img": "systems/cyphersystem/icons/items/artifact.svg",
+      "_id": "0wADBG10m2uQxyg0",
+      "flags": {},
+      "_key": "!tables.results!7J1UzkZSbajFQAw8.0wADBG10m2uQxyg0"
+    },
+    {
+      "type": "pack",
+      "documentCollection": "drsc-es-compendio-foundry.artifacts-post-apocalyptic",
+      "weight": 1,
+      "range": [
+        20,
+        20
+      ],
+      "drawn": false,
+      "text": "Discos de transferencia",
+      "documentId": "NiBrzv78CxijA7UY",
+      "img": "systems/cyphersystem/icons/items/artifact.svg",
+      "_id": "a08v2qfUaJvo10Eu",
+      "flags": {},
+      "_key": "!tables.results!7J1UzkZSbajFQAw8.a08v2qfUaJvo10Eu"
+    }
+  ],
+  "replacement": true,
+  "displayRoll": true,
+  "folder": "NV5YGw19yfPB1kTD",
+  "ownership": {
+    "default": 0,
+    "8a7UeBuE2Te4Qbf0": 3
+  },
+  "flags": {},
+  "_stats": {
+    "compendiumSource": null,
+    "duplicateSource": null,
+    "coreVersion": "12.331",
+    "systemId": "cyphersystem",
+    "systemVersion": "3.0.0",
+    "createdTime": 1725177954242,
+    "modifiedTime": 1725177954242,
+    "lastModifiedBy": "8a7UeBuE2Te4Qbf0"
+  },
+  "formula": "1d20",
+  "_id": "7J1UzkZSbajFQAw8",
+  "sort": 0,
+  "_key": "!tables!7J1UzkZSbajFQAw8"
+}

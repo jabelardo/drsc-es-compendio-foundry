@@ -1,0 +1,257 @@
+{
+  "folder": "S141Kl32HQFWFvbA",
+  "name": "Equipo",
+  "_id": "7Ihgd5WyQWeu13h3",
+  "sort": 1100000,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {},
+  "pages": [
+    {
+      "sort": 100000,
+      "name": "Referencia rápida: Equipo",
+      "type": "text",
+      "_id": "iYbYE7zjokK8gevZ",
+      "title": {
+        "show": true,
+        "level": 1
+      },
+      "image": {},
+      "text": {
+        "format": 1,
+        "content": "<ul><li>@UUID[Compendium.drsc-es-compendio-foundry.cypher-journals.JournalEntry.7Ihgd5WyQWeu13h3.JournalEntryPage.O2tH9RN6wCkDKSHn]{Dinero y precios}</li><li>@UUID[Compendium.drsc-es-compendio-foundry.cypher-journals.JournalEntry.7Ihgd5WyQWeu13h3.JournalEntryPage.S3Mc6JATu0lfRjqS]{Categorías de precios}</li><li>@UUID[Compendium.drsc-es-compendio-foundry.cypher-journals.JournalEntry.7Ihgd5WyQWeu13h3.JournalEntryPage.sVBgoD7IhbEMiKTu]{Armadura}</li><li>@UUID[Compendium.drsc-es-compendio-foundry.cypher-journals.JournalEntry.7Ihgd5WyQWeu13h3.JournalEntryPage.9Si2uMHchclN4kKG]{Armas}</li><li>@UUID[Compendium.drsc-es-compendio-foundry.cypher-journals.JournalEntry.7Ihgd5WyQWeu13h3.JournalEntryPage.tXP7DnYGvjBwrmAr]{Artículos y servicios diversos}</li><li>@UUID[Compendium.drsc-es-compendio-foundry.cypher-journals.JournalEntry.7Ihgd5WyQWeu13h3.JournalEntryPage.74CDegJJ9tV1TNOq]{Cyphers}</li><li>@UUID[Compendium.drsc-es-compendio-foundry.cypher-journals.JournalEntry.7Ihgd5WyQWeu13h3.JournalEntryPage.ywtpbnXBkPCxnrBQ]{Artefactos}</li></ul><h2>Equipo por género</h2><ul><li>@UUID[Compendium.drsc-es-compendio-foundry.cypher-journals.JournalEntry.A5812o2iKe1VvDsN.JournalEntryPage.MxNTv3qcxwx3xg6J]{Ciencia ficción}</li><li>@UUID[Compendium.drsc-es-compendio-foundry.cypher-journals.JournalEntry.Q5b5JqxeBRMwlPbV.JournalEntryPage.8fAKgKnVq2l4Bhfw]{Cuentos de hadas}</li><li>@UUID[Compendium.drsc-es-compendio-foundry.cypher-journals.JournalEntry.cTUDJ0NHtBbsccEs.JournalEntryPage.kJHBID5NVV356KT3]{Fantasía}</li><li>@UUID[Compendium.drsc-es-compendio-foundry.cypher-journals.JournalEntry.uYj810AF3vGKmf4l.JournalEntryPage.xR1gKSAkplPinGVW]{Magia moderna}</li><li>@UUID[Compendium.drsc-es-compendio-foundry.cypher-journals.JournalEntry.Y1n71AWv5BBg8T2n.JournalEntryPage.IqYzAl0mHELSAmYq]{Moderno}</li><li>@UUID[Compendium.drsc-es-compendio-foundry.cypher-journals.JournalEntry.tvS7BaufhZ8UBVV6.JournalEntryPage.9FRpHiDZGUKy2vyH]{Oeste extraño}</li><li>@UUID[Compendium.drsc-es-compendio-foundry.cypher-journals.JournalEntry.KA91wsmAhFpK0XmD.JournalEntryPage.OQ4AL9RpwzxLmmBV]{Post-apocalíptico}</li><li>@UUID[Compendium.drsc-es-compendio-foundry.cypher-journals.JournalEntry.nxXGu7lt6zRZ4ERd.JournalEntryPage.505gOiMgbJIluCLF]{Superhéroes}</li></ul><h2>Reglas opcionales</h2><ul><li>@UUID[Compendium.drsc-es-compendio-foundry.cypher-journals.JournalEntry.7Ihgd5WyQWeu13h3.JournalEntryPage.9Si2uMHchclN4kKG#regla-opcional:-armas-letales]{Armas letales}</li><li>@UUID[Compendium.drsc-es-compendio-foundry.cypher-journals.JournalEntry.7Ihgd5WyQWeu13h3.JournalEntryPage.NjL1kZwaDQ7y5TjV#regla-opcional:-carga-de-armadura-alternativa]{Carga de armadura alternativa}</li><li>@UUID[Compendium.drsc-es-compendio-foundry.cypher-journals.JournalEntry.7Ihgd5WyQWeu13h3.JournalEntryPage.S3Mc6JATu0lfRjqS#regla-opcional:-dinero-y-agotamiento-de-recursos]{Dinero y agotamiento de recursos}</li><li>@UUID[Compendium.drsc-es-compendio-foundry.cypher-journals.JournalEntry.7Ihgd5WyQWeu13h3.JournalEntryPage.NjL1kZwaDQ7y5TjV#regla-opcional:-menor-coste-de-esfuerzo-de-velocidad-por-llevar-armadura]{Menor coste de Esfuerzo de Velocidad por llevar armadura}</li><li>@UUID[Compendium.drsc-es-compendio-foundry.cypher-journals.JournalEntry.7Ihgd5WyQWeu13h3.JournalEntryPage.9Si2uMHchclN4kKG#regla-opcional:-propiedades-de-las-armas]{Propiedades de las armas}</li><li>@UUID[Compendium.drsc-es-compendio-foundry.cypher-journals.JournalEntry.7Ihgd5WyQWeu13h3.JournalEntryPage.ywtpbnXBkPCxnrBQ#regla-opcional:-revivir-artefactos]{Revivir artefactos}</li></ul><h2>Secciones relacionadas</h2><ul><li>@UUID[Compendium.drsc-es-compendio-foundry.cypher-journals.JournalEntry.A5812o2iKe1VvDsN.JournalEntryPage.M7qXehiSkOyr1ah9#ejemplos-de-naves-estelares]{Naves estelares}</li><li>@UUID[Compendium.drsc-es-compendio-foundry.cypher-journals.JournalEntry.A5812o2iKe1VvDsN.JournalEntryPage.T5cpkC7gGlg1Pbgh]{Vehículos y naves espaciales}</li></ul><p>El equipo en el Sistema Cypher juega un papel muy pequeño. Es mucho más importante centrarse en lo que puedes hacer que en lo que tienes. Aun así, a veces es importante saber si tienes suficiente cuerda, o qué tipo de arma tiene tu piloto espacial en la cadera.</p>",
+        "markdown": ""
+      },
+      "video": {
+        "controls": true,
+        "volume": 0.5
+      },
+      "src": null,
+      "system": {},
+      "ownership": {
+        "default": -1
+      },
+      "flags": {},
+      "_key": "!journal.pages!7Ihgd5WyQWeu13h3.iYbYE7zjokK8gevZ"
+    },
+    {
+      "sort": 200000,
+      "name": "Dinero y precios",
+      "type": "text",
+      "_id": "O2tH9RN6wCkDKSHn",
+      "title": {
+        "show": true,
+        "level": 1
+      },
+      "image": {},
+      "text": {
+        "format": 1,
+        "content": "<p>Dólares, libras, euros, créditos, piezas de oro, cuentas de solval marciano, lunas y estrellas de Corso, tapones de botellas... en tu juego se puede usar muchos tipos de dinero diferente, dependiendo de la ambientación y el género. Deberías usar lo que te guste. En las reglas del Sistema Cypher, hablamos en generalidades más que en detalles. Al igual que decimos @UUID[Compendium.drsc-es-compendio-foundry.cypher-journals.JournalEntry.mgiS3RdzS6b5sIPJ.JournalEntryPage.Ul4BVwMegeN0K3YL]{distancia} inmediata o corta en lugar de dar números precisos, hablamos de bienes y servicios en términos de barato, precio moderado, caro, muy caro o exorbitante.</p><p>El DJ puede averiguar qué significan esas cosas en su ambientación. En una ambientación de fantasía, un objeto barato puede ser 1 o 2 peniques de cobre, mientras que un objeto caro puede requerir oro en la mesa. La cantidad exacta puede variar, y en muchas campañas, la cantidad exacta importará. El DJ elaborará una lista de precios detallada para su ambientación, y los jugadores harán un seguimiento de su dinero en sus @UUID[Compendium.drsc-es-compendio-foundry.cypher-journals.JournalEntry.Dm0BRkeX6cIWXlAH.JournalEntryPage.aeEG6stgOgEvtLzt#hoja-de-personaje]{hojas de personaje} para determinar lo que pueden permitirse, ignorando a menudo los términos barato, moderadamente caro, etc.</p><p>Pero algunos DJs pueden querer mantener las cosas simples y usar sólo los términos generales, indicando el dinero sólo como sabor de vez en cuando. En un juego de ópera espacial, en el que los PJs son la tripulación de una nave estelar que recorre la galaxia en busca de aventuras y beneficios, el combustible y el mantenimiento de la nave pueden ser caros. Llevar a unos cuantos pasajeros desde Epsilon Eridani de vuelta a la Tierra podría ganar lo suficiente para comprar seis artículos caros, pero costaría el equivalente a dos artículos caros, dejando a la tripulación con los medios para repostar y mantener la nave para dos viajes más. En un juego de este tipo, en el que el dinero sólo significa mantener la nave volando, nadie tiene que hablar en cantidades concretas. Los personajes podrían referirse a \"créditos galácticos\" o algo similar, pero las cantidades podrían no estar registradas en las hojas de personaje.</p>",
+        "markdown": ""
+      },
+      "video": {
+        "controls": true,
+        "volume": 0.5
+      },
+      "src": null,
+      "system": {},
+      "ownership": {
+        "default": -1
+      },
+      "flags": {},
+      "_key": "!journal.pages!7Ihgd5WyQWeu13h3.O2tH9RN6wCkDKSHn"
+    },
+    {
+      "sort": 300000,
+      "name": "Categorías de precios",
+      "type": "text",
+      "_id": "S3Mc6JATu0lfRjqS",
+      "title": {
+        "show": true,
+        "level": 1
+      },
+      "image": {},
+      "text": {
+        "format": 1,
+        "content": "<p>Hay cinco categorías de precios para bienes y servicios.</p><ul><li><p>Un artículo <strong>barato</strong> es algo que la gente común compra. Una simple comida o una bebida en el bar. Un bolígrafo y algo de papel. Un libro o una revista.</p></li><li><p>Un artículo <strong>moderado</strong> de precio es algo que la gente común compra, pero no muy a menudo y no en grandes cantidades. Un mueble pequeño. Un entretenimiento importante. Una comida cara. Un traje nuevo.</p></li><li><p>Un artículo <strong>caro</strong> es algo que pondría a prueba las finanzas de una persona común. El alquiler de un simple apartamento. Un mueble importante. Un traje muy bonito. El coste de un viaje largo (si es apropiado para el entorno).</p></li><li><p>Un artículo <strong>muy caro</strong> está probablemente fuera del alcance de la mayoría de la gente, salvo en circunstancias muy especiales. Joyas. Mobiliario de lujo.</p></li><li><p>Un artículo <strong>exorbitante</strong> es algo que sólo pueden permitirse los muy ricos. Una casa muy bonita. Un barco. Joyas o arte extremadamente caro.</p></li><li><p>Un artículo <strong>invaluable</strong> es algo que ni siquiera los muy ricos pueden permitirse, y que requiere los recursos de un estado-nación, o de una entidad similar apropiada para la ambientación, para adquirirlo o construirlo.</p></li></ul><p>Piensa en las categorías como potencias de 10. Es decir, un artículo de precio moderado es diez veces más caro que un artículo barato. Un artículo caro es diez veces más costoso que un artículo de precio moderado, y por tanto 100 veces el coste de algo barato. Un artículo muy caro cuesta diez veces más que uno caro, 100 veces más que uno moderado y 1000 veces más que uno barato. Un artículo exorbitante tiene un precio diez veces superior.</p><blockquote><p>En algunos entornos, incluso la generalización que ofrecen las categorías de precios podría ser demasiado específica o engorrosa. En muchos juegos de superhéroes, por ejemplo, los precios son relativamente irrelevantes. Después de salvar la ciudad, los típicos superhéroes no se preocupan de pagar el alquiler o de cuánto va a costar la cena. En cambio, en un juego de superhéroes más crudo, quizá sea eso lo que les preocupa.</p></blockquote><h2>Utilizando las categorías de precios</h2><p>Independientemente de lo preciso que quieras ser con los precios y el dinero, puedes utilizar las categorías de precios de diversas maneras.</p><p>Es fácil para un DJ decir a un jugador \"Puedes permitirte dos cosas extra de precio moderado al comienzo de la partida\". El jugador puede buscar en la lista y elegir dos objetos de precio moderado sin preocuparse por su coste. Además, este enfoque deja claro que reciben dos objetos, no veinte objetos baratos o uno más caro que quizás no sería apropiado para un personaje inicial. Las categorías facilitan agrupar artículos similares.</p><p>El DJ también puede decir \"Puedes tener los objetos baratos que quieras, y no te preocupes por el coste\". En rangos más altos, cuando los PJs tienen más riqueza, @UUID[Compendium.drsc-es-compendio-foundry.cypher-journals.JournalEntry.3S85Pxr5FiW7wzx7.JournalEntryPage.PUmIe8EzftMq2KRm]{seguidores}, etc., el DJ puede hacer esto con artículos moderados o incluso caros. Esto permite que el grupo no tenga que jugar con un viaje de compras para conseguir suministros, y los jugadores no tienen que rastrear los precios hasta la última moneda.</p><p>Por último, las categorías pueden servir de abreviatura a la hora de evaluar el botín, repartirlo entre los PJs y resolver otros sucesos basados en la historia que surgen en el juego sin tener que ocuparse de las minucias de los precios exactos. Esto es especialmente útil en los juegos de alto poder donde los PJs son ricos y poderosos.</p><blockquote><p><strong>Nivel de equipamiento:</strong> El equipo mundano es de nivel 4 aproximadamente: menos si es de calidad o materiales inferiores, y más si es de calidad o materiales superiores. Esto significa que en una ambientación basada en un pasado lejano, el nivel por defecto podría ser 3, mientras que en el futuro podría ser 5 o 6. Así, una herramienta media de un siervo en la Edad Media es de nivel 3, fácil de romper, mientras que una herramienta media en una estación espacial es de nivel 6, hecha de polímeros avanzados.</p></blockquote><h3>Regla opcional: Dinero y agotamiento de recursos</h3><ul><li><strong>Poder adquisitivo:</strong> Cada PJ lleva la cuenta de su poder adquisitivo según las @UUID[Compendium.drsc-es-compendio-foundry.cypher-journals.JournalEntry.7Ihgd5WyQWeu13h3.JournalEntryPage.S3Mc6JATu0lfRjqS]{categorías de precios}, hasta un máximo de 15 en cada una. Si una categoría supera 15, el PJ resta 10 y suma 1 a la categoría de precio inmediatamente superior (por ejemplo, un poder adquisitivo de 10 artículos baratos se convierte en 1 artículo de precio moderado). Para convertir poder adquisitivo a la categoría anterior (por ejemplo, de precio moderado a barato), tira 1d6 y suma al resultado la Ventaja de Intelecto del PJ.</li><li><strong>Agotamiento del dinero:</strong> Cuando un PJ hace una compra de cierta categoría de precio y tiene un poder adquisitivo de 10 o menos en ella, tira por agotamiento con un d10 contra el poder adquisitivo de esa categoría. Si el resultado supera el poder adquisitivo del PJ, el poder adquisitivo de esa categoría se reduce en 1. Por ejemplo, si tienes un poder adquisitivo de 4 en la categoría barata y sacas un 5 en una compra, se agota hasta 3. Si compras otra cosa y sacas un 3, se queda en 3. Si el PJ hace una compra y tiene un poder adquisitivo de más de 10, este se reduce en 1 (sin tirada).</li><li><strong>Ingresos:</strong> Los PJs pueden tener gastos habituales, pero también una fuente de ingresos regular, como un trabajo. Los ingresos se suman periódicamente al poder adquisitivo del PJ. Por ejemplo, cada dos semanas un PJ podría ganar lo suficiente para 1 artículo de precio moderado y 5 artículos baratos. Para simplificar, puede ser más fácil contar como ingresos solo lo que queda disponible después de que el PJ cumpla con sus obligaciones y gastos habituales (por ejemplo, el alquiler, las facturas o el pienso de un fiel caballo).</li><li><strong>Recursos:</strong> El DJ también puede aplicar otros métodos de agotamiento a los recursos para @UUID[Compendium.drsc-es-compendio-foundry.cypher-journals.JournalEntry.mgiS3RdzS6b5sIPJ.JournalEntryPage.0Ri05fnvAX6PU1Zv#fabricar,-construir-y-reparar]{fabricar, construir y reparar}; por ejemplo, 1 en 1d6, 2 en 1d10, 3 en 1d20 o 42 en 1d100.</li><li><strong>Intromisiones del DJ:</strong> El agotamiento del dinero y de los recursos puede ser una buena fuente de @UUID[Compendium.drsc-es-compendio-foundry.cypher-journals.JournalEntry.guwvftrVMakrOS1v.JournalEntryPage.tKMcM6tjCw4v8OU0]{intromisiones del DJ}.</li></ul>",
+        "markdown": ""
+      },
+      "video": {
+        "controls": true,
+        "volume": 0.5
+      },
+      "src": null,
+      "system": {},
+      "ownership": {
+        "default": -1
+      },
+      "flags": {},
+      "_key": "!journal.pages!7Ihgd5WyQWeu13h3.S3Mc6JATu0lfRjqS"
+    },
+    {
+      "sort": 400000,
+      "name": "Armadura",
+      "type": "text",
+      "_id": "sVBgoD7IhbEMiKTu",
+      "title": {
+        "show": true,
+        "level": 1
+      },
+      "image": {},
+      "text": {
+        "format": 1,
+        "content": "",
+        "markdown": ""
+      },
+      "video": {
+        "controls": true,
+        "volume": 0.5
+      },
+      "src": null,
+      "system": {},
+      "ownership": {
+        "default": -1
+      },
+      "flags": {},
+      "_key": "!journal.pages!7Ihgd5WyQWeu13h3.sVBgoD7IhbEMiKTu"
+    },
+    {
+      "sort": 500000,
+      "name": "Referencia rápida: Armadura",
+      "type": "text",
+      "_id": "NjL1kZwaDQ7y5TjV",
+      "title": {
+        "show": true,
+        "level": 1
+      },
+      "image": {},
+      "text": {
+        "format": 1,
+        "content": "<ul><li>@UUID[Compendium.drsc-es-compendio-foundry.cypher-journals.JournalEntry.7Ihgd5WyQWeu13h3.JournalEntryPage.NjL1kZwaDQ7y5TjV#uso-de-la-armadura]{Uso de la armadura}</li><li>@UUID[Compendium.drsc-es-compendio-foundry.cypher-journals.JournalEntry.7Ihgd5WyQWeu13h3.JournalEntryPage.NjL1kZwaDQ7y5TjV#coste-de-esfuerzo-de-velocidad-por-nivel-de-esfuerzo-usado]{Coste de Esfuerzo de Velocidad por nivel de Esfuerzo usado}</li><li>@UUID[Compendium.drsc-es-compendio-foundry.cypher-journals.JournalEntry.7Ihgd5WyQWeu13h3.JournalEntryPage.NjL1kZwaDQ7y5TjV#ejemplo:-usar-armadura-ligera]{Ejemplo: Usar armadura ligera}</li><li>@UUID[Compendium.drsc-es-compendio-foundry.cypher-journals.JournalEntry.7Ihgd5WyQWeu13h3.JournalEntryPage.NjL1kZwaDQ7y5TjV#armadura-especial]{Armadura especial}</li><li>@UUID[Compendium.drsc-es-compendio-foundry.cypher-journals.JournalEntry.7Ihgd5WyQWeu13h3.JournalEntryPage.NjL1kZwaDQ7y5TjV#escudos]{Escudos}</li></ul><h2>Reglas opcionales</h2><ul><li>@UUID[Compendium.drsc-es-compendio-foundry.cypher-journals.JournalEntry.7Ihgd5WyQWeu13h3.JournalEntryPage.NjL1kZwaDQ7y5TjV#regla-opcional:-carga-de-armadura-alternativa]{Carga de armadura alternativa}</li><li>@UUID[Compendium.drsc-es-compendio-foundry.cypher-journals.JournalEntry.7Ihgd5WyQWeu13h3.JournalEntryPage.NjL1kZwaDQ7y5TjV#regla-opcional:-menor-coste-de-esfuerzo-de-velocidad-por-llevar-armadura]{Menor coste de Esfuerzo de Velocidad por llevar armadura}</li></ul><p>Los personajes que esperan el peligro suelen llevar armadura. Incluso las protecciones más sencillas ayudan a combatir las puñaladas y los cortes, y las armaduras más sofisticadas o pesadas protegen contra amenazas más graves.</p><p>Sólo puedes llevar un tipo de armadura a la vez: no puedes llevar una cota de malla y una armadura de escamas a la vez, por ejemplo. Sin embargo, las bonificaciones de @UUID[Compendium.drsc-es-compendio-foundry.cypher-journals.JournalEntry.mgiS3RdzS6b5sIPJ.JournalEntryPage.Bp8D4zn2J0CsrqaP#armadura]{Armadura} de múltiples fuentes se combinan para proporcionar un índice de Armadura total. Por ejemplo, si tienes implantes subdérmicos que te dan +1 a la Armadura, un campo de fuerza que te ofrece otro +1 a la Armadura, y @UUID[Compendium.drsc-es-compendio-foundry.cypher-journals.JournalEntry.cTUDJ0NHtBbsccEs.JournalEntryPage.yjABF9WG0JASOifr#descripciones-de-armaduras-de-fantasia]{piel de bestia} que te otorga +2 a la Armadura, tienes un total de +4 a la Armadura.</p><p>En general, la armadura ligera es un artículo de precio moderado, la armadura media es cara y la armadura pesada es muy cara. El capítulo sobre géneros ofrece detalles más específicos sobre los tipos de armadura disponibles en un entorno determinado. Ten en cuenta que, en muchos géneros, es bastante extraño, en el mejor de los casos, correr con una armadura más resistente que una chaqueta de cuero.</p><h2>Uso de la armadura</h2><p>Cualquiera puede llevar cualquier armadura, pero puede ser agotador. Llevar armadura aumenta el coste de usar un nivel de @UUID[Compendium.drsc-es-compendio-foundry.cypher-journals.JournalEntry.Dm0BRkeX6cIWXlAH.JournalEntryPage.16RLuSBjbmrUxJEI#esfuerzo]{Esfuerzo} al intentar una acción basada en @UUID[Compendium.drsc-es-compendio-foundry.cypher-journals.JournalEntry.Dm0BRkeX6cIWXlAH.JournalEntryPage.xaQMS0p5h6hNHKcY#velocidad]{Velocidad}. Así, si llevas una armadura ligera y quieres usar dos niveles de Esfuerzo en una tirada basada en Velocidad para correr por un terreno difícil, te costará 7 puntos de tu Reserva de Velocidad en lugar de 5 (3 para el primer nivel de Esfuerzo, más 2 para el segundo nivel de Esfuerzo, más 1 por nivel por llevar armadura ligera). La Ventaja reduce el coste total de forma normal. Si no tienes experiencia con un determinado tipo de armadura pero la llevas de todos modos, este coste se incrementa en 1. Tener experiencia con un tipo de armadura se llama tener @UUID[Compendium.drsc-es-compendio-foundry.abilities.Item.o2ZDoteWQsFsqTJr]{práctica en armaduras}.</p><table><thead><tr><th>Armadura</th><th>Coste adicional al Esfuerzo en Velocidad por nivel</th></tr></thead><tbody><tr><td>Ligera</td><td>+1</td></tr><tr><td>Media</td><td>+2</td></tr><tr><td>Pesada</td><td>+3</td></tr></tbody></table><blockquote><p><strong>Nota del editor:</strong> La tabla siguiente, que sigue el Cypher System Starter Set de 2024, aclara esta regla. Muestra el bonificador de cada tipo de armadura a la Armadura del PJ y el coste adicional (en puntos de su Reserva de Velocidad) que debe pagar por cada nivel de Esfuerzo que use al intentar una tarea de Velocidad. Por defecto, los PJs usan la columna <em>Sin experiencia</em>. Si un PJ tiene una o más capacidades especiales que reducen el coste de Esfuerzo de Velocidad por llevar armadura (@UUID[Compendium.drsc-es-compendio-foundry.abilities.Item.o2ZDoteWQsFsqTJr]{Práctica en armaduras}, @UUID[Compendium.drsc-es-compendio-foundry.abilities.Item.4eCjeGPA0ovnwIfu]{Especializado en armaduras} y @UUID[Compendium.drsc-es-compendio-foundry.abilities.Item.4k5JFV78A5SiPjFo]{Maestría en armaduras}), usa la columna correspondiente. El coste de Esfuerzo de Velocidad por llevar armadura también puede reducirse con el @UUID[Compendium.drsc-es-compendio-foundry.cypher-journals.JournalEntry.guwvftrVMakrOS1v.JournalEntryPage.VfowdhY8fgFi6Fwy]{avance del personaje}.</p></blockquote><h3>Coste de Esfuerzo de Velocidad por nivel de Esfuerzo usado</h3><table><thead><tr><th>Armadura física</th><th>Bonificador a la Armadura</th><th>Sin experiencia</th><th>Práctica</th><th>Especializado</th><th>Maestría</th><th>Precio</th></tr></thead><tbody><tr><td>Armadura ligera</td><td>+1 a la Armadura</td><td>+2</td><td>+1</td><td>—</td><td>—</td><td>Moderado</td></tr><tr><td>Armadura media</td><td>+2 a la Armadura</td><td>+3</td><td>+2</td><td>+1</td><td>—</td><td>Caro</td></tr><tr><td>Armadura pesada</td><td>+3 a la Armadura</td><td>+4</td><td>+3</td><td>+2</td><td>—</td><td>Muy caro</td></tr></tbody></table><blockquote><p>En las reglas del juego, \"coste de Esfuerzo de Velocidad\", \"coste de Velocidad\", \"penalización de Velocidad\" y \"estorbar\" se usan indistintamente para referirse al contenido de esta tabla.</p></blockquote><h3>Ejemplo: Usar armadura ligera</h3><p>Supongamos que tienes @UUID[Compendium.drsc-es-compendio-foundry.abilities.Item.o2ZDoteWQsFsqTJr]{Práctica en armaduras}, llevas armadura ligera y tienes una @UUID[Compendium.drsc-es-compendio-foundry.cypher-journals.JournalEntry.Dm0BRkeX6cIWXlAH.JournalEntryPage.16RLuSBjbmrUxJEI#ventaja]{Ventaja} de Velocidad de 1. Si usas dos niveles de @UUID[Compendium.drsc-es-compendio-foundry.cypher-journals.JournalEntry.Dm0BRkeX6cIWXlAH.JournalEntryPage.16RLuSBjbmrUxJEI#esfuerzo]{Esfuerzo} en una @UUID[Compendium.drsc-es-compendio-foundry.cypher-journals.JournalEntry.mgiS3RdzS6b5sIPJ.JournalEntryPage.w5iYAtQZUvviYWM4]{tarea de Defensa por Velocidad}, te cuesta 7 puntos de tu @UUID[Compendium.drsc-es-compendio-foundry.cypher-journals.JournalEntry.Dm0BRkeX6cIWXlAH.JournalEntryPage.16RLuSBjbmrUxJEI#reserva]{Reserva} de Velocidad: 3 por el primer nivel de Esfuerzo, más 2 por el segundo, más 2 por llevar armadura ligera (1 por cada nivel de Esfuerzo usado). Tu Ventaja de Velocidad reduce el coste total en 1, con lo que el coste final es de 6 puntos de Velocidad.</p><h3>Armadura especial</h3><p>En algunas ambientaciones puede haber supermateriales, artesanía de otro mundo u otros métodos capaces de producir armaduras especiales; por ejemplo:</p><ul><li>En una ambientación moderna, la @UUID[Compendium.drsc-es-compendio-foundry.cypher-journals.JournalEntry.Y1n71AWv5BBg8T2n.JournalEntryPage.ZvWrTxI3bKHOeGS4#armadura-militar-ligera]{armadura militar ligera} proporciona la protección de una armadura media, pero estorba al PJ como si llevara armadura ligera.</li><li>En una ambientación de fantasía, una @UUID[Compendium.drsc-es-compendio-foundry.cypher-journals.JournalEntry.cTUDJ0NHtBbsccEs.JournalEntryPage.yjABF9WG0JASOifr#descripciones-de-armaduras-de-fantasia]{cota de malla élfica} proporciona la protección de una armadura media, pero es tan ligera y flexible que no estorba al PJ más que la ropa normal.</li></ul><p>En cualquier caso, las armaduras especiales son raras y suben al menos una o dos veces la @UUID[Compendium.drsc-es-compendio-foundry.cypher-journals.JournalEntry.7Ihgd5WyQWeu13h3.JournalEntryPage.S3Mc6JATu0lfRjqS]{categoría de precio} del objeto, así que probablemente no estén disponibles al comienzo de la partida.</p><h2>Escudos</h2><p>Los escudos no proporcionan un bonificador a la característica de @UUID[Compendium.drsc-es-compendio-foundry.cypher-journals.JournalEntry.mgiS3RdzS6b5sIPJ.JournalEntryPage.Bp8D4zn2J0CsrqaP#armadura]{Armadura} del personaje. En su lugar, un escudo proporciona un @UUID[Compendium.drsc-es-compendio-foundry.cypher-journals.JournalEntry.mgiS3RdzS6b5sIPJ.JournalEntryPage.UbOwFjerHcqSmGkv#recursos]{recurso} a las @UUID[Compendium.drsc-es-compendio-foundry.cypher-journals.JournalEntry.mgiS3RdzS6b5sIPJ.JournalEntryPage.w5iYAtQZUvviYWM4]{tiradas de Defensa por Velocidad} mientras se sostiene en una mano. Debes tener una mano libre para usar un escudo.</p><blockquote><p><strong>Nota del editor:</strong> Las capacidades de @UUID[Compendium.drsc-es-compendio-foundry.cypher-journals.JournalEntry.kAW8N0FzrRiXZmDB.JournalEntryPage.LGJKIdktgTwylAkl]{Adepto} también requieren una mano libre, @UUID[Compendium.drsc-es-compendio-foundry.cypher-journals.JournalEntry.kAW8N0FzrRiXZmDB.JournalEntryPage.LGJKIdktgTwylAkl#adepto-de-primer-rango]{salvo que el DJ diga lo contrario}.</p></blockquote><h3>Regla opcional: Menor coste de Esfuerzo de Velocidad por llevar armadura</h3><p>Con esta regla opcional, el coste de Esfuerzo de Velocidad por llevar armadura usa la tabla siguiente:</p><table><thead><tr><th>Armadura física</th><th>Bonificador a la Armadura</th><th>Sin experiencia</th><th>Práctica</th><th>Especializado</th><th>Maestría</th></tr></thead><tbody><tr><td>Armadura ligera</td><td>+1 a la Armadura</td><td>+1</td><td>—</td><td>—</td><td>—</td></tr><tr><td>Armadura media</td><td>+2 a la Armadura</td><td>+2</td><td>+1</td><td>—</td><td>—</td></tr><tr><td>Armadura pesada</td><td>+3 a la Armadura</td><td>+3</td><td>+2</td><td>+1</td><td>—</td></tr></tbody></table><h3>Regla opcional: Carga de armadura alternativa</h3><p>Con esta regla opcional, la armadura no impone un coste de Esfuerzo de Velocidad. En su lugar, llevar armadura tiene estos dos efectos:</p><ul><li><strong>Coste de Vigor por hora:</strong> Debes pagar cierto número de puntos de @UUID[Compendium.drsc-es-compendio-foundry.cypher-journals.JournalEntry.Dm0BRkeX6cIWXlAH.JournalEntryPage.xaQMS0p5h6hNHKcY#vigor]{Vigor} por cada hora que lleves la armadura.</li><li><strong>Penalización a la Reserva de Velocidad:</strong> Llevar armadura reduce el máximo de puntos de tu @UUID[Compendium.drsc-es-compendio-foundry.cypher-journals.JournalEntry.Dm0BRkeX6cIWXlAH.JournalEntryPage.16RLuSBjbmrUxJEI#reserva]{Reserva} de @UUID[Compendium.drsc-es-compendio-foundry.cypher-journals.JournalEntry.Dm0BRkeX6cIWXlAH.JournalEntryPage.xaQMS0p5h6hNHKcY#velocidad]{Velocidad}.</li></ul><table><thead><tr><th>Armadura física</th><th>Bonificador a la Armadura</th><th>Coste de Vigor por hora</th><th>Penalización a la Reserva de Velocidad</th></tr></thead><tbody><tr><td>Armadura ligera</td><td>+1 a la Armadura</td><td>1 punto</td><td>−2 puntos</td></tr><tr><td>Armadura media</td><td>+2 a la Armadura</td><td>2 puntos</td><td>−3 puntos</td></tr><tr><td>Armadura pesada</td><td>+3 a la Armadura</td><td>3 puntos</td><td>−5 puntos</td></tr></tbody></table><p>Con esta regla, usa las variantes del OG-CSRD de estas capacidades:</p><ul><li>Práctica en armaduras</li><li>Especializado en armaduras</li><li>Maestría en armaduras</li></ul><blockquote><p>En las partidas que usen la regla de carga de armadura alternativa, la opción de @UUID[Compendium.drsc-es-compendio-foundry.cypher-journals.JournalEntry.guwvftrVMakrOS1v.JournalEntryPage.VfowdhY8fgFi6Fwy]{avance del personaje} \"Reduce el coste de llevar armadura\" podría reducir en cambio en 1 punto adicional cada uno el coste de Vigor por hora y la penalización a la Reserva de Velocidad por llevar armadura.</p></blockquote>",
+        "markdown": ""
+      },
+      "video": {
+        "controls": true,
+        "volume": 0.5
+      },
+      "src": null,
+      "system": {},
+      "ownership": {
+        "default": -1
+      },
+      "flags": {},
+      "_key": "!journal.pages!7Ihgd5WyQWeu13h3.NjL1kZwaDQ7y5TjV"
+    },
+    {
+      "sort": 600000,
+      "name": "Armas",
+      "type": "text",
+      "_id": "9Si2uMHchclN4kKG",
+      "title": {
+        "show": true,
+        "level": 1
+      },
+      "image": {},
+      "text": {
+        "format": 1,
+        "content": "<p>No todos los personajes están familiarizados con todas las armas. Los @UUID[Compendium.drsc-es-compendio-foundry.cypher-journals.JournalEntry.kAW8N0FzrRiXZmDB.JournalEntryPage.aDiqxJRuQAbhZ3cy]{guerreros} conocen la mayoría de los tipos, pero los @UUID[Compendium.drsc-es-compendio-foundry.cypher-journals.JournalEntry.kAW8N0FzrRiXZmDB.JournalEntryPage.9d74yyd1Y8q0HoQh]{exploradores} prefieren las armas ligeras o medias, y los @UUID[Compendium.drsc-es-compendio-foundry.cypher-journals.JournalEntry.kAW8N0FzrRiXZmDB.JournalEntryPage.LGJKIdktgTwylAkl]{adeptos} y los @UUID[Compendium.drsc-es-compendio-foundry.cypher-journals.JournalEntry.kAW8N0FzrRiXZmDB.JournalEntryPage.4r9aMsczHW2GBgoB]{oradores} suelen limitarse a las armas ligeras. Si empuñas un arma con la que no tienes experiencia, un ataque con esa arma se ve obstaculizado. Tener experiencia con un arma se llama tener práctica con el arma.</p><ul><li><p>Las <strong>armas ligeras</strong> infligen sólo 2 puntos de daño, pero los ataques con ellas se alivian porque son rápidas y fáciles de usar. Las armas ligeras son puñetazos, patadas, cuchillos, hachas de mano, dardos, pistolas muy pequeñas, etc. Las armas que son particularmente pequeñas son armas ligeras.</p></li><li><p>Las <strong>armas medias</strong> infligen 4 puntos de daño. Las armas medias incluyen espadas, hachas de guerra, mazas, ballestas, lanzas, pistolas típicas, rifles ligeros, escopetas recortadas, etc. La mayoría de las armas son medias. Cualquier cosa que pueda usarse con una sola mano (incluso si se usa a menudo con las dos manos, como un bastón o una lanza) es un arma media.</p></li><li><p>Las <strong>armas pesadas</strong> infligen 6 puntos de daño, y debes usar las dos manos para atacar con ellas. Las armas pesadas son enormes espadas, grandes martillos, enormes hachas, alabardas, ballestas pesadas, rifles, escopetas normales, rifles de ronda, etc. Cualquier cosa que deba usarse a dos manos es un arma pesada.</p></li></ul><table><thead><tr><th>Arma</th><th>Daño</th></tr></thead><tbody><tr><td>Ligera</td><td>2 puntos (ataque aliviado)</td></tr><tr><td>Media</td><td>4 puntos</td></tr><tr><td>Pesada</td><td>6 puntos</td></tr></tbody></table><p>En general, las armas ligeras son artículos de precio moderado, las armas medias son caras y las armas pesadas son muy caras. La munición para un arma a distancia es barata. El capítulo sobre géneros ofrece detalles más específicos sobre las armas disponibles en un entorno determinado. Ten en cuenta que en muchos géneros no es aceptable ir por ahí con armas peligrosas.</p><blockquote><p><strong>Nota del editor:</strong> Al hacer @UUID[Compendium.drsc-es-compendio-foundry.cypher-journals.JournalEntry.mgiS3RdzS6b5sIPJ.JournalEntryPage.Bp8D4zn2J0CsrqaP]{ataques} cuerpo a cuerpo, el PJ puede elegir usar su @UUID[Compendium.drsc-es-compendio-foundry.cypher-journals.JournalEntry.Dm0BRkeX6cIWXlAH.JournalEntryPage.xaQMS0p5h6hNHKcY#vigor]{Vigor} o su @UUID[Compendium.drsc-es-compendio-foundry.cypher-journals.JournalEntry.Dm0BRkeX6cIWXlAH.JournalEntryPage.xaQMS0p5h6hNHKcY#velocidad]{Velocidad} para la tarea. Los ataques a distancia suelen ser tareas de Velocidad. Esto refleja que en el cuerpo a cuerpo a veces se usa la fuerza bruta y a veces la destreza, mientras que en los ataques a distancia todo depende de apuntar con cuidado.</p></blockquote><h3>Regla opcional: Armas letales</h3><p>El DJ puede usar esta regla opcional para hacer del combate con armas un elemento central (y letal) del juego, duplicando el daño base de los @UUID[Compendium.drsc-es-compendio-foundry.cypher-journals.JournalEntry.mgiS3RdzS6b5sIPJ.JournalEntryPage.Bp8D4zn2J0CsrqaP]{ataques} con armas que tienen éxito.</p><ul><li><strong>Armas ligeras:</strong> Los ataques con armas ligeras no se alivian, salvo que se trate de un arma especial (a criterio del DJ).</li></ul><table><thead><tr><th>Arma</th><th>Ataque</th><th>Daño</th><th>Precio</th></tr></thead><tbody><tr><td>Ataque sin armas</td><td>Aliviado</td><td>2 puntos</td><td>—</td></tr><tr><td>Ligera</td><td>—</td><td>4 puntos</td><td>Moderado</td></tr><tr><td>Ligera (especial)</td><td>Aliviado</td><td>4 puntos</td><td>Caro</td></tr><tr><td>Media</td><td>—</td><td>8 puntos</td><td>Caro</td></tr><tr><td>Pesada</td><td>—</td><td>12 puntos</td><td>Muy caro</td></tr></tbody></table><p>Al usar esta regla opcional, el DJ puede plantearse otras modificaciones del juego apropiadas para la ambientación, como:</p><ul><li><strong>Armadura eficaz:</strong> El bonificador a la @UUID[Compendium.drsc-es-compendio-foundry.cypher-journals.JournalEntry.mgiS3RdzS6b5sIPJ.JournalEntryPage.Bp8D4zn2J0CsrqaP#armadura]{Armadura} por llevar @UUID[Compendium.drsc-es-compendio-foundry.cypher-journals.JournalEntry.7Ihgd5WyQWeu13h3.JournalEntryPage.NjL1kZwaDQ7y5TjV#uso-de-la-armadura]{armadura física} se duplica.</li><li><strong>Capacidades letales:</strong> El daño que infligen las @UUID[Compendium.drsc-es-compendio-foundry.cypher-journals.JournalEntry.Dm0BRkeX6cIWXlAH.JournalEntryPage.IzNYDwYxAlHWhKXi]{capacidades especiales} y las criaturas y PNJs se duplica.</li><li><strong>Supremacía marcial:</strong> Los PJs no pueden elegir capacidades de tipo que inflijan daño, salvo que requieran usar un arma; por ejemplo, las de los @UUID[Compendium.drsc-es-compendio-foundry.cypher-journals.JournalEntry.Y1n71AWv5BBg8T2n.JournalEntryPage.KjUMJmQMWGfR21n4#rasgos-mundanos]{rasgos mundanos}.</li></ul><h3>Regla opcional: Propiedades de las armas</h3><p>El DJ puede añadir a las armas propiedades adicionales que beneficien a las capacidades de las categorías @UUID[Compendium.drsc-es-compendio-foundry.cypher-journals.JournalEntry.AZ8fCQfABo24O0Mj.JournalEntryPage.Z1lcDq2FRai64ING]{Ataque especial} o @UUID[Compendium.drsc-es-compendio-foundry.cypher-journals.JournalEntry.AZ8fCQfABo24O0Mj.JournalEntryPage.RB988RbWwwAxCb26]{Errata}.</p><p>Algunos ejemplos de propiedades de armas:</p><ul><li><strong>Cortante:</strong> +1 al daño contra objetivos sin armadura; −1 al daño contra objetivos con armadura.</li><li><strong>Perforante:</strong> +1 al daño en todas las @UUID[Compendium.drsc-es-compendio-foundry.cypher-journals.JournalEntry.mgiS3RdzS6b5sIPJ.JournalEntryPage.wdIaVLBs5QL2ge3S#resultados-especiales]{tiradas especiales}; −1 al daño en un ataque con éxito con una tirada de 5 o menos.</li><li><strong>Contundente:</strong> Ignora 1 punto de @UUID[Compendium.drsc-es-compendio-foundry.cypher-journals.JournalEntry.mgiS3RdzS6b5sIPJ.JournalEntryPage.Bp8D4zn2J0CsrqaP#armadura]{Armadura}; −1 al daño contra objetivos sin armadura.</li><li><strong>De alcance:</strong> Proporciona un recurso a las @UUID[Compendium.drsc-es-compendio-foundry.cypher-journals.JournalEntry.mgiS3RdzS6b5sIPJ.JournalEntryPage.w5iYAtQZUvviYWM4]{tiradas de Defensa por Velocidad} contra ataques cuerpo a cuerpo, salvo que el atacante también use un arma de alcance; las tiradas de ataque se obstaculizan en espacios reducidos.</li><li><strong>Arma de fuego:</strong> Ignora 1 punto de Armadura.</li></ul><p>Al usar esta regla, el DJ debería revisar las capacidades de las categorías @UUID[Compendium.drsc-es-compendio-foundry.cypher-journals.JournalEntry.AZ8fCQfABo24O0Mj.JournalEntryPage.Z1lcDq2FRai64ING]{Ataque especial} y @UUID[Compendium.drsc-es-compendio-foundry.cypher-journals.JournalEntry.AZ8fCQfABo24O0Mj.JournalEntryPage.RB988RbWwwAxCb26]{Errata} del Capítulo 9: Capacidades de personaje y asignarlas como opciones de personaje apropiadas.</p><h2>Armas explosivas</h2><p>Las bombas, las granadas, los misiles y otros explosivos funcionan de forma diferente a otras armas. Afectan a todos los objetivos dentro de un área (normalmente un área inmediata) e infligen daño a todos ellos. Se requiere una @UUID[Compendium.drsc-es-compendio-foundry.cypher-journals.JournalEntry.mgiS3RdzS6b5sIPJ.JournalEntryPage.Bp8D4zn2J0CsrqaP]{tirada de ataque} separada para cada uno (o una @UUID[Compendium.drsc-es-compendio-foundry.cypher-journals.JournalEntry.mgiS3RdzS6b5sIPJ.JournalEntryPage.w5iYAtQZUvviYWM4]{tirada de Defensa por Velocidad} si los PJs son los objetivos de dicho ataque), aunque para simplificar, el jugador puede hacer una tirada de ataque y compararla con la dificultad para atacar a cada objetivo. Normalmente, incluso si la tirada de ataque falla (o la tirada de Defensa por Velocidad tiene éxito), los objetivos siguen sufriendo una cantidad menor de daño, a menudo 1 punto.</p><p>Los explosivos como las granadas pueden lanzarse a corta @UUID[Compendium.drsc-es-compendio-foundry.cypher-journals.JournalEntry.mgiS3RdzS6b5sIPJ.JournalEntryPage.Ul4BVwMegeN0K3YL]{distancia}. De lo contrario, se necesita otra arma lanzadora para proyectarlos a larga distancia (o más lejos).</p><blockquote><p><strong>Nota del editor:</strong> Al hacer @UUID[Compendium.drsc-es-compendio-foundry.cypher-journals.JournalEntry.mgiS3RdzS6b5sIPJ.JournalEntryPage.Bp8D4zn2J0CsrqaP#situacion-especial:-ataques-de-area]{ataques de área}, ten en cuenta las reglas de @UUID[Compendium.drsc-es-compendio-foundry.cypher-journals.JournalEntry.mgiS3RdzS6b5sIPJ.JournalEntryPage.Bp8D4zn2J0CsrqaP#modificadores-al-ataque-y-situaciones-especiales]{modificadores al ataque y situaciones especiales} y de @UUID[Compendium.drsc-es-compendio-foundry.cypher-journals.JournalEntry.mgiS3RdzS6b5sIPJ.JournalEntryPage.Bp8D4zn2J0CsrqaP#situacion-especial:-combate-entre-pjs]{combate entre PJs}: los detalles pueden determinar que un uso de una capacidad no provoque \"fuego amigo\", pero otro sí. Esto también podría ser una fuente de @UUID[Compendium.drsc-es-compendio-foundry.cypher-journals.JournalEntry.guwvftrVMakrOS1v.JournalEntryPage.tKMcM6tjCw4v8OU0]{intromisiones del DJ}.</p></blockquote>",
+        "markdown": ""
+      },
+      "video": {
+        "controls": true,
+        "volume": 0.5
+      },
+      "src": null,
+      "system": {},
+      "ownership": {
+        "default": -1
+      },
+      "flags": {},
+      "_key": "!journal.pages!7Ihgd5WyQWeu13h3.9Si2uMHchclN4kKG"
+    },
+    {
+      "sort": 700000,
+      "name": "Artículos y servicios diversos",
+      "type": "text",
+      "_id": "tXP7DnYGvjBwrmAr",
+      "title": {
+        "show": true,
+        "level": 1
+      },
+      "image": {},
+      "text": {
+        "format": 1,
+        "content": "<p>Aunque los tipos de artículos a la venta varían mucho en función del entorno, siempre están presentes algunas cosas, como la comida, el alojamiento y la ropa. Sin embargo, estos bienes y servicios pueden abarcar distintas @UUID[Compendium.drsc-es-compendio-foundry.cypher-journals.JournalEntry.7Ihgd5WyQWeu13h3.JournalEntryPage.S3Mc6JATu0lfRjqS]{categorías de precios}. Por ejemplo, se puede conseguir una comida barata, una comida de precio moderado, una comida cara, etc. Una comida barata es ligera y probablemente poco nutritiva. Una comida cara sólo está disponible en buenos restaurantes de ciertas localidades. Una comida exorbitante es probablemente un festín para una multitud, con los mejores alimentos y bebidas disponibles.</p><p>El alojamiento nocturno es similar, aunque el extremo inferior comienza peor. Una noche de alojamiento barato es probablemente una alfombra llena de pulgas en el suelo de una habitación llena de otros huéspedes. El alojamiento típico (una habitación privada con una cama decente) probablemente esté en el rango de precios moderados. Un alojamiento muy caro podría ser una suite de habitaciones con deliciosas comidas y servicios personales (como masajes y aseo personal) incluidos.</p><p>La ropa barata está a un paso de los trapos, pero la ropa de precio moderado es suficientemente decente. Para una fiesta formal, se necesita ropa cara. Los muy ricos probablemente lleven ropa muy cara la mayor parte del tiempo, y ropa exorbitante (y joyas) cuando van a sus galas de élite.</p><p>En el capítulo de géneros se pueden encontrar otros tipos de artículos diversos.</p>",
+        "markdown": ""
+      },
+      "video": {
+        "controls": true,
+        "volume": 0.5
+      },
+      "src": null,
+      "system": {},
+      "ownership": {
+        "default": -1
+      },
+      "flags": {},
+      "_key": "!journal.pages!7Ihgd5WyQWeu13h3.tXP7DnYGvjBwrmAr"
+    },
+    {
+      "sort": 800000,
+      "name": "Cyphers",
+      "type": "text",
+      "_id": "74CDegJJ9tV1TNOq",
+      "title": {
+        "show": true,
+        "level": 1
+      },
+      "image": {},
+      "text": {
+        "format": 1,
+        "content": "<p>Los Cyphers pueden ser a veces objetos físicos como el equipo, pero funcionan de forma muy diferente. Para ser totalmente exactos, los Cyphers pueden tener la apariencia de equipo, pero no caigas en la trampa de confundirlos. Los Cyphers son mucho más parecidos a las @UUID[Compendium.drsc-es-compendio-foundry.cypher-journals.JournalEntry.Dm0BRkeX6cIWXlAH.JournalEntryPage.IzNYDwYxAlHWhKXi]{capacidades especiales} del PJ que al equipo. En un juego de fantasía, pueden ser pociones, pergaminos o amuletos. En un juego de ciencia ficción, los Cyphers pueden ser interesantes dispositivos desechables o cristales alienígenas de providencia desconocida. En otros juegos, pueden representar simplemente la buena fortuna o la inspiración repentina. Consulta el capítulo de Cyphers para más detalles.</p>",
+        "markdown": ""
+      },
+      "video": {
+        "controls": true,
+        "volume": 0.5
+      },
+      "src": null,
+      "system": {},
+      "ownership": {
+        "default": -1
+      },
+      "flags": {},
+      "_key": "!journal.pages!7Ihgd5WyQWeu13h3.74CDegJJ9tV1TNOq"
+    },
+    {
+      "sort": 900000,
+      "name": "Artefactos",
+      "type": "text",
+      "_id": "ywtpbnXBkPCxnrBQ",
+      "title": {
+        "show": true,
+        "level": 1
+      },
+      "image": {},
+      "text": {
+        "format": 1,
+        "content": "<h2>Referencia rápida: Artefactos</h2><ul><li>@UUID[Compendium.drsc-es-compendio-foundry.cypher-journals.JournalEntry.7Ihgd5WyQWeu13h3.JournalEntryPage.ywtpbnXBkPCxnrBQ#encontrar,-identificar-y-utilizar-los-artefactos]{Encontrar, identificar y utilizar los artefactos}</li></ul><h2>Artefactos por género</h2><ul><li>@UUID[Compendium.drsc-es-compendio-foundry.cypher-journals.JournalEntry.A5812o2iKe1VvDsN.JournalEntryPage.1BGIr4vPbbqZRnDX]{Ciencia ficción}</li><li>@UUID[Compendium.drsc-es-compendio-foundry.cypher-journals.JournalEntry.Q5b5JqxeBRMwlPbV.JournalEntryPage.YrNxpx5ARFARGFEO]{Cuentos de hadas}</li><li>@UUID[Compendium.drsc-es-compendio-foundry.cypher-journals.JournalEntry.cTUDJ0NHtBbsccEs.JournalEntryPage.0Y0cL2bXkQvnIJY4]{Fantasía}</li><li>@UUID[Compendium.drsc-es-compendio-foundry.cypher-journals.JournalEntry.okPHVewHYDCekd30.JournalEntryPage.YsEMnu0hUsANiyoO]{Histórico}</li><li>@UUID[Compendium.drsc-es-compendio-foundry.cypher-journals.JournalEntry.uERflDaU7nqujoX8.JournalEntryPage.HybccWI2Mgig0Be1]{Horror}</li><li>@UUID[Compendium.drsc-es-compendio-foundry.cypher-journals.JournalEntry.uYj810AF3vGKmf4l.JournalEntryPage.QztAopbc8CQkhbYq]{Magia moderna}</li><li>@UUID[Compendium.drsc-es-compendio-foundry.cypher-journals.JournalEntry.tvS7BaufhZ8UBVV6.JournalEntryPage.F7gyMQw4J4UmnK4n]{Oeste extraño}</li><li>@UUID[Compendium.drsc-es-compendio-foundry.cypher-journals.JournalEntry.KA91wsmAhFpK0XmD.JournalEntryPage.MrqVoUKXL87Uyp0w]{Post-apocalíptico}</li><li>@UUID[Compendium.drsc-es-compendio-foundry.cypher-journals.JournalEntry.KA91wsmAhFpK0XmD.JournalEntryPage.GmRUOJ2IcaBpGpBg]{Preapocalíptico}</li><li>@UUID[Compendium.drsc-es-compendio-foundry.cypher-journals.JournalEntry.nxXGu7lt6zRZ4ERd.JournalEntryPage.oG0zwS6BjBPpHjGv]{Superhéroes}</li><li>@UUID[Compendium.drsc-es-compendio-foundry.cypher-journals.JournalEntry.A5812o2iKe1VvDsN.JournalEntryPage.KfoYRbU8qn2ERleA#vehiculos-como-artefactos]{Vehículos de ciencia ficción}</li></ul><h2>Reglas opcionales</h2><ul><li>@UUID[Compendium.drsc-es-compendio-foundry.cypher-journals.JournalEntry.cTUDJ0NHtBbsccEs.JournalEntryPage.2eggzjJt3LjtjmbF#fabricacion-de-artefactos]{Fabricación de artefactos}</li><li>@UUID[Compendium.drsc-es-compendio-foundry.cypher-journals.JournalEntry.7Ihgd5WyQWeu13h3.JournalEntryPage.ywtpbnXBkPCxnrBQ#regla-opcional:-revivir-artefactos]{Revivir artefactos}</li></ul><h2>Secciones relacionadas</h2><ul><li>@UUID[Compendium.drsc-es-compendio-foundry.cypher-journals.JournalEntry.AZ8fCQfABo24O0Mj.JournalEntryPage.jcu2rPvRqpAvftNt]{Categoría de capacidades: Cyphers y artefactos}</li><li>@UUID[Compendium.drsc-es-compendio-foundry.cypher-journals.JournalEntry.sWp8BUHcw33uPDiM.JournalEntryPage.iZLqJRxSGXnKrXSi]{Dirigir el juego: Artefactos}</li></ul><p>Los artefactos son más poderosos que el equipo y no se pueden comprar sin más. El capítulo sobre el género ofrece algunos ejemplos de artefactos apropiados para varios escenarios.</p><p>Cada artefacto tiene un nivel y un índice de agotamiento de energía. Cuando se utiliza o activa un artefacto, el jugador tira el dado designado (1d6, 1d10, 1d20 o 1d100). Si el dado muestra el número de agotamiento, el objeto funciona, pero ese es su último uso. Una entrada de agotamiento de \"-\" significa que el artefacto nunca se agota, y una entrada de \"automático\" significa que sólo se puede utilizar una vez.</p><p>Los artefactos descargados a veces pueden recargarse utilizando las @UUID[Compendium.drsc-es-compendio-foundry.cypher-journals.JournalEntry.mgiS3RdzS6b5sIPJ.JournalEntryPage.0Ri05fnvAX6PU1Zv#fabricar,-construir-y-reparar]{reglas de reparación}, dependiendo de la naturaleza del objeto. Otras @UUID[Compendium.drsc-es-compendio-foundry.cypher-journals.JournalEntry.AZ8fCQfABo24O0Mj.JournalEntryPage.jcu2rPvRqpAvftNt]{capacidades especiales} también pueden recargar un objeto gastado, pero probablemente sólo para un uso.</p><p>Para información DJ sobre artefactos, ver el capítulo @UUID[Compendium.drsc-es-compendio-foundry.cypher-journals.JournalEntry.sWp8BUHcw33uPDiM.JournalEntryPage.iZLqJRxSGXnKrXSi]{Dirigir el Sistema Cypher}.</p><h2>Encontrar, identificar y utilizar los artefactos</h2><p>A veces, los personajes pueden encontrar artefactos durante sus aventuras. Pueden estar en ruinas antiguas, intactas o necesitadas de manipulación para hacerlas funcionar. Pueden haber sido robados de instalaciones militares bien vigiladas. Pueden ser concedidos como recompensa o tomados de enemigos caídos. A veces incluso pueden comprarse a una fuente especializada, pero esto ocurre más raramente de lo que a la mayoría de los PJs les gustaría.</p><p>Después de que los personajes encuentren un artefacto, identificarlo es una tarea de @UUID[Compendium.drsc-es-compendio-foundry.cypher-journals.JournalEntry.Dm0BRkeX6cIWXlAH.JournalEntryPage.xaQMS0p5h6hNHKcY#intelecto]{Intelecto} independiente. El DJ establece la dificultad de la tarea, pero suele ser igual al nivel del artefacto. Identificarlo lleva de quince minutos a tres horas. Si los PJs no pueden identificar un artefacto, pueden llevarlo a un experto para que lo identifique o, si lo desean, lo intercambien o vendan.</p><p>Los personajes pueden intentar usar un artefacto que no ha sido identificado, lo que suele ser una tarea de Intelecto igual al nivel del artefacto + 2. El fracaso puede significar que los PJs no pueden averiguar cómo usar el artefacto o que lo usan incorrectamente (a discreción del DJ). Por supuesto, incluso si los personajes usan un artefacto no identificado correctamente la primera vez, no tienen idea de cuál puede ser el efecto.</p><p>Una vez que los personajes identifican un artefacto, utilizarlo por primera vez requiere una acción adicional de Intelecto; este proceso es mucho más complejo que pulsar un botón. Puede implicar manipular pantallas táctiles, recitar las palabras arcanas adecuadas o cualquier otra cosa que se ajuste a la ambientación. El DJ establece la dificultad, pero suele ser igual al nivel del artefacto.</p><h2>Regla opcional: Revivir artefactos</h2><p>Aunque todos los artefactos tienen un índice de agotamiento, en algunos escenarios se pueden \"revivir\" después de agotarse. Normalmente, hacerlo tiene algún tipo de coste elevado, ya sea en dinero, tiempo, trabajo o algo parecido. Según el escenario, un personaje podría llevar un artefacto a un reparador conocido que cobra un dineral por sus servicios, hacer un trato con una entidad poderosa que tiene una magia especial para devolver los objetos a la vida, o colarse en una empresa para robar una fuente de energía experimental con la que volver a poner en funcionamiento su artefacto.</p><p>Normalmente, un artefacto revivido tiene el mismo índice de agotamiento que cuando era nuevo. Sin embargo, algunas reparaciones o arreglos pueden ser menos sólidos que otros. En ese caso, baja el índice de agotamiento al siguiente tipo de dado más pequeño. Así, un artefacto que empezó con 1 en 1d100 pasaría a tener 1 en 1d20 (y si se repara otra vez, podría pasar a 1 en 1d10). Si el agotamiento del artefacto ya usa un d6, duplica el número de agotamiento (por ejemplo, de 1–2 en 1d6 a 1–4 en 1d6). Si el número de agotamiento es igual o superior al número más alto que puede sacar el dado (como 1–6 en un d6), cambia el agotamiento del artefacto a \"automático\".</p><blockquote><p><strong>Nota del editor:</strong> El DJ también podría permitir que los jugadores compren, fabriquen o revivan un artefacto gastando 3 PX.</p></blockquote>",
+        "markdown": ""
+      },
+      "video": {
+        "controls": true,
+        "volume": 0.5
+      },
+      "src": null,
+      "system": {},
+      "ownership": {
+        "default": -1
+      },
+      "flags": {},
+      "_key": "!journal.pages!7Ihgd5WyQWeu13h3.ywtpbnXBkPCxnrBQ"
+    }
+  ],
+  "categories": [],
+  "_key": "!journal!7Ihgd5WyQWeu13h3"
+}

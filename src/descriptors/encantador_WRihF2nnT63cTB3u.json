@@ -1,0 +1,41 @@
+{
+  "name": "Encantador",
+  "_id": "WRihF2nnT63cTB3u",
+  "folder": null,
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {},
+  "categories": [],
+  "_key": "!journal!WRihF2nnT63cTB3u",
+  "pages": [
+    {
+      "name": "Encantador",
+      "type": "text",
+      "_id": "6JnXSVjSNt8oUuXv",
+      "sort": 0,
+      "title": {
+        "show": true,
+        "level": 1
+      },
+      "image": {},
+      "text": {
+        "format": 1,
+        "content": "<p>@descriptor</p><p>@UUID[Compendium.drsc-es-compendio-foundry.cypher-journals.JournalEntry.6Ql7mKUBM7evgCNf.JournalEntryPage.7QPS7qM5MByaeC6k]{Encantador}</p><p>Hablas con facilidad y eres encantador. Ya sea por medios aparentemente sobrenaturales o simplemente por tu facilidad de palabra, puedes convencer a los demás para que hagan lo que deseas. Lo más probable es que seas físicamente atractivo o, al menos, muy carismático, y que a los demás les guste escuchar tu voz. Probablemente prestes atención a tu aspecto, manteniéndote bien arreglado. Haces amigos con facilidad. Destacas la faceta de personalidad de tu Intelecto; la inteligencia no es tu fuerte. Eres simpático, pero no necesariamente estudioso o de carácter fuerte.</p><p>Obtienes las siguientes características:</p><ul><li><p><strong>Afable:</strong> +2 a tu Reserva de Intelecto.</p></li><li><p><strong>Habilidad:</strong> Eres competente en todas las tareas que implican una interacción social positiva o agradable.</p></li><li><p><strong>Habilidad:</strong> Eres competente en usar capacidades especiales que influyen en las mentes de los demás.</p></li><li><p><strong>Contacto:</strong> Tienes un contacto importante que ocupa una posición influyente, como un noble menor, el capitán de la guardia/policía de la ciudad o el jefe de una gran banda de ladrones. Tú y el DJ deben concretar los detalles juntos.</p></li><li><p><strong>Incapacidad:</strong> Nunca fuiste bueno para estudiar o retener datos. Cualquier tarea que implique saber, conocimiento o comprensión se ve obstaculizada.</p></li><li><p><strong>Incapacidad:</strong> Tu fuerza de voluntad no es uno de tus puntos fuertes. Las acciones de defensa para resistir ataques mentales se ven obstaculizadas.</p></li><li><p><strong>Equipo adicional:</strong> En las últimas semanas has conseguido algunos descuentos y bonificaciones decentes. Como resultado, tienes suficiente dinero en el bolsillo para comprar un artículo de precio moderado.</p></li><li><p><strong>Vínculo con la aventura inicial:</strong> Elige de la siguiente lista cómo te involucraste en la primera aventura.</p></li></ul><ol><li>Has convencido a uno de los otros PJs para que te diga lo que están haciendo.</li><li>Tú instigaste todo y convenciste a los demás para que se unieran a ti.</li><li>Uno de los otros PJs te hizo un favor, y ahora estás devolviendo esa obligación ayudándole con la tarea en cuestión.</li><li>Hay una recompensa y necesitas el dinero.</li></ol><p>@intellect +2</p>",
+        "markdown": ""
+      },
+      "video": {
+        "controls": true,
+        "volume": 0.5
+      },
+      "src": null,
+      "system": {},
+      "ownership": {
+        "default": -1
+      },
+      "flags": {},
+      "_key": "!journal.pages!WRihF2nnT63cTB3u.6JnXSVjSNt8oUuXv"
+    }
+  ]
+}

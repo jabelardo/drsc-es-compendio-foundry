@@ -1,0 +1,41 @@
+{
+  "name": "Domina la defensa",
+  "_id": "Zj2rMlrmOqt5W9zN",
+  "folder": null,
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {},
+  "categories": [],
+  "_key": "!journal!Zj2rMlrmOqt5W9zN",
+  "pages": [
+    {
+      "name": "Domina la defensa",
+      "type": "text",
+      "_id": "4F4Ha7fRCNusIdnW",
+      "sort": 0,
+      "title": {
+        "show": true,
+        "level": 1
+      },
+      "image": {},
+      "text": {
+        "format": 1,
+        "content": "<p>@focus</p><p>@UUID[Compendium.drsc-es-compendio-foundry.cypher-journals.JournalEntry.HU5p27cbP2MeMvJY.JournalEntryPage.WlZivyw1f1G5Nux9]{Domina la defensa}</p><p>Utilizas equipo de protección y técnicas practicadas para evitar resultar herido en una pelea.</p><p>@ability @Compendium[drsc-es-compendio-foundry.abilities.EheuStXUDPojVmT5] @tier 1</p><p>@ability @Compendium[drsc-es-compendio-foundry.abilities.gS1X6POaKLjNlHsI] @tier 2</p><p>@ability @Compendium[drsc-es-compendio-foundry.abilities.o2ZDoteWQsFsqTJr] @tier 2</p><p>Elige uno de:</p><p>@ability @Compendium[drsc-es-compendio-foundry.abilities.zLJYM2OiFVIsuz3P] @tier 3</p><p>@ability @Compendium[drsc-es-compendio-foundry.abilities.E1YiGcXAYOjHXoAd] @tier 3</p><p>@ability @Compendium[drsc-es-compendio-foundry.abilities.2AIQhz00HyZhY7wM] @tier 4</p><p>@ability @Compendium[drsc-es-compendio-foundry.abilities.4eCjeGPA0ovnwIfu] @tier 4</p><p>@ability @Compendium[drsc-es-compendio-foundry.abilities.lGbieMmnuoqsl4Jz] @tier 5</p><p>Elige uno de:</p><p>@ability @Compendium[drsc-es-compendio-foundry.abilities.i5n7BaFjTo6W35f9] @tier 6</p><p>@ability @Compendium[drsc-es-compendio-foundry.abilities.B6SEeGr5kxLAgvvq] @tier 6</p>",
+        "markdown": ""
+      },
+      "video": {
+        "controls": true,
+        "volume": 0.5
+      },
+      "src": null,
+      "system": {},
+      "ownership": {
+        "default": -1
+      },
+      "flags": {},
+      "_key": "!journal.pages!Zj2rMlrmOqt5W9zN.4F4Ha7fRCNusIdnW"
+    }
+  ]
+}

@@ -1,0 +1,42 @@
+{
+  "type": "artifact",
+  "name": "Las perlas de tu abuela, la bruja",
+  "img": "systems/cyphersystem/icons/items/artifact.svg",
+  "system": {
+    "version": 2,
+    "description": "<p><strong>Nivel:</strong> 1d6 + 2</p><p><strong>Aspecto:</strong> Elegante collar de perlas de colores y formas poco habituales</p><p><strong>Efecto:</strong> Llevar el collar alivia todas las tareas de fabricación (incluida la fabricación de Cyphers y artefactos mágicos). Las tareas de encontrar, conseguir, localizar y comprar objetos relacionados con la fabricación también se alivian.</p><p><strong>Agotamiento:</strong> —</p>",
+    "archived": false,
+    "favorite": false,
+    "basic": {
+      "level": "1d6 + 2",
+      "depletion": "—",
+      "identified": true
+    },
+    "settings": {
+      "general": {
+        "nameUnidentified": ""
+      }
+    }
+  },
+  "effects": [],
+  "folder": null,
+  "flags": {},
+  "_stats": {
+    "compendiumSource": null,
+    "duplicateSource": null,
+    "coreVersion": "12.331",
+    "systemId": "cyphersystem",
+    "systemVersion": "3.1.1",
+    "createdTime": 1728664313328,
+    "modifiedTime": 1728664313328,
+    "lastModifiedBy": "8a7UeBuE2Te4Qbf0"
+  },
+  "_id": "DdKXEovEST1nESEs",
+  "sort": 1000000,
+  "ownership": {
+    "default": 0,
+    "Y5l4os2gH4UB8COB": 3,
+    "8a7UeBuE2Te4Qbf0": 3
+  },
+  "_key": "!items!DdKXEovEST1nESEs"
+}

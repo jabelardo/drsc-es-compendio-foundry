@@ -1,0 +1,60 @@
+{
+  "name": "Soldados Dentodracónicos",
+  "type": "artifact",
+  "img": "systems/cyphersystem/icons/items/artifact.svg",
+  "effects": [],
+  "flags": {
+    "core": {
+      "sourceId": "Compendium.drsc-es-compendio-foundry.artifacts-fantasy.tf7mXN2sfQ5lFNev"
+    }
+  },
+  "system": {
+    "version": 2,
+    "description": "<p><strong>Nivel:</strong> 1d6 + 1</p><p><strong>Aspecto:</strong> Bolsa de arpillera que contiene un puñado de grandes dientes de reptil</p><p><strong>Efecto:</strong> Si se saca un diente de la bolsa y se arroja sobre la tierra, aparece un guerrero dentodracónico, dispuesto a luchar por el usuario durante un máximo de diez minutos antes de seguir su propio camino. El usuario puede extraer varios dientes a la vez de la bolsa, pero cada uno requiere una tirada de agotamiento distinta.</p><p><strong>Agotamiento:</strong> 1 en 1d10</p><p><strong>(Guerrero dentodracónico:</strong> nivel igual del artefacto, Defensa por Velocidad como el nivel del artefacto + 1 debido al escudo; Armadura 1; el ataque con lanza (melé o a corto alcance) inflige daño e impide el movimiento de la víctima dentro del alcance inmediato durante una ronda)</p>",
+    "archived": false,
+    "favorite": false,
+    "basic": {
+      "level": "1d6+1",
+      "depletion": "1 en [[/r 1d10 # Depletion roll]]",
+      "identified": true
+    },
+    "settings": {
+      "general": {
+        "nameUnidentified": ""
+      }
+    },
+    "rollButton": {
+      "pool": "Pool",
+      "skill": "Practiced",
+      "assets": 0,
+      "effort1": 0,
+      "effort2": 0,
+      "effort3": 0,
+      "stepModifier": "eased",
+      "additionalSteps": 0,
+      "additionalCost": 0,
+      "damage": 0,
+      "damagePerLOE": 3,
+      "teen": "",
+      "bonus": 0
+    }
+  },
+  "_stats": {
+    "systemId": "cyphersystem",
+    "systemVersion": "2.3.0",
+    "coreVersion": "12.328",
+    "createdTime": 1676367597898,
+    "modifiedTime": 1676451418922,
+    "lastModifiedBy": "yThCrv1jSfPXOC2U",
+    "compendiumSource": "Compendium.drsc-es-compendio-foundry.artifacts-fantasy.tf7mXN2sfQ5lFNev",
+    "duplicateSource": null
+  },
+  "folder": null,
+  "sort": 0,
+  "ownership": {
+    "default": 0,
+    "yThCrv1jSfPXOC2U": 3
+  },
+  "_id": "bEtpuJqeoUEAslSS",
+  "_key": "!items!bEtpuJqeoUEAslSS"
+}

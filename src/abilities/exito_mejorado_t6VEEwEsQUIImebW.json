@@ -1,0 +1,63 @@
+{
+  "_id": "t6VEEwEsQUIImebW",
+  "name": "Éxito mejorado",
+  "type": "ability",
+  "img": "systems/cyphersystem/icons/items/ability.svg",
+  "effects": [],
+  "folder": null,
+  "sort": 0,
+  "flags": {
+    "core": {
+      "sourceId": "Compendium.drsc-es-compendio-foundry.abilities.t6VEEwEsQUIImebW"
+    }
+  },
+  "system": {
+    "version": 2,
+    "description": "<p>Cuando sacas un 17 o más en una tirada de ataque que inflige daño, infliges 1 punto de daño adicional. Por ejemplo, si sacas un 18 natural, que normalmente inflige 2 puntos de daño extra, en su lugar infliges 3 puntos extra. Si sacas un 20 natural y eliges infligir daño en lugar de conseguir un efecto especial mayor, infliges 5 puntos extra de daño. Capacitador.</p>",
+    "archived": false,
+    "favorite": false,
+    "settings": {
+      "rollButton": {
+        "pool": "Pool",
+        "skill": "Practiced",
+        "assets": "0",
+        "effort1": "0",
+        "effort2": "0",
+        "effort3": "0",
+        "stepModifier": "eased",
+        "additionalSteps": 0,
+        "additionalCost": 0,
+        "damage": 0,
+        "damagePerLOE": 3,
+        "teen": "",
+        "bonus": 0,
+        "macroUuid": "",
+        "macroExecuteAsGM": false
+      },
+      "general": {
+        "sorting": "Ability",
+        "spellTier": "low",
+        "unmaskedForm": "Mask"
+      }
+    },
+    "basic": {
+      "cost": "0",
+      "pool": "Pool"
+    }
+  },
+  "ownership": {
+    "default": 0,
+    "k2TkElLx959B0lm5": 3
+  },
+  "_stats": {
+    "systemId": "cyphersystem",
+    "systemVersion": "2.10.3",
+    "coreVersion": "12.328",
+    "createdTime": null,
+    "modifiedTime": 1698392019237,
+    "lastModifiedBy": "8a7UeBuE2Te4Qbf0",
+    "compendiumSource": "Compendium.drsc-es-compendio-foundry.abilities.t6VEEwEsQUIImebW",
+    "duplicateSource": null
+  },
+  "_key": "!items!t6VEEwEsQUIImebW"
+}

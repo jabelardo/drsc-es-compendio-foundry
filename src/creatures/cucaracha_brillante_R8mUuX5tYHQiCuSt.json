@@ -1,0 +1,165 @@
+{
+  "folder": null,
+  "name": "Cucaracha brillante",
+  "type": "npc",
+  "img": "modules/drsc-es-compendio-foundry/img/tokens/aberration.webp",
+  "system": {
+    "version": 3,
+    "basic": {
+      "level": 2
+    },
+    "pools": {
+      "health": {
+        "value": 6,
+        "max": 6
+      }
+    },
+    "combat": {
+      "damage": 2,
+      "armor": 2
+    },
+    "description": "",
+    "notes": "<p>Las cucarachas mutantes nacidas de la radiación son terribles individualmente, pero absolutamente horribles en enjambre. Muchas veces más grandes que las cucarachas de los tiempos de antes, estas criaturas parecidas a luciérnagas prefieren las zonas oscuras, como los metros en ruinas y los sótanos abandonados.</p><p>Se rumorea que algunos enjambres tienen una insidiosa inteligencia colectiva, completamente hostil a la humanidad.</p><p><strong>Motivación:</strong> Ansia de carne</p><p><strong>Entorno:</strong> En cualquier lugar oscuro, normalmente en nidos de entre cuatro y diez (o más)</p><p><strong>Salud:</strong> 6</p><p><strong>Daño que inflige:</strong> 2 puntos</p><p><strong>Armadura:</strong> 2</p><p><strong>Movimiento:</strong> Corto; corto al volar</p><p><strong>Ajustes:</strong> Nivel 3 para Defensa por Velocidad debido a su pequeño tamaño; nivel 5 para percepción</p><p><strong>Combate:</strong> Una cucaracha brillante ataca con sus mandíbulas radiactivas. Cuando cuatro cucarachas brillantes actúan juntas, pueden hacer un único ataque como una criatura de nivel 4 que inflige 4 puntos de daño. Los objetivos dañados por un grupo de cucarachas brillantes también deben tener éxito en una tarea de Defensa por Vigor de dificultad 4 o sufrir consecuencias adicionales por los efectos de la radiación y de las mandíbulas cortantes, según la tabla de efectos de la cucaracha brillante. Los efectos son acumulativos y duran hasta que el objetivo hace una @UUID[Compendium.drsc-es-compendio-foundry.cypher-journals.JournalEntry.mgiS3RdzS6b5sIPJ.JournalEntryPage.Bp8D4zn2J0CsrqaP#recuperar-puntos-de-una-reserva]{tirada de recuperación}.</p><p>A veces, una sola cucaracha brillante muta todavía más y crece hasta convertirse en una monstruosidad de 6 m [20 pies] de largo. Por suerte, estas cucarachas brillantes monstruosas son raras y casi nunca salen a la luz.</p><p>A las cucarachas no les gusta la iluminación intensa: a la luz del sol o con otra luz brillante, los ataques de las cucarachas brillantes se obstaculizan.</p><blockquote><p><strong>Cucaracha brillante monstruosa:</strong> nivel 5; nivel 4 para Defensa por Velocidad; Armadura 2; su ataque de mandíbulas inflige 7 puntos de daño y obliga a consultar la tabla de efectos de la cucaracha brillante</p></blockquote><p><strong>Efectos de la cucaracha brillante</strong></p><table><thead><tr><th>d6</th><th>Efecto</th></tr></thead><tbody><tr><td>1</td><td>Herida en la cabeza: se obstaculizan las tareas de Defensa por Intelecto</td></tr><tr><td>2</td><td>Pierna herida: se obstaculizan las tareas de Defensa por Velocidad</td></tr><tr><td>3</td><td>Herida en el vientre: se obstaculizan las tareas de Defensa por Vigor</td></tr><tr><td>4</td><td>Escupitajo en el ojo: se obstaculizan las tareas de percepción</td></tr><tr><td>5</td><td>Extremidad entumecida: se obstaculizan las tareas físicas</td></tr><tr><td>6</td><td>Efecto radiactivo persistente: consulta @UUID[Compendium.drsc-es-compendio-foundry.cypher-journals.JournalEntry.KA91wsmAhFpK0XmD.JournalEntryPage.xoYkxGqXWSREKmLt]{La radiación en el mundo real} y quizá @UUID[Compendium.drsc-es-compendio-foundry.cypher-journals.JournalEntry.KA91wsmAhFpK0XmD.JournalEntryPage.nWlGCiYryE0FygY7]{Mutaciones increíbles}, si tu partida tiene esos elementos fantásticos.</td></tr></tbody></table><p><strong>Interacción:</strong> Las cucarachas brillantes casi siempre reaccionan como insectos voraces, pese a su tamaño. Salvo los enjambres de diez o más, que actúan como criaturas sapientes. Los enjambres sapientes pueden intentar atraer a supervivientes, quizá incluso escribiendo en la arena letras legibles para los humanos que piden ayuda o la prometen de forma anónima. Pero es una trampa: desprecian a los humanos por todas las formas en que la gente exterminaba a las cucarachas en los tiempos de antes.</p><p><strong>Uso:</strong> Una visita a un hospital o un aeropuerto en ruinas espanta a unas cuantas cucarachas brillantes cuando se lleva luz a un lugar oscuro.</p>",
+    "settings": {
+      "general": {
+        "initiativeBonus": 0,
+        "hideArchive": false
+      },
+      "equipment": {
+        "ammo": {
+          "active": false
+        },
+        "attacks": {
+          "active": false
+        },
+        "armor": {
+          "active": false
+        },
+        "cyphers": {
+          "active": false,
+          "label": ""
+        },
+        "artifacts": {
+          "active": false,
+          "label": ""
+        },
+        "oddities": {
+          "active": false,
+          "label": ""
+        },
+        "materials": {
+          "active": false,
+          "label": ""
+        }
+      }
+    }
+  },
+  "prototypeToken": {
+    "name": "Cucaracha brillante",
+    "displayName": 0,
+    "actorLink": false,
+    "appendNumber": false,
+    "prependAdjective": false,
+    "width": 1,
+    "height": 1,
+    "texture": {
+      "src": "modules/drsc-es-compendio-foundry/img/tokens/aberration.webp",
+      "anchorX": 0.5,
+      "anchorY": 0.5,
+      "offsetX": 0,
+      "offsetY": 0,
+      "fit": "contain",
+      "scaleX": 1,
+      "scaleY": 1,
+      "rotation": 0,
+      "tint": "#ffffff",
+      "alphaThreshold": 0.75
+    },
+    "hexagonalShape": 0,
+    "lockRotation": false,
+    "rotation": 0,
+    "alpha": 1,
+    "disposition": -1,
+    "displayBars": 0,
+    "bar1": {
+      "attribute": "pools.health"
+    },
+    "bar2": {
+      "attribute": "basic.level"
+    },
+    "light": {
+      "negative": false,
+      "priority": 0,
+      "alpha": 0.5,
+      "angle": 360,
+      "bright": 0,
+      "color": null,
+      "coloration": 1,
+      "dim": 0,
+      "attenuation": 0.5,
+      "luminosity": 0.5,
+      "saturation": 0,
+      "contrast": 0,
+      "shadows": 0,
+      "animation": {
+        "type": null,
+        "speed": 5,
+        "intensity": 5,
+        "reverse": false
+      },
+      "darkness": {
+        "min": 0,
+        "max": 1
+      }
+    },
+    "sight": {
+      "enabled": false,
+      "range": 0,
+      "angle": 360,
+      "visionMode": "basic",
+      "color": null,
+      "attenuation": 0.1,
+      "brightness": 0,
+      "saturation": 0,
+      "contrast": 0
+    },
+    "detectionModes": [],
+    "occludable": {
+      "radius": 0
+    },
+    "ring": {
+      "enabled": false,
+      "colors": {
+        "ring": null,
+        "background": null
+      },
+      "effects": 1,
+      "subject": {
+        "scale": 1,
+        "texture": null
+      }
+    },
+    "flags": {},
+    "randomImg": false
+  },
+  "items": [],
+  "effects": [],
+  "ownership": {
+    "default": 0,
+    "8a7UeBuE2Te4Qbf0": 3
+  },
+  "flags": {},
+  "_stats": {
+    "compendiumSource": null,
+    "duplicateSource": null,
+    "coreVersion": "12.331",
+    "systemId": "cyphersystem",
+    "systemVersion": "3.0.0",
+    "createdTime": 1725193831189,
+    "modifiedTime": 1744887489044,
+    "lastModifiedBy": "8a7UeBuE2Te4Qbf0"
+  },
+  "_id": "R8mUuX5tYHQiCuSt",
+  "sort": 1400000,
+  "_key": "!actors!R8mUuX5tYHQiCuSt"
+}

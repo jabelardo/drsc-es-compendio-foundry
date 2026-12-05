@@ -1,0 +1,41 @@
+{
+  "name": "Camisa de ortigas",
+  "type": "artifact",
+  "img": "systems/cyphersystem/icons/items/artifact.svg",
+  "system": {
+    "version": 2,
+    "description": "<p><strong>Nivel:</strong> 1d6 + 4</p><p><strong>Aspecto:</strong> Camisa tejida de ortigas urticantes</p><p><strong>Efecto:</strong> La camisa actúa como una armadura ligera, pero otorga una Armadura adicional de +2 (+3 si el artefacto es de nivel 9 o superior) además de la Armadura 1 que suele proporcionar una armadura ligera. Además, el portador no puede cambiar de forma contra su voluntad.</p><p><strong>Agotamiento:</strong> - (En cualquier momento, el DJ puede dictaminar que la camisa ha resistido suficiente magia de cambio de forma como para agotar esa capacidad, tras lo cual la camisa sigue funcionando como armadura).</p>",
+    "archived": false,
+    "favorite": false,
+    "basic": {
+      "level": "1d6+4",
+      "depletion": "—",
+      "identified": true
+    },
+    "settings": {
+      "general": {
+        "nameUnidentified": ""
+      }
+    }
+  },
+  "effects": [],
+  "flags": {},
+  "_stats": {
+    "systemId": "cyphersystem",
+    "systemVersion": "2.6.0",
+    "coreVersion": "12.328",
+    "createdTime": 1685301222521,
+    "modifiedTime": 1685302332335,
+    "lastModifiedBy": "yThCrv1jSfPXOC2U",
+    "compendiumSource": null,
+    "duplicateSource": null
+  },
+  "_id": "TqILfxafMtfb8jho",
+  "folder": null,
+  "sort": 0,
+  "ownership": {
+    "default": 0,
+    "yThCrv1jSfPXOC2U": 3
+  },
+  "_key": "!items!TqILfxafMtfb8jho"
+}

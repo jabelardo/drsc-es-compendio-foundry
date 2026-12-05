@@ -1,0 +1,172 @@
+{
+  "_id": "3jAoNYaS0CHUjkqS",
+  "name": "Hombre lobo",
+  "type": "npc",
+  "img": "modules/drsc-es-compendio-foundry/img/tokens/monstrous-humanoid.webp",
+  "items": [],
+  "effects": [],
+  "folder": null,
+  "sort": 3300000,
+  "flags": {},
+  "system": {
+    "version": 4,
+    "basic": {
+      "level": 4
+    },
+    "pools": {
+      "health": {
+        "value": 24,
+        "max": 24
+      }
+    },
+    "combat": {
+      "damage": 5,
+      "armor": 0
+    },
+    "description": "",
+    "notes": "<p>La maldición del hombre lobo comienza como pesadillas en las que se persigue o, lo que es más aterrador, se persigue a otra persona. A medida que los sueños se vuelven más feroces y cada noche de sueño proporciona menos descanso, las víctimas comienzan a preguntarse por las manchas de sangre en su ropa, las extrañas marcas de garras en sus casas y, finalmente, los cuerpos mutilados que encuentran enterrados en sus patios.</p><p>Cuando no se transforman, muchos de los que sufren la maldición parecen personas normales, si bien están emocionalmente traumatizados por el hecho de que la mayoría de sus amigos y familiares han sido brutalmente masacrados durante los meses anteriores. Algunos pocos, sin embargo, se dan cuenta de la verdad de su condición, y dependiendo de su naturaleza, se suicidan antes de su próxima transformación o aprenden a deleitarse con la carnicería.</p><p><strong>Motivación:</strong> Matanza cuando se transforma; búsqueda de respuestas cuando es humano</p><p><strong>Entorno:</strong> Cualquier lugar oscuro, normalmente solo pero a veces como parte de una pequeña manada de dos a cinco</p><p><strong>Salud:</strong> 24</p><p><strong>Daño que inflige:</strong> 5 puntos</p><p><strong>Movimiento:</strong> Corto; largo en forma de lobo</p><p><strong>Ajustes:</strong> Nivel 6 para atacar cuando es medio lupino; nivel 6 para Defensa por Velocidad cuando es lupino completo; nivel 7 para percepción cuando es medio o lupino completo.</p><p><strong>Combate:</strong> En su forma humana normal, un hombre lobo no tiene ataques naturales, aunque puede utilizar un arma. También carece de las habilidades que se describen a continuación; su único poder es transformarse en una forma medio lupina o en una forma lupina completa, lo que lleva 1d6 rondas agonizantes. Un puñado de hombres lobo puede controlar su transformación, pero la mayoría cambia por la noche en respuesta a señales relacionadas con la luna.</p><ul><li><p><strong>Medio lupino:</strong> Un hombre lobo medio lupino es en parte humanoide y en parte lobo, pero completamente aterrador. Ataca con sus garras.</p></li><li><p><strong>Lupino completo:</strong> Un hombre lobo lupino completo es un lobo particularmente grande y de aspecto feroz. Normalmente muerde a los enemigos e inflige 2 puntos de daño adicional (7 puntos en total), pero también puede usar sus garras.</p></li><li><p><strong>Medio lupino y lupino completo:</strong> Los hombres lobo medio lupinos y lupinos completos gozan de sentidos mejorados y recuperan 2 puntos de salud por ronda. Sin embargo, un hombre lobo que recibe daño de un arma o bala de plata deja de regenerarse durante varios minutos.</p></li></ul><p><strong>Interacción:</strong> En forma humana, los hombres lobo tienen los objetivos y las aspiraciones de las personas normales, y a menudo no recuerdan lo que hicieron mientras estaban transformados ni se dan cuenta de que sufren la maldición de hombre lobo. En forma media o lupina completa, no se puede negociar con uno.</p><p><strong>Uso:</strong> Cuando hay luna llena, los hombres lobo cazan</p><blockquote><p><strong>Intromisión del DJ:</strong> Un PJ que desciende un grado en el Registro de Daño debido al daño infligido por un hombre lobo debe tener éxito en una tirada de Defensa por Vigor o ser afligido con la maldición del hombre lobo.</p></blockquote>",
+    "settings": {
+      "general": {
+        "initiativeBonus": 0,
+        "hideArchive": false
+      },
+      "equipment": {
+        "ammo": {
+          "active": false
+        },
+        "attacks": {
+          "active": false
+        },
+        "armor": {
+          "active": false
+        },
+        "cyphers": {
+          "active": false,
+          "label": ""
+        },
+        "artifacts": {
+          "active": false,
+          "label": ""
+        },
+        "oddities": {
+          "active": false,
+          "label": ""
+        },
+        "materials": {
+          "active": false,
+          "label": ""
+        }
+      },
+      "skills": {},
+      "abilities": {}
+    },
+    "teen": {
+      "pools": {},
+      "basic": {},
+      "settings": {}
+    }
+  },
+  "ownership": {
+    "default": 0,
+    "N1n5f3sdQOJFmoJe": 3
+  },
+  "prototypeToken": {
+    "name": "Hombre lobo",
+    "displayName": 50,
+    "actorLink": false,
+    "width": 1,
+    "height": 1,
+    "lockRotation": false,
+    "rotation": 0,
+    "alpha": 1,
+    "light": {
+      "alpha": 0.5,
+      "angle": 360,
+      "bright": 0,
+      "coloration": 1,
+      "dim": 0,
+      "luminosity": 0.5,
+      "saturation": 0,
+      "contrast": 0,
+      "shadows": 0,
+      "animation": {
+        "speed": 5,
+        "intensity": 5,
+        "reverse": false,
+        "type": null
+      },
+      "darkness": {
+        "min": 0,
+        "max": 1
+      },
+      "attenuation": 0.5,
+      "color": null,
+      "negative": false,
+      "priority": 0
+    },
+    "disposition": -1,
+    "displayBars": 20,
+    "bar1": {
+      "attribute": "pools.health"
+    },
+    "bar2": {
+      "attribute": "basic.level"
+    },
+    "flags": {},
+    "randomImg": false,
+    "texture": {
+      "src": "modules/drsc-es-compendio-foundry/img/tokens/monstrous-humanoid.webp",
+      "scaleX": 1,
+      "scaleY": 1,
+      "offsetX": 0,
+      "offsetY": 0,
+      "rotation": 0,
+      "tint": "#ffffff",
+      "anchorX": 0.5,
+      "anchorY": 0.5,
+      "fit": "contain",
+      "alphaThreshold": 0.75
+    },
+    "sight": {
+      "angle": 360,
+      "enabled": false,
+      "range": 0,
+      "brightness": 1,
+      "visionMode": "basic",
+      "color": null,
+      "attenuation": 0.1,
+      "saturation": 0,
+      "contrast": 0
+    },
+    "detectionModes": [],
+    "appendNumber": false,
+    "prependAdjective": false,
+    "hexagonalShape": 0,
+    "occludable": {
+      "radius": 0
+    },
+    "ring": {
+      "enabled": false,
+      "colors": {
+        "ring": null,
+        "background": null
+      },
+      "effects": 1,
+      "subject": {
+        "scale": 1,
+        "texture": null
+      }
+    }
+  },
+  "_stats": {
+    "systemId": "cyphersystem",
+    "systemVersion": "2.11.1",
+    "coreVersion": "12.331",
+    "createdTime": null,
+    "modifiedTime": 1744894047444,
+    "lastModifiedBy": "8a7UeBuE2Te4Qbf0",
+    "compendiumSource": null,
+    "duplicateSource": null
+  },
+  "_key": "!actors!3jAoNYaS0CHUjkqS"
+}

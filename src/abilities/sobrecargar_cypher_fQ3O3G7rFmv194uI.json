@@ -1,0 +1,63 @@
+{
+  "name": "Sobrecargar Cypher",
+  "type": "ability",
+  "img": "systems/cyphersystem/icons/items/ability.svg",
+  "system": {
+    "version": 2,
+    "description": "<p>Cuando usas un hechizo de Cypher sutil, como parte de esa acción puedes gastar otro Cypher sutil. En lugar del efecto normal del segundo Cypher, añades un nivel gratuito de Esfuerzo al primer Cypher. Capacitador.</p>",
+    "archived": false,
+    "favorite": false,
+    "settings": {
+      "rollButton": {
+        "pool": "Pool",
+        "skill": "Practiced",
+        "assets": "0",
+        "effort1": "0",
+        "effort2": "0",
+        "effort3": "0",
+        "stepModifier": "eased",
+        "additionalSteps": 0,
+        "additionalCost": 0,
+        "damage": 0,
+        "damagePerLOE": 3,
+        "teen": "",
+        "bonus": 0,
+        "macroUuid": "",
+        "macroExecuteAsGM": false
+      },
+      "general": {
+        "sorting": "Ability",
+        "spellTier": "low",
+        "unmaskedForm": "Mask"
+      }
+    },
+    "basic": {
+      "cost": "0",
+      "pool": "Pool"
+    }
+  },
+  "effects": [],
+  "ownership": {
+    "default": 0,
+    "yThCrv1jSfPXOC2U": 3
+  },
+  "flags": {
+    "core": {
+      "sourceId": "Item.fYf92C2I1gDJMy2L"
+    }
+  },
+  "_stats": {
+    "systemId": "cyphersystem",
+    "systemVersion": "2.3.0",
+    "coreVersion": "12.328",
+    "createdTime": 1676105905144,
+    "modifiedTime": 1676105919505,
+    "lastModifiedBy": "yThCrv1jSfPXOC2U",
+    "compendiumSource": "Item.fYf92C2I1gDJMy2L",
+    "duplicateSource": null
+  },
+  "folder": null,
+  "sort": 0,
+  "_id": "fQ3O3G7rFmv194uI",
+  "_key": "!items!fQ3O3G7rFmv194uI"
+}

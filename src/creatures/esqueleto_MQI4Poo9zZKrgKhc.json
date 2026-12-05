@@ -1,0 +1,172 @@
+{
+  "_id": "MQI4Poo9zZKrgKhc",
+  "name": "Esqueleto",
+  "type": "npc",
+  "img": "modules/drsc-es-compendio-foundry/img/tokens/undead_oblivious.webp",
+  "items": [],
+  "effects": [],
+  "folder": null,
+  "sort": 8400000,
+  "flags": {},
+  "system": {
+    "version": 4,
+    "basic": {
+      "level": 2
+    },
+    "pools": {
+      "health": {
+        "value": 6,
+        "max": 6
+      }
+    },
+    "combat": {
+      "damage": 3,
+      "armor": 1
+    },
+    "description": "",
+    "notes": "<p>Los esqueletos son huesos animados sin mucho sentido de la autoconservación. Disfrutan de una ventaja crucial sobre las criaturas vivas en un área importante y a menudo explotada: los esqueletos son tiradores mortales con armas a distancia. No tienen aliento, ni latidos del corazón, ni manos temblorosas con las que lidiar cuando lanzan un disparo, lo que significa que los esqueletos armados con armas a distancia son algo que hay que temer.</p><p><strong>Motivación:</strong> Defensa u ofensiva</p><p><strong>Entorno:</strong> Casi en cualquier lugar, en formaciones de cuatro a diez</p><p><strong>Salud:</strong> 6</p><p><strong>Daño que inflige:</strong> 3 puntos (garra) o 5 puntos (arma a distancia)</p><p><strong>Armadura:</strong> 1</p><p><strong>Movimiento:</strong> Corto</p><p><strong>Ajustes:</strong> Nivel 5 para ataques a distancia; nivel 5 para Defensa por Velocidad contra la mayoría de los ataques a distancia; nivel 1 para resistir artimañas</p><p><strong>Combate:</strong> Los esqueletos pueden atacar con una garra ósea si no tienen otra arma, pero la mayoría ataca con un arma de largo alcance. Si un esqueleto puede ver cualquier parte de su objetivo, éste pierde los beneficios de la cobertura que podría haber disfrutado de otra manera.</p><p>Cuando están en formación, un grupo de cuatro o más esqueletos con armas a distancia pueden concentrar sus ataques en un solo objetivo y hacer una tirada de ataque como una sola criatura de nivel 7, infligiendo 7 puntos de daño.</p><p>Los esqueletos pueden ver en la oscuridad.</p><blockquote><p><strong>Reanimadores:</strong> Algunos esqueletos fueron creados por una maldición, y el simple hecho de golpearlos hasta convertirlos en un montón de huesos no es suficiente para acabar con su existencia. Dos rondas después de \"matar\" a los esqueletos reanimadores, recuperan toda su salud en un destello de iluminación mágica. Esta regeneración puede evitarse si el eje de la maldición animadora se separa del esqueleto tras su caída. Dicho elemento suele ser obvio y puede adoptar la forma de un pincho de plomo que atraviese el cráneo, un amuleto de ébano, una espada sin filo que atraviese las costillas, una corona, etc.</p></blockquote><p><strong>Interacción:</strong> Un esqueleto suele interactuar sólo atacando. A no ser que estén animados por un espíritu pensante capaz de comunicarse por medio de la magia, los esqueletos carecen de mecanismos para hablar. Sin embargo, pueden oír y ver el mundo que les rodea.</p><p><strong>Uso:</strong> Los esqueletos son unidades ideales en los ejércitos, especialmente cuando se requiere arquería o artillería. Una formación de cuatro o más esqueletos con armas a distancia sobre una torre proporciona una defensa sorprendentemente robusta.</p><p><strong>Botín:</strong> A veces, el elemento Cypher necesario para crear un esqueleto reanimador es valioso.</p><blockquote><p><strong>Intromisión del DJ:</strong> Un esqueleto destruido por un ataque melé explota como una granada. La metralla ósea inflige 5 puntos de daño a todas las criaturas dentro del alcance inmediato.</p></blockquote>",
+    "settings": {
+      "general": {
+        "initiativeBonus": 0,
+        "hideArchive": false
+      },
+      "equipment": {
+        "ammo": {
+          "active": false
+        },
+        "attacks": {
+          "active": false
+        },
+        "armor": {
+          "active": false
+        },
+        "cyphers": {
+          "active": false,
+          "label": ""
+        },
+        "artifacts": {
+          "active": false,
+          "label": ""
+        },
+        "oddities": {
+          "active": false,
+          "label": ""
+        },
+        "materials": {
+          "active": false,
+          "label": ""
+        }
+      },
+      "skills": {},
+      "abilities": {}
+    },
+    "teen": {
+      "pools": {},
+      "basic": {},
+      "settings": {}
+    }
+  },
+  "ownership": {
+    "default": 0,
+    "N1n5f3sdQOJFmoJe": 3
+  },
+  "prototypeToken": {
+    "name": "Esqueleto",
+    "displayName": 50,
+    "actorLink": false,
+    "width": 1,
+    "height": 1,
+    "lockRotation": false,
+    "rotation": 0,
+    "alpha": 1,
+    "light": {
+      "alpha": 0.5,
+      "angle": 360,
+      "bright": 0,
+      "coloration": 1,
+      "dim": 0,
+      "luminosity": 0.5,
+      "saturation": 0,
+      "contrast": 0,
+      "shadows": 0,
+      "animation": {
+        "speed": 5,
+        "intensity": 5,
+        "reverse": false,
+        "type": null
+      },
+      "darkness": {
+        "min": 0,
+        "max": 1
+      },
+      "attenuation": 0.5,
+      "color": null,
+      "negative": false,
+      "priority": 0
+    },
+    "disposition": -1,
+    "displayBars": 20,
+    "bar1": {
+      "attribute": "pools.health"
+    },
+    "bar2": {
+      "attribute": "basic.level"
+    },
+    "flags": {},
+    "randomImg": false,
+    "texture": {
+      "src": "modules/drsc-es-compendio-foundry/img/tokens/undead_oblivious.webp",
+      "scaleX": 1,
+      "scaleY": 1,
+      "offsetX": 0,
+      "offsetY": 0,
+      "rotation": 0,
+      "tint": "#ffffff",
+      "anchorX": 0.5,
+      "anchorY": 0.5,
+      "fit": "contain",
+      "alphaThreshold": 0.75
+    },
+    "sight": {
+      "angle": 360,
+      "enabled": false,
+      "range": 0,
+      "brightness": 1,
+      "visionMode": "basic",
+      "color": null,
+      "attenuation": 0.1,
+      "saturation": 0,
+      "contrast": 0
+    },
+    "detectionModes": [],
+    "appendNumber": false,
+    "prependAdjective": false,
+    "hexagonalShape": 0,
+    "occludable": {
+      "radius": 0
+    },
+    "ring": {
+      "enabled": false,
+      "colors": {
+        "ring": null,
+        "background": null
+      },
+      "effects": 1,
+      "subject": {
+        "scale": 1,
+        "texture": null
+      }
+    }
+  },
+  "_stats": {
+    "systemId": "cyphersystem",
+    "systemVersion": "2.11.1",
+    "coreVersion": "12.331",
+    "createdTime": null,
+    "modifiedTime": 1744893699967,
+    "lastModifiedBy": "8a7UeBuE2Te4Qbf0",
+    "compendiumSource": null,
+    "duplicateSource": null
+  },
+  "_key": "!actors!MQI4Poo9zZKrgKhc"
+}

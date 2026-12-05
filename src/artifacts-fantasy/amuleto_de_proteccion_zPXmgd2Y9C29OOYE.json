@@ -1,0 +1,60 @@
+{
+  "name": "Amuleto de protección",
+  "type": "artifact",
+  "img": "systems/cyphersystem/icons/items/artifact.svg",
+  "effects": [],
+  "flags": {
+    "core": {
+      "sourceId": "Compendium.drsc-es-compendio-foundry.artifacts-fantasy.wqgDNLaYgQjWQO92"
+    }
+  },
+  "system": {
+    "version": 2,
+    "description": "<p><strong>Nivel:</strong> 1d6</p><p><strong>Aspecto:</strong> Amuleto estilizado que se lleva en una cadena</p><p><strong>Efecto:</strong> El amuleto reduce un tipo de daño en una cantidad igual al nivel del artefacto. Tira un d20 para determinar el tipo de daño contra el que protege el amuleto.</p><table><thead></thead><tbody><tr><td>1-4</td><td>ácido</td></tr><tr><td>5-8</td><td>Frio</td></tr><tr><td>9-12</td><td>Electricidad</td></tr><tr><td>13-16</td><td>Fuego</td></tr><tr><td>17-20</td><td>Veneno</td></tr></tbody></table><p><strong>Agotamiento:</strong> 1 en 1d6 (comprobar cada vez que el amuleto reduce el daño)</p>",
+    "archived": false,
+    "favorite": false,
+    "basic": {
+      "level": "1d6",
+      "depletion": "1 en [[/r 1d6 # Depletion roll]]",
+      "identified": true
+    },
+    "settings": {
+      "general": {
+        "nameUnidentified": ""
+      }
+    },
+    "rollButton": {
+      "pool": "Pool",
+      "skill": "Practiced",
+      "assets": 0,
+      "effort1": 0,
+      "effort2": 0,
+      "effort3": 0,
+      "stepModifier": "eased",
+      "additionalSteps": 0,
+      "additionalCost": 0,
+      "damage": 0,
+      "damagePerLOE": 3,
+      "teen": "",
+      "bonus": 0
+    }
+  },
+  "_stats": {
+    "systemId": "cyphersystem",
+    "systemVersion": "2.3.0",
+    "coreVersion": "12.328",
+    "createdTime": 1676367597898,
+    "modifiedTime": 1676451419029,
+    "lastModifiedBy": "yThCrv1jSfPXOC2U",
+    "compendiumSource": "Compendium.drsc-es-compendio-foundry.artifacts-fantasy.wqgDNLaYgQjWQO92",
+    "duplicateSource": null
+  },
+  "folder": null,
+  "sort": 0,
+  "ownership": {
+    "default": 0,
+    "yThCrv1jSfPXOC2U": 3
+  },
+  "_id": "zPXmgd2Y9C29OOYE",
+  "_key": "!items!zPXmgd2Y9C29OOYE"
+}

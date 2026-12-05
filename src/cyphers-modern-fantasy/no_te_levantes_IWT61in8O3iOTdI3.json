@@ -1,0 +1,45 @@
+{
+  "type": "cypher",
+  "name": "No te levantes",
+  "img": "systems/cyphersystem/icons/items/cypher.svg",
+  "system": {
+    "version": 2,
+    "description": "<p><strong>Nivel:</strong> 1d6</p><p><strong>Aspecto:</strong> Esmalte de uñas, guante, palo</p><p><strong>Efecto:</strong> Al activar el Cypher, la mano del usuario crepita de poder y estruendo. Lanza una explosión contundente contra un único enemigo a largo alcance, que le inflige 3 puntos de daño, lo derriba y lo aturde durante un número de rondas igual al nivel del Cypher.</p>",
+    "archived": false,
+    "favorite": false,
+    "basic": {
+      "level": "1d6",
+      "type": [
+        2,
+        1
+      ],
+      "identified": true
+    },
+    "settings": {
+      "general": {
+        "nameUnidentified": ""
+      }
+    }
+  },
+  "effects": [],
+  "folder": null,
+  "flags": {},
+  "_stats": {
+    "compendiumSource": null,
+    "duplicateSource": null,
+    "coreVersion": "12.331",
+    "systemId": "cyphersystem",
+    "systemVersion": "3.1.1",
+    "createdTime": 1728664733345,
+    "modifiedTime": 1728665606109,
+    "lastModifiedBy": "8a7UeBuE2Te4Qbf0"
+  },
+  "_id": "IWT61in8O3iOTdI3",
+  "sort": 100000,
+  "ownership": {
+    "default": 0,
+    "Y5l4os2gH4UB8COB": 3,
+    "8a7UeBuE2Te4Qbf0": 3
+  },
+  "_key": "!items!IWT61in8O3iOTdI3"
+}

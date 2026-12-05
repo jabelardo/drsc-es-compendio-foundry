@@ -1,0 +1,63 @@
+{
+  "_id": "srn53BB1da8Elh1t",
+  "name": "Abrasadora mano del destino",
+  "type": "ability",
+  "img": "systems/cyphersystem/icons/items/ability.svg",
+  "effects": [],
+  "folder": null,
+  "sort": 0,
+  "flags": {
+    "core": {
+      "sourceId": "Compendium.drsc-es-compendio-foundry.abilities.srn53BB1da8Elh1t"
+    }
+  },
+  "system": {
+    "version": 2,
+    "description": "<p>Mientras tu @UUID[Compendium.drsc-es-compendio-foundry.abilities.Item.AzMtxh562JfrPdKZ]{Manto de llamas} está activo, puedes introducir la mano en tu halo y producir una mano hecha de llamas animadas que tiene el doble de tamaño que una mano humana. La mano actúa mientras la diriges, flotando en el aire. Dirigir la mano es una acción. Sin una orden, la mano no hace nada. Puede desplazarse una larga distancia en una ronda, pero nunca se aleja de ti más allá de largo alcance. La mano puede agarrar, mover y transportar cosas, pero todo lo que toca recibe 1 punto de daño por ronda debido al calor. La mano también puede atacar. Es una criatura de nivel 3 e inflige 1 punto de daño extra de fuego cuando ataca. Una vez creada, la mano dura diez minutos. Acción para crear; acción para dirigir.</p>",
+    "archived": false,
+    "favorite": false,
+    "settings": {
+      "rollButton": {
+        "pool": "Pool",
+        "skill": "Practiced",
+        "assets": 0,
+        "effort1": 0,
+        "effort2": 0,
+        "effort3": 0,
+        "stepModifier": "eased",
+        "additionalSteps": 0,
+        "additionalCost": 0,
+        "damage": 0,
+        "damagePerLOE": 3,
+        "teen": "",
+        "bonus": 0,
+        "macroUuid": "",
+        "macroExecuteAsGM": false
+      },
+      "general": {
+        "sorting": "Ability",
+        "spellTier": "low",
+        "unmaskedForm": "Mask"
+      }
+    },
+    "basic": {
+      "cost": "3",
+      "pool": "Intellect"
+    }
+  },
+  "ownership": {
+    "default": 0,
+    "k2TkElLx959B0lm5": 3
+  },
+  "_stats": {
+    "systemId": "cyphersystem",
+    "systemVersion": "2.0.0-a1",
+    "coreVersion": "12.328",
+    "createdTime": null,
+    "modifiedTime": 1664959718012,
+    "lastModifiedBy": "rLeavHPrdkq6xjNt",
+    "compendiumSource": "Compendium.drsc-es-compendio-foundry.abilities.srn53BB1da8Elh1t",
+    "duplicateSource": null
+  },
+  "_key": "!items!srn53BB1da8Elh1t"
+}

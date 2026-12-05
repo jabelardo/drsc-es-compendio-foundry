@@ -1,0 +1,41 @@
+{
+  "name": "Adicto",
+  "_id": "J85QDGNWuUOw7q4t",
+  "folder": null,
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {},
+  "categories": [],
+  "_key": "!journal!J85QDGNWuUOw7q4t",
+  "pages": [
+    {
+      "name": "Adicto",
+      "type": "text",
+      "_id": "c11oUlyGWHmFIEdx",
+      "sort": 0,
+      "title": {
+        "show": true,
+        "level": 1
+      },
+      "image": {},
+      "text": {
+        "format": 1,
+        "content": "<p>@descriptor</p><p>@UUID[Compendium.drsc-es-compendio-foundry.cypher-journals.JournalEntry.kzzte418ZOyhcw9z.JournalEntryPage.abdTSNiBmMN2NbzJ#adicto-[addicted]]{Adicto}</p><p>Eres adicto a una @UUID[Compendium.drsc-es-compendio-foundry.cypher-journals.JournalEntry.kzzte418ZOyhcw9z.JournalEntryPage.AhdoLdulnbNUrboK]{droga}, probablemente algo ilegal, caro o ambas cosas. Normalmente tienes el control suficiente para funcionar como un adulto, conservar un trabajo y mantener algunas relaciones personales, pero el ansia siempre está ahí, amenazando con joderte la vida. Tienes una visión única del crimen, o al menos de cómo relacionarte con el mundo criminal para conseguir tu siguiente dosis. Sabes que tienes tu adicción bajo control: tu droga preferida te ayuda a sobrellevar tu enfermedad o el mundo de mierda en el que vives. O estás buscando ayuda. O necesitas tocar fondo antes de darte cuenta de lo grave que es tu problema. O quizá eres demasiado terco para darte cuenta de que esto te matará más pronto que tarde. Quienes conocen tu adicción podrían compadecerte, querer salvarte o despreciarte como a un yonqui.</p><p>Obtienes las siguientes características:</p><p><strong>Superviviente:</strong> Si no fueras tan duro como eres, ya estarías muerto, ya sea por una sobredosis, por empezar una pelea colocado y sintiéndote inmortal o por hacer alguna estupidez colocado (como conducir en sentido contrario por una autopista). Obtienes 2 puntos adicionales para repartir entre tus Reservas de Vigor y Velocidad.</p><p><strong>Adicción:</strong> Eres adicto a una droga.</p><p><strong>Habilidades inusuales:</strong> Tu contacto con las drogas y su cultura te ha dado una educación singular. Te vuelves competente en dos de las siguientes habilidades, a tu elección: biología, química, escalada, identificación, carterismo, correr, seducción, percibir intenciones y moverse a hurtadillas.</p><p><strong>Todo para mí:</strong> Cuando el DJ te da 2 PX por una @UUID[Compendium.drsc-es-compendio-foundry.cypher-journals.JournalEntry.guwvftrVMakrOS1v.JournalEntryPage.tKMcM6tjCw4v8OU0]{intromisión del DJ}, puedes quedarte los dos en lugar de dar uno a otro jugador. Puedes hacerlo una vez, pero esta capacidad se renueva cada vez que haces una @UUID[Compendium.drsc-es-compendio-foundry.cypher-journals.JournalEntry.mgiS3RdzS6b5sIPJ.JournalEntryPage.Bp8D4zn2J0CsrqaP#recuperar-puntos-de-una-reserva]{tirada de recuperación} de diez horas.</p><p><strong>Incapacidad:</strong> Te cuesta resistirte a las sustancias químicas (de cualquier tipo). Las tareas de Vigor e Intelecto para resistir la adicción, las drogas y los ataques químicos (como el gas lacrimógeno y los dardos tranquilizantes) se obstaculizan.</p><p><strong>Equipo adicional:</strong> Tienes dos dosis de una droga de tu elección que cueste 50 $ o menos por dosis.</p><p><strong>Vínculo con la aventura inicial:</strong> De la siguiente lista, elige cómo te involucraste en la primera aventura.</p><p>1. Crees que uno de los PJs es una fuente barata de tu droga preferida, o que conoce una.</p><p>2. Se te pasó el colocón y descubriste que habías aceptado trabajar con los otros PJs.</p><p>3. Otro PJ te salvó la vida (quizá de una sobredosis o de un encuentro hostil con un camello), y ahora intentas devolverle el favor.</p><p>4. Un PJ es tu amigo desde antes de que te volvieras adicto, y quieres seguir teniéndolo cerca.</p>",
+        "markdown": ""
+      },
+      "video": {
+        "controls": true,
+        "volume": 0.5
+      },
+      "src": null,
+      "system": {},
+      "ownership": {
+        "default": -1
+      },
+      "flags": {},
+      "_key": "!journal.pages!J85QDGNWuUOw7q4t.c11oUlyGWHmFIEdx"
+    }
+  ]
+}

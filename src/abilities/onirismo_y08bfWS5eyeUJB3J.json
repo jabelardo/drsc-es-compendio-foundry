@@ -1,0 +1,63 @@
+{
+  "_id": "y08bfWS5eyeUJB3J",
+  "name": "Onirismo",
+  "type": "ability",
+  "img": "systems/cyphersystem/icons/items/ability.svg",
+  "effects": [],
+  "folder": null,
+  "sort": 0,
+  "flags": {
+    "core": {
+      "sourceId": "Compendium.drsc-es-compendio-foundry.abilities.y08bfWS5eyeUJB3J"
+    }
+  },
+  "system": {
+    "version": 2,
+    "description": "<p>Sacas una imagen de un sueño al mundo de la vigilia y la colocas en algún lugar a largo alcance. El sueño dura hasta un minuto, y puede ser diminuto o llenar un área de un diámetro inmediato. Aunque parece sólido, el sueño es intangible. El sueño (una escena, una criatura o un objeto) es estático a menos que utilices tu acción cada ronda para animarlo. Como parte de esa animación, puedes mover el sueño hasta una corta distancia cada ronda, siempre que permanezca a largo alcance. Si animas el sueño, puede emitir sonidos pero no produce olores. La interacción física directa o la interacción sostenida con el sueño lo rompe en niebla dispersa. Por ejemplo, atacar al sueño lo destroza, al igual que el esfuerzo de mantener las apariencias cuando un PNJ se mueve por una escena de sueño o entabla una conversación con una criatura del sueño durante más de un par de rondas. Acción para iniciar; acción para animar.</p>",
+    "archived": false,
+    "favorite": false,
+    "settings": {
+      "rollButton": {
+        "pool": "Pool",
+        "skill": "Practiced",
+        "assets": 0,
+        "effort1": 0,
+        "effort2": 0,
+        "effort3": 0,
+        "stepModifier": "eased",
+        "additionalSteps": 0,
+        "additionalCost": 0,
+        "damage": 0,
+        "damagePerLOE": 3,
+        "teen": "",
+        "bonus": 0,
+        "macroUuid": "",
+        "macroExecuteAsGM": false
+      },
+      "general": {
+        "sorting": "Ability",
+        "spellTier": "low",
+        "unmaskedForm": "Mask"
+      }
+    },
+    "basic": {
+      "cost": "1",
+      "pool": "Intellect"
+    }
+  },
+  "ownership": {
+    "default": 0,
+    "k2TkElLx959B0lm5": 3
+  },
+  "_stats": {
+    "systemId": "cyphersystem",
+    "systemVersion": "2.0.0-a1",
+    "coreVersion": "12.328",
+    "createdTime": null,
+    "modifiedTime": 1664959716811,
+    "lastModifiedBy": "rLeavHPrdkq6xjNt",
+    "compendiumSource": "Compendium.drsc-es-compendio-foundry.abilities.y08bfWS5eyeUJB3J",
+    "duplicateSource": null
+  },
+  "_key": "!items!y08bfWS5eyeUJB3J"
+}

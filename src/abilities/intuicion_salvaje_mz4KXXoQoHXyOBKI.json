@@ -1,0 +1,63 @@
+{
+  "name": "Intuición salvaje",
+  "type": "ability",
+  "img": "systems/cyphersystem/icons/items/ability.svg",
+  "system": {
+    "version": 2,
+    "description": "<p>Obtienes una comprensión momentánea perfecta del flujo de la magia que te rodea en este instante. Cuando prepares tu magia, elige un Cypher sutil específico y realiza una tirada de habilidad de conocimiento mágico contra el nivel 6. Si tienes éxito, obtienes ese Cypher sutil (el nivel de el Cypher es 6); si fallas, obtienes un Cypher sutil aleatorio. Si no estás seguro de qué Cypher sutil quieres, puedes pedir una categoría general, como \"curación\", \"movimiento\" o \"habilidad\"; esto alivia la tarea de conocimiento mágico y, si tienes éxito, el DJ elige un Cypher aleatorio que encaje en esa categoría. No puedes volver a usar esta capacidad hasta después de haber realizado una acción de recuperación de diez horas. Capacitador.</p>",
+    "archived": false,
+    "favorite": false,
+    "settings": {
+      "rollButton": {
+        "pool": "Pool",
+        "skill": "Practiced",
+        "assets": "0",
+        "effort1": "0",
+        "effort2": "0",
+        "effort3": "0",
+        "stepModifier": "eased",
+        "additionalSteps": 0,
+        "additionalCost": 0,
+        "damage": 0,
+        "damagePerLOE": 3,
+        "teen": "",
+        "bonus": 0,
+        "macroUuid": "",
+        "macroExecuteAsGM": false
+      },
+      "general": {
+        "sorting": "Ability",
+        "spellTier": "low",
+        "unmaskedForm": "Mask"
+      }
+    },
+    "basic": {
+      "cost": "0",
+      "pool": "Pool"
+    }
+  },
+  "effects": [],
+  "ownership": {
+    "default": 0,
+    "yThCrv1jSfPXOC2U": 3
+  },
+  "flags": {
+    "core": {
+      "sourceId": "Item.XSJrSQRHsGKC2ha8"
+    }
+  },
+  "_stats": {
+    "systemId": "cyphersystem",
+    "systemVersion": "2.3.0",
+    "coreVersion": "12.328",
+    "createdTime": 1676106832050,
+    "modifiedTime": 1676106854665,
+    "lastModifiedBy": "yThCrv1jSfPXOC2U",
+    "compendiumSource": "Item.XSJrSQRHsGKC2ha8",
+    "duplicateSource": null
+  },
+  "folder": null,
+  "sort": 0,
+  "_id": "mz4KXXoQoHXyOBKI",
+  "_key": "!items!mz4KXXoQoHXyOBKI"
+}

@@ -1,0 +1,44 @@
+{
+  "name": "Copa feérica",
+  "type": "cypher",
+  "img": "systems/cyphersystem/icons/items/cypher.svg",
+  "system": {
+    "version": 2,
+    "description": "<p><strong>Nivel:</strong> 1d6 + 1</p><p><strong>Aspecto:</strong> Vasija decorada hecha de materiales preciosos</p><p><strong>Efecto:</strong> Cuando la copa se entierra en el suelo, otorga protección a la persona que la enterró. Gana +2 de Armadura contra todos los ataques físicos y mentales durante un día.</p><blockquote><p>Se cree que enterrar una copa de hada la devuelve a sus legítimos dueños bajo tierra, y son ellos quienes ofrecen protección a modo de agradecimiento.</p></blockquote>",
+    "archived": false,
+    "favorite": false,
+    "basic": {
+      "level": "1d6+1",
+      "type": [
+        2,
+        1
+      ],
+      "identified": true
+    },
+    "settings": {
+      "general": {
+        "nameUnidentified": ""
+      }
+    }
+  },
+  "effects": [],
+  "flags": {},
+  "_stats": {
+    "systemId": "cyphersystem",
+    "systemVersion": "3.0.0",
+    "coreVersion": "12.330",
+    "createdTime": 1685277374766,
+    "modifiedTime": 1723474151936,
+    "lastModifiedBy": "8a7UeBuE2Te4Qbf0",
+    "compendiumSource": null,
+    "duplicateSource": null
+  },
+  "_id": "h594uSaHxKMDC4Hv",
+  "folder": null,
+  "sort": 0,
+  "ownership": {
+    "default": 0,
+    "yThCrv1jSfPXOC2U": 3
+  },
+  "_key": "!items!h594uSaHxKMDC4Hv"
+}

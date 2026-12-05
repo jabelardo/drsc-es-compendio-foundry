@@ -1,0 +1,169 @@
+{
+  "name": "Cambión",
+  "type": "npc",
+  "img": "modules/drsc-es-compendio-foundry/img/tokens/outsider_fiend.webp",
+  "system": {
+    "version": 4,
+    "basic": {
+      "level": 5
+    },
+    "pools": {
+      "health": {
+        "value": 25,
+        "max": 25
+      }
+    },
+    "combat": {
+      "damage": 6,
+      "armor": 1
+    },
+    "description": "",
+    "notes": "<p>Finas escamas de ébano cubren la figura perfectamente atlética de un cambión. Dos cuernos rojizos crecen de su frente, y las puntas de sus colmillos emergen de entre sus oscuros labios. Sus ojos, sin iris ni pupila, son del color de la nieve. Los cambiones son criaturas malditas, nacidas de padres mortales y demoníacos, y a veces también se les llama inferniano. La mayoría de los cambiones ceden a lo que todos esperan de ellos y abrazan el mal.</p><p><strong>Motivación:</strong> Defensa, conquista, venganza contra un mundo que los ha rechazado.</p><p><strong>Entorno:</strong> En cualquier lugar, a menudo ocultos a plena vista</p><p><strong>Salud:</strong> 25</p><p><strong>Daño que inflige:</strong> 6 puntos</p><p><strong>Armadura:</strong> 1</p><p><strong>Movimiento:</strong> Corto</p><p><strong>Ajustes:</strong> Nivel 7 para disfraz</p><p><strong>Combate:</strong> Los cambiones a veces empuñan armas pesadas en combate, sobre todo si encuentran un artefacto que pueda potenciar sus ataques. Algunos cambiones desarrollan sus habilidades naturales y mágicas para convertirse en poderosos hechiceros, pero la mayoría puede invocar la energía infernal con sólo desearlo al menos una vez al día, como se indica a continuación.</p><p><strong>Dedo de tortura:</strong> Un rayo rubí sale del dedo del cambión para golpear con un dolor torturante que derriba a un enemigo en una tirada fallida de Defensa por Vigor. El objetivo recibe automáticamente 6 puntos de daño cada ronda hasta que pueda escapar del efecto con una tarea de Intelecto.</p><p><strong>Explosión de fuego del alma:</strong> Una explosión de fuego negro y carmesí que desgarra el alma estalla alrededor de hasta tres objetivos situados uno junto al otro a corto alcance, infligiendo 4 puntos de daño y aturdiendo a los objetivos para que pierdan su siguiente acción en una tarea fallida de Defensa por Velocidad.</p><p><strong>Interacción:</strong> Los cambiones son sombríos, depresivos e incomprendidos. La mayoría se han convertido al mal, pero unos pocos pueden redimirse.</p><p><strong>Uso:</strong> Se ve un gran incendio ardiendo en el horizonte. Al día siguiente, los viajeros se encuentran con una región quemada con un cráter que ha destruido una granja. En el centro del cráter hay un humano inconsciente con crecimientos en forma de cuerno en la cabeza.</p><p><strong>Botín:</strong> Los cambiones poderosos a veces empuñan artefactos como armas.</p><blockquote><p><strong>Intromisión del DJ:</strong> El Cypher del personaje explota al ser tocado por fuego demoníaco del cambión en una tarea fallida de Defensa por Velocidad.</p></blockquote>",
+    "settings": {
+      "general": {
+        "initiativeBonus": 0,
+        "hideArchive": false
+      },
+      "equipment": {
+        "ammo": {
+          "active": false
+        },
+        "attacks": {
+          "active": false
+        },
+        "armor": {
+          "active": false
+        },
+        "cyphers": {
+          "active": false,
+          "label": ""
+        },
+        "artifacts": {
+          "active": false,
+          "label": ""
+        },
+        "oddities": {
+          "active": false,
+          "label": ""
+        },
+        "materials": {
+          "active": false,
+          "label": ""
+        }
+      }
+    }
+  },
+  "prototypeToken": {
+    "name": "Cambión",
+    "displayName": 50,
+    "actorLink": false,
+    "texture": {
+      "src": "modules/drsc-es-compendio-foundry/img/tokens/outsider_fiend.webp",
+      "scaleX": 1,
+      "scaleY": 1,
+      "offsetX": 0,
+      "offsetY": 0,
+      "rotation": 0,
+      "tint": "#ffffff",
+      "anchorX": 0.5,
+      "anchorY": 0.5,
+      "fit": "contain",
+      "alphaThreshold": 0.75
+    },
+    "width": 1,
+    "height": 1,
+    "lockRotation": false,
+    "rotation": 0,
+    "alpha": 1,
+    "disposition": -1,
+    "displayBars": 20,
+    "bar1": {
+      "attribute": "pools.health"
+    },
+    "bar2": {
+      "attribute": "basic.level"
+    },
+    "light": {
+      "alpha": 0.5,
+      "angle": 360,
+      "bright": 0,
+      "color": null,
+      "coloration": 1,
+      "dim": 0,
+      "attenuation": 0.5,
+      "luminosity": 0.5,
+      "saturation": 0,
+      "contrast": 0,
+      "shadows": 0,
+      "animation": {
+        "type": null,
+        "speed": 5,
+        "intensity": 5,
+        "reverse": false
+      },
+      "darkness": {
+        "min": 0,
+        "max": 1
+      },
+      "negative": false,
+      "priority": 0
+    },
+    "sight": {
+      "enabled": false,
+      "range": 0,
+      "angle": 360,
+      "visionMode": "basic",
+      "color": null,
+      "attenuation": 0.1,
+      "brightness": 0,
+      "saturation": 0,
+      "contrast": 0
+    },
+    "detectionModes": [],
+    "flags": {},
+    "randomImg": false,
+    "appendNumber": false,
+    "prependAdjective": false,
+    "hexagonalShape": 0,
+    "occludable": {
+      "radius": 0
+    },
+    "ring": {
+      "enabled": false,
+      "colors": {
+        "ring": null,
+        "background": null
+      },
+      "effects": 1,
+      "subject": {
+        "scale": 1,
+        "texture": null
+      }
+    }
+  },
+  "items": [],
+  "effects": [],
+  "ownership": {
+    "default": 0,
+    "yThCrv1jSfPXOC2U": 3
+  },
+  "flags": {
+    "core": {
+      "sourceId": "Actor.xKIEJMZd0WfMtoRG"
+    }
+  },
+  "_stats": {
+    "systemId": "cyphersystem",
+    "systemVersion": "2.11.1",
+    "coreVersion": "12.331",
+    "createdTime": 1676222091010,
+    "modifiedTime": 1744886671693,
+    "lastModifiedBy": "8a7UeBuE2Te4Qbf0",
+    "compendiumSource": "Actor.xKIEJMZd0WfMtoRG",
+    "duplicateSource": null
+  },
+  "folder": null,
+  "sort": 2000000,
+  "_id": "0Ys6WnlxSuqLFmJb",
+  "_key": "!actors!0Ys6WnlxSuqLFmJb"
+}

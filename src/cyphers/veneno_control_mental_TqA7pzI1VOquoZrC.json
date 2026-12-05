@@ -1,0 +1,59 @@
+{
+  "name": "Veneno (control mental)",
+  "type": "cypher",
+  "img": "systems/cyphersystem/icons/items/cypher.svg",
+  "effects": [],
+  "folder": null,
+  "sort": 0,
+  "flags": {},
+  "_id": "TqA7pzI1VOquoZrC",
+  "system": {
+    "version": 2,
+    "description": "<p><strong>Nivel:</strong> 1d6 + 2</p><p><strong>Efecto:</strong> La víctima debe realizar una acción específica en respuesta a un desencadenante concreto. Tira un d100 para determinar la acción.</p><table><thead></thead><tbody><tr><td>01-20</td><td>Se acuesta durante un minuto con los ojos cerrados cuando se le indica que lo haga.</td></tr><tr><td>21-40</td><td><p>Huye aterrorizado durante un minuto cuando se ve amenazado.</p></td></tr><tr><td>41-60</td><td>Responde a preguntas con la verdad durante un minuto.</td></tr><tr><td>61-75</td><td>Ataca a un amigo cercano durante una ronda cuando está a su alcance.</td></tr><tr><td>76-85</td><td>Obedece la siguiente orden verbal dada (si es entendida).</td></tr><tr><td>86-95</td><td>Durante un día, se siente atraído sexualmente por la siguiente criatura de su misma especie que vea.</td></tr><tr><td>96-00</td><td>Durante un minuto, se desplaza hacia el siguiente objeto rojo que vea en lugar de todas las demás acciones, ignorando la autoconservación.</td></tr></tbody></table>",
+    "archived": false,
+    "favorite": false,
+    "basic": {
+      "level": "1d6 + 2",
+      "type": [
+        2,
+        1
+      ],
+      "identified": true
+    },
+    "settings": {
+      "general": {
+        "nameUnidentified": ""
+      }
+    },
+    "rollButton": {
+      "pool": "Pool",
+      "skill": "Practiced",
+      "assets": 0,
+      "effort1": 0,
+      "effort2": 0,
+      "effort3": 0,
+      "stepModifier": "eased",
+      "additionalSteps": 0,
+      "additionalCost": 0,
+      "damage": 0,
+      "damagePerLOE": 3,
+      "teen": "",
+      "bonus": 0
+    }
+  },
+  "ownership": {
+    "default": 0,
+    "k2TkElLx959B0lm5": 3
+  },
+  "_stats": {
+    "systemId": "cyphersystem",
+    "systemVersion": "3.0.0",
+    "coreVersion": "12.330",
+    "createdTime": null,
+    "modifiedTime": 1723472563826,
+    "lastModifiedBy": "8a7UeBuE2Te4Qbf0",
+    "compendiumSource": null,
+    "duplicateSource": null
+  },
+  "_key": "!items!TqA7pzI1VOquoZrC"
+}

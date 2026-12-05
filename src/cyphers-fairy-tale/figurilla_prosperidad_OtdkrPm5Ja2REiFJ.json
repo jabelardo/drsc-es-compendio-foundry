@@ -1,0 +1,44 @@
+{
+  "name": "Figurilla (Prosperidad)",
+  "type": "cypher",
+  "img": "systems/cyphersystem/icons/items/cypher.svg",
+  "system": {
+    "version": 2,
+    "description": "<p><strong>Nivel:</strong> 1d6 + 2</p><p><strong>Aspecto:</strong> Pequeña figura hecha de tela, rellena de hierbas y trozos de madera</p><p><strong>Efecto:</strong> Escribir el nombre de un objeto o ser vivo en la figura conecta la figura con ese objeto o ser. Ensuciar, rasgar y dañar la figura hace que el ser u objeto conectado parezca indigente y pobre a todos los que lo ven. Este efecto dura un día. Escribir el nombre y dañar la figura son acciones separadas.</p>",
+    "archived": false,
+    "favorite": false,
+    "basic": {
+      "level": "1d6+2",
+      "type": [
+        2,
+        1
+      ],
+      "identified": true
+    },
+    "settings": {
+      "general": {
+        "nameUnidentified": ""
+      }
+    }
+  },
+  "effects": [],
+  "flags": {},
+  "_stats": {
+    "systemId": "cyphersystem",
+    "systemVersion": "3.0.0",
+    "coreVersion": "12.330",
+    "createdTime": 1685279437613,
+    "modifiedTime": 1723474150982,
+    "lastModifiedBy": "8a7UeBuE2Te4Qbf0",
+    "compendiumSource": null,
+    "duplicateSource": null
+  },
+  "_id": "OtdkrPm5Ja2REiFJ",
+  "folder": null,
+  "sort": 0,
+  "ownership": {
+    "default": 0,
+    "yThCrv1jSfPXOC2U": 3
+  },
+  "_key": "!items!OtdkrPm5Ja2REiFJ"
+}

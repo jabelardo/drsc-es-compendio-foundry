@@ -1,0 +1,169 @@
+{
+  "name": "Paladín",
+  "type": "npc",
+  "img": "modules/drsc-es-compendio-foundry/img/tokens/humanoid_magical.webp",
+  "system": {
+    "version": 4,
+    "basic": {
+      "level": 4
+    },
+    "pools": {
+      "health": {
+        "value": 15,
+        "max": 15
+      }
+    },
+    "combat": {
+      "damage": 5,
+      "armor": 2
+    },
+    "description": "",
+    "notes": "<p>Los paladines son héroes que hacen un juramento sagrado para derrotar al mal. Su poder y rectitud son un don y una pesada carga, y la mayoría de ellos esperan morir en batalla contra un enemigo maligno.</p><p><strong>Motivación:</strong> Proteger a los inocentes, destruir el mal</p><p><strong>Salud:</strong> 15</p><p><strong>Daño que inflige:</strong> 5 puntos</p><p><strong>Armadura:</strong> 2 o 3</p><p><strong>Movimiento:</strong> Corto</p><p><strong>Ajustes:</strong> Nivel 5 para ataques y Defensa por Vigor</p><p><strong>Combate:</strong> A los paladines les gustan las armas llamativas y las armaduras relucientes, que les ayudan a mostrar su devoción a los ideales del bien y a llamar la atención de los enemigos malvados. Muchos eligen un arma a dos manos, pero algunos prefieren usar un escudo en su mano libre (los paladines orientados a la defensa como éstos infligen sólo 4 puntos de daño con sus ataques, pero ganan un recurso en Defensa por Velocidad).</p><p>Bendecidos por los poderes del bien, los paladines pueden recurrir a la magia sagrada innata para varios propósitos, como detectar la presencia del mal sobrenatural (demonios, dragones malignos, no muertos, etc.), restaurar 4 puntos de salud para sí mismos o para una criatura tocada, golpear a un enemigo maligno para infligirle 4 puntos de daño adicionales o liberarse del control mental.</p><p><strong>Interacción:</strong> Los paladines tienen una gran personalidad y creen firmemente en su propósito y objetivos. No toleran los actos malvados y no están dispuestos a mirar hacia otro lado cuando sus aliados quieren saltarse las reglas o aprovecharse de una \"zona gris\". Sin embargo, no son tontos y no desperdiciarán sus vidas por nada.</p><p><strong>Uso:</strong> Un paladín reclama a un enemigo que los personajes buscan o han capturado. Un viejo paladín busca un último villano al que herir.</p><p><strong>Botín:</strong> Además de sus armas y armadura, los paladines pueden tener uno o dos Cyphers. Los más experimentados pueden tener la suerte de poseer un artefacto (normalmente un arma o una armadura).</p>",
+    "settings": {
+      "general": {
+        "initiativeBonus": 0,
+        "hideArchive": false
+      },
+      "equipment": {
+        "ammo": {
+          "active": false
+        },
+        "attacks": {
+          "active": false
+        },
+        "armor": {
+          "active": false
+        },
+        "cyphers": {
+          "active": false,
+          "label": ""
+        },
+        "artifacts": {
+          "active": false,
+          "label": ""
+        },
+        "oddities": {
+          "active": false,
+          "label": ""
+        },
+        "materials": {
+          "active": false,
+          "label": ""
+        }
+      }
+    }
+  },
+  "prototypeToken": {
+    "name": "Paladín",
+    "displayName": 50,
+    "actorLink": false,
+    "texture": {
+      "src": "modules/drsc-es-compendio-foundry/img/tokens/humanoid_magical.webp",
+      "scaleX": 1,
+      "scaleY": 1,
+      "offsetX": 0,
+      "offsetY": 0,
+      "rotation": 0,
+      "tint": "#ffffff",
+      "anchorX": 0.5,
+      "anchorY": 0.5,
+      "fit": "contain",
+      "alphaThreshold": 0.75
+    },
+    "width": 1,
+    "height": 1,
+    "lockRotation": false,
+    "rotation": 0,
+    "alpha": 1,
+    "disposition": -1,
+    "displayBars": 40,
+    "bar1": {
+      "attribute": "pools.health"
+    },
+    "bar2": {
+      "attribute": "basic.level"
+    },
+    "light": {
+      "alpha": 0.5,
+      "angle": 360,
+      "bright": 0,
+      "color": null,
+      "coloration": 1,
+      "dim": 0,
+      "attenuation": 0.5,
+      "luminosity": 0.5,
+      "saturation": 0,
+      "contrast": 0,
+      "shadows": 0,
+      "animation": {
+        "type": null,
+        "speed": 5,
+        "intensity": 5,
+        "reverse": false
+      },
+      "darkness": {
+        "min": 0,
+        "max": 1
+      },
+      "negative": false,
+      "priority": 0
+    },
+    "sight": {
+      "enabled": false,
+      "range": 0,
+      "angle": 360,
+      "visionMode": "basic",
+      "color": null,
+      "attenuation": 0.1,
+      "brightness": 0,
+      "saturation": 0,
+      "contrast": 0
+    },
+    "detectionModes": [],
+    "flags": {},
+    "randomImg": false,
+    "appendNumber": false,
+    "prependAdjective": false,
+    "hexagonalShape": 0,
+    "occludable": {
+      "radius": 0
+    },
+    "ring": {
+      "enabled": false,
+      "colors": {
+        "ring": null,
+        "background": null
+      },
+      "effects": 1,
+      "subject": {
+        "scale": 1,
+        "texture": null
+      }
+    }
+  },
+  "items": [],
+  "effects": [],
+  "ownership": {
+    "default": 0,
+    "yThCrv1jSfPXOC2U": 3
+  },
+  "flags": {
+    "core": {
+      "sourceId": "Actor.ft0FHKoM3vcZSoTZ"
+    }
+  },
+  "_stats": {
+    "systemId": "cyphersystem",
+    "systemVersion": "2.11.1",
+    "coreVersion": "12.331",
+    "createdTime": 1676296925662,
+    "modifiedTime": 1744894690919,
+    "lastModifiedBy": "8a7UeBuE2Te4Qbf0",
+    "compendiumSource": "Actor.ft0FHKoM3vcZSoTZ",
+    "duplicateSource": null
+  },
+  "folder": null,
+  "sort": 700000,
+  "_id": "KFNbjtstq9MzI2og",
+  "_key": "!actors!KFNbjtstq9MzI2og"
+}

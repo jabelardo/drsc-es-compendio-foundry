@@ -1,0 +1,41 @@
+{
+  "name": "Botas de siete leguas",
+  "type": "artifact",
+  "img": "systems/cyphersystem/icons/items/artifact.svg",
+  "system": {
+    "version": 2,
+    "description": "<p><strong>Nivel:</strong> 1d6 + 3</p><p><strong>Aspecto:</strong> Botas de cordones hasta la rodilla de cuero negro.</p><p><strong>Efecto:</strong> Permite al portador viajar hasta 34 km [21 millas] con un solo paso. Alternativamente, dos personas pueden llevar cada una una bota y viajar hasta 19 km [10,5 millas] con un solo paso. Las botas de siete leguas extenúan al usuario, costándole 2 puntos de Vigor por paso.</p><p><strong>Agotamiento:</strong> 1 en 1d20 (comprobar cada paso). Una vez agotada la capacidad de movimiento, las botas siguen funcionando como botas normales.</p>",
+    "archived": false,
+    "favorite": false,
+    "basic": {
+      "level": "1d6+3",
+      "depletion": "1 en [[/r d20]]",
+      "identified": true
+    },
+    "settings": {
+      "general": {
+        "nameUnidentified": ""
+      }
+    }
+  },
+  "effects": [],
+  "flags": {},
+  "_stats": {
+    "systemId": "cyphersystem",
+    "systemVersion": "2.6.0",
+    "coreVersion": "12.328",
+    "createdTime": 1685301045663,
+    "modifiedTime": 1685302332335,
+    "lastModifiedBy": "yThCrv1jSfPXOC2U",
+    "compendiumSource": null,
+    "duplicateSource": null
+  },
+  "_id": "HESuzqFlfu1dB2fF",
+  "folder": null,
+  "sort": 0,
+  "ownership": {
+    "default": 0,
+    "yThCrv1jSfPXOC2U": 3
+  },
+  "_key": "!items!HESuzqFlfu1dB2fF"
+}

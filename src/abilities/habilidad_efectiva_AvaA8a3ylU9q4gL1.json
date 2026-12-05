@@ -1,0 +1,63 @@
+{
+  "_id": "AvaA8a3ylU9q4gL1",
+  "name": "Habilidad efectiva",
+  "type": "ability",
+  "img": "systems/cyphersystem/icons/items/ability.svg",
+  "effects": [],
+  "folder": null,
+  "sort": 0,
+  "flags": {
+    "core": {
+      "sourceId": "Compendium.drsc-es-compendio-foundry.abilities.AvaA8a3ylU9q4gL1"
+    }
+  },
+  "system": {
+    "version": 2,
+    "description": "<p>Elige una habilidad que no sea de combate cuando ganes esta capacidad. Obtienes un @UUID[Compendium.drsc-es-compendio-foundry.cypher-journals.JournalEntry.mgiS3RdzS6b5sIPJ.JournalEntryPage.wdIaVLBs5QL2ge3S#efecto-menor]{efecto menor} con esa habilidad cuando sacas un 14 natural o más (el d20 muestra \"14\" o más). Obtienes un @UUID[Compendium.drsc-es-compendio-foundry.cypher-journals.JournalEntry.mgiS3RdzS6b5sIPJ.JournalEntryPage.wdIaVLBs5QL2ge3S#efecto-mayor]{efecto mayor} con esa habilidad cuando sacas un 19 natural o más (el d20 muestra \"19\" o más). Puedes seleccionar esta capacidad más de una vez. Cada vez que la selecciones, deberás elegir una habilidad diferente que no sea de combate. Capacitador.</p>",
+    "archived": false,
+    "favorite": false,
+    "settings": {
+      "rollButton": {
+        "pool": "Pool",
+        "skill": "Practiced",
+        "assets": 0,
+        "effort1": 0,
+        "effort2": 0,
+        "effort3": 0,
+        "stepModifier": "eased",
+        "additionalSteps": 0,
+        "additionalCost": 0,
+        "damage": 0,
+        "damagePerLOE": 3,
+        "teen": "",
+        "bonus": 0,
+        "macroUuid": "",
+        "macroExecuteAsGM": false
+      },
+      "general": {
+        "sorting": "Ability",
+        "spellTier": "low",
+        "unmaskedForm": "Mask"
+      }
+    },
+    "basic": {
+      "cost": "0",
+      "pool": "Pool"
+    }
+  },
+  "ownership": {
+    "default": 0,
+    "k2TkElLx959B0lm5": 3
+  },
+  "_stats": {
+    "systemId": "cyphersystem",
+    "systemVersion": "2.0.0-a1",
+    "coreVersion": "12.328",
+    "createdTime": null,
+    "modifiedTime": 1664959716979,
+    "lastModifiedBy": "rLeavHPrdkq6xjNt",
+    "compendiumSource": "Compendium.drsc-es-compendio-foundry.abilities.AvaA8a3ylU9q4gL1",
+    "duplicateSource": null
+  },
+  "_key": "!items!AvaA8a3ylU9q4gL1"
+}

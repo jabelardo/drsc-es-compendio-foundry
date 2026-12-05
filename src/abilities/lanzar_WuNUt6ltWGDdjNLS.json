@@ -1,0 +1,63 @@
+{
+  "_id": "WuNUt6ltWGDdjNLS",
+  "name": "Lanzar",
+  "type": "ability",
+  "img": "systems/cyphersystem/icons/items/ability.svg",
+  "effects": [],
+  "folder": null,
+  "sort": 0,
+  "flags": {
+    "core": {
+      "sourceId": "Compendium.drsc-es-compendio-foundry.abilities.WuNUt6ltWGDdjNLS"
+    }
+  },
+  "system": {
+    "version": 2,
+    "description": "<p>Cuando estés usando @UUID[Compendium.drsc-es-compendio-foundry.abilities.Item.HDYOv1V10xpFbFI7]{Agrandar} y hagas daño a una criatura de tu tamaño o menor con un ataque sin armas, puedes elegir lanzar a esa criatura hasta 1d20 pies de distancia de ti. La criatura cae boca abajo. Capacitador.</p><blockquote><p><strong>Nota del editor:</strong> @UUID[Compendium.drsc-es-compendio-foundry.abilities.Item.WuNUt6ltWGDdjNLS]{Lanzar} exige que el PJ use la capacidad @UUID[Compendium.drsc-es-compendio-foundry.abilities.Item.HDYOv1V10xpFbFI7]{Agrandar}, lo que tiene sentido para un PJ con el rasgo @UUID[Compendium.drsc-es-compendio-foundry.cypher-journals.JournalEntry.HU5p27cbP2MeMvJY.JournalEntryPage.pyM5bALULgoDxnbT]{Crece hasta alturas imponentes}, pero no para uno con el rasgo @UUID[Compendium.drsc-es-compendio-foundry.cypher-journals.JournalEntry.HU5p27cbP2MeMvJY.JournalEntryPage.YM4kHCPa2LpXuxnF]{Realiza proezas de fuerza}. Los PJs que no necesiten agrandarse deberían usar en su lugar la versión del reglamento del Sistema Cypher de 2015.</p></blockquote>",
+    "archived": false,
+    "favorite": false,
+    "settings": {
+      "rollButton": {
+        "pool": "Pool",
+        "skill": "Practiced",
+        "assets": 0,
+        "effort1": 0,
+        "effort2": 0,
+        "effort3": 0,
+        "stepModifier": "eased",
+        "additionalSteps": 0,
+        "additionalCost": 0,
+        "damage": 0,
+        "damagePerLOE": 3,
+        "teen": "",
+        "bonus": 0,
+        "macroUuid": "",
+        "macroExecuteAsGM": false
+      },
+      "general": {
+        "sorting": "Ability",
+        "spellTier": "low",
+        "unmaskedForm": "Mask"
+      }
+    },
+    "basic": {
+      "cost": "2",
+      "pool": "Might"
+    }
+  },
+  "ownership": {
+    "default": 0,
+    "k2TkElLx959B0lm5": 3
+  },
+  "_stats": {
+    "systemId": "cyphersystem",
+    "systemVersion": "2.0.0-a1",
+    "coreVersion": "12.328",
+    "createdTime": null,
+    "modifiedTime": 1664959725367,
+    "lastModifiedBy": "rLeavHPrdkq6xjNt",
+    "compendiumSource": "Compendium.drsc-es-compendio-foundry.abilities.WuNUt6ltWGDdjNLS",
+    "duplicateSource": null
+  },
+  "_key": "!items!WuNUt6ltWGDdjNLS"
+}

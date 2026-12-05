@@ -1,0 +1,161 @@
+{
+  "name": "Cápsula espacial",
+  "type": "vehicle",
+  "img": "modules/drsc-es-compendio-foundry/img/tokens/spacecraft_pioneer-era.webp",
+  "system": {
+    "version": 4,
+    "basic": {
+      "level": 1,
+      "crew": 1,
+      "weaponSystems": 0
+    },
+    "description": "",
+    "notes": "<p>Cápsula sellada lanzada al espacio por un vehículo lanzador o un transbordador, transporta una tripulación de hasta siete personas o una carga útil de hasta 6.000 kg [13.000 libras]; una vez en un entorno de microgravedad, se convierte en una nave espacial de vuelo libre con maniobrabilidad limitada, aunque todas las tareas de pilotaje se ven obstaculizadas y el propulsor debe renovarse cada diez horas de uso. Es capaz de devolver con seguridad a la tripulación y la carga a un pozo gravitatorio mediante un proceso de reentrada ardiente que hace aterrizar la cápsula en el agua para su recuperación en una embarcación.</p>",
+    "settings": {
+      "general": {
+        "hideArchive": false,
+        "initiativeBonus": ""
+      },
+      "equipment": {
+        "ammo": {
+          "active": false
+        },
+        "attacks": {
+          "active": false
+        },
+        "armor": {
+          "active": false
+        },
+        "cyphers": {
+          "active": false,
+          "label": ""
+        },
+        "artifacts": {
+          "active": false,
+          "label": ""
+        },
+        "oddities": {
+          "active": false,
+          "label": ""
+        },
+        "materials": {
+          "active": false,
+          "label": ""
+        }
+      }
+    }
+  },
+  "prototypeToken": {
+    "name": "Cápsula espacial",
+    "displayName": 50,
+    "actorLink": false,
+    "texture": {
+      "src": "modules/drsc-es-compendio-foundry/img/tokens/spacecraft_pioneer-era.webp",
+      "scaleX": 1,
+      "scaleY": 1,
+      "offsetX": 0,
+      "offsetY": 0,
+      "rotation": 0,
+      "tint": "#ffffff",
+      "anchorX": 0.5,
+      "anchorY": 0.5,
+      "fit": "contain",
+      "alphaThreshold": 0.75
+    },
+    "width": 1,
+    "height": 1,
+    "lockRotation": false,
+    "rotation": 0,
+    "alpha": 1,
+    "disposition": -1,
+    "displayBars": 0,
+    "bar1": {
+      "attribute": null
+    },
+    "bar2": {
+      "attribute": null
+    },
+    "light": {
+      "alpha": 0.5,
+      "angle": 360,
+      "bright": 0,
+      "color": null,
+      "coloration": 1,
+      "dim": 0,
+      "attenuation": 0.5,
+      "luminosity": 0.5,
+      "saturation": 0,
+      "contrast": 0,
+      "shadows": 0,
+      "animation": {
+        "type": null,
+        "speed": 5,
+        "intensity": 5,
+        "reverse": false
+      },
+      "darkness": {
+        "min": 0,
+        "max": 1
+      },
+      "negative": false,
+      "priority": 0
+    },
+    "sight": {
+      "enabled": false,
+      "range": 0,
+      "angle": 360,
+      "visionMode": "basic",
+      "color": null,
+      "attenuation": 0.1,
+      "brightness": 0,
+      "saturation": 0,
+      "contrast": 0
+    },
+    "detectionModes": [],
+    "flags": {},
+    "randomImg": false,
+    "appendNumber": false,
+    "prependAdjective": false,
+    "hexagonalShape": 0,
+    "occludable": {
+      "radius": 0
+    },
+    "ring": {
+      "enabled": false,
+      "colors": {
+        "ring": null,
+        "background": null
+      },
+      "effects": 1,
+      "subject": {
+        "scale": 1,
+        "texture": null
+      }
+    }
+  },
+  "items": [],
+  "effects": [],
+  "ownership": {
+    "default": 0,
+    "yThCrv1jSfPXOC2U": 3
+  },
+  "flags": {
+    "core": {
+      "sourceId": "Actor.N7hqio4JNr87BiFV"
+    }
+  },
+  "_stats": {
+    "systemId": "cyphersystem",
+    "systemVersion": "2.11.1",
+    "coreVersion": "12.328",
+    "createdTime": 1676989048213,
+    "modifiedTime": 1701786648932,
+    "lastModifiedBy": "Uisw3qTuRNq96b4I",
+    "compendiumSource": "Actor.N7hqio4JNr87BiFV",
+    "duplicateSource": null
+  },
+  "folder": "QdhazNvCs5JlVGro",
+  "sort": 100000,
+  "_id": "rfVIItekkrXPmojH",
+  "_key": "!actors!rfVIItekkrXPmojH"
+}

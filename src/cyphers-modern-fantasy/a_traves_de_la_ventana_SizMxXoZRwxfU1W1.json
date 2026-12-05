@@ -1,0 +1,45 @@
+{
+  "type": "cypher",
+  "name": "A través de la ventana",
+  "img": "systems/cyphersystem/icons/items/cypher.svg",
+  "system": {
+    "version": 2,
+    "description": "<p><strong>Nivel:</strong> 1d6</p><p><strong>Aspecto:</strong> App, espejo, folleto</p><p><strong>Efecto:</strong> El usuario elige cualquier ventana que pueda ver y puede mirar a través de ella como si estuviera justo delante. La ventana no tiene que ser transparente, el usuario no tiene que seguir viéndola después de elegirla y nadie más puede percibir lo que hace. Mientras mira a través de la ventana, puede guiñar un ojo para devolver su visión a su ubicación actual y volver a guiñarlo para regresar a la ventana. El efecto dura diez minutos por nivel del Cypher o hasta que decida terminarlo.</p>",
+    "archived": false,
+    "favorite": false,
+    "basic": {
+      "level": "1d6",
+      "type": [
+        2,
+        1
+      ],
+      "identified": true
+    },
+    "settings": {
+      "general": {
+        "nameUnidentified": ""
+      }
+    }
+  },
+  "effects": [],
+  "folder": null,
+  "flags": {},
+  "_stats": {
+    "compendiumSource": null,
+    "duplicateSource": null,
+    "coreVersion": "12.331",
+    "systemId": "cyphersystem",
+    "systemVersion": "3.1.1",
+    "createdTime": 1728664733345,
+    "modifiedTime": 1728665616837,
+    "lastModifiedBy": "8a7UeBuE2Te4Qbf0"
+  },
+  "_id": "SizMxXoZRwxfU1W1",
+  "sort": 600000,
+  "ownership": {
+    "default": 0,
+    "Y5l4os2gH4UB8COB": 3,
+    "8a7UeBuE2Te4Qbf0": 3
+  },
+  "_key": "!items!SizMxXoZRwxfU1W1"
+}

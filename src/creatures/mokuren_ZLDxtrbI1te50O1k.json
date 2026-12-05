@@ -1,0 +1,172 @@
+{
+  "_id": "ZLDxtrbI1te50O1k",
+  "name": "Mokuren",
+  "type": "npc",
+  "img": "modules/drsc-es-compendio-foundry/img/tokens/magical-beast.webp",
+  "items": [],
+  "effects": [],
+  "folder": null,
+  "sort": 11400000,
+  "flags": {},
+  "system": {
+    "version": 4,
+    "basic": {
+      "level": 3
+    },
+    "pools": {
+      "health": {
+        "value": 9,
+        "max": 9
+      }
+    },
+    "combat": {
+      "damage": 3,
+      "armor": 0
+    },
+    "description": "",
+    "notes": "<p>Los mokuren no suelen ser más grandes que un gato, pero tienen la capacidad de hincharse hasta alcanzar el tamaño de un autobús (aunque sólo sea brevemente). Esta capacidad, combinada con sus llamativas colas piroquinéticas, hace que estas criaturas sean las favoritas de los niños, al menos en los cuentos y libros ilustrados. Dado que los mokuren pueden \"escarbar\" en los cuadros y otras obras de arte bidimensionales, es posible que algunas imágenes de mokuren sean algo más que simples representaciones.</p><p><strong>Motivación:</strong> Jugar</p><p><strong>Entorno:</strong> Casi en cualquier lugar, normalmente como imágenes en las paredes o en los libros de cuentos</p><p><strong>Salud:</strong> 9</p><p><strong>Daño que inflige:</strong> 3 puntos, a menos que se amplíe; ver Combate</p><p><strong>Movimiento:</strong> Corto; largo si vuela</p><p><strong>Ajustes:</strong> Nivel 5 para defensa debido a su tamaño, a menos que se amplíe. Ver combate</p><p><strong>Combate:</strong> Un mokuren existe en tres estados: como imagen, como criatura del tamaño de un gato y como behemoth del tamaño de un autobús.</p><p>Como imagen, un mokuren no puede ser dañado. Incluso si la imagen es desfigurada, el mokuren se limita a \"escarbar\" y reaparecer como un grafiti en un nuevo espacio plano a pocos kilómetros.</p><p>También puede salir de la imagen y convertirse en una criatura física del tamaño de un gato como movimiento. En esta forma, un mokuren puede atacar con sus garras o morder. También puede dirigir un chorro de fuego desde su cola brillante hacia un objetivo a largo alcance. (Cuando un mokuren vuela, lo hace utilizando su cola para crear un chorro que lo impulsa hacia el cielo).</p><p>Por último, puede realizar un ataque agrandado, en el que se hincha hasta alcanzar el tamaño de un autobús y golpea, muerde o se posa sobre un objetivo como parte de la misma acción. Cuando está agrandado, el mokuren gana +5 a la Armadura y realiza y se defiende contra todos los ataques como una criatura de nivel 7. Al impactar, el mokuren agrandado inflige 7 puntos de daño. Sin embargo, un mokuren sólo puede permanecer agrandado durante un total de cuatro rondas en un periodo de veinticuatro horas, por lo que utiliza esta habilidad con moderación o sólo cuando está enfadado.</p><p><strong>Interacción:</strong> Ver a un mokuren activo se considera de buena suerte, a menos que se consiga estar en el lado equivocado de uno. En ese caso, hay que hacer una ofrenda de dulces a la criatura ofendida. Un mokuren no puede hablar, pero puede entender las lenguas del lugar donde vive tan bien como un sabueso entrenado.</p><p><strong>Uso:</strong> Un mokuren puede llevar a los personajes a zonas inexploradas, ayudándoles a encontrar lugares que pueden haber pasado por alto o saltarse. También puede llevar a los PJs al peligro, pero normalmente lo hace solo para llevar ayuda (a los personajes) a otra persona en problemas.</p><blockquote><p><strong>Intromisión del DJ:</strong> El personaje golpeado por el mokuren no recibe daño. En su lugar, debe tener éxito en una tirada de Defensa por Vigor o ser arrastrado a la pared, suelo o libro más cercano con la criatura, convirtiéndose en una imagen bidimensional. En este estado, la víctima queda en estasis hasta que el mokuren la libere, otra criatura la \"libere\" o pase un día y el efecto termine de forma natural.</p></blockquote>",
+    "settings": {
+      "general": {
+        "initiativeBonus": 0,
+        "hideArchive": false
+      },
+      "equipment": {
+        "ammo": {
+          "active": false
+        },
+        "attacks": {
+          "active": false
+        },
+        "armor": {
+          "active": false
+        },
+        "cyphers": {
+          "active": false,
+          "label": ""
+        },
+        "artifacts": {
+          "active": false,
+          "label": ""
+        },
+        "oddities": {
+          "active": false,
+          "label": ""
+        },
+        "materials": {
+          "active": false,
+          "label": ""
+        }
+      },
+      "skills": {},
+      "abilities": {}
+    },
+    "teen": {
+      "pools": {},
+      "basic": {},
+      "settings": {}
+    }
+  },
+  "ownership": {
+    "default": 0,
+    "N1n5f3sdQOJFmoJe": 3
+  },
+  "prototypeToken": {
+    "name": "Mokuren",
+    "displayName": 50,
+    "actorLink": false,
+    "width": 1,
+    "height": 1,
+    "lockRotation": false,
+    "rotation": 0,
+    "alpha": 1,
+    "light": {
+      "alpha": 0.5,
+      "angle": 360,
+      "bright": 0,
+      "coloration": 1,
+      "dim": 0,
+      "luminosity": 0.5,
+      "saturation": 0,
+      "contrast": 0,
+      "shadows": 0,
+      "animation": {
+        "speed": 5,
+        "intensity": 5,
+        "reverse": false,
+        "type": null
+      },
+      "darkness": {
+        "min": 0,
+        "max": 1
+      },
+      "attenuation": 0.5,
+      "color": null,
+      "negative": false,
+      "priority": 0
+    },
+    "disposition": -1,
+    "displayBars": 20,
+    "bar1": {
+      "attribute": "pools.health"
+    },
+    "bar2": {
+      "attribute": "basic.level"
+    },
+    "flags": {},
+    "randomImg": false,
+    "texture": {
+      "src": "modules/drsc-es-compendio-foundry/img/tokens/magical-beast.webp",
+      "scaleX": 1,
+      "scaleY": 1,
+      "offsetX": 0,
+      "offsetY": 0,
+      "rotation": 0,
+      "tint": "#ffffff",
+      "anchorX": 0.5,
+      "anchorY": 0.5,
+      "fit": "contain",
+      "alphaThreshold": 0.75
+    },
+    "sight": {
+      "angle": 360,
+      "enabled": false,
+      "range": 0,
+      "brightness": 1,
+      "visionMode": "basic",
+      "color": null,
+      "attenuation": 0.1,
+      "saturation": 0,
+      "contrast": 0
+    },
+    "detectionModes": [],
+    "appendNumber": false,
+    "prependAdjective": false,
+    "hexagonalShape": 0,
+    "occludable": {
+      "radius": 0
+    },
+    "ring": {
+      "enabled": false,
+      "colors": {
+        "ring": null,
+        "background": null
+      },
+      "effects": 1,
+      "subject": {
+        "scale": 1,
+        "texture": null
+      }
+    }
+  },
+  "_stats": {
+    "systemId": "cyphersystem",
+    "systemVersion": "2.11.1",
+    "coreVersion": "12.331",
+    "createdTime": null,
+    "modifiedTime": 1744893115896,
+    "lastModifiedBy": "8a7UeBuE2Te4Qbf0",
+    "compendiumSource": null,
+    "duplicateSource": null
+  },
+  "_key": "!actors!ZLDxtrbI1te50O1k"
+}

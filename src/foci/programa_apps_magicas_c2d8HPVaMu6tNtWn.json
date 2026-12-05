@@ -1,0 +1,41 @@
+{
+  "name": "Programa apps mágicas",
+  "_id": "c2d8HPVaMu6tNtWn",
+  "folder": null,
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {},
+  "categories": [],
+  "_key": "!journal!c2d8HPVaMu6tNtWn",
+  "pages": [
+    {
+      "name": "Programa apps mágicas",
+      "type": "text",
+      "_id": "oFimWKEV02L1kUnN",
+      "sort": 0,
+      "title": {
+        "show": true,
+        "level": 1
+      },
+      "image": {},
+      "text": {
+        "format": 1,
+        "content": "<p>@focus</p><p>@UUID[Compendium.drsc-es-compendio-foundry.cypher-journals.JournalEntry.HU5p27cbP2MeMvJY.JournalEntryPage.4pZhDrap4clAEvrM]{Programa apps mágicas}</p><p>Eres un creador, un artesano, pero en lugar de madera, acero o placas de circuitos usas una combinación única de código y magia. Como cualquiera que haya pasado mucho tiempo delante de un ordenador, has aprendido algunos secretos extraños, no todos del todo legales, y sabes mucho de juegos, de personas y de cómo funcionan las cosas. Eres más que un friki de la informática: eres desarrollador y (aunque quizá no lo admitas) hacker. La mayor parte de tu equipo especializado es hardware o software para tu ordenador o tu dispositivo inteligente, así que puedes vestir como quieras. Probablemente estás acostumbrado a llevar ropa cómoda, pasar horas sentado y disfrutar de muchas bebidas con cafeína (que han manchado para siempre parte de tu ropa).</p><p><strong>Equipo adicional:</strong> Un ordenador (portátil o de sobremesa) y un smartphone o una tableta.</p><p><strong>Conexión:</strong> Elige una de las siguientes, o una de las @UUID[Compendium.drsc-es-compendio-foundry.cypher-journals.JournalEntry.HU5p27cbP2MeMvJY.JournalEntryPage.j3jT3E4N9w3FCeaw]{conexiones del rasgo}.</p><p>1. Elige a otro PJ. Una vez creaste una app mágica para sacarlo de un apuro (una multa de estacionamiento, un suspenso, una relación pegajosa, etc.).</p><p>2. Elige a otro PJ. Sabes que conoce un secreto tuyo vergonzoso o comprometedor.</p><p>3. Elige a otro PJ. Hay algo en esa persona que te molesta o te distrae, de modo que cuando está dentro del alcance inmediato, tus tareas con ordenadores y de conocimiento mágico se ven obstaculizadas.</p><p>4. Elige a otro PJ. De vez en cuando, puedes copiar un Cypher de app mágica y enviárselo (lo que crea, en la práctica, un duplicado de uno de los tuyos).</p><p>@ability @Compendium[drsc-es-compendio-foundry.abilities.gxScr8IHgzgTgLyD] @tier 1</p><p>@ability @Compendium[drsc-es-compendio-foundry.abilities.ZcepBXhcYJVGUqRN] @tier 2</p><p>Elige uno de:</p><p>@ability @Compendium[drsc-es-compendio-foundry.abilities.TmDavAL4vDxKjLBK] @tier 3</p><p>@ability @Compendium[drsc-es-compendio-foundry.abilities.IaO2fW39oiO1nNzZ] @tier 3</p><p>@ability @Compendium[drsc-es-compendio-foundry.abilities.gDwLog5Vq85wS5Pg] @tier 4</p><p>@ability @Compendium[drsc-es-compendio-foundry.abilities.wlkPdME0r3hx9VbE] @tier 5</p><p>Elige uno de:</p><p>@ability @Compendium[drsc-es-compendio-foundry.abilities.HUVY2MA2CBegFhLY] @tier 6</p><p>@ability @Compendium[drsc-es-compendio-foundry.abilities.gETtOLyLYRVk53dP] @tier 6</p>",
+        "markdown": ""
+      },
+      "video": {
+        "controls": true,
+        "volume": 0.5
+      },
+      "src": null,
+      "system": {},
+      "ownership": {
+        "default": -1
+      },
+      "flags": {},
+      "_key": "!journal.pages!c2d8HPVaMu6tNtWn.oFimWKEV02L1kUnN"
+    }
+  ]
+}

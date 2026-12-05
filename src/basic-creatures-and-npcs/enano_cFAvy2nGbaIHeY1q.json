@@ -1,0 +1,169 @@
+{
+  "name": "Enano",
+  "type": "npc",
+  "img": "modules/drsc-es-compendio-foundry/img/tokens/humanoid_mundane.webp",
+  "system": {
+    "version": 4,
+    "basic": {
+      "level": 4
+    },
+    "pools": {
+      "health": {
+        "value": 12,
+        "max": 12
+      }
+    },
+    "combat": {
+      "damage": 4,
+      "armor": 2
+    },
+    "description": "",
+    "notes": "<p>Un enano típico que se encuentra fuera de su tierra natal es un explorador, guerrero y comerciante de cierta habilidad. Los enanos viajan para encontrar trabajo como mercenarios, vender los bienes que crean o encontrar materiales inusuales para utilizar en sus creaciones.</p><p><strong>Motivación:</strong> Defensa, lealtad, honor</p><p><strong>Salud:</strong> 15</p><p><strong>Daño que inflige:</strong> 5 puntos</p><p><strong>Armadura:</strong> 2</p><p><strong>Movimiento:</strong> Corto</p><p><strong>Ajustes:</strong> Nivel 5 para fabricación (metal o piedra), defensa en Intelecto y defensa en Vigor</p><p><strong>Combate:</strong> Los enanos utilizan tradicionalmente armas como hachas, martillos y ballestas. Están acostumbrados a trabajar juntos para defender sus salas; tres o más enanos atacando al mismo objetivo actúan como una criatura de nivel 6 que inflige 8 puntos de daño.</p><p>Los líderes enanos suelen ser oficiales o sacerdotes.</p><blockquote><p><strong>Oficial enano:</strong> nivel 5; salud 16; daño que inflige 7 puntos</p><p><strong>Sacerdote enano:</strong> nivel 5; salud 16; puede curar a una criatura 10 puntos o a todas las que estén a su alcance inmediato 5 puntos.</p></blockquote><p><strong>Interacción:</strong> Los enanos son orgullosos y trabajadores, pero tienden a ser testarudos, bruscos e implacables con las ofensas a ellos o a su clan. Cuesta tiempo ganarse su confianza, pero respetan un trato justo, una negociación dura, un hacha afilada y un martillo resistente.</p><p><strong>Uso:</strong> Un enano viejo y estoico busca una misión más antes de retirarse. Un clan de enanos busca un acuerdo comercial con el líder de una ciudad humana, o reparar un antiguo insulto.</p><p><strong>Botín:</strong> Además de sus armas y armadura ligera o media, un enano probablemente tenga varios objetos de precio moderado (como herramientas o equipo de exploración) y quizás una o dos Cyphers.</p>",
+    "settings": {
+      "general": {
+        "initiativeBonus": 0,
+        "hideArchive": false
+      },
+      "equipment": {
+        "ammo": {
+          "active": false
+        },
+        "attacks": {
+          "active": false
+        },
+        "armor": {
+          "active": false
+        },
+        "cyphers": {
+          "active": false,
+          "label": ""
+        },
+        "artifacts": {
+          "active": false,
+          "label": ""
+        },
+        "oddities": {
+          "active": false,
+          "label": ""
+        },
+        "materials": {
+          "active": false,
+          "label": ""
+        }
+      }
+    }
+  },
+  "prototypeToken": {
+    "name": "Enano",
+    "displayName": 50,
+    "actorLink": false,
+    "texture": {
+      "src": "modules/drsc-es-compendio-foundry/img/tokens/humanoid_mundane.webp",
+      "scaleX": 1,
+      "scaleY": 1,
+      "offsetX": 0,
+      "offsetY": 0,
+      "rotation": 0,
+      "tint": "#ffffff",
+      "anchorX": 0.5,
+      "anchorY": 0.5,
+      "fit": "contain",
+      "alphaThreshold": 0.75
+    },
+    "width": 1,
+    "height": 1,
+    "lockRotation": false,
+    "rotation": 0,
+    "alpha": 1,
+    "disposition": -1,
+    "displayBars": 40,
+    "bar1": {
+      "attribute": "pools.health"
+    },
+    "bar2": {
+      "attribute": "basic.level"
+    },
+    "light": {
+      "alpha": 0.5,
+      "angle": 360,
+      "bright": 0,
+      "color": null,
+      "coloration": 1,
+      "dim": 0,
+      "attenuation": 0.5,
+      "luminosity": 0.5,
+      "saturation": 0,
+      "contrast": 0,
+      "shadows": 0,
+      "animation": {
+        "type": null,
+        "speed": 5,
+        "intensity": 5,
+        "reverse": false
+      },
+      "darkness": {
+        "min": 0,
+        "max": 1
+      },
+      "negative": false,
+      "priority": 0
+    },
+    "sight": {
+      "enabled": false,
+      "range": 0,
+      "angle": 360,
+      "visionMode": "basic",
+      "color": null,
+      "attenuation": 0.1,
+      "brightness": 0,
+      "saturation": 0,
+      "contrast": 0
+    },
+    "detectionModes": [],
+    "flags": {
+      "barbrawl": {
+        "resourceBars": {}
+      }
+    },
+    "randomImg": false,
+    "appendNumber": false,
+    "prependAdjective": false,
+    "hexagonalShape": 0,
+    "occludable": {
+      "radius": 0
+    },
+    "ring": {
+      "enabled": false,
+      "colors": {
+        "ring": null,
+        "background": null
+      },
+      "effects": 1,
+      "subject": {
+        "scale": 1,
+        "texture": null
+      }
+    }
+  },
+  "items": [],
+  "effects": [],
+  "flags": {},
+  "_stats": {
+    "systemId": "cyphersystem",
+    "systemVersion": "2.11.1",
+    "coreVersion": "12.331",
+    "createdTime": 1685355382588,
+    "modifiedTime": 1725196366349,
+    "lastModifiedBy": "8a7UeBuE2Te4Qbf0",
+    "compendiumSource": null,
+    "duplicateSource": null
+  },
+  "_id": "cFAvy2nGbaIHeY1q",
+  "folder": null,
+  "sort": 9800000,
+  "ownership": {
+    "default": 0,
+    "yThCrv1jSfPXOC2U": 3
+  },
+  "_key": "!actors!cFAvy2nGbaIHeY1q"
+}

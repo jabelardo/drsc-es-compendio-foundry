@@ -1,0 +1,63 @@
+{
+  "_id": "NHns9zqufRvB3Tnl",
+  "name": "Esgrima dual ligera",
+  "type": "ability",
+  "img": "systems/cyphersystem/icons/items/ability.svg",
+  "effects": [],
+  "folder": null,
+  "sort": 0,
+  "flags": {
+    "core": {
+      "sourceId": "Compendium.drsc-es-compendio-foundry.abilities.NHns9zqufRvB3Tnl"
+    }
+  },
+  "system": {
+    "version": 2,
+    "description": "<p>Puedes usar dos armas ligeras al mismo tiempo, haciendo dos ataques separados en tu turno como una sola acción. Sigues estando limitado por la cantidad de Esfuerzo que puedes aplicar en una acción, pero como haces ataques separados, la Armadura de tu oponente se aplica a ambos. Cualquier cosa que modifique tu ataque o daño se aplica a ambos ataques, a menos que esté específicamente ligado a una de las armas. Capacitador.</p><blockquote><p><strong>Nota del editor:</strong> Si usas tu @UUID[Compendium.drsc-es-compendio-foundry.cypher-journals.JournalEntry.mgiS3RdzS6b5sIPJ.JournalEntryPage.tOc4uPkHAIR7skLt]{acción} para @UUID[Compendium.drsc-es-compendio-foundry.cypher-journals.JournalEntry.mgiS3RdzS6b5sIPJ.JournalEntryPage.Z4RCopPAsh4HSzta]{activar una capacidad especial} como @UUID[Compendium.drsc-es-compendio-foundry.abilities.Item.7BS6IEcYlEp5v3OC]{Golpe} o @UUID[Compendium.drsc-es-compendio-foundry.abilities.Item.8hiUfUNY3u2IpVDa]{Barrido}, @UUID[Compendium.drsc-es-compendio-foundry.abilities.Item.NHns9zqufRvB3Tnl]{Esgrima dual ligera} te permite hacer dos ataques con esa capacidad, uno con cada arma. Reparte bien tu @UUID[Compendium.drsc-es-compendio-foundry.cypher-journals.JournalEntry.Dm0BRkeX6cIWXlAH.JournalEntryPage.16RLuSBjbmrUxJEI#esfuerzo]{Esfuerzo} entre aumentar las probabilidades de acertar e infligir daño suficiente para superar la @UUID[Compendium.drsc-es-compendio-foundry.cypher-journals.JournalEntry.mgiS3RdzS6b5sIPJ.JournalEntryPage.Bp8D4zn2J0CsrqaP#armadura]{Armadura} del enemigo. Probablemente lo mejor sea tirar dos d20 y resolver cada ataque por separado; por ejemplo, no obtienes el efecto de @UUID[Compendium.drsc-es-compendio-foundry.abilities.Item.7BS6IEcYlEp5v3OC]{Golpe} o @UUID[Compendium.drsc-es-compendio-foundry.abilities.Item.8hiUfUNY3u2IpVDa]{Barrido} solo por acertar con el \"primero\" de los dos ataques, pero puedes aumentar la probabilidad de aplicar el efecto atacando a un objetivo con ambos ataques, o aplicarlo a dos objetivos.</p></blockquote>",
+    "archived": false,
+    "favorite": false,
+    "settings": {
+      "rollButton": {
+        "pool": "Pool",
+        "skill": "Practiced",
+        "assets": 0,
+        "effort1": 0,
+        "effort2": 0,
+        "effort3": 0,
+        "stepModifier": "eased",
+        "additionalSteps": 0,
+        "additionalCost": 0,
+        "damage": 0,
+        "damagePerLOE": 3,
+        "teen": "",
+        "bonus": 0,
+        "macroUuid": "",
+        "macroExecuteAsGM": false
+      },
+      "general": {
+        "sorting": "Ability",
+        "spellTier": "low",
+        "unmaskedForm": "Mask"
+      }
+    },
+    "basic": {
+      "cost": "0",
+      "pool": "Pool"
+    }
+  },
+  "ownership": {
+    "default": 0,
+    "k2TkElLx959B0lm5": 3
+  },
+  "_stats": {
+    "systemId": "cyphersystem",
+    "systemVersion": "2.0.0-a1",
+    "coreVersion": "12.328",
+    "createdTime": null,
+    "modifiedTime": 1664959716879,
+    "lastModifiedBy": "rLeavHPrdkq6xjNt",
+    "compendiumSource": "Compendium.drsc-es-compendio-foundry.abilities.NHns9zqufRvB3Tnl",
+    "duplicateSource": null
+  },
+  "_key": "!items!NHns9zqufRvB3Tnl"
+}

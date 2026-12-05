@@ -1,0 +1,63 @@
+{
+  "_id": "ZK9Ruc53rKBqU93i",
+  "name": "Muro de granito",
+  "type": "ability",
+  "img": "systems/cyphersystem/icons/items/ability.svg",
+  "effects": [],
+  "folder": null,
+  "sort": 0,
+  "flags": {
+    "core": {
+      "sourceId": "Compendium.drsc-es-compendio-foundry.abilities.ZK9Ruc53rKBqU93i"
+    }
+  },
+  "system": {
+    "version": 2,
+    "description": "<p>Creas un muro de granito de nivel 6 a corto alcance. El muro tiene 30 cm [1 pie] de grosor y un tamaño de hasta 6 m por 6 m [20 pies por 20 pies]. Aparece apoyado sobre una base sólida y dura unas diez horas. Si aplicas tres niveles de Esfuerzo, el muro es permanente hasta que se destruya de forma natural. Acción para iniciar.</p>",
+    "archived": false,
+    "favorite": false,
+    "settings": {
+      "rollButton": {
+        "pool": "Pool",
+        "skill": "Practiced",
+        "assets": 0,
+        "effort1": 0,
+        "effort2": 0,
+        "effort3": 0,
+        "stepModifier": "eased",
+        "additionalSteps": 0,
+        "additionalCost": 0,
+        "damage": 0,
+        "damagePerLOE": 3,
+        "teen": "",
+        "bonus": 0,
+        "macroUuid": "",
+        "macroExecuteAsGM": false
+      },
+      "general": {
+        "sorting": "Ability",
+        "spellTier": "low",
+        "unmaskedForm": "Mask"
+      }
+    },
+    "basic": {
+      "cost": "7+",
+      "pool": "Intellect"
+    }
+  },
+  "ownership": {
+    "default": 0,
+    "k2TkElLx959B0lm5": 3
+  },
+  "_stats": {
+    "systemId": "cyphersystem",
+    "systemVersion": "2.0.0-a1",
+    "coreVersion": "12.328",
+    "createdTime": null,
+    "modifiedTime": 1664959719079,
+    "lastModifiedBy": "rLeavHPrdkq6xjNt",
+    "compendiumSource": "Compendium.drsc-es-compendio-foundry.abilities.ZK9Ruc53rKBqU93i",
+    "duplicateSource": null
+  },
+  "_key": "!items!ZK9Ruc53rKBqU93i"
+}

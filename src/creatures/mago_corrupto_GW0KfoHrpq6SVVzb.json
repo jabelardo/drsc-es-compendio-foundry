@@ -1,0 +1,169 @@
+{
+  "name": "Mago corrupto",
+  "type": "npc",
+  "img": "modules/drsc-es-compendio-foundry/img/tokens/humanoid_magical.webp",
+  "system": {
+    "version": 4,
+    "basic": {
+      "level": 7
+    },
+    "pools": {
+      "health": {
+        "value": 35,
+        "max": 35
+      }
+    },
+    "combat": {
+      "damage": 7,
+      "armor": 1
+    },
+    "description": "",
+    "notes": "<p>Algunos magos y hechiceros caen en la tentación de la magia oscura, lo que condena inevitablemente sus almas y corrompe su carne a medida que toman atajos y profundizan en la sabiduría prohibida. Sus investigaciones y experimentos crean nuevos tipos de monstruos destructivos y convierten personas en horrores deformes. A veces modifican sus propios cuerpos para obtener poderes demoníacos o dracónicos, o hacen pactos con esas criaturas para obtener conocimientos e ingredientes mágicos.</p><p><strong>Motivación:</strong> Conocimiento mágico a toda costa</p><p><strong>Entorno:</strong> Casi en cualquier lugar, normalmente con sus esbirros bestias de carne.</p><blockquote><p><strong>Bestia de carne:</strong> nivel 4, nivel 5 para atacar; salud 15; Armadura 1</p></blockquote><p><strong>Salud:</strong> 35</p><p><strong>Daño que inflige:</strong> 7 puntos</p><p><strong>Armadura:</strong> 1</p><p><strong>Movimiento:</strong> Corto</p><p><strong>Ajustes:</strong> Nivel 8 para todas las tareas relacionadas con el conocimiento del saber arcano, los demonios y la alteración de los cuerpos</p><p><strong>Combate:</strong> Los magos corruptos lanzan a sus oponentes rayos de energía que ampollan, cortan y pudren la carne, atacando hasta a tres criaturas como acción. Muchos de ellos se han dotado de largas garras y dientes que pueden utilizar para realizar hasta tres ataques melé por acción.</p><p>Un mago corrupto conoce muchos hechizos, como los siguientes:</p><ul><li><p><strong>Armadura:</strong> Cubre a una criatura con feas escamas, otorgándole +3 a Armadura durante una hora.</p></li><li><p><strong>Locura:</strong> Destroza el cerebro de una criatura a corto alcance durante una hora, reduciéndola a un balbuceante estado catatónico en el que no puede reconocer a amigos o enemigos. Si se la molesta o daña, es probable que arremeta con fuerza letal contra lo que percibe como sus atormentadores.</p></li><li><p><strong>Recolécta de órganos:</strong> Extrae un puñado de órganos internos de un oponente a corto alcance, bajando la criatura un grado en el registro de daño si falla una tirada de Defensa por Vigor.</p></li><li><p><strong>Polimorfizar:</strong> transforma a un enemigo a corto alcance en una criatura diminuta e indefensa, como una cucaracha, un pez o un caracol, durante una hora.</p></li><li><p><strong>Invocar demonio:</strong> Invoca a un demonio para que sirva al mago durante una hora.</p></li><li><p><strong>Teletransporte:</strong> Traslada al mago hasta 160 km [100 millas] de distancia, o menos si lleva criaturas adicionales consigo.</p></li><li><p><strong>Retorcer carne:</strong> Remodela la carne de una criatura a alcance inmediato, convirtiéndola en una horrible monstruosidad durante una hora. Las acciones de la criatura transformada se ven obstaculizadas, pero sus ataques físicos infligen +3 puntos de daño. El control del mago sobre la criatura se limita a indicar a qué objetivo debe atacar.</p></li></ul><p>Un mago corrupto suele tener varios Cyphers útiles en combate y quizás también un artefacto.</p><p><strong>Interacción:</strong> Por lo general, los magos corruptos no son de fiar y ven a las demás criaturas como objetos con los que experimentar y viviseccionar. Pueden negociar con alguien que les traiga un espécimen raro o un hechizo. Muchos están mentalmente perturbados por sus investigaciones y autoalteraciones y pueden fluctuar entre la claridad tranquila, la obsesión, la paranoia y la rabia.</p><p><strong>Uso:</strong> Se dice que los extraños monstruos híbridos que surgen del bosque son creaciones de un mago corrupto. Un mago corrupto en estado apacible se presenta como un mago neutral o benévolo que busca ayuda en una tarea.</p><p><strong>Botín:</strong> Un mago corrupto tiene 1d6 Cyphers y quizás un artefacto de hechicería.</p><blockquote><p><strong>Intromisión del DJ:</strong> Un mago corrupto desesperado o moribundo transforma su propio cuerpo en varias bestias de carne nuevas, que retienen fragmentos de la inteligencia del mago e inmediatamente atacan. El hechizo de ataque del mago es increíblemente doloroso, aturdiendo al personaje durante una ronda si falla una tirada de Defensa por Vigor.</p></blockquote>",
+    "settings": {
+      "general": {
+        "initiativeBonus": 0,
+        "hideArchive": false
+      },
+      "equipment": {
+        "ammo": {
+          "active": false
+        },
+        "attacks": {
+          "active": false
+        },
+        "armor": {
+          "active": false
+        },
+        "cyphers": {
+          "active": false,
+          "label": ""
+        },
+        "artifacts": {
+          "active": false,
+          "label": ""
+        },
+        "oddities": {
+          "active": false,
+          "label": ""
+        },
+        "materials": {
+          "active": false,
+          "label": ""
+        }
+      }
+    }
+  },
+  "prototypeToken": {
+    "name": "Mago corrupto",
+    "displayName": 50,
+    "actorLink": false,
+    "texture": {
+      "src": "modules/drsc-es-compendio-foundry/img/tokens/humanoid_magical.webp",
+      "scaleX": 1,
+      "scaleY": 1,
+      "offsetX": 0,
+      "offsetY": 0,
+      "rotation": 0,
+      "tint": "#ffffff",
+      "anchorX": 0.5,
+      "anchorY": 0.5,
+      "fit": "contain",
+      "alphaThreshold": 0.75
+    },
+    "width": 1,
+    "height": 1,
+    "lockRotation": false,
+    "rotation": 0,
+    "alpha": 1,
+    "disposition": -1,
+    "displayBars": 20,
+    "bar1": {
+      "attribute": "pools.health"
+    },
+    "bar2": {
+      "attribute": "basic.level"
+    },
+    "light": {
+      "alpha": 0.5,
+      "angle": 360,
+      "bright": 0,
+      "color": null,
+      "coloration": 1,
+      "dim": 0,
+      "attenuation": 0.5,
+      "luminosity": 0.5,
+      "saturation": 0,
+      "contrast": 0,
+      "shadows": 0,
+      "animation": {
+        "type": null,
+        "speed": 5,
+        "intensity": 5,
+        "reverse": false
+      },
+      "darkness": {
+        "min": 0,
+        "max": 1
+      },
+      "negative": false,
+      "priority": 0
+    },
+    "sight": {
+      "enabled": false,
+      "range": 0,
+      "angle": 360,
+      "visionMode": "basic",
+      "color": null,
+      "attenuation": 0.1,
+      "brightness": 0,
+      "saturation": 0,
+      "contrast": 0
+    },
+    "detectionModes": [],
+    "flags": {},
+    "randomImg": false,
+    "appendNumber": false,
+    "prependAdjective": false,
+    "hexagonalShape": 0,
+    "occludable": {
+      "radius": 0
+    },
+    "ring": {
+      "enabled": false,
+      "colors": {
+        "ring": null,
+        "background": null
+      },
+      "effects": 1,
+      "subject": {
+        "scale": 1,
+        "texture": null
+      }
+    }
+  },
+  "items": [],
+  "effects": [],
+  "ownership": {
+    "default": 0,
+    "yThCrv1jSfPXOC2U": 3
+  },
+  "flags": {
+    "core": {
+      "sourceId": "Actor.PQPgCfLUcMWnl1Py"
+    }
+  },
+  "_stats": {
+    "systemId": "cyphersystem",
+    "systemVersion": "2.11.1",
+    "coreVersion": "12.331",
+    "createdTime": 1676273147216,
+    "modifiedTime": 1744886734484,
+    "lastModifiedBy": "8a7UeBuE2Te4Qbf0",
+    "compendiumSource": "Actor.PQPgCfLUcMWnl1Py",
+    "duplicateSource": null
+  },
+  "folder": null,
+  "sort": 7200000,
+  "_id": "GW0KfoHrpq6SVVzb",
+  "_key": "!actors!GW0KfoHrpq6SVVzb"
+}

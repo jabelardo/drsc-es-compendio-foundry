@@ -1,0 +1,169 @@
+{
+  "name": "Árbol centinela",
+  "type": "npc",
+  "img": "modules/drsc-es-compendio-foundry/img/tokens/plant.webp",
+  "system": {
+    "version": 4,
+    "basic": {
+      "level": 3
+    },
+    "pools": {
+      "health": {
+        "value": 12,
+        "max": 12
+      }
+    },
+    "combat": {
+      "damage": 3,
+      "armor": 1
+    },
+    "description": "",
+    "notes": "<p>Dependiendo del escenario de ciencia ficción, los árboles centinela son árboles mutados que crecen cerca de cráteres radiactivos que oscurecen el paisaje, plantas alienígenas que evolucionaron en una biosfera (o dimensión) diferente, o el resultado de una intensa manipulación genética, posiblemente ilegal. Independientemente de su procedencia, los árboles centinela parecen masas espinosas de enredaderas anudadas. Sus hojas, afiladas como cuchillas, se flexionan como garras y sus vainas vibrantes brillan, listas para detonar si se lanzan. Si se cultivan, pueden adoptar una forma diseñada para asustar aún más -o al menos advertir- a quienes los vean. Los árboles centinela son móviles, agresivos y se alimentan de casi cualquier tipo de materia orgánica. Una vez que derriba a la presa, hunde raíces con púas en el cuerpo para alimentarse y descomponerlo.</p><p><strong>Motivación:</strong> Alimentarse</p><p><strong>Entorno:</strong> En grupos de tres a seis, capaces de tolerar la mayoría de las atmósferas (incluso las más delgadas, como la de Marte), pero no el vacío.</p><p><strong>Salud:</strong> 12</p><p><strong>Daño que inflige:</strong> 3 puntos</p><p><strong>Armadura:</strong> 1</p><p><strong>Movimiento:</strong> Inmediato</p><p><strong>Combate:</strong> Los árboles centinela pueden lanzar una vaina vibratoria a un objetivo a distancia, que detona al impactar, infligiendo 3 puntos de daño a todos los objetivos dentro del alcance inmediato de la explosión. Los objetivos también deben tener éxito en una tirada de Defensa por Vigor o ser envenenados por 3 puntos de daño, más 3 puntos de nuevo cada ronda subsiguiente hasta que una tarea de Vigor tenga éxito. Un árbol centinela también puede atacar con sus lianas a un objetivo dentro de su alcance inmediato, infligiendo 3 puntos de daño. Los objetivos melé también deben tener éxito en una tirada de Defensa por Vigor o quedan enredados e incapaces de realizar acciones físicas hasta que puedan liberarse en su turno.</p><p><strong>Interacción:</strong> Los árboles centinela son tan inteligentes como los perros guardianes bien entrenados. No pueden hablar, pero entienden algunas palabras y gestos.</p><p><strong>Uso:</strong> Una arboleda de árboles centinela vigila un recinto en el que los personajes necesitan entrar.</p><blockquote><p><strong>Intromisión del DJ:</strong> El personaje atrapado en la detonación queda cegado con pequeñas semillas negras hasta que use una tirada de recuperación para eliminar la condición. (El uso de recuperación no devuelve puntos a una Reserva).</p></blockquote>",
+    "settings": {
+      "general": {
+        "initiativeBonus": 0,
+        "hideArchive": false
+      },
+      "equipment": {
+        "ammo": {
+          "active": false
+        },
+        "attacks": {
+          "active": false
+        },
+        "armor": {
+          "active": false
+        },
+        "cyphers": {
+          "active": false,
+          "label": ""
+        },
+        "artifacts": {
+          "active": false,
+          "label": ""
+        },
+        "oddities": {
+          "active": false,
+          "label": ""
+        },
+        "materials": {
+          "active": false,
+          "label": ""
+        }
+      }
+    }
+  },
+  "prototypeToken": {
+    "name": "Árbol centinela",
+    "displayName": 50,
+    "actorLink": false,
+    "texture": {
+      "src": "modules/drsc-es-compendio-foundry/img/tokens/plant.webp",
+      "scaleX": 1,
+      "scaleY": 1,
+      "offsetX": 0,
+      "offsetY": 0,
+      "rotation": 0,
+      "tint": "#ffffff",
+      "anchorX": 0.5,
+      "anchorY": 0.5,
+      "fit": "contain",
+      "alphaThreshold": 0.75
+    },
+    "width": 1,
+    "height": 1,
+    "lockRotation": false,
+    "rotation": 0,
+    "alpha": 1,
+    "disposition": -1,
+    "displayBars": 20,
+    "bar1": {
+      "attribute": "pools.health"
+    },
+    "bar2": {
+      "attribute": "basic.level"
+    },
+    "light": {
+      "alpha": 0.5,
+      "angle": 360,
+      "bright": 0,
+      "color": null,
+      "coloration": 1,
+      "dim": 0,
+      "attenuation": 0.5,
+      "luminosity": 0.5,
+      "saturation": 0,
+      "contrast": 0,
+      "shadows": 0,
+      "animation": {
+        "type": null,
+        "speed": 5,
+        "intensity": 5,
+        "reverse": false
+      },
+      "darkness": {
+        "min": 0,
+        "max": 1
+      },
+      "negative": false,
+      "priority": 0
+    },
+    "sight": {
+      "enabled": false,
+      "range": 0,
+      "angle": 360,
+      "visionMode": "basic",
+      "color": null,
+      "attenuation": 0.1,
+      "brightness": 0,
+      "saturation": 0,
+      "contrast": 0
+    },
+    "detectionModes": [],
+    "flags": {},
+    "randomImg": false,
+    "appendNumber": false,
+    "prependAdjective": false,
+    "hexagonalShape": 0,
+    "occludable": {
+      "radius": 0
+    },
+    "ring": {
+      "enabled": false,
+      "colors": {
+        "ring": null,
+        "background": null
+      },
+      "effects": 1,
+      "subject": {
+        "scale": 1,
+        "texture": null
+      }
+    }
+  },
+  "items": [],
+  "effects": [],
+  "ownership": {
+    "default": 0,
+    "yThCrv1jSfPXOC2U": 3
+  },
+  "flags": {
+    "core": {
+      "sourceId": "Actor.uBUn2fSGTH6uPB1J"
+    }
+  },
+  "_stats": {
+    "systemId": "cyphersystem",
+    "systemVersion": "2.11.1",
+    "coreVersion": "12.331",
+    "createdTime": 1676458877047,
+    "modifiedTime": 1744893516100,
+    "lastModifiedBy": "8a7UeBuE2Te4Qbf0",
+    "compendiumSource": "Actor.uBUn2fSGTH6uPB1J",
+    "duplicateSource": null
+  },
+  "folder": null,
+  "sort": 10200000,
+  "_id": "RaPHj3KPpslWyktz",
+  "_key": "!actors!RaPHj3KPpslWyktz"
+}

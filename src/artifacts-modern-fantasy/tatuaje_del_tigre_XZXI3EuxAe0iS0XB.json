@@ -1,0 +1,42 @@
+{
+  "type": "artifact",
+  "name": "Tatuaje del tigre",
+  "img": "systems/cyphersystem/icons/items/artifact.svg",
+  "system": {
+    "version": 2,
+    "description": "<p><strong>Nivel:</strong> 1d6 + 2</p><p><strong>Aspecto:</strong> Tatuaje de una criatura no mágica, como un tigre, una araña, un perro doméstico, un cuervo o un caballo</p><p><strong>Efecto:</strong> Permite al usuario cambiar de forma y adoptar la de la criatura representada en el tatuaje. Es casi imposible distinguir a esa criatura de otras de su especie: tiene el mismo tamaño, se mueve igual, emite los mismos sonidos, tiene la misma coloración, etc. Una vez transformado, el usuario sólo puede hacer lo que la criatura podría hacer en su estado normal, como correr, rugir, volar, nadar, etc. No puede hacer las cosas como las haría un humano, pero podría hablar como habla un cuervo, usar un dispositivo como lo haría un primate, etc. Por lo demás, el usuario transformado conserva sus estadísticas básicas. La forma dura diez minutos por nivel del artefacto.</p><p><strong>Agotamiento:</strong> 1 en 1d20</p>",
+    "archived": false,
+    "favorite": false,
+    "basic": {
+      "level": "1d6 + 2",
+      "depletion": "1 en [[/r 1d20 # Depletion roll]]",
+      "identified": true
+    },
+    "settings": {
+      "general": {
+        "nameUnidentified": ""
+      }
+    }
+  },
+  "effects": [],
+  "folder": null,
+  "flags": {},
+  "_stats": {
+    "compendiumSource": null,
+    "duplicateSource": null,
+    "coreVersion": "12.331",
+    "systemId": "cyphersystem",
+    "systemVersion": "3.1.1",
+    "createdTime": 1728664313328,
+    "modifiedTime": 1728664313328,
+    "lastModifiedBy": "8a7UeBuE2Te4Qbf0"
+  },
+  "_id": "XZXI3EuxAe0iS0XB",
+  "sort": 300000,
+  "ownership": {
+    "default": 0,
+    "Y5l4os2gH4UB8COB": 3,
+    "8a7UeBuE2Te4Qbf0": 3
+  },
+  "_key": "!items!XZXI3EuxAe0iS0XB"
+}

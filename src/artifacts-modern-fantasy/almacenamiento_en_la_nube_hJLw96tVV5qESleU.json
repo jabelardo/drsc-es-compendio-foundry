@@ -1,0 +1,42 @@
+{
+  "type": "artifact",
+  "name": "Almacenamiento en la nube",
+  "img": "systems/cyphersystem/icons/items/artifact.svg",
+  "system": {
+    "version": 2,
+    "description": "<p><strong>Nivel:</strong> 1d6 + 2</p><p><strong>Aspecto:</strong> Dispositivo del tamaño de la palma de la mano con un mosquetón</p><p><strong>Efecto:</strong> Almacena hasta cinco Cyphers de app a la vez. El dispositivo está protegido con la huella dactilar del usuario, y sólo él puede añadir apps y activarlas. Las apps que se almacenen por encima del @UUID[Compendium.drsc-es-compendio-foundry.cypher-journals.JournalEntry.J1P18snvzJb8lmwH.JournalEntryPage.WY3TmoJsd7x3lrfv]{límite de Cyphers} del usuario no cuentan para ese límite.</p><p><strong>Agotamiento:</strong> 1 en 1d20 (comprueba cada vez que se añade una app)</p>",
+    "archived": false,
+    "favorite": false,
+    "basic": {
+      "level": "1d6 + 2",
+      "depletion": "1 en [[/r 1d20 # Depletion roll]]",
+      "identified": true
+    },
+    "settings": {
+      "general": {
+        "nameUnidentified": ""
+      }
+    }
+  },
+  "effects": [],
+  "folder": null,
+  "flags": {},
+  "_stats": {
+    "compendiumSource": null,
+    "duplicateSource": null,
+    "coreVersion": "12.331",
+    "systemId": "cyphersystem",
+    "systemVersion": "3.1.1",
+    "createdTime": 1728664313328,
+    "modifiedTime": 1728664313328,
+    "lastModifiedBy": "8a7UeBuE2Te4Qbf0"
+  },
+  "_id": "hJLw96tVV5qESleU",
+  "sort": 3400000,
+  "ownership": {
+    "default": 0,
+    "Y5l4os2gH4UB8COB": 3,
+    "8a7UeBuE2Te4Qbf0": 3
+  },
+  "_key": "!items!hJLw96tVV5qESleU"
+}

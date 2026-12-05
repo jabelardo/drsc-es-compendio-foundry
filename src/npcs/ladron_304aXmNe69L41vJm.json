@@ -1,0 +1,169 @@
+{
+  "name": "Ladrón",
+  "type": "npc",
+  "img": "modules/drsc-es-compendio-foundry/img/tokens/humanoid_mundane.webp",
+  "system": {
+    "version": 4,
+    "basic": {
+      "level": 4
+    },
+    "pools": {
+      "health": {
+        "value": 12,
+        "max": 12
+      }
+    },
+    "combat": {
+      "damage": 4,
+      "armor": 1
+    },
+    "description": "",
+    "notes": "<p>Un ladrón se lleva cosas que no le pertenecen, preferiblemente sin que su víctima sea consciente del delito hasta que el ladrón esté a salvo. Los rateros y carteristas son los más comunes, pero los ladrones ambiciosos son conocidos por planear elaborados atraco para robar objetos valiosos de objetivos importantes.</p><p><strong>Motivación:</strong> Codicia, curiosidad, riesgo</p><p><strong>Salud:</strong> 12</p><p><strong>Daño que inflige:</strong> 4 puntos</p><p><strong>Armadura:</strong> 1</p><p><strong>Movimiento:</strong> Corto</p><p><strong>Ajustes:</strong> Nivel 5 para equilibrio, trepar, percepción, hurto y sigilo</p><p><strong>Combate:</strong> Los ladrones prefieren las armas pequeñas que puedan ocultar -cuchillos, porras, etc.-, de modo que puedan hacerse pasar rápidamente por un transeúnte inocente. Su objetivo es escapar, no matar, por lo que a menudo recurren a trucos como abrojos, aceite derramado y bolitas de humo para distraer o retrasar a sus enemigos y tener la oportunidad de escapar. No ven mal usar veneno, normalmente un veneno somnífero que deja inconsciente al enemigo durante diez minutos si falla la Defensa por Vigor.</p><p><strong>Interacción:</strong> Los ladrones tienen un amplio abanico de personalidades: nerviosos, arrogantes, confiados, sarcásticos y mucho más. Les gusta conocer los riesgos y las recompensas de lo que van a hacer, y no les gustan las sorpresas.</p><p><strong>Uso:</strong> Un ladrón engreído roba un objeto a un personaje y se lo devuelve para demostrar que sus habilidades están a la altura. Una banda de carteristas tiene como objetivo las joyas o los Cyphers de un personaje.</p><p><strong>Botín:</strong> Los ladrones suelen llevar herramientas ligeras, algunas armas pequeñas, equipo diverso para crear una distracción y un Cypher que planean usar o vender.</p><blockquote><p><strong>Nota del editor:</strong> Consulta también: @UUID[Compendium.drsc-es-compendio-foundry.npcs.Actor.DJ6OgXKZPJIlQ6fZ]{Atracador}.</p></blockquote>",
+    "settings": {
+      "general": {
+        "initiativeBonus": 0,
+        "hideArchive": false
+      },
+      "equipment": {
+        "ammo": {
+          "active": false
+        },
+        "attacks": {
+          "active": false
+        },
+        "armor": {
+          "active": false
+        },
+        "cyphers": {
+          "active": false,
+          "label": ""
+        },
+        "artifacts": {
+          "active": false,
+          "label": ""
+        },
+        "oddities": {
+          "active": false,
+          "label": ""
+        },
+        "materials": {
+          "active": false,
+          "label": ""
+        }
+      }
+    }
+  },
+  "prototypeToken": {
+    "name": "Ladrón",
+    "displayName": 50,
+    "actorLink": false,
+    "texture": {
+      "src": "modules/drsc-es-compendio-foundry/img/tokens/humanoid_mundane.webp",
+      "scaleX": 1,
+      "scaleY": 1,
+      "offsetX": 0,
+      "offsetY": 0,
+      "rotation": 0,
+      "tint": "#ffffff",
+      "anchorX": 0.5,
+      "anchorY": 0.5,
+      "fit": "contain",
+      "alphaThreshold": 0.75
+    },
+    "width": 1,
+    "height": 1,
+    "lockRotation": false,
+    "rotation": 0,
+    "alpha": 1,
+    "disposition": -1,
+    "displayBars": 40,
+    "bar1": {
+      "attribute": "pools.health"
+    },
+    "bar2": {
+      "attribute": "basic.level"
+    },
+    "light": {
+      "alpha": 0.5,
+      "angle": 360,
+      "bright": 0,
+      "color": null,
+      "coloration": 1,
+      "dim": 0,
+      "attenuation": 0.5,
+      "luminosity": 0.5,
+      "saturation": 0,
+      "contrast": 0,
+      "shadows": 0,
+      "animation": {
+        "type": null,
+        "speed": 5,
+        "intensity": 5,
+        "reverse": false
+      },
+      "darkness": {
+        "min": 0,
+        "max": 1
+      },
+      "negative": false,
+      "priority": 0
+    },
+    "sight": {
+      "enabled": false,
+      "range": 0,
+      "angle": 360,
+      "visionMode": "basic",
+      "color": null,
+      "attenuation": 0.1,
+      "brightness": 0,
+      "saturation": 0,
+      "contrast": 0
+    },
+    "detectionModes": [],
+    "flags": {},
+    "randomImg": false,
+    "appendNumber": false,
+    "prependAdjective": false,
+    "hexagonalShape": 0,
+    "occludable": {
+      "radius": 0
+    },
+    "ring": {
+      "enabled": false,
+      "colors": {
+        "ring": null,
+        "background": null
+      },
+      "effects": 1,
+      "subject": {
+        "scale": 1,
+        "texture": null
+      }
+    }
+  },
+  "items": [],
+  "effects": [],
+  "ownership": {
+    "default": 0,
+    "yThCrv1jSfPXOC2U": 3
+  },
+  "flags": {
+    "core": {
+      "sourceId": "Actor.Vdgq5A8jGXepj03T"
+    }
+  },
+  "_stats": {
+    "systemId": "cyphersystem",
+    "systemVersion": "2.11.1",
+    "coreVersion": "12.331",
+    "createdTime": 1676297009445,
+    "modifiedTime": 1744894785616,
+    "lastModifiedBy": "8a7UeBuE2Te4Qbf0",
+    "compendiumSource": "Actor.Vdgq5A8jGXepj03T",
+    "duplicateSource": null
+  },
+  "folder": null,
+  "sort": 200000,
+  "_id": "304aXmNe69L41vJm",
+  "_key": "!actors!304aXmNe69L41vJm"
+}

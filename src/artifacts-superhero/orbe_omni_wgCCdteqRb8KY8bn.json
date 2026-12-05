@@ -1,0 +1,45 @@
+{
+  "name": "Orbe Omni",
+  "type": "artifact",
+  "img": "systems/cyphersystem/icons/items/artifact.svg",
+  "system": {
+    "version": 2,
+    "description": "<p><strong>Nivel:</strong> 1d6 + 4</p><p><strong>Aspecto:</strong> Dispositivo tecnológico brillante con forma de orbe</p><p><strong>Efecto:</strong> El usuario que sostiene el orbe imagina lo que quiere que suceda (similar al uso de un deseo mágico), y sucede, dentro de ciertos límites. El nivel del efecto concedido no es mayor que el nivel del orbe, según determine el DJ, que puede modificar el efecto en consecuencia. (Cuanto mayor sea el efecto deseado, más probable es que el DJ lo limite). Activar el orbe omni hace descender automáticamente al personaje que lo utiliza un grado en el registro de daño.</p><p><strong>Agotamiento:</strong> 1 en 1d6 (en lugar de agotarse, una tirada de 1 significa que el usuario experimenta una intromisión de DJ relacionada con el efecto que creó)</p><p>Un punto de referencia para establecer los límites de un orbe omni es compararlo con un Cypher del nivel del orbe - si hay un Cypher que puede hacer lo que el PJ quiere, y ese Cypher es igual o menor que el nivel del orbe, funciona. Por ejemplo, si un equipo de superhéroes intenta usar un orbe de nivel 5 para teletransportarse a su base a 160 km [100 millas] de distancia, el DJ puede mirar la lista de Cyphers y ver que un Cypher @UUID[Compendium.drsc-es-compendio-foundry.cypher-journals.JournalEntry.cTUDJ0NHtBbsccEs.JournalEntryPage.UVfTZbyVJridokqN#teletransportador-[teleporter]]{Teletransportador (viajero)} puede transportar un personaje hasta 160 km [100 millas] por nivel de Cypher, así que transportar un grupo de PJs 160 km [100 millas] está probablemente dentro del poder del orbe.</p>",
+    "archived": false,
+    "favorite": false,
+    "basic": {
+      "level": "1d6+4",
+      "depletion": "1 en [[/r 1d6]]",
+      "identified": true
+    },
+    "settings": {
+      "general": {
+        "nameUnidentified": ""
+      }
+    }
+  },
+  "effects": [],
+  "ownership": {
+    "default": 0,
+    "yThCrv1jSfPXOC2U": 3
+  },
+  "flags": {
+    "core": {
+      "sourceId": "Item.YCNYHLKsxtC6M8iR"
+    }
+  },
+  "_stats": {
+    "systemId": "cyphersystem",
+    "systemVersion": "2.5.0",
+    "coreVersion": "12.328",
+    "createdTime": 1682098595186,
+    "modifiedTime": 1682098900518,
+    "lastModifiedBy": "yThCrv1jSfPXOC2U",
+    "compendiumSource": "Item.YCNYHLKsxtC6M8iR",
+    "duplicateSource": null
+  },
+  "folder": null,
+  "sort": 0,
+  "_id": "wgCCdteqRb8KY8bn",
+  "_key": "!items!wgCCdteqRb8KY8bn"
+}

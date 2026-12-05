@@ -1,0 +1,44 @@
+{
+  "name": "Suero de invisibilidad",
+  "type": "cypher",
+  "img": "systems/cyphersystem/icons/items/cypher.svg",
+  "system": {
+    "version": 2,
+    "description": "<p><strong>Nivel:</strong> 1d6 + 2</p><p><strong>Aspecto:</strong> Dispositivo, frasco o inyección</p><p><strong>Efecto:</strong> El cuerpo del usuario se vuelve transparente como el aire, haciéndolo invisible durante un minuto por nivel del Cypher. Sin embargo, su ropa y equipo no se ven afectados, por lo que el usuario debe ir desnudo si quiere pasar desapercibido. Mientras es invisible, el usuario es especialista en tareas de sigilo y Defensa por Velocidad. Permanece invisible incluso si hace algo que revele su presencia o posición (atacar, usar una capacidad, mover un objeto grande, etc.), pero cualquiera que intente atacarle o interactuar físicamente con él en esa ronda gana un recurso para hacerlo.</p><p>Dado que el usuario es tan transparente como el aire, cuando se encuentra en agua, niebla, humo o cualquier otra cosa que no sea aire razonablemente limpio, parece un agujero con forma de persona en cualquier material en el que se encuentre.</p><p>El suero tiene efectos perjudiciales para la mente. Cada minuto de su efecto, el usuario recibe 2 puntos de daño de Intelecto. Muchos usuarios se han quedado \"atrapados\" en el estado invisible y han acabado volviéndose locos.</p>",
+    "archived": false,
+    "favorite": false,
+    "basic": {
+      "level": "1d6+2",
+      "type": [
+        2,
+        1
+      ],
+      "identified": true
+    },
+    "settings": {
+      "general": {
+        "nameUnidentified": ""
+      }
+    }
+  },
+  "effects": [],
+  "flags": {},
+  "_stats": {
+    "systemId": "cyphersystem",
+    "systemVersion": "3.0.0",
+    "coreVersion": "12.330",
+    "createdTime": 1683654378132,
+    "modifiedTime": 1723472898389,
+    "lastModifiedBy": "8a7UeBuE2Te4Qbf0",
+    "compendiumSource": null,
+    "duplicateSource": null
+  },
+  "_id": "00hW0Qry5d8OFA51",
+  "folder": null,
+  "sort": 0,
+  "ownership": {
+    "default": 0,
+    "yThCrv1jSfPXOC2U": 3
+  },
+  "_key": "!items!00hW0Qry5d8OFA51"
+}

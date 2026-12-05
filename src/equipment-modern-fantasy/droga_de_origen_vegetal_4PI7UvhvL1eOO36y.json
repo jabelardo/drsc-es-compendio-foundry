@@ -1,0 +1,39 @@
+{
+  "folder": "gRGfwO5l3ZgDNuSu",
+  "name": "Droga de origen vegetal",
+  "type": "material",
+  "img": "systems/cyphersystem/icons/items/material.svg",
+  "system": {
+    "version": 2,
+    "description": "<p>Aspirina, opio, tabaco, cannabis.</p>",
+    "archived": false,
+    "favorite": false,
+    "basic": {
+      "level": null,
+      "quantity": 1
+    },
+    "price": {
+      "category": "inexpensive",
+      "priceTag": ""
+    }
+  },
+  "effects": [],
+  "flags": {},
+  "_stats": {
+    "compendiumSource": null,
+    "duplicateSource": null,
+    "coreVersion": "12.331",
+    "systemId": "cyphersystem",
+    "systemVersion": "3.2.1",
+    "createdTime": 1744831691872,
+    "modifiedTime": 1744831824274,
+    "lastModifiedBy": "8a7UeBuE2Te4Qbf0"
+  },
+  "_id": "4PI7UvhvL1eOO36y",
+  "sort": 3000000,
+  "ownership": {
+    "default": 0,
+    "8a7UeBuE2Te4Qbf0": 3
+  },
+  "_key": "!items!4PI7UvhvL1eOO36y"
+}

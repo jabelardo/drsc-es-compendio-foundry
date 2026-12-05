@@ -1,0 +1,63 @@
+{
+  "_id": "Aprz5cRtdgiAIYUM",
+  "name": "Maestría en atadura con objeto",
+  "type": "ability",
+  "img": "systems/cyphersystem/icons/items/ability.svg",
+  "effects": [],
+  "folder": null,
+  "sort": 0,
+  "flags": {
+    "core": {
+      "sourceId": "Compendium.drsc-es-compendio-foundry.abilities.Aprz5cRtdgiAIYUM"
+    }
+  },
+  "system": {
+    "version": 2,
+    "description": "<p>Cuando manifiestas el aliado mágico de tu capacidad @UUID[Compendium.drsc-es-compendio-foundry.abilities.Item.9Kag2UMn6Wdxq4Zo]{Criatura mágica atada}, ahora es una criatura de nivel 7. Sólo puede permanecer manifestado durante tres minutos, tras los cuales debe volver a su objeto y descansar durante tres días antes de que puedas volver a manifestarlo.</p><p>El aliado mágico puede realizar sus propios ataques de toque mágico (cuando lo hace, tiras por él). Si utiliza su ataque de pulso de @UUID[Compendium.drsc-es-compendio-foundry.abilities.Item.QxOsAHpd8ZkEXI5u]{Atadura con objeto mejorada}, en lugar de desactivar objetos, puede tomar el control de un objeto a corto alcance durante un minuto, si procede.</p><p>Por último, el aliado mágico puede transformarse en humo y llamas como acción, le que le otorga +10 a la Armadura pero lo incapacita para el ataque. En esta forma, puede volar una larga distancia cada ronda, y la primera vez al día que vuelve a encarnar (como acción), recupera 25 puntos de salud. Capacitador.</p>",
+    "archived": false,
+    "favorite": false,
+    "settings": {
+      "rollButton": {
+        "pool": "Pool",
+        "skill": "Practiced",
+        "assets": 0,
+        "effort1": 0,
+        "effort2": 0,
+        "effort3": 0,
+        "stepModifier": "eased",
+        "additionalSteps": 0,
+        "additionalCost": 0,
+        "damage": 0,
+        "damagePerLOE": 3,
+        "teen": "",
+        "bonus": 0,
+        "macroUuid": "",
+        "macroExecuteAsGM": false
+      },
+      "general": {
+        "sorting": "Ability",
+        "spellTier": "low",
+        "unmaskedForm": "Mask"
+      }
+    },
+    "basic": {
+      "cost": "7",
+      "pool": "Intellect"
+    }
+  },
+  "ownership": {
+    "default": 0,
+    "k2TkElLx959B0lm5": 3
+  },
+  "_stats": {
+    "systemId": "cyphersystem",
+    "systemVersion": "2.0.0-a1",
+    "coreVersion": "12.328",
+    "createdTime": null,
+    "modifiedTime": 1664959722006,
+    "lastModifiedBy": "rLeavHPrdkq6xjNt",
+    "compendiumSource": "Compendium.drsc-es-compendio-foundry.abilities.Aprz5cRtdgiAIYUM",
+    "duplicateSource": null
+  },
+  "_key": "!items!Aprz5cRtdgiAIYUM"
+}

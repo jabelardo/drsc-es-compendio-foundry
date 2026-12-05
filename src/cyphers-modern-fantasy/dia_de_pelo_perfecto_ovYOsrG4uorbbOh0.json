@@ -1,0 +1,45 @@
+{
+  "type": "cypher",
+  "name": "Día de pelo perfecto",
+  "img": "systems/cyphersystem/icons/items/cypher.svg",
+  "system": {
+    "version": 2,
+    "description": "<p><strong>Nivel:</strong> 1d6</p><p><strong>Aspecto:</strong> Pasador de pelo, ramitas, huesos</p><p><strong>Efecto:</strong> Al activarse, el Cypher hace que el pelo del usuario luzca como en el mejor día de su vida. Durante las 24 horas siguientes, tiene un recurso en todas las acciones basadas en la confianza, sociales o de otro tipo.</p>",
+    "archived": false,
+    "favorite": false,
+    "basic": {
+      "level": "1d6",
+      "type": [
+        2,
+        1
+      ],
+      "identified": true
+    },
+    "settings": {
+      "general": {
+        "nameUnidentified": ""
+      }
+    }
+  },
+  "effects": [],
+  "folder": null,
+  "flags": {},
+  "_stats": {
+    "compendiumSource": null,
+    "duplicateSource": null,
+    "coreVersion": "12.331",
+    "systemId": "cyphersystem",
+    "systemVersion": "3.1.1",
+    "createdTime": 1728664733345,
+    "modifiedTime": 1728665482018,
+    "lastModifiedBy": "8a7UeBuE2Te4Qbf0"
+  },
+  "_id": "ovYOsrG4uorbbOh0",
+  "sort": 3300000,
+  "ownership": {
+    "default": 0,
+    "Y5l4os2gH4UB8COB": 3,
+    "8a7UeBuE2Te4Qbf0": 3
+  },
+  "_key": "!items!ovYOsrG4uorbbOh0"
+}

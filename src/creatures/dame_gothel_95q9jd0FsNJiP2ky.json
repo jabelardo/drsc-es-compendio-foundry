@@ -1,0 +1,173 @@
+{
+  "name": "Dame Gothel",
+  "type": "npc",
+  "img": "modules/drsc-es-compendio-foundry/img/dominio-publico/creature_dame-gothel.webp",
+  "system": {
+    "version": 4,
+    "basic": {
+      "level": 5
+    },
+    "pools": {
+      "health": {
+        "value": 15,
+        "max": 15
+      }
+    },
+    "combat": {
+      "damage": 5,
+      "armor": 0
+    },
+    "description": "",
+    "notes": "<p>A veces tomando la forma de una mujer joven y a veces de una anciana, Dame Gothel se preocupa por una cosa por encima de todo: su hermoso jardín amurallado, las flores y verduras que crecen en su interior son la envidia de todos los demás. A diferencia de muchas otras brujas, no hace daño a los niños y, de hecho, se sabe que los protege, al menos mientras sean inocentes de todo mal.</p><p><strong>Ajustes:</strong> Nivel 6 para jardinería y pociones</p><p><strong>Combate:</strong> Puede usar las siguientes habilidades: curar, aprisionar, proteger y marchitar.</p><p><strong>Interacción:</strong> Dame Gothel es una persona introvertida que desea que la dejen en paz, y pobre de aquellos que invadan su espacio de alguna manera, ya que tiene un profundo sentido del bien y del mal y una inclinación por la venganza contra aquellos que se cruzan en su camino. Sin embargo, es conocida por ayudar a los que lo necesitan, y es particularmente hábil en el uso de lo que cultiva en su jardín para ayudar a su magia.</p><p><strong>Uso:</strong> Los personajes necesitan un brebaje para curar a alguien, eliminar una maldición o ayudarles a quedarse embarazados. Los personajes invaden accidentalmente el espacio de Dame Gothel.</p><p><strong>Botín:</strong> Varias plantas, pociones y Cyphers.</p>",
+    "settings": {
+      "general": {
+        "initiativeBonus": 0,
+        "hideArchive": false
+      },
+      "equipment": {
+        "ammo": {
+          "active": false
+        },
+        "attacks": {
+          "active": false
+        },
+        "armor": {
+          "active": false
+        },
+        "cyphers": {
+          "active": false,
+          "label": ""
+        },
+        "artifacts": {
+          "active": false,
+          "label": ""
+        },
+        "oddities": {
+          "active": false,
+          "label": ""
+        },
+        "materials": {
+          "active": false,
+          "label": ""
+        }
+      }
+    }
+  },
+  "prototypeToken": {
+    "name": "Dame Gothel",
+    "displayName": 50,
+    "actorLink": true,
+    "texture": {
+      "src": "modules/drsc-es-compendio-foundry/img/dominio-publico/creature_dame-gothel.webp",
+      "scaleX": 1,
+      "scaleY": 1,
+      "offsetX": 0,
+      "offsetY": 0,
+      "rotation": 0,
+      "tint": "#ffffff",
+      "anchorX": 0.5,
+      "anchorY": 0.5,
+      "fit": "contain",
+      "alphaThreshold": 0.75
+    },
+    "width": 1,
+    "height": 1,
+    "lockRotation": false,
+    "rotation": 0,
+    "alpha": 1,
+    "disposition": -1,
+    "displayBars": 20,
+    "bar1": {
+      "attribute": "pools.health"
+    },
+    "bar2": {
+      "attribute": "basic.level"
+    },
+    "light": {
+      "alpha": 0.5,
+      "angle": 360,
+      "bright": 0,
+      "color": null,
+      "coloration": 1,
+      "dim": 0,
+      "attenuation": 0.5,
+      "luminosity": 0.5,
+      "saturation": 0,
+      "contrast": 0,
+      "shadows": 0,
+      "animation": {
+        "type": null,
+        "speed": 5,
+        "intensity": 5,
+        "reverse": false
+      },
+      "darkness": {
+        "min": 0,
+        "max": 1
+      },
+      "negative": false,
+      "priority": 0
+    },
+    "sight": {
+      "enabled": false,
+      "range": 0,
+      "angle": 360,
+      "visionMode": "basic",
+      "color": null,
+      "attenuation": 0.1,
+      "brightness": 0,
+      "saturation": 0,
+      "contrast": 0
+    },
+    "detectionModes": [],
+    "flags": {
+      "barbrawl": {
+        "resourceBars": {}
+      }
+    },
+    "randomImg": false,
+    "appendNumber": false,
+    "prependAdjective": false,
+    "hexagonalShape": 0,
+    "occludable": {
+      "radius": 0
+    },
+    "ring": {
+      "enabled": false,
+      "colors": {
+        "ring": null,
+        "background": null
+      },
+      "effects": 1,
+      "subject": {
+        "scale": 1,
+        "texture": null
+      }
+    }
+  },
+  "items": [],
+  "effects": [],
+  "ownership": {
+    "default": 0,
+    "yThCrv1jSfPXOC2U": 3
+  },
+  "flags": {
+    "core": {
+      "sourceId": "Actor.aIbdEPAwEOyAywuC"
+    }
+  },
+  "_stats": {
+    "systemId": "cyphersystem",
+    "systemVersion": "2.11.1",
+    "coreVersion": "12.331",
+    "createdTime": 1685374592134,
+    "modifiedTime": 1744887009210,
+    "lastModifiedBy": "8a7UeBuE2Te4Qbf0",
+    "compendiumSource": "Actor.aIbdEPAwEOyAywuC",
+    "duplicateSource": null
+  },
+  "folder": null,
+  "sort": 4900000,
+  "_id": "95q9jd0FsNJiP2ky",
+  "_key": "!actors!95q9jd0FsNJiP2ky"
+}

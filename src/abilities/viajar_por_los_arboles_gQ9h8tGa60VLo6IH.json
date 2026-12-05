@@ -1,0 +1,63 @@
+{
+  "name": "Viajar por los árboles",
+  "type": "ability",
+  "img": "systems/cyphersystem/icons/items/ability.svg",
+  "system": {
+    "version": 2,
+    "description": "<p>Entras en un árbol e instantáneamente y de forma segura sales de otro que se encuentra a larga distancia. No necesitas especificar de qué árbol sales (si sabes que hay árboles en esa dirección, puedes decidir a qué distancia ir y saldrás de un árbol de esa zona). Si el tronco del árbol inicial no es tan grande como tu cuerpo, deberás aplicar un nivel de Esfuerzo para entrar en él. Puedes elegir usar Esfuerzo para aumentar la distancia que recorres; un nivel de Esfuerzo usado de esta manera aumenta el alcance a muy largo, dos niveles lo aumentan a 1,5 km [1 milla], y cada nivel adicional de Esfuerzo más allá de eso lo aumenta en 1,5 km [1 milla] adicionales. Acción.</p>",
+    "archived": false,
+    "favorite": false,
+    "settings": {
+      "rollButton": {
+        "pool": "Pool",
+        "skill": "Practiced",
+        "assets": "0",
+        "effort1": "0",
+        "effort2": "0",
+        "effort3": "0",
+        "stepModifier": "eased",
+        "additionalSteps": 0,
+        "additionalCost": 0,
+        "damage": 0,
+        "damagePerLOE": 3,
+        "teen": "",
+        "bonus": 0,
+        "macroUuid": "",
+        "macroExecuteAsGM": false
+      },
+      "general": {
+        "sorting": "Ability",
+        "spellTier": "low",
+        "unmaskedForm": "Mask"
+      }
+    },
+    "basic": {
+      "cost": "0",
+      "pool": "Pool"
+    }
+  },
+  "effects": [],
+  "ownership": {
+    "default": 0,
+    "yThCrv1jSfPXOC2U": 3
+  },
+  "flags": {
+    "core": {
+      "sourceId": "Item.7nevuwVI3rk1vzdd"
+    }
+  },
+  "_stats": {
+    "systemId": "cyphersystem",
+    "systemVersion": "2.3.0",
+    "coreVersion": "12.328",
+    "createdTime": 1676106784536,
+    "modifiedTime": 1676106815035,
+    "lastModifiedBy": "yThCrv1jSfPXOC2U",
+    "compendiumSource": "Item.7nevuwVI3rk1vzdd",
+    "duplicateSource": null
+  },
+  "folder": null,
+  "sort": 0,
+  "_id": "gQ9h8tGa60VLo6IH",
+  "_key": "!items!gQ9h8tGa60VLo6IH"
+}

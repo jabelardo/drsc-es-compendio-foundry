@@ -1,0 +1,173 @@
+{
+  "name": "Kelpie",
+  "type": "npc",
+  "img": "modules/drsc-es-compendio-foundry/img/tokens/magical-beast.webp",
+  "system": {
+    "version": 4,
+    "basic": {
+      "level": 6
+    },
+    "pools": {
+      "health": {
+        "value": 21,
+        "max": 21
+      }
+    },
+    "combat": {
+      "damage": 4,
+      "armor": 0
+    },
+    "description": "",
+    "notes": "<p>Una siniestra criatura acuática que adopta la forma de un caballo gris o un poni blanco, el kelpie atrae a los transeúntes desprevenidos e intenta ahogarlos en una masa de agua cercana.</p><p>Algunos kelpies parecen caballos. Otros parecen creados a partir de elementos del pantano: tal vez su cola sean algas, su crin juncos, sus ojos guijarros brillantes o lunas en miniatura. Tal vez anguilas, caracoles y otras criaturas sean sus dientes o su lengua. Una cosa sobre los kelpies es siempre cierta: sus crines siempre gotean y sus pezuñas siempre están invertidas.</p><p>Si alguien conoce el nombre de un kelpie y lo dice en voz alta, el kelpie pierde todo su poder sobre esa persona y se retira a las profundidades del agua.</p><p><strong>Motivación:</strong> Desconocido</p><p><strong>Entorno:</strong> Cerca o dentro de ríos, arroyos, lagos y otras masas de agua corriente o estancada. En entornos modernos pueden encontrarse cerca de piscinas públicas o privadas, estanques koi y embalses.</p><p><strong>Salud:</strong> 21</p><p><strong>Daño que inflige:</strong> 4 puntos</p><p><strong>Movimiento:</strong> Muy largo cuando corre</p><p><strong>Combate:</strong> Cuando un transeúnte se acerca, el kelpie puede parecer manso, un poco perdido, herido o amigable y necesitado. O, si el transeúnte parece cansado o triste, el kelpie se ofrecerá a montarlo en su lomo. La piel pegajosa del kelpie atrapa al jinete (tarea de Vigor de nivel 7 para liberarse). Una vez que el jinete está sentado, el kelpie puede intentar ahogarlo en el lago, correr tan rápido que el jinete reciba 5 puntos de daño de Intelecto por el susto, o rodar sobre él, infligiéndole 4 puntos de daño (ignora Armadura).</p><p><strong>Interacción:</strong> No todos los kelpies son malévolos. Algunos fueron una vez \"domesticados\" por alguien que aprendió sus nombres y los amó. Estos kelpies buscan activamente el contacto humano, intentando encontrar a alguien que reemplace a la persona que amaban.</p><p><strong>Uso:</strong> En la penumbra, aparece un gran caballo negro, que lleva una hermosa montura y actúa como si estuviera perdido. éste le ofrece a uno de los cansados personajes un paseo sobre su lomo.</p><blockquote><p><strong>Intromisión del DJ:</strong> Mientras se ocupan de otra cosa, los personajes se topan con un kelpie que está ahogando a alguien.</p></blockquote>",
+    "settings": {
+      "general": {
+        "initiativeBonus": 0,
+        "hideArchive": false
+      },
+      "equipment": {
+        "ammo": {
+          "active": false
+        },
+        "attacks": {
+          "active": false
+        },
+        "armor": {
+          "active": false
+        },
+        "cyphers": {
+          "active": false,
+          "label": ""
+        },
+        "artifacts": {
+          "active": false,
+          "label": ""
+        },
+        "oddities": {
+          "active": false,
+          "label": ""
+        },
+        "materials": {
+          "active": false,
+          "label": ""
+        }
+      }
+    }
+  },
+  "prototypeToken": {
+    "name": "Kelpie",
+    "displayName": 50,
+    "actorLink": false,
+    "texture": {
+      "src": "modules/drsc-es-compendio-foundry/img/tokens/magical-beast.webp",
+      "scaleX": 1,
+      "scaleY": 1,
+      "offsetX": 0,
+      "offsetY": 0,
+      "rotation": 0,
+      "tint": "#ffffff",
+      "anchorX": 0.5,
+      "anchorY": 0.5,
+      "fit": "contain",
+      "alphaThreshold": 0.75
+    },
+    "width": 1,
+    "height": 1,
+    "lockRotation": false,
+    "rotation": 0,
+    "alpha": 1,
+    "disposition": -1,
+    "displayBars": 20,
+    "bar1": {
+      "attribute": "pools.health"
+    },
+    "bar2": {
+      "attribute": "basic.level"
+    },
+    "light": {
+      "alpha": 0.5,
+      "angle": 360,
+      "bright": 0,
+      "color": null,
+      "coloration": 1,
+      "dim": 0,
+      "attenuation": 0.5,
+      "luminosity": 0.5,
+      "saturation": 0,
+      "contrast": 0,
+      "shadows": 0,
+      "animation": {
+        "type": null,
+        "speed": 5,
+        "intensity": 5,
+        "reverse": false
+      },
+      "darkness": {
+        "min": 0,
+        "max": 1
+      },
+      "negative": false,
+      "priority": 0
+    },
+    "sight": {
+      "enabled": false,
+      "range": 0,
+      "angle": 360,
+      "visionMode": "basic",
+      "color": null,
+      "attenuation": 0.1,
+      "brightness": 0,
+      "saturation": 0,
+      "contrast": 0
+    },
+    "detectionModes": [],
+    "flags": {
+      "barbrawl": {
+        "resourceBars": {}
+      }
+    },
+    "randomImg": false,
+    "appendNumber": false,
+    "prependAdjective": false,
+    "hexagonalShape": 0,
+    "occludable": {
+      "radius": 0
+    },
+    "ring": {
+      "enabled": false,
+      "colors": {
+        "ring": null,
+        "background": null
+      },
+      "effects": 1,
+      "subject": {
+        "scale": 1,
+        "texture": null
+      }
+    }
+  },
+  "items": [],
+  "effects": [],
+  "ownership": {
+    "default": 0,
+    "yThCrv1jSfPXOC2U": 3
+  },
+  "flags": {
+    "core": {
+      "sourceId": "Actor.DS6KkpSaZwUt318p"
+    }
+  },
+  "_stats": {
+    "systemId": "cyphersystem",
+    "systemVersion": "2.11.1",
+    "coreVersion": "12.331",
+    "createdTime": 1685373294433,
+    "modifiedTime": 1744887814371,
+    "lastModifiedBy": "8a7UeBuE2Te4Qbf0",
+    "compendiumSource": "Actor.DS6KkpSaZwUt318p",
+    "duplicateSource": null
+  },
+  "folder": null,
+  "sort": 8500000,
+  "_id": "NLqnOouSaXhdcfeX",
+  "_key": "!actors!NLqnOouSaXhdcfeX"
+}

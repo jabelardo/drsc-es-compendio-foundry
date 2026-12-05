@@ -1,0 +1,39 @@
+{
+  "name": "Vuelo",
+  "type": "power-shift",
+  "img": "systems/cyphersystem/icons/items/power-shift.svg",
+  "system": {
+    "version": 2,
+    "description": "<p>Puedes flotar y volar por el aire durante una hora. Por cada nivel de Esfuerzo aplicado, puedes afectar a una criatura adicional de tu tamaño o menor. Debes tocar a la criatura para otorgarle el poder de volar. Diriges el movimiento de la otra criatura y, mientras vuela, debe permanecer a tu vista o caer. En términos de movimiento prolongado, una criatura voladora se mueve a unos 32 km [20 millas] por hora y no se ve afectada por el terreno. Acción para iniciar.</p>",
+    "archived": false,
+    "favorite": false,
+    "basic": {
+      "shifts": 1,
+      "temporary": false
+    }
+  },
+  "effects": [],
+  "ownership": {
+    "default": 0,
+    "yThCrv1jSfPXOC2U": 3
+  },
+  "flags": {
+    "core": {
+      "sourceId": "Item.Ytw34Z2hhoQwyp1U"
+    }
+  },
+  "_stats": {
+    "systemId": "cyphersystem",
+    "systemVersion": "2.5.0",
+    "coreVersion": "12.328",
+    "createdTime": 1682092566691,
+    "modifiedTime": 1682092620719,
+    "lastModifiedBy": "yThCrv1jSfPXOC2U",
+    "compendiumSource": "Item.Ytw34Z2hhoQwyp1U",
+    "duplicateSource": null
+  },
+  "folder": null,
+  "sort": 0,
+  "_id": "UTgTBC8U61lfRyJL",
+  "_key": "!items!UTgTBC8U61lfRyJL"
+}

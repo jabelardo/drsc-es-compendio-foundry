@@ -1,0 +1,63 @@
+{
+  "_id": "nvA3LwoSP7jf4h8G",
+  "name": "Portavoz de los muertos",
+  "type": "ability",
+  "img": "systems/cyphersystem/icons/items/ability.svg",
+  "effects": [],
+  "folder": null,
+  "sort": 0,
+  "flags": {
+    "core": {
+      "sourceId": "Compendium.drsc-es-compendio-foundry.abilities.nvA3LwoSP7jf4h8G"
+    }
+  },
+  "system": {
+    "version": 2,
+    "description": "<p>Puedes hacer una pregunta a un ser muerto cuyo cadáver estás tocando. Como la respuesta pasa por el filtro del entendimiento y la personalidad del ser, no puede responder preguntas que no habría entendido en vida, y no puede proporcionar respuestas que no habría conocido en vida. De hecho, el ser no está obligado a responder en absoluto, por lo que es posible que tengas que interactuar con él de una manera que le hubiera convencido de responder mientras estaba vivo. Por cada punto de Intelecto adicional que gastes al activar la capacidad, puedes hacer una pregunta adicional al ser. Acción.</p>",
+    "archived": false,
+    "favorite": false,
+    "settings": {
+      "rollButton": {
+        "pool": "Pool",
+        "skill": "Practiced",
+        "assets": 0,
+        "effort1": 0,
+        "effort2": 0,
+        "effort3": 0,
+        "stepModifier": "eased",
+        "additionalSteps": 0,
+        "additionalCost": 0,
+        "damage": 0,
+        "damagePerLOE": 3,
+        "teen": "",
+        "bonus": 0,
+        "macroUuid": "",
+        "macroExecuteAsGM": false
+      },
+      "general": {
+        "sorting": "Ability",
+        "spellTier": "low",
+        "unmaskedForm": "Mask"
+      }
+    },
+    "basic": {
+      "cost": "2+",
+      "pool": "Intellect"
+    }
+  },
+  "ownership": {
+    "default": 0,
+    "k2TkElLx959B0lm5": 3
+  },
+  "_stats": {
+    "systemId": "cyphersystem",
+    "systemVersion": "2.0.0-a1",
+    "coreVersion": "12.328",
+    "createdTime": null,
+    "modifiedTime": 1664959724437,
+    "lastModifiedBy": "rLeavHPrdkq6xjNt",
+    "compendiumSource": "Compendium.drsc-es-compendio-foundry.abilities.nvA3LwoSP7jf4h8G",
+    "duplicateSource": null
+  },
+  "_key": "!items!nvA3LwoSP7jf4h8G"
+}

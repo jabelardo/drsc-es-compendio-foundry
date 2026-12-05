@@ -1,0 +1,44 @@
+{
+  "folder": "9KhWeMCONc74aWu5",
+  "name": "Arma cuerpo a cuerpo",
+  "type": "cypher",
+  "img": "systems/cyphersystem/icons/items/cypher.svg",
+  "system": {
+    "version": 2,
+    "description": "<p><strong>Nivel:</strong> 1d6 + 1</p><p><strong>Efecto:</strong> Se obtiene uno de los siguientes objetos; tira al azar. Si el nivel del Cypher es 6 o superior, el personaje puede elegir qué objeto obtiene.</p><table><thead><tr><th>d10</th><th>Arma</th></tr></thead><tbody><tr><td>1</td><td>Porra flexible (ligera)</td></tr><tr><td>2</td><td>Hacha de mano (ligera)</td></tr><tr><td>3</td><td>@UUID[Compendium.drsc-es-compendio-foundry.cypher-journals.JournalEntry.Y1n71AWv5BBg8T2n.JournalEntryPage.ZvWrTxI3bKHOeGS4#cuchillo,-caza]{Cuchillo de caza o de combate (ligera)}</td></tr><tr><td>4</td><td>Puño americano (arma ligera, inflige 3 puntos de daño)</td></tr><tr><td>5</td><td>Hacha (media)</td></tr><tr><td>6</td><td>Bate de béisbol (media)</td></tr><tr><td>7</td><td>@UUID[Compendium.drsc-es-compendio-foundry.cypher-journals.JournalEntry.Y1n71AWv5BBg8T2n.JournalEntryPage.ZvWrTxI3bKHOeGS4#porra]{Porra (media)}</td></tr><tr><td>8</td><td>@UUID[Compendium.drsc-es-compendio-foundry.cypher-journals.JournalEntry.Y1n71AWv5BBg8T2n.JournalEntryPage.ZvWrTxI3bKHOeGS4#machete]{Sable o machete (media)}</td></tr><tr><td>9</td><td>@UUID[Compendium.drsc-es-compendio-foundry.cypher-journals.JournalEntry.Y1n71AWv5BBg8T2n.JournalEntryPage.ZvWrTxI3bKHOeGS4#arco]{Arco (media)}</td></tr><tr><td>10</td><td>Pico (pesada)</td></tr></tbody></table>",
+    "archived": false,
+    "favorite": false,
+    "basic": {
+      "level": "1d6 + 1",
+      "type": [
+        1,
+        0
+      ],
+      "identified": true
+    },
+    "settings": {
+      "general": {
+        "nameUnidentified": ""
+      }
+    }
+  },
+  "effects": [],
+  "flags": {},
+  "_stats": {
+    "compendiumSource": null,
+    "duplicateSource": null,
+    "coreVersion": "12.331",
+    "systemId": "cyphersystem",
+    "systemVersion": "3.0.0",
+    "createdTime": 1725121493727,
+    "modifiedTime": 1725121493727,
+    "lastModifiedBy": "8a7UeBuE2Te4Qbf0"
+  },
+  "_id": "dOvEVL7RSbECTdJO",
+  "sort": 0,
+  "ownership": {
+    "default": 0,
+    "8a7UeBuE2Te4Qbf0": 3
+  },
+  "_key": "!items!dOvEVL7RSbECTdJO"
+}

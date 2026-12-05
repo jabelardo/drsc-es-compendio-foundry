@@ -1,0 +1,165 @@
+{
+  "name": "Auton de defensa",
+  "type": "npc",
+  "img": "modules/drsc-es-compendio-foundry/img/tokens/construct_technological.webp",
+  "system": {
+    "version": 4,
+    "basic": {
+      "level": 2
+    },
+    "pools": {
+      "health": {
+        "value": 6,
+        "max": 6
+      }
+    },
+    "combat": {
+      "damage": 2,
+      "armor": 3
+    },
+    "description": "",
+    "notes": "<p>El término genérico &ldquo;auton&rdquo; se refiere a un robot inteligente, capaz de existir en el mundo como una entidad de pleno derecho, aunque no tan competente como una verdadera IA. Por otra parte, los autones están muy cerca de tener conciencia de sí mismos, y algunos probablemente la han alcanzado. La variedad de autones es asombrosa, ya que se les puede entrenar para casi cualquier tarea. También los hay de formas y colores muy variados, según la cultura y el nivel tecnológico. Aunque la mayoría pueden desplazarse sobre orugas o patas para seguir a sus dueños, algunos están alojados en chasis similares a los de los drones y utilizan rotores o micropropulsores, lo que les permite volar en lugar de moverse por el suelo.</p>\n<p>Se trata como un seguidor de nivel 2, lo que permite al auton ajustes en hasta dos tareas, pero un ajuste es siempre en Defensa por Velocidad, lo que significa que al ayudar a defender a un objetivo de un ataque físico, éste alivia la tarea en dos grados. Un auton de defensa también tiene 3 Armadura.</p>",
+    "settings": {
+      "general": {
+        "initiativeBonus": 0,
+        "hideArchive": false
+      },
+      "equipment": {
+        "ammo": {
+          "active": false
+        },
+        "attacks": {
+          "active": false
+        },
+        "armor": {
+          "active": false
+        },
+        "cyphers": {
+          "active": false,
+          "label": ""
+        },
+        "artifacts": {
+          "active": false,
+          "label": ""
+        },
+        "oddities": {
+          "active": false,
+          "label": ""
+        },
+        "materials": {
+          "active": false,
+          "label": ""
+        }
+      }
+    }
+  },
+  "prototypeToken": {
+    "name": "Auton de defensa",
+    "displayName": 50,
+    "actorLink": false,
+    "texture": {
+      "src": "modules/drsc-es-compendio-foundry/img/tokens/construct_technological.webp",
+      "scaleX": 1,
+      "scaleY": 1,
+      "offsetX": 0,
+      "offsetY": 0,
+      "rotation": 0,
+      "tint": "#ffffff",
+      "anchorX": 0.5,
+      "anchorY": 0.5,
+      "fit": "contain",
+      "alphaThreshold": 0.75
+    },
+    "width": 1,
+    "height": 1,
+    "lockRotation": false,
+    "rotation": 0,
+    "alpha": 1,
+    "disposition": -1,
+    "displayBars": 40,
+    "bar1": {
+      "attribute": "pools.health"
+    },
+    "bar2": {
+      "attribute": "basic.level"
+    },
+    "light": {
+      "alpha": 0.5,
+      "angle": 360,
+      "bright": 0,
+      "color": null,
+      "coloration": 1,
+      "dim": 0,
+      "attenuation": 0.5,
+      "luminosity": 0.5,
+      "saturation": 0,
+      "contrast": 0,
+      "shadows": 0,
+      "animation": {
+        "type": null,
+        "speed": 5,
+        "intensity": 5,
+        "reverse": false
+      },
+      "darkness": {
+        "min": 0,
+        "max": 1
+      },
+      "negative": false,
+      "priority": 0
+    },
+    "sight": {
+      "enabled": false,
+      "range": 0,
+      "angle": 360,
+      "visionMode": "basic",
+      "color": null,
+      "attenuation": 0.1,
+      "brightness": 0,
+      "saturation": 0,
+      "contrast": 0
+    },
+    "detectionModes": [],
+    "flags": {},
+    "randomImg": false,
+    "appendNumber": false,
+    "prependAdjective": false,
+    "hexagonalShape": 0,
+    "occludable": {
+      "radius": 0
+    },
+    "ring": {
+      "enabled": false,
+      "colors": {
+        "ring": null,
+        "background": null
+      },
+      "effects": 1,
+      "subject": {
+        "scale": 1,
+        "texture": null
+      }
+    }
+  },
+  "items": [],
+  "effects": [],
+  "flags": {},
+  "_stats": {
+    "systemId": "cyphersystem",
+    "systemVersion": "2.11.1",
+    "coreVersion": "12.331",
+    "createdTime": 1676619680340,
+    "modifiedTime": 1725196366349,
+    "lastModifiedBy": "8a7UeBuE2Te4Qbf0",
+    "compendiumSource": null,
+    "duplicateSource": null
+  },
+  "_id": "taCjiYWh8Rt4Vlwk",
+  "folder": null,
+  "sort": 14300000,
+  "ownership": {
+    "default": 0,
+    "yThCrv1jSfPXOC2U": 3
+  },
+  "_key": "!actors!taCjiYWh8Rt4Vlwk"
+}

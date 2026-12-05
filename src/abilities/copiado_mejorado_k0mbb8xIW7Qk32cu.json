@@ -1,0 +1,68 @@
+{
+  "name": "Copiado mejorado",
+  "type": "ability",
+  "img": "systems/cyphersystem/icons/items/ability.svg",
+  "system": {
+    "version": 2,
+    "description": "<p>Puedes usar @UUID[Compendium.drsc-es-compendio-foundry.abilities.Item.M0iEwKINCGPXPGZV]{Copiar poder} para copiar capacidades más poderosas. Además de las opciones normales para usar Esfuerzo con @UUID[Compendium.drsc-es-compendio-foundry.abilities.Item.M0iEwKINCGPXPGZV]{Copiar poder}, si aplicas un nivel de Esfuerzo, el DJ elige una capacidad de rango medio que más se parezca a ese poder (en lugar de una capacidad de rango bajo). Capacitador.</p><p>Cuando usas @UUID[Compendium.drsc-es-compendio-foundry.abilities.Item.k0mbb8xIW7Qk32cu]{Copiado mejorado}, una capacidad copiada debe ser de rango bajo, medio o alto según cómo esté listada en las categorías de capacidades. No importa si un tipo o rasgo hace que esté disponible en un rango inferior o superior.</p>",
+    "archived": false,
+    "favorite": false,
+    "settings": {
+      "rollButton": {
+        "pool": "Pool",
+        "skill": "Practiced",
+        "assets": "0",
+        "effort1": "0",
+        "effort2": "0",
+        "effort3": "0",
+        "stepModifier": "eased",
+        "additionalSteps": 0,
+        "additionalCost": 0,
+        "damage": 0,
+        "damagePerLOE": 3,
+        "teen": "",
+        "bonus": 0,
+        "macroUuid": "",
+        "macroExecuteAsGM": false
+      },
+      "general": {
+        "sorting": "Ability",
+        "spellTier": "low",
+        "unmaskedForm": "Mask"
+      },
+      "linkedItems": {
+        "ability": "",
+        "attack": "",
+        "skill": ""
+      }
+    },
+    "basic": {
+      "cost": "0",
+      "pool": "Pool"
+    }
+  },
+  "effects": [],
+  "ownership": {
+    "default": 0,
+    "yThCrv1jSfPXOC2U": 3
+  },
+  "flags": {
+    "core": {
+      "sourceId": "Item.O3sJ3l216skFsfQP"
+    }
+  },
+  "_stats": {
+    "systemId": "cyphersystem",
+    "systemVersion": "2.5.0",
+    "coreVersion": "12.328",
+    "createdTime": 1681932181896,
+    "modifiedTime": 1681933593357,
+    "lastModifiedBy": "yThCrv1jSfPXOC2U",
+    "compendiumSource": "Item.O3sJ3l216skFsfQP",
+    "duplicateSource": null
+  },
+  "folder": null,
+  "sort": 0,
+  "_id": "k0mbb8xIW7Qk32cu",
+  "_key": "!items!k0mbb8xIW7Qk32cu"
+}

@@ -1,0 +1,41 @@
+{
+  "name": "Recorre el yermo",
+  "_id": "kRUBjk4TfYB8rDH7",
+  "folder": null,
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {},
+  "categories": [],
+  "_key": "!journal!kRUBjk4TfYB8rDH7",
+  "pages": [
+    {
+      "name": "Recorre el yermo",
+      "type": "text",
+      "_id": "vKvwR4BAhyIryL7h",
+      "sort": 0,
+      "title": {
+        "show": true,
+        "level": 1
+      },
+      "image": {},
+      "text": {
+        "format": 1,
+        "content": "<p>@focus</p><p>@UUID[Compendium.drsc-es-compendio-foundry.cypher-journals.JournalEntry.HU5p27cbP2MeMvJY.JournalEntryPage.sJ19kzmreoTF8UYu]{Recorre el yermo}</p><p>La mayoría de la gente quiere esconderse de la devastación o simplemente acurrucarse y morir antes que enfrentarse a un mundo hostil. Tú no. Estás decidido a ver qué hay ahí fuera, a sobrevivir y, más que eso, a prosperar. Es eso o dejar que te atrapen las ratas radiactivas (o lo que sea que cace en las ruinas).</p><p>Si ya estabas antes del fin, podrías haber sido soldado, mercenario o al menos alguien con formación básica de supervivencia. Lo que te distingue de todos los demás como tú es que decidiste tener esperanza cuando todo parecía más oscuro.</p><p>Desde entonces has comido tu buena ración de comida estropeada y agua irradiada, y has sobrevivido. Si es porque te has adaptado, porque tienes más suerte o porque simplemente eras más duro que el resto, nadie lo sabe. Pero sigues recorriendo el yermo, aunque tantos otros ya no estén.</p><p>Probablemente no dedicas mucho tiempo a tu aspecto, dado que llevas ropa remendada y trozos de armadura que consigues @UUID[Compendium.drsc-es-compendio-foundry.cypher-journals.JournalEntry.KA91wsmAhFpK0XmD.JournalEntryPage.Um4FEIpniQqa6Y4t]{rescatar} de las ruinas. El aspecto no importa; los actos sí.</p><p><strong>Equipo adicional:</strong> Tienes un aparato de los tiempos de antes con tres diales analógicos que miden la temperatura, la presión atmosférica y la humedad. (También sabes cómo se llaman los instrumentos que hay detrás de esos diales: termómetro, barómetro e higrómetro, respectivamente.) Si dedicas un minuto a manejar el aparato, tienes un recurso en las tareas de predecir el tiempo hasta el día siguiente.</p><p><strong>Conexión:</strong> Elige una de las siguientes, o una de las @UUID[Compendium.drsc-es-compendio-foundry.cypher-journals.JournalEntry.HU5p27cbP2MeMvJY.JournalEntryPage.j3jT3E4N9w3FCeaw]{conexiones del rasgo}.</p><p>1. Elige a otro PJ. Este personaje parece un superviviente capaz, pero a ti te parece que está al límite de sus fuerzas. No dejas de intentar convencerlo de que siga intentándolo, de que aguante hasta el final y sobreviva por un mañana mejor.</p><p>2. Elige a otro PJ. Te sientes muy protector con este personaje y no quieres que le pase nada.</p><p>3. Elige a otro PJ. Este personaje viene del mismo lugar que tú, y se conocían de niños. Si ese lugar sigue existiendo es algo que deberían decidir tú y ese personaje.</p><p>4. Elige a otro PJ. Encontraste a este personaje casi muerto en el yermo. Lo rescataste, lo cuidaste hasta que se recuperó y lo mantuviste a salvo hasta que volvió a valerse por sí mismo. Si siente vergüenza, gratitud u otra cosa depende de él.</p><p>@ability @Compendium[drsc-es-compendio-foundry.abilities.pkNt7q6SYPnudLbo] @tier 1</p><p>@ability @Compendium[drsc-es-compendio-foundry.abilities.av6NjbSEMQxPjyKu] @tier 1</p><p>@ability @Compendium[drsc-es-compendio-foundry.abilities.OuVkTkJcT7ylIqQL] @tier 1</p><p>@ability @Compendium[drsc-es-compendio-foundry.abilities.9p2RJYFo6s55F5Ha] @tier 2</p><p>@ability @Compendium[drsc-es-compendio-foundry.abilities.RD40kQGrMotnu3C5] @tier 2</p><p>@ability @Compendium[drsc-es-compendio-foundry.abilities.98s8xDwiLYiDVoAH] @tier 3</p><p>Elige uno de:</p><p>@ability @Compendium[drsc-es-compendio-foundry.abilities.leUaFf4AxYJwwOHt] @tier 3</p><p>@ability @Compendium[drsc-es-compendio-foundry.abilities.YA5P5CBNr5NSmY6z] @tier 3</p><p>@ability @Compendium[drsc-es-compendio-foundry.abilities.UtFc3e4grYyCQneH] @tier 4</p><p>@ability @Compendium[drsc-es-compendio-foundry.abilities.wXV7JxEmZDlBvRKO] @tier 4</p><p>@ability @Compendium[drsc-es-compendio-foundry.abilities.JuOmZXMt1T3tQUZ8] @tier 5</p><p>Elige uno de:</p><p>@ability @Compendium[drsc-es-compendio-foundry.abilities.bgaCXtvlT0zWmAIA] @tier 6</p><p>@ability @Compendium[drsc-es-compendio-foundry.abilities.L6TEv8oVxetMGovU] @tier 6</p>",
+        "markdown": ""
+      },
+      "video": {
+        "controls": true,
+        "volume": 0.5
+      },
+      "src": null,
+      "system": {},
+      "ownership": {
+        "default": -1
+      },
+      "flags": {},
+      "_key": "!journal.pages!kRUBjk4TfYB8rDH7.vKvwR4BAhyIryL7h"
+    }
+  ]
+}

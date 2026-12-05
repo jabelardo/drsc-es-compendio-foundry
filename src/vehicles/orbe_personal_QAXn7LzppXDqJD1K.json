@@ -1,0 +1,161 @@
+{
+  "name": "Orbe personal",
+  "type": "vehicle",
+  "img": "modules/drsc-es-compendio-foundry/img/tokens/vehicle_aircraft.webp",
+  "system": {
+    "version": 4,
+    "basic": {
+      "level": 2,
+      "crew": 1,
+      "weaponSystems": 0
+    },
+    "description": "",
+    "notes": "<p>Se despliega a partir de una esfera del tamaño de un puño como acción, el orbe personal toma forma alrededor de un único viajero, formando un campo de fuerza ambiental que protege del viento y las turbulencias del aire, manteniendo la atmósfera a una temperatura agradable y proporcionando Armadura 1. Una vez desplegado, el orbe se pilota a sí mismo de la forma más directa posible, volando a un destino a muy larga distancia por ronda o hasta 480 km/h [300 mph] durante un viaje prolongado, con una duración máxima de hasta treinta y seis horas. Los orbes personales suelen ser transportes de un solo uso.</p>",
+    "settings": {
+      "general": {
+        "hideArchive": false,
+        "initiativeBonus": ""
+      },
+      "equipment": {
+        "ammo": {
+          "active": false
+        },
+        "attacks": {
+          "active": false
+        },
+        "armor": {
+          "active": false
+        },
+        "cyphers": {
+          "active": false,
+          "label": ""
+        },
+        "artifacts": {
+          "active": false,
+          "label": ""
+        },
+        "oddities": {
+          "active": false,
+          "label": ""
+        },
+        "materials": {
+          "active": false,
+          "label": ""
+        }
+      }
+    }
+  },
+  "prototypeToken": {
+    "name": "Orbe personal",
+    "displayName": 50,
+    "actorLink": false,
+    "texture": {
+      "src": "modules/drsc-es-compendio-foundry/img/tokens/vehicle_aircraft.webp",
+      "scaleX": 1,
+      "scaleY": 1,
+      "offsetX": 0,
+      "offsetY": 0,
+      "rotation": 0,
+      "tint": "#ffffff",
+      "anchorX": 0.5,
+      "anchorY": 0.5,
+      "fit": "contain",
+      "alphaThreshold": 0.75
+    },
+    "width": 1,
+    "height": 1,
+    "lockRotation": false,
+    "rotation": 0,
+    "alpha": 1,
+    "disposition": -1,
+    "displayBars": 0,
+    "bar1": {
+      "attribute": null
+    },
+    "bar2": {
+      "attribute": null
+    },
+    "light": {
+      "alpha": 0.5,
+      "angle": 360,
+      "bright": 0,
+      "color": null,
+      "coloration": 1,
+      "dim": 0,
+      "attenuation": 0.5,
+      "luminosity": 0.5,
+      "saturation": 0,
+      "contrast": 0,
+      "shadows": 0,
+      "animation": {
+        "type": null,
+        "speed": 5,
+        "intensity": 5,
+        "reverse": false
+      },
+      "darkness": {
+        "min": 0,
+        "max": 1
+      },
+      "negative": false,
+      "priority": 0
+    },
+    "sight": {
+      "enabled": false,
+      "range": 0,
+      "angle": 360,
+      "visionMode": "basic",
+      "color": null,
+      "attenuation": 0.1,
+      "brightness": 0,
+      "saturation": 0,
+      "contrast": 0
+    },
+    "detectionModes": [],
+    "flags": {},
+    "randomImg": false,
+    "appendNumber": false,
+    "prependAdjective": false,
+    "hexagonalShape": 0,
+    "occludable": {
+      "radius": 0
+    },
+    "ring": {
+      "enabled": false,
+      "colors": {
+        "ring": null,
+        "background": null
+      },
+      "effects": 1,
+      "subject": {
+        "scale": 1,
+        "texture": null
+      }
+    }
+  },
+  "items": [],
+  "effects": [],
+  "ownership": {
+    "default": 0,
+    "yThCrv1jSfPXOC2U": 3
+  },
+  "flags": {
+    "core": {
+      "sourceId": "Actor.KbetvrzCaEBiID1v"
+    }
+  },
+  "_stats": {
+    "systemId": "cyphersystem",
+    "systemVersion": "2.11.1",
+    "coreVersion": "12.328",
+    "createdTime": 1676908604627,
+    "modifiedTime": 1701786647080,
+    "lastModifiedBy": "Uisw3qTuRNq96b4I",
+    "compendiumSource": "Actor.KbetvrzCaEBiID1v",
+    "duplicateSource": null
+  },
+  "folder": "JwuOYKY2tC0jKYfS",
+  "sort": -175000,
+  "_id": "QAXn7LzppXDqJD1K",
+  "_key": "!actors!QAXn7LzppXDqJD1K"
+}

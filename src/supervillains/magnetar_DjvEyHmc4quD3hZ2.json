@@ -1,0 +1,172 @@
+{
+  "_id": "DjvEyHmc4quD3hZ2",
+  "name": "Magnetar",
+  "type": "npc",
+  "img": "modules/drsc-es-compendio-foundry/img/tokens/humanoid_super.webp",
+  "items": [],
+  "effects": [],
+  "folder": null,
+  "sort": 0,
+  "flags": {},
+  "system": {
+    "version": 4,
+    "basic": {
+      "level": 8
+    },
+    "pools": {
+      "health": {
+        "value": 50,
+        "max": 50
+      }
+    },
+    "combat": {
+      "damage": 12,
+      "armor": 8
+    },
+    "description": "",
+    "notes": "<p>No se sabe mucho sobre Magnetar, aparte de su poderosa capacidad para generar y controlar campos magnéticos. Diversos grupos de investigación teorizan que Magnetar es un alienígena, un robot pensante capaz de mejorarse a sí mismo, o alguna manifestación de alguna fuerza fundamental. Dada la forma vagamente humanoide de Magnetar, algunas personas incluso creen que el villano es en realidad un hombre con una habilidad mutante tan poderosa que quemó todos los recuerdos de su antiguo yo.</p><p>En realidad, Magnetar es el núcleo animado, pensante y autorregulado de una estrella de neutrones que es capaz de frenar su inmensa firma electromagnética. Uno de los dos seres de este tipo que una especie alienígena avanzada creó a partir de un único magnetar (un tipo de estrella de neutrones con un campo magnético extremadamente potente), Magnetar fue enviado en misión de exploración. Después de milenios, se estrelló en la Tierra y quedó dañado. Al haber perdido la mayor parte de los datos de su memoria, Magnetar sabe que le han quitado algo (su gemelo), pero no recuerda qué. Ha decidido culpar a los humanos.</p><blockquote><p>Asume que Magnetar tiene tres @UUID[Compendium.drsc-es-compendio-foundry.cypher-journals.JournalEntry.nxXGu7lt6zRZ4ERd.JournalEntryPage.NdiYklSbC0qWcsbf]{mejoras de poder} en su poder magnético y dos en su resistencia. Estos cambios ya están incluidos en sus ajustes y otros atributos.</p></blockquote><p><strong>Motivación:</strong> Venganza; recuperar la memoria</p><p><strong>Entorno:</strong> Casi en cualquier lugar, buscando lo que ha perdido</p><p><strong>Salud:</strong> 50</p><p><strong>Daño que inflige:</strong> 12 puntos</p><p><strong>Armadura:</strong> 8</p><p><strong>Movimiento:</strong> Corto; largo cuando levita magnéticamente</p><p><strong>Ajustes:</strong> Nivel 5 para Defensa por Velocidad debido a la masa; nivel 11 para tareas relacionadas con el control y conformación del metal mediante manipulación electromagnética</p><p><strong>Combate:</strong> El puño de Magnetar es muy potente, ya que puede añadir masa al golpe de forma selectiva. Sin embargo, su habilidad más potente es su control de nivel 11 sobre todo el metal a muy largo alcance, que utiliza para crear cualquier cosa que pueda imaginar, incluyendo muros, ataques, pinzas y mucho más. Magnetar puede levantar puentes, vehículos y estructuras con barras de refuerzo metálico que pueda ver dentro de su área de influencia. Cuando usa objetos tan grandes como parte de su ataque, el objetivo y todo lo que esté a corto alcance del mismo recibe 10 puntos de daño.</p><p>La única debilidad de Magnetar son los ataques psíquicos, lo cual es una suerte, ya que reducirlo a 0 de salud mediante una paliza a la vieja usanza podría liberar un trozo de estrella de neutrones incontrolada sobre la superficie de la Tierra.</p><p><strong>Interacción:</strong> Taciturno y malhumorado, Magnetar prefiere estar solo, pero algunas veces lanza un ataque desenfrenado con la esperanza de que su exhibición atraiga a quien o lo que sea que lo haya hecho ser como es. Magnetar siente constantemente el lastre de la pérdida emocional, pero no sabe por qué (no sabe que el sentimiento proviene de la pérdida de su gemelo).</p><p><strong>Uso:</strong> Doctor Dread ofrece una recompensa por la cabeza de Magnetar porque quiere estudiar la avanzada tecnología que se teje en su cuerpo. El monto de la recompensa es escandaloso, pero igual lo es Magnetar.</p><blockquote><p><strong>Intromisión del DJ:</strong> Con una tirada fallida de Defensa por Vigor, todos los objetos metálicos sueltos del personaje (incluidas las armas) se desprenden de él y quedan pegados a un contrafuerte metálico cercano.</p></blockquote>",
+    "settings": {
+      "general": {
+        "initiativeBonus": 0,
+        "hideArchive": false
+      },
+      "equipment": {
+        "ammo": {
+          "active": false
+        },
+        "attacks": {
+          "active": false
+        },
+        "armor": {
+          "active": false
+        },
+        "cyphers": {
+          "active": false,
+          "label": ""
+        },
+        "artifacts": {
+          "active": false,
+          "label": ""
+        },
+        "oddities": {
+          "active": false,
+          "label": ""
+        },
+        "materials": {
+          "active": false,
+          "label": ""
+        }
+      },
+      "skills": {},
+      "abilities": {}
+    },
+    "teen": {
+      "pools": {},
+      "basic": {},
+      "settings": {}
+    }
+  },
+  "ownership": {
+    "default": 0,
+    "N1n5f3sdQOJFmoJe": 3
+  },
+  "prototypeToken": {
+    "name": "Magnetar",
+    "displayName": 20,
+    "actorLink": false,
+    "width": 1,
+    "height": 1,
+    "lockRotation": false,
+    "rotation": 0,
+    "alpha": 1,
+    "light": {
+      "alpha": 0.5,
+      "angle": 360,
+      "bright": 0,
+      "coloration": 1,
+      "dim": 0,
+      "luminosity": 0.5,
+      "saturation": 0,
+      "contrast": 0,
+      "shadows": 0,
+      "animation": {
+        "speed": 5,
+        "intensity": 5,
+        "reverse": false,
+        "type": null
+      },
+      "darkness": {
+        "min": 0,
+        "max": 1
+      },
+      "attenuation": 0.5,
+      "color": null,
+      "negative": false,
+      "priority": 0
+    },
+    "disposition": 0,
+    "displayBars": 40,
+    "bar1": {
+      "attribute": "pools.health"
+    },
+    "bar2": {
+      "attribute": "basic.level"
+    },
+    "flags": {},
+    "randomImg": false,
+    "texture": {
+      "src": "modules/drsc-es-compendio-foundry/img/tokens/humanoid_super.webp",
+      "scaleX": 1,
+      "scaleY": 1,
+      "offsetX": 0,
+      "offsetY": 0,
+      "rotation": 0,
+      "tint": "#ffffff",
+      "anchorX": 0.5,
+      "anchorY": 0.5,
+      "fit": "contain",
+      "alphaThreshold": 0.75
+    },
+    "sight": {
+      "angle": 360,
+      "enabled": false,
+      "range": 0,
+      "brightness": 1,
+      "visionMode": "basic",
+      "color": null,
+      "attenuation": 0.1,
+      "saturation": 0,
+      "contrast": 0
+    },
+    "detectionModes": [],
+    "appendNumber": false,
+    "prependAdjective": false,
+    "hexagonalShape": 0,
+    "occludable": {
+      "radius": 0
+    },
+    "ring": {
+      "enabled": false,
+      "colors": {
+        "ring": null,
+        "background": null
+      },
+      "effects": 1,
+      "subject": {
+        "scale": 1,
+        "texture": null
+      }
+    }
+  },
+  "_stats": {
+    "systemId": "cyphersystem",
+    "systemVersion": "2.11.1",
+    "coreVersion": "12.331",
+    "createdTime": null,
+    "modifiedTime": 1744894850290,
+    "lastModifiedBy": "8a7UeBuE2Te4Qbf0",
+    "compendiumSource": null,
+    "duplicateSource": null
+  },
+  "_key": "!actors!DjvEyHmc4quD3hZ2"
+}

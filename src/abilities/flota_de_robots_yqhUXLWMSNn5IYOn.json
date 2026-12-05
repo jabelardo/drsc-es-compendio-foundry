@@ -1,0 +1,63 @@
+{
+  "_id": "yqhUXLWMSNn5IYOn",
+  "name": "Flota de robots",
+  "type": "ability",
+  "img": "systems/cyphersystem/icons/items/ability.svg",
+  "effects": [],
+  "folder": null,
+  "sort": 0,
+  "flags": {
+    "core": {
+      "sourceId": "Compendium.drsc-es-compendio-foundry.abilities.yqhUXLWMSNn5IYOn"
+    }
+  },
+  "system": {
+    "version": 2,
+    "description": "<p>Construyes hasta cuatro asistentes robóticos de nivel 2, cada uno no más grande que tú. (Se suman al asistente que construiste en el primer rango con el @UUID[Compendium.drsc-es-compendio-foundry.abilities.Item.paIv2etaqLqY76y0]{Asistente robot}, que puede tener algunas mejoras desde entonces). Tú y el DJ deben resolver los detalles de estos robots adicionales. Si un robot se destruye, puedes construir uno nuevo (o reparar el viejo con sus piezas) tras una semana de trabajo a media jornada. En lugar de esta capacidad, puedes seleccionar una de las siguientes capacidades: @UUID[Compendium.drsc-es-compendio-foundry.abilities.Item.ETGBAqAc1ApFH5cx]{Seguidor experto}, @UUID[Compendium.drsc-es-compendio-foundry.abilities.Item.kgCuCmU8kn0UMy8v]{Control de robots} o @UUID[Compendium.drsc-es-compendio-foundry.abilities.Item.BSx4qB29VwRUISm6]{Actualización de robot}. Capacitador.</p><blockquote><p><strong>Nota del editor:</strong> El DJ podría considerar que cada miembro de una @UUID[Compendium.drsc-es-compendio-foundry.abilities.Item.yqhUXLWMSNn5IYOn]{flota de robots} es un @UUID[Compendium.drsc-es-compendio-foundry.cypher-journals.JournalEntry.3S85Pxr5FiW7wzx7.JournalEntryPage.PUmIe8EzftMq2KRm]{seguidor}.</p></blockquote>",
+    "archived": false,
+    "favorite": false,
+    "settings": {
+      "rollButton": {
+        "pool": "Pool",
+        "skill": "Practiced",
+        "assets": 0,
+        "effort1": 0,
+        "effort2": 0,
+        "effort3": 0,
+        "stepModifier": "eased",
+        "additionalSteps": 0,
+        "additionalCost": 0,
+        "damage": 0,
+        "damagePerLOE": 3,
+        "teen": "",
+        "bonus": 0,
+        "macroUuid": "",
+        "macroExecuteAsGM": false
+      },
+      "general": {
+        "sorting": "Ability",
+        "spellTier": "low",
+        "unmaskedForm": "Mask"
+      }
+    },
+    "basic": {
+      "cost": "0",
+      "pool": "Pool"
+    }
+  },
+  "ownership": {
+    "default": 0,
+    "k2TkElLx959B0lm5": 3
+  },
+  "_stats": {
+    "systemId": "cyphersystem",
+    "systemVersion": "2.0.0-a1",
+    "coreVersion": "12.328",
+    "createdTime": null,
+    "modifiedTime": 1664959723593,
+    "lastModifiedBy": "rLeavHPrdkq6xjNt",
+    "compendiumSource": "Compendium.drsc-es-compendio-foundry.abilities.yqhUXLWMSNn5IYOn",
+    "duplicateSource": null
+  },
+  "_key": "!items!yqhUXLWMSNn5IYOn"
+}

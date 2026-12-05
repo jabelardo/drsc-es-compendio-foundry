@@ -1,0 +1,45 @@
+{
+  "name": "Viajero fractal",
+  "type": "artifact",
+  "img": "systems/cyphersystem/icons/items/artifact.svg",
+  "system": {
+    "version": 2,
+    "description": "<p><strong>Nivel:</strong> 1d6 + 4</p><p><strong>Aspecto:</strong> Dispositivo en forma de gafas de material desconocido</p><p><strong>Efecto:</strong> Cuando es puesto, induce un potente estado alucinógeno en el portador. Las alucinaciones duran 4 horas, durante las cuales el portador parece desaparecer de la existencia. Desde la perspectiva del portador, está cayendo por un reino fractal de imágenes alucinantes, posiblemente una versión del hiperespacio o una red de energía oscura. Al final de ese periodo, vuelve a la existencia, ya sea en el mismo lugar en el que se fue o en algún lugar que haya visitado previamente. Las imágenes dejan al espectador conmocionado, pero durante varias horas todas las tareas basadas en el Intelecto se alivian.</p><p><strong>Agotamiento:</strong> 1 en 1d6</p>",
+    "archived": false,
+    "favorite": false,
+    "basic": {
+      "level": "1d6+4",
+      "depletion": "1 en [[/r d6]]",
+      "identified": true
+    },
+    "settings": {
+      "general": {
+        "nameUnidentified": ""
+      }
+    }
+  },
+  "effects": [],
+  "ownership": {
+    "default": 0,
+    "yThCrv1jSfPXOC2U": 3
+  },
+  "flags": {
+    "core": {
+      "sourceId": "Item.V4wE9q5eXh3VBO6v"
+    }
+  },
+  "_stats": {
+    "systemId": "cyphersystem",
+    "systemVersion": "2.3.0",
+    "coreVersion": "12.328",
+    "createdTime": 1676998308245,
+    "modifiedTime": 1676998343936,
+    "lastModifiedBy": "yThCrv1jSfPXOC2U",
+    "compendiumSource": "Item.V4wE9q5eXh3VBO6v",
+    "duplicateSource": null
+  },
+  "folder": null,
+  "sort": 0,
+  "_id": "a7XBWrvgKgy6ze0P",
+  "_key": "!items!a7XBWrvgKgy6ze0P"
+}

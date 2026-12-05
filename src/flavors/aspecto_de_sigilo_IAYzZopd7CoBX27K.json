@@ -1,0 +1,41 @@
+{
+  "name": "Aspecto de Sigilo",
+  "_id": "IAYzZopd7CoBX27K",
+  "folder": null,
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {},
+  "categories": [],
+  "_key": "!journal!IAYzZopd7CoBX27K",
+  "pages": [
+    {
+      "name": "Aspecto de Sigilo",
+      "type": "text",
+      "_id": "oIaQDGLqC0bXtVtm",
+      "sort": 0,
+      "title": {
+        "show": true,
+        "level": 1
+      },
+      "image": {},
+      "text": {
+        "format": 1,
+        "content": "<p>@additional</p><p>@UUID[Compendium.drsc-es-compendio-foundry.cypher-journals.JournalEntry.nljou9QFHTRpm5EJ.JournalEntryPage.Rfr5EPtd1MdQqHUJ]{Aspecto de Sigilo}</p><p>Los personajes con el aspecto de sigilo son buenos para escabullirse, infiltrarse en lugares de difícil acceso y engañar a los demás. Utilizan estas capacidades de diversas maneras, incluyendo el combate. Un Explorador con aspecto de sigilo podría ser un ladrón, mientras que un Guerrero con aspecto de sigilo podría ser un asesino. Un Explorador con aspecto de sigilo en una ambientación de superhéroes podría ser un luchador contra el crimen que acecha las calles por la noche.</p><h2>Capacidades de sigilo de primer rango</h2><p>@ability @Compendium[drsc-es-compendio-foundry.abilities.QAdh0yZBjJsHdJjD] @tier 1</p><p>@ability @Compendium[drsc-es-compendio-foundry.abilities.M2oXV5cRSdMlUZDm] @tier 1</p><p>@ability @Compendium[drsc-es-compendio-foundry.abilities.90wkMwuVBaiyL9yt] @tier 1</p><p>@ability @Compendium[drsc-es-compendio-foundry.abilities.Frxs35QkokRdure4] @tier 1</p><p>@ability @Compendium[drsc-es-compendio-foundry.abilities.UyQTRi5ZwWU5tMO0] @tier 1</p><h2>Capacidades de sigilo de segundo rango</h2><p>@ability @Compendium[drsc-es-compendio-foundry.abilities.uG2ACHNAPoZirp0b] @tier 2</p><p>@ability @Compendium[drsc-es-compendio-foundry.abilities.dQHSDDZxJNHrHH1l] @tier 2</p><p>@ability @Compendium[drsc-es-compendio-foundry.abilities.8ydN3DBdXXP24hQL] @tier 2</p><p>@ability @Compendium[drsc-es-compendio-foundry.abilities.5abCQnz5ZWvvfMro] @tier 2</p><p>@ability @Compendium[drsc-es-compendio-foundry.abilities.mvFsSsVjyF8iXvCe] @tier 2</p><h2>Capacidades de sigilo de tercer rango</h2><p>@ability @Compendium[drsc-es-compendio-foundry.abilities.lUkqQu1vvJe3FxfQ] @tier 3</p><p>@ability @Compendium[drsc-es-compendio-foundry.abilities.t3zUlk8c5WEBXXO8] @tier 3</p><p>@ability @Compendium[drsc-es-compendio-foundry.abilities.ZuX6gykVtKxiBAxR] @tier 3</p><p>@ability @Compendium[drsc-es-compendio-foundry.abilities.sM2zEDx4gRr9CuiR] @tier 3</p><p>@ability @Compendium[drsc-es-compendio-foundry.abilities.XR3B0gfJtrYUAU5M] @tier 3</p><p>@ability @Compendium[drsc-es-compendio-foundry.abilities.lwJAowJa4eKlcDjb] @tier 3</p><p>@ability @Compendium[drsc-es-compendio-foundry.abilities.Uq6p6fOg9KyFcUws] @tier 3</p><h2>Capacidades de sigilo de cuarto rango</h2><p>@ability @Compendium[drsc-es-compendio-foundry.abilities.cqzyNCPYVEWtucLe] @tier 4</p><p>@ability @Compendium[drsc-es-compendio-foundry.abilities.cS1RW48sdVY6ZJZd] @tier 4</p><p>@ability @Compendium[drsc-es-compendio-foundry.abilities.JVvSTtYbksWJDADY] @tier 4</p><p>@ability @Compendium[drsc-es-compendio-foundry.abilities.w2aO1ZIpmBDQJXq1] @tier 4</p><p>@ability @Compendium[drsc-es-compendio-foundry.abilities.LojkwDtb1gHLSB6A] @tier 4</p><h2>Capacidades de sigilo de quinto rango</h2><p>@ability @Compendium[drsc-es-compendio-foundry.abilities.YbYeZ0A0m96IWxwl] @tier 5</p><p>@ability @Compendium[drsc-es-compendio-foundry.abilities.S5JTyQCNcgrXgNqf] @tier 5</p><p>@ability @Compendium[drsc-es-compendio-foundry.abilities.G5bTthwpEf5azVHA] @tier 5</p><p>@ability @Compendium[drsc-es-compendio-foundry.abilities.bVt0TIfwtEUXvi6O] @tier 5</p><h2>Capacidades de sigilo de sexto rango</h2><p>@ability @Compendium[drsc-es-compendio-foundry.abilities.VVYx3J42Sj9qCQV9] @tier 6</p><p>@ability @Compendium[drsc-es-compendio-foundry.abilities.aWws42dVSQjRz8Hr] @tier 6</p><p>@ability @Compendium[drsc-es-compendio-foundry.abilities.jrTEtAhE6GfLW7R4] @tier 6</p><p>@ability @Compendium[drsc-es-compendio-foundry.abilities.cWHqKGpI5z0aiSYC] @tier 6</p>",
+        "markdown": ""
+      },
+      "video": {
+        "controls": true,
+        "volume": 0.5
+      },
+      "src": null,
+      "system": {},
+      "ownership": {
+        "default": -1
+      },
+      "flags": {},
+      "_key": "!journal.pages!IAYzZopd7CoBX27K.oIaQDGLqC0bXtVtm"
+    }
+  ]
+}

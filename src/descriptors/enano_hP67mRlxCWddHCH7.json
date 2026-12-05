@@ -1,0 +1,41 @@
+{
+  "name": "Enano",
+  "_id": "hP67mRlxCWddHCH7",
+  "folder": null,
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {},
+  "categories": [],
+  "_key": "!journal!hP67mRlxCWddHCH7",
+  "pages": [
+    {
+      "name": "Enano",
+      "type": "text",
+      "_id": "VZFYGW0Vdz2XzW4R",
+      "sort": 0,
+      "title": {
+        "show": true,
+        "level": 1
+      },
+      "image": {},
+      "text": {
+        "format": 1,
+        "content": "<p>@descriptor</p><p>@UUID[Compendium.drsc-es-compendio-foundry.cypher-journals.JournalEntry.cTUDJ0NHtBbsccEs.JournalEntryPage.Q7POefaHzHX1U0Dj#enano-[dwarf]]{Enano}</p><p>Eres un nativo de las montañas y las colinas, fornido, de hombros anchos y con barba. También eres tan testarudo como la piedra en la que los enanos tallan sus hogares bajo las montañas. La tradición, el honor, el orgullo por la herrería y la guerra, y una aguda apreciación de la riqueza enterrada bajo las raíces del mundo son parte de tu herencia. Aquellos que te desean el mal deben tener cuidado con tu temperamento. Cuando los enanos son agraviados, nunca olvidan.</p><p>Obtienes las siguientes características:</p><p><strong>Incondicional:</strong> +2 a tu Reserva de Vigor.</p><p><strong>Habilidad:</strong> Eres competente en las tiradas de Defensa por Vigor.</p><p><strong>Habilidad:</strong> Eres competente en las tareas relacionadas con la piedra, incluyendo la detección de trampas de cantería, el conocimiento de la historia de una pieza concreta de cantería y el conocimiento de su distancia bajo la superficie.</p><p><strong>Habilidad:</strong> Tienes práctica en el uso de las hachas.</p><p><strong>Habilidad:</strong> Eres competente en el uso de las herramientas necesarias para dar forma y extraer la piedra.</p><p><strong>Vulnerabilidad:</strong> Cuando fallas una tirada de Defensa por Intelecto para evitar el daño, recibes 1 punto de daño extra.</p><p><strong>Equipo adicional:</strong> Tienes un hacha.</p><p><strong>Vínculo con la aventura inicial:</strong> De la siguiente lista, elige cómo te involucraste en la primera aventura.</p><p>1. Has encontrado a los PJs vagando por un laberinto de túneles y los has llevado a un lugar seguro.</p><p>2. Los PJs te contrataron para desenterrar la entrada a una ruina enterrada.</p><p>3. Has rastreado a los ladrones de la tumba de tu antepasado y has descubierto que eran los PJs. En lugar de matarlos, te uniste a ellos.</p><p>4. Antes de establecerse, los enanos necesitan ver el mundo.</p><p>@might +2</p>",
+        "markdown": ""
+      },
+      "video": {
+        "controls": true,
+        "volume": 0.5
+      },
+      "src": null,
+      "system": {},
+      "ownership": {
+        "default": -1
+      },
+      "flags": {},
+      "_key": "!journal.pages!hP67mRlxCWddHCH7.VZFYGW0Vdz2XzW4R"
+    }
+  ]
+}

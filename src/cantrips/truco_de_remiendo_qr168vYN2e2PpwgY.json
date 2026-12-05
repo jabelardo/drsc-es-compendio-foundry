@@ -1,0 +1,60 @@
+{
+  "type": "ability",
+  "name": "Truco de remiendo",
+  "img": "systems/cyphersystem/icons/items/ability.svg",
+  "system": {
+    "version": 2,
+    "description": "<p>Tocas un objeto roto de hasta nivel 3 e intentas reparar mágicamente una sola rotura o desgarro, como una grieta en un muro de piedra, un espejo de mano hecho añicos o una prenda de ropa rasgada. El daño no puede ser mayor que lo que puedes cubrir con las dos manos abiertas. Si tienes éxito en una tirada basada en el Intelecto contra el nivel del objeto, lo reparas (aunque sigue mostrando señales de haberse roto y puede que quede frágil en ese punto). Puedes usar esta capacidad varias veces sobre el mismo objeto para reparar roturas más grandes. Acción.</p>",
+    "archived": false,
+    "favorite": false,
+    "settings": {
+      "rollButton": {
+        "pool": "Pool",
+        "skill": "Practiced",
+        "assets": "0",
+        "effort1": "0",
+        "effort2": "0",
+        "effort3": "0",
+        "stepModifier": "eased",
+        "additionalSteps": 0,
+        "additionalCost": 0,
+        "damage": 0,
+        "damagePerLOE": 3,
+        "teen": "",
+        "bonus": 0,
+        "macroUuid": "",
+        "macroExecuteAsGM": false
+      },
+      "general": {
+        "sorting": "Ability",
+        "spellTier": "low",
+        "unmaskedForm": "Mask"
+      }
+    },
+    "basic": {
+      "cost": "1",
+      "pool": "Intellect"
+    }
+  },
+  "effects": [],
+  "folder": null,
+  "flags": {},
+  "_stats": {
+    "compendiumSource": null,
+    "duplicateSource": null,
+    "coreVersion": "12.331",
+    "systemId": "cyphersystem",
+    "systemVersion": "3.1.1",
+    "createdTime": 1728663288902,
+    "modifiedTime": 1728663288902,
+    "lastModifiedBy": "8a7UeBuE2Te4Qbf0"
+  },
+  "_id": "qr168vYN2e2PpwgY",
+  "sort": 1800000,
+  "ownership": {
+    "default": 0,
+    "Y5l4os2gH4UB8COB": 3,
+    "8a7UeBuE2Te4Qbf0": 3
+  },
+  "_key": "!items!qr168vYN2e2PpwgY"
+}

@@ -1,0 +1,177 @@
+{
+  "name": "Caníbal",
+  "type": "npc",
+  "img": "modules/drsc-es-compendio-foundry/img/tokens/humanoid_mundane.webp",
+  "items": [],
+  "effects": [],
+  "flags": {
+    "core": {
+      "sourceId": "Compendium.drsc-es-compendio-foundry.npcs.IXoOu0XGctC51WFn"
+    }
+  },
+  "system": {
+    "version": 4,
+    "basic": {
+      "level": 3
+    },
+    "pools": {
+      "health": {
+        "value": 12,
+        "max": 12
+      }
+    },
+    "combat": {
+      "damage": 3,
+      "armor": 0
+    },
+    "description": "",
+    "notes": "<p>Un caníbal es alguien que ha decidido que comer a otras personas no sólo es necesario, sino deseable. Tanto si esta decisión fue forzada por las circunstancias como si fue tomada por algún secreto impulso inadaptado, los caníbales son peligrosos porque se esconden a plena vista, fingiendo amistad y ayuda a extraños hasta que su presa baja la guardia. Es entonces cuando el caníbal ataca. A algunos caníbales les gusta cruda; a otros les encantan las preparaciones elaboradas.</p><p><strong>Motivación:</strong> Alimentación (carne humana)</p><p><strong>Salud:</strong> 12</p><p><strong>Daño que inflige:</strong> 5 puntos</p><p><strong>Movimiento:</strong> Corto</p><p><strong>Ajustes:</strong> Nivel 6 para engaño, persuasión, intimidación y tareas relacionadas con la interacción amistosa</p><p><strong>Combate:</strong> Los caníbales utilizan cualquier arma que tengan a mano. Normalmente no atacan a menos que puedan sorprender a su presa. Cuando los caníbales tienen sorpresa, atacan como criaturas de nivel 5 e infligen 2 puntos de daño adicionales.</p><p><strong>Interacción:</strong> Los caníbales parecen amistosos y encantadores hasta que deciden que eres su cena.</p><p><strong>Uso:</strong> Los personajes que buscan un lugar donde dormir, esconderse o pasar la noche son invitados por uno o más caníbales, quizás una familia entera.</p><p><strong>Botín:</strong> Un caníbal tiene dineros equivalentes a un objeto muy caro y posiblemente un Cypher.</p><blockquote><p><strong>Intromisión del DJ:</strong> El caníbal revela una parte del cuerpo cortada y roída de una víctima anterior. El personaje debe tener éxito en una tarea de Defensa por Intelecto o quedar aturdido y perder su siguiente turno.</p></blockquote><h6>Caníbal post-apocalíptico [Cannibal, Post-Apocalyptic]</h6><p>Los caníbales adoptan formas muy diversas, según su situación. Algunos parecen supervivientes normales, e incluso encantadores, salvo para sus objetivos. Estos caníbales \"simpáticos\" pueden comer carne humana cuando están desesperados o para aprovechar carne que de otro modo se desperdiciaría. O quizá le han cogido el gusto a la carne humana.</p><p>Otros tienen el aspecto que cabría esperar, porque han caído en el tipo de comportamiento bestial y errático que el canibalismo puede provocar en quienes lo practican durante mucho tiempo.</p><p>Algunos forman parte de un asentamiento enloquecido de saqueadores que siempre busca más carne tierna, y otros se esconden a plena vista, fingiendo amistad y ofreciendo ayuda a los forasteros hasta que su presa baja la guardia. A algunos caníbales les gusta su presa cruda; otros disfrutan con preparaciones elaboradas.</p><p>Tanto si convertirse en devoradores de carne humana fue algo impuesto por las circunstancias como si nació de algún impulso secreto e inadaptado, los caníbales son peligrosos.</p><p><strong>Motivación:</strong> Ansia de carne humana</p><p><strong>Entorno:</strong> En zonas donde escasea la comida; solos o en grupos de entre cuatro y diez</p><p><strong>Salud:</strong> 12</p><p><strong>Daño que inflige:</strong> 3 puntos</p><p><strong>Movimiento:</strong> Corto</p><p><strong>Ajustes:</strong> Nivel 6 para engañar, persuadir, intimidar e interacción amistosa</p><p><strong>Combate:</strong> Los caníbales usan armas improvisadas, como cuerdas, patas de silla y trozos dentados de vidrio roto. Unos pocos caníbales con más recursos recurren a armas de fuego y rifles de largo alcance hasta que se quedan sin munición.</p><p>En cualquier grupo de cuatro o más caníbales, probablemente haya uno (que se revela como intromisión del DJ) que se ha limado los dientes y puede hacer un horrible ataque de mordisco una vez cada uno o dos minutos. Este ataque inflige daño y obliga al objetivo a tener éxito en una tirada de Defensa por Vigor. Si falla, el caníbal le arranca un trozo de un mordisco, y el objetivo queda aturdido y pierde su siguiente turno. Consulta la tabla de efectos del mordisco mutilador del caníbal.</p><p><strong>Efectos del mordisco mutilador del caníbal</strong></p><table><thead><tr><th>d6</th><th>Efecto</th></tr></thead><tbody><tr><td>1</td><td>La punta de la nariz</td></tr><tr><td>2</td><td>El meñique</td></tr><tr><td>3</td><td>Un trozo del antebrazo</td></tr><tr><td>4</td><td>Un trozo de la pierna</td></tr><tr><td>5</td><td>Una oreja; las tareas de percepción del objetivo que dependen del oído se obstaculizan hasta que se adapte</td></tr><tr><td>6</td><td>La garganta; el objetivo desciende un grado en el @UUID[Compendium.drsc-es-compendio-foundry.cypher-journals.JournalEntry.mgiS3RdzS6b5sIPJ.JournalEntryPage.Bp8D4zn2J0CsrqaP#registro-de-dano]{registro de daño} cada ronda hasta que un aliado tenga éxito en una tarea de curación de dificultad 5</td></tr></tbody></table><p><strong>Interacción:</strong> Un caníbal simpático y encantador puede seguir siéndolo indefinidamente, salvo que decida que un PJ es perfecto para la cena.</p><p><strong>Uso:</strong> Uno o más caníbales invitan a entrar a unos personajes que buscan un lugar donde dormir, esconderse o pasar la noche. Un grupo de saqueadores con el que los PJs deben negociar también resulta ser caníbal.</p><p><strong>Botín:</strong> Un caníbal tiene moneda equivalente a un objeto caro.</p>",
+    "settings": {
+      "general": {
+        "initiativeBonus": 0,
+        "hideArchive": false
+      },
+      "equipment": {
+        "ammo": {
+          "active": false
+        },
+        "attacks": {
+          "active": false
+        },
+        "armor": {
+          "active": false
+        },
+        "cyphers": {
+          "active": false,
+          "label": ""
+        },
+        "artifacts": {
+          "active": false,
+          "label": ""
+        },
+        "oddities": {
+          "active": false,
+          "label": ""
+        },
+        "materials": {
+          "active": false,
+          "label": ""
+        }
+      },
+      "skills": {},
+      "abilities": {}
+    },
+    "teen": {
+      "pools": {},
+      "basic": {},
+      "settings": {}
+    }
+  },
+  "ownership": {
+    "default": 0,
+    "N1n5f3sdQOJFmoJe": 3,
+    "yThCrv1jSfPXOC2U": 3
+  },
+  "prototypeToken": {
+    "name": "Caníbal",
+    "displayName": 50,
+    "actorLink": false,
+    "width": 1,
+    "height": 1,
+    "lockRotation": false,
+    "rotation": 0,
+    "alpha": 1,
+    "light": {
+      "alpha": 0.5,
+      "angle": 360,
+      "bright": 0,
+      "coloration": 1,
+      "dim": 0,
+      "luminosity": 0.5,
+      "saturation": 0,
+      "contrast": 0,
+      "shadows": 0,
+      "animation": {
+        "speed": 5,
+        "intensity": 5,
+        "reverse": false,
+        "type": null
+      },
+      "darkness": {
+        "min": 0,
+        "max": 1
+      },
+      "attenuation": 0.5,
+      "color": null,
+      "negative": false,
+      "priority": 0
+    },
+    "disposition": -1,
+    "displayBars": 40,
+    "bar1": {
+      "attribute": "pools.health"
+    },
+    "bar2": {
+      "attribute": "basic.level"
+    },
+    "flags": {},
+    "randomImg": false,
+    "texture": {
+      "src": "modules/drsc-es-compendio-foundry/img/tokens/humanoid_mundane.webp",
+      "scaleX": 1,
+      "scaleY": 1,
+      "offsetX": 0,
+      "offsetY": 0,
+      "rotation": 0,
+      "tint": "#ffffff",
+      "anchorX": 0.5,
+      "anchorY": 0.5,
+      "fit": "contain",
+      "alphaThreshold": 0.75
+    },
+    "sight": {
+      "angle": 360,
+      "enabled": false,
+      "range": 0,
+      "brightness": 1,
+      "visionMode": "basic",
+      "color": null,
+      "attenuation": 0.1,
+      "saturation": 0,
+      "contrast": 0
+    },
+    "detectionModes": [],
+    "appendNumber": false,
+    "prependAdjective": false,
+    "hexagonalShape": 0,
+    "occludable": {
+      "radius": 0
+    },
+    "ring": {
+      "enabled": false,
+      "colors": {
+        "ring": null,
+        "background": null
+      },
+      "effects": 1,
+      "subject": {
+        "scale": 1,
+        "texture": null
+      }
+    }
+  },
+  "_stats": {
+    "systemId": "cyphersystem",
+    "systemVersion": "2.11.1",
+    "coreVersion": "12.331",
+    "createdTime": 1683060491659,
+    "modifiedTime": 1725196366349,
+    "lastModifiedBy": "8a7UeBuE2Te4Qbf0",
+    "compendiumSource": "Compendium.drsc-es-compendio-foundry.npcs.IXoOu0XGctC51WFn",
+    "duplicateSource": null
+  },
+  "folder": null,
+  "sort": 4100000,
+  "_id": "KELagHiUJuYlgZw7",
+  "_key": "!actors!KELagHiUJuYlgZw7"
+}

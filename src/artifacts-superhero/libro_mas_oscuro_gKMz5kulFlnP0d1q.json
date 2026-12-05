@@ -1,0 +1,45 @@
+{
+  "name": "Libro Más Oscuro",
+  "type": "artifact",
+  "img": "systems/cyphersystem/icons/items/artifact.svg",
+  "system": {
+    "version": 2,
+    "description": "<p><strong>Nivel:</strong> 10</p><p><strong>Aspecto:</strong> Libro grande, encuadernado en metal</p><p><strong>Efecto:</strong> Creado por la entidad primordial que creó la magia maligna, el Libro Más Oscuro es un registro de todos los conjuros, maldiciones y rituales viles jamás realizados. Se sabe que incluye hechizos que crean hombres lobo, levantan un ejército de zombis, reviven un cadáver como vampiro, conjuran demonios y diablos, y liberan energía profana para diversos efectos. Alivia en tres grados cualquier tarea relacionada con el saber mágico. Incluso alguien no experto en magia puede abrirlo en una página al azar y leer el hechizo que hay en ella (el DJ determina el hechizo al azar tirando en la @UUID[Compendium.drsc-es-compendio-foundry.cypher-journals.JournalEntry.J1P18snvzJb8lmwH.JournalEntryPage.siMoMQEoibOPRUrl]{Tabla de Cyphers fantásticos}), que tiene efecto a nivel 10.</p><p>El Libro Más Oscuro es algo inteligente y puede esconder sus palabras de cualquiera que no quiera que lo lea. Puede requerir que una persona que lance un hechizo desde él tenga éxito en una tirada de Defensa por Intelecto de dificultad 6 o reciba 6 puntos de daño de Intelecto y descienda un grado en el registro de daño.</p><p>El libro es técnicamente indestructible; cualquier cosa lo suficientemente fuerte como para destruir un objeto de su nivel simplemente destruye una de sus páginas, y el libro no puede ser destruido mientras le quede al menos una página.</p><p><strong>Agotamiento:</strong> -</p>",
+    "archived": false,
+    "favorite": false,
+    "basic": {
+      "level": "10",
+      "depletion": "—",
+      "identified": true
+    },
+    "settings": {
+      "general": {
+        "nameUnidentified": ""
+      }
+    }
+  },
+  "effects": [],
+  "ownership": {
+    "default": 0,
+    "yThCrv1jSfPXOC2U": 3
+  },
+  "flags": {
+    "core": {
+      "sourceId": "Item.TKC7XsugRraWFd2P"
+    }
+  },
+  "_stats": {
+    "systemId": "cyphersystem",
+    "systemVersion": "2.5.0",
+    "coreVersion": "12.328",
+    "createdTime": 1682098595186,
+    "modifiedTime": 1682098858729,
+    "lastModifiedBy": "yThCrv1jSfPXOC2U",
+    "compendiumSource": "Item.TKC7XsugRraWFd2P",
+    "duplicateSource": null
+  },
+  "folder": null,
+  "sort": 0,
+  "_id": "gKMz5kulFlnP0d1q",
+  "_key": "!items!gKMz5kulFlnP0d1q"
+}

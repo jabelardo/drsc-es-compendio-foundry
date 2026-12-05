@@ -1,0 +1,41 @@
+{
+  "name": "Conduce como un maníaco",
+  "_id": "YYen8ArdZ4qlvq2n",
+  "folder": null,
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {},
+  "categories": [],
+  "_key": "!journal!YYen8ArdZ4qlvq2n",
+  "pages": [
+    {
+      "name": "Conduce como un maníaco",
+      "type": "text",
+      "_id": "ryVVnPDcoXWIqrkv",
+      "sort": 0,
+      "title": {
+        "show": true,
+        "level": 1
+      },
+      "image": {},
+      "text": {
+        "format": 1,
+        "content": "<p>@focus</p><p>@UUID[Compendium.drsc-es-compendio-foundry.cypher-journals.JournalEntry.HU5p27cbP2MeMvJY.JournalEntryPage.d7c2ADjsifyk9OVJ]{Conduce como un maníaco}</p><p>Ya sea haciendo equilibrios sobre dos ruedas, saltando sobre otro vehículo o conduciendo de frente hacia un automóvil enemigo que se aproxima, uno no piensa en los riesgos cuando está al volante.</p><blockquote><p>Alguien que conduce como un maníaco necesita acceso a un vehículo.</p></blockquote><p>@ability @Compendium[drsc-es-compendio-foundry.abilities.DCuOpij3sNomBe1a] @tier 1</p><p>@ability @Compendium[drsc-es-compendio-foundry.abilities.1fu5C9JHmORmWTR8] @tier 1</p><p>@ability @Compendium[drsc-es-compendio-foundry.abilities.lY7NaxsFxt1XZVk5] @tier 2</p><p>@ability @Compendium[drsc-es-compendio-foundry.abilities.HHcC89OKZACgLB8Y] @tier 2</p><p>Elige uno de:</p><p>@ability @Compendium[drsc-es-compendio-foundry.abilities.hQx9SoUhY6jzUeTW] @tier 3</p><p>@ability @Compendium[drsc-es-compendio-foundry.abilities.QH3l6ojVnasZm5U8] @tier 3</p><p>@ability @Compendium[drsc-es-compendio-foundry.abilities.EQXA8Gcwdc7dU8lw] @tier 4</p><p>@ability @Compendium[drsc-es-compendio-foundry.abilities.tuofJSTVjOEwRUem] @tier 4</p><p>@ability @Compendium[drsc-es-compendio-foundry.abilities.vVax9KyZ3U4Wpok8] @tier 5</p><p>Elige uno de:</p><p>@ability @Compendium[drsc-es-compendio-foundry.abilities.qKDngpAWNEzhdRj5] @tier 6</p><p>@ability @Compendium[drsc-es-compendio-foundry.abilities.58CLKxSLgaT6W6Cj] @tier 6</p>",
+        "markdown": ""
+      },
+      "video": {
+        "controls": true,
+        "volume": 0.5
+      },
+      "src": null,
+      "system": {},
+      "ownership": {
+        "default": -1
+      },
+      "flags": {},
+      "_key": "!journal.pages!YYen8ArdZ4qlvq2n.ryVVnPDcoXWIqrkv"
+    }
+  ]
+}

@@ -1,0 +1,63 @@
+{
+  "name": "Poder innato",
+  "type": "ability",
+  "img": "systems/cyphersystem/icons/items/ability.svg",
+  "system": {
+    "version": 2,
+    "description": "<p>Elige tu Reserva de Vigor o tu Reserva de Velocidad. Cuando gastes puntos para activar tus capacidades de rasgo, puedes gastar puntos de esta Reserva en lugar de tu Reserva de Intelecto (en cuyo caso utilizas tu Ventaja de Vigor o tu Ventaja de Velocidad en lugar de tu Ventaja de Intelecto, según corresponda). Capacitador</p>",
+    "archived": false,
+    "favorite": false,
+    "settings": {
+      "rollButton": {
+        "pool": "Pool",
+        "skill": "Practiced",
+        "assets": "0",
+        "effort1": "0",
+        "effort2": "0",
+        "effort3": "0",
+        "stepModifier": "eased",
+        "additionalSteps": 0,
+        "additionalCost": 0,
+        "damage": 0,
+        "damagePerLOE": 3,
+        "teen": "",
+        "bonus": 0,
+        "macroUuid": "",
+        "macroExecuteAsGM": false
+      },
+      "general": {
+        "sorting": "Ability",
+        "spellTier": "low",
+        "unmaskedForm": "Mask"
+      }
+    },
+    "basic": {
+      "cost": "0",
+      "pool": "Pool"
+    }
+  },
+  "effects": [],
+  "ownership": {
+    "default": 0,
+    "yThCrv1jSfPXOC2U": 3
+  },
+  "flags": {
+    "core": {
+      "sourceId": "Item.7Pu2bn67iFPxXXPh"
+    }
+  },
+  "_stats": {
+    "systemId": "cyphersystem",
+    "systemVersion": "2.3.0",
+    "coreVersion": "12.328",
+    "createdTime": 1676106188467,
+    "modifiedTime": 1676106203364,
+    "lastModifiedBy": "yThCrv1jSfPXOC2U",
+    "compendiumSource": "Item.7Pu2bn67iFPxXXPh",
+    "duplicateSource": null
+  },
+  "folder": null,
+  "sort": 0,
+  "_id": "95judMTwajJoxNfy",
+  "_key": "!items!95judMTwajJoxNfy"
+}

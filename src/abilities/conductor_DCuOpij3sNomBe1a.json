@@ -1,0 +1,63 @@
+{
+  "_id": "DCuOpij3sNomBe1a",
+  "name": "Conductor",
+  "type": "ability",
+  "img": "systems/cyphersystem/icons/items/ability.svg",
+  "effects": [],
+  "folder": null,
+  "sort": 0,
+  "flags": {
+    "core": {
+      "sourceId": "Compendium.drsc-es-compendio-foundry.abilities.DCuOpij3sNomBe1a"
+    }
+  },
+  "system": {
+    "version": 2,
+    "description": "<p>Eres competente en todas las tareas relacionadas con la conducción de un automóvil, camión o motocicleta, incluidas las tareas de reparación mecánica. Capacitador.</p><blockquote><p>La competencia en conducción da al personaje práctica en usar un vehículo como @UUID[Compendium.drsc-es-compendio-foundry.cypher-journals.JournalEntry.7Ihgd5WyQWeu13h3.JournalEntryPage.9Si2uMHchclN4kKG]{arma}. Si el vehículo se usa para atropellar a una víctima o embestir a un vehículo enemigo, trata una motocicleta como un arma media y un coche o un camión como un arma pesada.</p></blockquote>",
+    "archived": false,
+    "favorite": false,
+    "settings": {
+      "rollButton": {
+        "pool": "Pool",
+        "skill": "Practiced",
+        "assets": 0,
+        "effort1": 0,
+        "effort2": 0,
+        "effort3": 0,
+        "stepModifier": "eased",
+        "additionalSteps": 0,
+        "additionalCost": 0,
+        "damage": 0,
+        "damagePerLOE": 3,
+        "teen": "",
+        "bonus": 0,
+        "macroUuid": "",
+        "macroExecuteAsGM": false
+      },
+      "general": {
+        "sorting": "Ability",
+        "spellTier": "low",
+        "unmaskedForm": "Mask"
+      }
+    },
+    "basic": {
+      "cost": "0",
+      "pool": "Pool"
+    }
+  },
+  "ownership": {
+    "default": 0,
+    "k2TkElLx959B0lm5": 3
+  },
+  "_stats": {
+    "systemId": "cyphersystem",
+    "systemVersion": "2.0.0-a1",
+    "coreVersion": "12.328",
+    "createdTime": null,
+    "modifiedTime": 1664959716824,
+    "lastModifiedBy": "rLeavHPrdkq6xjNt",
+    "compendiumSource": "Compendium.drsc-es-compendio-foundry.abilities.DCuOpij3sNomBe1a",
+    "duplicateSource": null
+  },
+  "_key": "!items!DCuOpij3sNomBe1a"
+}

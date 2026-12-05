@@ -1,0 +1,44 @@
+{
+  "name": "Puerta en cualquier lugar",
+  "type": "cypher",
+  "img": "systems/cyphersystem/icons/items/cypher.svg",
+  "system": {
+    "version": 2,
+    "description": "<p><strong>Nivel:</strong> 1d6 + 3</p><p><strong>Aspecto</strong>: Tiza, bolígrafo, lápiz, pintalabios o rotulador</p><p><strong>Efecto:</strong> Crea una puerta a cualquier lugar. La puerta permanece durante un día y luego desaparece. Mientras la puerta exista, cualquier persona o cosa que pueda discernir la puerta puede utilizarla. Al borrar la línea dibujada, la puerta desaparece.</p>",
+    "archived": false,
+    "favorite": false,
+    "basic": {
+      "level": "1d6+3",
+      "type": [
+        2,
+        1
+      ],
+      "identified": true
+    },
+    "settings": {
+      "general": {
+        "nameUnidentified": ""
+      }
+    }
+  },
+  "effects": [],
+  "flags": {},
+  "_stats": {
+    "systemId": "cyphersystem",
+    "systemVersion": "3.0.0",
+    "coreVersion": "12.330",
+    "createdTime": 1685275777661,
+    "modifiedTime": 1723474150733,
+    "lastModifiedBy": "8a7UeBuE2Te4Qbf0",
+    "compendiumSource": null,
+    "duplicateSource": null
+  },
+  "_id": "IPB1SJosIOajOwJb",
+  "folder": null,
+  "sort": 0,
+  "ownership": {
+    "default": 0,
+    "yThCrv1jSfPXOC2U": 3
+  },
+  "_key": "!items!IPB1SJosIOajOwJb"
+}

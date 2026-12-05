@@ -1,0 +1,23 @@
+{
+  "name": "Vínculos de trasfondo",
+  "sorting": "a",
+  "folder": "bqY48XViS9p7gsoe",
+  "type": "RollTable",
+  "_id": "msIaT39hNVlursoR",
+  "sort": 100000,
+  "color": null,
+  "flags": {},
+  "_stats": {
+    "systemId": "cyphersystem",
+    "systemVersion": "2.6.2",
+    "coreVersion": "12.330",
+    "createdTime": null,
+    "modifiedTime": 1725028632153,
+    "lastModifiedBy": "8a7UeBuE2Te4Qbf0",
+    "compendiumSource": null,
+    "duplicateSource": null
+  },
+  "description": "",
+  "_key": "!folders!msIaT39hNVlursoR",
+  "img": null
+}

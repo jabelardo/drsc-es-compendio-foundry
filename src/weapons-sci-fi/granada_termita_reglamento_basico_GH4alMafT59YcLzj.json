@@ -1,0 +1,67 @@
+{
+  "name": "Granada, termita (reglamento básico)",
+  "type": "attack",
+  "img": "systems/cyphersystem/icons/items/attack.svg",
+  "effects": [],
+  "folder": "z5Ty4e2m8f8yhMuB",
+  "flags": {},
+  "system": {
+    "version": 2,
+    "description": "<p><span style=\"font-family: Signika, sans-serif\">Arma explosiva, inflige 5 puntos de daño en el radio inmediato.</span></p>",
+    "archived": false,
+    "favorite": false,
+    "settings": {
+      "rollButton": {
+        "pool": "Pool",
+        "skill": "Practiced",
+        "assets": "0",
+        "effort1": "0",
+        "effort2": "0",
+        "effort3": "0",
+        "stepModifier": "eased",
+        "additionalSteps": 0,
+        "additionalCost": 0,
+        "damage": 0,
+        "damagePerLOE": 3,
+        "teen": "",
+        "bonus": 0,
+        "macroUuid": "",
+        "macroExecuteAsGM": false
+      },
+      "general": {
+        "unmaskedForm": "Mask"
+      },
+      "linkedItems": {
+        "ability": "",
+        "attack": "",
+        "skill": ""
+      }
+    },
+    "basic": {
+      "type": "n/a",
+      "damage": 6,
+      "modifier": "eased",
+      "steps": 0,
+      "range": "",
+      "notes": "arma explosiva",
+      "skillRating": "Practiced"
+    }
+  },
+  "ownership": {
+    "default": 0,
+    "8a7UeBuE2Te4Qbf0": 3
+  },
+  "_stats": {
+    "compendiumSource": null,
+    "duplicateSource": null,
+    "coreVersion": "12.330",
+    "systemId": "cyphersystem",
+    "systemVersion": "3.0.0",
+    "createdTime": 1723478957731,
+    "modifiedTime": 1723478979749,
+    "lastModifiedBy": "8a7UeBuE2Te4Qbf0"
+  },
+  "_id": "GH4alMafT59YcLzj",
+  "sort": 0,
+  "_key": "!items!GH4alMafT59YcLzj"
+}

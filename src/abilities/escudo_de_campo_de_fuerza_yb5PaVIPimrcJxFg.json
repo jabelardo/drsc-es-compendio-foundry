@@ -1,0 +1,63 @@
+{
+  "_id": "yb5PaVIPimrcJxFg",
+  "name": "Escudo de campo de fuerza",
+  "type": "ability",
+  "img": "systems/cyphersystem/icons/items/ability.svg",
+  "effects": [],
+  "folder": null,
+  "sort": 0,
+  "flags": {
+    "core": {
+      "sourceId": "Compendium.drsc-es-compendio-foundry.abilities.yb5PaVIPimrcJxFg"
+    }
+  },
+  "system": {
+    "version": 2,
+    "description": "<p>Manifiesta un pequeño plano de fuerza pura, que adquiere forma de escudo con el más mínimo parpadeo de un pensamiento. Puedes desecharlo con la misma facilidad. Para utilizar el escudo de fuerza, debes sostenerlo en una de tus manos. Tienes práctica en utilizar tu escudo exótico en una mano como arma ligera de combate melé; sin embargo, si atacas con tu escudo y con un arma sostenida en la otra mano, ambos ataques se ven obstaculizados. Cuando estás inconsciente o dormido, el campo de fuerza se disipa. Capacitador. (Un escudo, incluido el producido por un campo de fuerza, proporciona un recurso a la tarea de Defensa por Velocidad de un personaje mientras se mantiene en una mano).</p>",
+    "archived": false,
+    "favorite": false,
+    "settings": {
+      "rollButton": {
+        "pool": "Pool",
+        "skill": "Practiced",
+        "assets": "0",
+        "effort1": "0",
+        "effort2": "0",
+        "effort3": "0",
+        "stepModifier": "eased",
+        "additionalSteps": 0,
+        "additionalCost": 0,
+        "damage": 0,
+        "damagePerLOE": 3,
+        "teen": "",
+        "bonus": 0,
+        "macroUuid": "",
+        "macroExecuteAsGM": false
+      },
+      "general": {
+        "sorting": "Ability",
+        "spellTier": "low",
+        "unmaskedForm": "Mask"
+      }
+    },
+    "basic": {
+      "cost": "0",
+      "pool": "Pool"
+    }
+  },
+  "ownership": {
+    "default": 0,
+    "k2TkElLx959B0lm5": 3
+  },
+  "_stats": {
+    "systemId": "cyphersystem",
+    "systemVersion": "2.1.0",
+    "coreVersion": "12.328",
+    "createdTime": null,
+    "modifiedTime": 1670335848601,
+    "lastModifiedBy": "yThCrv1jSfPXOC2U",
+    "compendiumSource": "Compendium.drsc-es-compendio-foundry.abilities.yb5PaVIPimrcJxFg",
+    "duplicateSource": null
+  },
+  "_key": "!items!yb5PaVIPimrcJxFg"
+}

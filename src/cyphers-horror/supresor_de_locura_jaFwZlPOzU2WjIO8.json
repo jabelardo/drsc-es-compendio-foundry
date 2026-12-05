@@ -1,0 +1,44 @@
+{
+  "name": "Supresor de locura",
+  "type": "cypher",
+  "img": "systems/cyphersystem/icons/items/cypher.svg",
+  "system": {
+    "version": 2,
+    "description": "<p><strong>Nivel:</strong> 1d6</p><p><strong>Aspecto:</strong> Dispositivo, inyección o píldora</p><p><strong>Efecto:</strong> Anula temporalmente la locura o un trastorno mental en una criatura (dos efectos de este tipo si el nivel de Cyphers es 6 o superior). Ejemplos de trastornos incluyen delirios, manías, compulsiones, fobias, psicopatía y esquizofrenia. La criatura pierde todos los síntomas negativos de su locura o trastorno mental durante un día. Cada día posterior, la criatura debe hacer una tirada de Defensa por Intelecto de nivel 1 para prolongar el efecto; fallar significa recaer. La tirada se obstaculiza un grado por cada día que haya pasado desde que se usó el Cypher.</p>",
+    "archived": false,
+    "favorite": false,
+    "basic": {
+      "level": "1d6",
+      "type": [
+        2,
+        1
+      ],
+      "identified": true
+    },
+    "settings": {
+      "general": {
+        "nameUnidentified": ""
+      }
+    }
+  },
+  "effects": [],
+  "flags": {},
+  "_stats": {
+    "systemId": "cyphersystem",
+    "systemVersion": "3.0.0",
+    "coreVersion": "12.330",
+    "createdTime": 1683654257162,
+    "modifiedTime": 1723472891154,
+    "lastModifiedBy": "8a7UeBuE2Te4Qbf0",
+    "compendiumSource": null,
+    "duplicateSource": null
+  },
+  "_id": "jaFwZlPOzU2WjIO8",
+  "folder": null,
+  "sort": 0,
+  "ownership": {
+    "default": 0,
+    "yThCrv1jSfPXOC2U": 3
+  },
+  "_key": "!items!jaFwZlPOzU2WjIO8"
+}

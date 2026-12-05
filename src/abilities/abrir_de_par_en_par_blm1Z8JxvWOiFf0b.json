@@ -1,0 +1,63 @@
+{
+  "_id": "blm1Z8JxvWOiFf0b",
+  "name": "Abrir de par en par",
+  "type": "ability",
+  "img": "systems/cyphersystem/icons/items/ability.svg",
+  "effects": [],
+  "folder": null,
+  "sort": 0,
+  "flags": {
+    "core": {
+      "sourceId": "Compendium.drsc-es-compendio-foundry.abilities.blm1Z8JxvWOiFf0b"
+    }
+  },
+  "system": {
+    "version": 2,
+    "description": "<p>Destruyes las defensas de una criatura a largo alcance. Cualquier defensa basada en energía que tenga (como un campo de fuerza o la capacidad de @UUID[Compendium.drsc-es-compendio-foundry.abilities.Item.59mslpID7ogppzMA]{Protección}) queda anulada por 1d6 + 1 rondas. Si la criatura no tiene defensas de energía, su Armadura se reduce en 2 por un minuto. Si no tiene defensas de energía o Armadura, los ataques contra ella se alivian por un minuto. Acción.</p><blockquote><p><strong>Nota del editor:</strong> @UUID[Compendium.drsc-es-compendio-foundry.abilities.Item.blm1Z8JxvWOiFf0b]{Abrir de par en par} sustituye a la capacidad Gambito de apertura del reglamento del Sistema Cypher de 2015.</p></blockquote>",
+    "archived": false,
+    "favorite": false,
+    "settings": {
+      "rollButton": {
+        "pool": "Pool",
+        "skill": "Practiced",
+        "assets": 0,
+        "effort1": 0,
+        "effort2": 0,
+        "effort3": 0,
+        "stepModifier": "eased",
+        "additionalSteps": 0,
+        "additionalCost": 0,
+        "damage": 0,
+        "damagePerLOE": 3,
+        "teen": "",
+        "bonus": 0,
+        "macroUuid": "",
+        "macroExecuteAsGM": false
+      },
+      "general": {
+        "sorting": "Ability",
+        "spellTier": "low",
+        "unmaskedForm": "Mask"
+      }
+    },
+    "basic": {
+      "cost": "4",
+      "pool": "Intellect"
+    }
+  },
+  "ownership": {
+    "default": 0,
+    "k2TkElLx959B0lm5": 3
+  },
+  "_stats": {
+    "systemId": "cyphersystem",
+    "systemVersion": "2.0.0-a1",
+    "coreVersion": "12.328",
+    "createdTime": null,
+    "modifiedTime": 1664959722745,
+    "lastModifiedBy": "rLeavHPrdkq6xjNt",
+    "compendiumSource": "Compendium.drsc-es-compendio-foundry.abilities.blm1Z8JxvWOiFf0b",
+    "duplicateSource": null
+  },
+  "_key": "!items!blm1Z8JxvWOiFf0b"
+}

@@ -1,0 +1,165 @@
+{
+  "folder": null,
+  "name": "Cucaracha brillante monstruosa",
+  "type": "npc",
+  "img": "modules/drsc-es-compendio-foundry/img/tokens/aberration.webp",
+  "system": {
+    "version": 3,
+    "basic": {
+      "level": 5
+    },
+    "pools": {
+      "health": {
+        "value": 15,
+        "max": 15
+      }
+    },
+    "combat": {
+      "damage": 7,
+      "armor": 2
+    },
+    "description": "",
+    "notes": "<p><span style=\"font-family: Signika, sans-serif\">Nivel 5, nivel 4 para Defensa por Velocidad; Armadura 2; su ataque de mandíbulas inflige 7 puntos de daño y obliga a consultar la tabla de Efectos de la cucaracha brillante.</span></p><h3>Efectos de la cucaracha brillante</h3><table class=\"roll-table\"><tbody><tr><td><p><strong>[[/r d6]]</strong></p></td><td><p><strong>Efecto</strong></p></td></tr><tr><td><p>1</p></td><td><p><em>Herida en la cabeza:</em> se obstaculizan las tareas de Defensa por Intelecto</p></td></tr><tr><td><p>2</p></td><td><p><em>Pierna herida:</em> se obstaculizan las tareas de Defensa por Velocidad</p></td></tr><tr><td><p>3</p></td><td><p><em>Herida en el vientre:</em> se obstaculizan las tareas de Defensa por Vigor</p></td></tr><tr><td><p>4</p></td><td><p><em>Escupitajo en el ojo:</em> se obstaculizan las tareas de percepción</p></td></tr><tr><td><p>5</p></td><td><p><em>Extremidad entumecida:</em> se obstaculizan las tareas físicas</p></td></tr><tr><td><p>6</p></td><td><p><em>Efecto radiactivo persistente:</em> consulta @UUID[Compendium.drsc-es-compendio-foundry.cypher-journals.JournalEntry.KA91wsmAhFpK0XmD.JournalEntryPage.xoYkxGqXWSREKmLt]{La radiación en el mundo real} y quizá @UUID[Compendium.drsc-es-compendio-foundry.cypher-journals.JournalEntry.KA91wsmAhFpK0XmD.JournalEntryPage.nWlGCiYryE0FygY7]{Mutaciones increíbles}, si tu partida tiene esos elementos fantásticos.<span class=\"Apple-converted-space\"> </span></p></td></tr></tbody></table>",
+    "settings": {
+      "general": {
+        "initiativeBonus": 0,
+        "hideArchive": false
+      },
+      "equipment": {
+        "ammo": {
+          "active": false
+        },
+        "attacks": {
+          "active": false
+        },
+        "armor": {
+          "active": false
+        },
+        "cyphers": {
+          "active": false,
+          "label": ""
+        },
+        "artifacts": {
+          "active": false,
+          "label": ""
+        },
+        "oddities": {
+          "active": false,
+          "label": ""
+        },
+        "materials": {
+          "active": false,
+          "label": ""
+        }
+      }
+    }
+  },
+  "prototypeToken": {
+    "name": "Cucaracha brillante monstruosa",
+    "displayName": 0,
+    "actorLink": false,
+    "appendNumber": false,
+    "prependAdjective": false,
+    "width": 1,
+    "height": 1,
+    "texture": {
+      "src": "modules/drsc-es-compendio-foundry/img/tokens/aberration.webp",
+      "anchorX": 0.5,
+      "anchorY": 0.5,
+      "offsetX": 0,
+      "offsetY": 0,
+      "fit": "contain",
+      "scaleX": 1,
+      "scaleY": 1,
+      "rotation": 0,
+      "tint": "#ffffff",
+      "alphaThreshold": 0.75
+    },
+    "hexagonalShape": 0,
+    "lockRotation": false,
+    "rotation": 0,
+    "alpha": 1,
+    "disposition": -1,
+    "displayBars": 0,
+    "bar1": {
+      "attribute": "pools.health"
+    },
+    "bar2": {
+      "attribute": "basic.level"
+    },
+    "light": {
+      "negative": false,
+      "priority": 0,
+      "alpha": 0.5,
+      "angle": 360,
+      "bright": 0,
+      "color": null,
+      "coloration": 1,
+      "dim": 0,
+      "attenuation": 0.5,
+      "luminosity": 0.5,
+      "saturation": 0,
+      "contrast": 0,
+      "shadows": 0,
+      "animation": {
+        "type": null,
+        "speed": 5,
+        "intensity": 5,
+        "reverse": false
+      },
+      "darkness": {
+        "min": 0,
+        "max": 1
+      }
+    },
+    "sight": {
+      "enabled": false,
+      "range": 0,
+      "angle": 360,
+      "visionMode": "basic",
+      "color": null,
+      "attenuation": 0.1,
+      "brightness": 0,
+      "saturation": 0,
+      "contrast": 0
+    },
+    "detectionModes": [],
+    "occludable": {
+      "radius": 0
+    },
+    "ring": {
+      "enabled": false,
+      "colors": {
+        "ring": null,
+        "background": null
+      },
+      "effects": 1,
+      "subject": {
+        "scale": 1,
+        "texture": null
+      }
+    },
+    "flags": {},
+    "randomImg": false
+  },
+  "items": [],
+  "effects": [],
+  "ownership": {
+    "default": 0,
+    "8a7UeBuE2Te4Qbf0": 3
+  },
+  "flags": {},
+  "_stats": {
+    "compendiumSource": null,
+    "duplicateSource": null,
+    "coreVersion": "12.331",
+    "systemId": "cyphersystem",
+    "systemVersion": "3.0.0",
+    "createdTime": 1725197440417,
+    "modifiedTime": 1725197440417,
+    "lastModifiedBy": "8a7UeBuE2Te4Qbf0"
+  },
+  "_id": "p2ilPXqs1yTMZq07",
+  "sort": 0,
+  "_key": "!actors!p2ilPXqs1yTMZq07"
+}

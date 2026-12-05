@@ -1,0 +1,63 @@
+{
+  "_id": "9p2RJYFo6s55F5Ha",
+  "name": "Defensor devoto",
+  "type": "ability",
+  "img": "systems/cyphersystem/icons/items/ability.svg",
+  "effects": [],
+  "folder": null,
+  "sort": 0,
+  "flags": {
+    "core": {
+      "sourceId": "Compendium.drsc-es-compendio-foundry.abilities.9p2RJYFo6s55F5Ha"
+    }
+  },
+  "system": {
+    "version": 2,
+    "description": "<p>Elige un personaje que puedas ver. Ese personaje se convierte en tu protegido. Eres competente en todas las tareas que impliquen encontrar, curar o proteger a ese personaje así como interactuar con él. Sólo puedes tener un pupilo a la vez. Acción para iniciar.</p>",
+    "archived": false,
+    "favorite": false,
+    "settings": {
+      "rollButton": {
+        "pool": "Pool",
+        "skill": "Practiced",
+        "assets": "0",
+        "effort1": "0",
+        "effort2": "0",
+        "effort3": "0",
+        "stepModifier": "eased",
+        "additionalSteps": 0,
+        "additionalCost": 0,
+        "damage": 0,
+        "damagePerLOE": 3,
+        "teen": "",
+        "bonus": 0,
+        "macroUuid": "",
+        "macroExecuteAsGM": false
+      },
+      "general": {
+        "sorting": "Ability",
+        "spellTier": "low",
+        "unmaskedForm": "Mask"
+      }
+    },
+    "basic": {
+      "cost": "2*",
+      "pool": "Might"
+    }
+  },
+  "ownership": {
+    "default": 0,
+    "k2TkElLx959B0lm5": 3
+  },
+  "_stats": {
+    "systemId": "cyphersystem",
+    "systemVersion": "3.0.0",
+    "coreVersion": "12.330",
+    "createdTime": null,
+    "modifiedTime": 1723381006428,
+    "lastModifiedBy": "8a7UeBuE2Te4Qbf0",
+    "compendiumSource": "Compendium.drsc-es-compendio-foundry.abilities.9p2RJYFo6s55F5Ha",
+    "duplicateSource": null
+  },
+  "_key": "!items!9p2RJYFo6s55F5Ha"
+}

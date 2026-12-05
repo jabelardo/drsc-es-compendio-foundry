@@ -1,0 +1,42 @@
+{
+  "type": "artifact",
+  "name": "Tatuaje del tiro certero",
+  "img": "systems/cyphersystem/icons/items/artifact.svg",
+  "system": {
+    "version": 2,
+    "description": "<p><strong>Nivel:</strong> 1d6</p><p><strong>Aspecto:</strong> Tatuaje de un proyectil, como una bala, una flecha o una lanza, hecho con tinta elaborada con sangre</p><p><strong>Efecto:</strong> Suma +1 al daño de todos los ataques a distancia con éxito del usuario que se hagan con armas físicas, como un arco, un arma de fuego o un cuchillo arrojadizo.</p><p><strong>Agotamiento:</strong> 1 en 1d10</p><blockquote><p>Como los artefactos de tatuaje son mágicos, pueden transferirse de la piel de una persona a la de otra. Por ejemplo, si un personaje mata a alguien que tiene un tatuaje que aún se puede usar, puede presionar su piel contra el tatuaje y este aparecerá en su cuerpo.</p></blockquote>",
+    "archived": false,
+    "favorite": false,
+    "basic": {
+      "level": "1d6",
+      "depletion": "1 en [[/r 1d10 # Depletion roll]]",
+      "identified": true
+    },
+    "settings": {
+      "general": {
+        "nameUnidentified": ""
+      }
+    }
+  },
+  "effects": [],
+  "folder": null,
+  "flags": {},
+  "_stats": {
+    "compendiumSource": null,
+    "duplicateSource": null,
+    "coreVersion": "12.331",
+    "systemId": "cyphersystem",
+    "systemVersion": "3.1.1",
+    "createdTime": 1728664313328,
+    "modifiedTime": 1728664313328,
+    "lastModifiedBy": "8a7UeBuE2Te4Qbf0"
+  },
+  "_id": "C0uLG1K2OekR3OW7",
+  "sort": 500000,
+  "ownership": {
+    "default": 0,
+    "Y5l4os2gH4UB8COB": 3,
+    "8a7UeBuE2Te4Qbf0": 3
+  },
+  "_key": "!items!C0uLG1K2OekR3OW7"
+}

@@ -1,0 +1,41 @@
+{
+  "name": "Elfo",
+  "_id": "nyvaFWk3a8uZOPMd",
+  "folder": null,
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {},
+  "categories": [],
+  "_key": "!journal!nyvaFWk3a8uZOPMd",
+  "pages": [
+    {
+      "name": "Elfo",
+      "type": "text",
+      "_id": "OXfTkE7DPph9RNdb",
+      "sort": 0,
+      "title": {
+        "show": true,
+        "level": 1
+      },
+      "image": {},
+      "text": {
+        "format": 1,
+        "content": "<p>@descriptor</p><p>@UUID[Compendium.drsc-es-compendio-foundry.cypher-journals.JournalEntry.cTUDJ0NHtBbsccEs.JournalEntryPage.Q7POefaHzHX1U0Dj#elfo-[elf]]{Elfo}</p><p>Rondan los bosques y los reinos naturales profundos, como lo ha hecho su pueblo durante milenios. Eres la flecha en la noche, la sombra en el claro y la risa en el viento. Como elfo, eres esbelto, rápido, elegante y longevo. Soportas la pena de vivir más allá de muchas vidas mortales con canciones, vino y una apreciación de las profundas bellezas de las cosas que crecen, especialmente los árboles, que pueden vivir incluso más tiempo que tú.</p><p>Obtienes las siguientes características:</p><p><strong>Ágil:</strong> +2 a tu Reserva de Velocidad.</p><p><strong>Larga vida:</strong> Tu vida natural (a menos que se acorte trágicamente) es de miles de años.</p><p><strong>Habilidad:</strong> Eres especialista en tareas relacionadas con la percepción.</p><p><strong>Habilidad:</strong> Tienes práctica en el uso de una variedad de arco de tu elección.</p><p><strong>Habilidad:</strong> Eres competente en las tareas de sigilo. En zonas de bosque natural, eres especialista en tareas de sigilo.</p><p><strong>Frágil:</strong> Cuando fallas una tirada de Defensa por Vigor para evitar el daño, recibes 1 punto de daño extra.</p><p><strong>Equipo adicional:</strong> Tienes un arco y un carcaj de flechas para acompañarlo.</p><p><strong>Vínculo con la aventura inicial:</strong> De la siguiente lista, elige cómo te involucraste en la primera aventura.</p><p>1. Antes de clavar una flecha a los intrusos del bosque, te enfrentaste a ellos y conociste a los PJs, que estaban en una importante búsqueda.</p><p>2. Tu corazón anhelaba llegar a costas más lejanas, y los PJs se ofrecieron a llevarte a nuevos lugares.</p><p>3. Tu casa fue quemada por extraños de otro lugar, y reuniste a los PJs en el camino mientras rastreabas a los villanos.</p><p>4. Se avecinaba una aventura y no querías quedarte atrás.</p><p>@speed +2</p>",
+        "markdown": ""
+      },
+      "video": {
+        "controls": true,
+        "volume": 0.5
+      },
+      "src": null,
+      "system": {},
+      "ownership": {
+        "default": -1
+      },
+      "flags": {},
+      "_key": "!journal.pages!nyvaFWk3a8uZOPMd.OXfTkE7DPph9RNdb"
+    }
+  ]
+}

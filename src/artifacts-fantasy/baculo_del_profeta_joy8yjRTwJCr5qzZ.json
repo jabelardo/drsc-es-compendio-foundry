@@ -1,0 +1,60 @@
+{
+  "name": "Báculo del profeta",
+  "type": "artifact",
+  "img": "systems/cyphersystem/icons/items/artifact.svg",
+  "effects": [],
+  "flags": {
+    "core": {
+      "sourceId": "Compendium.drsc-es-compendio-foundry.artifacts-fantasy.26CM5dCpoGp1wQGV"
+    }
+  },
+  "system": {
+    "version": 2,
+    "description": "<p><strong>Nivel:</strong> 1d6 + 2</p><p><strong>Aspecto:</strong> Báculo corto de madera</p><p><strong>Efecto:</strong> El báculo tiene tres habilidades, cada una de las cuales requiere una acción para activarse.</p><p><strong>Paso marítimo:</strong> Crea una ruta seca a través de una masa de agua. La ruta tiene aproximadamente 6 m [20 pies] de ancho, hasta 300 m [1.000 pies] de profundidad y es tan larga como la masa de agua. La ruta permanece abierta hasta cuatro horas, o el que la empuña puede colapsarla como acción.</p><p><strong>Forma de serpiente:</strong> El báculo se transforma en una serpiente venenosa cuyo nivel es igual al nivel del artefacto. La serpiente tiene un ataque de mordisco que inflige 6 puntos de daño, más 3 puntos adicionales de daño por Velocidad (ignora Armadura) durante tres rondas con una tirada fallida de Defensa por Vigor. La serpiente obedece las órdenes verbales del portador, pero no puede hacer nada que una serpiente normal no pudiera hacer.</p><p><strong>Agua de la piedra:</strong> Produce aproximadamente 38 litros [10 galones] de agua pura dentro del alcance inmediato, como si proviniera de un manantial natural en el suelo.</p><p><strong>Agotamiento:</strong> 1 en 1d20</p>",
+    "archived": false,
+    "favorite": false,
+    "basic": {
+      "level": "1d6+2",
+      "depletion": "1 en [[/r 1d20 # Depletion roll]]",
+      "identified": true
+    },
+    "settings": {
+      "general": {
+        "nameUnidentified": ""
+      }
+    },
+    "rollButton": {
+      "pool": "Pool",
+      "skill": "Practiced",
+      "assets": 0,
+      "effort1": 0,
+      "effort2": 0,
+      "effort3": 0,
+      "stepModifier": "eased",
+      "additionalSteps": 0,
+      "additionalCost": 0,
+      "damage": 0,
+      "damagePerLOE": 3,
+      "teen": "",
+      "bonus": 0
+    }
+  },
+  "_stats": {
+    "systemId": "cyphersystem",
+    "systemVersion": "2.3.0",
+    "coreVersion": "12.328",
+    "createdTime": 1676367597883,
+    "modifiedTime": 1676451419123,
+    "lastModifiedBy": "yThCrv1jSfPXOC2U",
+    "compendiumSource": "Compendium.drsc-es-compendio-foundry.artifacts-fantasy.26CM5dCpoGp1wQGV",
+    "duplicateSource": null
+  },
+  "folder": null,
+  "sort": 0,
+  "ownership": {
+    "default": 0,
+    "yThCrv1jSfPXOC2U": 3
+  },
+  "_id": "joy8yjRTwJCr5qzZ",
+  "_key": "!items!joy8yjRTwJCr5qzZ"
+}

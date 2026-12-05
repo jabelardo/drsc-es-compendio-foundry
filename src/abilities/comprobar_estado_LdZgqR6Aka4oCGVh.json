@@ -1,0 +1,60 @@
+{
+  "type": "ability",
+  "name": "Comprobar estado",
+  "img": "systems/cyphersystem/icons/items/ability.svg",
+  "system": {
+    "version": 2,
+    "description": "<p>Puedes contactar telepáticamente con hasta diez criaturas que conozcas, estén donde estén. Cada criatura debe estar dispuesta a comunicarse y ser capaz de hacerlo. Sabes al instante cuál es su estado actual (comiendo, conduciendo, durmiendo, enfadada, herida, bien, genial, asustada, preocupada, etc.), normalmente en forma de una frase corta o unas pocas palabras.</p><p>Estas criaturas no tienen que compartir nada que no quieran, ni siquiera reconocer que las has contactado, pero no pueden mentir a través de esta conexión. Por ejemplo, una persona podría hacerte saber que está disgustada, pero eso no significa que sepas por qué (está superando una ruptura reciente) ni qué está haciendo al respecto (beber para sobrellevarlo).</p><p>Tienes éxito automáticamente al usar esta capacidad; no hace falta tirar. Sólo tú recibes la información sobre el estado. Las demás personas afectadas por el hechizo no perciben el estado de las otras, ni saben a quién más estás comprobando.</p><p>Si gastas 5 puntos de Intelecto, puedes comprobar a veinte criaturas a la vez, y por cada punto de Intelecto que gastes por encima de eso, puedes comprobar a diez criaturas más. Acción.</p><blockquote><p>Comprobar estado funciona más o menos como consultar el estado de alguien en una red social; algunas versiones del hechizo transmiten la información sólo con emojis en lugar de palabras. Hay gente que se engancha a comprobar el estado de sus amigos, igual que la gente se engancha a desplazarse sin fin por las redes sociales.</p></blockquote>",
+    "archived": false,
+    "favorite": false,
+    "settings": {
+      "rollButton": {
+        "pool": "Pool",
+        "skill": "Practiced",
+        "assets": "0",
+        "effort1": "0",
+        "effort2": "0",
+        "effort3": "0",
+        "stepModifier": "eased",
+        "additionalSteps": 0,
+        "additionalCost": 0,
+        "damage": 0,
+        "damagePerLOE": 3,
+        "teen": "",
+        "bonus": 0,
+        "macroUuid": "",
+        "macroExecuteAsGM": false
+      },
+      "general": {
+        "sorting": "Ability",
+        "spellTier": "low",
+        "unmaskedForm": "Mask"
+      }
+    },
+    "basic": {
+      "cost": "0+",
+      "pool": "Intellect"
+    }
+  },
+  "effects": [],
+  "folder": null,
+  "flags": {},
+  "_stats": {
+    "compendiumSource": null,
+    "duplicateSource": null,
+    "coreVersion": "12.331",
+    "systemId": "cyphersystem",
+    "systemVersion": "3.1.1",
+    "createdTime": 1728663366998,
+    "modifiedTime": 1728663366998,
+    "lastModifiedBy": "8a7UeBuE2Te4Qbf0"
+  },
+  "_id": "LdZgqR6Aka4oCGVh",
+  "sort": 4800000,
+  "ownership": {
+    "default": 0,
+    "Y5l4os2gH4UB8COB": 3,
+    "8a7UeBuE2Te4Qbf0": 3
+  },
+  "_key": "!items!LdZgqR6Aka4oCGVh"
+}

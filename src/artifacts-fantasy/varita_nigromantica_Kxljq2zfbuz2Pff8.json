@@ -1,0 +1,60 @@
+{
+  "name": "Varita nigromántica",
+  "type": "artifact",
+  "img": "systems/cyphersystem/icons/items/artifact.svg",
+  "effects": [],
+  "flags": {
+    "core": {
+      "sourceId": "Compendium.drsc-es-compendio-foundry.artifacts-fantasy.yd4gAiKw2ruhy342"
+    }
+  },
+  "system": {
+    "version": 2,
+    "description": "<p><strong>Nivel:</strong> 1d6 + 4</p><p><strong>Aspecto:</strong> Varita de hueso tallada con runas</p><p><strong>Efecto:</strong> Esta varita emite un tenue haz de luz violeta pálida de corto alcance que sólo afecta a criaturas y materiales orgánicos. Los objetivos vivos alcanzados por el rayo descienden un grado en el registro de daño. Los objetivos orgánicos no vivos son probablemente destruidos.</p><p>Este dispositivo es un arma de disparo rápido y, por tanto, puede utilizarse con las habilidades @UUID[Compendium.drsc-es-compendio-foundry.abilities.Item.YIzrA5i8eBSPMFzj]{Rociada} o @UUID[Compendium.drsc-es-compendio-foundry.abilities.Item.WrJDw2X8JHcljjP4]{Ráfaga} que poseen algunos personajes, pero cada \"ronda de munición\" utilizada o cada objetivo adicional seleccionado requiere una tirada de agotamiento adicional.</p><p><strong>Agotamiento:</strong> 1 en 1d10</p>",
+    "archived": false,
+    "favorite": false,
+    "basic": {
+      "level": "1d6+4",
+      "depletion": "1 en [[/r 1d10 # Depletion roll]]",
+      "identified": true
+    },
+    "settings": {
+      "general": {
+        "nameUnidentified": ""
+      }
+    },
+    "rollButton": {
+      "pool": "Pool",
+      "skill": "Practiced",
+      "assets": 0,
+      "effort1": 0,
+      "effort2": 0,
+      "effort3": 0,
+      "stepModifier": "eased",
+      "additionalSteps": 0,
+      "additionalCost": 0,
+      "damage": 0,
+      "damagePerLOE": 3,
+      "teen": "",
+      "bonus": 0
+    }
+  },
+  "_stats": {
+    "systemId": "cyphersystem",
+    "systemVersion": "2.3.0",
+    "coreVersion": "12.328",
+    "createdTime": 1676367597899,
+    "modifiedTime": 1676451419018,
+    "lastModifiedBy": "yThCrv1jSfPXOC2U",
+    "compendiumSource": "Compendium.drsc-es-compendio-foundry.artifacts-fantasy.yd4gAiKw2ruhy342",
+    "duplicateSource": null
+  },
+  "folder": null,
+  "sort": 0,
+  "ownership": {
+    "default": 0,
+    "yThCrv1jSfPXOC2U": 3
+  },
+  "_id": "Kxljq2zfbuz2Pff8",
+  "_key": "!items!Kxljq2zfbuz2Pff8"
+}

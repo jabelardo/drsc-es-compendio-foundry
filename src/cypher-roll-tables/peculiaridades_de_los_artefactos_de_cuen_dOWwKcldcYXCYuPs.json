@@ -1,0 +1,353 @@
+{
+  "name": "Peculiaridades de los artefactos de cuentos de hadas",
+  "img": "icons/svg/d20-grey.svg",
+  "description": "",
+  "results": [
+    {
+      "type": "text",
+      "weight": 1,
+      "range": [
+        1,
+        1
+      ],
+      "drawn": false,
+      "documentCollection": "",
+      "_id": "gHpfWk4sz3Z8sjAx",
+      "text": "Cambia aleatoriamente el color de las armas, ropas y otros objetos que toca.",
+      "img": "icons/svg/d20-black.svg",
+      "documentId": null,
+      "flags": {},
+      "_key": "!tables.results!dOWwKcldcYXCYuPs.gHpfWk4sz3Z8sjAx"
+    },
+    {
+      "type": "text",
+      "weight": 1,
+      "range": [
+        2,
+        2
+      ],
+      "drawn": false,
+      "documentCollection": "",
+      "_id": "UURKwqvCylciBvHt",
+      "text": "Hace que algunos animales huyan de él y que otros se le acerquen.",
+      "img": "icons/svg/d20-black.svg",
+      "documentId": null,
+      "flags": {},
+      "_key": "!tables.results!dOWwKcldcYXCYuPs.UURKwqvCylciBvHt"
+    },
+    {
+      "type": "text",
+      "weight": 1,
+      "range": [
+        3,
+        3
+      ],
+      "drawn": false,
+      "documentCollection": "",
+      "_id": "oTn6SlU1psNJEJVH",
+      "text": "Los instrumentos musicales y el canto de los pájaros se apagan en su presencia.",
+      "img": "icons/svg/d20-black.svg",
+      "documentId": null,
+      "flags": {},
+      "_key": "!tables.results!dOWwKcldcYXCYuPs.oTn6SlU1psNJEJVH"
+    },
+    {
+      "type": "text",
+      "weight": 1,
+      "range": [
+        4,
+        4
+      ],
+      "drawn": false,
+      "documentCollection": "",
+      "_id": "tK3IERnnaqkzLNLc",
+      "text": "Le da a su portador un mayor sentido del olfato.",
+      "img": "icons/svg/d20-black.svg",
+      "documentId": null,
+      "flags": {},
+      "_key": "!tables.results!dOWwKcldcYXCYuPs.tK3IERnnaqkzLNLc"
+    },
+    {
+      "type": "text",
+      "weight": 1,
+      "range": [
+        5,
+        5
+      ],
+      "drawn": false,
+      "documentCollection": "",
+      "_id": "O4GggyQnHIdU0a7y",
+      "text": "Atrae a las abejas y a veces gotea miel.",
+      "img": "icons/svg/d20-black.svg",
+      "documentId": null,
+      "flags": {},
+      "_key": "!tables.results!dOWwKcldcYXCYuPs.O4GggyQnHIdU0a7y"
+    },
+    {
+      "type": "text",
+      "weight": 1,
+      "range": [
+        6,
+        6
+      ],
+      "drawn": false,
+      "documentCollection": "",
+      "_id": "LtkP5Jzdj2KRrSYt",
+      "text": "A veces se incendia al usarlo; la llamarada no causa daño, pero desprende calor y luz.",
+      "img": "icons/svg/d20-black.svg",
+      "documentId": null,
+      "flags": {},
+      "_key": "!tables.results!dOWwKcldcYXCYuPs.LtkP5Jzdj2KRrSYt"
+    },
+    {
+      "type": "text",
+      "weight": 1,
+      "range": [
+        7,
+        7
+      ],
+      "drawn": false,
+      "documentCollection": "",
+      "_id": "rsyb1LKunVGIGe46",
+      "text": "Produce un sarpullido, un tatuaje u otra marca en la piel del portador.",
+      "img": "icons/svg/d20-black.svg",
+      "documentId": null,
+      "flags": {},
+      "_key": "!tables.results!dOWwKcldcYXCYuPs.rsyb1LKunVGIGe46"
+    },
+    {
+      "type": "text",
+      "weight": 1,
+      "range": [
+        8,
+        8
+      ],
+      "drawn": false,
+      "documentCollection": "",
+      "_id": "x8iFNQbX7sFWymfo",
+      "text": "Hace que el portador camine unos dos centímetros por encima del suelo.",
+      "img": "icons/svg/d20-black.svg",
+      "documentId": null,
+      "flags": {},
+      "_key": "!tables.results!dOWwKcldcYXCYuPs.x8iFNQbX7sFWymfo"
+    },
+    {
+      "type": "text",
+      "weight": 1,
+      "range": [
+        9,
+        9
+      ],
+      "drawn": false,
+      "documentCollection": "",
+      "_id": "7q9HFu7plROgNzc2",
+      "text": "Silba música apropiada a lo que sucede a su alrededor, incluido un zumbido nasal cuando está aburrido.",
+      "img": "icons/svg/d20-black.svg",
+      "documentId": null,
+      "flags": {},
+      "_key": "!tables.results!dOWwKcldcYXCYuPs.7q9HFu7plROgNzc2"
+    },
+    {
+      "type": "text",
+      "weight": 1,
+      "range": [
+        10,
+        10
+      ],
+      "drawn": false,
+      "documentCollection": "",
+      "_id": "N5h0ZkXaT1LwUBYv",
+      "text": "A veces se mueve por voluntad propia, pero nunca cuando alguien lo está mirando.",
+      "img": "icons/svg/d20-black.svg",
+      "documentId": null,
+      "flags": {},
+      "_key": "!tables.results!dOWwKcldcYXCYuPs.N5h0ZkXaT1LwUBYv"
+    },
+    {
+      "type": "text",
+      "weight": 1,
+      "range": [
+        11,
+        11
+      ],
+      "drawn": false,
+      "documentCollection": "",
+      "_id": "peK9fBHbTPG4DKvs",
+      "text": "Habla constantemente de su antiguo dueño, al que ama u odia, según el día.",
+      "img": "icons/svg/d20-black.svg",
+      "documentId": null,
+      "flags": {},
+      "_key": "!tables.results!dOWwKcldcYXCYuPs.peK9fBHbTPG4DKvs"
+    },
+    {
+      "type": "text",
+      "weight": 1,
+      "range": [
+        12,
+        12
+      ],
+      "drawn": false,
+      "documentCollection": "",
+      "_id": "oL4JaXH2LjZn6iIn",
+      "text": "A todos los que están cerca les provoca sueños extraños y antinaturales.",
+      "img": "icons/svg/d20-black.svg",
+      "documentId": null,
+      "flags": {},
+      "_key": "!tables.results!dOWwKcldcYXCYuPs.oL4JaXH2LjZn6iIn"
+    },
+    {
+      "type": "text",
+      "weight": 1,
+      "range": [
+        13,
+        13
+      ],
+      "drawn": false,
+      "documentCollection": "",
+      "_id": "MKc8WZ4b6JcxRZNb",
+      "text": "Hace que el pelo del portador crezca más rápido de lo normal.",
+      "img": "icons/svg/d20-black.svg",
+      "documentId": null,
+      "flags": {},
+      "_key": "!tables.results!dOWwKcldcYXCYuPs.MKc8WZ4b6JcxRZNb"
+    },
+    {
+      "type": "text",
+      "weight": 1,
+      "range": [
+        14,
+        14
+      ],
+      "drawn": false,
+      "documentCollection": "",
+      "_id": "mzmHBlXaE1vuS3Jb",
+      "text": "Crea una nube sobre sí mismo constantemente. A veces la nube llueve.",
+      "img": "icons/svg/d20-black.svg",
+      "documentId": null,
+      "flags": {},
+      "_key": "!tables.results!dOWwKcldcYXCYuPs.mzmHBlXaE1vuS3Jb"
+    },
+    {
+      "type": "text",
+      "weight": 1,
+      "range": [
+        15,
+        15
+      ],
+      "drawn": false,
+      "documentCollection": "",
+      "_id": "siuuymrim45uUqIP",
+      "text": "Atrae a las criaturas feéricas, se use o no.",
+      "img": "icons/svg/d20-black.svg",
+      "documentId": null,
+      "flags": {},
+      "_key": "!tables.results!dOWwKcldcYXCYuPs.siuuymrim45uUqIP"
+    },
+    {
+      "type": "text",
+      "weight": 1,
+      "range": [
+        16,
+        16
+      ],
+      "drawn": false,
+      "documentCollection": "",
+      "_id": "BteW2cqKgXZ68aQC",
+      "text": "Se queja sin cesar si no se ha utilizado (o al menos no se le ha prestado atención, como limpiarlo) en al menos un día.",
+      "img": "icons/svg/d20-black.svg",
+      "documentId": null,
+      "flags": {},
+      "_key": "!tables.results!dOWwKcldcYXCYuPs.BteW2cqKgXZ68aQC"
+    },
+    {
+      "type": "text",
+      "weight": 1,
+      "range": [
+        17,
+        17
+      ],
+      "drawn": false,
+      "documentCollection": "",
+      "_id": "dx9fBfwH6y6ANyTY",
+      "text": "Emite remolinos y destellos de varios colores que forman figuras en el aire.",
+      "img": "icons/svg/d20-black.svg",
+      "documentId": null,
+      "flags": {},
+      "_key": "!tables.results!dOWwKcldcYXCYuPs.dx9fBfwH6y6ANyTY"
+    },
+    {
+      "type": "text",
+      "weight": 1,
+      "range": [
+        18,
+        18
+      ],
+      "drawn": false,
+      "documentCollection": "",
+      "_id": "J8MAK794wvHy4bbI",
+      "text": "Cambia ligeramente de aspecto según el estado de ánimo de su portador.",
+      "img": "icons/svg/d20-black.svg",
+      "documentId": null,
+      "flags": {},
+      "_key": "!tables.results!dOWwKcldcYXCYuPs.J8MAK794wvHy4bbI"
+    },
+    {
+      "type": "text",
+      "weight": 1,
+      "range": [
+        19,
+        19
+      ],
+      "drawn": false,
+      "documentCollection": "",
+      "_id": "TTLquSeTp3AqKaR4",
+      "text": "A veces señala el camino hacia algo interesante o útil.",
+      "img": "icons/svg/d20-black.svg",
+      "documentId": null,
+      "flags": {},
+      "_key": "!tables.results!dOWwKcldcYXCYuPs.TTLquSeTp3AqKaR4"
+    },
+    {
+      "type": "text",
+      "weight": 1,
+      "range": [
+        20,
+        20
+      ],
+      "drawn": false,
+      "documentCollection": "",
+      "_id": "WkFY2NNqlKCbLjjr",
+      "text": "Ocasionalmente se transforma en un artefacto completamente distinto de la noche a la mañana (incluyendo forma y función); este efecto dura hasta que el artefacto se utiliza en su nueva forma, tras lo cual vuelve a su estado original (o se agota).",
+      "img": "icons/svg/d20-black.svg",
+      "documentId": null,
+      "flags": {},
+      "_key": "!tables.results!dOWwKcldcYXCYuPs.WkFY2NNqlKCbLjjr"
+    }
+  ],
+  "formula": "1d20",
+  "replacement": true,
+  "displayRoll": true,
+  "ownership": {
+    "default": 0,
+    "yThCrv1jSfPXOC2U": 3
+  },
+  "flags": {
+    "core": {
+      "sourceId": "RollTable.bdJg7yh9WJaDvS5p"
+    }
+  },
+  "_stats": {
+    "systemId": "cyphersystem",
+    "systemVersion": "2.6.2",
+    "coreVersion": "12.328",
+    "createdTime": 1685297646218,
+    "modifiedTime": 1685560304457,
+    "lastModifiedBy": "7luxagQiisUFvSQn",
+    "compendiumSource": "RollTable.bdJg7yh9WJaDvS5p",
+    "duplicateSource": null
+  },
+  "folder": "0RS7WhapO2MR1n3V",
+  "sort": 100000,
+  "_id": "dOWwKcldcYXCYuPs",
+  "_key": "!tables!dOWwKcldcYXCYuPs"
+}

@@ -1,0 +1,189 @@
+{
+  "name": "Herramienta eléctrica, con cable o con batería",
+  "img": "icons/svg/d20-grey.svg",
+  "description": "<p>La herramienta adecuada para el trabajo proporciona un recurso en las tareas de reparación y fabricación.</p>",
+  "results": [
+    {
+      "type": "pack",
+      "documentCollection": "drsc-es-compendio-foundry.equipment-post-apocalyptic",
+      "weight": 1,
+      "range": [
+        1,
+        1
+      ],
+      "drawn": false,
+      "text": "Taladro, con cable o con batería",
+      "documentId": "KeEbcBvoif0JZvEp",
+      "img": "systems/cyphersystem/icons/items/equipment.svg",
+      "_id": "XtH1KYUkJwBUQUHn",
+      "flags": {},
+      "_key": "!tables.results!xn5ThbOOcctyrVqJ.XtH1KYUkJwBUQUHn"
+    },
+    {
+      "type": "pack",
+      "documentCollection": "drsc-es-compendio-foundry.equipment-post-apocalyptic",
+      "weight": 1,
+      "range": [
+        2,
+        2
+      ],
+      "drawn": false,
+      "text": "Ingletadora, con cable",
+      "documentId": "y8XeAKhsLCiucUDW",
+      "img": "systems/cyphersystem/icons/items/equipment.svg",
+      "_id": "9Xy6t1flP4SLG4l0",
+      "flags": {},
+      "_key": "!tables.results!xn5ThbOOcctyrVqJ.9Xy6t1flP4SLG4l0"
+    },
+    {
+      "type": "pack",
+      "documentCollection": "drsc-es-compendio-foundry.equipment-post-apocalyptic",
+      "weight": 1,
+      "range": [
+        3,
+        3
+      ],
+      "drawn": false,
+      "text": "Sierra circular, con cable",
+      "documentId": "0jH9keJ8ZvBx6YiL",
+      "img": "systems/cyphersystem/icons/items/equipment.svg",
+      "_id": "xrw41zS9WX9LqdER",
+      "flags": {},
+      "_key": "!tables.results!xn5ThbOOcctyrVqJ.xrw41zS9WX9LqdER"
+    },
+    {
+      "type": "pack",
+      "documentCollection": "drsc-es-compendio-foundry.equipment-post-apocalyptic",
+      "weight": 1,
+      "range": [
+        4,
+        4
+      ],
+      "drawn": false,
+      "text": "Sierra de mesa, de sobremesa",
+      "documentId": "6nnpQPUuuISgZRc8",
+      "img": "systems/cyphersystem/icons/items/equipment.svg",
+      "_id": "zo8RSBzXzm5NMTJd",
+      "flags": {},
+      "_key": "!tables.results!xn5ThbOOcctyrVqJ.zo8RSBzXzm5NMTJd"
+    },
+    {
+      "type": "pack",
+      "documentCollection": "drsc-es-compendio-foundry.equipment-post-apocalyptic",
+      "weight": 1,
+      "range": [
+        5,
+        5
+      ],
+      "drawn": false,
+      "text": "Equipo de soldadura",
+      "documentId": "sVbkU4EazTZOijg2",
+      "img": "systems/cyphersystem/icons/items/equipment.svg",
+      "_id": "2dLxGLUXGCPCH6xB",
+      "flags": {},
+      "_key": "!tables.results!xn5ThbOOcctyrVqJ.2dLxGLUXGCPCH6xB"
+    },
+    {
+      "type": "pack",
+      "documentCollection": "drsc-es-compendio-foundry.equipment-post-apocalyptic",
+      "weight": 1,
+      "range": [
+        6,
+        6
+      ],
+      "drawn": false,
+      "text": "Atornillador de impacto, con cable o con batería",
+      "documentId": "cbz06JeBPO4vugAd",
+      "img": "systems/cyphersystem/icons/items/equipment.svg",
+      "_id": "mhXR96hbizeKuosQ",
+      "flags": {},
+      "_key": "!tables.results!xn5ThbOOcctyrVqJ.mhXR96hbizeKuosQ"
+    },
+    {
+      "type": "pack",
+      "documentCollection": "drsc-es-compendio-foundry.equipment-post-apocalyptic",
+      "weight": 1,
+      "range": [
+        7,
+        7
+      ],
+      "drawn": false,
+      "text": "Motosierra, de gasolina, con cable o eléctrica",
+      "documentId": "XhEPw2F0C0h9xe3n",
+      "img": "systems/cyphersystem/icons/items/equipment.svg",
+      "_id": "4INMolrAWqE2EFj2",
+      "flags": {},
+      "_key": "!tables.results!xn5ThbOOcctyrVqJ.4INMolrAWqE2EFj2"
+    },
+    {
+      "type": "pack",
+      "documentCollection": "drsc-es-compendio-foundry.equipment-post-apocalyptic",
+      "weight": 1,
+      "range": [
+        8,
+        8
+      ],
+      "drawn": false,
+      "text": "Clavadora, con cable, con batería o neumática",
+      "documentId": "fekYsFbrljTUUY2s",
+      "img": "systems/cyphersystem/icons/items/equipment.svg",
+      "_id": "K9IiuKyoGSWOc17e",
+      "flags": {},
+      "_key": "!tables.results!xn5ThbOOcctyrVqJ.K9IiuKyoGSWOc17e"
+    },
+    {
+      "type": "pack",
+      "documentCollection": "drsc-es-compendio-foundry.equipment-post-apocalyptic",
+      "weight": 1,
+      "range": [
+        9,
+        9
+      ],
+      "drawn": false,
+      "text": "Compresor de aire",
+      "documentId": "vy6ObsHSVSSoks2O",
+      "img": "systems/cyphersystem/icons/items/equipment.svg",
+      "_id": "FBtdFS9ymp5JQgxZ",
+      "flags": {},
+      "_key": "!tables.results!xn5ThbOOcctyrVqJ.FBtdFS9ymp5JQgxZ"
+    },
+    {
+      "type": "pack",
+      "documentCollection": "drsc-es-compendio-foundry.equipment-post-apocalyptic",
+      "weight": 1,
+      "range": [
+        10,
+        10
+      ],
+      "drawn": false,
+      "text": "Pistola de calor, con cable o con batería",
+      "documentId": "Ujfb1S5gvAMs5IR5",
+      "img": "systems/cyphersystem/icons/items/equipment.svg",
+      "_id": "UCugMTU8CeZo6MzQ",
+      "flags": {},
+      "_key": "!tables.results!xn5ThbOOcctyrVqJ.UCugMTU8CeZo6MzQ"
+    }
+  ],
+  "replacement": true,
+  "displayRoll": true,
+  "folder": "the69YD0njIOc7cm",
+  "ownership": {
+    "default": 0,
+    "8a7UeBuE2Te4Qbf0": 3
+  },
+  "flags": {},
+  "_stats": {
+    "compendiumSource": null,
+    "duplicateSource": null,
+    "coreVersion": "12.330",
+    "systemId": "cyphersystem",
+    "systemVersion": "3.0.0",
+    "createdTime": 1723562684834,
+    "modifiedTime": 1723565249268,
+    "lastModifiedBy": "8a7UeBuE2Te4Qbf0"
+  },
+  "formula": "1d10",
+  "_id": "xn5ThbOOcctyrVqJ",
+  "sort": 1300000,
+  "_key": "!tables!xn5ThbOOcctyrVqJ"
+}

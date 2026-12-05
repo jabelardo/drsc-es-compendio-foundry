@@ -1,0 +1,44 @@
+{
+  "folder": "9KhWeMCONc74aWu5",
+  "name": "Herramienta útil",
+  "type": "cypher",
+  "img": "systems/cyphersystem/icons/items/cypher.svg",
+  "system": {
+    "version": 2,
+    "description": "<p><strong>Nivel:</strong> 1d6 + 1</p><p><strong>Efecto:</strong> Se obtiene uno de los siguientes objetos; tira al azar. Si el nivel del Cypher es 6 o superior, el personaje puede elegir qué objeto obtiene. La herramienta o herramientas adecuadas para el trabajo proporcionan un recurso en las tareas relacionadas.</p><table><thead><tr><th>d20</th><th>Herramienta</th></tr></thead><tbody><tr><td>1</td><td>Taladro manual</td></tr><tr><td>2</td><td>Martillo</td></tr><tr><td>3</td><td>Motosierra, de gasolina o eléctrica</td></tr><tr><td>4</td><td>Polipasto de palanca</td></tr><tr><td>5</td><td>Destornillador</td></tr><tr><td>6</td><td>Sierra</td></tr><tr><td>7</td><td>Alicates</td></tr><tr><td>8</td><td>Llave inglesa</td></tr><tr><td>9</td><td>Nivel</td></tr><tr><td>10</td><td>Cinta métrica</td></tr><tr><td>11</td><td>Palanca</td></tr><tr><td>12</td><td>Taladro eléctrico</td></tr><tr><td>13</td><td>Clavadora</td></tr><tr><td>14</td><td>Compresor de aire</td></tr><tr><td>15</td><td>Pistola de calor eléctrica</td></tr><tr><td>16</td><td>Tijeras</td></tr><tr><td>17</td><td>Prismáticos</td></tr><tr><td>18</td><td>Mechero</td></tr><tr><td>19</td><td>Abrelatas</td></tr><tr><td>20</td><td>Caja de rotuladores negros</td></tr></tbody></table>",
+    "archived": false,
+    "favorite": false,
+    "basic": {
+      "level": "1d6 + 1",
+      "type": [
+        1,
+        0
+      ],
+      "identified": true
+    },
+    "settings": {
+      "general": {
+        "nameUnidentified": ""
+      }
+    }
+  },
+  "effects": [],
+  "flags": {},
+  "_stats": {
+    "compendiumSource": null,
+    "duplicateSource": null,
+    "coreVersion": "12.331",
+    "systemId": "cyphersystem",
+    "systemVersion": "3.0.0",
+    "createdTime": 1725121493727,
+    "modifiedTime": 1725121493727,
+    "lastModifiedBy": "8a7UeBuE2Te4Qbf0"
+  },
+  "_id": "22ziTGFnJmplRzm3",
+  "sort": 0,
+  "ownership": {
+    "default": 0,
+    "8a7UeBuE2Te4Qbf0": 3
+  },
+  "_key": "!items!22ziTGFnJmplRzm3"
+}

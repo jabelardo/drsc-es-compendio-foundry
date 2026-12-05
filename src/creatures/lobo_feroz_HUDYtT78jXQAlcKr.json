@@ -1,0 +1,169 @@
+{
+  "name": "Lobo Feroz",
+  "type": "npc",
+  "img": "modules/drsc-es-compendio-foundry/img/tokens/magical-beast.webp",
+  "system": {
+    "version": 4,
+    "basic": {
+      "level": 8
+    },
+    "pools": {
+      "health": {
+        "value": 30,
+        "max": 30
+      }
+    },
+    "combat": {
+      "damage": 8,
+      "armor": 1
+    },
+    "description": "",
+    "notes": "<p>El Lobo Feroz (llámalo simplemente Lobo, porque es el único digno de ese título) es una bestia casi inmortal, que se mantiene viva gracias a las leyendas que giran a su alrededor, al flujo constante de cuentos aterradores. Antaño el acechador de los bosques, ahora acecha las calles y las ciudades, ya no se queda en las sombras, ya no se limita a cazar niñas y abuelas. A medida que su reputación ha crecido, también lo ha hecho su apetito. Tiene hambre. Se traga mundos. No será contenido.</p><p><strong>Motivación:</strong> Alimantación</p><p><strong>Entorno:</strong> Bosques, ciudades, detrás de ti</p><p><strong>Salud:</strong> 30</p><p><strong>Daño que inflige:</strong> 8 puntos</p><p><strong>Armadura:</strong> 1</p><p><strong>Movimiento:</strong> Largo</p><p><strong>Ajustes:</strong> Nivel 9 para cazar, buscar y escabullirse</p><p><strong>Combate:</strong> El mordisco del Lobo causa 8 puntos de daño. Además, tiene una variedad de habilidades que puede utilizar.</p><p><strong>Qué orejas más grandes tienes:</strong> Puede rastrear y oír a su presa hasta un kilómetro y medio de distancia [una milla]. El rastreo ignora todas las capacidades de ocultación, incluidas las mágicas.</p><p><strong>Qué ojos tan grandes tienes:</strong> Hipnotiza a sus víctimas durante dos rondas, convenciéndolas de que es un amigo y de que deben hacer lo que sugiere.</p><p><strong>Qué dientes tan grandes tienes:</strong> Se traga a su víctima entera, reteniéndola en su vientre. Es una tarea de Defensa por Velocidad o Vigor de nivel 8 para evitar ser devorado entero. Los personajes capturados pueden intentar liberarse, lo que requiere tres ataques con éxito.</p><p><strong>Soplaré y soplaré:</strong> Exhala y crea un viento tan fuerte que puede derribar enemigos, árboles e incluso casas. Inflige 6 puntos de daño a todo lo que se encuentre a larga distancia, y tumba la mayoría de las cosas. Una vez que el Lobo usa esta habilidad, no puede volver a usarla durante tres rondas.</p><p><strong>Interacción:</strong> A pesar de su hambre constante y su necesidad de tragarse el mundo, el Lobo es un aliado interesante (siempre que esté bien alimentado en ese momento), ya que es inteligente y astuto, y tiene innumerables trucos para moverse por el mundo.</p><p><strong>Uso:</strong> El Lobo Feroz es un gran personaje para introducir en un juego de cuentos moderno. Imagina su nueva iteración como una leyenda urbana, extendiéndose por internet.</p><blockquote><p><strong>Intromisión del DJ:</strong> El Lobo da un gran salto, derribando enemigos. El Lobo ya tiene a alguien tragado en su vientre, y esa persona pide ayuda desde la boca del Lobo.</p></blockquote>",
+    "settings": {
+      "general": {
+        "initiativeBonus": 0,
+        "hideArchive": false
+      },
+      "equipment": {
+        "ammo": {
+          "active": false
+        },
+        "attacks": {
+          "active": false
+        },
+        "armor": {
+          "active": false
+        },
+        "cyphers": {
+          "active": false,
+          "label": ""
+        },
+        "artifacts": {
+          "active": false,
+          "label": ""
+        },
+        "oddities": {
+          "active": false,
+          "label": ""
+        },
+        "materials": {
+          "active": false,
+          "label": ""
+        }
+      }
+    }
+  },
+  "prototypeToken": {
+    "name": "Lobo Feroz",
+    "displayName": 50,
+    "actorLink": true,
+    "texture": {
+      "src": "modules/drsc-es-compendio-foundry/img/tokens/magical-beast.webp",
+      "scaleX": 1,
+      "scaleY": 1,
+      "offsetX": 0,
+      "offsetY": 0,
+      "rotation": 0,
+      "tint": "#ffffff",
+      "anchorX": 0.5,
+      "anchorY": 0.5,
+      "fit": "contain",
+      "alphaThreshold": 0.75
+    },
+    "width": 1,
+    "height": 1,
+    "lockRotation": false,
+    "rotation": 0,
+    "alpha": 1,
+    "disposition": -1,
+    "displayBars": 20,
+    "bar1": {
+      "attribute": "pools.health"
+    },
+    "bar2": {
+      "attribute": "basic.level"
+    },
+    "light": {
+      "alpha": 0.5,
+      "angle": 360,
+      "bright": 0,
+      "color": null,
+      "coloration": 1,
+      "dim": 0,
+      "attenuation": 0.5,
+      "luminosity": 0.5,
+      "saturation": 0,
+      "contrast": 0,
+      "shadows": 0,
+      "animation": {
+        "type": null,
+        "speed": 5,
+        "intensity": 5,
+        "reverse": false
+      },
+      "darkness": {
+        "min": 0,
+        "max": 1
+      },
+      "negative": false,
+      "priority": 0
+    },
+    "sight": {
+      "enabled": false,
+      "range": 0,
+      "angle": 360,
+      "visionMode": "basic",
+      "color": null,
+      "attenuation": 0.1,
+      "brightness": 0,
+      "saturation": 0,
+      "contrast": 0
+    },
+    "detectionModes": [],
+    "flags": {
+      "barbrawl": {
+        "resourceBars": {}
+      }
+    },
+    "randomImg": false,
+    "appendNumber": false,
+    "prependAdjective": false,
+    "hexagonalShape": 0,
+    "occludable": {
+      "radius": 0
+    },
+    "ring": {
+      "enabled": false,
+      "colors": {
+        "ring": null,
+        "background": null
+      },
+      "effects": 1,
+      "subject": {
+        "scale": 1,
+        "texture": null
+      }
+    }
+  },
+  "items": [],
+  "effects": [],
+  "flags": {},
+  "_stats": {
+    "systemId": "cyphersystem",
+    "systemVersion": "2.11.1",
+    "coreVersion": "12.331",
+    "createdTime": 1685353282817,
+    "modifiedTime": 1744894285452,
+    "lastModifiedBy": "8a7UeBuE2Te4Qbf0",
+    "compendiumSource": null,
+    "duplicateSource": null
+  },
+  "_id": "HUDYtT78jXQAlcKr",
+  "folder": null,
+  "sort": 7400000,
+  "ownership": {
+    "default": 0,
+    "yThCrv1jSfPXOC2U": 3
+  },
+  "_key": "!actors!HUDYtT78jXQAlcKr"
+}

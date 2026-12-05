@@ -1,0 +1,44 @@
+{
+  "name": "Vela",
+  "type": "equipment",
+  "img": "systems/cyphersystem/icons/items/equipment.svg",
+  "system": {
+    "version": 2,
+    "description": "",
+    "archived": false,
+    "favorite": false,
+    "basic": {
+      "level": null,
+      "quantity": 1
+    },
+    "settings": {
+      "general": {
+        "sorting": "Equipment"
+      }
+    }
+  },
+  "effects": [],
+  "ownership": {
+    "default": 0,
+    "rLeavHPrdkq6xjNt": 3
+  },
+  "flags": {
+    "core": {
+      "sourceId": "Item.h24RKQ0qrMToFwKZ"
+    }
+  },
+  "_stats": {
+    "systemId": "cyphersystem",
+    "systemVersion": "2.0.0-b3",
+    "coreVersion": "12.330",
+    "createdTime": 1667122402872,
+    "modifiedTime": 1723555702864,
+    "lastModifiedBy": "8a7UeBuE2Te4Qbf0",
+    "compendiumSource": "Item.h24RKQ0qrMToFwKZ",
+    "duplicateSource": null
+  },
+  "folder": null,
+  "sort": 3700000,
+  "_id": "dmnJTSnJv4ZqQmVg",
+  "_key": "!items!dmnJTSnJv4ZqQmVg"
+}

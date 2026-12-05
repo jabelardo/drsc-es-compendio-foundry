@@ -1,0 +1,41 @@
+{
+  "name": "Tatúa hechizos en la piel",
+  "_id": "F3Iahtq2omKASx6H",
+  "folder": null,
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {},
+  "categories": [],
+  "_key": "!journal!F3Iahtq2omKASx6H",
+  "pages": [
+    {
+      "name": "Tatúa hechizos en la piel",
+      "type": "text",
+      "_id": "Nm8OpvkuhSILKGoo",
+      "sort": 0,
+      "title": {
+        "show": true,
+        "level": 1
+      },
+      "image": {},
+      "text": {
+        "format": 1,
+        "content": "<p>@focus</p><p>@UUID[Compendium.drsc-es-compendio-foundry.cypher-journals.JournalEntry.HU5p27cbP2MeMvJY.JournalEntryPage.K6oVKFdXMoBousk6]{Tatúa hechizos en la piel}</p><p>Tu herencia encantada está grabada en ti. Estudiar fórmulas extrañas, runas místicas y glifos mágicos para aprender hechizos es una cosa. Hacer que los hechizos formen realmente parte de ti es otra, y eso es exactamente lo que haces cuando aplicas tintas mágicas para crear intrincados tatuajes de hechizos por todo tu cuerpo. Cada tatuaje que te inscribes no es un simple diseño, sino la piedra angular de un hechizo, que te da la capacidad de lanzarlo. Como tus tatuajes son mágicos, puedes seguir añadiendo más a los que ya tienes sin estropear los diseños, lo que permite que tu dominio de la magia crezca. Sueles llevar ropa que deja al descubierto los brazos y quizá otras partes del cuerpo para mostrar tus tatuajes, de modo que los demás sepan que eres un lanzador de hechizos.</p><p><strong>Preparar tatuajes de hechizos:</strong> Aprendes dos capacidades (hechizos) en cada rango de este rasgo, y cada una se convierte en un tatuaje en tu cuerpo. Sin embargo, de los hechizos de cada rango sólo puedes tener uno de los dos preparado (disponible para lanzarlo) en cada momento, y el otro es sólo un diseño interesante hasta que cambies el hechizo preparado de ese rango. Para cambiar un hechizo preparado, inmediatamente después de usar una tirada de recuperación de una hora o de diez horas, debes pasar un minuto meditando, tras lo cual puedes intercambiar un hechizo preparado.</p><p><strong>Equipo adicional:</strong> Tinta especial, una aguja de tatuar y una tablilla de arcilla, piedra o madera marcada con glifos extraños.</p><p><strong>Conexión:</strong> Elige una de las siguientes, o una de las @UUID[Compendium.drsc-es-compendio-foundry.cypher-journals.JournalEntry.HU5p27cbP2MeMvJY.JournalEntryPage.j3jT3E4N9w3FCeaw]{conexiones del rasgo}.</p><p>1. Elige a otro PJ. Una vez rompió una botella de una de tus tintas mágicas de tatuar. Depende de ti si lo has perdonado o no.</p><p>2. Elige a otro PJ. Crees que podría aprender tu magia de tatuajes y te gustaría enseñársela. Puede que le interese aprenderla o no.</p><p>3. Elige a otro PJ. Cada vez que preparas tus hechizos del día, este personaje siente un leve dolor en el lugar de su cuerpo en el que tú tienes el tatuaje correspondiente.</p><p>4. Elige a otro PJ. Este personaje te pidió que le hicieras un tatuaje, y se lo hiciste. Por algún motivo, ahora siempre percibes en qué dirección y a qué distancia de ti se encuentra.</p><p>Elige uno de:</p><p>@ability @Compendium[drsc-es-compendio-foundry.abilities.Sg5WeSF04CYNEecl] @tier 1</p><p>@ability @Compendium[drsc-es-compendio-foundry.abilities.BR8d3tiXI2mq55Eb] @tier 1</p><p>Elige uno de:</p><p>@ability @Compendium[drsc-es-compendio-foundry.abilities.K1SkUi7hceFfkrqB] @tier 2</p><p>@ability @Compendium[drsc-es-compendio-foundry.abilities.gPUPFHkwbZHYLtRB] @tier 2</p><p>Elige uno de:</p><p>@ability @Compendium[drsc-es-compendio-foundry.abilities.t83oYxQRuO2u2zx4] @tier 3</p><p>@ability @Compendium[drsc-es-compendio-foundry.abilities.0sjdWfsX1KkCQpOO] @tier 3</p><p>@ability @Compendium[drsc-es-compendio-foundry.abilities.cqzyNCPYVEWtucLe] @tier 3</p><p>Elige uno de:</p><p>@ability @Compendium[drsc-es-compendio-foundry.abilities.XR8WeRW3OlbCIjlJ] @tier 4</p><p>@ability @Compendium[drsc-es-compendio-foundry.abilities.bWyy7NPe3YlN49WG] @tier 4</p><p>Elige uno de:</p><p>@ability @Compendium[drsc-es-compendio-foundry.abilities.asABBkIqO5MSTxQ0] @tier 5</p><p>@ability @Compendium[drsc-es-compendio-foundry.abilities.ZK9Ruc53rKBqU93i] @tier 5</p><p>Elige uno de:</p><p>@ability @Compendium[drsc-es-compendio-foundry.abilities.P3Ha3GoJlM8EHf5j] @tier 6</p><p>@ability @Compendium[drsc-es-compendio-foundry.abilities.WuTHj3vhgaSnzX39] @tier 6</p><p>@ability @Compendium[drsc-es-compendio-foundry.abilities.LnZkUlKUuuD7iW3P] @tier 6</p>",
+        "markdown": ""
+      },
+      "video": {
+        "controls": true,
+        "volume": 0.5
+      },
+      "src": null,
+      "system": {},
+      "ownership": {
+        "default": -1
+      },
+      "flags": {},
+      "_key": "!journal.pages!F3Iahtq2omKASx6H.Nm8OpvkuhSILKGoo"
+    }
+  ]
+}

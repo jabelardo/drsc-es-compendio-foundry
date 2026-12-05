@@ -1,0 +1,169 @@
+{
+  "name": "Momia",
+  "type": "npc",
+  "img": "modules/drsc-es-compendio-foundry/img/tokens/undead_oblivious.webp",
+  "system": {
+    "version": 4,
+    "basic": {
+      "level": 6
+    },
+    "pools": {
+      "health": {
+        "value": 24,
+        "max": 24
+      }
+    },
+    "combat": {
+      "damage": 7,
+      "armor": 2
+    },
+    "description": "",
+    "notes": "<p>Las momias son no muertos inteligentes, normalmente miembros de la realeza o del sacerdocio, que se levantan de sus tumbas para destruir a aquellos que perturbaron su descanso. Muchos buscan deshacer agravios contra ellos de épocas pasadas o restablecerse en sus antiguos altos rangos.</p><p><strong>Motivos:</strong> Venganza, amor, poder</p><p><strong>Entorno:</strong> Regiones donde la momificación era común</p><p><strong>Salud:</strong> 24</p><p><strong>Daño que inflige:</strong> 7 puntos</p><p><strong>Armadura:</strong> 2</p><p><strong>Movimiento:</strong> Corto</p><p><strong>Ajustes:</strong> Nivel 8 para trepar, sigilo, historia antigua y religión antigua</p><p><strong>Combate:</strong> Las momias son fuertes, capaces de levantar a un humano adulto con una mano y lanzarlo a través de una habitación. Atacan con armas que fueron enterradas con ellas o usan sus puños. Una momia suele tener una o más de las siguientes habilidades:</p><p><strong>Maldición:</strong> Cualquiera que perturbe la tumba de una momia debe hacer una tirada de Defensa por Intelecto o queda maldito, lo que obstaculiza sus acciones en dos grados (para siempre, o hasta que se cure).</p><p><strong>Enfermedad:</strong> Los ataques de la momia portan una enfermedad purefaciente. El objetivo debe hacer una tirada de Defensa por Vigor de nivel 5 cada doce horas o recibir 5 puntos de daño ambiental.</p><p><strong>Apariencia realista:</strong> Una momia puede reparar su cuerpo para adoptar una apariencia totalmente humana. Esto suele requerir tiempo y la carne de varias personas, a menudo las que la despertaron.</p><p><strong>Magia:</strong> Una vez por hora, la momia puede lanzar un hechizo de la capacidad de personaje @UUID[Compendium.drsc-es-compendio-foundry.abilities.Item.l0OFjk5XVGV5LzP1]{Deseo menor}.</p><p><strong>Súbdito:</strong> Anima hasta cuatro cuerpos momificados como momias menores o esqueletos sin mente (dependiendo de lo bien conservados que estén los cuerpos), con una duración de un día.</p><blockquote><p><strong>Momia menor:</strong> nivel 3, nivel 4 para trepar y sigilo; salud 12; Armadura 1</p></blockquote><p><strong>Enjambre:</strong> Invoca un enjambre de bichos (normalmente escarabajos o escorpiones) para atacar a un enemigo u oscurecer la visión.</p><blockquote><p><strong>Enjambre de bichos:</strong> nivel 3</p></blockquote><p><strong>Interacción:</strong> Las momias quieren destruir a cualquiera que perturbe sus lugares de sepultura. Las momias ambiciosas pueden elegir a seres vivos para que sean sus espías y sirvientes, sobornándolos con tesoros funerarios o amenazándolos para que se sometan.</p><p><strong>Uso:</strong> Los aldeanos susurran que se ha abierto una tumba y que la maldición de una momia abatirá a cualquiera que se interponga en el camino de la criatura.</p><p><strong>Botín:</strong> Las momias suelen tener tesoros equivalentes a tres o cuatro objetos caros y quizás un puñado de Cyphers mágicos manifiestos o incluso un artefacto mágico.</p><blockquote><p><strong>Intromisión del DJ:</strong> Una momia agonizante pronuncia una maldición sobre aquellos que la mataron, obstaculizando todas sus acciones en dos grados (para siempre, o hasta que se cure).</p></blockquote><p>Lo que se había ignorado como una falsificación o un accesorio resulta ser una momia real y ataca a un personaje.</p>",
+    "settings": {
+      "general": {
+        "initiativeBonus": 0,
+        "hideArchive": false
+      },
+      "equipment": {
+        "ammo": {
+          "active": false
+        },
+        "attacks": {
+          "active": false
+        },
+        "armor": {
+          "active": false
+        },
+        "cyphers": {
+          "active": false,
+          "label": ""
+        },
+        "artifacts": {
+          "active": false,
+          "label": ""
+        },
+        "oddities": {
+          "active": false,
+          "label": ""
+        },
+        "materials": {
+          "active": false,
+          "label": ""
+        }
+      }
+    }
+  },
+  "prototypeToken": {
+    "name": "Momia",
+    "displayName": 50,
+    "actorLink": false,
+    "texture": {
+      "src": "modules/drsc-es-compendio-foundry/img/tokens/undead_oblivious.webp",
+      "scaleX": 1,
+      "scaleY": 1,
+      "offsetX": 0,
+      "offsetY": 0,
+      "rotation": 0,
+      "tint": "#ffffff",
+      "anchorX": 0.5,
+      "anchorY": 0.5,
+      "fit": "contain",
+      "alphaThreshold": 0.75
+    },
+    "width": 1,
+    "height": 1,
+    "lockRotation": false,
+    "rotation": 0,
+    "alpha": 1,
+    "disposition": -1,
+    "displayBars": 40,
+    "bar1": {
+      "attribute": "pools.health"
+    },
+    "bar2": {
+      "attribute": "basic.level"
+    },
+    "light": {
+      "alpha": 0.5,
+      "angle": 360,
+      "bright": 0,
+      "color": null,
+      "coloration": 1,
+      "dim": 0,
+      "attenuation": 0.5,
+      "luminosity": 0.5,
+      "saturation": 0,
+      "contrast": 0,
+      "shadows": 0,
+      "animation": {
+        "type": null,
+        "speed": 5,
+        "intensity": 5,
+        "reverse": false
+      },
+      "darkness": {
+        "min": 0,
+        "max": 1
+      },
+      "negative": false,
+      "priority": 0
+    },
+    "sight": {
+      "enabled": false,
+      "range": 0,
+      "angle": 360,
+      "visionMode": "basic",
+      "color": null,
+      "attenuation": 0.1,
+      "brightness": 0,
+      "saturation": 0,
+      "contrast": 0
+    },
+    "detectionModes": [],
+    "flags": {},
+    "randomImg": false,
+    "appendNumber": false,
+    "prependAdjective": false,
+    "hexagonalShape": 0,
+    "occludable": {
+      "radius": 0
+    },
+    "ring": {
+      "enabled": false,
+      "colors": {
+        "ring": null,
+        "background": null
+      },
+      "effects": 1,
+      "subject": {
+        "scale": 1,
+        "texture": null
+      }
+    }
+  },
+  "items": [],
+  "effects": [],
+  "ownership": {
+    "default": 0,
+    "yThCrv1jSfPXOC2U": 3
+  },
+  "flags": {
+    "core": {
+      "sourceId": "Actor.gY2xwcZwIdCsVqw4"
+    }
+  },
+  "_stats": {
+    "systemId": "cyphersystem",
+    "systemVersion": "2.11.1",
+    "coreVersion": "12.331",
+    "createdTime": 1676298921198,
+    "modifiedTime": 1725196366349,
+    "lastModifiedBy": "8a7UeBuE2Te4Qbf0",
+    "compendiumSource": "Actor.gY2xwcZwIdCsVqw4",
+    "duplicateSource": null
+  },
+  "folder": null,
+  "sort": 2400000,
+  "_id": "DlshaVJJasPKCuWz",
+  "_key": "!actors!DlshaVJJasPKCuWz"
+}

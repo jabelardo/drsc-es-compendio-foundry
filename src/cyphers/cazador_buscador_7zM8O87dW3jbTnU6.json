@@ -1,0 +1,59 @@
+{
+  "name": "Cazador/buscador",
+  "type": "cypher",
+  "img": "systems/cyphersystem/icons/items/cypher.svg",
+  "effects": [],
+  "folder": null,
+  "sort": 0,
+  "flags": {},
+  "_id": "7zM8O87dW3jbTnU6",
+  "system": {
+    "version": 2,
+    "description": "<p><strong>Nivel:</strong> 1d6</p><p><strong>Efecto:</strong> Con un movimiento de largo alcance, este misil inteligente rastrea y ataca a un objetivo específico (el cual debe estar a la vista cuando se selecciona). Si falla, sigue atacando una vez más por nivel del Cypher hasta que acierte. Por ejemplo, un Cazador/buscador de nivel 4 atacará un máximo de cinco veces. Tira un d100 para determinar el tipo de ataque.</p><table><thead></thead><tbody><tr><td>01-50</td><td>Inflige 8 puntos de daño.</td></tr><tr><td>51-80</td><td>Lleva una aguja envenenada que inflige 3 puntos de daño más veneno.</td></tr><tr><td>81-90</td><td>Explota, infligiendo 6 puntos de daño a todos los que estén dentro del alcance inmediato.</td></tr><tr><td>91-95</td><td>Da una descarga de 4 puntos de daño eléctrico y aturde durante una ronda por nivel del Cypher.</td></tr><tr><td>96-00</td><td>Cubre al objetivo con una sustancia pegajosa que se endurece de inmediato, manteniéndolo sujeto hasta que se libere con una acción de Vigor (dificultad igual al nivel del Cypher + 2).</td></tr></tbody></table>",
+    "archived": false,
+    "favorite": false,
+    "basic": {
+      "level": "1d6",
+      "type": [
+        2,
+        0
+      ],
+      "identified": true
+    },
+    "settings": {
+      "general": {
+        "nameUnidentified": ""
+      }
+    },
+    "rollButton": {
+      "pool": "Pool",
+      "skill": "Practiced",
+      "assets": 0,
+      "effort1": 0,
+      "effort2": 0,
+      "effort3": 0,
+      "stepModifier": "eased",
+      "additionalSteps": 0,
+      "additionalCost": 0,
+      "damage": 0,
+      "damagePerLOE": 3,
+      "teen": "",
+      "bonus": 0
+    }
+  },
+  "ownership": {
+    "default": 0,
+    "k2TkElLx959B0lm5": 3
+  },
+  "_stats": {
+    "systemId": "cyphersystem",
+    "systemVersion": "3.0.0",
+    "coreVersion": "12.330",
+    "createdTime": null,
+    "modifiedTime": 1723472383508,
+    "lastModifiedBy": "8a7UeBuE2Te4Qbf0",
+    "compendiumSource": null,
+    "duplicateSource": null
+  },
+  "_key": "!items!7zM8O87dW3jbTnU6"
+}

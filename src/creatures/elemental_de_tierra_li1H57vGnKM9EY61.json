@@ -1,0 +1,172 @@
+{
+  "_id": "li1H57vGnKM9EY61",
+  "name": "Elemental de tierra",
+  "type": "npc",
+  "img": "modules/drsc-es-compendio-foundry/img/tokens/elemental_earth.webp",
+  "items": [],
+  "effects": [],
+  "folder": null,
+  "sort": 14100000,
+  "flags": {},
+  "system": {
+    "version": 4,
+    "basic": {
+      "level": 5
+    },
+    "pools": {
+      "health": {
+        "value": 30,
+        "max": 30
+      }
+    },
+    "combat": {
+      "damage": 6,
+      "armor": 3
+    },
+    "description": "",
+    "notes": "<p>Una excavación, la caída de un meteorito, un terremoto que aún tiembla... todos estos acontecimientos pueden convocar a un elemental de tierra para que tome forma y expanda aún más la destrucción.</p><p><strong>Motivación:</strong> Desmenuzar y romper, reducir las cosas a la tierra</p><p><strong>Entorno:</strong> Cualquier lugar sólido o de tierra</p><p><strong>Salud:</strong> 30</p><p><strong>Daño que inflige:</strong> 6 puntos</p><p><strong>Armadura:</strong> 3</p><p><strong>Movimiento:</strong> Inmediato; corto cuando se entierra</p><p><strong>Combate:</strong> Los elementales de tierra golpean a los enemigos con sus pesados puños. También pueden crear terremotos (no más de una vez cada dos rondas) que afectan al suelo a corto alcance. Las criaturas que se encuentran en la zona caen al suelo y reciben 5 puntos de daño si fallan la tirada de Defensa por Vigor.</p><p>Un elemental de tierra es vulnerable al agua. Cualquier daño que reciba mientras esté empapado o parado en agua ignora su Armadura.</p><p><strong>Interacción:</strong> Aunque son taciturnos y tardan en responder si se encuentran como piedra inmóvil, los elementales de tierra son inteligentes. Los que son invocados con un hechizo tienen un 5% de posibilidades de romper el geas y volverse contra su invocador.</p><p><strong>Uso:</strong> Se han descubierto extraños monolitos articulados en lo alto de las montañas alrededor de un santuario que contiene un antiguo tesoro. Un mercader quiere que alguien los investigue para saber si son una trampa. Mas los monolitos son elementales de tierra inactivos.</p><blockquote><p><strong>Intromisión del DJ:</strong> Un PJ en el alcance del ataque de terremoto del elemental de tierra debe tener éxito en una tirada de Defensa por Velocidad o ser cubierto por una avalancha de escombros que se derrumban.</p></blockquote>",
+    "settings": {
+      "general": {
+        "initiativeBonus": 0,
+        "hideArchive": false
+      },
+      "equipment": {
+        "ammo": {
+          "active": false
+        },
+        "attacks": {
+          "active": false
+        },
+        "armor": {
+          "active": false
+        },
+        "cyphers": {
+          "active": false,
+          "label": ""
+        },
+        "artifacts": {
+          "active": false,
+          "label": ""
+        },
+        "oddities": {
+          "active": false,
+          "label": ""
+        },
+        "materials": {
+          "active": false,
+          "label": ""
+        }
+      },
+      "skills": {},
+      "abilities": {}
+    },
+    "teen": {
+      "pools": {},
+      "basic": {},
+      "settings": {}
+    }
+  },
+  "ownership": {
+    "default": 0,
+    "N1n5f3sdQOJFmoJe": 3
+  },
+  "prototypeToken": {
+    "name": "Elemental de tierra",
+    "displayName": 50,
+    "actorLink": false,
+    "width": 1,
+    "height": 1,
+    "lockRotation": false,
+    "rotation": 0,
+    "alpha": 1,
+    "light": {
+      "alpha": 0.5,
+      "angle": 360,
+      "bright": 0,
+      "coloration": 1,
+      "dim": 0,
+      "luminosity": 0.5,
+      "saturation": 0,
+      "contrast": 0,
+      "shadows": 0,
+      "animation": {
+        "speed": 5,
+        "intensity": 5,
+        "reverse": false,
+        "type": null
+      },
+      "darkness": {
+        "min": 0,
+        "max": 1
+      },
+      "attenuation": 0.5,
+      "color": null,
+      "negative": false,
+      "priority": 0
+    },
+    "disposition": -1,
+    "displayBars": 20,
+    "bar1": {
+      "attribute": "pools.health"
+    },
+    "bar2": {
+      "attribute": "basic.level"
+    },
+    "flags": {},
+    "randomImg": false,
+    "texture": {
+      "src": "modules/drsc-es-compendio-foundry/img/tokens/elemental_earth.webp",
+      "scaleX": 1,
+      "scaleY": 1,
+      "offsetX": 0,
+      "offsetY": 0,
+      "rotation": 0,
+      "tint": "#ffffff",
+      "anchorX": 0.5,
+      "anchorY": 0.5,
+      "fit": "contain",
+      "alphaThreshold": 0.75
+    },
+    "sight": {
+      "angle": 360,
+      "enabled": false,
+      "range": 0,
+      "brightness": 1,
+      "visionMode": "basic",
+      "color": null,
+      "attenuation": 0.1,
+      "saturation": 0,
+      "contrast": 0
+    },
+    "detectionModes": [],
+    "appendNumber": false,
+    "prependAdjective": false,
+    "hexagonalShape": 0,
+    "occludable": {
+      "radius": 0
+    },
+    "ring": {
+      "enabled": false,
+      "colors": {
+        "ring": null,
+        "background": null
+      },
+      "effects": 1,
+      "subject": {
+        "scale": 1,
+        "texture": null
+      }
+    }
+  },
+  "_stats": {
+    "systemId": "cyphersystem",
+    "systemVersion": "2.11.1",
+    "coreVersion": "12.331",
+    "createdTime": null,
+    "modifiedTime": 1744887197433,
+    "lastModifiedBy": "8a7UeBuE2Te4Qbf0",
+    "compendiumSource": null,
+    "duplicateSource": null
+  },
+  "_key": "!actors!li1H57vGnKM9EY61"
+}

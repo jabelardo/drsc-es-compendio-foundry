@@ -1,0 +1,60 @@
+{
+  "name": "Capa de halcón",
+  "type": "artifact",
+  "img": "systems/cyphersystem/icons/items/artifact.svg",
+  "effects": [],
+  "flags": {
+    "core": {
+      "sourceId": "Compendium.drsc-es-compendio-foundry.artifacts-fantasy.4EhiGr7NeJOV3Y8h"
+    }
+  },
+  "system": {
+    "version": 2,
+    "description": "<p><strong>Nivel:</strong> 1d6</p><p><strong>Aspecto:</strong> Capa hecha de plumas</p><p><strong>Efecto:</strong> Durante diez horas, el portador se convierte en un halcón cuyo nivel es igual al nivel del artefacto. El halcón puede volar una larga distancia cada ronda, o hasta 97 km [60 millas] por hora en viajes prolongados.</p><p><strong>Agotamiento:</strong> 1 en 1d100</p><p>La mayoría de los objetos mágicos que convierten a un personaje en una criatura diferente obstaculizan el uso de cualquiera de las capacidades especiales del personaje (excepto las habilidades) en esa forma.</p>",
+    "archived": false,
+    "favorite": false,
+    "basic": {
+      "level": "1d6",
+      "depletion": "1 en [[/r 1d100 # Depletion roll]]",
+      "identified": true
+    },
+    "settings": {
+      "general": {
+        "nameUnidentified": ""
+      }
+    },
+    "rollButton": {
+      "pool": "Pool",
+      "skill": "Practiced",
+      "assets": 0,
+      "effort1": 0,
+      "effort2": 0,
+      "effort3": 0,
+      "stepModifier": "eased",
+      "additionalSteps": 0,
+      "additionalCost": 0,
+      "damage": 0,
+      "damagePerLOE": 3,
+      "teen": "",
+      "bonus": 0
+    }
+  },
+  "_stats": {
+    "systemId": "cyphersystem",
+    "systemVersion": "2.3.0",
+    "coreVersion": "12.328",
+    "createdTime": 1676367597884,
+    "modifiedTime": 1676451418958,
+    "lastModifiedBy": "yThCrv1jSfPXOC2U",
+    "compendiumSource": "Compendium.drsc-es-compendio-foundry.artifacts-fantasy.4EhiGr7NeJOV3Y8h",
+    "duplicateSource": null
+  },
+  "folder": null,
+  "sort": 0,
+  "ownership": {
+    "default": 0,
+    "yThCrv1jSfPXOC2U": 3
+  },
+  "_id": "Pa5LBygiQvxTtwTT",
+  "_key": "!items!Pa5LBygiQvxTtwTT"
+}

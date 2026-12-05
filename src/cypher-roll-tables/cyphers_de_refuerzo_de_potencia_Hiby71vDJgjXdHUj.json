@@ -1,0 +1,177 @@
+{
+  "name": "Cyphers de refuerzo de potencia",
+  "img": "icons/svg/d20-grey.svg",
+  "description": "",
+  "results": [
+    {
+      "type": "pack",
+      "weight": 10,
+      "range": [
+        1,
+        10
+      ],
+      "drawn": false,
+      "text": "Reforzador de área",
+      "img": "systems/cyphersystem/icons/items/cypher.svg",
+      "documentCollection": "drsc-es-compendio-foundry.cyphers-power-boost",
+      "documentId": "nlHGkmRztJaDi3Dj",
+      "_id": "yY8KLXrZXmc4OSFD",
+      "flags": {},
+      "_key": "!tables.results!Hiby71vDJgjXdHUj.yY8KLXrZXmc4OSFD"
+    },
+    {
+      "type": "pack",
+      "weight": 10,
+      "range": [
+        11,
+        20
+      ],
+      "drawn": false,
+      "text": "Reforzador de ráfaga",
+      "img": "systems/cyphersystem/icons/items/cypher.svg",
+      "documentCollection": "drsc-es-compendio-foundry.cyphers-power-boost",
+      "documentId": "POLUtosUa7awAfW4",
+      "_id": "I38NjtMQwmndf2NT",
+      "flags": {},
+      "_key": "!tables.results!Hiby71vDJgjXdHUj.I38NjtMQwmndf2NT"
+    },
+    {
+      "type": "pack",
+      "weight": 10,
+      "range": [
+        21,
+        30
+      ],
+      "drawn": false,
+      "text": "Reforzador de daño",
+      "img": "systems/cyphersystem/icons/items/cypher.svg",
+      "documentCollection": "drsc-es-compendio-foundry.cyphers-power-boost",
+      "documentId": "GEL5LkJCiQqEH1Nf",
+      "_id": "t55PkDRESZSKof7e",
+      "flags": {},
+      "_key": "!tables.results!Hiby71vDJgjXdHUj.t55PkDRESZSKof7e"
+    },
+    {
+      "type": "pack",
+      "weight": 10,
+      "range": [
+        31,
+        40
+      ],
+      "drawn": false,
+      "text": "Reforzador de eficacia",
+      "img": "systems/cyphersystem/icons/items/cypher.svg",
+      "documentCollection": "drsc-es-compendio-foundry.cyphers-power-boost",
+      "documentId": "N1VW1O6nXhmKZC8o",
+      "_id": "icVvVYdGzwf8JDcp",
+      "flags": {},
+      "_key": "!tables.results!Hiby71vDJgjXdHUj.icVvVYdGzwf8JDcp"
+    },
+    {
+      "type": "pack",
+      "weight": 10,
+      "range": [
+        41,
+        50
+      ],
+      "drawn": false,
+      "text": "Reforzador de energía",
+      "img": "systems/cyphersystem/icons/items/cypher.svg",
+      "documentCollection": "drsc-es-compendio-foundry.cyphers-power-boost",
+      "documentId": "xc7bsHHbEM84KLa9",
+      "_id": "YMd2IYEMecseO7mz",
+      "flags": {},
+      "_key": "!tables.results!Hiby71vDJgjXdHUj.YMd2IYEMecseO7mz"
+    },
+    {
+      "type": "pack",
+      "weight": 10,
+      "range": [
+        51,
+        60
+      ],
+      "drawn": false,
+      "text": "Reforzador de alcance",
+      "img": "systems/cyphersystem/icons/items/cypher.svg",
+      "documentCollection": "drsc-es-compendio-foundry.cyphers-power-boost",
+      "documentId": "AOWfJoOCbvwr9puF",
+      "_id": "JdrokwIN1VXIdVal",
+      "flags": {},
+      "_key": "!tables.results!Hiby71vDJgjXdHUj.JdrokwIN1VXIdVal"
+    },
+    {
+      "type": "pack",
+      "weight": 20,
+      "range": [
+        61,
+        80
+      ],
+      "drawn": false,
+      "text": "Reforzador de mejora",
+      "img": "systems/cyphersystem/icons/items/cypher.svg",
+      "documentCollection": "drsc-es-compendio-foundry.cyphers-power-boost",
+      "documentId": "CMgWCrf7hQJIoUUa",
+      "_id": "5WtBVqIkAwDrCxtZ",
+      "flags": {},
+      "_key": "!tables.results!Hiby71vDJgjXdHUj.5WtBVqIkAwDrCxtZ"
+    },
+    {
+      "type": "pack",
+      "weight": 10,
+      "range": [
+        81,
+        90
+      ],
+      "drawn": false,
+      "text": "Reforzador de proeza",
+      "img": "systems/cyphersystem/icons/items/cypher.svg",
+      "documentCollection": "drsc-es-compendio-foundry.cyphers-power-boost",
+      "documentId": "FL2j9ds7SdfsJchP",
+      "_id": "bS4JK2p9O5e4Gddn",
+      "flags": {},
+      "_key": "!tables.results!Hiby71vDJgjXdHUj.bS4JK2p9O5e4Gddn"
+    },
+    {
+      "type": "pack",
+      "weight": 10,
+      "range": [
+        91,
+        100
+      ],
+      "drawn": false,
+      "text": "Reforzador de objetivo",
+      "img": "systems/cyphersystem/icons/items/cypher.svg",
+      "documentCollection": "drsc-es-compendio-foundry.cyphers-power-boost",
+      "documentId": "21qrMjA9SQFvWfkp",
+      "_id": "8tSho8rcLVSX0Tey",
+      "flags": {},
+      "_key": "!tables.results!Hiby71vDJgjXdHUj.8tSho8rcLVSX0Tey"
+    }
+  ],
+  "formula": "1d100",
+  "replacement": true,
+  "displayRoll": true,
+  "ownership": {
+    "default": 0,
+    "yThCrv1jSfPXOC2U": 3
+  },
+  "flags": {
+    "core": {
+      "sourceId": "RollTable.pk4mpm9qO9tiJZ5e"
+    }
+  },
+  "_stats": {
+    "systemId": "cyphersystem",
+    "systemVersion": "2.5.0",
+    "coreVersion": "12.330",
+    "createdTime": 1682098241433,
+    "modifiedTime": 1725028639714,
+    "lastModifiedBy": "8a7UeBuE2Te4Qbf0",
+    "compendiumSource": "RollTable.pk4mpm9qO9tiJZ5e",
+    "duplicateSource": null
+  },
+  "folder": "bqY48XViS9p7gsoe",
+  "sort": 150000,
+  "_id": "Hiby71vDJgjXdHUj",
+  "_key": "!tables!Hiby71vDJgjXdHUj"
+}

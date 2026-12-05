@@ -1,0 +1,44 @@
+{
+  "name": "Pastel de mirlo",
+  "type": "cypher",
+  "img": "systems/cyphersystem/icons/items/cypher.svg",
+  "system": {
+    "version": 2,
+    "description": "<p><strong>Nivel:</strong> 1d6</p><p><strong>Aspecto:</strong> Cuatro y veinte mirlos horneados en un pastel</p><p><strong>Efecto:</strong> Cuando se abre la tarta, los mirlos empiezan a cantar un inquietante canto fúnebre de dolor y tristeza. Todos los enemigos a largo alcance que escuchen la canción se ven obstaculizados en todas sus tareas durante diez minutos.</p>",
+    "archived": false,
+    "favorite": false,
+    "basic": {
+      "level": "1d6",
+      "type": [
+        2,
+        1
+      ],
+      "identified": true
+    },
+    "settings": {
+      "general": {
+        "nameUnidentified": ""
+      }
+    }
+  },
+  "effects": [],
+  "flags": {},
+  "_stats": {
+    "systemId": "cyphersystem",
+    "systemVersion": "3.0.0",
+    "coreVersion": "12.330",
+    "createdTime": 1685276203445,
+    "modifiedTime": 1723474151867,
+    "lastModifiedBy": "8a7UeBuE2Te4Qbf0",
+    "compendiumSource": null,
+    "duplicateSource": null
+  },
+  "_id": "eeWClO0ucsaeNRw4",
+  "folder": null,
+  "sort": 0,
+  "ownership": {
+    "default": 0,
+    "yThCrv1jSfPXOC2U": 3
+  },
+  "_key": "!items!eeWClO0ucsaeNRw4"
+}

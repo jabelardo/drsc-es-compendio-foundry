@@ -1,0 +1,63 @@
+{
+  "_id": "5Rre17QhaTln9jgA",
+  "name": "Fuera de la realidad",
+  "type": "ability",
+  "img": "systems/cyphersystem/icons/items/ability.svg",
+  "effects": [],
+  "folder": null,
+  "sort": 0,
+  "flags": {
+    "core": {
+      "sourceId": "Compendium.drsc-es-compendio-foundry.abilities.5Rre17QhaTln9jgA"
+    }
+  },
+  "system": {
+    "version": 2,
+    "description": "<p>Existes fuera de todo hasta el comienzo de tu siguiente turno. Para ti, pasan unos segundos mientras estás solo en un frío vacío. Para los demás, parece que te desvaneces durante unos segundos y vuelves a aparecer en el mismo lugar. Mientras estás en este estado irreal, puedes utilizar capacidades u objetos sobre ti mismo, pero no puedes percibir, interactuar o afectar al resto del mundo, y viceversa. Los efectos basados en el tiempo que ya están sobre ti (como un veneno que inflige daño cada ronda) se pausan mientras existes fuera de la realidad, pero cuando esta capacidad termina se reanudan como si no hubiera pasado el tiempo. Además de las opciones normales para usar Esfuerzo, puedes elegir usar Esfuerzo para aumentar la duración; cada nivel de Esfuerzo usado de esta manera añade una ronda al tiempo que pasas fuera de la realidad. Capacitador.</p>",
+    "archived": false,
+    "favorite": false,
+    "settings": {
+      "rollButton": {
+        "pool": "Pool",
+        "skill": "Practiced",
+        "assets": 0,
+        "effort1": 0,
+        "effort2": 0,
+        "effort3": 0,
+        "stepModifier": "eased",
+        "additionalSteps": 0,
+        "additionalCost": 0,
+        "damage": 0,
+        "damagePerLOE": 3,
+        "teen": "",
+        "bonus": 0,
+        "macroUuid": "",
+        "macroExecuteAsGM": false
+      },
+      "general": {
+        "sorting": "Ability",
+        "spellTier": "low",
+        "unmaskedForm": "Mask"
+      }
+    },
+    "basic": {
+      "cost": "6+",
+      "pool": "Intellect"
+    }
+  },
+  "ownership": {
+    "default": 0,
+    "k2TkElLx959B0lm5": 3
+  },
+  "_stats": {
+    "systemId": "cyphersystem",
+    "systemVersion": "2.0.0-a1",
+    "coreVersion": "12.328",
+    "createdTime": null,
+    "modifiedTime": 1664959722172,
+    "lastModifiedBy": "rLeavHPrdkq6xjNt",
+    "compendiumSource": "Compendium.drsc-es-compendio-foundry.abilities.5Rre17QhaTln9jgA",
+    "duplicateSource": null
+  },
+  "_key": "!items!5Rre17QhaTln9jgA"
+}

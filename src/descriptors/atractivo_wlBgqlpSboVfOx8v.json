@@ -1,0 +1,41 @@
+{
+  "name": "Atractivo",
+  "_id": "wlBgqlpSboVfOx8v",
+  "folder": null,
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {},
+  "categories": [],
+  "_key": "!journal!wlBgqlpSboVfOx8v",
+  "pages": [
+    {
+      "name": "Atractivo",
+      "type": "text",
+      "_id": "qmFJvFTM1k4rJjMo",
+      "sort": 0,
+      "title": {
+        "show": true,
+        "level": 1
+      },
+      "image": {},
+      "text": {
+        "format": 1,
+        "content": "<p>@descriptor</p><p>@UUID[Compendium.drsc-es-compendio-foundry.cypher-journals.JournalEntry.6Ql7mKUBM7evgCNf.JournalEntryPage.Vmrl86bjekwBoufh]{Atractivo}</p><p>Eres atractivo para los demás, pero quizás lo más importante es que eres simpático y carismático. Tiene ese \"algo especial\" que atrae a los demás. A menudo sabes lo que hay que decir para hacer reír a alguien, tranquilizarle o incitarle a actuar. A la gente le gustas, quiere ayudarte y quiere ser tu amigo.</p><p>Obtienes las siguientes características:</p><ul><li><p><strong>Carismático:</strong> +2 a tu Reserva de Intelecto.</p></li><li><p><strong>Habilidad:</strong> Eres competente en interacciones sociales agradables.</p></li><li><p><strong>Resistente a los encantos:</strong> Eres consciente de cómo otros pueden manipular y encantar a la gente, y te das cuenta cuando esas tácticas se usan contigo. Debido a esta conciencia, eres competente para resistir cualquier tipo de persuasión o seducción si lo deseas.</p></li><li><p><strong>Vínculo con la aventura inicial:</strong> De la siguiente lista, elige cómo te involucraste en la primera aventura.</p></li></ul><ol><li>Conociste a un total desconocido (uno de los otros PJs) y lo cautivaste tanto que te invitó a participar.</li><li>Los PJs buscaban a otra persona, pero tú les convenciste de que tú eras el adecuado.</li><li>Pura casualidad, porque te dejas llevar por la corriente de las cosas y todo suele salir bien.</li><li>Tus maneras carismáticas ayudaron a sacar a uno de los PJs de una situación difícil hace mucho tiempo, y siempre te piden que te unas a ellos en nuevas aventuras.</li></ol><p>@intellect +2</p>",
+        "markdown": ""
+      },
+      "video": {
+        "controls": true,
+        "volume": 0.5
+      },
+      "src": null,
+      "system": {},
+      "ownership": {
+        "default": -1
+      },
+      "flags": {},
+      "_key": "!journal.pages!wlBgqlpSboVfOx8v.qmFJvFTM1k4rJjMo"
+    }
+  ]
+}

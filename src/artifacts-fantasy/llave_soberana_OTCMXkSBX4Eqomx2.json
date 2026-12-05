@@ -1,0 +1,60 @@
+{
+  "name": "Llave soberana",
+  "type": "artifact",
+  "img": "systems/cyphersystem/icons/items/artifact.svg",
+  "effects": [],
+  "flags": {
+    "core": {
+      "sourceId": "Compendium.drsc-es-compendio-foundry.artifacts-fantasy.71zfpLQ8uVKmYmzh"
+    }
+  },
+  "system": {
+    "version": 2,
+    "description": "<p><strong>Nivel:</strong> 1d6 + 2</p><p><strong>Aspecto:</strong> Llave dorada delgada</p><p><strong>Efecto:</strong> Al tocar una cerradura o la superficie de un objeto sellado (como un cofre, un sobre o una urna), la llave brilla brevemente e intenta abrir el objetivo. Los objetos sellados se abren como frutas peladas si su nivel es igual o inferior al nivel del artefacto, y las cerraduras se abren fácilmente si su nivel es igual o inferior al nivel del artefacto.</p><p><strong>Agotamiento:</strong> 1 en 1d10</p>",
+    "archived": false,
+    "favorite": false,
+    "basic": {
+      "level": "1d6+2",
+      "depletion": "1 en [[/r 1d10 # Depletion roll]]",
+      "identified": true
+    },
+    "settings": {
+      "general": {
+        "nameUnidentified": ""
+      }
+    },
+    "rollButton": {
+      "pool": "Pool",
+      "skill": "Practiced",
+      "assets": 0,
+      "effort1": 0,
+      "effort2": 0,
+      "effort3": 0,
+      "stepModifier": "eased",
+      "additionalSteps": 0,
+      "additionalCost": 0,
+      "damage": 0,
+      "damagePerLOE": 3,
+      "teen": "",
+      "bonus": 0
+    }
+  },
+  "_stats": {
+    "systemId": "cyphersystem",
+    "systemVersion": "2.3.0",
+    "coreVersion": "12.328",
+    "createdTime": 1676367597886,
+    "modifiedTime": 1676451419097,
+    "lastModifiedBy": "yThCrv1jSfPXOC2U",
+    "compendiumSource": "Compendium.drsc-es-compendio-foundry.artifacts-fantasy.71zfpLQ8uVKmYmzh",
+    "duplicateSource": null
+  },
+  "folder": null,
+  "sort": 0,
+  "ownership": {
+    "default": 0,
+    "yThCrv1jSfPXOC2U": 3
+  },
+  "_id": "OTCMXkSBX4Eqomx2",
+  "_key": "!items!OTCMXkSBX4Eqomx2"
+}

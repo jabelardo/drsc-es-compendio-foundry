@@ -1,0 +1,44 @@
+{
+  "folder": "4rw4pMmZFp5elvM5",
+  "name": "Desnaturalizar nanotecnología",
+  "type": "cypher",
+  "img": "systems/cyphersystem/icons/items/cypher.svg",
+  "system": {
+    "version": 2,
+    "description": "<p><strong>Nivel:</strong> 1d6 + 3</p><p><strong>Efecto:</strong> Cubre un área corta alrededor del usuario, o adyacente a él, con una película de nanotecnología casi invisible que dura años. La primera vez que alguien intenta usar en la zona afectada un Cypher, una capacidad u otro efecto basado en nanotecnología cuyo nivel sea inferior al de este Cypher, ese uso queda suprimido y falla. Una vez suprimido un efecto, el efecto desnaturalizador se agota. En su lugar, el Cypher puede usarse para poner fin a un efecto de nanotecnología en curso de nivel igual o inferior al del Cypher en un área corta, pero el usuario debe tener éxito en una tirada de ataque de Intelecto contra el nivel del efecto o del objetivo que lo crea. Por ejemplo, si este Cypher se usa con éxito contra una criatura modificada genéticamente mediante nanotecnología, la criatura se convertiría en un montón de materia biológica inerte.</p>",
+    "archived": false,
+    "favorite": false,
+    "basic": {
+      "level": "1d6 + 3",
+      "type": [
+        2,
+        0
+      ],
+      "identified": true
+    },
+    "settings": {
+      "general": {
+        "nameUnidentified": ""
+      }
+    }
+  },
+  "effects": [],
+  "ownership": {
+    "default": 0,
+    "8a7UeBuE2Te4Qbf0": 3
+  },
+  "flags": {},
+  "_stats": {
+    "compendiumSource": null,
+    "duplicateSource": null,
+    "coreVersion": "12.331",
+    "systemId": "cyphersystem",
+    "systemVersion": "3.0.0",
+    "createdTime": 1725173983588,
+    "modifiedTime": 1725173994411,
+    "lastModifiedBy": "8a7UeBuE2Te4Qbf0"
+  },
+  "_id": "suvUdQPNCwIJTaRS",
+  "sort": 800000,
+  "_key": "!items!suvUdQPNCwIJTaRS"
+}

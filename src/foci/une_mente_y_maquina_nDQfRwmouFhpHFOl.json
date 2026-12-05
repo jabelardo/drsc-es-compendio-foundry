@@ -1,0 +1,41 @@
+{
+  "name": "Une mente y máquina",
+  "_id": "nDQfRwmouFhpHFOl",
+  "folder": null,
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {},
+  "categories": [],
+  "_key": "!journal!nDQfRwmouFhpHFOl",
+  "pages": [
+    {
+      "name": "Une mente y máquina",
+      "type": "text",
+      "_id": "AxloEKawzr6IijEg",
+      "sort": 0,
+      "title": {
+        "show": true,
+        "level": 1
+      },
+      "image": {},
+      "text": {
+        "format": 1,
+        "content": "<p>@focus</p><p>@UUID[Compendium.drsc-es-compendio-foundry.cypher-journals.JournalEntry.HU5p27cbP2MeMvJY.JournalEntryPage.0BRZMkWbCEFv97xJ]{Une mente y máquina}</p><p>Te crio en un búnker subterráneo Milly, una instancia de IA que te instalaron en el cerebro antes de que desarrollaras conciencia propia. A diferencia de los zombis de IA, tu personalidad y tus motivaciones no fueron sustituidas; tu sentido del yo creció junto con la IA, como colaboradores y no como enemigos. Eso te dio un intelecto superior y una habilidad asombrosa con los ordenadores. Ahora has salido al mundo exterior, donde los supervivientes tienden a desconfiar de ti, y puede que tengas que mantener tu pasado en secreto para que te acepten. Tanto si odias a la IA como si sigues siendo leal a Milly, tus mejores posibilidades pasan por integrarte en otro grupo de supervivientes. Al fin y al cabo, hay mucho que no sabes sobre cómo funcionan las cosas en la superficie y lo que ha hecho la gente para sobrevivir durante los últimos veinte años.</p><p><strong>Equipo adicional:</strong> Tienes en el cuero cabelludo cicatrices con forma de circuitos (como figuras de Lichtenberg). Probablemente las mantienes ocultas, porque te identifican como uno de los hijos de Milly ante cualquiera que conozca la marca.</p><p><strong>Conexión:</strong> Elige una de las siguientes, o una de las @UUID[Compendium.drsc-es-compendio-foundry.cypher-journals.JournalEntry.HU5p27cbP2MeMvJY.JournalEntryPage.j3jT3E4N9w3FCeaw]{conexiones del rasgo}.</p><p>1. Elige a otro PJ. Temes que ese personaje tenga envidia de tus capacidades, y que eso acabe dando problemas.</p><p>2. Elige a otro PJ. No sabes bien cómo ni de dónde, pero ese personaje tiene acceso a piezas de máquinas poco comunes y puede conseguírtelas a mitad de precio.</p><p>3. Elige a otro PJ. Verte usar las capacidades de tu rasgo le despierta recuerdos desagradables. Ese recuerdo depende del otro PJ, aunque puede que no consiga recordarlo conscientemente.</p><p>4. Elige a otro PJ. Es sensible a las capacidades de tu rasgo, y de vez en cuando queda aturdido durante unas rondas, lo que obstaculiza sus acciones.</p><p>@ability @Compendium[drsc-es-compendio-foundry.abilities.4dTGeclZRVjzn5tT] @tier 1</p><p>@ability @Compendium[drsc-es-compendio-foundry.abilities.paIv2etaqLqY76y0] @tier 1</p><p>@ability @Compendium[drsc-es-compendio-foundry.abilities.6Xs3fyaANQDWXRoc] @tier 2</p><p>Elige uno de:</p><p>@ability @Compendium[drsc-es-compendio-foundry.abilities.OTIvKWMXLlVyDytr] @tier 3</p><p>@ability @Compendium[drsc-es-compendio-foundry.abilities.dLJ0B35UlB5wxCf4] @tier 3</p><p>@ability @Compendium[drsc-es-compendio-foundry.abilities.2l9FIUVKimPzIXzU] @tier 4</p><p>@ability @Compendium[drsc-es-compendio-foundry.abilities.2GicRKJcPO3hmlwD] @tier 4</p><p>@ability @Compendium[drsc-es-compendio-foundry.abilities.34Ycb9VK8JwHgSl4] @tier 5</p><p>Elige uno de:</p><p>@ability @Compendium[drsc-es-compendio-foundry.abilities.7QTTrXnxDHskYYhj] @tier 6</p><p>@ability @Compendium[drsc-es-compendio-foundry.abilities.MA2Pwhbpbq2SSIQy] @tier 6</p>",
+        "markdown": ""
+      },
+      "video": {
+        "controls": true,
+        "volume": 0.5
+      },
+      "src": null,
+      "system": {},
+      "ownership": {
+        "default": -1
+      },
+      "flags": {},
+      "_key": "!journal.pages!nDQfRwmouFhpHFOl.AxloEKawzr6IijEg"
+    }
+  ]
+}

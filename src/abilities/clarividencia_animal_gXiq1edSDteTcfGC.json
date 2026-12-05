@@ -1,0 +1,63 @@
+{
+  "name": "Clarividencia animal",
+  "type": "ability",
+  "img": "systems/cyphersystem/icons/items/ability.svg",
+  "system": {
+    "version": 2,
+    "description": "<p>Si conoces la ubicación general de un animal que es amistoso contigo y está a 1,5 km [1 milla] de tu ubicación, puedes sentir a través de sus sentidos durante un máximo de diez minutos. Si no estás en forma animal o no en una forma similar a ese animal, debes aplicar un nivel de Esfuerzo para usar esta capacidad. Acción para establecer.</p>",
+    "archived": false,
+    "favorite": false,
+    "settings": {
+      "rollButton": {
+        "pool": "Pool",
+        "skill": "Practiced",
+        "assets": "0",
+        "effort1": "0",
+        "effort2": "0",
+        "effort3": "0",
+        "stepModifier": "eased",
+        "additionalSteps": 0,
+        "additionalCost": 0,
+        "damage": 0,
+        "damagePerLOE": 3,
+        "teen": "",
+        "bonus": 0,
+        "macroUuid": "",
+        "macroExecuteAsGM": false
+      },
+      "general": {
+        "sorting": "Ability",
+        "spellTier": "low",
+        "unmaskedForm": "Mask"
+      }
+    },
+    "basic": {
+      "cost": "4+",
+      "pool": "Intellect"
+    }
+  },
+  "effects": [],
+  "ownership": {
+    "default": 0,
+    "yThCrv1jSfPXOC2U": 3
+  },
+  "flags": {
+    "core": {
+      "sourceId": "Item.MDHC0OB22bIInXwd"
+    }
+  },
+  "_stats": {
+    "systemId": "cyphersystem",
+    "systemVersion": "2.3.0",
+    "coreVersion": "12.328",
+    "createdTime": 1676105443251,
+    "modifiedTime": 1676105727521,
+    "lastModifiedBy": "yThCrv1jSfPXOC2U",
+    "compendiumSource": "Item.MDHC0OB22bIInXwd",
+    "duplicateSource": null
+  },
+  "folder": null,
+  "sort": 0,
+  "_id": "gXiq1edSDteTcfGC",
+  "_key": "!items!gXiq1edSDteTcfGC"
+}

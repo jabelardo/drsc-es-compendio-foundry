@@ -1,0 +1,60 @@
+{
+  "name": "Escoba de bruja",
+  "type": "artifact",
+  "img": "systems/cyphersystem/icons/items/artifact.svg",
+  "effects": [],
+  "flags": {
+    "core": {
+      "sourceId": "Compendium.drsc-es-compendio-foundry.artifacts-fantasy.36xosgOBwBVH8a2H"
+    }
+  },
+  "system": {
+    "version": 2,
+    "description": "<p><strong>Nivel:</strong> 1d6 + 2</p><p><strong>Aspecto:</strong> Una escoba de madera de 2 m [6 pies] de largo</p><p><strong>Efecto:</strong> Como vehículo, la escoba puede ser conducida una larga distancia cada ronda. En viajes prolongados, puede moverse hasta 160 km [100 millas] por hora.</p><p>El portador puede invocar a la escoba para que le conceda un potente estado alucinógeno que dura cuatro horas, durante las cuales todas las tareas se ven obstaculizadas. Una vez finalizadas las alucinaciones, las tareas de Intelecto del portador se ven aliviadas durante los diez minutos siguientes.</p><p><strong>Agotamiento:</strong> 1 en 1d20</p>",
+    "archived": false,
+    "favorite": false,
+    "basic": {
+      "level": "1d6+2",
+      "depletion": "1 en [[/r 1d20 # Depletion roll]]",
+      "identified": true
+    },
+    "settings": {
+      "general": {
+        "nameUnidentified": ""
+      }
+    },
+    "rollButton": {
+      "pool": "Pool",
+      "skill": "Practiced",
+      "assets": 0,
+      "effort1": 0,
+      "effort2": 0,
+      "effort3": 0,
+      "stepModifier": "eased",
+      "additionalSteps": 0,
+      "additionalCost": 0,
+      "damage": 0,
+      "damagePerLOE": 3,
+      "teen": "",
+      "bonus": 0
+    }
+  },
+  "_stats": {
+    "systemId": "cyphersystem",
+    "systemVersion": "2.3.0",
+    "coreVersion": "12.328",
+    "createdTime": 1676367597883,
+    "modifiedTime": 1676451419170,
+    "lastModifiedBy": "yThCrv1jSfPXOC2U",
+    "compendiumSource": "Compendium.drsc-es-compendio-foundry.artifacts-fantasy.36xosgOBwBVH8a2H",
+    "duplicateSource": null
+  },
+  "folder": null,
+  "sort": 0,
+  "ownership": {
+    "default": 0,
+    "yThCrv1jSfPXOC2U": 3
+  },
+  "_id": "AeMwNovRcaDqYLNf",
+  "_key": "!items!AeMwNovRcaDqYLNf"
+}

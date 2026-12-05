@@ -1,0 +1,44 @@
+{
+  "name": "Coraje de león",
+  "type": "cypher",
+  "img": "systems/cyphersystem/icons/items/cypher.svg",
+  "system": {
+    "version": 2,
+    "description": "<p><strong>Nivel:</strong> 1d6 + 1</p><p><strong>Aspecto:</strong> Pequeño medallón con la palabra \"CORAJE\" inscrita en él.</p><p><strong>Efecto:</strong> Cuando se activa, otorga al usuario coraje adicional frente al miedo. Durante diez minutos por nivel del Cypher, cada vez que el usuario sea atacado e intente realizar un ataque en su siguiente acción, ese ataque se alivia e inflige +1 punto de daño.</p>",
+    "archived": false,
+    "favorite": false,
+    "basic": {
+      "level": "1d6+1",
+      "type": [
+        2,
+        1
+      ],
+      "identified": true
+    },
+    "settings": {
+      "general": {
+        "nameUnidentified": ""
+      }
+    }
+  },
+  "effects": [],
+  "flags": {},
+  "_stats": {
+    "systemId": "cyphersystem",
+    "systemVersion": "3.0.0",
+    "coreVersion": "12.330",
+    "createdTime": 1685278497411,
+    "modifiedTime": 1723474152153,
+    "lastModifiedBy": "8a7UeBuE2Te4Qbf0",
+    "compendiumSource": null,
+    "duplicateSource": null
+  },
+  "_id": "tpQn01W3RqAqMiYf",
+  "folder": null,
+  "sort": 0,
+  "ownership": {
+    "default": 0,
+    "yThCrv1jSfPXOC2U": 3
+  },
+  "_key": "!items!tpQn01W3RqAqMiYf"
+}

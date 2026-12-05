@@ -1,0 +1,41 @@
+{
+  "name": "Pastorea espíritus",
+  "_id": "VJ74mqoi38rraNbG",
+  "folder": null,
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {},
+  "categories": [],
+  "_key": "!journal!VJ74mqoi38rraNbG",
+  "pages": [
+    {
+      "name": "Pastorea espíritus",
+      "type": "text",
+      "_id": "d2mCiMVlHBFDceiB",
+      "sort": 0,
+      "title": {
+        "show": true,
+        "level": 1
+      },
+      "image": {},
+      "text": {
+        "format": 1,
+        "content": "<p>@focus</p><p>@UUID[Compendium.drsc-es-compendio-foundry.cypher-journals.JournalEntry.HU5p27cbP2MeMvJY.JournalEntryPage.T0BEjggwjRcF3JJD]{Pastorea espíritus}</p><p>Las almas errantes, los espíritus de la naturaleza y los seres elementales te ayudan y apoyan.</p><blockquote><p>En algunos entornos, el rasgo Pastorea espíritus se aplica a un solo tipo de espíritu, como los espíritus de los difuntos, los espíritus de la naturaleza, etc.</p></blockquote><p>@ability @Compendium[drsc-es-compendio-foundry.abilities.pHFFr4DkCythNc5n] @tier 1</p><p>@ability @Compendium[drsc-es-compendio-foundry.abilities.RkOvawhfH5MHQFOH] @tier 2</p><p>Elige uno de:</p><p>@ability @Compendium[drsc-es-compendio-foundry.abilities.dCQdSi11hJDyOSdD] @tier 3</p><p>@ability @Compendium[drsc-es-compendio-foundry.abilities.LojkwDtb1gHLSB6A] @tier 3</p><p>@ability @Compendium[drsc-es-compendio-foundry.abilities.OWVz2CkwLnCSJMdS] @tier 4</p><p>@ability @Compendium[drsc-es-compendio-foundry.abilities.jVY1PTxvZvpjZILB] @tier 5</p><p>Elige uno de:</p><p>@ability @Compendium[drsc-es-compendio-foundry.abilities.ElsQU746B70tsPmZ] @tier 6</p><p>@ability @Compendium[drsc-es-compendio-foundry.abilities.PvISXo6EQ2PmCGes] @tier 6</p>",
+        "markdown": ""
+      },
+      "video": {
+        "controls": true,
+        "volume": 0.5
+      },
+      "src": null,
+      "system": {},
+      "ownership": {
+        "default": -1
+      },
+      "flags": {},
+      "_key": "!journal.pages!VJ74mqoi38rraNbG.d2mCiMVlHBFDceiB"
+    }
+  ]
+}

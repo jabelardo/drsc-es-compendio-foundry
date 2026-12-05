@@ -1,0 +1,45 @@
+{
+  "type": "cypher",
+  "name": "Firma fantasma",
+  "img": "systems/cyphersystem/icons/items/cypher.svg",
+  "system": {
+    "version": 2,
+    "description": "<p><strong>Nivel:</strong> 1d6</p><p><strong>Aspecto:</strong> Pintura en espray, pluma, pintalabios</p><p><strong>Efecto:</strong> Permite al usuario dejar su firma en el grafiti, la pintura o la obra de arte pública de otra persona. La firma incluye un mensaje hablado de hasta veinte palabras y es invisible salvo para la criatura que designe el usuario. Esa criatura puede tocar la firma y oír el mensaje completo.</p>",
+    "archived": false,
+    "favorite": false,
+    "basic": {
+      "level": "1d6",
+      "type": [
+        2,
+        1
+      ],
+      "identified": true
+    },
+    "settings": {
+      "general": {
+        "nameUnidentified": ""
+      }
+    }
+  },
+  "effects": [],
+  "folder": null,
+  "flags": {},
+  "_stats": {
+    "compendiumSource": null,
+    "duplicateSource": null,
+    "coreVersion": "12.331",
+    "systemId": "cyphersystem",
+    "systemVersion": "3.1.1",
+    "createdTime": 1728664733345,
+    "modifiedTime": 1728665464331,
+    "lastModifiedBy": "8a7UeBuE2Te4Qbf0"
+  },
+  "_id": "4x0amR0SPCHRj7wT",
+  "sort": 4800000,
+  "ownership": {
+    "default": 0,
+    "Y5l4os2gH4UB8COB": 3,
+    "8a7UeBuE2Te4Qbf0": 3
+  },
+  "_key": "!items!4x0amR0SPCHRj7wT"
+}

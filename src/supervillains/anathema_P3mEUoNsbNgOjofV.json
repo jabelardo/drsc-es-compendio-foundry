@@ -1,0 +1,172 @@
+{
+  "_id": "P3mEUoNsbNgOjofV",
+  "name": "Anathema",
+  "type": "npc",
+  "img": "modules/drsc-es-compendio-foundry/img/tokens/humanoid_super.webp",
+  "items": [],
+  "effects": [],
+  "folder": null,
+  "sort": 0,
+  "flags": {},
+  "system": {
+    "version": 4,
+    "basic": {
+      "level": 7
+    },
+    "pools": {
+      "health": {
+        "value": 70,
+        "max": 70
+      }
+    },
+    "combat": {
+      "damage": 12,
+      "armor": 0
+    },
+    "description": "",
+    "notes": "<p>El supervillano llamado Anathema es grande, de color rojo brillante, y más fuerte que nadie en este planeta o en cualquier otro (o eso es lo que afirma). Los superhéroes que se enfrentan a él aprenden que puede resistir casi cualquier golpe y que siempre devuelve el doble de lo que recibe. Puede derribar edificios de un puñetazo y lanzar semirremolques a través de las fronteras estatales.</p><p>Antes de ser Anathema, era Sameer Stokes, un programador amargado y rencoroso que trabajaba en una gran empresa de software. Tras fracasar en sus relaciones, ascensos y en mantener amistades, Sameer se retiró a vivir online y aprendió que tenía poder cuando hostigaba a la gente. Se deleitaba en causar angustia emocional a los demás en foros y redes sociales. En efecto, era un trol. Cuando se produjo la metamorfosis, se convirtió en un trol de verdad. (Sameer no recuerda la metamorfosis ni los días anteriores e inmediatamente posteriores a su cambio, a pesar de haber recurrido a la terapia y a las drogas en un intento de recuperar esos recuerdos).</p><blockquote><p>Asume que Anathema tiene tres @UUID[Compendium.drsc-es-compendio-foundry.cypher-journals.JournalEntry.nxXGu7lt6zRZ4ERd.JournalEntryPage.NdiYklSbC0qWcsbf]{mejoras de poder} en fuerza y dos en resistencia. Estos cambios ya están incluidos en sus ajustes y otros atributos.</p></blockquote><p><strong>Motivación:</strong> Acumular riqueza, vivir al límite</p><p><strong>Entorno:</strong> Cualquier lugar en el que se pueda robar una gran riqueza</p><p><strong>Salud:</strong> 70</p><p><strong>Daño que inflige:</strong> 12 puntos</p><p><strong>Movimiento:</strong> Corto; unos 5 km [3 millas] cuando salta</p><p><strong>Ajustes:</strong> Nivel 10 para tareas de fuerza; nivel 9 para Defensa por Vigor; nivel 5 para Defensa por Velocidad debido al tamaño</p><p><strong>Combate:</strong> Anathema golpea a sus enemigos con una fuerza que conmociona los huesos. Puede lanzar automóviles y objetos grandes a objetivos a largo alcance, lo que inflige daño a todas las criaturas que estén en el radio de acción inmediato de su objetivo.</p><p>Anathema tiene un factor de curación que hace que sea difícil hacerle daño de forma significativa. Recupera 10 puntos de salud por ronda. En cualquier ronda en la que recupere salud, sus ataques infligen 3 puntos de daño adicional (15 en total), y parece hincharse visiblemente de músculos.</p><p><strong>Interacción:</strong> Cuando Anathema se enfurece durante una pelea, es difícil razonar con él. Sin embargo, está dispuesto a negociar si alguien le ofrece riqueza o le convence de que tiene valiosos secretos para romper los bloqueos mentales. Anathema no sabe cómo llegó a ser como es, y quiere recuperar sus recuerdos perdidos.</p><p><strong>Uso:</strong> El terremoto que asola a la ciudad es en realidad Anathema luchando contra un grupo de superhéroes novatos que no se han dado cuenta de que enfrentarse a la montaña roja probablemente causará más muertes que dejarle solo. (La primera regla para luchar contra Anathema es conducirlo o trasladarlo a algún lugar con baja densidad de población).</p><p><strong>Botín:</strong> Anathema no suele llevar riquezas ni otros objetos de valor. En su guarida, suele tener de tres a cinco objetos caros, 1d6 Cyphers y tal vez un artefacto.</p><blockquote><p><strong>Intromisión del DJ:</strong> El ataque de Anathema envía al personaje volando una larga distancia y potencialmente a un terreno peligroso.</p></blockquote>",
+    "settings": {
+      "general": {
+        "initiativeBonus": 0,
+        "hideArchive": false
+      },
+      "equipment": {
+        "ammo": {
+          "active": false
+        },
+        "attacks": {
+          "active": false
+        },
+        "armor": {
+          "active": false
+        },
+        "cyphers": {
+          "active": false,
+          "label": ""
+        },
+        "artifacts": {
+          "active": false,
+          "label": ""
+        },
+        "oddities": {
+          "active": false,
+          "label": ""
+        },
+        "materials": {
+          "active": false,
+          "label": ""
+        }
+      },
+      "skills": {},
+      "abilities": {}
+    },
+    "teen": {
+      "pools": {},
+      "basic": {},
+      "settings": {}
+    }
+  },
+  "ownership": {
+    "default": 0,
+    "N1n5f3sdQOJFmoJe": 3
+  },
+  "prototypeToken": {
+    "name": "Anathema",
+    "displayName": 20,
+    "actorLink": false,
+    "width": 1,
+    "height": 1,
+    "lockRotation": false,
+    "rotation": 0,
+    "alpha": 1,
+    "light": {
+      "alpha": 0.5,
+      "angle": 360,
+      "bright": 0,
+      "coloration": 1,
+      "dim": 0,
+      "luminosity": 0.5,
+      "saturation": 0,
+      "contrast": 0,
+      "shadows": 0,
+      "animation": {
+        "speed": 5,
+        "intensity": 5,
+        "reverse": false,
+        "type": null
+      },
+      "darkness": {
+        "min": 0,
+        "max": 1
+      },
+      "attenuation": 0.5,
+      "color": null,
+      "negative": false,
+      "priority": 0
+    },
+    "disposition": 0,
+    "displayBars": 40,
+    "bar1": {
+      "attribute": "pools.health"
+    },
+    "bar2": {
+      "attribute": "basic.level"
+    },
+    "flags": {},
+    "randomImg": false,
+    "texture": {
+      "src": "modules/drsc-es-compendio-foundry/img/tokens/humanoid_super.webp",
+      "scaleX": 1,
+      "scaleY": 1,
+      "offsetX": 0,
+      "offsetY": 0,
+      "rotation": 0,
+      "tint": "#ffffff",
+      "anchorX": 0.5,
+      "anchorY": 0.5,
+      "fit": "contain",
+      "alphaThreshold": 0.75
+    },
+    "sight": {
+      "angle": 360,
+      "enabled": false,
+      "range": 0,
+      "brightness": 1,
+      "visionMode": "basic",
+      "color": null,
+      "attenuation": 0.1,
+      "saturation": 0,
+      "contrast": 0
+    },
+    "detectionModes": [],
+    "appendNumber": false,
+    "prependAdjective": false,
+    "hexagonalShape": 0,
+    "occludable": {
+      "radius": 0
+    },
+    "ring": {
+      "enabled": false,
+      "colors": {
+        "ring": null,
+        "background": null
+      },
+      "effects": 1,
+      "subject": {
+        "scale": 1,
+        "texture": null
+      }
+    }
+  },
+  "_stats": {
+    "systemId": "cyphersystem",
+    "systemVersion": "2.11.1",
+    "coreVersion": "12.331",
+    "createdTime": null,
+    "modifiedTime": 1744894833432,
+    "lastModifiedBy": "8a7UeBuE2Te4Qbf0",
+    "compendiumSource": null,
+    "duplicateSource": null
+  },
+  "_key": "!actors!P3mEUoNsbNgOjofV"
+}

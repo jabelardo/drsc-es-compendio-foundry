@@ -1,0 +1,41 @@
+{
+  "folder": "1xRpWOt4At9ZPtE8",
+  "name": "Coche recuperado",
+  "type": "artifact",
+  "img": "systems/cyphersystem/icons/items/artifact.svg",
+  "system": {
+    "version": 2,
+    "description": "<p><strong>Nivel:</strong> 1d6</p><p><strong>Aspecto:</strong> Vehículo oxidado, con piezas apañadas de varios vehículos de los tiempos de antes</p><p><strong>Efecto:</strong> Transporta a cinco personajes una muy larga distancia cada turno en una cabina abierta o, si es de nivel 6, en una cabina cerrada.</p><p><strong>Agotamiento:</strong> 1 en 1d20 (se comprueba cada vez que se arranca el motor o el coche emprende un viaje)</p>",
+    "archived": false,
+    "favorite": false,
+    "basic": {
+      "level": "1d6",
+      "depletion": "1 en [[/r d20]]",
+      "identified": true
+    },
+    "settings": {
+      "general": {
+        "nameUnidentified": ""
+      }
+    }
+  },
+  "effects": [],
+  "ownership": {
+    "default": 0,
+    "8a7UeBuE2Te4Qbf0": 3
+  },
+  "flags": {},
+  "_stats": {
+    "compendiumSource": null,
+    "duplicateSource": null,
+    "coreVersion": "12.331",
+    "systemId": "cyphersystem",
+    "systemVersion": "3.0.0",
+    "createdTime": 1725174749307,
+    "modifiedTime": 1725174749331,
+    "lastModifiedBy": "8a7UeBuE2Te4Qbf0"
+  },
+  "_id": "Fu890RvhD8TPilAu",
+  "sort": 200000,
+  "_key": "!items!Fu890RvhD8TPilAu"
+}

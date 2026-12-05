@@ -1,0 +1,44 @@
+{
+  "name": "Nano tab rejuvenecedor",
+  "type": "equipment",
+  "img": "systems/cyphersystem/icons/items/equipment.svg",
+  "system": {
+    "version": 2,
+    "description": "<p>Como la @UUID[Compendium.drsc-es-compendio-foundry.equipment-sci-fi.0jI5Ra72w3IKOSmm]{nano tab general}, pero rellena 4 puntos a 1 Reserva y eleva al usuario un grado en el registro de daño.</p>",
+    "archived": false,
+    "favorite": false,
+    "basic": {
+      "level": 5,
+      "quantity": 1
+    },
+    "settings": {
+      "general": {
+        "sorting": "Equipment"
+      }
+    }
+  },
+  "effects": [],
+  "ownership": {
+    "default": 0,
+    "yThCrv1jSfPXOC2U": 3
+  },
+  "flags": {
+    "core": {
+      "sourceId": "Item.MOu9cuUyu66BBAte"
+    }
+  },
+  "_stats": {
+    "systemId": "cyphersystem",
+    "systemVersion": "2.6.2",
+    "coreVersion": "12.328",
+    "createdTime": 1676622948860,
+    "modifiedTime": 1686394229063,
+    "lastModifiedBy": "ZyqFG5NpQtVrpwj7",
+    "compendiumSource": "Item.MOu9cuUyu66BBAte",
+    "duplicateSource": null
+  },
+  "folder": "7rmYjOb7uxsMhqw2",
+  "sort": 1700000,
+  "_id": "xocXqdAe3uLPmOtm",
+  "_key": "!items!xocXqdAe3uLPmOtm"
+}

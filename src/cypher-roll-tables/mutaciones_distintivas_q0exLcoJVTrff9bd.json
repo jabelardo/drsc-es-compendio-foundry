@@ -1,0 +1,589 @@
+{
+  "name": "Mutaciones distintivas",
+  "description": "<p>Las siguientes mutaciones suponen cambios físicos espectaculares en el aspecto del personaje. A quienes tienen estas mutaciones siempre se les reconoce como mutantes. Usar algunas de estas mutaciones cuesta puntos de Reserva. Algunas son acciones.</p>",
+  "results": [
+    {
+      "text": "Ojo adicional",
+      "type": "pack",
+      "documentCollection": "drsc-es-compendio-foundry.mutations",
+      "documentId": "eKdL0MiJH5R8hoic",
+      "img": "systems/cyphersystem/icons/items/ability.svg",
+      "weight": 2,
+      "range": [
+        1,
+        2
+      ],
+      "drawn": false,
+      "_id": "q1FS0vJZi2kodYYS",
+      "flags": {},
+      "_key": "!tables.results!q0exLcoJVTrff9bd.q1FS0vJZi2kodYYS"
+    },
+    {
+      "text": "Boca adicional",
+      "type": "pack",
+      "documentCollection": "drsc-es-compendio-foundry.mutations",
+      "documentId": "fmugYbs1Jyw5Sbko",
+      "img": "systems/cyphersystem/icons/items/ability.svg",
+      "weight": 2,
+      "range": [
+        3,
+        4
+      ],
+      "drawn": false,
+      "_id": "G4Mcm4gbyRWIYwtc",
+      "flags": {},
+      "_key": "!tables.results!q0exLcoJVTrff9bd.G4Mcm4gbyRWIYwtc"
+    },
+    {
+      "text": "Probóscide",
+      "type": "pack",
+      "documentCollection": "drsc-es-compendio-foundry.mutations",
+      "documentId": "2zYH0A0drFlL40nC",
+      "img": "systems/cyphersystem/icons/items/ability.svg",
+      "weight": 2,
+      "range": [
+        5,
+        6
+      ],
+      "drawn": false,
+      "_id": "JqakXeeNWsLpAjgy",
+      "flags": {},
+      "_key": "!tables.results!q0exLcoJVTrff9bd.JqakXeeNWsLpAjgy"
+    },
+    {
+      "text": "Brazo de serpiente",
+      "type": "pack",
+      "documentCollection": "drsc-es-compendio-foundry.mutations",
+      "documentId": "suRtdbilIWet7QHp",
+      "img": "systems/cyphersystem/icons/items/ability.svg",
+      "weight": 3,
+      "range": [
+        7,
+        9
+      ],
+      "drawn": false,
+      "_id": "C579hcCtIFA6kO26",
+      "flags": {},
+      "_key": "!tables.results!q0exLcoJVTrff9bd.C579hcCtIFA6kO26"
+    },
+    {
+      "text": "Zarcillos en la frente",
+      "type": "pack",
+      "documentCollection": "drsc-es-compendio-foundry.mutations",
+      "documentId": "KVeQQrcylMYN8KZI",
+      "img": "systems/cyphersystem/icons/items/ability.svg",
+      "weight": 3,
+      "range": [
+        10,
+        12
+      ],
+      "drawn": false,
+      "_id": "6Z96EoipZrHJ0Jzn",
+      "flags": {},
+      "_key": "!tables.results!q0exLcoJVTrff9bd.6Z96EoipZrHJ0Jzn"
+    },
+    {
+      "text": "Zarcillos en lugar de dedos",
+      "type": "pack",
+      "documentCollection": "drsc-es-compendio-foundry.mutations",
+      "documentId": "zhcIe8x1lECKoHge",
+      "img": "systems/cyphersystem/icons/items/ability.svg",
+      "weight": 3,
+      "range": [
+        13,
+        15
+      ],
+      "drawn": false,
+      "_id": "4fliMwXqWJELSs32",
+      "flags": {},
+      "_key": "!tables.results!q0exLcoJVTrff9bd.4fliMwXqWJELSs32"
+    },
+    {
+      "text": "Zarcillos en lugar de brazos",
+      "type": "pack",
+      "documentCollection": "drsc-es-compendio-foundry.mutations",
+      "documentId": "kakDAHakQPGSRjIi",
+      "img": "systems/cyphersystem/icons/items/ability.svg",
+      "weight": 3,
+      "range": [
+        16,
+        18
+      ],
+      "drawn": false,
+      "_id": "c098nPXUuace8JLe",
+      "flags": {},
+      "_key": "!tables.results!q0exLcoJVTrff9bd.c098nPXUuace8JLe"
+    },
+    {
+      "text": "Zarcillos en lugar de ojos",
+      "type": "pack",
+      "documentCollection": "drsc-es-compendio-foundry.mutations",
+      "documentId": "CzQjRpCDrjpYCnBi",
+      "img": "systems/cyphersystem/icons/items/ability.svg",
+      "weight": 3,
+      "range": [
+        19,
+        21
+      ],
+      "drawn": false,
+      "_id": "5iON7Iavp69E22FD",
+      "flags": {},
+      "_key": "!tables.results!q0exLcoJVTrff9bd.5iON7Iavp69E22FD"
+    },
+    {
+      "text": "Zarcillos en lugar de piernas o pies",
+      "type": "pack",
+      "documentCollection": "drsc-es-compendio-foundry.mutations",
+      "documentId": "vHqMuOh7mB58o9eP",
+      "img": "systems/cyphersystem/icons/items/ability.svg",
+      "weight": 3,
+      "range": [
+        22,
+        24
+      ],
+      "drawn": false,
+      "_id": "GatgQagNnWmNjMdN",
+      "flags": {},
+      "_key": "!tables.results!q0exLcoJVTrff9bd.GatgQagNnWmNjMdN"
+    },
+    {
+      "text": "Raíces en lugar de pies",
+      "type": "pack",
+      "documentCollection": "drsc-es-compendio-foundry.mutations",
+      "documentId": "ilQ4jBO91qaiy3Ht",
+      "img": "systems/cyphersystem/icons/items/ability.svg",
+      "weight": 2,
+      "range": [
+        25,
+        26
+      ],
+      "drawn": false,
+      "_id": "qnyt5lYqhrWFNZms",
+      "flags": {},
+      "_key": "!tables.results!q0exLcoJVTrff9bd.qnyt5lYqhrWFNZms"
+    },
+    {
+      "text": "Cuerpo escamoso",
+      "type": "pack",
+      "documentCollection": "drsc-es-compendio-foundry.mutations",
+      "documentId": "RSgq04DJ4qhjJ6I6",
+      "img": "systems/cyphersystem/icons/items/ability.svg",
+      "weight": 3,
+      "range": [
+        27,
+        29
+      ],
+      "drawn": false,
+      "_id": "RdSrO4fhCUinrrWS",
+      "flags": {},
+      "_key": "!tables.results!q0exLcoJVTrff9bd.RdSrO4fhCUinrrWS"
+    },
+    {
+      "text": "Pelaje greñudo",
+      "type": "pack",
+      "documentCollection": "drsc-es-compendio-foundry.mutations",
+      "documentId": "YwxMWDS3OXoYogSJ",
+      "img": "systems/cyphersystem/icons/items/ability.svg",
+      "weight": 3,
+      "range": [
+        30,
+        32
+      ],
+      "drawn": false,
+      "_id": "G1Q5V3lenGNdYeO8",
+      "flags": {},
+      "_key": "!tables.results!q0exLcoJVTrff9bd.G1Q5V3lenGNdYeO8"
+    },
+    {
+      "text": "Cubierto de agujas o pinchos",
+      "type": "pack",
+      "documentCollection": "drsc-es-compendio-foundry.mutations",
+      "documentId": "MJtldW5M4Kw3NL3n",
+      "img": "systems/cyphersystem/icons/items/ability.svg",
+      "weight": 3,
+      "range": [
+        33,
+        35
+      ],
+      "drawn": false,
+      "_id": "g18qRnduwHpFLbZf",
+      "flags": {},
+      "_key": "!tables.results!q0exLcoJVTrff9bd.g18qRnduwHpFLbZf"
+    },
+    {
+      "text": "Púas",
+      "type": "pack",
+      "documentCollection": "drsc-es-compendio-foundry.mutations",
+      "documentId": "xhTy8Bg1k0IxEe3Y",
+      "img": "systems/cyphersystem/icons/items/ability.svg",
+      "weight": 3,
+      "range": [
+        36,
+        38
+      ],
+      "drawn": false,
+      "_id": "ez9rhlDECBccei5i",
+      "flags": {},
+      "_key": "!tables.results!q0exLcoJVTrff9bd.ez9rhlDECBccei5i"
+    },
+    {
+      "text": "Caparazón",
+      "type": "pack",
+      "documentCollection": "drsc-es-compendio-foundry.mutations",
+      "documentId": "QWcjCwaPzkmvdZd1",
+      "img": "systems/cyphersystem/icons/items/ability.svg",
+      "weight": 3,
+      "range": [
+        39,
+        41
+      ],
+      "drawn": false,
+      "_id": "DwDUcLN3Tz3z73C6",
+      "flags": {},
+      "_key": "!tables.results!q0exLcoJVTrff9bd.DwDUcLN3Tz3z73C6"
+    },
+    {
+      "text": "Piel espejada",
+      "type": "pack",
+      "documentCollection": "drsc-es-compendio-foundry.mutations",
+      "documentId": "Af7EFBGlWEgtGEa9",
+      "img": "systems/cyphersystem/icons/items/ability.svg",
+      "weight": 3,
+      "range": [
+        42,
+        44
+      ],
+      "drawn": false,
+      "_id": "xE6mZv1hD2eS9sjv",
+      "flags": {},
+      "_key": "!tables.results!q0exLcoJVTrff9bd.xE6mZv1hD2eS9sjv"
+    },
+    {
+      "text": "Clorofila",
+      "type": "pack",
+      "documentCollection": "drsc-es-compendio-foundry.mutations",
+      "documentId": "RqdLeKHPwd7WVQ2N",
+      "img": "systems/cyphersystem/icons/items/ability.svg",
+      "weight": 3,
+      "range": [
+        45,
+        47
+      ],
+      "drawn": false,
+      "_id": "6CmD8XysRUqpMVbK",
+      "flags": {},
+      "_key": "!tables.results!q0exLcoJVTrff9bd.6CmD8XysRUqpMVbK"
+    },
+    {
+      "text": "Cubierto de vainas que estallan",
+      "type": "pack",
+      "documentCollection": "drsc-es-compendio-foundry.mutations",
+      "documentId": "901HausAZScMoZcu",
+      "img": "systems/cyphersystem/icons/items/ability.svg",
+      "weight": 3,
+      "range": [
+        48,
+        50
+      ],
+      "drawn": false,
+      "_id": "BF6iIoz0netl8KVJ",
+      "flags": {},
+      "_key": "!tables.results!q0exLcoJVTrff9bd.BF6iIoz0netl8KVJ"
+    },
+    {
+      "text": "Articulación adicional en los brazos",
+      "type": "pack",
+      "documentCollection": "drsc-es-compendio-foundry.mutations",
+      "documentId": "CaolQsZixp0BuGx0",
+      "img": "systems/cyphersystem/icons/items/ability.svg",
+      "weight": 3,
+      "range": [
+        51,
+        53
+      ],
+      "drawn": false,
+      "_id": "tqLkaogCSoJR9Lk0",
+      "flags": {},
+      "_key": "!tables.results!q0exLcoJVTrff9bd.tqLkaogCSoJR9Lk0"
+    },
+    {
+      "text": "Articulación adicional en las piernas",
+      "type": "pack",
+      "documentCollection": "drsc-es-compendio-foundry.mutations",
+      "documentId": "vNJGS3y9W53fbcpc",
+      "img": "systems/cyphersystem/icons/items/ability.svg",
+      "weight": 3,
+      "range": [
+        54,
+        56
+      ],
+      "drawn": false,
+      "_id": "4Qk043rkTrC3H8iG",
+      "flags": {},
+      "_key": "!tables.results!q0exLcoJVTrff9bd.4Qk043rkTrC3H8iG"
+    },
+    {
+      "text": "Cuerpo gomoso",
+      "type": "pack",
+      "documentCollection": "drsc-es-compendio-foundry.mutations",
+      "documentId": "hic9Lmcgn7PrFXNF",
+      "img": "systems/cyphersystem/icons/items/ability.svg",
+      "weight": 3,
+      "range": [
+        57,
+        59
+      ],
+      "drawn": false,
+      "_id": "0dC6AEHzbFy6EnL1",
+      "flags": {},
+      "_key": "!tables.results!q0exLcoJVTrff9bd.0dC6AEHzbFy6EnL1"
+    },
+    {
+      "text": "Patas de araña en el torso",
+      "type": "pack",
+      "documentCollection": "drsc-es-compendio-foundry.mutations",
+      "documentId": "gmEtTBX63fXWv9KE",
+      "img": "systems/cyphersystem/icons/items/ability.svg",
+      "weight": 3,
+      "range": [
+        60,
+        62
+      ],
+      "drawn": false,
+      "_id": "HGAwgu2yr2f2A9QP",
+      "flags": {},
+      "_key": "!tables.results!q0exLcoJVTrff9bd.HGAwgu2yr2f2A9QP"
+    },
+    {
+      "text": "Brazos adicionales",
+      "type": "pack",
+      "documentCollection": "drsc-es-compendio-foundry.mutations",
+      "documentId": "pjg8x09NfVm6sGGJ",
+      "img": "systems/cyphersystem/icons/items/ability.svg",
+      "weight": 3,
+      "range": [
+        63,
+        65
+      ],
+      "drawn": false,
+      "_id": "pyaodMxM7hFpFNAd",
+      "flags": {},
+      "_key": "!tables.results!q0exLcoJVTrff9bd.pyaodMxM7hFpFNAd"
+    },
+    {
+      "text": "Piernas adicionales",
+      "type": "pack",
+      "documentCollection": "drsc-es-compendio-foundry.mutations",
+      "documentId": "dpPPDasVl7csNlUh",
+      "img": "systems/cyphersystem/icons/items/ability.svg",
+      "weight": 3,
+      "range": [
+        66,
+        68
+      ],
+      "drawn": false,
+      "_id": "4b8oIC7RBvlIIMv2",
+      "flags": {},
+      "_key": "!tables.results!q0exLcoJVTrff9bd.4b8oIC7RBvlIIMv2"
+    },
+    {
+      "text": "Patas de araña",
+      "type": "pack",
+      "documentCollection": "drsc-es-compendio-foundry.mutations",
+      "documentId": "2tda8bkrCvhivIba",
+      "img": "systems/cyphersystem/icons/items/ability.svg",
+      "weight": 3,
+      "range": [
+        69,
+        71
+      ],
+      "drawn": false,
+      "_id": "h2afbJ5O8pQwxERm",
+      "flags": {},
+      "_key": "!tables.results!q0exLcoJVTrff9bd.h2afbJ5O8pQwxERm"
+    },
+    {
+      "text": "Ojos de araña",
+      "type": "pack",
+      "documentCollection": "drsc-es-compendio-foundry.mutations",
+      "documentId": "ee0rJsi8Kn3UqNxe",
+      "img": "systems/cyphersystem/icons/items/ability.svg",
+      "weight": 3,
+      "range": [
+        72,
+        74
+      ],
+      "drawn": false,
+      "_id": "v9FRbSjN9Vjx29y7",
+      "flags": {},
+      "_key": "!tables.results!q0exLcoJVTrff9bd.v9FRbSjN9Vjx29y7"
+    },
+    {
+      "text": "Cola de serpiente",
+      "type": "pack",
+      "documentCollection": "drsc-es-compendio-foundry.mutations",
+      "documentId": "98QqAtPOiAlz5gtL",
+      "img": "systems/cyphersystem/icons/items/ability.svg",
+      "weight": 3,
+      "range": [
+        75,
+        77
+      ],
+      "drawn": false,
+      "_id": "rGh80ctLCtffSeKX",
+      "flags": {},
+      "_key": "!tables.results!q0exLcoJVTrff9bd.rGh80ctLCtffSeKX"
+    },
+    {
+      "text": "Cola de serpiente en lugar de piernas",
+      "type": "pack",
+      "documentCollection": "drsc-es-compendio-foundry.mutations",
+      "documentId": "dimDHxa0DIssGXft",
+      "img": "systems/cyphersystem/icons/items/ability.svg",
+      "weight": 3,
+      "range": [
+        78,
+        80
+      ],
+      "drawn": false,
+      "_id": "LvPnDHiBPHSH2tsW",
+      "flags": {},
+      "_key": "!tables.results!q0exLcoJVTrff9bd.LvPnDHiBPHSH2tsW"
+    },
+    {
+      "text": "Zarcillo con aguijón",
+      "type": "pack",
+      "documentCollection": "drsc-es-compendio-foundry.mutations",
+      "documentId": "CctRXycOLuAcCVbK",
+      "img": "systems/cyphersystem/icons/items/ability.svg",
+      "weight": 3,
+      "range": [
+        81,
+        83
+      ],
+      "drawn": false,
+      "_id": "J2GNoVle98cDxXYz",
+      "flags": {},
+      "_key": "!tables.results!q0exLcoJVTrff9bd.J2GNoVle98cDxXYz"
+    },
+    {
+      "text": "Ojos en tallos",
+      "type": "pack",
+      "documentCollection": "drsc-es-compendio-foundry.mutations",
+      "documentId": "yQtMjPPIhHW3zEgk",
+      "img": "systems/cyphersystem/icons/items/ability.svg",
+      "weight": 3,
+      "range": [
+        84,
+        86
+      ],
+      "drawn": false,
+      "_id": "eyqM7djxdStI3iQj",
+      "flags": {},
+      "_key": "!tables.results!q0exLcoJVTrff9bd.eyqM7djxdStI3iQj"
+    },
+    {
+      "text": "Ojos adicionales en las manos o los dedos",
+      "type": "pack",
+      "documentCollection": "drsc-es-compendio-foundry.mutations",
+      "documentId": "nx9ALco7Lc9eGynY",
+      "img": "systems/cyphersystem/icons/items/ability.svg",
+      "weight": 3,
+      "range": [
+        87,
+        89
+      ],
+      "drawn": false,
+      "_id": "oKKeuY3t5lhmsaaI",
+      "flags": {},
+      "_key": "!tables.results!q0exLcoJVTrff9bd.oKKeuY3t5lhmsaaI"
+    },
+    {
+      "text": "Cabeza anormalmente grande",
+      "type": "pack",
+      "documentCollection": "drsc-es-compendio-foundry.mutations",
+      "documentId": "YmWF74tgnpYrFiH5",
+      "img": "systems/cyphersystem/icons/items/ability.svg",
+      "weight": 4,
+      "range": [
+        90,
+        93
+      ],
+      "drawn": false,
+      "_id": "0wI4XFeHHYgkS13R",
+      "flags": {},
+      "_key": "!tables.results!q0exLcoJVTrff9bd.0wI4XFeHHYgkS13R"
+    },
+    {
+      "text": "Acuático",
+      "type": "pack",
+      "documentCollection": "drsc-es-compendio-foundry.mutations",
+      "documentId": "8rBNHkR6knT4S4J9",
+      "img": "systems/cyphersystem/icons/items/ability.svg",
+      "weight": 3,
+      "range": [
+        94,
+        96
+      ],
+      "drawn": false,
+      "_id": "LLGe2KbJSNCR8KJC",
+      "flags": {},
+      "_key": "!tables.results!q0exLcoJVTrff9bd.LLGe2KbJSNCR8KJC"
+    },
+    {
+      "text": "Alas (mutación)",
+      "type": "pack",
+      "documentCollection": "drsc-es-compendio-foundry.mutations",
+      "documentId": "g8Mz5bD8bZBq7HRl",
+      "img": "systems/cyphersystem/icons/items/ability.svg",
+      "weight": 2,
+      "range": [
+        97,
+        98
+      ],
+      "drawn": false,
+      "_id": "fRrzeZygBIvvctjg",
+      "flags": {},
+      "_key": "!tables.results!q0exLcoJVTrff9bd.fRrzeZygBIvvctjg"
+    },
+    {
+      "text": "Brazo cíborg",
+      "type": "pack",
+      "documentCollection": "drsc-es-compendio-foundry.mutations",
+      "documentId": "Xeyim5L4J2E02BNG",
+      "img": "systems/cyphersystem/icons/items/ability.svg",
+      "weight": 2,
+      "range": [
+        99,
+        100
+      ],
+      "drawn": false,
+      "_id": "xhviqIBeV5MkVPaE",
+      "flags": {},
+      "_key": "!tables.results!q0exLcoJVTrff9bd.xhviqIBeV5MkVPaE"
+    }
+  ],
+  "formula": "1d100",
+  "img": "icons/svg/d20-grey.svg",
+  "replacement": true,
+  "displayRoll": true,
+  "folder": "gdt026VFGyPB0bjs",
+  "ownership": {
+    "default": 0,
+    "8a7UeBuE2Te4Qbf0": 3
+  },
+  "flags": {},
+  "_stats": {
+    "compendiumSource": null,
+    "duplicateSource": null,
+    "coreVersion": "12.331",
+    "systemId": "cyphersystem",
+    "systemVersion": "3.0.0",
+    "createdTime": 1722182260553,
+    "modifiedTime": 1725174193035,
+    "lastModifiedBy": "8a7UeBuE2Te4Qbf0"
+  },
+  "_id": "q0exLcoJVTrff9bd",
+  "sort": 500000,
+  "_key": "!tables!q0exLcoJVTrff9bd"
+}

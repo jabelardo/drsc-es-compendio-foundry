@@ -1,0 +1,166 @@
+{
+  "name": "Zorro brujo",
+  "type": "npc",
+  "img": "modules/drsc-es-compendio-foundry/img/tokens/magical-beast.webp",
+  "system": {
+    "version": 3,
+    "basic": {
+      "level": 4
+    },
+    "pools": {
+      "health": {
+        "value": 15,
+        "max": 15
+      }
+    },
+    "combat": {
+      "damage": 4,
+      "armor": 0
+    },
+    "description": "",
+    "notes": "<p>Un zorro brujo es una criatura sobrenatural cuya forma natural es la de un zorro, pero que puede transformarse en una forma humana y caminar entre la gente corriente. Como los humanos, algunos son malvados, otros buenos y la mayoría están a medio camino, pero muchas de las historias y leyendas hablan de los malos. El pelaje de un zorro brujo suele ser rojo, negro o plateado, pero algunos son de un blanco puro. Los zorros brujos suelen tener varias colas (hasta nueve); la mayoría de las leyendas humanas dicen que la criatura gana más colas a medida que se hace mayor, más sabia y más poderosa.</p><p>Los zorros brujos no tienen moral humana, pero los que son amistosos con los humanos se esfuerzan por adaptarse, con resultados dispares. Por ejemplo, a un zorro brujo le parece bien robarle algo a una persona que le cae mal y regalárselo a alguien que le cae bien. La mayoría de los zorros brujos tienen miedo de los perros y evitan pasar tiempo cerca de ellos o de las personas que los tienen.</p><blockquote><p>A los zorros brujos también se los conoce como vulpes o zorros hechiceros.</p></blockquote><p><strong>Motivación:</strong> Aprovecharse de la sociedad humana o vivir en ella; conocimiento y poder</p><p><strong>Entorno:</strong> Cualquier lugar donde puedan vivir los humanos, o casas o madrigueras en el bosque</p><p><strong>Salud:</strong> 15</p><p><strong>Daño que inflige:</strong> 4 puntos</p><p><strong>Movimiento:</strong> Corto</p><p><strong>Ajustes:</strong> Nivel 6 para disfraz e interacción social</p><p><strong>Combate:</strong> Un zorro brujo en forma de zorro puede atacar con su mordisco, y en forma humana usa armas humanas, pero en general prefiere la magia. La mayoría de los zorros brujos pueden usar las siguientes capacidades.</p><ul><li><p><strong>Desconcertar:</strong> El zorro brujo hechiza a un enemigo a corto alcance que falle una tirada de Defensa por Intelecto. El enemigo se vuelve contra sus aliados, se aleja o espera en silencio, según le indique el zorro brujo. Esto dura un minuto, o termina antes si el personaje tiene éxito en una tirada de Defensa por Intelecto como parte de su turno.</p></li><li><p><strong>Alimentarse:</strong> El zorro brujo absorbe la fuerza vital de una persona muerta o casi muerta adyacente (a criterio del DJ), o se come el corazón de una persona muerta, lo que le restaura 4 puntos de salud y alivia todas sus tareas durante el día siguiente.</p></li><li><p><strong>Disfraz humano:</strong> El zorro brujo cambia de forma y adopta una forma humana (de cualquier género y edad). Normalmente tiene algún \"indicio\" que delata su naturaleza no humana, como una cola de zorro, una cara parecida a la de un zorro, pelaje en el cuerpo o la sombra de un zorro. El zorro brujo puede volver a su forma de zorro como parte de otra acción.</p></li><li><p><strong>Ilusión:</strong> El zorro brujo crea una ilusión inmóvil en un área corta, como hacer que una choza parezca un hogar o que un claro vacío parezca inquietante y opresivo. La ilusión dura mientras el zorro brujo permanezca a larga distancia.</p></li><li><p><strong>Descarga mágica:</strong> El zorro brujo ataca a una criatura a corto alcance con electricidad, fuego o veneno, e inflige 4 puntos de daño de Vigor o de Velocidad (ignora la Armadura).</p></li></ul><p><strong>Interacción:</strong> Un zorro brujo en forma humana intenta mantener la apariencia de ser humano todo el tiempo que puede. Una vez revelada su verdadera naturaleza, lo más probable es que negocie para conseguir lo que quiere (un hogar, seguridad, sus antojos mágicos) o que ataque o huya si las negociaciones se vuelven en su contra.</p><p><strong>Uso:</strong> Un zorro brujo puede ser una amenaza, un ladrón, un criminal, un rival, un informante o una pareja romántica, según su actitud personal y la reacción de los personajes jugadores. Le gusta intercambiar los secretos que conoce a cambio de seguridad y compañía.</p><p><strong>Botín:</strong> Un zorro brujo suele tener uno o dos Cyphers y algunos @UUID[Compendium.drsc-es-compendio-foundry.cypher-journals.JournalEntry.uYj810AF3vGKmf4l.JournalEntryPage.mBReCzdYxmEAMx03]{ingredientes mágicos}. La mayor parte del resto de su riqueza son en realidad hojas, ramitas, piedras y trozos de papel, todos cubiertos de ilusiones.</p>",
+    "settings": {
+      "general": {
+        "initiativeBonus": 0,
+        "hideArchive": false
+      },
+      "equipment": {
+        "ammo": {
+          "active": false
+        },
+        "attacks": {
+          "active": false
+        },
+        "armor": {
+          "active": false
+        },
+        "cyphers": {
+          "active": false,
+          "label": ""
+        },
+        "artifacts": {
+          "active": false,
+          "label": ""
+        },
+        "oddities": {
+          "active": false,
+          "label": ""
+        },
+        "materials": {
+          "active": false,
+          "label": ""
+        }
+      }
+    }
+  },
+  "prototypeToken": {
+    "name": "Zorro brujo",
+    "displayName": 50,
+    "actorLink": false,
+    "appendNumber": false,
+    "prependAdjective": false,
+    "width": 1,
+    "height": 1,
+    "texture": {
+      "src": "modules/drsc-es-compendio-foundry/img/tokens/magical-beast.webp",
+      "anchorX": 0.5,
+      "anchorY": 0.5,
+      "offsetX": 0,
+      "offsetY": 0,
+      "fit": "contain",
+      "scaleX": 1,
+      "scaleY": 1,
+      "rotation": 0,
+      "tint": "#ffffff",
+      "alphaThreshold": 0.75
+    },
+    "hexagonalShape": 0,
+    "lockRotation": false,
+    "rotation": 0,
+    "alpha": 1,
+    "disposition": -1,
+    "displayBars": 20,
+    "bar1": {
+      "attribute": "pools.health"
+    },
+    "bar2": {
+      "attribute": "basic.level"
+    },
+    "light": {
+      "negative": false,
+      "priority": 0,
+      "alpha": 0.5,
+      "angle": 360,
+      "bright": 0,
+      "color": null,
+      "coloration": 1,
+      "dim": 0,
+      "attenuation": 0.5,
+      "luminosity": 0.5,
+      "saturation": 0,
+      "contrast": 0,
+      "shadows": 0,
+      "animation": {
+        "type": null,
+        "speed": 5,
+        "intensity": 5,
+        "reverse": false
+      },
+      "darkness": {
+        "min": 0,
+        "max": 1
+      }
+    },
+    "sight": {
+      "enabled": false,
+      "range": 0,
+      "angle": 360,
+      "visionMode": "basic",
+      "color": null,
+      "attenuation": 0.1,
+      "brightness": 0,
+      "saturation": 0,
+      "contrast": 0
+    },
+    "detectionModes": [],
+    "occludable": {
+      "radius": 0
+    },
+    "ring": {
+      "enabled": false,
+      "colors": {
+        "ring": null,
+        "background": null
+      },
+      "effects": 0,
+      "subject": {
+        "scale": 1,
+        "texture": null
+      }
+    },
+    "flags": {},
+    "randomImg": false
+  },
+  "items": [],
+  "effects": [],
+  "folder": null,
+  "ownership": {
+    "default": 0,
+    "Y5l4os2gH4UB8COB": 3,
+    "8a7UeBuE2Te4Qbf0": 3
+  },
+  "flags": {},
+  "_stats": {
+    "compendiumSource": null,
+    "duplicateSource": null,
+    "coreVersion": "12.331",
+    "systemId": "cyphersystem",
+    "systemVersion": "3.1.1",
+    "createdTime": 1728666671015,
+    "modifiedTime": 1744894277475,
+    "lastModifiedBy": "8a7UeBuE2Te4Qbf0"
+  },
+  "_id": "Vxvqr02HyDYGBsWO",
+  "sort": 0,
+  "_key": "!actors!Vxvqr02HyDYGBsWO"
+}

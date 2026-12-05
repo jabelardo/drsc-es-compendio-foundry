@@ -1,0 +1,63 @@
+{
+  "_id": "IvKd5vkPypJbB1Ip",
+  "name": "Reunir información",
+  "type": "ability",
+  "img": "systems/cyphersystem/icons/items/ability.svg",
+  "effects": [],
+  "folder": null,
+  "sort": 0,
+  "flags": {
+    "core": {
+      "sourceId": "Compendium.drsc-es-compendio-foundry.abilities.IvKd5vkPypJbB1Ip"
+    }
+  },
+  "system": {
+    "version": 2,
+    "description": "<p>Cuando estás en un grupo de personas (una caravana, un palacio, un pueblo, una ciudad, etc.) puedes preguntar sobre cualquier tema que elijas y salir con información útil. Puedes hacer una pregunta concreta o simplemente obtener datos generales. También puedes hacerte una buena idea de la disposición general del lugar en cuestión, anotar la presencia de todos los lugares importantes e incluso fijarte en detalles oscuros. Por ejemplo, no sólo averiguas si alguien en el palacio ha visto al chico desaparecido, sino que obtienes un conocimiento de la disposición del propio palacio, notas todas las entradas y cuáles se utilizan más a menudo que otras, y te das cuenta de que todo el mundo parece evitar el pozo del patio oriental por alguna razón. Acción para iniciar, alrededor de una hora para completar.</p>",
+    "archived": false,
+    "favorite": false,
+    "settings": {
+      "rollButton": {
+        "pool": "Pool",
+        "skill": "Practiced",
+        "assets": 0,
+        "effort1": 0,
+        "effort2": 0,
+        "effort3": 0,
+        "stepModifier": "eased",
+        "additionalSteps": 0,
+        "additionalCost": 0,
+        "damage": 0,
+        "damagePerLOE": 3,
+        "teen": "",
+        "bonus": 0,
+        "macroUuid": "",
+        "macroExecuteAsGM": false
+      },
+      "general": {
+        "sorting": "Ability",
+        "spellTier": "low",
+        "unmaskedForm": "Mask"
+      }
+    },
+    "basic": {
+      "cost": "2",
+      "pool": "Intellect"
+    }
+  },
+  "ownership": {
+    "default": 0,
+    "k2TkElLx959B0lm5": 3
+  },
+  "_stats": {
+    "systemId": "cyphersystem",
+    "systemVersion": "2.0.0-a1",
+    "coreVersion": "12.328",
+    "createdTime": null,
+    "modifiedTime": 1664959718891,
+    "lastModifiedBy": "rLeavHPrdkq6xjNt",
+    "compendiumSource": "Compendium.drsc-es-compendio-foundry.abilities.IvKd5vkPypJbB1Ip",
+    "duplicateSource": null
+  },
+  "_key": "!items!IvKd5vkPypJbB1Ip"
+}

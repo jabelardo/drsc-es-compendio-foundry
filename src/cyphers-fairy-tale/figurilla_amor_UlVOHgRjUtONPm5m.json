@@ -1,0 +1,44 @@
+{
+  "name": "Figurilla (Amor)",
+  "type": "cypher",
+  "img": "systems/cyphersystem/icons/items/cypher.svg",
+  "system": {
+    "version": 2,
+    "description": "<p><strong>Nivel:</strong> 1d6 + 2</p><p><strong>Aspecto:</strong> Pequeña figura hecha de cera, adornada con flores y hierbas</p><p><strong>Efecto:</strong> Dar la figura a otro ser vivo en una breve ceremonia (normalmente simplemente diciendo el nombre del ser y haciendo una oferta de profunda emoción positiva) le protege de todos los efectos dañinos la próxima vez que sea atacado. Si la emoción positiva es correspondida (por ejemplo, entre amigos o amantes), el que la ofrece también queda protegido. Por ejemplo, la próxima vez que alguien blande una espada, pronuncia una maldición o intenta envenenar a la criatura, el intento falla automáticamente, y si la criatura resbalara cerca de un pozo profundo, no caería en él. Entregar la figura a otro es una acción.</p>",
+    "archived": false,
+    "favorite": false,
+    "basic": {
+      "level": "1d6+2",
+      "type": [
+        2,
+        1
+      ],
+      "identified": true
+    },
+    "settings": {
+      "general": {
+        "nameUnidentified": ""
+      }
+    }
+  },
+  "effects": [],
+  "flags": {},
+  "_stats": {
+    "systemId": "cyphersystem",
+    "systemVersion": "3.0.0",
+    "coreVersion": "12.330",
+    "createdTime": 1685279289170,
+    "modifiedTime": 1723474151748,
+    "lastModifiedBy": "8a7UeBuE2Te4Qbf0",
+    "compendiumSource": null,
+    "duplicateSource": null
+  },
+  "_id": "UlVOHgRjUtONPm5m",
+  "folder": null,
+  "sort": 0,
+  "ownership": {
+    "default": 0,
+    "yThCrv1jSfPXOC2U": 3
+  },
+  "_key": "!items!UlVOHgRjUtONPm5m"
+}

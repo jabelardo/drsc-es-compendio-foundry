@@ -1,0 +1,229 @@
+{
+  "name": "Hada (Cuentos de hadas)",
+  "type": "npc",
+  "img": "modules/drsc-es-compendio-foundry/img/tokens/fey_faerie.webp",
+  "system": {
+    "version": 4,
+    "basic": {
+      "level": 3
+    },
+    "pools": {
+      "health": {
+        "value": 12,
+        "max": 12
+      }
+    },
+    "combat": {
+      "damage": 4,
+      "armor": 0
+    },
+    "description": "",
+    "notes": "<p>En general, las hadas son humanoides, de pequeña estatura y mágicas. Se asocian con la música, la alegría, los trucos y las burlas. Ver una es un presagio, con suerte, el presagio de una canción tonta o la primera aparición de un nuevo y molesto compañero de camino (la propia hada avistada) revoloteando por ahí, haciendo las preguntas de un curioso niño de cuatro años embriagado de agua azucarada y helado. Algunas hadas son tricksters, les encanta gastar bromas y robar ropa, equipo u objetos preciados. Otras son maliciosas, atraen a los viajeros a sus destinos, hacen tratos mortales y obligan a otros a permanecer cautivos.</p><p>No todas las hadas tienen alas, pero las que las tienen encuentran muchas formas de utilizarlas en su beneficio.</p><p><strong>Motivación:</strong> Impredecible</p><p><strong>Entorno:</strong> Se encuentran solas o en bandadas de tres a doce, normalmente en bosques</p><p><strong>Salud:</strong> 12</p><p><strong>Daño que inflige:</strong> 4 puntos</p><p><strong>Movimiento:</strong> Inmediato; largo al volar</p><p><strong>Ajustes:</strong> Nivel 5 para tareas relacionadas con artes escénicas y engaño; nivel 5 para Defensa por velocidad debido a su tamaño y rapidez</p><p><strong>Combate:</strong> Un hada ataca lanzando polvo mágico centelleante a un objetivo a corto alcance. Además, si un hada es tocada o golpeada por un arma cuerpo a cuerpo, más polvo mágico sale despedido del hada y nubla al atacante, que debe tener éxito en una tarea de Defensa por Velocidad o sufrir la misma cantidad de daño que acaba de infligir al hada. A veces las hadas empuñan armas pequeñas, como arcos, lanzas o espadas; trátalas como armas ligeras.</p><p>Un hada puede ver en la oscuridad, pero también puede emitir luz brillante (a menudo de colores) y aparecer como un humanoide resplandeciente o una esfera iluminada.</p><p>Las hadas recuperan 1 punto de salud por ronda mientras su Salud esté por encima de 0, a menos que hayan sido dañadas con un arma argentada o de hierro frío.</p><p>Además de infligir daño con su polvo de hadas y las armas que elijan, las hadas disponen de una serie de maldiciones y capacidades. Entre ellas se incluyen las siguientes:</p><p><strong>Amigo de los animales:</strong> La mayoría de las hadas pueden comunicarse con los animales, y unas pocas pueden incluso invocar animales a largo alcance para que les ayuden y protejan. Algunas hadas también pueden conceder a otros la capacidad de comunicarse con los animales, pero sólo durante un día.</p><p><strong>Hechizar:</strong> Algunas hadas pueden intentar usar una canción o un despliegue de luz para hechizar a otros a corto alcance. El objetivo debe tener éxito en una tarea de Defensa por Intelecto o caer en un estado de sugestión durante una hora. Durante este periodo, el objetivo puede ser dirigido por el hada hasta que sea atacado, dañado o sacudido de su encanto.</p><p><strong>Clarividencia:</strong> El hada concede a alguien la capacidad de ver el futuro, el pasado, las hadas o uno de los mundos ocultos de las hadas. Este don dura un día, o hasta que el personaje haga una tirada de recuperación de diez horas.</p><p><strong>Curar:</strong> el hada se cura a sí misma, a una planta, a una criatura o a otro personaje 1d6 + 2 puntos de daño.</p><p><strong>Ilusión:</strong> Las hadas poderosas pueden lanzar elaboradas y convincentes ilusiones que hacen que ellas y sus mundos parezcan más atractivos y bellos. Las ilusiones pueden cubrir hasta una milla de área. Ver a través de la ilusión es una tarea igual al nivel del hada y dura diez minutos. Después de eso, el espectador vuelve a ver la ilusión y olvida rápidamente que vio algo más.</p><p><strong>Invisibilidad:</strong> Hace al hada invisible a la mayoría de los ojos. Ver, oír o sentir a un hada cuando es invisible es una tarea igual al nivel del hada. Un intento fallido de ver un hada hace que el espectador vea algo que daña su mente, infligiendo 1 punto de daño de Intelecto.</p><p><strong>Vórtice:</strong> Una táctica defensiva en la que una o más hadas amenazadas utilizan sus alas para crear una fuerte ráfaga de viento, tornado o vórtice. El viento hace retroceder a sus enemigos una gran distancia y les inflige 2 puntos de daño.</p><p>Las hadas tienen una gran variedad de debilidades, como la plata, el hierro, la tecnología, el azúcar y la sal (deben contar cada grano) y la nata (las intoxica). Pero no todas las hadas tienen las mismas debilidades, y algunas pueden no tener ninguna.</p><p><strong>Interacción:</strong> Las hadas son criaturas volubles, pero excepto las maliciosas, se puede negociar con ellas, especialmente si se les ofrecen dulces, vino, crema u otros regalos. Dicho esto, la capacidad de atención de las hadas es limitada, por lo que incluso una que tenga buenas intenciones podría acabar dejando a los PJs en la estacada justo en el momento equivocado.</p><p><strong>Uso:</strong> Los personajes se encuentran con un hada herida, que promete concederles su deseo más profundo si aceptan ayudarla. Deben decidir si creen que el hada habla en serio o si se trata de una trampa.</p><p><strong>Botín:</strong> Las pequeñas bolsas que llevan las hadas están llenas de baratijas del bosque, pero algunas de esas bolsas son diez veces más grandes por dentro y podrían contener objetos caros o Cyphers.</p><blockquote><p><strong>Intromisión del DJ:</strong> Un personaje hace accidentalmente algo que ofende a un hada servicial, provocando que se vuelva contra él.</p></blockquote>",
+    "settings": {
+      "general": {
+        "initiativeBonus": 0,
+        "hideArchive": false
+      },
+      "equipment": {
+        "ammo": {
+          "active": false
+        },
+        "attacks": {
+          "active": false
+        },
+        "armor": {
+          "active": false
+        },
+        "cyphers": {
+          "active": false,
+          "label": ""
+        },
+        "artifacts": {
+          "active": false,
+          "label": ""
+        },
+        "oddities": {
+          "active": false,
+          "label": ""
+        },
+        "materials": {
+          "active": false,
+          "label": ""
+        }
+      }
+    }
+  },
+  "prototypeToken": {
+    "name": "Hada (Cuentos de hadas)",
+    "displayName": 50,
+    "actorLink": false,
+    "texture": {
+      "src": "modules/drsc-es-compendio-foundry/img/tokens/fey_faerie.webp",
+      "scaleX": 1,
+      "scaleY": 1,
+      "offsetX": 0,
+      "offsetY": 0,
+      "rotation": 0,
+      "tint": "#ffffff",
+      "anchorX": 0.5,
+      "anchorY": 0.5,
+      "fit": "contain",
+      "alphaThreshold": 0.75
+    },
+    "width": 1,
+    "height": 1,
+    "lockRotation": false,
+    "rotation": 0,
+    "alpha": 1,
+    "disposition": -1,
+    "displayBars": 20,
+    "bar1": {
+      "attribute": "pools.health"
+    },
+    "bar2": {
+      "attribute": "basic.level"
+    },
+    "light": {
+      "alpha": 0.5,
+      "angle": 360,
+      "bright": 0,
+      "color": null,
+      "coloration": 1,
+      "dim": 0,
+      "attenuation": 0.5,
+      "luminosity": 0.5,
+      "saturation": 0,
+      "contrast": 0,
+      "shadows": 0,
+      "animation": {
+        "type": null,
+        "speed": 5,
+        "intensity": 5,
+        "reverse": false
+      },
+      "darkness": {
+        "min": 0,
+        "max": 1
+      },
+      "negative": false,
+      "priority": 0
+    },
+    "sight": {
+      "enabled": false,
+      "range": 0,
+      "angle": 360,
+      "visionMode": "basic",
+      "color": null,
+      "attenuation": 0.1,
+      "brightness": 0,
+      "saturation": 0,
+      "contrast": 0
+    },
+    "detectionModes": [],
+    "flags": {
+      "barbrawl": {
+        "resourceBars": {
+          "bar1": {
+            "order": 0,
+            "id": "bar1",
+            "attribute": "pools.health",
+            "mincolor": "#FF0000",
+            "maxcolor": "#80FF00",
+            "position": "bottom-inner",
+            "otherVisibility": 0,
+            "ownerVisibility": 50,
+            "gmVisibility": -1,
+            "hideFull": false,
+            "hideEmpty": false,
+            "hideCombat": false,
+            "hideNoCombat": false,
+            "indentLeft": null,
+            "indentRight": null,
+            "shareHeight": false,
+            "style": "user",
+            "label": "",
+            "invert": false,
+            "invertDirection": false,
+            "subdivisions": null,
+            "subdivisionsOwner": false,
+            "fgImage": "",
+            "bgImage": "",
+            "opacity": null
+          },
+          "bar2": {
+            "order": 1,
+            "id": "bar2",
+            "attribute": "basic.level",
+            "max": null,
+            "mincolor": "#000080",
+            "maxcolor": "#80B3FF",
+            "position": "top-inner",
+            "otherVisibility": 0,
+            "ownerVisibility": 50,
+            "gmVisibility": -1,
+            "hideFull": false,
+            "hideEmpty": false,
+            "hideCombat": false,
+            "hideNoCombat": false,
+            "indentLeft": null,
+            "indentRight": null,
+            "shareHeight": false,
+            "style": "user",
+            "label": "",
+            "invert": false,
+            "invertDirection": false,
+            "subdivisions": null,
+            "subdivisionsOwner": false,
+            "fgImage": "",
+            "bgImage": "",
+            "opacity": null
+          }
+        }
+      }
+    },
+    "randomImg": false,
+    "appendNumber": false,
+    "prependAdjective": false,
+    "hexagonalShape": 0,
+    "occludable": {
+      "radius": 0
+    },
+    "ring": {
+      "enabled": false,
+      "colors": {
+        "ring": null,
+        "background": null
+      },
+      "effects": 1,
+      "subject": {
+        "scale": 1,
+        "texture": null
+      }
+    }
+  },
+  "items": [],
+  "effects": [],
+  "ownership": {
+    "default": 0,
+    "yThCrv1jSfPXOC2U": 3
+  },
+  "flags": {
+    "core": {
+      "sourceId": "Actor.YbqqaHSom0SOcCia"
+    }
+  },
+  "_stats": {
+    "systemId": "cyphersystem",
+    "systemVersion": "2.11.1",
+    "coreVersion": "12.331",
+    "createdTime": 1676279040601,
+    "modifiedTime": 1744887326828,
+    "lastModifiedBy": "8a7UeBuE2Te4Qbf0",
+    "compendiumSource": "Actor.YbqqaHSom0SOcCia",
+    "duplicateSource": null
+  },
+  "folder": null,
+  "sort": 11600000,
+  "_id": "ZoyQXTMuKbJr8vvg",
+  "_key": "!actors!ZoyQXTMuKbJr8vvg"
+}

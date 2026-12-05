@@ -1,0 +1,41 @@
+{
+  "name": "Realiza ciencia extraña",
+  "_id": "rMwJPSqI9AEyTtZY",
+  "folder": null,
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {},
+  "categories": [],
+  "_key": "!journal!rMwJPSqI9AEyTtZY",
+  "pages": [
+    {
+      "name": "Realiza ciencia extraña",
+      "type": "text",
+      "_id": "SBSrrhtZODI5ywgQ",
+      "sort": 0,
+      "title": {
+        "show": true,
+        "level": 1
+      },
+      "image": {},
+      "text": {
+        "format": 1,
+        "content": "<p>@focus</p><p>@UUID[Compendium.drsc-es-compendio-foundry.cypher-journals.JournalEntry.HU5p27cbP2MeMvJY.JournalEntryPage.I2TGn4agnwjZwYLZ]{Realiza ciencia extraña}</p><p>Tu perspicacia y habilidad preternaturales te convierten en un científico capaz de realizar hazañas asombrosas.</p><p>@ability @Compendium[drsc-es-compendio-foundry.abilities.4PVFXmi2cxI8MdpR] @tier 1</p><p>@ability @Compendium[drsc-es-compendio-foundry.abilities.eEGFknWQZUBNXn99] @tier 1</p><p>@ability @Compendium[drsc-es-compendio-foundry.abilities.mFPUUmBIcGGsuwNd] @tier 2</p><p>Elige uno de:</p><p>@ability @Compendium[drsc-es-compendio-foundry.abilities.G0hoaZFQpdG7FfxO] @tier 3</p><p>@ability @Compendium[drsc-es-compendio-foundry.abilities.b776WTF2u1roh3n0] @tier 3</p><p>@ability @Compendium[drsc-es-compendio-foundry.abilities.eEGFknWQZUBNXn99] @tier 4</p><p>@ability @Compendium[drsc-es-compendio-foundry.abilities.gjBFpV2OvDmBqeE3] @tier 4</p><p>@ability @Compendium[drsc-es-compendio-foundry.abilities.RHLBHQuskBAVGnU8] @tier 5</p><p>@ability @Compendium[drsc-es-compendio-foundry.abilities.CyuPiJdYZIfNcTSy] @tier 6</p><p>Elige uno de:</p><p>@ability @Compendium[drsc-es-compendio-foundry.abilities.JeqLEAcHOYVd78TH] @tier 6</p><p>@ability @Compendium[drsc-es-compendio-foundry.abilities.FjXL6iSD1CJKbuGT] @tier 6</p>",
+        "markdown": ""
+      },
+      "video": {
+        "controls": true,
+        "volume": 0.5
+      },
+      "src": null,
+      "system": {},
+      "ownership": {
+        "default": -1
+      },
+      "flags": {},
+      "_key": "!journal.pages!rMwJPSqI9AEyTtZY.SBSrrhtZODI5ywgQ"
+    }
+  ]
+}

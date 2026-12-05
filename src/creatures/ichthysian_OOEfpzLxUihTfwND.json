@@ -1,0 +1,225 @@
+{
+  "name": "Ichthysian",
+  "type": "npc",
+  "img": "modules/drsc-es-compendio-foundry/img/tokens/humanoid_lizardfolk.webp",
+  "system": {
+    "version": 4,
+    "basic": {
+      "level": 5
+    },
+    "pools": {
+      "health": {
+        "value": 18,
+        "max": 18
+      }
+    },
+    "combat": {
+      "damage": 6,
+      "armor": 2
+    },
+    "description": "",
+    "notes": "<p>Se cree que los ichthysians son descendientes acuáticos evolutivos de los homínidos o el resultado de experimentos que intentan fusionar ADN humano y de anfibios o peces. Son físicamente similares a los humanos, erguidos, con manos palmeadas, garras, rasgos de rana o pez, branquias y músculos fuertes debido a toda una vida nadando. Viven en el agua, pero se sienten cómodos haciendo incursiones prolongadas en tierra. Su inteligencia está entre la de un animal inteligente y la de un ser humano; pueden utilizar herramientas sencillas, como piedras y palos, y pueden construir presas para modificar los cursos de agua de su territorio.</p><p>Algunos ichthysians tienen fama de poder curar a otros, y las aldeas locales pueden adorar a estos seres como dioses.</p><p><strong>Motivación:</strong> Alimentación (carne), curiosidad, soledad.</p><p><strong>Entorno:</strong> Cualquier lugar cerca de masas de agua dulce</p><p><strong>Salud:</strong> 18</p><p><strong>Daño que inflige:</strong> 6 puntos</p><p><strong>Armadura:</strong> 2</p><p><strong>Movimiento:</strong> Corto en tierra; largo en el agua</p><p><strong>Ajustes:</strong> Nivel 6 para tareas basadas en fuerza y nadar; nivel 3 para defensa contra veneno</p><p><strong>Combate:</strong> Los ichthysians atacan con sus poderosas garras. Son menos móviles en tierra y prefieren atacar desde el agua. Si se ven superados, prefieren huir a aguas profundas y oscuras que luchar hasta la muerte.</p><p>Un ichthysian regenera 2 puntos de salud en cada ronda, siempre que comience la ronda con al menos 0 puntos de salud. Esta regeneración alarga enormemente su vida, y es habitual que lleguen a vivir más de doscientos años.</p><p>Los ichthysians son propensos a mutaciones, especialmente en respuesta a contaminantes y otros agentes químicos. Estas mutaciones pueden ser deformidades físicas, pero pueden ser tan extrañas como carne transparente, piel venenosa, ojos adicionales con sentidos mejorados o extremidades adicionales.</p><p><strong>Interacción:</strong> Los ichthysians no son agresivos, pero tomarán represalias con toda su fuerza contra cualquier cosa que les ataque, y alguno puede recordar enemigos humanos específicos de su pasado.</p><p><strong>Uso:</strong> Se ha avistado un críptido pez-persona en las inmediaciones de una zona deforestada adyacente a un caudaloso río. Los aldeanos cuentan historias de un antiguo dios del agua que cura enfermedades y concede deseos.</p><p><strong>Botín:</strong> La guarida de un ichthysian podría tener una extraña reliquia o dispositivo que funciona como un Cypher o artefacto.</p><blockquote><p><strong>Intromisión del DJ:</strong> Un ichthysian muerto de repente regenera 5 de salud e inmediatamente ataca o intenta huir.</p></blockquote><p>El ichthysian muta repentinamente en respuesta a un ataque, ganando a partir de entonces +2 de Armadura o +2 niveles en defensa contra ese tipo de ataque.</p>",
+    "settings": {
+      "general": {
+        "initiativeBonus": 0,
+        "hideArchive": false
+      },
+      "equipment": {
+        "ammo": {
+          "active": false
+        },
+        "attacks": {
+          "active": false
+        },
+        "armor": {
+          "active": false
+        },
+        "cyphers": {
+          "active": false,
+          "label": ""
+        },
+        "artifacts": {
+          "active": false,
+          "label": ""
+        },
+        "oddities": {
+          "active": false,
+          "label": ""
+        },
+        "materials": {
+          "active": false,
+          "label": ""
+        }
+      }
+    }
+  },
+  "prototypeToken": {
+    "name": "Ichthysian",
+    "displayName": 50,
+    "actorLink": false,
+    "texture": {
+      "src": "modules/drsc-es-compendio-foundry/img/tokens/humanoid_lizardfolk.webp",
+      "scaleX": 1,
+      "scaleY": 1,
+      "offsetX": 0,
+      "offsetY": 0,
+      "rotation": 0,
+      "tint": "#ffffff",
+      "anchorX": 0.5,
+      "anchorY": 0.5,
+      "fit": "contain",
+      "alphaThreshold": 0.75
+    },
+    "width": 1,
+    "height": 1,
+    "lockRotation": false,
+    "rotation": 0,
+    "alpha": 1,
+    "disposition": -1,
+    "displayBars": 20,
+    "bar1": {
+      "attribute": "pools.health"
+    },
+    "bar2": {
+      "attribute": "basic.level"
+    },
+    "light": {
+      "alpha": 0.5,
+      "angle": 360,
+      "bright": 0,
+      "color": null,
+      "coloration": 1,
+      "dim": 0,
+      "attenuation": 0.5,
+      "luminosity": 0.5,
+      "saturation": 0,
+      "contrast": 0,
+      "shadows": 0,
+      "animation": {
+        "type": null,
+        "speed": 5,
+        "intensity": 5,
+        "reverse": false
+      },
+      "darkness": {
+        "min": 0,
+        "max": 1
+      },
+      "negative": false,
+      "priority": 0
+    },
+    "sight": {
+      "enabled": false,
+      "range": 0,
+      "angle": 360,
+      "visionMode": "basic",
+      "color": null,
+      "attenuation": 0.1,
+      "brightness": 0,
+      "saturation": 0,
+      "contrast": 0
+    },
+    "detectionModes": [],
+    "flags": {
+      "barbrawl": {
+        "resourceBars": {
+          "bar1": {
+            "order": 0,
+            "id": "bar1",
+            "attribute": "pools.health",
+            "mincolor": "#FF0000",
+            "maxcolor": "#80FF00",
+            "position": "bottom-inner",
+            "otherVisibility": 0,
+            "ownerVisibility": 50,
+            "gmVisibility": -1,
+            "hideFull": false,
+            "hideEmpty": false,
+            "hideCombat": false,
+            "hideNoCombat": false,
+            "indentLeft": null,
+            "indentRight": null,
+            "shareHeight": false,
+            "style": "user",
+            "label": "",
+            "invert": false,
+            "invertDirection": false,
+            "subdivisions": null,
+            "subdivisionsOwner": false,
+            "fgImage": "",
+            "bgImage": "",
+            "opacity": null
+          },
+          "bar2": {
+            "order": 1,
+            "id": "bar2",
+            "attribute": "basic.level",
+            "max": null,
+            "mincolor": "#000080",
+            "maxcolor": "#80B3FF",
+            "position": "top-inner",
+            "otherVisibility": 0,
+            "ownerVisibility": 50,
+            "gmVisibility": -1,
+            "hideFull": false,
+            "hideEmpty": false,
+            "hideCombat": false,
+            "hideNoCombat": false,
+            "indentLeft": null,
+            "indentRight": null,
+            "shareHeight": false,
+            "style": "user",
+            "label": "",
+            "invert": false,
+            "invertDirection": false,
+            "subdivisions": null,
+            "subdivisionsOwner": false,
+            "fgImage": "",
+            "bgImage": "",
+            "opacity": null
+          }
+        }
+      }
+    },
+    "randomImg": false,
+    "appendNumber": false,
+    "prependAdjective": false,
+    "hexagonalShape": 0,
+    "occludable": {
+      "radius": 0
+    },
+    "ring": {
+      "enabled": false,
+      "colors": {
+        "ring": null,
+        "background": null
+      },
+      "effects": 1,
+      "subject": {
+        "scale": 1,
+        "texture": null
+      }
+    }
+  },
+  "items": [],
+  "effects": [],
+  "flags": {},
+  "_stats": {
+    "systemId": "cyphersystem",
+    "systemVersion": "2.11.1",
+    "coreVersion": "12.331",
+    "createdTime": 1683044905701,
+    "modifiedTime": 1744887723349,
+    "lastModifiedBy": "8a7UeBuE2Te4Qbf0",
+    "compendiumSource": null,
+    "duplicateSource": null
+  },
+  "_id": "OOEfpzLxUihTfwND",
+  "folder": null,
+  "sort": 9000000,
+  "ownership": {
+    "default": 0,
+    "yThCrv1jSfPXOC2U": 3
+  },
+  "_key": "!actors!OOEfpzLxUihTfwND"
+}

@@ -1,0 +1,59 @@
+{
+  "name": "Espía",
+  "type": "cypher",
+  "img": "systems/cyphersystem/icons/items/cypher.svg",
+  "effects": [],
+  "folder": null,
+  "sort": 0,
+  "flags": {},
+  "_id": "O3yE0thccVVxTIiR",
+  "system": {
+    "version": 2,
+    "description": "<p><strong>Nivel:</strong> 1d6 + 2</p><p><strong>Efecto:</strong> Produce un pequeño objeto espía que resiste la detección como una criatura de nivel 8. El objeto se mueve a gran velocidad, mapeando y escaneando un área desconocida. Se mueve 150 m [500 pies] por nivel, escaneando un área de hasta 15 m [50 pies] de distancia de él. Identifica el trazado básico, las criaturas y las principales fuentes de energía. Su movimiento es bloqueado por cualquier barrera física o energética. Al final de su recorrido de mapeo, regresa al usuario y le informa. Si descubre un objetivo predefinido durante su recorrido (como \"una criatura de nivel 5 o superior\", \"una puerta cerrada\", \"una fuente de energía importante\", etc.), detona en su lugar, causando un daño igual al nivel del Cypher (la mitad de daño eléctrico, la mitad de daño de metralla) a todas las criaturas y objetos que estén a corto alcance.</p>",
+    "archived": false,
+    "favorite": false,
+    "basic": {
+      "level": "1d6 + 2",
+      "type": [
+        2,
+        0
+      ],
+      "identified": true
+    },
+    "settings": {
+      "general": {
+        "nameUnidentified": ""
+      }
+    },
+    "rollButton": {
+      "pool": "Pool",
+      "skill": "Practiced",
+      "assets": 0,
+      "effort1": 0,
+      "effort2": 0,
+      "effort3": 0,
+      "stepModifier": "eased",
+      "additionalSteps": 0,
+      "additionalCost": 0,
+      "damage": 0,
+      "damagePerLOE": 3,
+      "teen": "",
+      "bonus": 0
+    }
+  },
+  "ownership": {
+    "default": 0,
+    "k2TkElLx959B0lm5": 3
+  },
+  "_stats": {
+    "systemId": "cyphersystem",
+    "systemVersion": "3.0.0",
+    "coreVersion": "12.330",
+    "createdTime": null,
+    "modifiedTime": 1723463357923,
+    "lastModifiedBy": "8a7UeBuE2Te4Qbf0",
+    "compendiumSource": null,
+    "duplicateSource": null
+  },
+  "_key": "!items!O3yE0thccVVxTIiR"
+}

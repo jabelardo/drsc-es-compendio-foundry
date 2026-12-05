@@ -1,0 +1,172 @@
+{
+  "_id": "obJAuUihAMdRF9j2",
+  "name": "Orco",
+  "type": "npc",
+  "img": "modules/drsc-es-compendio-foundry/img/tokens/humanoid_goblinoid.webp",
+  "items": [],
+  "effects": [],
+  "folder": null,
+  "sort": 14900000,
+  "flags": {},
+  "system": {
+    "version": 4,
+    "basic": {
+      "level": 2
+    },
+    "pools": {
+      "health": {
+        "value": 7,
+        "max": 7
+      }
+    },
+    "combat": {
+      "damage": 4,
+      "armor": 2
+    },
+    "description": "",
+    "notes": "<p>Nacidos en la miseria y el miedo, la especie de los orcos se compone de humanoides miserables y mal nacidos que parecen destinados a servir de pasto de forraje para señores malvados más poderosos. Cuando se les deja a su antojo, estas repugnantes criaturas se enfrentan entre sí, y el más fuerte oprime al siguiente más débil (y así sucesivamente) con comentarios crueles, bromas horribles y palizas. Cuando estas criaturas no tienen amos a los que odiar, se odian a sí mismas.</p><p>No hay dos orcos que se parezcan exactamente, pero todos tienen una fachada malvada, fea y desordenada. Nunca limpios y a menudo salpicados de restos de comidas recientes, los orcos tienen la boca llena de dientes afilados y rotos que pueden convertirse en verdaderos colmillos. Los adultos varían en altura, desde no más grandes que un niño humano hasta especímenes masivos más grandes que un hombre robusto. Ya sean grandes o pequeños, casi todos los orcos tienen la espalda encorvada y las piernas torcidas. La tonalidad de su piel es difícil de determinar, porque está cubierta por el sedimento de los años, por no hablar de la armadura de hierro que todo orco lleva constantemente desde el momento en que es capaz de levantar un arma.</p><p><strong>Motivación:</strong> Hacer a los demás más desgraciados que a sí mismo</p><p><strong>Entorno:</strong> En cualquier lugar cerca, sobre o debajo de las montañas, generalmente en grupos de cuatro a seis, o en tribus de docenas a cientos de personas.</p><p><strong>Salud:</strong> 7</p><p><strong>Daño que inflige:</strong> 4 puntos</p><p><strong>Armadura:</strong> 2</p><p><strong>Movimiento:</strong> Corto</p><p><strong>Ajustes:</strong> Nivel 3 para Defensa por Velocidad cuando se lleva un escudo; nivel 1 para interacciones agradables</p><p><strong>Combate:</strong> La mayoría de los orcos tienen arcos capaces de apuntar a los enemigos a largo alcance. Algunos llevan un escudo y blanden un hacha, una espada o una maza media que inflige 4 puntos de daño. Otros orcos (normalmente los que son más grandes que sus compañeros) prescinden de los escudos y blanden mazos y martillos pesados a dos manos que infligen 6 puntos de daño.</p><blockquote><p>Los orcos viven vidas cortas y brutales. Los pocos que sobreviven durante años lo hacen gracias a alguna cualidad especial; son más sigilosos, más fuertes, más duros o más malos que la media. Estos tienen las siguientes ajustes, respectivamente:</p></blockquote><ul><li><p>Nivel 5 para tareas de sigilo</p></li><li><p>Inflige 2 puntos de daño adicional con armas melé</p></li><li><p>+10 de salud</p></li><li><p>Nivel 5 para tareas relacionadas con el engaño y la trampa</p></li></ul><p><strong>Interacción:</strong> Un orco apuñalaría a su propia madre si pensara que hacerlo le daría una hora más de vida en una situación desesperada. Dicho esto, la mayoría de los orcos han sido condicionados, mediante palizas y torturas, a temer al malvado amo al que sirven (si es que lo hay). Los personajes que intentan negociar con un orco mediante la intimidación descubren que el éxito a corto plazo va seguido de la traición a medio plazo.</p><p><strong>Uso:</strong> Una banda de orcos dispara a los PJs desde el borde del bosque. Sin embargo, estos orcos son astutos, y los personajes que se precipiten directamente al combate podrían ser víctimas de una trampa de foso oculta o de otra emboscada preparada.</p><p><strong>Botín:</strong> Los orcos llevan mucha basura. Entre esta basura, una banda de orcos podría tener dinero equivalente a un objeto de precio moderado entre ellos.</p><blockquote><p><strong>Intromisión del DJ:</strong> Con un grito de júbilo salvaje, cinco orcos más se apresuran a unirse a la lucha.</p></blockquote>",
+    "settings": {
+      "general": {
+        "initiativeBonus": 0,
+        "hideArchive": false
+      },
+      "equipment": {
+        "ammo": {
+          "active": false
+        },
+        "attacks": {
+          "active": false
+        },
+        "armor": {
+          "active": false
+        },
+        "cyphers": {
+          "active": false,
+          "label": ""
+        },
+        "artifacts": {
+          "active": false,
+          "label": ""
+        },
+        "oddities": {
+          "active": false,
+          "label": ""
+        },
+        "materials": {
+          "active": false,
+          "label": ""
+        }
+      },
+      "skills": {},
+      "abilities": {}
+    },
+    "teen": {
+      "pools": {},
+      "basic": {},
+      "settings": {}
+    }
+  },
+  "ownership": {
+    "default": 0,
+    "N1n5f3sdQOJFmoJe": 3
+  },
+  "prototypeToken": {
+    "name": "Orco",
+    "displayName": 50,
+    "actorLink": false,
+    "width": 1,
+    "height": 1,
+    "lockRotation": false,
+    "rotation": 0,
+    "alpha": 1,
+    "light": {
+      "alpha": 0.5,
+      "angle": 360,
+      "bright": 0,
+      "coloration": 1,
+      "dim": 0,
+      "luminosity": 0.5,
+      "saturation": 0,
+      "contrast": 0,
+      "shadows": 0,
+      "animation": {
+        "speed": 5,
+        "intensity": 5,
+        "reverse": false,
+        "type": null
+      },
+      "darkness": {
+        "min": 0,
+        "max": 1
+      },
+      "attenuation": 0.5,
+      "color": null,
+      "negative": false,
+      "priority": 0
+    },
+    "disposition": -1,
+    "displayBars": 20,
+    "bar1": {
+      "attribute": "pools.health"
+    },
+    "bar2": {
+      "attribute": "basic.level"
+    },
+    "flags": {},
+    "randomImg": false,
+    "texture": {
+      "src": "modules/drsc-es-compendio-foundry/img/tokens/humanoid_goblinoid.webp",
+      "scaleX": 1,
+      "scaleY": 1,
+      "offsetX": 0,
+      "offsetY": 0,
+      "rotation": 0,
+      "tint": "#ffffff",
+      "anchorX": 0.5,
+      "anchorY": 0.5,
+      "fit": "contain",
+      "alphaThreshold": 0.75
+    },
+    "sight": {
+      "angle": 360,
+      "enabled": false,
+      "range": 0,
+      "brightness": 1,
+      "visionMode": "basic",
+      "color": null,
+      "attenuation": 0.1,
+      "saturation": 0,
+      "contrast": 0
+    },
+    "detectionModes": [],
+    "appendNumber": false,
+    "prependAdjective": false,
+    "hexagonalShape": 0,
+    "occludable": {
+      "radius": 0
+    },
+    "ring": {
+      "enabled": false,
+      "colors": {
+        "ring": null,
+        "background": null
+      },
+      "effects": 1,
+      "subject": {
+        "scale": 1,
+        "texture": null
+      }
+    }
+  },
+  "_stats": {
+    "systemId": "cyphersystem",
+    "systemVersion": "2.11.1",
+    "coreVersion": "12.331",
+    "createdTime": null,
+    "modifiedTime": 1744893242410,
+    "lastModifiedBy": "8a7UeBuE2Te4Qbf0",
+    "compendiumSource": null,
+    "duplicateSource": null
+  },
+  "_key": "!actors!obJAuUihAMdRF9j2"
+}

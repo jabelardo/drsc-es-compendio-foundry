@@ -1,0 +1,68 @@
+{
+  "name": "Copiado múltiple",
+  "type": "ability",
+  "img": "systems/cyphersystem/icons/items/ability.svg",
+  "system": {
+    "version": 2,
+    "description": "<p>Cuando usas @UUID[Compendium.drsc-es-compendio-foundry.abilities.Item.M0iEwKINCGPXPGZV]{Copiar poder}, puedes copiar dos de las capacidades de la criatura al mismo tiempo. Además de las opciones normales para usar Esfuerzo con @UUID[Compendium.drsc-es-compendio-foundry.abilities.Item.M0iEwKINCGPXPGZV]{Copiar poder}, puedes aplicar niveles de Esfuerzo para copiar capacidades adicionales, cada nivel de Esfuerzo copia una capacidad adicional más allá de las dos iniciales (tres por un nivel de Esfuerzo, cuatro por dos niveles, y así sucesivamente). Capacitador.</p>",
+    "archived": false,
+    "favorite": false,
+    "settings": {
+      "rollButton": {
+        "pool": "Pool",
+        "skill": "Practiced",
+        "assets": "0",
+        "effort1": "0",
+        "effort2": "0",
+        "effort3": "0",
+        "stepModifier": "eased",
+        "additionalSteps": 0,
+        "additionalCost": 0,
+        "damage": 0,
+        "damagePerLOE": 3,
+        "teen": "",
+        "bonus": 0,
+        "macroUuid": "",
+        "macroExecuteAsGM": false
+      },
+      "general": {
+        "sorting": "Ability",
+        "spellTier": "low",
+        "unmaskedForm": "Mask"
+      },
+      "linkedItems": {
+        "ability": "",
+        "attack": "",
+        "skill": ""
+      }
+    },
+    "basic": {
+      "cost": "0",
+      "pool": "Pool"
+    }
+  },
+  "effects": [],
+  "ownership": {
+    "default": 0,
+    "yThCrv1jSfPXOC2U": 3
+  },
+  "flags": {
+    "core": {
+      "sourceId": "Item.h4VfBOJfLCAczFGI"
+    }
+  },
+  "_stats": {
+    "systemId": "cyphersystem",
+    "systemVersion": "2.5.0",
+    "coreVersion": "12.328",
+    "createdTime": 1681932397472,
+    "modifiedTime": 1681933680043,
+    "lastModifiedBy": "yThCrv1jSfPXOC2U",
+    "compendiumSource": "Item.h4VfBOJfLCAczFGI",
+    "duplicateSource": null
+  },
+  "folder": null,
+  "sort": 0,
+  "_id": "S3YLrEhhbxLCWAYy",
+  "_key": "!items!S3YLrEhhbxLCWAYy"
+}

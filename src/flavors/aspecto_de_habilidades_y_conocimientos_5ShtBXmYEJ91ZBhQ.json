@@ -1,0 +1,41 @@
+{
+  "name": "Aspecto de Habilidades y conocimientos",
+  "_id": "5ShtBXmYEJ91ZBhQ",
+  "folder": null,
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {},
+  "categories": [],
+  "_key": "!journal!5ShtBXmYEJ91ZBhQ",
+  "pages": [
+    {
+      "name": "Aspecto de Habilidades y conocimientos",
+      "type": "text",
+      "_id": "uziK1IkNFUdOTotr",
+      "sort": 0,
+      "title": {
+        "show": true,
+        "level": 1
+      },
+      "image": {},
+      "text": {
+        "format": 1,
+        "content": "<p>@additional</p><p>@UUID[Compendium.drsc-es-compendio-foundry.cypher-journals.JournalEntry.nljou9QFHTRpm5EJ.JournalEntryPage.h0SYDydFIc456rPv]{Aspecto de Habilidades y conocimientos}</p><p>Este aspecto es para los personajes que desempeñan funciones que requieren más conocimientos y una mayor aplicación del talento en el mundo real. Es menos llamativo y dramático que los poderes sobrenaturales o la capacidad de despedazar a múltiples enemigos, pero a veces la pericia o el saber hacer son la verdadera solución a un problema.</p><p>Un Guerrero con aspecto de habilidades y conocimientos podría ser un ingeniero militar. Un Explorador aspecto de habilidades y conocimientos podría ser un científico de campo. Un Orador con este aspecto podría ser un profesor.</p><h2>Capacidades de habilidades y conocimientos de primer rango</h2><p>@ability @Compendium[drsc-es-compendio-foundry.abilities.eEGFknWQZUBNXn99] @tier 1</p><p>@ability @Compendium[drsc-es-compendio-foundry.abilities.V765JZKDKQ00Buyn] @tier 1</p><p>@ability @Compendium[drsc-es-compendio-foundry.abilities.romswZIOmAmtzfCL] @tier 1</p><p>@ability @Compendium[drsc-es-compendio-foundry.abilities.wEjdodvc6SLf8yso] @tier 1</p><p>@ability @Compendium[drsc-es-compendio-foundry.abilities.noCgrKbB370cfzQg] @tier 1</p><h2>Capacidades de habilidades y conocimientos de segundo rango</h2><p>@ability @Compendium[drsc-es-compendio-foundry.abilities.kv03xEihe4VZNkK5] @tier 2</p><p>@ability @Compendium[drsc-es-compendio-foundry.abilities.jx6DFmlbQrmltHgc] @tier 2</p><p>@ability @Compendium[drsc-es-compendio-foundry.abilities.k4LeTZ1lqN9L3hPS] @tier 2</p><h2>Capacidades de habilidades y conocimientos de tercer rango</h2><p>@ability @Compendium[drsc-es-compendio-foundry.abilities.dVh39nh5ARUxreUc] @tier 3</p><p>@ability @Compendium[drsc-es-compendio-foundry.abilities.uhC4ubTGfhkNvIMX] @tier 3</p><h2>Capacidades de habilidades y conocimientos de cuarto rango</h2><p>@ability @Compendium[drsc-es-compendio-foundry.abilities.NaqoExT72j3xkWp3] @tier 4</p><p>@ability @Compendium[drsc-es-compendio-foundry.abilities.4USzF8qKs8oZJH13] @tier 4</p><p>@ability @Compendium[drsc-es-compendio-foundry.abilities.Mac5S0sQe9Muf4Mv] @tier 4</p><h2>Capacidades de habilidades y conocimientos de quinto rango</h2><p>@ability @Compendium[drsc-es-compendio-foundry.abilities.lbXg8UlSCG23yxO4] @tier 5</p><p>@ability @Compendium[drsc-es-compendio-foundry.abilities.NhijFGxYepJtaa0r] @tier 5</p><h2>Capacidades de habilidades y conocimientos de sexto rango</h2><p>@ability @Compendium[drsc-es-compendio-foundry.abilities.CtRvLxfUlCynJv1B] @tier 6</p><p>@ability @Compendium[drsc-es-compendio-foundry.abilities.HHQzosgWahaIYPwk] @tier 6</p>",
+        "markdown": ""
+      },
+      "video": {
+        "controls": true,
+        "volume": 0.5
+      },
+      "src": null,
+      "system": {},
+      "ownership": {
+        "default": -1
+      },
+      "flags": {},
+      "_key": "!journal.pages!5ShtBXmYEJ91ZBhQ.uziK1IkNFUdOTotr"
+    }
+  ]
+}

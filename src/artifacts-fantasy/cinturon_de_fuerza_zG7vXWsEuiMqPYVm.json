@@ -1,0 +1,60 @@
+{
+  "name": "Cinturón de fuerza",
+  "type": "artifact",
+  "img": "systems/cyphersystem/icons/items/artifact.svg",
+  "effects": [],
+  "flags": {
+    "core": {
+      "sourceId": "Compendium.drsc-es-compendio-foundry.artifacts-fantasy.fPfsElbEpfDMadms"
+    }
+  },
+  "system": {
+    "version": 2,
+    "description": "<p><strong>Nivel:</strong> 1d6</p><p><strong>Aspecto:</strong> Cinturón de cuero grueso con hebilla de metal y remaches.</p><p><strong>Efecto:</strong> El cinturón aumenta la fuerza y resistencia del portador. Aumenta la Reserva de Vigor máxima en 5 (o en 7 si el artefacto es de nivel 6 o superior). Si el portador se quita el cinturón, los puntos de Vigor sobrantes por encima de su Reserva de Vigor máxima normal se pierden; si vuelve a ponerse el cinturón, los puntos no vuelven automáticamente (deben restaurarse con tiradas de recuperación, magia curativa o efectos similares).</p><p><strong>Agotamiento:</strong> -</p>",
+    "archived": false,
+    "favorite": false,
+    "basic": {
+      "level": "1d6",
+      "depletion": "—",
+      "identified": true
+    },
+    "settings": {
+      "general": {
+        "nameUnidentified": ""
+      }
+    },
+    "rollButton": {
+      "pool": "Pool",
+      "skill": "Practiced",
+      "assets": 0,
+      "effort1": 0,
+      "effort2": 0,
+      "effort3": 0,
+      "stepModifier": "eased",
+      "additionalSteps": 0,
+      "additionalCost": 0,
+      "damage": 0,
+      "damagePerLOE": 3,
+      "teen": "",
+      "bonus": 0
+    }
+  },
+  "_stats": {
+    "systemId": "cyphersystem",
+    "systemVersion": "2.3.0",
+    "coreVersion": "12.328",
+    "createdTime": 1676367597897,
+    "modifiedTime": 1676451418806,
+    "lastModifiedBy": "yThCrv1jSfPXOC2U",
+    "compendiumSource": "Compendium.drsc-es-compendio-foundry.artifacts-fantasy.fPfsElbEpfDMadms",
+    "duplicateSource": null
+  },
+  "folder": null,
+  "sort": 0,
+  "ownership": {
+    "default": 0,
+    "yThCrv1jSfPXOC2U": 3
+  },
+  "_id": "zG7vXWsEuiMqPYVm",
+  "_key": "!items!zG7vXWsEuiMqPYVm"
+}

@@ -1,0 +1,45 @@
+{
+  "type": "cypher",
+  "name": "Sin devoluciones",
+  "img": "systems/cyphersystem/icons/items/cypher.svg",
+  "system": {
+    "version": 2,
+    "description": "<p><strong>Nivel:</strong> 1d6</p><p><strong>Aspecto:</strong> Tatuaje temporal, naipe, madeja de lana</p><p><strong>Efecto:</strong> Al activar el Cypher se crea una burbuja invisible alrededor del usuario. La próxima vez que un enemigo le inflige daño, la burbuja registra el tipo de ataque (como melé, mágico o a distancia) y se modifica para protegerlo del siguiente ataque de ese tipo. Cuando el usuario fuera a recibir de nuevo daño de ese mismo tipo de ataque, la burbuja lo absorbe por completo y después estalla.</p>",
+    "archived": false,
+    "favorite": false,
+    "basic": {
+      "level": "1d6",
+      "type": [
+        2,
+        1
+      ],
+      "identified": true
+    },
+    "settings": {
+      "general": {
+        "nameUnidentified": ""
+      }
+    }
+  },
+  "effects": [],
+  "folder": null,
+  "flags": {},
+  "_stats": {
+    "compendiumSource": null,
+    "duplicateSource": null,
+    "coreVersion": "12.331",
+    "systemId": "cyphersystem",
+    "systemVersion": "3.1.1",
+    "createdTime": 1728664733345,
+    "modifiedTime": 1728665553644,
+    "lastModifiedBy": "8a7UeBuE2Te4Qbf0"
+  },
+  "_id": "WAsa7RekUiiM6ntS",
+  "sort": 1800000,
+  "ownership": {
+    "default": 0,
+    "Y5l4os2gH4UB8COB": 3,
+    "8a7UeBuE2Te4Qbf0": 3
+  },
+  "_key": "!items!WAsa7RekUiiM6ntS"
+}

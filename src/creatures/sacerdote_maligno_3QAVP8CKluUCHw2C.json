@@ -1,0 +1,169 @@
+{
+  "name": "Sacerdote maligno",
+  "type": "npc",
+  "img": "modules/drsc-es-compendio-foundry/img/tokens/humanoid_magical.webp",
+  "system": {
+    "version": 4,
+    "basic": {
+      "level": 7
+    },
+    "pools": {
+      "health": {
+        "value": 28,
+        "max": 28
+      }
+    },
+    "combat": {
+      "damage": 7,
+      "armor": 1
+    },
+    "description": "",
+    "notes": "<p>Los sacerdotes malignos son adoradores de dioses malignos, demonios, diablos, extrañas fuerzas malévolas de más allá de las dimensiones conocidas o incluso de la propia muerte. Dirigen cultos, corrompen a los inocentes con mentiras e ideologías retorcidas y promulgan la voluntad de su patrón en el mundo mortal. Los más insidiosos son capaces de infiltrarse en buenas iglesias y organizaciones laicas para derribarlas desde dentro.</p><p><strong>Motivación:</strong> Dominación de los demás, dominio divino</p><p><strong>Entorno:</strong> Casi cualquier lugar en el que viva gente</p><p><strong>Salud:</strong> 28</p><p><strong>Daño que inflige:</strong> 7 puntos</p><p><strong>Armadura:</strong> 1</p><p><strong>Movimiento:</strong> Corto</p><p><strong>Ajustes:</strong> Nivel 9 para engaño, persuasión y conocimiento religioso</p><p><strong>Combate:</strong> Los sacerdotes malignos realizan uno o dos ataques mágicos de corto alcance como acción, que son temáticamente apropiados para el dios o entidad a la que sirven, como ráfagas de fuego infernal, tentáculos sombríos o energía nigromántica disruptiva. A menudo dependen de esbirros fanáticos para protegerse de los oponentes melé.</p><p>Los sacerdotes suelen conocer varios hechizos, como desterrar o controlar criaturas de otras dimensiones, crear un área de oscuridad, ver y oír lugares remotos, hablar con los muertos, hipnotizar o paralizar a una persona, causar ceguera o crear una protección contra el daño energético. También tienen las siguientes habilidades mágicas:</p><ul><li><p><strong>Maldición:</strong> El sacerdote maldice a un enemigo a corto alcance, obstaculizando todas las acciones del enemigo en dos grados.</p></li><li><p><strong>Curar:</strong> El sacerdote cura a una criatura tocada con 10 puntos de salud o elimina una aflicción como una enfermedad o maldición.</p></li><li><p><strong>Nigromancia:</strong> El sacerdote utiliza un ritual de diez minutos para animar hasta cuatro cadáveres de tamaño humano como esqueletos o zombis bajo su control. Los no muertos vuelven a ser cadáveres al cabo de un día.</p></li><li><p><strong>Sacrificio:</strong> El sacerdote utiliza un ritual de diez minutos para matar a una criatura indefensa, sujeta o inconsciente de nivel 4 o superior, utilizando su alma para conceder a un aliado un recurso en todas las acciones y defensas durante un día.</p></li><li><p><strong>Invocar:</strong> Una vez por hora, el sacerdote puede invocar a un demonio o a una criatura de nivel 3 o 4 (como una @UUID[Compendium.drsc-es-compendio-foundry.basic-creatures-and-npcs.Actor.hZxZFTTFoxFHjYJH]{Serpiente gigante}, una @UUID[Compendium.drsc-es-compendio-foundry.creatures.Actor.PlHlqDlwByGRX8T3]{Araña gigante} o un enjambre de bichos). La criatura invocada sirve al sacerdote durante una hora antes de desvanecerse.</p></li></ul><p><strong>(Enjambre de bichos:</strong> nivel 3)</p><p>Un sacerdote maligno suele tener uno o dos Cyphers manifiestos útiles en combate y a menudo tiene un artefacto apropiado para su religión. La mayoría también lleva armadura o tiene un hechizo defensivo activo que le otorga Armadura.</p><p><strong>Interacción:</strong> Los sacerdotes malignos tienden a ser eruditos, arrogantes y condescendientes con los héroes y miembros de fes rivales. Pueden llegar a un acuerdo para salvar sus vidas o la de un valioso siervo, o para obtener una ventaja más adelante.</p><p><strong>Uso:</strong> Un sacerdote malignos está convirtiendo a campesinos asustados en seguidores, y convirtiendo a los que se niegan en esclavos zombis. Una nueva figura religiosa de la ciudad está actuando de forma sospechosa, y miembros de credos rivales han estado desapareciendo o apareciendo muertos.</p><p><strong>Botín:</strong> Los sacerdotes malignos suelen tener tesoros mundanos equivalentes a tres o cuatro objetos caros, unos cuantos Cyphers manifiestos útiles y un artefacto.</p><blockquote><p><strong>Intromisión del DJ:</strong> El sacerdote maligno moribundo lanza una maldición que intenta arrastrar el alma del personaje a la otra vida con él, descendiéndole un grado en el registro de daño si falla una tirada de Defensa por Intelecto.</p></blockquote><p>El sacerdote maligno ignora, evita o se recupera inmediatamente de un ataque que lo habría matado o dañado gravemente.</p>",
+    "settings": {
+      "general": {
+        "initiativeBonus": 0,
+        "hideArchive": false
+      },
+      "equipment": {
+        "ammo": {
+          "active": false
+        },
+        "attacks": {
+          "active": false
+        },
+        "armor": {
+          "active": false
+        },
+        "cyphers": {
+          "active": false,
+          "label": ""
+        },
+        "artifacts": {
+          "active": false,
+          "label": ""
+        },
+        "oddities": {
+          "active": false,
+          "label": ""
+        },
+        "materials": {
+          "active": false,
+          "label": ""
+        }
+      }
+    }
+  },
+  "prototypeToken": {
+    "name": "Sacerdote maligno",
+    "displayName": 50,
+    "actorLink": false,
+    "texture": {
+      "src": "modules/drsc-es-compendio-foundry/img/tokens/humanoid_magical.webp",
+      "scaleX": 1,
+      "scaleY": 1,
+      "offsetX": 0,
+      "offsetY": 0,
+      "rotation": 0,
+      "tint": "#ffffff",
+      "anchorX": 0.5,
+      "anchorY": 0.5,
+      "fit": "contain",
+      "alphaThreshold": 0.75
+    },
+    "width": 1,
+    "height": 1,
+    "lockRotation": false,
+    "rotation": 0,
+    "alpha": 1,
+    "disposition": -1,
+    "displayBars": 20,
+    "bar1": {
+      "attribute": "pools.health"
+    },
+    "bar2": {
+      "attribute": "basic.level"
+    },
+    "light": {
+      "alpha": 0.5,
+      "angle": 360,
+      "bright": 0,
+      "color": null,
+      "coloration": 1,
+      "dim": 0,
+      "attenuation": 0.5,
+      "luminosity": 0.5,
+      "saturation": 0,
+      "contrast": 0,
+      "shadows": 0,
+      "animation": {
+        "type": null,
+        "speed": 5,
+        "intensity": 5,
+        "reverse": false
+      },
+      "darkness": {
+        "min": 0,
+        "max": 1
+      },
+      "negative": false,
+      "priority": 0
+    },
+    "sight": {
+      "enabled": false,
+      "range": 0,
+      "angle": 360,
+      "visionMode": "basic",
+      "color": null,
+      "attenuation": 0.1,
+      "brightness": 0,
+      "saturation": 0,
+      "contrast": 0
+    },
+    "detectionModes": [],
+    "flags": {},
+    "randomImg": false,
+    "appendNumber": false,
+    "prependAdjective": false,
+    "hexagonalShape": 0,
+    "occludable": {
+      "radius": 0
+    },
+    "ring": {
+      "enabled": false,
+      "colors": {
+        "ring": null,
+        "background": null
+      },
+      "effects": 1,
+      "subject": {
+        "scale": 1,
+        "texture": null
+      }
+    }
+  },
+  "items": [],
+  "effects": [],
+  "ownership": {
+    "default": 0,
+    "yThCrv1jSfPXOC2U": 3
+  },
+  "flags": {
+    "core": {
+      "sourceId": "Actor.h0tb5QdTt08MjsoT"
+    }
+  },
+  "_stats": {
+    "systemId": "cyphersystem",
+    "systemVersion": "2.11.1",
+    "coreVersion": "12.331",
+    "createdTime": 1676278732055,
+    "modifiedTime": 1744887302444,
+    "lastModifiedBy": "8a7UeBuE2Te4Qbf0",
+    "compendiumSource": "Actor.h0tb5QdTt08MjsoT",
+    "duplicateSource": null
+  },
+  "folder": null,
+  "sort": 3200000,
+  "_id": "3QAVP8CKluUCHw2C",
+  "_key": "!actors!3QAVP8CKluUCHw2C"
+}

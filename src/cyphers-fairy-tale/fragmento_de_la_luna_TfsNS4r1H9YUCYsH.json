@@ -1,0 +1,44 @@
+{
+  "name": "Fragmento de la Luna",
+  "type": "cypher",
+  "img": "systems/cyphersystem/icons/items/cypher.svg",
+  "system": {
+    "version": 2,
+    "description": "<p><strong>Nivel:</strong> 1d6 + 2</p><p><strong>Aspecto:</strong> Pequeña astilla de la luna</p><p><strong>Efecto:</strong> Brilla suavemente durante diez minutos, atrayendo a todas las criaturas amantes de la luna (como polillas, liebres lunares y hombres lobo) que se encuentren a largo alcance. Mientras dure el efecto, las criaturas atraídas no atacarán al usuario ni a sus aliados. El usuario puede conversar con las criaturas y hacerles preguntas, que las criaturas responderán lo mejor que puedan, pero siempre dentro de su naturaleza (por lo que un embaucador seguirá respondiendo como lo haría un embaucador, por ejemplo).</p>",
+    "archived": false,
+    "favorite": false,
+    "basic": {
+      "level": "1d6+2",
+      "type": [
+        2,
+        1
+      ],
+      "identified": true
+    },
+    "settings": {
+      "general": {
+        "nameUnidentified": ""
+      }
+    }
+  },
+  "effects": [],
+  "flags": {},
+  "_stats": {
+    "systemId": "cyphersystem",
+    "systemVersion": "3.0.0",
+    "coreVersion": "12.330",
+    "createdTime": 1685280243503,
+    "modifiedTime": 1723474151652,
+    "lastModifiedBy": "8a7UeBuE2Te4Qbf0",
+    "compendiumSource": null,
+    "duplicateSource": null
+  },
+  "_id": "TfsNS4r1H9YUCYsH",
+  "folder": null,
+  "sort": 0,
+  "ownership": {
+    "default": 0,
+    "yThCrv1jSfPXOC2U": 3
+  },
+  "_key": "!items!TfsNS4r1H9YUCYsH"
+}

@@ -1,0 +1,169 @@
+{
+  "name": "Jotunn de hielo",
+  "type": "npc",
+  "img": "modules/drsc-es-compendio-foundry/img/tokens/giant.webp",
+  "system": {
+    "version": 4,
+    "basic": {
+      "level": 6
+    },
+    "pools": {
+      "health": {
+        "value": 30,
+        "max": 30
+      }
+    },
+    "combat": {
+      "damage": 9,
+      "armor": 2
+    },
+    "description": "",
+    "notes": "<p>Los jotunns de hielo suelen llamarse gigantes de hielo. Su piel es de color blanco pálido, rosa o azul, y su pelo suele ser blanco, rubio pálido o de hielo. Prefieren las montañas frías y la tundra, visten cota de malla y pieles, y utilizan hachas de metal que canalizan el poderoso frío de sus cuerpos.</p><p><strong>Motivación:</strong> Destrucción, alimentación (carne], honor.</p><p><strong>Entorno:</strong> Montañas y llanuras frías</p><p><strong>Salud:</strong> 30</p><p><strong>Daño que inflige:</strong> 6 puntos 3 puntos de frío</p><p><strong>Armadura:</strong> 2 (inmune al frío)</p><p><strong>Movimiento:</strong> Corto; largo al esquiar</p><p><strong>Ajustes:</strong> Nivel 5 para Defensa por Velocidad debido al tamaño; nivel 8 para romper y lanzar objetos</p><p><strong>Combate:</strong> Un jotunn de hielo utiliza armas adecuadas a su tamaño (que serían a dos manos para un humano, pero que el gigante puede blandir a una mano), infligiendo 6 puntos de daño más otros 3 puntos de daño por frío ambiental conducido desde el cuerpo del jotunn. Los jotunn lanzan rocas o trozos de hielo hasta muy largo alcance, infligiendo 6 puntos de daño más 3 puntos de daño por frío.</p><p>Un jotunn puede infligir 1 punto de daño de frío con un toque, y cualquiera que lo toque sin protección contra el frío recibe daño como si el jotunn lo hubiera tocado. Un jotunn de escarcha muerto y su equipo siguen demasiado fríos para tocarlos con seguridad durante varios minutos.</p><p>Los jotunn de escarcha son inmunes al daño por frío, pero reciben daño adicional por fuego (igual al daño normal del ataque, hasta un máximo de 5 puntos adicionales de daño por fuego).</p><p>Los líderes jotunn de escarcha a veces tienen poderes mágicos, normalmente relacionados con las ilusiones y el clima.</p><p><strong>Interacción:</strong> Los jotunn de hielo tienden a ser hostiles, pero si están de humor generoso, pueden permitir que los visitantes cenen con ellos o descansen en sus salones. Una vez que conceden hospitalidad a alguien, son reacios a romperla a menos que sean atacados, robados o engañados.</p><p><strong>Uso:</strong> Un jotunn de hielo lanza una roca sólo para ser amenazador. Un jotunn astuto se ofrece a compartir una historia a cambio de comida y conversación. Un clan de jotunns aprovecha la cobertura de una tormenta para asaltar una aldea.</p><p><strong>Botín:</strong> A los jotunns les gustan las cosas finas, y sus hogares suelen tener utensilios, platos, armas y trofeos hechos de materiales preciosos y decorados con gemas. Pueden tener Cyphers, y un líder puede llevar un artefacto.</p><blockquote><p><strong>Intromisión del DJ:</strong> El ataque del jotunn entumece uno de los miembros del personaje, obstaculizando todas las acciones con él en dos grados hasta que se cure.</p></blockquote>",
+    "settings": {
+      "general": {
+        "initiativeBonus": 0,
+        "hideArchive": false
+      },
+      "equipment": {
+        "ammo": {
+          "active": false
+        },
+        "attacks": {
+          "active": false
+        },
+        "armor": {
+          "active": false
+        },
+        "cyphers": {
+          "active": false,
+          "label": ""
+        },
+        "artifacts": {
+          "active": false,
+          "label": ""
+        },
+        "oddities": {
+          "active": false,
+          "label": ""
+        },
+        "materials": {
+          "active": false,
+          "label": ""
+        }
+      }
+    }
+  },
+  "prototypeToken": {
+    "name": "Jotunn de hielo",
+    "displayName": 50,
+    "actorLink": false,
+    "texture": {
+      "src": "modules/drsc-es-compendio-foundry/img/tokens/giant.webp",
+      "scaleX": 1,
+      "scaleY": 1,
+      "offsetX": 0,
+      "offsetY": 0,
+      "rotation": 0,
+      "tint": "#ffffff",
+      "anchorX": 0.5,
+      "anchorY": 0.5,
+      "fit": "contain",
+      "alphaThreshold": 0.75
+    },
+    "width": 1,
+    "height": 1,
+    "lockRotation": false,
+    "rotation": 0,
+    "alpha": 1,
+    "disposition": -1,
+    "displayBars": 20,
+    "bar1": {
+      "attribute": "pools.health"
+    },
+    "bar2": {
+      "attribute": "basic.level"
+    },
+    "light": {
+      "alpha": 0.5,
+      "angle": 360,
+      "bright": 0,
+      "color": null,
+      "coloration": 1,
+      "dim": 0,
+      "attenuation": 0.5,
+      "luminosity": 0.5,
+      "saturation": 0,
+      "contrast": 0,
+      "shadows": 0,
+      "animation": {
+        "type": null,
+        "speed": 5,
+        "intensity": 5,
+        "reverse": false
+      },
+      "darkness": {
+        "min": 0,
+        "max": 1
+      },
+      "negative": false,
+      "priority": 0
+    },
+    "sight": {
+      "enabled": false,
+      "range": 0,
+      "angle": 360,
+      "visionMode": "basic",
+      "color": null,
+      "attenuation": 0.1,
+      "brightness": 0,
+      "saturation": 0,
+      "contrast": 0
+    },
+    "detectionModes": [],
+    "flags": {},
+    "randomImg": false,
+    "appendNumber": false,
+    "prependAdjective": false,
+    "hexagonalShape": 0,
+    "occludable": {
+      "radius": 0
+    },
+    "ring": {
+      "enabled": false,
+      "colors": {
+        "ring": null,
+        "background": null
+      },
+      "effects": 1,
+      "subject": {
+        "scale": 1,
+        "texture": null
+      }
+    }
+  },
+  "items": [],
+  "effects": [],
+  "ownership": {
+    "default": 0,
+    "yThCrv1jSfPXOC2U": 3
+  },
+  "flags": {
+    "core": {
+      "sourceId": "Actor.xlKdlQ2nBuhUFY8N"
+    }
+  },
+  "_stats": {
+    "systemId": "cyphersystem",
+    "systemVersion": "2.11.1",
+    "coreVersion": "12.331",
+    "createdTime": 1676280675368,
+    "modifiedTime": 1744887786821,
+    "lastModifiedBy": "8a7UeBuE2Te4Qbf0",
+    "compendiumSource": "Actor.xlKdlQ2nBuhUFY8N",
+    "duplicateSource": null
+  },
+  "folder": null,
+  "sort": 11100000,
+  "_id": "YCWxXPw3Rwo3MODs",
+  "_key": "!actors!YCWxXPw3Rwo3MODs"
+}

@@ -1,0 +1,413 @@
+{
+  "name": "Mutaciones beneficiosas",
+  "img": "icons/svg/d20-grey.svg",
+  "description": "<p>Las siguientes mutaciones no requieren ningún cambio ni rasgo visible en el personaje. Dicho de otro modo, a quienes tienen estas mutaciones no se les reconoce a simple vista como mutantes. Usar mutaciones beneficiosas nunca cuesta puntos de Reserva y nunca requiere una acción para “activarlas”.</p>",
+  "results": [
+    {
+      "type": "pack",
+      "documentCollection": "drsc-es-compendio-foundry.mutations",
+      "weight": 5,
+      "range": [
+        1,
+        5
+      ],
+      "drawn": false,
+      "text": "Huesos reforzados",
+      "documentId": "DzrVN9UrYQKTBnoz",
+      "img": "systems/cyphersystem/icons/items/ability.svg",
+      "_id": "k8DLrvH6W3Nrb1I1",
+      "flags": {},
+      "_key": "!tables.results!EItSTy05fXPvgt8M.k8DLrvH6W3Nrb1I1"
+    },
+    {
+      "type": "pack",
+      "documentCollection": "drsc-es-compendio-foundry.mutations",
+      "weight": 5,
+      "range": [
+        6,
+        10
+      ],
+      "drawn": false,
+      "text": "Circulación mejorada",
+      "documentId": "2l32471c0g1k21Is",
+      "img": "systems/cyphersystem/icons/items/ability.svg",
+      "_id": "7LiBqjkJoI1S9Thu",
+      "flags": {},
+      "_key": "!tables.results!EItSTy05fXPvgt8M.7LiBqjkJoI1S9Thu"
+    },
+    {
+      "type": "pack",
+      "documentCollection": "drsc-es-compendio-foundry.mutations",
+      "weight": 5,
+      "range": [
+        11,
+        15
+      ],
+      "drawn": false,
+      "text": "Musculatura mejorada",
+      "documentId": "wkksFWDZus9IrgJi",
+      "img": "systems/cyphersystem/icons/items/ability.svg",
+      "_id": "nhyrjEziYUGWvklU",
+      "flags": {},
+      "_key": "!tables.results!EItSTy05fXPvgt8M.nhyrjEziYUGWvklU"
+    },
+    {
+      "type": "pack",
+      "documentCollection": "drsc-es-compendio-foundry.mutations",
+      "weight": 5,
+      "range": [
+        16,
+        20
+      ],
+      "drawn": false,
+      "text": "Sistema nervioso mejorado",
+      "documentId": "po4lAJiu1MXTkDcS",
+      "img": "systems/cyphersystem/icons/items/ability.svg",
+      "_id": "gRNF5OLw80ZteX5X",
+      "flags": {},
+      "_key": "!tables.results!EItSTy05fXPvgt8M.gRNF5OLw80ZteX5X"
+    },
+    {
+      "type": "pack",
+      "documentCollection": "drsc-es-compendio-foundry.mutations",
+      "weight": 5,
+      "range": [
+        21,
+        25
+      ],
+      "drawn": false,
+      "text": "Procesos neuronales mejorados",
+      "documentId": "Vzjusv2PfhtqDPx3",
+      "img": "systems/cyphersystem/icons/items/ability.svg",
+      "_id": "7S1WMZZ6n8cxVncD",
+      "flags": {},
+      "_key": "!tables.results!EItSTy05fXPvgt8M.7S1WMZZ6n8cxVncD"
+    },
+    {
+      "type": "pack",
+      "documentCollection": "drsc-es-compendio-foundry.mutations",
+      "weight": 5,
+      "range": [
+        26,
+        30
+      ],
+      "drawn": false,
+      "text": "Pellejo grueso",
+      "documentId": "lSrufP0c4xgA9yOs",
+      "img": "systems/cyphersystem/icons/items/ability.svg",
+      "_id": "pBsJz7uALQzOCiYb",
+      "flags": {},
+      "_key": "!tables.results!EItSTy05fXPvgt8M.pBsJz7uALQzOCiYb"
+    },
+    {
+      "type": "pack",
+      "documentCollection": "drsc-es-compendio-foundry.mutations",
+      "weight": 3,
+      "range": [
+        31,
+        33
+      ],
+      "drawn": false,
+      "text": "Mayor capacidad pulmonar",
+      "documentId": "ANZqSVhZDuVoo3KN",
+      "img": "systems/cyphersystem/icons/items/ability.svg",
+      "_id": "nFUUPTo6gC2Q2J6R",
+      "flags": {},
+      "_key": "!tables.results!EItSTy05fXPvgt8M.nFUUPTo6gC2Q2J6R"
+    },
+    {
+      "type": "pack",
+      "documentCollection": "drsc-es-compendio-foundry.mutations",
+      "weight": 3,
+      "range": [
+        34,
+        36
+      ],
+      "drawn": false,
+      "text": "Almohadillas adhesivas",
+      "documentId": "1TDtgF7RTzVThILj",
+      "img": "systems/cyphersystem/icons/items/ability.svg",
+      "_id": "wpCgRYz2gqI8nbie",
+      "flags": {},
+      "_key": "!tables.results!EItSTy05fXPvgt8M.wpCgRYz2gqI8nbie"
+    },
+    {
+      "type": "pack",
+      "documentCollection": "drsc-es-compendio-foundry.mutations",
+      "weight": 3,
+      "range": [
+        37,
+        39
+      ],
+      "drawn": false,
+      "text": "Piel resbaladiza",
+      "documentId": "zpngInp2zfRZgjm1",
+      "img": "systems/cyphersystem/icons/items/ability.svg",
+      "_id": "qBHFm33JY5UXUt1T",
+      "flags": {},
+      "_key": "!tables.results!EItSTy05fXPvgt8M.qBHFm33JY5UXUt1T"
+    },
+    {
+      "type": "pack",
+      "documentCollection": "drsc-es-compendio-foundry.mutations",
+      "weight": 6,
+      "range": [
+        40,
+        45
+      ],
+      "drawn": false,
+      "text": "Escudo telequinético",
+      "documentId": "Brfec6YVoVlEaFow",
+      "img": "systems/cyphersystem/icons/items/ability.svg",
+      "_id": "zemmdharE4BpOQk2",
+      "flags": {},
+      "_key": "!tables.results!EItSTy05fXPvgt8M.zemmdharE4BpOQk2"
+    },
+    {
+      "type": "pack",
+      "documentCollection": "drsc-es-compendio-foundry.mutations",
+      "weight": 5,
+      "range": [
+        46,
+        50
+      ],
+      "drawn": false,
+      "text": "Voz sugestiva",
+      "documentId": "JsoM8BzEWgyJCMOh",
+      "img": "systems/cyphersystem/icons/items/ability.svg",
+      "_id": "XxOYfSDmpPKUZD4q",
+      "flags": {},
+      "_key": "!tables.results!EItSTy05fXPvgt8M.XxOYfSDmpPKUZD4q"
+    },
+    {
+      "type": "pack",
+      "documentCollection": "drsc-es-compendio-foundry.mutations",
+      "weight": 3,
+      "range": [
+        51,
+        53
+      ],
+      "drawn": false,
+      "text": "Sueños procesadores",
+      "documentId": "Kh9UMnpmrhiCQYhX",
+      "img": "systems/cyphersystem/icons/items/ability.svg",
+      "_id": "DgbK5qqjvPsCYbRv",
+      "flags": {},
+      "_key": "!tables.results!EItSTy05fXPvgt8M.DgbK5qqjvPsCYbRv"
+    },
+    {
+      "type": "pack",
+      "documentCollection": "drsc-es-compendio-foundry.mutations",
+      "weight": 7,
+      "range": [
+        54,
+        60
+      ],
+      "drawn": false,
+      "text": "Inmunidad al veneno",
+      "documentId": "FnY42qEjpsN4MJVV",
+      "img": "systems/cyphersystem/icons/items/ability.svg",
+      "_id": "VykU1sWnRGKkmIMU",
+      "flags": {},
+      "_key": "!tables.results!EItSTy05fXPvgt8M.VykU1sWnRGKkmIMU"
+    },
+    {
+      "type": "pack",
+      "documentCollection": "drsc-es-compendio-foundry.mutations",
+      "weight": 5,
+      "range": [
+        61,
+        65
+      ],
+      "drawn": false,
+      "text": "Inmunidad a las enfermedades",
+      "documentId": "ytVcXVDiWNTmcPTc",
+      "img": "systems/cyphersystem/icons/items/ability.svg",
+      "_id": "4fNenGC89dV4YtYA",
+      "flags": {},
+      "_key": "!tables.results!EItSTy05fXPvgt8M.4fNenGC89dV4YtYA"
+    },
+    {
+      "type": "pack",
+      "documentCollection": "drsc-es-compendio-foundry.mutations",
+      "weight": 5,
+      "range": [
+        66,
+        70
+      ],
+      "drawn": false,
+      "text": "Resistencia al fuego (mutación)",
+      "documentId": "XRYDyAI7FpNSv6Uf",
+      "img": "systems/cyphersystem/icons/items/ability.svg",
+      "_id": "y2wPFyJYDZJZNjmz",
+      "flags": {},
+      "_key": "!tables.results!EItSTy05fXPvgt8M.y2wPFyJYDZJZNjmz"
+    },
+    {
+      "type": "pack",
+      "documentCollection": "drsc-es-compendio-foundry.mutations",
+      "weight": 5,
+      "range": [
+        71,
+        75
+      ],
+      "drawn": false,
+      "text": "Resistencia al frío (mutación)",
+      "documentId": "KcCr8IVwVFnvCWHH",
+      "img": "systems/cyphersystem/icons/items/ability.svg",
+      "_id": "87ylDgprt2bHAi4q",
+      "flags": {},
+      "_key": "!tables.results!EItSTy05fXPvgt8M.87ylDgprt2bHAi4q"
+    },
+    {
+      "type": "pack",
+      "documentCollection": "drsc-es-compendio-foundry.mutations",
+      "weight": 5,
+      "range": [
+        76,
+        80
+      ],
+      "drawn": false,
+      "text": "Resistencia psíquica",
+      "documentId": "jairrAMhIOemNoVg",
+      "img": "systems/cyphersystem/icons/items/ability.svg",
+      "_id": "FkIv3sqGCGx6LL7O",
+      "flags": {},
+      "_key": "!tables.results!EItSTy05fXPvgt8M.FkIv3sqGCGx6LL7O"
+    },
+    {
+      "type": "pack",
+      "documentCollection": "drsc-es-compendio-foundry.mutations",
+      "weight": 5,
+      "range": [
+        81,
+        85
+      ],
+      "drawn": false,
+      "text": "Resistencia al ácido (mutación)",
+      "documentId": "6WYculojuhxIEiSF",
+      "img": "systems/cyphersystem/icons/items/ability.svg",
+      "_id": "M3HtA4OG8nKuactT",
+      "flags": {},
+      "_key": "!tables.results!EItSTy05fXPvgt8M.M3HtA4OG8nKuactT"
+    },
+    {
+      "type": "pack",
+      "documentCollection": "drsc-es-compendio-foundry.mutations",
+      "weight": 3,
+      "range": [
+        86,
+        88
+      ],
+      "drawn": false,
+      "text": "Resistencia a las perforaciones",
+      "documentId": "gtNYWeg3NOMeJfp6",
+      "img": "systems/cyphersystem/icons/items/ability.svg",
+      "_id": "oiBALUw25hW5kbag",
+      "flags": {},
+      "_key": "!tables.results!EItSTy05fXPvgt8M.oiBALUw25hW5kbag"
+    },
+    {
+      "type": "pack",
+      "documentCollection": "drsc-es-compendio-foundry.mutations",
+      "weight": 3,
+      "range": [
+        89,
+        91
+      ],
+      "drawn": false,
+      "text": "Resistencia a los cortes",
+      "documentId": "xFX4OfYlVKBAwdGM",
+      "img": "systems/cyphersystem/icons/items/ability.svg",
+      "_id": "JQxoiYoeJmwUhoLk",
+      "flags": {},
+      "_key": "!tables.results!EItSTy05fXPvgt8M.JQxoiYoeJmwUhoLk"
+    },
+    {
+      "type": "pack",
+      "documentCollection": "drsc-es-compendio-foundry.mutations",
+      "weight": 3,
+      "range": [
+        92,
+        94
+      ],
+      "drawn": false,
+      "text": "Resistencia a los golpes",
+      "documentId": "IWzOd38ugDkqiJlv",
+      "img": "systems/cyphersystem/icons/items/ability.svg",
+      "_id": "TXF573xEWFcWRbcN",
+      "flags": {},
+      "_key": "!tables.results!EItSTy05fXPvgt8M.TXF573xEWFcWRbcN"
+    },
+    {
+      "type": "pack",
+      "documentCollection": "drsc-es-compendio-foundry.mutations",
+      "weight": 2,
+      "range": [
+        95,
+        96
+      ],
+      "drawn": false,
+      "text": "Sin olor",
+      "documentId": "saJXAAX0IZaQnqdg",
+      "img": "systems/cyphersystem/icons/items/ability.svg",
+      "_id": "wqmVbTzQzYX1utYG",
+      "flags": {},
+      "_key": "!tables.results!EItSTy05fXPvgt8M.wqmVbTzQzYX1utYG"
+    },
+    {
+      "type": "pack",
+      "documentCollection": "drsc-es-compendio-foundry.mutations",
+      "weight": 3,
+      "range": [
+        97,
+        99
+      ],
+      "drawn": false,
+      "text": "Olfato",
+      "documentId": "Ylu6EYAovQjpgmbX",
+      "img": "systems/cyphersystem/icons/items/ability.svg",
+      "_id": "i7GnlpHGE6JzcHjo",
+      "flags": {},
+      "_key": "!tables.results!EItSTy05fXPvgt8M.i7GnlpHGE6JzcHjo"
+    },
+    {
+      "type": "pack",
+      "documentCollection": "drsc-es-compendio-foundry.mutations",
+      "weight": 1,
+      "range": [
+        100,
+        100
+      ],
+      "drawn": false,
+      "text": "Percibir materiales",
+      "documentId": "KgkWoF010RvLfYMQ",
+      "img": "systems/cyphersystem/icons/items/ability.svg",
+      "_id": "cRP565bwInMJ9iWJ",
+      "flags": {},
+      "_key": "!tables.results!EItSTy05fXPvgt8M.cRP565bwInMJ9iWJ"
+    }
+  ],
+  "replacement": true,
+  "displayRoll": true,
+  "folder": "gdt026VFGyPB0bjs",
+  "ownership": {
+    "default": 0,
+    "8a7UeBuE2Te4Qbf0": 3
+  },
+  "flags": {},
+  "_stats": {
+    "compendiumSource": null,
+    "duplicateSource": null,
+    "coreVersion": "12.331",
+    "systemId": "cyphersystem",
+    "systemVersion": "3.0.0",
+    "createdTime": 1722162779522,
+    "modifiedTime": 1725174193035,
+    "lastModifiedBy": "8a7UeBuE2Te4Qbf0"
+  },
+  "formula": "1d100",
+  "_id": "EItSTy05fXPvgt8M",
+  "sort": 400000,
+  "_key": "!tables!EItSTy05fXPvgt8M"
+}

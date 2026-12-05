@@ -1,0 +1,60 @@
+{
+  "name": "Pieldemonio",
+  "type": "artifact",
+  "img": "systems/cyphersystem/icons/items/artifact.svg",
+  "effects": [],
+  "flags": {
+    "core": {
+      "sourceId": "Compendium.drsc-es-compendio-foundry.artifacts-fantasy.3tP9yAi2tWE6YFGe"
+    }
+  },
+  "system": {
+    "version": 2,
+    "description": "<p><strong>Nivel:</strong> 1d6 + 1</p><p><strong>Aspecto:</strong> Bola de cuero negro con vetas rojas venosas</p><p><strong>Efecto:</strong> Cuando se activa, la bola se licua y recubre el cuerpo del usuario durante una hora, pareciendo un traje de cuero ajustado a la forma y veteado con senderos de sangre brillante. Como acción, el usuario puede volverse invisible. Mientras es invisible, es especialista en tareas de sigilo y Defensa por Velocidad. Este efecto termina si hacen algo que revele su presencia o posición: atacar, lanzar un hechizo, usar una capacidad, mover un objeto grande, etc. Si esto ocurre, puede recuperar la invisibilidad restante realizando una acción para concentrarse en ocultar su posición. El portador puede infligir 3 puntos de daño con un toque liberando un oscuro chisporroteo de poder demoníaco. Este ataque ignora la mayoría de las Armaduras, pero las Armaduras hechas para protegerse contra ataques demoníacos o malignos deberían funcionar contra él.</p><p><strong>Agotamiento:</strong> 1 en 1d20</p>",
+    "archived": false,
+    "favorite": false,
+    "basic": {
+      "level": "1d6+1",
+      "depletion": "1 en [[/r 1d20 # Depletion roll]]",
+      "identified": true
+    },
+    "settings": {
+      "general": {
+        "nameUnidentified": ""
+      }
+    },
+    "rollButton": {
+      "pool": "Pool",
+      "skill": "Practiced",
+      "assets": 0,
+      "effort1": 0,
+      "effort2": 0,
+      "effort3": 0,
+      "stepModifier": "eased",
+      "additionalSteps": 0,
+      "additionalCost": 0,
+      "damage": 0,
+      "damagePerLOE": 3,
+      "teen": "",
+      "bonus": 0
+    }
+  },
+  "_stats": {
+    "systemId": "cyphersystem",
+    "systemVersion": "2.3.0",
+    "coreVersion": "12.328",
+    "createdTime": 1676367597883,
+    "modifiedTime": 1676451418899,
+    "lastModifiedBy": "yThCrv1jSfPXOC2U",
+    "compendiumSource": "Compendium.drsc-es-compendio-foundry.artifacts-fantasy.3tP9yAi2tWE6YFGe",
+    "duplicateSource": null
+  },
+  "folder": null,
+  "sort": 0,
+  "ownership": {
+    "default": 0,
+    "yThCrv1jSfPXOC2U": 3
+  },
+  "_id": "xKbC8Jio17hRAIMr",
+  "_key": "!items!xKbC8Jio17hRAIMr"
+}

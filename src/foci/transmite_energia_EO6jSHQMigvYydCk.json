@@ -1,0 +1,41 @@
+{
+  "name": "Transmite energía",
+  "_id": "EO6jSHQMigvYydCk",
+  "folder": null,
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {},
+  "categories": [],
+  "_key": "!journal!EO6jSHQMigvYydCk",
+  "pages": [
+    {
+      "name": "Transmite energía",
+      "type": "text",
+      "_id": "CI96vFWb75UcGrSx",
+      "sort": 0,
+      "title": {
+        "show": true,
+        "level": 1
+      },
+      "image": {},
+      "text": {
+        "format": 1,
+        "content": "<p>@focus</p><p>@UUID[Compendium.drsc-es-compendio-foundry.cypher-journals.JournalEntry.HU5p27cbP2MeMvJY.JournalEntryPage.3yUeWHRYfIW8myB7]{Transmite energía}</p><p>A menudo se compara la magia con el electromagnetismo: es una fuerza invisible y omnipresente que lo mantiene todo unido. La magia recorre a todas las criaturas vivas, el suelo e incluso el aire que nos rodea. Puedes percibir (e influir en) el flujo de poder, igual que algunas personas oyen la corriente que recorre un cable. En una crisis, atacas drenando la energía de un enemigo. Por lo demás, te centras en ayudar a los demás catalizando y potenciando sus capacidades mágicas.</p><p><strong>Conexión:</strong> Elige una de las siguientes, o una de las @UUID[Compendium.drsc-es-compendio-foundry.cypher-journals.JournalEntry.HU5p27cbP2MeMvJY.JournalEntryPage.j3jT3E4N9w3FCeaw]{conexiones del rasgo}.</p><p>1. Elige a otro PJ. Este personaje cree que eres una especie de vampiro de energía, ya sea peligroso o simplemente molesto.</p><p>2. Elige a otro PJ. Crees que sabe algo sobre cómo dominar tu magia, si consigues convencerlo de que te confíe sus secretos.</p><p>3. Elige a otro PJ. Una vez dejaste inconsciente a este personaje con tu poder, pero lograste despertarlo de una sacudida. En aquel momento pareció hacerle gracia.</p><p>4. Elige a otro PJ. Una vez recargaste uno de sus Cyphers poderosos, aunque no sabes muy bien cómo lo conseguiste.</p><p>@ability @Compendium[drsc-es-compendio-foundry.abilities.x7sN0vHvrNfl7mZJ] @tier 1</p><p>@ability @Compendium[drsc-es-compendio-foundry.abilities.gWvMJQPBSmeaP8yN] @tier 2</p><p>Elige uno de:</p><p>@ability @Compendium[drsc-es-compendio-foundry.abilities.knh2MWMhCgqOjWYD] @tier 3</p><p>@ability @Compendium[drsc-es-compendio-foundry.abilities.oQxjkKJuLNWW5cA7] @tier 3</p><p>@ability @Compendium[drsc-es-compendio-foundry.abilities.gn1jtMLhp6qPNXUL] @tier 4</p><p>@ability @Compendium[drsc-es-compendio-foundry.abilities.4Xvgo62UVSOI9Acx] @tier 5</p><p>Elige uno de:</p><p>@ability @Compendium[drsc-es-compendio-foundry.abilities.Be1ehHb90jtLc8l0] @tier 6</p><p>@ability @Compendium[drsc-es-compendio-foundry.abilities.tJoodJTXeJvJkxOH] @tier 6</p><p>@ability @Compendium[drsc-es-compendio-foundry.abilities.wEj2uvWI3w0W9HWH] @tier 6</p>",
+        "markdown": ""
+      },
+      "video": {
+        "controls": true,
+        "volume": 0.5
+      },
+      "src": null,
+      "system": {},
+      "ownership": {
+        "default": -1
+      },
+      "flags": {},
+      "_key": "!journal.pages!EO6jSHQMigvYydCk.CI96vFWb75UcGrSx"
+    }
+  ]
+}

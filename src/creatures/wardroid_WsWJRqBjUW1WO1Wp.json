@@ -1,0 +1,172 @@
+{
+  "_id": "WsWJRqBjUW1WO1Wp",
+  "name": "Wardroid",
+  "type": "npc",
+  "img": "modules/drsc-es-compendio-foundry/img/tokens/construct_technological.webp",
+  "items": [],
+  "effects": [],
+  "folder": null,
+  "sort": 11000000,
+  "flags": {},
+  "system": {
+    "version": 4,
+    "basic": {
+      "level": 6
+    },
+    "pools": {
+      "health": {
+        "value": 30,
+        "max": 30
+      }
+    },
+    "combat": {
+      "damage": 8,
+      "armor": 3
+    },
+    "description": "",
+    "notes": "<p>Cuando las tropas estelares necesitan apoyo pesado, a veces traen a los wardroids. Estos temibles robots, de unos 2 metros de altura, son despiadados incluso para los estándares de las tropas y se sabe que matan a transeúntes inocentes con la misma frecuencia que a los enemigos. Se dice que cuando los wardroids se desatan, los soldados sabios retroceden y se ponen a cubierto.</p><p><strong>Motivación:</strong> Mantener el control, aplastar, matar, destruir</p><p><strong>Entorno:</strong> En cualquier lugar</p><p><strong>Salud:</strong> 30</p><p><strong>Daño que inflige:</strong> 8 puntos</p><p><strong>Armadura:</strong> 3</p><p><strong>Movimiento:</strong> Corto; algunos modelos pueden volar una corta distancia cada ronda</p><p><strong>Ajustes:</strong> Nivel 7 para atacar</p><p><strong>Combate:</strong> El arma principal de un wardroid es un banco de pistolas láser que puede utilizar para atacar a un máximo de tres enemigos situados uno al lado del otro como una acción. Cuando es dañado, un wardroid recupera 1 punto de salud cada ronda. Además, cada wardroid tiene una capacidad adicional:</p><table><thead><tr><th>d6</th><th>Habilidad</th></tr></thead><tbody><tr><td>1</td><td>Emite un gas venenoso que inflige 5 puntos de daño a los seres orgánicos dentro del alcance inmediato</td></tr><tr><td>2</td><td>Proyecta granadas a larga distancia que detonan en un radio inmediato, infligiendo 5 puntos de daño</td></tr><tr><td>3</td><td>Dispara un rayo que aturde a un ser orgánico durante una ronda, durante la cual no puede realizar acciones</td></tr><tr><td>4</td><td>Emite un campo que perturba las máquinas; los dispositivos tecnológicos y las criaturas máquina dentro del alcance inmediato no pueden funcionar durante una ronda</td></tr><tr><td>5</td><td>Dispara un proyectil perforante hasta largo alcance que inflige 6 puntos de daño que ignora la armadura física (pero no necesariamente otra Armadura)</td></tr><tr><td>6</td><td><p>Rocía un corrosivo que inflige 5 puntos de daño a todo lo que tenga a su alcance inmediato</p></td></tr></tbody></table><p><strong>Interacción:</strong> La interacción es difícil para aquellos que no están autorizados a comunicarse con un wardroid.</p><p><strong>Uso:</strong> Los wardroids suelen desplegarse en grupos de dos o tres para vigilar una cámara acorazada o la entrada de una nave espacial, o para rastrear a los intrusos a bordo de una estación espacial.</p><p><strong>Botín:</strong> Los restos de un wardroid pueden dar uno o dos Cyphers a alguien experto en salvamento.</p><blockquote><p><strong>Intromisión del DJ:</strong> Cuando es derrotado, el wardroid detona, infligiendo 8 puntos de daño a todas las criaturas dentro del alcance inmediato.</p></blockquote><blockquote><p><strong>Nota del editor:</strong> Consulta @UUID[Compendium.drsc-es-compendio-foundry.cypher-journals.JournalEntry.A5812o2iKe1VvDsN.JournalEntryPage.tTwRNaZLBAJsKqF6#wardroid]{Wardroid (equipo)}.</p></blockquote>",
+    "settings": {
+      "general": {
+        "initiativeBonus": 0,
+        "hideArchive": false
+      },
+      "equipment": {
+        "ammo": {
+          "active": false
+        },
+        "attacks": {
+          "active": false
+        },
+        "armor": {
+          "active": false
+        },
+        "cyphers": {
+          "active": false,
+          "label": ""
+        },
+        "artifacts": {
+          "active": false,
+          "label": ""
+        },
+        "oddities": {
+          "active": false,
+          "label": ""
+        },
+        "materials": {
+          "active": false,
+          "label": ""
+        }
+      },
+      "skills": {},
+      "abilities": {}
+    },
+    "teen": {
+      "pools": {},
+      "basic": {},
+      "settings": {}
+    }
+  },
+  "ownership": {
+    "default": 0,
+    "N1n5f3sdQOJFmoJe": 3
+  },
+  "prototypeToken": {
+    "name": "Wardroid",
+    "displayName": 50,
+    "actorLink": false,
+    "width": 1,
+    "height": 1,
+    "lockRotation": false,
+    "rotation": 0,
+    "alpha": 1,
+    "light": {
+      "alpha": 0.5,
+      "angle": 360,
+      "bright": 0,
+      "coloration": 1,
+      "dim": 0,
+      "luminosity": 0.5,
+      "saturation": 0,
+      "contrast": 0,
+      "shadows": 0,
+      "animation": {
+        "speed": 5,
+        "intensity": 5,
+        "reverse": false,
+        "type": null
+      },
+      "darkness": {
+        "min": 0,
+        "max": 1
+      },
+      "attenuation": 0.5,
+      "color": null,
+      "negative": false,
+      "priority": 0
+    },
+    "disposition": -1,
+    "displayBars": 20,
+    "bar1": {
+      "attribute": "pools.health"
+    },
+    "bar2": {
+      "attribute": "basic.level"
+    },
+    "flags": {},
+    "randomImg": false,
+    "texture": {
+      "src": "modules/drsc-es-compendio-foundry/img/tokens/construct_technological.webp",
+      "scaleX": 1,
+      "scaleY": 1,
+      "offsetX": 0,
+      "offsetY": 0,
+      "rotation": 0,
+      "tint": "#ffffff",
+      "anchorX": 0.5,
+      "anchorY": 0.5,
+      "fit": "contain",
+      "alphaThreshold": 0.75
+    },
+    "sight": {
+      "angle": 360,
+      "enabled": false,
+      "range": 0,
+      "brightness": 1,
+      "visionMode": "basic",
+      "color": null,
+      "attenuation": 0.1,
+      "saturation": 0,
+      "contrast": 0
+    },
+    "detectionModes": [],
+    "appendNumber": false,
+    "prependAdjective": false,
+    "hexagonalShape": 0,
+    "occludable": {
+      "radius": 0
+    },
+    "ring": {
+      "enabled": false,
+      "colors": {
+        "ring": null,
+        "background": null
+      },
+      "effects": 1,
+      "subject": {
+        "scale": 1,
+        "texture": null
+      }
+    }
+  },
+  "_stats": {
+    "systemId": "cyphersystem",
+    "systemVersion": "2.11.1",
+    "coreVersion": "12.331",
+    "createdTime": null,
+    "modifiedTime": 1744894028518,
+    "lastModifiedBy": "8a7UeBuE2Te4Qbf0",
+    "compendiumSource": null,
+    "duplicateSource": null
+  },
+  "_key": "!actors!WsWJRqBjUW1WO1Wp"
+}

@@ -1,0 +1,172 @@
+{
+  "_id": "Jo0ULIISkFpZDV85",
+  "name": "Ogro",
+  "type": "npc",
+  "img": "modules/drsc-es-compendio-foundry/img/tokens/humanoid_goblinoid.webp",
+  "items": [],
+  "effects": [],
+  "folder": null,
+  "sort": 8100000,
+  "flags": {},
+  "system": {
+    "version": 4,
+    "basic": {
+      "level": 4
+    },
+    "pools": {
+      "health": {
+        "value": 20,
+        "max": 20
+      }
+    },
+    "combat": {
+      "damage": 8,
+      "armor": 1
+    },
+    "description": "",
+    "notes": "<p>El ogro es un bruto bestial, un sádico caníbal desalmado de 2 m [8 pies] de altura que se alimenta de otras criaturas en los bosques, las montañas u otras zonas salvajes. Esto los enfrenta a menudo a seres silvanos como los elfos y las criaturas feéricas. Los ogros que habitan en tierras más civilizadas también son enemigos de los humanos, pero estos ogros no suelen acercarse a la civilización más allá de sus límites.</p><p>Los ogros suelen vestirse con ropas harapientas y desordenadas o sin nada.</p><p><strong>Motivación:</strong> Alimentación (carne), sádico</p><p><strong>Entorno:</strong> En cualquier lugar, normalmente solo o (raramente) en una banda de tres o cuatro</p><p><strong>Salud:</strong> 20</p><p><strong>Daño que inflige:</strong> 8 puntos</p><p><strong>Armadura:</strong> 1</p><p><strong>Movimiento:</strong> Corto</p><p><strong>Ajustes:</strong> Nivel 6 para hazañas de fuerza bruta de; nivel 3 para Defensa por Intelecto y ver a través del engaño; nivel 3 para Defensa por Velocidad de debido al tamaño</p><p><strong>Combate:</strong> Los ogros suelen utilizar garrotes o grandes armas a dos manos de gran potencia. Como están acostumbrados a luchar contra criaturas más pequeñas, son expertos en utilizar su tamaño y su fuerza en su beneficio. Si un ogro golpea a un enemigo más pequeño que él, la víctima retrocede hasta 1,5 m o queda aturdida, lo que obstaculiza su siguiente acción.</p><p>Los ogros también pueden blandir sus enormes armas en amplios arcos, atacando a todos los enemigos que se encuentren a alcance inmediato. La defensa contra este ataque se ve obstaculizada y el ataque inflige 5 puntos de daño.</p><p>Los ogros rara vez huyen de un combate, y sólo un enemigo de poder abrumador puede obligarlos a rendirse.</p><p><strong>Interacción:</strong> Los ogros son estúpidos y crueles. Hablan cualquier idioma que sea más común en la zona en la que viven, pero su vocabulario es extremadamente limitado. No les gusta conversar, ni siquiera con los de su propia especie. Razonar con ellos es difícil en el mejor de los casos, pero a veces se les puede engañar.</p><p><strong>Uso:</strong> Un ogro solitario es un excelente encuentro para un grupo de personajes de primer rango. Varios ogros, especialmente los guerreros bien equipados y entrenados, constituyen excelentes tropas o guardias al servicio de un poderoso señor. A los magos y señores de la guerra malvados les gusta esclavizar a los ogros y colocarlos al frente de sus ejércitos. En estos casos, los ogros suelen ser sobornados, esclavizados o intimidados con gran fuerza.</p><p><strong>Botín:</strong> Algunos ogros atesoran oro u otros objetos de valor en sus guaridas, pero rara vez les sirve la magia o los Cyphers.</p><blockquote><p><strong>Intromisión del DJ:</strong> El poderoso golpe del ogro (tanto si golpea a un enemigo como si no) impacta en el suelo o en la pared, causando importantes daños estructurales y un posible derrumbe, hundimiento o corrimiento de tierras. También podría dejar al descubierto una cueva o cámara subterránea oculta.</p></blockquote>",
+    "settings": {
+      "general": {
+        "initiativeBonus": 0,
+        "hideArchive": false
+      },
+      "equipment": {
+        "ammo": {
+          "active": false
+        },
+        "attacks": {
+          "active": false
+        },
+        "armor": {
+          "active": false
+        },
+        "cyphers": {
+          "active": false,
+          "label": ""
+        },
+        "artifacts": {
+          "active": false,
+          "label": ""
+        },
+        "oddities": {
+          "active": false,
+          "label": ""
+        },
+        "materials": {
+          "active": false,
+          "label": ""
+        }
+      },
+      "skills": {},
+      "abilities": {}
+    },
+    "teen": {
+      "pools": {},
+      "basic": {},
+      "settings": {}
+    }
+  },
+  "ownership": {
+    "default": 0,
+    "N1n5f3sdQOJFmoJe": 3
+  },
+  "prototypeToken": {
+    "name": "Ogro",
+    "displayName": 50,
+    "actorLink": false,
+    "width": 1,
+    "height": 1,
+    "lockRotation": false,
+    "rotation": 0,
+    "alpha": 1,
+    "light": {
+      "alpha": 0.5,
+      "angle": 360,
+      "bright": 0,
+      "coloration": 1,
+      "dim": 0,
+      "luminosity": 0.5,
+      "saturation": 0,
+      "contrast": 0,
+      "shadows": 0,
+      "animation": {
+        "speed": 5,
+        "intensity": 5,
+        "reverse": false,
+        "type": null
+      },
+      "darkness": {
+        "min": 0,
+        "max": 1
+      },
+      "attenuation": 0.5,
+      "color": null,
+      "negative": false,
+      "priority": 0
+    },
+    "disposition": -1,
+    "displayBars": 20,
+    "bar1": {
+      "attribute": "pools.health"
+    },
+    "bar2": {
+      "attribute": "basic.level"
+    },
+    "flags": {},
+    "randomImg": false,
+    "texture": {
+      "src": "modules/drsc-es-compendio-foundry/img/tokens/humanoid_goblinoid.webp",
+      "scaleX": 1,
+      "scaleY": 1,
+      "offsetX": 0,
+      "offsetY": 0,
+      "rotation": 0,
+      "tint": "#ffffff",
+      "anchorX": 0.5,
+      "anchorY": 0.5,
+      "fit": "contain",
+      "alphaThreshold": 0.75
+    },
+    "sight": {
+      "angle": 360,
+      "enabled": false,
+      "range": 0,
+      "brightness": 1,
+      "visionMode": "basic",
+      "color": null,
+      "attenuation": 0.1,
+      "saturation": 0,
+      "contrast": 0
+    },
+    "detectionModes": [],
+    "appendNumber": false,
+    "prependAdjective": false,
+    "hexagonalShape": 0,
+    "occludable": {
+      "radius": 0
+    },
+    "ring": {
+      "enabled": false,
+      "colors": {
+        "ring": null,
+        "background": null
+      },
+      "effects": 1,
+      "subject": {
+        "scale": 1,
+        "texture": null
+      }
+    }
+  },
+  "_stats": {
+    "systemId": "cyphersystem",
+    "systemVersion": "2.11.1",
+    "coreVersion": "12.331",
+    "createdTime": null,
+    "modifiedTime": 1744893228246,
+    "lastModifiedBy": "8a7UeBuE2Te4Qbf0",
+    "compendiumSource": null,
+    "duplicateSource": null
+  },
+  "_key": "!actors!Jo0ULIISkFpZDV85"
+}

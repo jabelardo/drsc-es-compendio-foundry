@@ -1,0 +1,172 @@
+{
+  "_id": "n54pC87T2nULqbCJ",
+  "name": "Replicante",
+  "type": "npc",
+  "img": "modules/drsc-es-compendio-foundry/img/tokens/humanoid_mundane.webp",
+  "items": [],
+  "effects": [],
+  "folder": null,
+  "sort": 14400000,
+  "flags": {},
+  "system": {
+    "version": 4,
+    "basic": {
+      "level": 5
+    },
+    "pools": {
+      "health": {
+        "value": 18,
+        "max": 18
+      }
+    },
+    "combat": {
+      "damage": 6,
+      "armor": 0
+    },
+    "description": "",
+    "notes": "<p>Prácticamente idénticos a los humanos adultos, estos androides bioesculpidos son más fuertes, más rápidos y potencialmente más inteligentes. Sin embargo, como son seres fabricados con recuerdos implantados, los replicantes rara vez sienten emociones humanas reales, ya sea amor, tristeza o empatía, aunque los que viven lo suficiente como para tener recuerdos propios pueden desarrollar la capacidad de hacerlo.</p><p>Sin embargo, son pocos los replicantes que tienen esa oportunidad, ya que son creados con un propósito, que puede ser servir como policías o guardias, como soldados en una guerra lejana, o como impostores moldeados para mezclarse con la gente y así poder explorar en beneficio de una inteligencia alienígena o de una IA autosuficiente. Casi siempre, estos propósitos llevan a un periodo de existencia relativamente corto, que suele terminar cuando el replicante elige detonarse a sí mismo en lugar de ser capturado.</p><p><strong>Motivación:</strong> Pasar desapercibido; acabar (o sustituir) a los que se enteren de su existencia</p><p><strong>Entorno:</strong> En cualquier lugar</p><p><strong>Salud:</strong> 18</p><p><strong>Daño que inflige:</strong> 6 puntos</p><p><strong>Movimiento:</strong> Corto</p><p><strong>Ajustes:</strong> Nivel 2 para tareas relacionadas con interacción social agradable, comprensión de las normas sociales humanas y engaño</p><p><strong>Combate:</strong> Los replicantes se mezclan y prefieren no entrar en combate. Como la destrucción no suele ser su objetivo principal, evitan la confrontación. Sin embargo, si algo amenaza su misión, se defienden lo mejor que pueden. Los replicantes pueden utilizar armas, pero son expertos en utilizar sus extremidades para golpear a sus enemigos hasta la sumisión.</p><p>Un replicante representa el mayor peligro cuando su forma física empieza a fallar por la violencia o la degradación natural (muchos parecen tener una \"vida\" natural de pocos años). Cuando se reduce a 0 puntos de salud, el replicante explota, infligiendo 10 puntos de daño a todo lo que esté a su alcance.</p><p><strong>Interacción:</strong> Los replicantes están diseñados para parecer humanos y, al menos durante una interacción casual, pasar por humanos. Sin embargo, las conversaciones prolongadas suelen confundir a los replicantes. Al final, un replicante se equivoca y dice cosas inapropiadas o muestra gestos extraños.</p><p><strong>Uso:</strong> Un contacto de uno de los personajes es secretamente un replicante. Ha sobrevivido más de lo esperado, y su conexión con lo que lo creó se ha debilitado lo suficiente como para ganar algo de independencia y establecer fuertes conexiones emocionales con el PJ. Sabe que su tiempo se está acabando y puede acudir al personaje en busca de ayuda.</p><blockquote><p><strong>Intromisión del DJ:</strong> El personaje golpeado por el replicante se estrella contra la pared con tanta fuerza que la estructura circundante comienza a derrumbarse sobre él.</p></blockquote>",
+    "settings": {
+      "general": {
+        "initiativeBonus": 0,
+        "hideArchive": false
+      },
+      "equipment": {
+        "ammo": {
+          "active": false
+        },
+        "attacks": {
+          "active": false
+        },
+        "armor": {
+          "active": false
+        },
+        "cyphers": {
+          "active": false,
+          "label": ""
+        },
+        "artifacts": {
+          "active": false,
+          "label": ""
+        },
+        "oddities": {
+          "active": false,
+          "label": ""
+        },
+        "materials": {
+          "active": false,
+          "label": ""
+        }
+      },
+      "skills": {},
+      "abilities": {}
+    },
+    "teen": {
+      "pools": {},
+      "basic": {},
+      "settings": {}
+    }
+  },
+  "ownership": {
+    "default": 0,
+    "N1n5f3sdQOJFmoJe": 3
+  },
+  "prototypeToken": {
+    "name": "Replicante",
+    "displayName": 50,
+    "actorLink": false,
+    "width": 1,
+    "height": 1,
+    "lockRotation": false,
+    "rotation": 0,
+    "alpha": 1,
+    "light": {
+      "alpha": 0.5,
+      "angle": 360,
+      "bright": 0,
+      "coloration": 1,
+      "dim": 0,
+      "luminosity": 0.5,
+      "saturation": 0,
+      "contrast": 0,
+      "shadows": 0,
+      "animation": {
+        "speed": 5,
+        "intensity": 5,
+        "reverse": false,
+        "type": null
+      },
+      "darkness": {
+        "min": 0,
+        "max": 1
+      },
+      "attenuation": 0.5,
+      "color": null,
+      "negative": false,
+      "priority": 0
+    },
+    "disposition": -1,
+    "displayBars": 20,
+    "bar1": {
+      "attribute": "pools.health"
+    },
+    "bar2": {
+      "attribute": "basic.level"
+    },
+    "flags": {},
+    "randomImg": false,
+    "texture": {
+      "src": "modules/drsc-es-compendio-foundry/img/tokens/humanoid_mundane.webp",
+      "scaleX": 1,
+      "scaleY": 1,
+      "offsetX": 0,
+      "offsetY": 0,
+      "rotation": 0,
+      "tint": "#ffffff",
+      "anchorX": 0.5,
+      "anchorY": 0.5,
+      "fit": "contain",
+      "alphaThreshold": 0.75
+    },
+    "sight": {
+      "angle": 360,
+      "enabled": false,
+      "range": 0,
+      "brightness": 1,
+      "visionMode": "basic",
+      "color": null,
+      "attenuation": 0.1,
+      "saturation": 0,
+      "contrast": 0
+    },
+    "detectionModes": [],
+    "appendNumber": false,
+    "prependAdjective": false,
+    "hexagonalShape": 0,
+    "occludable": {
+      "radius": 0
+    },
+    "ring": {
+      "enabled": false,
+      "colors": {
+        "ring": null,
+        "background": null
+      },
+      "effects": 1,
+      "subject": {
+        "scale": 1,
+        "texture": null
+      }
+    }
+  },
+  "_stats": {
+    "systemId": "cyphersystem",
+    "systemVersion": "2.11.1",
+    "coreVersion": "12.331",
+    "createdTime": null,
+    "modifiedTime": 1744893479821,
+    "lastModifiedBy": "8a7UeBuE2Te4Qbf0",
+    "compendiumSource": null,
+    "duplicateSource": null
+  },
+  "_key": "!actors!n54pC87T2nULqbCJ"
+}

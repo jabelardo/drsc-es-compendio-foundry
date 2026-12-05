@@ -1,0 +1,23 @@
+{
+  "name": "Equipo",
+  "sorting": "a",
+  "folder": null,
+  "type": "Item",
+  "_id": "7H0QngjCwUdX5Ro7",
+  "description": "",
+  "sort": 100000,
+  "color": null,
+  "flags": {},
+  "_stats": {
+    "compendiumSource": null,
+    "duplicateSource": null,
+    "coreVersion": "12.331",
+    "systemId": "cyphersystem",
+    "systemVersion": "3.2.1",
+    "createdTime": 1744834146057,
+    "modifiedTime": 1744834157481,
+    "lastModifiedBy": "8a7UeBuE2Te4Qbf0"
+  },
+  "_key": "!folders!7H0QngjCwUdX5Ro7",
+  "img": null
+}

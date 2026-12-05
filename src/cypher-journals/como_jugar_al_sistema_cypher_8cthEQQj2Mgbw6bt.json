@@ -1,0 +1,311 @@
+{
+  "folder": "WWiPWReQfqLo6qSW",
+  "name": "Cómo jugar al Sistema Cypher",
+  "_id": "8cthEQQj2Mgbw6bt",
+  "sort": 300000,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {},
+  "pages": [
+    {
+      "sort": 100000,
+      "name": "Referencia rápida: Cómo jugar al Sistema Cypher",
+      "type": "text",
+      "_id": "FMobmiDdgEABZs3R",
+      "title": {
+        "show": true,
+        "level": 1
+      },
+      "image": {},
+      "text": {
+        "format": 1,
+        "content": "<ul><li>@UUID[Compendium.drsc-es-compendio-foundry.cypher-journals.JournalEntry.8cthEQQj2Mgbw6bt.JournalEntryPage.Zei4vRDVUsezyxBk]{¿Cuándo se tiran los dados?}</li><li>@UUID[Compendium.drsc-es-compendio-foundry.cypher-journals.JournalEntry.8cthEQQj2Mgbw6bt.JournalEntryPage.d1sux3euOivMIUwr]{Combate}</li><li>@UUID[Compendium.drsc-es-compendio-foundry.cypher-journals.JournalEntry.8cthEQQj2Mgbw6bt.JournalEntryPage.nPhxLAtH2PyIaX32]{Glosario}</li><li>@UUID[Compendium.drsc-es-compendio-foundry.cypher-journals.JournalEntry.8cthEQQj2Mgbw6bt.JournalEntryPage.CPSO3bHQjMnOlNX1]{Resultados especiales}</li><li>@UUID[Compendium.drsc-es-compendio-foundry.cypher-journals.JournalEntry.8cthEQQj2Mgbw6bt.JournalEntryPage.4hXDJEHGhiIuQWGn]{Alcance y velocidad}</li><li>@UUID[Compendium.drsc-es-compendio-foundry.cypher-journals.JournalEntry.8cthEQQj2Mgbw6bt.JournalEntryPage.H1FlgfPmhE35blG1]{Puntos de experiencia}</li><li>@UUID[Compendium.drsc-es-compendio-foundry.cypher-journals.JournalEntry.8cthEQQj2Mgbw6bt.JournalEntryPage.3RVmm4Z0VkiuuGP2]{Intromisión de jugador}</li><li>@UUID[Compendium.drsc-es-compendio-foundry.cypher-journals.JournalEntry.8cthEQQj2Mgbw6bt.JournalEntryPage.KdYlLAOQYDEJNLrg]{Cyphers}</li><li>@UUID[Compendium.drsc-es-compendio-foundry.cypher-journals.JournalEntry.8cthEQQj2Mgbw6bt.JournalEntryPage.GFKuVphVtNGMF08x]{Otros dados}</li></ul><blockquote><p>Las habilidades, los recursos y el Esfuerzo se describen con más detalle en la sección @UUID[Compendium.drsc-es-compendio-foundry.cypher-journals.JournalEntry.mgiS3RdzS6b5sIPJ.JournalEntryPage.UbOwFjerHcqSmGkv#modificar-la-dificultad]{Modificar la dificultad} del Capítulo 11: Reglas del juego.</p></blockquote><p>Las reglas del Sistema Cypher son bastante sencillas en su esencia, ya que todo el juego se basa en unos pocos conceptos básicos.</p><p>Este capítulo ofrece una breve explicación de cómo se juega, y es útil para aprender el juego. Una vez que entiendas los conceptos básicos es probable que quieras consultar el capítulo Reglas del juego para una explicación más profunda.</p><p>El Sistema Cypher utiliza un dado de veinte caras (1d20) para determinar los resultados de la mayoría de las acciones. Siempre que se pida una tirada de cualquier tipo y no se especifique el tipo de dado, se tira un d20.</p><p>El director del juego establece una <em><strong>dificultad</strong></em> para cualquier tarea. Hay diez grados de dificultad. Así, la dificultad de una tarea puede establecerse en una escala del 1 al 10.</p><p>Cada dificultad tiene un número objetivo asociado. El número objetivo es siempre tres veces la dificultad de la tarea, por lo que una tarea de dificultad 1 tiene un número objetivo de 3, pero una tarea de dificultad 4 tiene un número objetivo de 12. Para tener éxito en la tarea, debes sacar el número objetivo o uno mayor. Consulta la tabla de @UUID[Compendium.drsc-es-compendio-foundry.cypher-journals.JournalEntry.8cthEQQj2Mgbw6bt.JournalEntryPage.Zei4vRDVUsezyxBk#dificultad-de-tareas]{dificultad de tareas} para saber cómo funciona esto.</p><p>Las habilidades del personaje, las circunstancias favorables o un equipo excelente pueden disminuir la dificultad de una tarea. Por ejemplo, si un personaje es competente en escalada, convierte una escalada de dificultad 6 en una de dificultad 5. A esto se le llama <em><strong>aliviar</strong> la dificultad en un grado</em> (o simplemente <em>aliviar la dificultad</em>, que supone es aliviada en un grado). Si es especialista en escalada, convierte una escalada de dificultad 6 en una de dificultad 4. Esto se llama <em>aliviar la dificultad en dos grados</em>. A disminuir la dificultad de una tarea también puede llamársele <em>aliviar una tarea</em>. Algunas situaciones aumentan, u <em><strong>obstaculizan</strong></em>, la dificultad de una tarea. Si una tarea es obstaculizada, aumenta la dificultad en un grado.</p><p>Una <em><strong>habilidad</strong></em> es un grupo de conocimientos, aptitudes y destrezas relacionadas con una tarea, como la escalada, la geografía o la capacidad de persuasión. Un personaje que tiene una habilidad es mejor para completar tareas relacionadas que un personaje que carece de dicha habilidad. El nivel de habilidad de un personaje puede ser <em><strong>competente</strong></em> (razonablemente hábil) o <em><strong>especialista</strong></em> (muy hábil).</p><p>Si eres <em>competente</em> en una habilidad relacionada con una tarea, <em>alivias</em> la dificultad de esa tarea en un grado. Si eres <em>especialista</em>, <em>alivias</em> la dificultad en dos grados. Una habilidad nunca puede disminuir la dificultad de una tarea en más de dos grados.</p><p>Cualquier otra cosa que reduzca la dificultad (ayuda de un aliado, una pieza concreta de equipo o alguna otra ventaja) se denomina <em><strong>recurso</strong></em>. Los recursos nunca pueden reducir la dificultad de una tarea en más de dos grados.</p><p>También puedes disminuir la dificultad de una tarea determinada aplicando @UUID[Compendium.drsc-es-compendio-foundry.cypher-journals.JournalEntry.Dm0BRkeX6cIWXlAH.JournalEntryPage.16RLuSBjbmrUxJEI#esfuerzo]{Esfuerzo} (el Esfuerzo se describe con más detalle en el capítulo Reglas del juego).</p><p>En resumen, hay tres cosas que pueden disminuir la dificultad de una tarea: habilidades, recursos y Esfuerzo.</p><p>Si puedes reducir la dificultad de una tarea a 0, automáticamente tienes éxito y no necesitas tirar dados.</p>",
+        "markdown": ""
+      },
+      "video": {
+        "controls": true,
+        "volume": 0.5
+      },
+      "src": null,
+      "system": {},
+      "ownership": {
+        "default": -1
+      },
+      "flags": {},
+      "_key": "!journal.pages!8cthEQQj2Mgbw6bt.FMobmiDdgEABZs3R"
+    },
+    {
+      "sort": 200000,
+      "name": "¿Cuándo se tiran los dados?",
+      "type": "text",
+      "_id": "Zei4vRDVUsezyxBk",
+      "title": {
+        "show": true,
+        "level": 1
+      },
+      "image": {},
+      "text": {
+        "format": 1,
+        "content": "<p>Cada vez que tu personaje intente una tarea, el DJ asigna una dificultad a esa tarea, y tú tiras un d20 contra el número objetivo asociado.</p><p>Cuando saltas desde un vehículo en llamas, golpeas con un hacha a una bestia mutante, cruzas a nado un río embravecido, identificas un extraño artefacto, convences a un comerciante para que te rebaje el precio, fabricas un objeto, usas un poder para controlar la mente de un enemigo o utilizas un rifle blaster para abrir un agujero en una pared, haces una tirada de d20.</p><p>Sin embargo, si intentas algo que tiene una dificultad de 0, no es necesario hacer ninguna tirada: lo consigues automáticamente. Muchas acciones tienen una dificultad 0. Por ejemplo, cruzar la habitación y abrir una puerta, usar una capacidad especial para anular la gravedad y poder volar, usar una habilidad para proteger a tu amigo de la radiación o activar un dispositivo (que ya entiendes) para erigir un campo de fuerza. Todas estas acciones son rutinarias y no requieren tiradas.</p><p>Utilizando habilidad, recursos y Esfuerzo, puedes aliviar la dificultad de cualquier tarea a 0 y evitar así la necesidad de una tirada. Caminar por una estrecha viga de madera es complicado para la mayoría de la gente, pero para un gimnasta experimentado es una rutina. Incluso puedes aliviar la dificultad de un ataque a un enemigo a 0 y tener éxito sin tener que tirar.</p><p>Si no hay tirada, no hay posibilidad de fracaso. Sin embargo, tampoco hay posibilidad de un éxito notable (en el Sistema Cypher, eso suele significar sacar un 19 o un 20, que se denominan tiradas especiales; el capítulo de Las Reglas del Juego también habla de las tiradas especiales).</p><h2>Dificultad de tareas</h2><table><thead><tr><th>Dificultad</th><th>Descripción</th><th>Número Objetivo</th><th>Probabilidad de éxito</th><th>Orientación</th></tr></thead><tbody><tr><td>0</td><td>Rutinaria</td><td>0</td><td>100 %</td><td>Cualquiera puede básicamente hacer esto siempre.</td></tr><tr><td>1</td><td>Sencilla</td><td>3</td><td>90 %</td><td>La mayoría de la gente puede hacerlo la mayor parte del tiempo.</td></tr><tr><td>2</td><td>Normal</td><td>6</td><td>75 %</td><td>Típica tarea que requiere concentración, pero la mayoría de las personas pueden hacerlo.</td></tr><tr><td>3</td><td>Ardua</td><td>9</td><td>60 %</td><td>Requiere una atención plena; la mayoría de las personas tienen una probabilidad de éxito del 50 %.</td></tr><tr><td>4</td><td>Difícil</td><td>12</td><td>45 %</td><td>Las personas formadas tienen un 50% de posibilidades de éxito.</td></tr><tr><td>5</td><td>Desafiante</td><td>15</td><td>30 %</td><td>Incluso las personas capacitadas suelen fallar.</td></tr><tr><td>6</td><td>Intimidante</td><td>18</td><td>15 %</td><td>La gente normal casi nunca tiene éxito.</td></tr><tr><td>7</td><td>Abrumadora</td><td>21</td><td>—</td><td>Imposible sin habilidades o gran esfuerzo.</td></tr><tr><td>8</td><td>Heroica</td><td>24</td><td>−15 %</td><td>Una tarea digna de ser contada durante años.</td></tr><tr><td>9</td><td>Legendaria</td><td>27</td><td>−30 %</td><td>Una tarea digna de leyendas que duran toda la vida.</td></tr><tr><td>10</td><td>Imposible</td><td>30</td><td>−45 %</td><td>Una tarea que los humanos normales no podrían plantearse (pero que no rompe las leyes de la física).</td></tr></tbody></table>",
+        "markdown": ""
+      },
+      "video": {
+        "controls": true,
+        "volume": 0.5
+      },
+      "src": null,
+      "system": {},
+      "ownership": {
+        "default": -1
+      },
+      "flags": {},
+      "_key": "!journal.pages!8cthEQQj2Mgbw6bt.Zei4vRDVUsezyxBk"
+    },
+    {
+      "sort": 300000,
+      "name": "Combate",
+      "type": "text",
+      "_id": "d1sux3euOivMIUwr",
+      "title": {
+        "show": true,
+        "level": 1
+      },
+      "image": {},
+      "text": {
+        "format": 1,
+        "content": "<p>Hacer un ataque en combate funciona de la misma manera que cualquier otra tirada: el DJ asigna una dificultad a la tarea, y tú tiras un d20 contra el número objetivo asociado.</p><p>La dificultad de tu tirada de ataque depende de lo poderoso que sea tu oponente. Al igual que las tareas tienen una dificultad del 1 al 10, las criaturas tienen un nivel del 1 al 10. La mayoría de las veces, la dificultad de tu tirada de ataque es la misma que el nivel de la criatura. Por ejemplo, si atacas a un bandido de nivel 2, es una tarea de nivel 2 que hace a tu número objetivo 6.</p><p>Cabe destacar que los jugadores realizan todas las tiradas. Si un PJ ataca a una criatura, el jugador hace una tirada de ataque. Si una criatura ataca a un PJ, el jugador hace una tirada de defensa.</p><p>El daño infligido por un ataque no se determina mediante una tirada, sino que es un número fijo basado en el arma o el ataque utilizado. Por ejemplo, una lanza siempre hace 4 puntos de daño.</p><p>Tu característica de Armadura reduce el daño que recibes de los ataques dirigidos a ti. Obtienes Armadura por llevar una armadura física (como una chaqueta de cuero en un juego moderno o una cota de malla en un entorno de fantasía) o por capacidades especiales. Al igual que el daño de las armas, la Armadura es un número plano, no una tirada. Si te atacan, resta tu Armadura del daño que recibes. Por ejemplo, una chaqueta de cuero te da +1 a la Armadura, lo que significa que recibes 1 punto menos de daño de los ataques. Si un asaltante te golpea con un cuchillo y te hace 2 puntos de daño mientras llevas una chaqueta de cuero, sólo recibes 1 punto de daño. Si tu Armadura reduce el daño de un ataque a 0, no recibes ningún daño de ese ataque.</p><p>Cuando veas la palabra \"Armadura\" en mayúsculas en las reglas del juego (salvo en el nombre de una capacidad especial), se refiere a tu característica de Armadura -el número que restas del daño recibido-. Cuando veas la palabra \"armadura\" con una \"a\" minúscula, se refiere a cualquier armadura física que puedas llevar.</p><p>Las armas físicas típicas se dividen en tres categorías: ligeras, medias y pesadas.</p><p>Las armas ligeras infligen 2 puntos de daño, pero alivian las tiradas de ataque porque son rápidas y fáciles de usar. Las armas ligeras son puñetazos, patadas, palos, cuchillos, hachas de mano, estoques, pistolas pequeñas, etc. Las armas que son particularmente pequeñas son armas ligeras.</p><p>Las armas medias infligen 4 puntos de daño. Las armas medias incluyen espadas, hachas de guerra, mazas, ballestas, lanzas, pistolas, pistolas bláster, etc. La mayoría de las armas son medias. Cualquier cosa que pueda usarse con una mano (incluso si se usa a menudo con dos manos, como un báculo o una lanza) es un arma media.</p><p>Las armas pesadas infligen 6 puntos de daño, y debes usar las dos manos para atacar con ellas. Las armas pesadas son enormes espadas, grandes martillos, enormes hachas, alabardas, ballestas pesadas, rifles blaster, etc. Cualquier cosa que deba usarse a dos manos es un arma pesada.</p><blockquote><p><strong>Nota del editor:</strong> Para más información sobre el combate, consulta @UUID[Compendium.drsc-es-compendio-foundry.cypher-journals.JournalEntry.mgiS3RdzS6b5sIPJ.JournalEntryPage.gtfn08C1qmrLxcwD]{Encuentros, rondas e iniciativa}, @UUID[Compendium.drsc-es-compendio-foundry.cypher-journals.JournalEntry.mgiS3RdzS6b5sIPJ.JournalEntryPage.Bp8D4zn2J0CsrqaP#modificadores-al-ataque-y-situaciones-especiales]{Modificadores al ataque y situaciones especiales}, @UUID[Compendium.drsc-es-compendio-foundry.cypher-journals.JournalEntry.Dm0BRkeX6cIWXlAH.JournalEntryPage.16RLuSBjbmrUxJEI#esfuerzo-y-dano]{Esfuerzo y daño} y @UUID[Compendium.drsc-es-compendio-foundry.cypher-journals.JournalEntry.mgiS3RdzS6b5sIPJ.JournalEntryPage.0Ri05fnvAX6PU1Zv#combate-de-vehiculos]{Combate de vehículos}.</p></blockquote>",
+        "markdown": ""
+      },
+      "video": {
+        "controls": true,
+        "volume": 0.5
+      },
+      "src": null,
+      "system": {},
+      "ownership": {
+        "default": -1
+      },
+      "flags": {},
+      "_key": "!journal.pages!8cthEQQj2Mgbw6bt.d1sux3euOivMIUwr"
+    },
+    {
+      "sort": 400000,
+      "name": "Glosario",
+      "type": "text",
+      "_id": "nPhxLAtH2PyIaX32",
+      "title": {
+        "show": true,
+        "level": 1
+      },
+      "image": {},
+      "text": {
+        "format": 1,
+        "content": "<dl><dt>Aventura</dt><dd>Una parte de la campaña con un principio y un final. Normalmente se define al principio por un objetivo planteado por los PJs y al final por si logran o no ese objetivo.</dd><dt>Campaña</dt><dd>Una serie de sesiones encadenadas con una historia global (o historias enlazadas) con los mismos personajes jugadores. A menudo, pero no siempre, una campaña incluye una serie de aventuras.</dd><dt>Director de juego (DJ)</dt><dd>El jugador que no dirige un personaje, sino que guía el flujo de la historia y dirige a todos los PNJs.</dd><dt>Grupo</dt><dd>Un grupo de personajes jugadores (y quizás algunos aliados PNJ).</dd><dt>Jugador</dt><dd>Los jugadores que manejan personajes en el juego.</dd><dt>Personaje jugador (PJ)</dt><dd>Un personaje dirigido por un jugador y no por el DJ. Piensa en los PJs como los personajes principales de la historia.</dd><dt>Personaje no jugador (PNJ)</dt><dd>Personajes dirigidos por el DJ. Piensa en ellos como los personajes menores de la historia, o los villanos u oponentes. Esto incluye cualquier tipo de criatura, así como las personas.</dd><dt>Personaje</dt><dd>Cualquier cosa que pueda actuar en el juego. Aunque esto incluye a los PJs y a los PNJs humanos, también incluye técnicamente a las criaturas, los alienígenas, los mutantes, los autómatas, las plantas animadas, etc. La palabra \"criatura\" suele ser un sinónimo.</dd><dt>Sesión</dt><dd>Una experiencia de juego única. Suele durar unas horas. A veces se puede realizar una aventura en una sesión. Más a menudo, una aventura supone varias sesiones.</dd></dl><blockquote><p><strong>Nota del editor:</strong> Para más vocabulario importante del juego, consulta los @UUID[Compendium.drsc-es-compendio-foundry.cypher-journals.JournalEntry.mgiS3RdzS6b5sIPJ.JournalEntryPage.XY0UirgiV35AuOj8]{conceptos clave}. Para ver un ejemplo de estos conceptos en la práctica, consulta @UUID[Compendium.drsc-es-compendio-foundry.cypher-journals.JournalEntry.sWp8BUHcw33uPDiM.JournalEntryPage.qmVLHpBYqKqHlOdX]{Un ejemplo de juego}.</p></blockquote>",
+        "markdown": ""
+      },
+      "video": {
+        "controls": true,
+        "volume": 0.5
+      },
+      "src": null,
+      "system": {},
+      "ownership": {
+        "default": -1
+      },
+      "flags": {},
+      "_key": "!journal.pages!8cthEQQj2Mgbw6bt.nPhxLAtH2PyIaX32"
+    },
+    {
+      "sort": 500000,
+      "name": "Resultados especiales",
+      "type": "text",
+      "_id": "CPSO3bHQjMnOlNX1",
+      "title": {
+        "show": true,
+        "level": 1
+      },
+      "image": {},
+      "text": {
+        "format": 1,
+        "content": "<p>Cuando sacas un 19 natural (el d20 muestra \"19\") y la tirada es un éxito, también tienes un efecto menor. En combate, un efecto menor inflige 3 puntos adicionales de daño con tu ataque o, si prefieres un resultado especial, podrías decidir en su lugar que haces retroceder al enemigo, lo distraes o algo similar. Cuando no estás en combate, un efecto menor podría significar realizar la acción con especial gracia. Por ejemplo, saltando de una cornisa caes de pie sin problemas, o intentando persuadir a alguien y le convences de que eres más inteligente de lo que realmente eres. Es decir, no sólo tienes éxito, sino que vas un poco más allá.</p><p>Cuando sacas un 20 natural (el d20 muestra \"20\") y la tirada es un éxito, también tienes un efecto mayor. Esto es similar a un efecto menor, pero los resultados son más notables. En combate, un efecto mayor inflige 4 puntos adicionales de daño con tu ataque, pero de nuevo, puedes elegir en su lugar introducir un evento dramático como derribar a tu enemigo, aturdirle o realizar una acción extra. Fuera del combate, un efecto mayor significa que ocurre algo beneficioso según la circunstancia. Por ejemplo, al subir por la pared de un acantilado, haces el ascenso dos veces más rápido. Cuando una tirada te concede un efecto mayor, puedes elegir utilizar un efecto menor en su lugar si lo prefieres.</p><p>En combate (y sólo en combate), si sacas 17 o 18 natural en tu tirada de ataque, añades 1 o 2 puntos de daño adicional, respectivamente. Ninguna de las dos tiradas tiene efectos especiales, sólo el daño extra.</p><blockquote><p>Para más información sobre las tiradas especiales y cómo afectan al combate y a otras interacciones, consulta las Reglas del Juego.</p></blockquote><p>Sacar un 1 natural siempre es malo. Significa que el DJ introduce una nueva complicación en el encuentro.</p>",
+        "markdown": ""
+      },
+      "video": {
+        "controls": true,
+        "volume": 0.5
+      },
+      "src": null,
+      "system": {},
+      "ownership": {
+        "default": -1
+      },
+      "flags": {},
+      "_key": "!journal.pages!8cthEQQj2Mgbw6bt.CPSO3bHQjMnOlNX1"
+    },
+    {
+      "sort": 600000,
+      "name": "Alcance y velocidad",
+      "type": "text",
+      "_id": "4hXDJEHGhiIuQWGn",
+      "title": {
+        "show": true,
+        "level": 1
+      },
+      "image": {},
+      "text": {
+        "format": 1,
+        "content": "<p>La distancia se simplifica en cuatro categorías: inmediata, corta, larga y muy larga.</p><ul><li><p><strong>Distancia inmediata:</strong> es lo que está al alcance de la mano o a pocos pasos de un personaje. Si se encuentra en una habitación pequeña, todo lo que hay en la habitación está a distancia inmediata. Como máximo, la distancia inmediata es de 3 m [10 pies].</p></li><li><p><strong>Distancia corta:</strong> es todo lo que sea mayor que la distancia inmediata pero menos de 15 m [50 pies].</p></li><li><p><strong>Distancia larga:</strong> <em></em> es todo lo que sea mayor que la distancia corta pero menos de 30 m [100 pies] más o menos.</p></li><li><p><strong>Distancia muy larga:</strong> es todo lo que sea mayor que la distancia larga pero menos de 150 m [500 pies] más o menos. Más allá de ese alcance, las distancias siempre se especifican: 300 m [1000 pies], 1,6 km [1 milla], etc.</p></li></ul><p>La idea es que no es necesario medir distancias precisas. La distancia inmediata está ahí mismo, prácticamente al lado del personaje. La distancia corta está cerca. La distancia larga está más lejos. La distancia muy larga es realmente lejana.</p><p>Todas las armas y capacidades especiales utilizan estos términos para los alcances. Por ejemplo, todas las armas melé tienen un alcance inmediato: son armas de combate melé, y puedes usarlas para atacar a cualquiera que esté a una distancia inmediata. Un cuchillo lanzado (y la mayoría de las armas lanzadas) tiene un corto alcance. El arco tiene un largo alcance. La habilidad @UUID[Compendium.drsc-es-compendio-foundry.abilities.Item.FE1Ge8CbJxQcCo0b]{Arremetida} del Adepto también tiene corto alcance.</p><p>Un personaje puede moverse hasta una distancia inmediata como parte de otra acción. En otras palabras, puede dar unos pasos hacia el panel de control y activar un interruptor. Puede lanzarse a través de una pequeña habitación para atacar a un enemigo. Puede abrir una puerta y atravesarla.</p><p>Un personaje puede moverse una corta distancia como su acción completa durante un turno. También puede intentar moverse una larga distancia como su acción completa, pero el jugador podría tener que tirar para ver si el PJ se resbala, tropieza o se tambalea como resultado de moverse tan lejos y tan rápido.</p><p>Por ejemplo, si los PJs están luchando contra un grupo de cultistas, cualquier personaje puede atacar a cualquier cultista en la melé general - todos están dentro del alcance inmediato. Las posiciones exactas no son importantes. En todo caso, las criaturas en una pelea siempre se están moviendo, cambiando y empujando. Sin embargo, si un cultista se queda atrás para disparar una pistola, un personaje podría tener que usar toda su acción para moverse la corta distancia requerida para atacar a ese enemigo. No importa si el cultista está a 6 m [20 pies] o 12 m [40 pies] de distancia - simplemente se considera una corta distancia. Sí importa si el cultista está a más de 15 m [50 pies]. porque esa distancia requeriría un movimiento largo o muy largo.</p><blockquote><p>Muchas reglas de este sistema evitan la engorrosa necesidad de precisión. ¿Importa realmente si el fantasma está a 4 m [13 pies] o 6 m [20 pies] de ti? Probablemente no. Ese tipo de especificidad innecesaria sólo ralentiza las cosas y nos aleja de la historia, en lugar de contribuir con ella.</p></blockquote><blockquote><p><strong>Nota del editor:</strong> Las palabras \"inmediata\" y \"cercana\" pueden usarse indistintamente para hablar de @UUID[Compendium.drsc-es-compendio-foundry.cypher-journals.JournalEntry.mgiS3RdzS6b5sIPJ.JournalEntryPage.Ul4BVwMegeN0K3YL]{distancias}.</p></blockquote>",
+        "markdown": ""
+      },
+      "video": {
+        "controls": true,
+        "volume": 0.5
+      },
+      "src": null,
+      "system": {},
+      "ownership": {
+        "default": -1
+      },
+      "flags": {},
+      "_key": "!journal.pages!8cthEQQj2Mgbw6bt.4hXDJEHGhiIuQWGn"
+    },
+    {
+      "sort": 700000,
+      "name": "Puntos de experiencia",
+      "type": "text",
+      "_id": "H1FlgfPmhE35blG1",
+      "title": {
+        "show": true,
+        "level": 1
+      },
+      "image": {},
+      "text": {
+        "format": 1,
+        "content": "<p>Los puntos de experiencia (PX) son recompensas que se otorgan a los jugadores cuando el DJ se entromete en la narrativa (lo que se denomina intromisión del DJ) con un reto nuevo e inesperado. Por ejemplo, en medio de un combate el DJ puede informar al jugador de que deje caer su arma. Sin embargo, para entrometerse de esta manera, el DJ debe dar al jugador 2 PX. El jugador recompensado, a su vez, debe dar inmediatamente uno de esos PX a otro jugador y justificar el regalo (quizás el otro jugador tuvo una buena idea, contó un buen chiste, realizó una acción que salvó una vida, etc).</p><p>Alternativamente, el jugador puede rechazar la intromisión del DJ. Si lo hace, no obtendrá los 2 PX del DJ, y además deberá gastar 1 PX que ya tiene. Si el jugador no tiene PX para gastar, no puede rechazar la intromisión.</p><p>El DJ también puede dar a los jugadores PX entre sesiones como recompensa por hacer descubrimientos durante una aventura. Los descubrimientos son hechos interesantes, secretos maravillosos, artefactos poderosos, respuestas a misterios o soluciones a problemas (como dónde tienen los secuestradores a su víctima o cómo reparan los PJs la nave estelar). No se gana PX por matar enemigos o por superar los retos estándar en el transcurso del juego. El descubrimiento es el alma del Sistema Cypher.</p><p>Los puntos de experiencia se utilizan principalmente para el avance del personaje (para más detalles, véase el capítulo Creación de personajes), pero un jugador también puede gastar 1 PX para volver a lanzar cualquier tirada y tomar la mejor de las dos tiradas.</p>",
+        "markdown": ""
+      },
+      "video": {
+        "controls": true,
+        "volume": 0.5
+      },
+      "src": null,
+      "system": {},
+      "ownership": {
+        "default": -1
+      },
+      "flags": {},
+      "_key": "!journal.pages!8cthEQQj2Mgbw6bt.H1FlgfPmhE35blG1"
+    },
+    {
+      "sort": 800000,
+      "name": "Intromisión de jugador",
+      "type": "text",
+      "_id": "3RVmm4Z0VkiuuGP2",
+      "title": {
+        "show": true,
+        "level": 1
+      },
+      "image": {},
+      "text": {
+        "format": 1,
+        "content": "<p>Una intromisión de jugador es la elección del jugador de alterar algo en la campaña, haciendo las cosas más fáciles para un personaje del jugador. Conceptualmente, es lo contrario de una intromisión del DJ: en lugar de que el DJ dé PXs al jugador e introduzca una complicación inesperada para un personaje, el jugador gasta 1 PX y presenta una solución a un problema o complicación. Lo que puede hacer una intromisión del jugador es introducir un cambio en el mundo o en las circunstancias actuales en lugar de cambiar directamente al personaje. Por ejemplo, una intromisión que indique que el Cypher que se acaba de usar todavía tiene un uso adicional sería apropiada, pero una intromisión que cure al personaje no lo sería. Si un jugador no tiene PX para gastar, no puede usar una intromisión de jugador.</p><p>Bajo cada tipo se ofrecen algunos ejemplos de intromisiones de jugador. Dicho esto, no todas las intromisiones de jugador listadas son apropiadas para todas las situaciones. El DJ puede permitir que los jugadores propongan otras sugerencias de intromisión de jugador, pero el DJ es el árbitro final de si la intromisión sugerida es apropiada para el tipo de personaje y adecuada para la situación. Si el DJ rechaza la intromisión, el jugador no gasta el PX, y la intromisión no se produce.</p><p>El uso de una intromisión no requiere que un personaje utilice una acción para activarla. Una intromisión del jugador simplemente ocurre.</p><blockquote><p>Las intromisiones de jugador deben limitarse a no más de una por jugador y por sesión.</p></blockquote>",
+        "markdown": ""
+      },
+      "video": {
+        "controls": true,
+        "volume": 0.5
+      },
+      "src": null,
+      "system": {},
+      "ownership": {
+        "default": -1
+      },
+      "flags": {},
+      "_key": "!journal.pages!8cthEQQj2Mgbw6bt.3RVmm4Z0VkiuuGP2"
+    },
+    {
+      "sort": 900000,
+      "name": "Cyphers",
+      "type": "text",
+      "_id": "KdYlLAOQYDEJNLrg",
+      "title": {
+        "show": true,
+        "level": 1
+      },
+      "image": {},
+      "text": {
+        "format": 1,
+        "content": "<p>Los Cyphers son habilidades que tienen un único uso. En muchas campañas, los Cyphers no son objetos físicos: pueden ser un hechizo lanzado sobre un personaje, una bendición de un dios o simplemente un capricho del destino que les da un recurso momentánea. En algunas campañas, los Cyphers son objetos físicos que los personajes pueden llevar. Tanto si los Cyphers son objetos físicos como si no, forman parte del personaje (como el equipo o una capacidad especial) y son cosas que los personajes pueden utilizar durante el juego. La forma que adoptan los Cyphers físicos depende de la ambientación. En un mundo de fantasía podrían ser varitas o pociones, pero en un juego de ciencia ficción podrían ser cristales alienígenas o dispositivos prototipo.</p><p>Los personajes encontrarán nuevos Cyphers con frecuencia en el transcurso del juego, por lo que los jugadores no deben dudar en utilizar sus habilidades de Cypher. Como los Cyphers son siempre diferentes, los personajes siempre tendrán nuevos poderes especiales que probar.</p>",
+        "markdown": ""
+      },
+      "video": {
+        "controls": true,
+        "volume": 0.5
+      },
+      "src": null,
+      "system": {},
+      "ownership": {
+        "default": -1
+      },
+      "flags": {},
+      "_key": "!journal.pages!8cthEQQj2Mgbw6bt.KdYlLAOQYDEJNLrg"
+    },
+    {
+      "sort": 1000000,
+      "name": "Otros dados",
+      "type": "text",
+      "_id": "GFKuVphVtNGMF08x",
+      "title": {
+        "show": true,
+        "level": 1
+      },
+      "image": {},
+      "text": {
+        "format": 1,
+        "content": "<p>Además de un d20, necesitarás un d6 (un dado de seis caras). En raras ocasiones, necesitarás sacar un número entre 1 y 100 (a menudo llamado d100 o d%), lo que puedes hacer tirando un d20 dos veces, usando el último dígito de la primera tirada como el lugar de las \"decenas\" y el último dígito de la segunda tirada como el lugar de las \"unidades\". Por ejemplo, si sacas un 17 y un 9 obtienes 79, si sacas un 3 y un 18 obtienes 38, y si sacas un 20 y un 10 obtienes 00 (también conocido como 100). Si tienes un d10 (un dado de diez caras), puedes utilizarlo en lugar del d20 para sacar números entre 1 y 100.</p><blockquote><p>Un d6 se utiliza más a menudo para las Tiradas de Recuperación y para determinar el nivel de los Cyphers.</p></blockquote>",
+        "markdown": ""
+      },
+      "video": {
+        "controls": true,
+        "volume": 0.5
+      },
+      "src": null,
+      "system": {},
+      "ownership": {
+        "default": -1
+      },
+      "flags": {},
+      "_key": "!journal.pages!8cthEQQj2Mgbw6bt.GFKuVphVtNGMF08x"
+    },
+    {
+      "sort": 1100000,
+      "name": "¿Eres un jugador nuevo?",
+      "type": "text",
+      "_id": "amfdF2vLuZOjjYZ9",
+      "title": {
+        "show": true,
+        "level": 1
+      },
+      "image": {},
+      "text": {
+        "format": 1,
+        "content": "<p>Si es la primera vez que juegas al Sistema Cypher, este vídeo explica los @UUID[Compendium.drsc-es-compendio-foundry.cypher-journals.JournalEntry.mgiS3RdzS6b5sIPJ.JournalEntryPage.XY0UirgiV35AuOj8]{conceptos clave} para jugadores. Después, repasa estas secciones:</p><ul><li>@UUID[Compendium.drsc-es-compendio-foundry.cypher-journals.JournalEntry.8cthEQQj2Mgbw6bt.JournalEntryPage.Zei4vRDVUsezyxBk]{¿Cuándo se tiran los dados?} y la dificultad de las tareas</li><li>@UUID[Compendium.drsc-es-compendio-foundry.cypher-journals.JournalEntry.8cthEQQj2Mgbw6bt.JournalEntryPage.CPSO3bHQjMnOlNX1]{Resultados especiales}</li><li>@UUID[Compendium.drsc-es-compendio-foundry.cypher-journals.JournalEntry.Dm0BRkeX6cIWXlAH.JournalEntryPage.xaQMS0p5h6hNHKcY]{Atributos de los personajes}</li><li>@UUID[Compendium.drsc-es-compendio-foundry.cypher-journals.JournalEntry.Dm0BRkeX6cIWXlAH.JournalEntryPage.16RLuSBjbmrUxJEI]{Reserva, Ventaja y Esfuerzo}</li><li>@UUID[Compendium.drsc-es-compendio-foundry.cypher-journals.JournalEntry.mgiS3RdzS6b5sIPJ.JournalEntryPage.UbOwFjerHcqSmGkv#modificar-la-dificultad]{Modificar la dificultad}</li></ul>",
+        "markdown": ""
+      },
+      "video": {
+        "controls": true,
+        "volume": 0.5
+      },
+      "src": null,
+      "system": {},
+      "ownership": {
+        "default": -1
+      },
+      "flags": {},
+      "_key": "!journal.pages!8cthEQQj2Mgbw6bt.amfdF2vLuZOjjYZ9"
+    }
+  ],
+  "categories": [],
+  "_key": "!journal!8cthEQQj2Mgbw6bt"
+}

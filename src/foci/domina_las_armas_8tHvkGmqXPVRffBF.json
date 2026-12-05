@@ -1,0 +1,41 @@
+{
+  "name": "Domina las armas",
+  "_id": "8tHvkGmqXPVRffBF",
+  "folder": null,
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {},
+  "categories": [],
+  "_key": "!journal!8tHvkGmqXPVRffBF",
+  "pages": [
+    {
+      "name": "Domina las armas",
+      "type": "text",
+      "_id": "LN9TRe6GyisyFD5Y",
+      "sort": 0,
+      "title": {
+        "show": true,
+        "level": 1
+      },
+      "image": {},
+      "text": {
+        "format": 1,
+        "content": "<p>@focus</p><p>@UUID[Compendium.drsc-es-compendio-foundry.cypher-journals.JournalEntry.HU5p27cbP2MeMvJY.JournalEntryPage.2UtDLUSrgKNy3hB3]{Domina las armas}</p><p>Eres un maestro en el uso de un tipo de arma concreto, ya sea una espada, un látigo, una daga, una pistola o cualquier otra cosa.</p><blockquote><p>Alguien que domina las armas puede tener equipo adicional, incluyendo un arma de alta calidad.</p></blockquote><p>@ability @Compendium[drsc-es-compendio-foundry.abilities.J0fj73TfCu4aSdVL] @tier 1</p><p>@ability @Compendium[drsc-es-compendio-foundry.abilities.qBTIXXJt2Ahn8UYh] @tier 1</p><p>@ability @Compendium[drsc-es-compendio-foundry.abilities.6Xs3fyaANQDWXRoc] @tier 2</p><p>Elige uno de:</p><p>@ability @Compendium[drsc-es-compendio-foundry.abilities.YA5P5CBNr5NSmY6z] @tier 3</p><p>@ability @Compendium[drsc-es-compendio-foundry.abilities.7rjeYt5hNhkvqK9w] @tier 3</p><p>@ability @Compendium[drsc-es-compendio-foundry.abilities.imWLlYQs4LTaCTdS] @tier 4</p><p>@ability @Compendium[drsc-es-compendio-foundry.abilities.mhgFWIDr0QuCHRIF] @tier 5</p><p>Elige uno de:</p><p>@ability @Compendium[drsc-es-compendio-foundry.abilities.KNElOxbWobS1ygLv] @tier 6</p><p>@ability @Compendium[drsc-es-compendio-foundry.abilities.6P1CJvVMot3Y2xj0] @tier 6</p>",
+        "markdown": ""
+      },
+      "video": {
+        "controls": true,
+        "volume": 0.5
+      },
+      "src": null,
+      "system": {},
+      "ownership": {
+        "default": -1
+      },
+      "flags": {},
+      "_key": "!journal.pages!8tHvkGmqXPVRffBF.LN9TRe6GyisyFD5Y"
+    }
+  ]
+}

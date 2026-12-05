@@ -1,0 +1,68 @@
+{
+  "name": "Memoria de poder",
+  "type": "ability",
+  "img": "systems/cyphersystem/icons/items/ability.svg",
+  "system": {
+    "version": 2,
+    "description": "<p>Cuando usas @UUID[Compendium.drsc-es-compendio-foundry.abilities.Item.M0iEwKINCGPXPGZV]{Copiar poder}, sólo necesitas haber visto la capacidad usada en el último día (en vez de en la última hora), y al usar Esfuerzo se amplía hasta cuánto tiempo atrás puede llegar tu copiado en un día por nivel de Esfuerzo (en vez de una hora por nivel). Capacitador.</p>",
+    "archived": false,
+    "favorite": false,
+    "settings": {
+      "rollButton": {
+        "pool": "Pool",
+        "skill": "Practiced",
+        "assets": "0",
+        "effort1": "0",
+        "effort2": "0",
+        "effort3": "0",
+        "stepModifier": "eased",
+        "additionalSteps": 0,
+        "additionalCost": 0,
+        "damage": 0,
+        "damagePerLOE": 3,
+        "teen": "",
+        "bonus": 0,
+        "macroUuid": "",
+        "macroExecuteAsGM": false
+      },
+      "general": {
+        "sorting": "Ability",
+        "spellTier": "low",
+        "unmaskedForm": "Mask"
+      },
+      "linkedItems": {
+        "ability": "",
+        "attack": "",
+        "skill": ""
+      }
+    },
+    "basic": {
+      "cost": "0",
+      "pool": "Pool"
+    }
+  },
+  "effects": [],
+  "ownership": {
+    "default": 0,
+    "yThCrv1jSfPXOC2U": 3
+  },
+  "flags": {
+    "core": {
+      "sourceId": "Item.3g476Rfb09LaAVj4"
+    }
+  },
+  "_stats": {
+    "systemId": "cyphersystem",
+    "systemVersion": "2.5.0",
+    "coreVersion": "12.328",
+    "createdTime": 1681932518170,
+    "modifiedTime": 1681933618255,
+    "lastModifiedBy": "yThCrv1jSfPXOC2U",
+    "compendiumSource": "Item.3g476Rfb09LaAVj4",
+    "duplicateSource": null
+  },
+  "folder": null,
+  "sort": 0,
+  "_id": "blgdh4MwCM6lWInr",
+  "_key": "!items!blgdh4MwCM6lWInr"
+}

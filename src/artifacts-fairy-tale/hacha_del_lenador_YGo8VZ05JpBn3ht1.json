@@ -1,0 +1,41 @@
+{
+  "name": "Hacha del leñador",
+  "type": "artifact",
+  "img": "systems/cyphersystem/icons/items/artifact.svg",
+  "system": {
+    "version": 2,
+    "description": "<p><strong>Nivel:</strong> 1d6 + 4</p><p><strong>Aspecto:</strong> Hacha bien gastada de aspecto poco llamativo</p><p><strong>Efecto:</strong> Cuando se usa sobre una criatura, el hacha convierte al objetivo en madera e inflige un daño igual a su nivel. Si la criatura es de madera viva, el hacha la convierte en madera no viva. Si el objetivo muere a causa del hacha, la criatura se convierte en madera animada. Los efectos duran diez minutos o hasta que el objetivo tenga éxito en una tirada de Intelecto.</p><p><strong>Agotamiento:</strong> 1 en 1d20 (chequea en ataque exitoso)</p>",
+    "archived": false,
+    "favorite": false,
+    "basic": {
+      "level": "1d6+4",
+      "depletion": "1 en [[/r d20]]",
+      "identified": true
+    },
+    "settings": {
+      "general": {
+        "nameUnidentified": ""
+      }
+    }
+  },
+  "effects": [],
+  "flags": {},
+  "_stats": {
+    "systemId": "cyphersystem",
+    "systemVersion": "2.6.0",
+    "coreVersion": "12.328",
+    "createdTime": 1685299788934,
+    "modifiedTime": 1685302332334,
+    "lastModifiedBy": "yThCrv1jSfPXOC2U",
+    "compendiumSource": null,
+    "duplicateSource": null
+  },
+  "_id": "YGo8VZ05JpBn3ht1",
+  "folder": null,
+  "sort": 0,
+  "ownership": {
+    "default": 0,
+    "yThCrv1jSfPXOC2U": 3
+  },
+  "_key": "!items!YGo8VZ05JpBn3ht1"
+}

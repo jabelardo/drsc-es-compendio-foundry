@@ -1,0 +1,41 @@
+{
+  "name": "Gorro rojo",
+  "type": "artifact",
+  "img": "systems/cyphersystem/icons/items/artifact.svg",
+  "system": {
+    "version": 2,
+    "description": "<p><strong>Nivel:</strong> 1d6 + 3</p><p><strong>Aspecto:</strong> Gorro de lana empapado en sangre humana</p><p><strong>Efecto:</strong> El portador obtiene una tirada de recuperación extra cada día que no es una acción y no cuenta para su límite diario. Una vez que el portador utiliza esta tirada de recuperación, no puede volver a hacerlo hasta después de hacer una tirada de recuperación de diez horas y empapar el gorro en sangre humana fresca.</p><p><strong>Agotamiento:</strong> 1 en 1d20 (comprobar cada día de uso)</p>",
+    "archived": false,
+    "favorite": false,
+    "basic": {
+      "level": "1d6+3",
+      "depletion": "1 en [[/r d20]]",
+      "identified": true
+    },
+    "settings": {
+      "general": {
+        "nameUnidentified": ""
+      }
+    }
+  },
+  "effects": [],
+  "flags": {},
+  "_stats": {
+    "systemId": "cyphersystem",
+    "systemVersion": "2.6.0",
+    "coreVersion": "12.328",
+    "createdTime": 1685300791599,
+    "modifiedTime": 1685302332335,
+    "lastModifiedBy": "yThCrv1jSfPXOC2U",
+    "compendiumSource": null,
+    "duplicateSource": null
+  },
+  "_id": "BgJ0bSaH7lAYyHlI",
+  "folder": null,
+  "sort": 0,
+  "ownership": {
+    "default": 0,
+    "yThCrv1jSfPXOC2U": 3
+  },
+  "_key": "!items!BgJ0bSaH7lAYyHlI"
+}

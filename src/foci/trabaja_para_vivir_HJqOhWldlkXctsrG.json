@@ -1,0 +1,41 @@
+{
+  "name": "Trabaja para vivir",
+  "_id": "HJqOhWldlkXctsrG",
+  "folder": null,
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {},
+  "categories": [],
+  "_key": "!journal!HJqOhWldlkXctsrG",
+  "pages": [
+    {
+      "name": "Trabaja para vivir",
+      "type": "text",
+      "_id": "5cZkJ7dzk2vFMDbe",
+      "sort": 0,
+      "title": {
+        "show": true,
+        "level": 1
+      },
+      "image": {},
+      "text": {
+        "format": 1,
+        "content": "<p>@focus</p><p>@UUID[Compendium.drsc-es-compendio-foundry.cypher-journals.JournalEntry.HU5p27cbP2MeMvJY.JournalEntryPage.PIV3k55azIW3sB7f]{Trabaja para vivir}</p><p>Te satisface mucho el trabajo bien hecho, ya sea la codificación, la construcción de casas o la extracción de asteroides.</p><p>@ability @Compendium[drsc-es-compendio-foundry.abilities.f7wLki6qjCNs2Ici] @tier 1</p><p>@ability @Compendium[drsc-es-compendio-foundry.abilities.CBGeAZSBuymzrxDz] @tier 2</p><p>Elige uno de:</p><p>@ability @Compendium[drsc-es-compendio-foundry.abilities.RM8Fmu1IJwzBkjcM] @tier 3</p><p>@ability @Compendium[drsc-es-compendio-foundry.abilities.uhC4ubTGfhkNvIMX] @tier 3</p><p>@ability @Compendium[drsc-es-compendio-foundry.abilities.wHcuP6T7Ti6j5Y8C] @tier 4</p><p>@ability @Compendium[drsc-es-compendio-foundry.abilities.t8wL47jk1KS4zapb] @tier 4</p><p>@ability @Compendium[drsc-es-compendio-foundry.abilities.MdRdAc0qAWghMmlV] @tier 5</p><p>Elige uno de:</p><p>@ability @Compendium[drsc-es-compendio-foundry.abilities.4necR0YTsaij4ojD] @tier 6</p><p>@ability @Compendium[drsc-es-compendio-foundry.abilities.5t5EIoGSan3pQ08D] @tier 6</p>",
+        "markdown": ""
+      },
+      "video": {
+        "controls": true,
+        "volume": 0.5
+      },
+      "src": null,
+      "system": {},
+      "ownership": {
+        "default": -1
+      },
+      "flags": {},
+      "_key": "!journal.pages!HJqOhWldlkXctsrG.5cZkJ7dzk2vFMDbe"
+    }
+  ]
+}

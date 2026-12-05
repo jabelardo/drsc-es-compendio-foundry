@@ -1,0 +1,41 @@
+{
+  "name": "Aspecto de Encantos e ilusiones",
+  "_id": "EWfK3FUlF7mRxrzA",
+  "folder": null,
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {},
+  "categories": [],
+  "_key": "!journal!EWfK3FUlF7mRxrzA",
+  "pages": [
+    {
+      "name": "Aspecto de Encantos e ilusiones",
+      "type": "text",
+      "_id": "8XWZMiBINk9WQM5l",
+      "sort": 0,
+      "title": {
+        "show": true,
+        "level": 1
+      },
+      "image": {},
+      "text": {
+        "format": 1,
+        "content": "<p>@additional</p><p>@UUID[Compendium.drsc-es-compendio-foundry.cypher-journals.JournalEntry.nljou9QFHTRpm5EJ.JournalEntryPage.9OfLGfct9WhE8T52]{Aspecto de Encantos e ilusiones}</p><p>Crear ilusiones y afectar a la mente se consideran a veces disciplinas mágicas \"blandas\" (frente a las disciplinas \"duras\", que manipulan la energía o la materia física). Es habitual que un personaje interesado en una aprenda algunos hechizos de la otra.</p><h2>Capacidades de encantos e ilusiones de primer rango</h2><p>@ability @Compendium[drsc-es-compendio-foundry.abilities.5zUCWM4vM3aTXgXZ] @tier 1</p><p>@ability @Compendium[drsc-es-compendio-foundry.abilities.ulHj0pzmwc515fve] @tier 1</p><p>@ability @Compendium[drsc-es-compendio-foundry.abilities.M2oXV5cRSdMlUZDm] @tier 1</p><p>@ability @Compendium[drsc-es-compendio-foundry.abilities.GT0AiiarWPbGzxKs] @tier 1</p><p>@ability @Compendium[drsc-es-compendio-foundry.abilities.TPEcyzCeC3z5FyyQ] @tier 1</p><p>@ability @Compendium[drsc-es-compendio-foundry.abilities.l60mmJrF1GupXLJB] @tier 1</p><h2>Capacidades de encantos e ilusiones de segundo rango</h2><p>@ability @Compendium[drsc-es-compendio-foundry.abilities.BggeJtN5IcutwLJg] @tier 2</p><p>@ability @Compendium[drsc-es-compendio-foundry.abilities.fg8V2R3kpLX2sHRn] @tier 2</p><p>@ability @Compendium[drsc-es-compendio-foundry.abilities.BjWI1UVg9kpY7FKO] @tier 2</p><p>@ability @Compendium[drsc-es-compendio-foundry.abilities.OmfjqEmmIbrWST5U] @tier 2</p><h2>Capacidades de encantos e ilusiones de tercer rango</h2><p>@ability @Compendium[drsc-es-compendio-foundry.abilities.zTsjsWVgzjQzl2MW] @tier 3</p><p>@ability @Compendium[drsc-es-compendio-foundry.abilities.asQqC0DepYcsPxRV] @tier 3</p><p>@ability @Compendium[drsc-es-compendio-foundry.abilities.gT21nqWZ9Es576oC] @tier 3</p><h2>Capacidades de encantos e ilusiones de cuarto rango</h2><p>@ability @Compendium[drsc-es-compendio-foundry.abilities.CLObcsu2DKKKhzyK] @tier 4</p><p>@ability @Compendium[drsc-es-compendio-foundry.abilities.hNsph7BRwllVSUre] @tier 4</p><p>@ability @Compendium[drsc-es-compendio-foundry.abilities.Vcfc6yjbqX6WSzCf] @tier 4</p><p>@ability @Compendium[drsc-es-compendio-foundry.abilities.Mc8L07dpf605FDo9] @tier 4</p><p>@ability @Compendium[drsc-es-compendio-foundry.abilities.iRqXVpngq6vfgtEn] @tier 4</p><h2>Capacidades de encantos e ilusiones de quinto rango</h2><p>@ability @Compendium[drsc-es-compendio-foundry.abilities.crFxkKwBNdnD6tX4] @tier 5</p><p>@ability @Compendium[drsc-es-compendio-foundry.abilities.R9WffstnihzBuuvW] @tier 5</p><p>@ability @Compendium[drsc-es-compendio-foundry.abilities.8QwoYVraOedgr9kB] @tier 5</p><h2>Capacidades de encantos e ilusiones de sexto rango</h2><p>@ability @Compendium[drsc-es-compendio-foundry.abilities.UyW320RhzarMNoss] @tier 6</p><p>@ability @Compendium[drsc-es-compendio-foundry.abilities.9cJ6gJZc7datpQwJ] @tier 6</p>",
+        "markdown": ""
+      },
+      "video": {
+        "controls": true,
+        "volume": 0.5
+      },
+      "src": null,
+      "system": {},
+      "ownership": {
+        "default": -1
+      },
+      "flags": {},
+      "_key": "!journal.pages!EWfK3FUlF7mRxrzA.8XWZMiBINk9WQM5l"
+    }
+  ]
+}

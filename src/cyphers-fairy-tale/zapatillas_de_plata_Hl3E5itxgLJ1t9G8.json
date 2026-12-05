@@ -1,0 +1,44 @@
+{
+  "name": "Zapatillas de plata",
+  "type": "cypher",
+  "img": "systems/cyphersystem/icons/items/cypher.svg",
+  "system": {
+    "version": 2,
+    "description": "<p><strong>Nivel:</strong> 1d6 + 2</p><p><strong>Aspecto:</strong> Zapatos de plata, zapatillas de rubí o botas rojas.</p><p><strong>Efecto:</strong> Cuando el portador dice en voz alta el nombre del lugar al que desea ir, las zapatillas de plata le llevan hasta allí en tres pasos. Ten en cuenta que, en la mayoría de los casos, las zapatillas sólo transportan al portador (aunque los animales de compañía y similares a veces pueden viajar con ellas).</p><blockquote><p>Una vez que las zapatillas de plata se utilizan para transportar a su portador, desaparecen. Sin embargo, se rumorea que vuelven mágicamente al mundo de alguna forma para otra persona que las necesite.</p></blockquote>",
+    "archived": false,
+    "favorite": false,
+    "basic": {
+      "level": "1d6+2",
+      "type": [
+        2,
+        1
+      ],
+      "identified": true
+    },
+    "settings": {
+      "general": {
+        "nameUnidentified": ""
+      }
+    }
+  },
+  "effects": [],
+  "flags": {},
+  "_stats": {
+    "systemId": "cyphersystem",
+    "systemVersion": "3.0.0",
+    "coreVersion": "12.330",
+    "createdTime": 1685280307200,
+    "modifiedTime": 1723474150680,
+    "lastModifiedBy": "8a7UeBuE2Te4Qbf0",
+    "compendiumSource": null,
+    "duplicateSource": null
+  },
+  "_id": "Hl3E5itxgLJ1t9G8",
+  "folder": null,
+  "sort": 0,
+  "ownership": {
+    "default": 0,
+    "yThCrv1jSfPXOC2U": 3
+  },
+  "_key": "!items!Hl3E5itxgLJ1t9G8"
+}

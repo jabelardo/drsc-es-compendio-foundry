@@ -1,0 +1,44 @@
+{
+  "name": "Brazo horrible",
+  "type": "cypher",
+  "img": "systems/cyphersystem/icons/items/cypher.svg",
+  "system": {
+    "version": 2,
+    "description": "<p><strong>Nivel:</strong> 1d6 + 1</p><p><strong>Aspecto:</strong> Inyección o píldora</p><p><strong>Efecto:</strong> El cuerpo del usuario hace crecer rápidamente un brazo monstruoso que tiene aproximadamente el mismo tamaño que una de sus extremidades existentes. El brazo es feo y malformado, pero completamente funcional.</p><p>El usuario puede utilizar este brazo como si fuera uno de los suyos. El nuevo brazo no concede al usuario acciones o ataques adicionales en una ronda, pero puede ser útil para transportar cosas. El daño al brazo no afecta al usuario (el brazo puede recibir 6 puntos de daño dirigidos a él antes de dejar de ser funcional). El brazo dura un día por nivel de Cypher.</p>",
+    "archived": false,
+    "favorite": false,
+    "basic": {
+      "level": "1d6+1",
+      "type": [
+        2,
+        1
+      ],
+      "identified": true
+    },
+    "settings": {
+      "general": {
+        "nameUnidentified": ""
+      }
+    }
+  },
+  "effects": [],
+  "flags": {},
+  "_stats": {
+    "systemId": "cyphersystem",
+    "systemVersion": "3.0.0",
+    "coreVersion": "12.330",
+    "createdTime": 1683653553074,
+    "modifiedTime": 1723472808954,
+    "lastModifiedBy": "8a7UeBuE2Te4Qbf0",
+    "compendiumSource": null,
+    "duplicateSource": null
+  },
+  "_id": "u4m0eQYRcBAtNF4Z",
+  "folder": null,
+  "sort": 0,
+  "ownership": {
+    "default": 0,
+    "yThCrv1jSfPXOC2U": 3
+  },
+  "_key": "!items!u4m0eQYRcBAtNF4Z"
+}

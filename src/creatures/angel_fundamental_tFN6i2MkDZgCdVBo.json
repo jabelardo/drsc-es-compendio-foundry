@@ -1,0 +1,165 @@
+{
+  "name": "Ángel Fundamental",
+  "type": "npc",
+  "img": "modules/drsc-es-compendio-foundry/img/tokens/outsider_celestial.webp",
+  "system": {
+    "version": 4,
+    "basic": {
+      "level": 7
+    },
+    "pools": {
+      "health": {
+        "value": 35,
+        "max": 35
+      }
+    },
+    "combat": {
+      "damage": 8,
+      "armor": 2
+    },
+    "description": "",
+    "notes": "<p>Los ángeles fundamentales son misteriosos seres sagrados que mantienen y custodian conceptos fundamentales del universo, como el tiempo, la gravedad y la energía. Tienen poderes y agendas derivados de estados superiores de la realidad. Son extraños, terroríficos e inconstantes en su forma, a diferencia de los humanoides alados relativamente benignos y comprensibles de la religión y los mitos.</p><p>En las raras ocasiones en que los mortales interfieren con estos conceptos, los ángeles fundamentales se manifiestan en el mundo para arreglar las cosas. Han intervenido para destruir armas atómicas cataclísmicas, fuentes de energía que se saltan las reglas de la materia y la energía, y formas de vida que traicionan los principios de la creación.</p><blockquote><p>A efectos de las aversiones vampíricas, los ataques directos y de área del ángel cuentan como poder religioso o luz solar, lo que sea peor para el vampiro.</p></blockquote><p><strong>Motivación:</strong> Preservar el orden natural</p><p><strong>Entorno:</strong> En cualquier lugar, normalmente en respuesta a la actividad de los mortales</p><p><strong>Salud:</strong> 35</p><p><strong>Daño que inflige:</strong> 8 puntos</p><p><strong>Armadura:</strong> 2 (+3 contra energía)</p><p><strong>Movimiento:</strong> Corto; corto al volar</p><p><strong>Ajustes:</strong> Nivel 9 para todos los conocimientos; nivel 8 para ataques contra objetivos de ciencia loca y sobrenaturales</p><p><strong>Combate:</strong> Un ángel fundamental ataca a otras criaturas creando una ráfaga de energía divina brillante de largo alcance que inflige 8 puntos de daño. Además, inflige automáticamente 4 puntos de daño cada ronda contra todas las criaturas a corto alcance, aunque puede escudarse a sí mismo con alas u otras protuberancias para anular este efecto contra individuos.</p><p>Cualquier criatura a largo alcance que lo vea y falle una tirada de Defensa por Intelecto resulta asustada, a menos que el ángel le diga (específicamente o en general) que no tenga miedo.</p><p>Como acción, puede teletransportarse hasta a 160 km [cien millas] de distancia o transportarse por completo a su dimensión nativa, donde existe como pensamiento y espíritu puros.</p><p><strong>Interacción:</strong> Un ángel fundamental opera en un nivel mental y metafísico muy por encima de los humanos y no se molesta en dar explicaciones a nadie más que a sus objetivos. Hace todo lo posible por no dañar a criaturas inocentes. Puede comunicarse con cualquier criatura que utilice el lenguaje.</p><p><strong>Uso:</strong> \"¡NO TEMAN!\", dice el ser radiante que aparece de la nada. Ignora a los transeúntes y utiliza un rayo de energía para destruir a un científico y su reactor experimental.</p><p><strong>Botín:</strong> Los ángeles fundamentales a veces crean o refrescan Cyphers sutiles con su mera presencia.</p><blockquote><p><strong>Intromisión del DJ:</strong> El ataque exitoso de un ángel fundamental también ciega a su oponente, lo que dura hasta que haga una tirada de Defensa por Intelecto (intenta una vez por ronda).</p></blockquote><p>Un ángel fundamental realiza un segundo ataque esta ronda contra un objetivo que esté adyacente a su objetivo principal.</p>",
+    "settings": {
+      "general": {
+        "initiativeBonus": 0,
+        "hideArchive": false
+      },
+      "equipment": {
+        "ammo": {
+          "active": false
+        },
+        "attacks": {
+          "active": false
+        },
+        "armor": {
+          "active": false
+        },
+        "cyphers": {
+          "active": false,
+          "label": ""
+        },
+        "artifacts": {
+          "active": false,
+          "label": ""
+        },
+        "oddities": {
+          "active": false,
+          "label": ""
+        },
+        "materials": {
+          "active": false,
+          "label": ""
+        }
+      }
+    }
+  },
+  "prototypeToken": {
+    "name": "Ángel Fundamental",
+    "displayName": 50,
+    "actorLink": false,
+    "texture": {
+      "src": "modules/drsc-es-compendio-foundry/img/tokens/outsider_celestial.webp",
+      "scaleX": 1,
+      "scaleY": 1,
+      "offsetX": 0,
+      "offsetY": 0,
+      "rotation": 0,
+      "tint": "#ffffff",
+      "anchorX": 0.5,
+      "anchorY": 0.5,
+      "fit": "contain",
+      "alphaThreshold": 0.75
+    },
+    "width": 1,
+    "height": 1,
+    "lockRotation": false,
+    "rotation": 0,
+    "alpha": 1,
+    "disposition": -1,
+    "displayBars": 20,
+    "bar1": {
+      "attribute": "pools.health"
+    },
+    "bar2": {
+      "attribute": "basic.level"
+    },
+    "light": {
+      "alpha": 0.5,
+      "angle": 360,
+      "bright": 0,
+      "color": null,
+      "coloration": 1,
+      "dim": 0,
+      "attenuation": 0.5,
+      "luminosity": 0.5,
+      "saturation": 0,
+      "contrast": 0,
+      "shadows": 0,
+      "animation": {
+        "type": null,
+        "speed": 5,
+        "intensity": 5,
+        "reverse": false
+      },
+      "darkness": {
+        "min": 0,
+        "max": 1
+      },
+      "negative": false,
+      "priority": 0
+    },
+    "sight": {
+      "enabled": false,
+      "range": 0,
+      "angle": 360,
+      "visionMode": "basic",
+      "color": null,
+      "attenuation": 0.1,
+      "brightness": 0,
+      "saturation": 0,
+      "contrast": 0
+    },
+    "detectionModes": [],
+    "flags": {},
+    "randomImg": false,
+    "appendNumber": false,
+    "prependAdjective": false,
+    "hexagonalShape": 0,
+    "occludable": {
+      "radius": 0
+    },
+    "ring": {
+      "enabled": false,
+      "colors": {
+        "ring": null,
+        "background": null
+      },
+      "effects": 1,
+      "subject": {
+        "scale": 1,
+        "texture": null
+      }
+    }
+  },
+  "items": [],
+  "effects": [],
+  "flags": {},
+  "_stats": {
+    "systemId": "cyphersystem",
+    "systemVersion": "2.11.1",
+    "coreVersion": "12.331",
+    "createdTime": 1682439051739,
+    "modifiedTime": 1744887366580,
+    "lastModifiedBy": "8a7UeBuE2Te4Qbf0",
+    "compendiumSource": null,
+    "duplicateSource": null
+  },
+  "_id": "tFN6i2MkDZgCdVBo",
+  "folder": null,
+  "sort": 16100000,
+  "ownership": {
+    "default": 0,
+    "yThCrv1jSfPXOC2U": 3
+  },
+  "_key": "!actors!tFN6i2MkDZgCdVBo"
+}

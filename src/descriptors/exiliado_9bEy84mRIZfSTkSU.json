@@ -1,0 +1,41 @@
+{
+  "name": "Exiliado",
+  "_id": "9bEy84mRIZfSTkSU",
+  "folder": null,
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {},
+  "categories": [],
+  "_key": "!journal!9bEy84mRIZfSTkSU",
+  "pages": [
+    {
+      "name": "Exiliado",
+      "type": "text",
+      "_id": "FcUtWrdzi1fz2l5U",
+      "sort": 0,
+      "title": {
+        "show": true,
+        "level": 1
+      },
+      "image": {},
+      "text": {
+        "format": 1,
+        "content": "<p>@descriptor</p><p>@UUID[Compendium.drsc-es-compendio-foundry.cypher-journals.JournalEntry.6Ql7mKUBM7evgCNf.JournalEntryPage.AH5NhpbPuej8JfSC]{Exiliado}</p><p>Has recorrido un camino largo y solitario, dejando atrás tu hogar y tu vida. Puede que hayas cometido un crimen atroz, algo tan horrible que tu pueblo te ha obligado a irte y, si te atreves a volver, te enfrentarás a la muerte. Puede que te hayan acusado de un crimen que no has cometido y que ahora tengas que pagar el precio de la maldad de otra persona. Tu exilio puede ser el resultado de una metedura de pata social: tal vez has avergonzado a tu familia o a un amigo, o te has puesto en evidencia ante tus compañeros, una autoridad o alguien a quien respetas. Sea cual sea la razón, has dejado atrás tu antigua vida y ahora te esfuerzas por hacer una nueva.</p><p>Obtienes las siguientes características:</p><ul><li><p><strong>Autosuficiente:</strong> +2 a tu Reserva de Vigor.</p></li><li><p><strong>Solitario:</strong> No obtienes ningún beneficio cuando recibes la acción de @UUID[Compendium.drsc-es-compendio-foundry.cypher-journals.JournalEntry.mgiS3RdzS6b5sIPJ.JournalEntryPage.0Ri05fnvAX6PU1Zv#acciones-cooperativas]{Ayudar} en una tarea de otro personaje competente o especialista en esa tarea.</p></li><li><p><strong>Habilidad:</strong> Eres competente en todas las tareas que implican colarse.</p></li><li><p><strong>Habilidad:</strong> Eres competente en todas las tareas relacionadas con búsqueda de comida, caza y búsqueda de lugares seguros para descansar o esconderse.</p></li><li><p><strong>Incapacidad:</strong> Vivir solo durante tanto tiempo le hace lento para confiar en los demás y torpe en situaciones sociales. Cualquier tarea que implique una interacción social se ve obstaculizada.</p></li><li><p><strong>Equipo adicional:</strong> Tienes un recuerdo de tu pasado: una vieja foto, un relicario con unos mechones de pelo dentro o un mechero que te regaló alguien importante. Mantienes el objeto a mano y lo sacas para ayudarte a recordar tiempos mejores.</p></li><li><p><strong>Vínculo con la aventura inicial:</strong> De la siguiente lista, elige cómo te involucraste en la primera aventura.</p></li></ul><ol><li>Los otros PJs se han ganado tu confianza ayudándote cuando lo has necesitado. Acompáñalos para devolverles la confianza.</li><li>Mientras explorabas por tu cuenta, descubriste algo extraño. Cuando viajaste a un asentamiento, los PJs fueron los únicos que te creyeron, y te han acompañado para ayudarte a solucionar el problema.</li><li>Uno de los otros PJs le recuerda a alguien que solía conocer.</li><li>Te has cansado de tu aislamiento. Unirte a los otros PJs te da la oportunidad de pertenecer.</li></ol><p>@might +2</p>",
+        "markdown": ""
+      },
+      "video": {
+        "controls": true,
+        "volume": 0.5
+      },
+      "src": null,
+      "system": {},
+      "ownership": {
+        "default": -1
+      },
+      "flags": {},
+      "_key": "!journal.pages!9bEy84mRIZfSTkSU.FcUtWrdzi1fz2l5U"
+    }
+  ]
+}

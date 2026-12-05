@@ -1,0 +1,44 @@
+{
+  "name": "Vivisector cerebral ascendente",
+  "type": "cypher",
+  "img": "systems/cyphersystem/icons/items/cypher.svg",
+  "system": {
+    "version": 2,
+    "description": "<p><strong>Nivel:</strong> 1d6 + 4</p><p><strong>Aspecto:</strong> Dispositivo, inyección o píldora</p><p><strong>Efecto:</strong> Si se usa en una bestia cuyo nivel es inferior al nivel del Cypher, mejora las conexiones en el cerebro de la bestia para que alcance una inteligencia y sapiencia casi humanas, y adquiera una comprensión básica de un lenguaje específico vinculado al Cypher. La bestia recuerda su existencia anterior, más simple, y comprende que se ha vuelto más inteligente. Esta transformación dura un día por nivel del Cypher, y después la bestia vuelve a su estado normal lentamente durante el mismo número de días, a menudo con brotes violentos y erráticos. Por ejemplo, si la bestia se vuelve más inteligente durante cinco días, pierde inteligencia gradualmente a lo largo de los días 6 a 9 y vuelve a la normalidad el día 10. Los usos adicionales del Cypher tienden a tener rendimientos decrecientes.</p><p>Cuando se utiliza con un @UUID[Compendium.drsc-es-compendio-foundry.cyphers-horror.Item.ohfJFNFl46EuNd7i]{Vivisector de carne ascendente}, la criatura resultante parece, piensa y actúa como un humano.</p><p>Usar este Cypher en una bestia cuyo nivel es demasiado alto puede acabar elevando su inteligencia un poco pero también instigando un comportamiento agresivo.</p>",
+    "archived": false,
+    "favorite": false,
+    "basic": {
+      "level": "1d6+4",
+      "type": [
+        2,
+        1
+      ],
+      "identified": true
+    },
+    "settings": {
+      "general": {
+        "nameUnidentified": ""
+      }
+    }
+  },
+  "effects": [],
+  "flags": {},
+  "_stats": {
+    "systemId": "cyphersystem",
+    "systemVersion": "3.0.0",
+    "coreVersion": "12.330",
+    "createdTime": 1683650876689,
+    "modifiedTime": 1723472780239,
+    "lastModifiedBy": "8a7UeBuE2Te4Qbf0",
+    "compendiumSource": null,
+    "duplicateSource": null
+  },
+  "_id": "EuX5466nLH7L4gmw",
+  "folder": null,
+  "sort": 0,
+  "ownership": {
+    "default": 0,
+    "yThCrv1jSfPXOC2U": 3
+  },
+  "_key": "!items!EuX5466nLH7L4gmw"
+}

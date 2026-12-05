@@ -1,0 +1,48 @@
+{
+  "name": "Control de pantalla",
+  "type": "cypher",
+  "img": "systems/cyphersystem/icons/items/cypher.svg",
+  "system": {
+    "version": 2,
+    "description": "<p><strong>Nivel:</strong> 1d6 + 2</p><p><strong>Efecto:</strong> Una pantalla tecnológica (un televisor, un monitor de ordenador, un smartphone o similar) a corto alcance muestra lo que el usuario desee durante un minuto por nivel del Cypher. La pantalla puede mostrar imágenes, texto o formas y colores sin sentido.</p>",
+    "archived": false,
+    "favorite": false,
+    "basic": {
+      "level": "1d6+2",
+      "type": [
+        2,
+        1
+      ],
+      "identified": true
+    },
+    "settings": {
+      "general": {
+        "nameUnidentified": ""
+      }
+    }
+  },
+  "effects": [],
+  "ownership": {
+    "default": 0,
+    "yThCrv1jSfPXOC2U": 3
+  },
+  "flags": {
+    "core": {
+      "sourceId": "Item.CJNNiW7aCPurUnTb"
+    }
+  },
+  "_stats": {
+    "systemId": "cyphersystem",
+    "systemVersion": "3.0.0",
+    "coreVersion": "12.330",
+    "createdTime": 1676191182909,
+    "modifiedTime": 1723469567813,
+    "lastModifiedBy": "8a7UeBuE2Te4Qbf0",
+    "compendiumSource": "Item.CJNNiW7aCPurUnTb",
+    "duplicateSource": null
+  },
+  "folder": null,
+  "sort": 0,
+  "_id": "SdEqeZM4deYYM0gA",
+  "_key": "!items!SdEqeZM4deYYM0gA"
+}

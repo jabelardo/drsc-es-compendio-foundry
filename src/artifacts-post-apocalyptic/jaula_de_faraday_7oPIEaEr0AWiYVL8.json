@@ -1,0 +1,41 @@
+{
+  "folder": "1xRpWOt4At9ZPtE8",
+  "name": "Jaula de Faraday",
+  "type": "artifact",
+  "img": "systems/cyphersystem/icons/items/artifact.svg",
+  "system": {
+    "version": 2,
+    "description": "<p><strong>Nivel:</strong> 3</p><p><strong>Aspecto:</strong> Contenedor de malla metálica de tamaño variable (normalmente hasta el tamaño de una habitación)</p><p><strong>Efecto:</strong> Impide que las señales electromagnéticas lleguen al interior de la jaula.</p><p><strong>Agotamiento:</strong> —</p>",
+    "archived": false,
+    "favorite": false,
+    "basic": {
+      "level": "3",
+      "depletion": "—",
+      "identified": true
+    },
+    "settings": {
+      "general": {
+        "nameUnidentified": ""
+      }
+    }
+  },
+  "effects": [],
+  "ownership": {
+    "default": 0,
+    "8a7UeBuE2Te4Qbf0": 3
+  },
+  "flags": {},
+  "_stats": {
+    "compendiumSource": null,
+    "duplicateSource": null,
+    "coreVersion": "12.331",
+    "systemId": "cyphersystem",
+    "systemVersion": "3.0.0",
+    "createdTime": 1725174747397,
+    "modifiedTime": 1725174749331,
+    "lastModifiedBy": "8a7UeBuE2Te4Qbf0"
+  },
+  "_id": "7oPIEaEr0AWiYVL8",
+  "sort": 300000,
+  "_key": "!items!7oPIEaEr0AWiYVL8"
+}

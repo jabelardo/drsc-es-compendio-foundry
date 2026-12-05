@@ -1,0 +1,42 @@
+{
+  "type": "artifact",
+  "name": "Hoja angustiosa",
+  "img": "systems/cyphersystem/icons/items/artifact.svg",
+  "system": {
+    "version": 2,
+    "description": "<p><strong>Nivel:</strong> 1d6 + 1</p><p><strong>Aspecto:</strong> Larga hoja negra con empuñadura de piedra tallada</p><p><strong>Efecto:</strong> Un ataque con éxito con la hoja no inflige daño físico. En su lugar, llena la mente del enemigo de pensamientos oscuros y peligrosos, y le inflige 4 puntos de daño de Intelecto (6 puntos si el artefacto es de nivel 5 o superior) que ignoran la Armadura. El enemigo no necesita ser corpóreo para que el ataque tenga éxito.</p><p><strong>Agotamiento:</strong> —</p>",
+    "archived": false,
+    "favorite": false,
+    "basic": {
+      "level": "1d6 + 1",
+      "depletion": "—",
+      "identified": true
+    },
+    "settings": {
+      "general": {
+        "nameUnidentified": ""
+      }
+    }
+  },
+  "effects": [],
+  "folder": null,
+  "flags": {},
+  "_stats": {
+    "compendiumSource": null,
+    "duplicateSource": null,
+    "coreVersion": "12.331",
+    "systemId": "cyphersystem",
+    "systemVersion": "3.1.1",
+    "createdTime": 1728664313328,
+    "modifiedTime": 1728664313328,
+    "lastModifiedBy": "8a7UeBuE2Te4Qbf0"
+  },
+  "_id": "zp4Dyb2ifi1crGT3",
+  "sort": 1900000,
+  "ownership": {
+    "default": 0,
+    "Y5l4os2gH4UB8COB": 3,
+    "8a7UeBuE2Te4Qbf0": 3
+  },
+  "_key": "!items!zp4Dyb2ifi1crGT3"
+}

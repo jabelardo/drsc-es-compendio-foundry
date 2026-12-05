@@ -1,0 +1,165 @@
+{
+  "name": "Yithiano",
+  "type": "npc",
+  "img": "modules/drsc-es-compendio-foundry/img/tokens/outsider_cthulhuesque.webp",
+  "system": {
+    "version": 4,
+    "basic": {
+      "level": 6
+    },
+    "pools": {
+      "health": {
+        "value": 22,
+        "max": 22
+      }
+    },
+    "combat": {
+      "damage": 6,
+      "armor": 2
+    },
+    "description": "",
+    "notes": "<p>Los yithianos (también conocidos como la Gran Raza de Yith) eran inmensos conos arrugados de 3 m [10 pies] de altura, con una cabeza, cuatro extremidades y otros órganos que se extendían desde la parte superior de su cuerpo. Se comunicaban haciendo ruidos con las manos y las garras, y se desplazaban deslizando su superficie inferior por una capa de baba, como una babosa. Su civilización fue destruida mil millones de años antes del presente, pero transportaron sus mentes a nuevos cuerpos muy lejos en el futuro y todavía pueden ser encontrados observando el pasado (nuestro presente) habitando telepáticamente cuerpos humanos.</p><p><strong>Motivación:</strong> Conocimiento</p><p><strong>Entorno:</strong> Cualquier lugar</p><p><strong>Salud:</strong> 22</p><p><strong>Daño que inflige:</strong> 6 puntos</p><p><strong>Armadura:</strong> 2</p><p><strong>Movimiento:</strong> Corto</p><p><strong>Ajustes:</strong> Nivel 8 para todos los conocimientos; nivel 7 para Defensa por Intelecto; nivel 5 para Defensa por Velocidad debido a su tamaño y velocidad</p><p><strong>Combate:</strong> Aunque grandes y resistentes, los miembros de la Gran Raza son poco aptos para el combate físico. Si tienen que enfrentarse cuerpo a cuerpo, utilizan garras en forma de tenaza. Sin embargo, casi siempre portan artefactos y Cyphers, lo que los convierte en oponentes peligrosos. Asume que un yithiano tiene una o más de las siguientes capacidades derivadas de artefactos de tecnología avanzada:</p><p><strong>Campo de fuerza:</strong> le otorga +3 de Armadura</p><p><strong>Campo mental:</strong> le otorga +4 de Armadura contra cualquier ataque mental</p><p><strong>Emisor de rayos:</strong> inflige 7 puntos de daño a largo alcance</p><p><strong>Campo de camuflaje:</strong> que lo hace invisible hasta por diez minutos</p><p><strong>Arma aturdidora:</strong> de corto alcance que hace que el objetivo caiga inconsciente durante diez minutos</p><p>Los yithianos tienen la capacidad de transferir su conciencia hacia atrás o hacia delante en el tiempo, intercambiando mentes con una criatura nativa de la época que deseen observar. Un yithiano que habita el cuerpo de otra criatura tiene el control total de ese cuerpo. Una criatura atrapada en el cuerpo de un yithiano debe intentar una tarea basada en el Intelecto cada vez que desee ejercer el control.</p><p>La mayor parte del tiempo, la criatura está atrapada en el cuerpo del yithiano y no es más que un mero acompañante.</p><p>Cabe destacar que los cuerpos que utilizan los yithianos no son sus cuerpos originales, sino los de criaturas sumamente antiguas en los que habitan. La Gran Raza es originaria de algún mundo extraterrestre.</p><p><strong>Interacción:</strong> Los yithianos no son maliciosos, pero son bastante centrados y relativamente indiferentes hacia otras razas, como los humanos.</p><p><strong>Uso:</strong> Un yithiano proyecta su mente a través de los eones, intercambiando conciencias con el personaje. Mientras controla el cuerpo del personaje, el yithian está allí principalmente para aprender y observar, y rara vez realiza acciones violentas.</p><p><strong>Botín:</strong> Un yithian encontrado en carne y hueso tendrá 1d6 Cyphers manifiestos y muy probablemente un artefacto tecnológico.</p><blockquote><p><strong>Intromisión del DJ:</strong> El yithiano produce un Cyphers que tiene una función perfecta para su situación actual: un teletransportador para huir, un campo protector contra precisamente el tipo de ataque que se está utilizando contra él, o un arma que explota una debilidad del personaje.</p></blockquote>",
+    "settings": {
+      "general": {
+        "initiativeBonus": 0,
+        "hideArchive": false
+      },
+      "equipment": {
+        "ammo": {
+          "active": false
+        },
+        "attacks": {
+          "active": false
+        },
+        "armor": {
+          "active": false
+        },
+        "cyphers": {
+          "active": false,
+          "label": ""
+        },
+        "artifacts": {
+          "active": false,
+          "label": ""
+        },
+        "oddities": {
+          "active": false,
+          "label": ""
+        },
+        "materials": {
+          "active": false,
+          "label": ""
+        }
+      }
+    }
+  },
+  "prototypeToken": {
+    "name": "Yithiano",
+    "displayName": 50,
+    "actorLink": false,
+    "texture": {
+      "src": "modules/drsc-es-compendio-foundry/img/tokens/outsider_cthulhuesque.webp",
+      "scaleX": 1,
+      "scaleY": 1,
+      "offsetX": 0,
+      "offsetY": 0,
+      "rotation": 0,
+      "tint": "#ffffff",
+      "anchorX": 0.5,
+      "anchorY": 0.5,
+      "fit": "contain",
+      "alphaThreshold": 0.75
+    },
+    "width": 1,
+    "height": 1,
+    "lockRotation": false,
+    "rotation": 0,
+    "alpha": 1,
+    "disposition": -1,
+    "displayBars": 20,
+    "bar1": {
+      "attribute": "pools.health"
+    },
+    "bar2": {
+      "attribute": "basic.level"
+    },
+    "light": {
+      "alpha": 0.5,
+      "angle": 360,
+      "bright": 0,
+      "color": null,
+      "coloration": 1,
+      "dim": 0,
+      "attenuation": 0.5,
+      "luminosity": 0.5,
+      "saturation": 0,
+      "contrast": 0,
+      "shadows": 0,
+      "animation": {
+        "type": null,
+        "speed": 5,
+        "intensity": 5,
+        "reverse": false
+      },
+      "darkness": {
+        "min": 0,
+        "max": 1
+      },
+      "negative": false,
+      "priority": 0
+    },
+    "sight": {
+      "enabled": false,
+      "range": 0,
+      "angle": 360,
+      "visionMode": "basic",
+      "color": null,
+      "attenuation": 0.1,
+      "brightness": 0,
+      "saturation": 0,
+      "contrast": 0
+    },
+    "detectionModes": [],
+    "flags": {},
+    "randomImg": false,
+    "appendNumber": false,
+    "prependAdjective": false,
+    "hexagonalShape": 0,
+    "occludable": {
+      "radius": 0
+    },
+    "ring": {
+      "enabled": false,
+      "colors": {
+        "ring": null,
+        "background": null
+      },
+      "effects": 1,
+      "subject": {
+        "scale": 1,
+        "texture": null
+      }
+    }
+  },
+  "items": [],
+  "effects": [],
+  "flags": {},
+  "_stats": {
+    "systemId": "cyphersystem",
+    "systemVersion": "2.11.1",
+    "coreVersion": "12.331",
+    "createdTime": 1683060190672,
+    "modifiedTime": 1744894342099,
+    "lastModifiedBy": "8a7UeBuE2Te4Qbf0",
+    "compendiumSource": null,
+    "duplicateSource": null
+  },
+  "_id": "rjM9OyQ6grYszuYz",
+  "folder": null,
+  "sort": 15600000,
+  "ownership": {
+    "default": 0,
+    "yThCrv1jSfPXOC2U": 3
+  },
+  "_key": "!actors!rjM9OyQ6grYszuYz"
+}

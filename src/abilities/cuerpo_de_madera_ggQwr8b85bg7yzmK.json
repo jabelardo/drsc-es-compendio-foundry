@@ -1,0 +1,63 @@
+{
+  "name": "Cuerpo de madera",
+  "type": "ability",
+  "img": "systems/cyphersystem/icons/items/ability.svg",
+  "system": {
+    "version": 2,
+    "description": "<p>Transformas tu cuerpo en madera viva durante diez minutos, lo que te otorga varios beneficios. Obtienes +1 a la Armadura y tienes práctica en el uso de tus extremidades como armas medias. Necesitas una décima parte de aire que un humano. Esconderte entre los árboles o sobre un árbol se alivia. Sin embargo, en tu forma de madera te mueves con más rigidez que una criatura de carne y hueso, lo que obstaculiza tus tiradas de Defensa por Velocidad. Acción para cambiar o revertir. Tu cuerpo de madera puede ser liso como una tabla pulida, áspero como la corteza de un árbol o una mezcla de ambos.</p><blockquote><p><strong>Nota del editor:</strong> No está claro a qué se refiere el @UUID[Compendium.drsc-es-compendio-foundry.cypher-journals.JournalEntry.Dm0BRkeX6cIWXlAH.JournalEntryPage.IzNYDwYxAlHWhKXi]{\"+\" del coste en puntos} de @UUID[Compendium.drsc-es-compendio-foundry.abilities.Item.ggQwr8b85bg7yzmK]{Cuerpo de madera}.</p></blockquote>",
+    "archived": false,
+    "favorite": false,
+    "settings": {
+      "rollButton": {
+        "pool": "Pool",
+        "skill": "Practiced",
+        "assets": "0",
+        "effort1": "0",
+        "effort2": "0",
+        "effort3": "0",
+        "stepModifier": "eased",
+        "additionalSteps": 0,
+        "additionalCost": 0,
+        "damage": 0,
+        "damagePerLOE": 3,
+        "teen": "",
+        "bonus": 0,
+        "macroUuid": "",
+        "macroExecuteAsGM": false
+      },
+      "general": {
+        "sorting": "Ability",
+        "spellTier": "low",
+        "unmaskedForm": "Mask"
+      }
+    },
+    "basic": {
+      "cost": "1+",
+      "pool": "Might"
+    }
+  },
+  "effects": [],
+  "ownership": {
+    "default": 0,
+    "yThCrv1jSfPXOC2U": 3
+  },
+  "flags": {
+    "core": {
+      "sourceId": "Item.4bbfbQNwn9DXVHuw"
+    }
+  },
+  "_stats": {
+    "systemId": "cyphersystem",
+    "systemVersion": "2.3.0",
+    "coreVersion": "12.328",
+    "createdTime": 1676106863280,
+    "modifiedTime": 1676106903852,
+    "lastModifiedBy": "yThCrv1jSfPXOC2U",
+    "compendiumSource": "Item.4bbfbQNwn9DXVHuw",
+    "duplicateSource": null
+  },
+  "folder": null,
+  "sort": 0,
+  "_id": "ggQwr8b85bg7yzmK",
+  "_key": "!items!ggQwr8b85bg7yzmK"
+}

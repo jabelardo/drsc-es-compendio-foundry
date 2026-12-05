@@ -1,0 +1,41 @@
+{
+  "name": "Tonto",
+  "_id": "4Z7PAZnA6psO50qB",
+  "folder": null,
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {},
+  "categories": [],
+  "_key": "!journal!4Z7PAZnA6psO50qB",
+  "pages": [
+    {
+      "name": "Tonto",
+      "type": "text",
+      "_id": "kFRUpMx0OJtOlzvT",
+      "sort": 0,
+      "title": {
+        "show": true,
+        "level": 1
+      },
+      "image": {},
+      "text": {
+        "format": 1,
+        "content": "<p>@descriptor</p><p>@UUID[Compendium.drsc-es-compendio-foundry.cypher-journals.JournalEntry.6Ql7mKUBM7evgCNf.JournalEntryPage.1yiI18e3mv4p6d56]{Tonto}</p><p>No todo el mundo puede ser brillante. No te consideras estúpido, y no lo eres. Es sólo que otros pueden tener un poco más de... sabiduría. Perspicacia. Prefieres ir de cabeza por la vida y dejar que otros se preocupen por las cosas. Preocuparse nunca te ha servido de nada, así que ¿para qué molestarse? Te tomas las cosas al pie de la letra y no te preocupas por lo que pueda pasar mañana.</p><p>La gente te llama \"idiota\" o \"estúpido\", pero no te molesta mucho.</p><blockquote><p>Puede ser liberador y muy divertido interpretar a un personaje tonto. En cierto modo, la presión de hacer siempre lo correcto e inteligente desaparece. Por otro lado, si interpretas a un personaje así como un imbécil torpe en cada situación, eso puede llegar a ser molesto para todos los demás en la mesa. Como en todo, la clave es la moderación.</p></blockquote><p>Obtienes las siguientes características:</p><ul><li><p><strong>Insensato:</strong> -4 a su Reserva de Intelecto.</p></li><li><p><strong>Despreocupado:</strong> Tienes más éxito por la suerte que por otra cosa. Cada vez que tires para una tarea, tira dos veces y coge el resultado más alto.</p></li><li><p><strong>Debilidad del intelecto:</strong> Cada vez que gastas puntos de tu Reserva de Intelecto, te cuesta 1 punto más de lo habitual.</p></li><li><p><strong>Incapacidad:</strong> Cualquier tarea de Defensa por Intelecto se ve obstaculizada.</p></li><li><p><strong>Incapacidad:</strong> Cualquier tarea que implique ver a través de un engaño, una ilusión o una trampa se ve obstaculizada.</p></li><li><p><strong>Vínculo con la aventura inicial:</strong> De la siguiente lista, elige cómo te involucraste en la primera aventura.</p></li></ul><ol><li>¿Quién sabe? Parecía buena idea en el momento.</li><li>Alguien te pidió que te unieras a los otros PJs. Te dijeron que no hicieras muchas preguntas, y eso te pareció bien.</li><li>Tu padre (o una figura parental/mentor) te involucró para darte algo que hacer y quizás \"enseñarte algo de sentido común\".</li><li>Los otros PJs necesitaban algo de músculo que no pensara demasiado en las cosas.</li></ol><blockquote><p><strong>Nota del editor:</strong> Las ventajas del rasgo Despreocupado del descriptor Tonto podrían ser excesivas en partidas con muchas tiradas. El DJ podría usar en su lugar una de las siguientes variantes:</p><ul><li><strong>Despreocupado:</strong> Tienes más éxito por la suerte que por otra cosa. Cuando tiras para una tarea, puedes tirar dos veces y quedarte con el resultado más alto. Después de usar esta capacidad, no puedes volver a usarla hasta después de tu siguiente @UUID[Compendium.drsc-es-compendio-foundry.cypher-journals.JournalEntry.mgiS3RdzS6b5sIPJ.JournalEntryPage.Bp8D4zn2J0CsrqaP#recuperar-puntos-de-una-reserva]{tirada de recuperación}. Capacitador.</li><li><strong>Despreocupado:</strong> Tienes más éxito por la suerte que por otra cosa. Cuando tiras para una tarea, puedes tirar dos veces y quedarte con el resultado más alto. Si tienes éxito, no puedes volver a usar esta capacidad hasta después de tu siguiente @UUID[Compendium.drsc-es-compendio-foundry.cypher-journals.JournalEntry.mgiS3RdzS6b5sIPJ.JournalEntryPage.Bp8D4zn2J0CsrqaP#recuperar-puntos-de-una-reserva]{tirada de recuperación}. Capacitador.</li><li><strong>Despreocupado:</strong> Tienes más éxito por la suerte que por otra cosa. Cuando tiras para una tarea, puedes tirar dos veces y quedarte con el resultado más alto. Cada vez que lo haces, tu @UUID[Compendium.drsc-es-compendio-foundry.cypher-journals.JournalEntry.sWp8BUHcw33uPDiM.JournalEntryPage.NVx1qN48zLa3lFlY#intromision-a-traves-de-las-tiradas-de-los-jugadores]{rango de intromisión del DJ} aumenta en 1, y vuelve a la normalidad cuando haces una @UUID[Compendium.drsc-es-compendio-foundry.cypher-journals.JournalEntry.mgiS3RdzS6b5sIPJ.JournalEntryPage.Bp8D4zn2J0CsrqaP#recuperar-puntos-de-una-reserva]{tirada de recuperación}. Capacitador.</li></ul></blockquote>",
+        "markdown": ""
+      },
+      "video": {
+        "controls": true,
+        "volume": 0.5
+      },
+      "src": null,
+      "system": {},
+      "ownership": {
+        "default": -1
+      },
+      "flags": {},
+      "_key": "!journal.pages!4Z7PAZnA6psO50qB.kFRUpMx0OJtOlzvT"
+    }
+  ]
+}

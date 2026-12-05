@@ -1,0 +1,63 @@
+{
+  "_id": "cfR2uFYjteKAqsYw",
+  "name": "Muéstrales el camino",
+  "type": "ability",
+  "img": "systems/cyphersystem/icons/items/ability.svg",
+  "effects": [],
+  "folder": null,
+  "sort": 0,
+  "flags": {
+    "core": {
+      "sourceId": "Compendium.drsc-es-compendio-foundry.abilities.cfR2uFYjteKAqsYw"
+    }
+  },
+  "system": {
+    "version": 2,
+    "description": "<p>Tu presencia abruma a una criatura a la que tocas y le pides que te ayude. Básicamente, si la criatura no se defiende de tu presencia, controlas sus acciones durante un máximo de diez minutos. El objetivo debe ser de nivel 3 o inferior. Una vez establecido el control, lo mantienes mediante instrucciones verbales. Puedes permitir que el objetivo actúe libremente o anular el control según el caso. Además de las opciones normales para usar Esfuerzo, puedes elegir usar Esfuerzo para aumentar el nivel máximo del objetivo. Así, para afectar a un objetivo de nivel 5 (dos niveles por encima del límite normal), debes aplicar dos niveles de Esfuerzo. Cuando el efecto termina, la criatura recuerda vagamente haber hecho tu voluntad, pero es tan borrosa como un sueño. Acción para iniciar.</p>",
+    "archived": false,
+    "favorite": false,
+    "settings": {
+      "rollButton": {
+        "pool": "Pool",
+        "skill": "Practiced",
+        "assets": 0,
+        "effort1": 0,
+        "effort2": 0,
+        "effort3": 0,
+        "stepModifier": "eased",
+        "additionalSteps": 0,
+        "additionalCost": 0,
+        "damage": 0,
+        "damagePerLOE": 3,
+        "teen": "",
+        "bonus": 0,
+        "macroUuid": "",
+        "macroExecuteAsGM": false
+      },
+      "general": {
+        "sorting": "Ability",
+        "spellTier": "low",
+        "unmaskedForm": "Mask"
+      }
+    },
+    "basic": {
+      "cost": "6+",
+      "pool": "Intellect"
+    }
+  },
+  "ownership": {
+    "default": 0,
+    "k2TkElLx959B0lm5": 3
+  },
+  "_stats": {
+    "systemId": "cyphersystem",
+    "systemVersion": "2.0.0-a1",
+    "coreVersion": "12.328",
+    "createdTime": null,
+    "modifiedTime": 1664959724210,
+    "lastModifiedBy": "rLeavHPrdkq6xjNt",
+    "compendiumSource": "Compendium.drsc-es-compendio-foundry.abilities.cfR2uFYjteKAqsYw",
+    "duplicateSource": null
+  },
+  "_key": "!items!cfR2uFYjteKAqsYw"
+}

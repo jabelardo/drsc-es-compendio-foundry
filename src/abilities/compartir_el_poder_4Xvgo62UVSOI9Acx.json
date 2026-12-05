@@ -1,0 +1,63 @@
+{
+  "_id": "4Xvgo62UVSOI9Acx",
+  "name": "Compartir el poder",
+  "type": "ability",
+  "img": "systems/cyphersystem/icons/items/ability.svg",
+  "effects": [],
+  "folder": null,
+  "sort": 0,
+  "flags": {
+    "core": {
+      "sourceId": "Compendium.drsc-es-compendio-foundry.abilities.4Xvgo62UVSOI9Acx"
+    }
+  },
+  "system": {
+    "version": 2,
+    "description": "<p>Cuando usas @UUID[Compendium.drsc-es-compendio-foundry.abilities.Item.gWvMJQPBSmeaP8yN]{Drenar criatura} o @UUID[Compendium.drsc-es-compendio-foundry.abilities.Item.JyAovhallyh9m6oW]{Drenar máquina} para drenar energía, puedes transferirla a otra criatura, restaurando puntos a sus Reservas de Vigor o Velocidad (o salud para un PNJ) en lugar de a ti mismo. Puedes gastar puntos de tu Reserva de Energía (de la capacidad @UUID[Compendium.drsc-es-compendio-foundry.abilities.Item.gn1jtMLhp6qPNXUL]{Almacenar energía}) de la misma manera. Debes tocar a la criatura que quieres curar, a menos que tengas la capacidad @UUID[Compendium.drsc-es-compendio-foundry.abilities.Item.wEj2uvWI3w0W9HWH]{Drenaje a distancia}, en cuyo caso puede estar a una corta distancia. Capacitador.</p>",
+    "archived": false,
+    "favorite": false,
+    "settings": {
+      "rollButton": {
+        "pool": "Pool",
+        "skill": "Practiced",
+        "assets": 0,
+        "effort1": 0,
+        "effort2": 0,
+        "effort3": 0,
+        "stepModifier": "eased",
+        "additionalSteps": 0,
+        "additionalCost": 0,
+        "damage": 0,
+        "damagePerLOE": 3,
+        "teen": "",
+        "bonus": 0,
+        "macroUuid": "",
+        "macroExecuteAsGM": false
+      },
+      "general": {
+        "sorting": "Ability",
+        "spellTier": "low",
+        "unmaskedForm": "Mask"
+      }
+    },
+    "basic": {
+      "cost": "0",
+      "pool": "Pool"
+    }
+  },
+  "ownership": {
+    "default": 0,
+    "k2TkElLx959B0lm5": 3
+  },
+  "_stats": {
+    "systemId": "cyphersystem",
+    "systemVersion": "2.0.0-a1",
+    "coreVersion": "12.328",
+    "createdTime": null,
+    "modifiedTime": 1664959724073,
+    "lastModifiedBy": "rLeavHPrdkq6xjNt",
+    "compendiumSource": "Compendium.drsc-es-compendio-foundry.abilities.4Xvgo62UVSOI9Acx",
+    "duplicateSource": null
+  },
+  "_key": "!items!4Xvgo62UVSOI9Acx"
+}

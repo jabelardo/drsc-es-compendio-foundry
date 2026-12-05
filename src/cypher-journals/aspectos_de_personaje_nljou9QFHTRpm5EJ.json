@@ -1,0 +1,365 @@
+{
+  "folder": "S141Kl32HQFWFvbA",
+  "name": "Aspectos de personaje",
+  "_id": "nljou9QFHTRpm5EJ",
+  "sort": 600000,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {},
+  "pages": [
+    {
+      "sort": 100000,
+      "name": "Referencia rápida: Aspectos de personaje",
+      "type": "text",
+      "_id": "T8yTKZCd0obDxEbd",
+      "title": {
+        "show": true,
+        "level": 1
+      },
+      "image": {},
+      "text": {
+        "format": 1,
+        "content": "<ul><li>@UUID[Compendium.drsc-es-compendio-foundry.cypher-journals.JournalEntry.nljou9QFHTRpm5EJ.JournalEntryPage.Rfr5EPtd1MdQqHUJ]{Sigilo}</li><li>@UUID[Compendium.drsc-es-compendio-foundry.cypher-journals.JournalEntry.nljou9QFHTRpm5EJ.JournalEntryPage.nFk6xGO1JNKCrXbb]{Tecnología}</li><li>@UUID[Compendium.drsc-es-compendio-foundry.cypher-journals.JournalEntry.nljou9QFHTRpm5EJ.JournalEntryPage.eLSJNXdxqqIZUfN5]{Magia}</li><li>@UUID[Compendium.drsc-es-compendio-foundry.cypher-journals.JournalEntry.nljou9QFHTRpm5EJ.JournalEntryPage.T36znYXBqoUaxiBB]{Combate}</li><li>@UUID[Compendium.drsc-es-compendio-foundry.cypher-journals.JournalEntry.nljou9QFHTRpm5EJ.JournalEntryPage.h0SYDydFIc456rPv]{Habilidades y conocimientos}</li><li>@UUID[Compendium.drsc-es-compendio-foundry.cypher-journals.JournalEntry.nljou9QFHTRpm5EJ.JournalEntryPage.8EgDGOd4jd1fn8Fd]{Adivinación}</li><li>@UUID[Compendium.drsc-es-compendio-foundry.cypher-journals.JournalEntry.nljou9QFHTRpm5EJ.JournalEntryPage.9OfLGfct9WhE8T52]{Encantos e ilusiones}</li><li>@UUID[Compendium.drsc-es-compendio-foundry.cypher-journals.JournalEntry.nljou9QFHTRpm5EJ.JournalEntryPage.xsSdJBOOUIAW0gDe]{Magia acogedora}</li><li>@UUID[Compendium.drsc-es-compendio-foundry.cypher-journals.JournalEntry.nljou9QFHTRpm5EJ.JournalEntryPage.j8JIa3C07GYao9Qn]{Magia moderna}</li><li>@UUID[Compendium.drsc-es-compendio-foundry.cypher-journals.JournalEntry.nljou9QFHTRpm5EJ.JournalEntryPage.92Oi5zYBPikJEmxL]{Protección}</li></ul><p>Los aspectos son conjuntos de capacidades especiales que el DJ y los jugadores pueden utilizar para alterar un tipo de personaje y hacerlo más a su gusto o más apropiado para el género o la ambientación. Por ejemplo, si un jugador quiere crear un personaje ladrón que utilice la magia, podría jugar con un Adepto con aspecto de sigilo. En una ambientación de ciencia ficción, un Guerrero también podría tener conocimientos de maquinaria, por lo que el personaje podría tener aspecto de tecnología.</p><p>Para cada rango de personaje determinado, las capacidades provistas por un aspecto se pueden intercambiar a razón de uno a uno con las capacidades estándar de tipo. Así que para añadir la capacidad del aspecto @UUID[Compendium.drsc-es-compendio-foundry.abilities.Item.UyQTRi5ZwWU5tMO0]{Sentido del peligro} a un Guerrero, hay que sacrificar otra cosa -quizás @UUID[Compendium.drsc-es-compendio-foundry.abilities.Item.7BS6IEcYlEp5v3OC]{Golpe}-. Ahora, ese personaje puede elegir @UUID[Compendium.drsc-es-compendio-foundry.abilities.Item.UyQTRi5ZwWU5tMO0]{Sentido del peligro} como lo haría con cualquier otra habilidad de Guerrero de primer rango, pero nunca podrá elegir @UUID[Compendium.drsc-es-compendio-foundry.abilities.Item.7BS6IEcYlEp5v3OC]{Golpe}.</p><p>El DJ siempre debe participar en la aplicación de aspectos a los tipo. Por ejemplo, puede saber que para su juego de ciencia ficción quiere un tipo llamado \"Glam\", que es un Orador con ciertas habilidades tecnológicas -especialmente las que convierten al personaje en un extravagante piloto de naves estelares-. Por lo tanto, cambia las habilidades de primer rango @UUID[Compendium.drsc-es-compendio-foundry.abilities.Item.5aUrbdjSSLCRggHU]{Giro de identidad} e @UUID[Compendium.drsc-es-compendio-foundry.abilities.Item.wWCehMidmvLypdxj]{Inspirar agresividad} por las capacidades de aspecto tecnológico @UUID[Compendium.drsc-es-compendio-foundry.abilities.Item.Q3DGDFwNIOjz866X]{Datajack} y @UUID[Compendium.drsc-es-compendio-foundry.abilities.Item.pYsmdnNte7o5Flca]{Habilidades técnicas} para que el personaje pueda conectarse directamente a la nave y pueda tomar el pilotaje y las computadoras como habilidades.</p><p>Al final, los aspectos son sobre todo herramientas para que el DJ pueda crear fácilmente tipos específicos para la campaña haciendo unas ligeras alteraciones a los cuatro tipos base. Aunque los jugadores pueden desear utilizar los aspectos para conseguir los personajes que desean, recuerda que también pueden dar forma a sus PJ con descriptores y rasgos de forma muy efectiva.</p><p>Los aspectos disponibles son: Sigilo, Tecnología, Magia, Combate, y Habilidades y conocimientos, y los de It's Only Magic: @UUID[Compendium.drsc-es-compendio-foundry.cypher-journals.JournalEntry.nljou9QFHTRpm5EJ.JournalEntryPage.8EgDGOd4jd1fn8Fd]{Adivinación}, @UUID[Compendium.drsc-es-compendio-foundry.cypher-journals.JournalEntry.nljou9QFHTRpm5EJ.JournalEntryPage.9OfLGfct9WhE8T52]{Encantos e ilusiones}, @UUID[Compendium.drsc-es-compendio-foundry.cypher-journals.JournalEntry.nljou9QFHTRpm5EJ.JournalEntryPage.xsSdJBOOUIAW0gDe]{Magia acogedora}, @UUID[Compendium.drsc-es-compendio-foundry.cypher-journals.JournalEntry.nljou9QFHTRpm5EJ.JournalEntryPage.j8JIa3C07GYao9Qn]{Magia moderna} y @UUID[Compendium.drsc-es-compendio-foundry.cypher-journals.JournalEntry.nljou9QFHTRpm5EJ.JournalEntryPage.92Oi5zYBPikJEmxL]{Protección}.</p><p>La descripción completa de cada capacidad listada se encuentra en el capítulo de Capacidades, que también contiene descripciones de capacidades de tipo y de rasgo en un amplio catálogo unificado.</p><blockquote><p><strong>Nota del editor:</strong> Para más información sobre cómo personalizar a los PJs, consulta las @UUID[Compendium.drsc-es-compendio-foundry.cypher-journals.JournalEntry.k9exUQdtIwtKwqCc.JournalEntryPage.VuPyTMIDfilXqySb]{reglas opcionales}.</p></blockquote>",
+        "markdown": ""
+      },
+      "video": {
+        "controls": true,
+        "volume": 0.5
+      },
+      "src": null,
+      "system": {},
+      "ownership": {
+        "default": -1
+      },
+      "flags": {},
+      "_key": "!journal.pages!nljou9QFHTRpm5EJ.T8yTKZCd0obDxEbd"
+    },
+    {
+      "sort": 200000,
+      "name": "Regla opcional: Aspecto simplificado",
+      "type": "text",
+      "_id": "Q4oETXFCb8HBIRSo",
+      "title": {
+        "show": true,
+        "level": 1
+      },
+      "image": {},
+      "text": {
+        "format": 1,
+        "content": "<p>Con esta regla, las capacidades de aspecto se añaden a la lista de capacidades de tipo del PJ, pero sin sacrificar ninguna de la lista. Como esta regla hace que el aspecto sea puramente aditivo, probablemente sea buena idea que todos los PJs tengan la opción de elegir un aspecto al empezar la partida, o de ganarlo durante el juego, por ejemplo completando un @UUID[Compendium.drsc-es-compendio-foundry.cypher-journals.JournalEntry.guwvftrVMakrOS1v.JournalEntryPage.U2Q4xLvPTANuc5hN]{arco de personaje}.</p>",
+        "markdown": ""
+      },
+      "video": {
+        "controls": true,
+        "volume": 0.5
+      },
+      "src": null,
+      "system": {},
+      "ownership": {
+        "default": -1
+      },
+      "flags": {},
+      "_key": "!journal.pages!nljou9QFHTRpm5EJ.Q4oETXFCb8HBIRSo"
+    },
+    {
+      "sort": 300000,
+      "name": "Regla opcional: Aspecto personalizado",
+      "type": "text",
+      "_id": "85PaNPhoA7XQkA3G",
+      "title": {
+        "show": true,
+        "level": 1
+      },
+      "image": {},
+      "text": {
+        "format": 1,
+        "content": "<p>Con esta regla, el DJ permite que los PJs tengan aspectos personalizados. Con esta opción, conviene dar al tipo del PJ un nombre nuevo que refleje su papel individual, de grupo o social en el escenario, y elegir cualquier @UUID[Compendium.drsc-es-compendio-foundry.cypher-journals.JournalEntry.guwvftrVMakrOS1v.JournalEntryPage.VfowdhY8fgFi6Fwy#avances-de-personaje-opcionales]{avance de personaje opcional} que tenga a su alcance.</p><p><strong>Obtener un aspecto:</strong> El DJ podría permitir que los PJs ganen un aspecto completando un @UUID[Compendium.drsc-es-compendio-foundry.cypher-journals.JournalEntry.guwvftrVMakrOS1v.JournalEntryPage.U2Q4xLvPTANuc5hN]{arco de personaje} como @UUID[Compendium.drsc-es-compendio-foundry.cypher-journals.JournalEntry.guwvftrVMakrOS1v.JournalEntryPage.tCMKN1CFZtQVBsgH#unirse-a-una-organizacion]{Unirse a una organización}, @UUID[Compendium.drsc-es-compendio-foundry.cypher-journals.JournalEntry.guwvftrVMakrOS1v.JournalEntryPage.tCMKN1CFZtQVBsgH#perfeccionar-una-habilidad]{Perfeccionar una habilidad}, @UUID[Compendium.drsc-es-compendio-foundry.cypher-journals.JournalEntry.guwvftrVMakrOS1v.JournalEntryPage.tCMKN1CFZtQVBsgH#pasado-misterioso]{Pasado misterioso}, @UUID[Compendium.drsc-es-compendio-foundry.cypher-journals.JournalEntry.guwvftrVMakrOS1v.JournalEntryPage.tCMKN1CFZtQVBsgH#transformacion]{Transformación} o @UUID[Compendium.drsc-es-compendio-foundry.cypher-journals.JournalEntry.guwvftrVMakrOS1v.JournalEntryPage.tCMKN1CFZtQVBsgH#descubrir-un-secreto]{Descubrir un secreto}, o que compren un aspecto gastando 4 PX como @UUID[Compendium.drsc-es-compendio-foundry.cypher-journals.JournalEntry.guwvftrVMakrOS1v.JournalEntryPage.MEPNcKzhSPqDyPol#beneficios-a-largo-plazo]{beneficio a largo plazo} o como @UUID[Compendium.drsc-es-compendio-foundry.cypher-journals.JournalEntry.guwvftrVMakrOS1v.JournalEntryPage.VfowdhY8fgFi6Fwy]{avance del personaje}.</p><p><strong>Añadir capacidades de aspecto:</strong> Cuando un PJ obtiene un aspecto o avanza al siguiente rango, el jugador y el DJ deberían colaborar para crear una lista de capacidades especiales apropiadas para el rango del PJ. Si el PJ obtuvo su aspecto después de llegar al segundo rango, el DJ debería permitirle hacer unos cuantos intercambios adicionales de capacidades de tipo.</p><p><strong>Aprobar las capacidades de aspecto:</strong> El DJ aprueba cada capacidad para comprobar que es del rango apropiado, que encaja en el escenario y, sobre todo, que no hará que otro PJ se sienta redundante ni alterará el juego.</p>",
+        "markdown": ""
+      },
+      "video": {
+        "controls": true,
+        "volume": 0.5
+      },
+      "src": null,
+      "system": {},
+      "ownership": {
+        "default": -1
+      },
+      "flags": {},
+      "_key": "!journal.pages!nljou9QFHTRpm5EJ.85PaNPhoA7XQkA3G"
+    },
+    {
+      "sort": 400000,
+      "name": "Sigilo",
+      "type": "text",
+      "_id": "Rfr5EPtd1MdQqHUJ",
+      "title": {
+        "show": true,
+        "level": 1
+      },
+      "image": {},
+      "text": {
+        "format": 1,
+        "content": "<p>Los personajes con el aspecto de sigilo son buenos para escabullirse, infiltrarse en lugares de difícil acceso y engañar a los demás. Utilizan estas capacidades de diversas maneras, incluyendo el combate. Un Explorador con aspecto de sigilo podría ser un ladrón, mientras que un Guerrero con aspecto de sigilo podría ser un asesino. Un Explorador con aspecto de sigilo en una ambientación de superhéroes podría ser un luchador contra el crimen que acecha las calles por la noche.</p><h2>Capacidades de sigilo de primer rango</h2><ul><li>@UUID[Compendium.drsc-es-compendio-foundry.abilities.Item.QAdh0yZBjJsHdJjD]{Habilidades de sigilo}</li><li>@UUID[Compendium.drsc-es-compendio-foundry.abilities.Item.M2oXV5cRSdMlUZDm]{Incitar}</li><li>@UUID[Compendium.drsc-es-compendio-foundry.abilities.Item.90wkMwuVBaiyL9yt]{Oportunista}</li><li>@UUID[Compendium.drsc-es-compendio-foundry.abilities.Item.Frxs35QkokRdure4]{Prestidigitación}</li><li>@UUID[Compendium.drsc-es-compendio-foundry.abilities.Item.UyQTRi5ZwWU5tMO0]{Sentido del peligro}</li></ul><blockquote><p><strong>Nota del editor:</strong> El reglamento del Sistema Cypher de 2015 incluye @UUID[Compendium.drsc-es-compendio-foundry.abilities.Item.Sg5WeSF04CYNEecl]{Ligero de pies} entre las capacidades de sigilo de primer rango.</p></blockquote><h2>Capacidades de sigilo de segundo rango</h2><ul><li>@UUID[Compendium.drsc-es-compendio-foundry.abilities.Item.uG2ACHNAPoZirp0b]{Ataque sorpresa}</li><li>@UUID[Compendium.drsc-es-compendio-foundry.abilities.Item.dQHSDDZxJNHrHH1l]{Contorsionista}</li><li>@UUID[Compendium.drsc-es-compendio-foundry.abilities.Item.8ydN3DBdXXP24hQL]{Encontrar una apertura}</li><li>@UUID[Compendium.drsc-es-compendio-foundry.abilities.Item.5abCQnz5ZWvvfMro]{Escapar}</li><li>@UUID[Compendium.drsc-es-compendio-foundry.abilities.Item.mvFsSsVjyF8iXvCe]{Sentir emboscadas}</li></ul><blockquote><p><strong>Nota del editor:</strong> El reglamento del Sistema Cypher de 2015 incluye @UUID[Compendium.drsc-es-compendio-foundry.abilities.Item.vFc52xBtBp69WglW]{Suplantar identidad} entre las capacidades de sigilo de segundo rango.</p></blockquote><h2>Capacidades de sigilo de tercer rango</h2><ul><li>@UUID[Compendium.drsc-es-compendio-foundry.abilities.Item.lUkqQu1vvJe3FxfQ]{Apostador}</li><li>@UUID[Compendium.drsc-es-compendio-foundry.abilities.Item.t3zUlk8c5WEBXXO8]{Aprovechar el momento}</li><li>@UUID[Compendium.drsc-es-compendio-foundry.abilities.Item.ZuX6gykVtKxiBAxR]{Correr y luchar}</li><li>@UUID[Compendium.drsc-es-compendio-foundry.abilities.Item.sM2zEDx4gRr9CuiR]{Defensa interior}</li><li>@UUID[Compendium.drsc-es-compendio-foundry.abilities.Item.XR3B0gfJtrYUAU5M]{Desde las sombras}</li><li>@UUID[Compendium.drsc-es-compendio-foundry.abilities.Item.lwJAowJa4eKlcDjb]{Desviar}</li><li>@UUID[Compendium.drsc-es-compendio-foundry.abilities.Item.Uq6p6fOg9KyFcUws]{Evanescer}</li></ul><blockquote><p><strong>Nota del editor:</strong> El reglamento del Sistema Cypher de 2015 incluye Subterfugio (llamada @UUID[Compendium.drsc-es-compendio-foundry.abilities.Item.3pqCkOZjnAXWIikt]{Pasos sutiles} en el reglamento de 2019) entre las capacidades de sigilo de tercer rango.</p></blockquote><h2>Capacidades de sigilo de cuarto rango</h2><ul><li>@UUID[Compendium.drsc-es-compendio-foundry.abilities.Item.cqzyNCPYVEWtucLe]{Burlar}</li><li>@UUID[Compendium.drsc-es-compendio-foundry.abilities.Item.cS1RW48sdVY6ZJZd]{Emboscador}</li><li>@UUID[Compendium.drsc-es-compendio-foundry.abilities.Item.JVvSTtYbksWJDADY]{Golpe debilitante}</li><li>@UUID[Compendium.drsc-es-compendio-foundry.abilities.Item.w2aO1ZIpmBDQJXq1]{Movimientos de voltereta}</li><li>@UUID[Compendium.drsc-es-compendio-foundry.abilities.Item.LojkwDtb1gHLSB6A]{Sentidos preternaturales}</li></ul><h2>Capacidades de sigilo de quinto rango</h2><ul><li>@UUID[Compendium.drsc-es-compendio-foundry.abilities.Item.YbYeZ0A0m96IWxwl]{Golpe asesino}</li><li>@UUID[Compendium.drsc-es-compendio-foundry.abilities.Item.S5JTyQCNcgrXgNqf]{Máscara}</li><li>@UUID[Compendium.drsc-es-compendio-foundry.abilities.Item.G5bTthwpEf5azVHA]{Regresar al remitente}</li><li>@UUID[Compendium.drsc-es-compendio-foundry.abilities.Item.bVt0TIfwtEUXvi6O]{Suerte Asombrosa}</li></ul><h2>Capacidades de sigilo de sexto rango</h2><ul><li>@UUID[Compendium.drsc-es-compendio-foundry.abilities.Item.VVYx3J42Sj9qCQV9]{Explotar ventaja}</li><li>@UUID[Compendium.drsc-es-compendio-foundry.abilities.Item.aWws42dVSQjRz8Hr]{Giro del destino}</li><li>@UUID[Compendium.drsc-es-compendio-foundry.abilities.Item.jrTEtAhE6GfLW7R4]{Saltar lejos}</li><li>@UUID[Compendium.drsc-es-compendio-foundry.abilities.Item.cWHqKGpI5z0aiSYC]{Suerte de ladrón}</li></ul>",
+        "markdown": ""
+      },
+      "video": {
+        "controls": true,
+        "volume": 0.5
+      },
+      "src": null,
+      "system": {},
+      "ownership": {
+        "default": -1
+      },
+      "flags": {},
+      "_key": "!journal.pages!nljou9QFHTRpm5EJ.Rfr5EPtd1MdQqHUJ"
+    },
+    {
+      "sort": 500000,
+      "name": "Tecnología",
+      "type": "text",
+      "_id": "nFk6xGO1JNKCrXbb",
+      "title": {
+        "show": true,
+        "level": 1
+      },
+      "image": {},
+      "text": {
+        "format": 1,
+        "content": "<p>Los personajes con aspecto de tecnología suelen ser de ciencia ficción o, al menos, de escenarios modernos (aunque todo es posible). Destacan en el uso, manejo y construcción de máquinas. Un Explorador con aspecto de tecnología podría ser un piloto de naves estelares, y un Orador con aspecto de tecnología podría ser un tecno-sacerdote. Algunas de las capacidades menos orientadas a la informática podrían ser apropiadas para un personaje steampunk, mientras que un personaje moderno podría utilizar algunas de las capacidades que no tienen que ver con naves estelares o ultra-tecnología.</p><h2>Capacidades de tecnología de primer rango</h2><ul><li>@UUID[Compendium.drsc-es-compendio-foundry.abilities.Item.AFfburUYwZlBFq7N]{Cacharrear}</li><li>@UUID[Compendium.drsc-es-compendio-foundry.abilities.Item.kkCW4KkWA751AeBl]{Confundir máquina}</li><li>@UUID[Compendium.drsc-es-compendio-foundry.abilities.Item.Q3DGDFwNIOjz866X]{Datajack}</li><li>@UUID[Compendium.drsc-es-compendio-foundry.abilities.Item.pYsmdnNte7o5Flca]{Habilidades técnicas}</li><li>@UUID[Compendium.drsc-es-compendio-foundry.abilities.Item.z23towmNKeKJasHV]{Hacker}</li><li>@UUID[Compendium.drsc-es-compendio-foundry.abilities.Item.rhaZSmU6dJpzMO64]{Interfaz de máquinas}</li></ul><h2>Capacidades de tecnología de segundo rango</h2><ul><li>@UUID[Compendium.drsc-es-compendio-foundry.abilities.Item.JK2hN1poqMLqfa1N]{Eficiencia de máquina}</li><li>@UUID[Compendium.drsc-es-compendio-foundry.abilities.Item.7nUj7rxq4Qwg4FUM]{Interfaz a distancia}</li><li>@UUID[Compendium.drsc-es-compendio-foundry.abilities.Item.k4LeTZ1lqN9L3hPS]{Maestría en herramientas}</li><li>@UUID[Compendium.drsc-es-compendio-foundry.abilities.Item.v1lZkKjSCS1pjnET]{Serv-0}</li><li>@UUID[Compendium.drsc-es-compendio-foundry.abilities.Item.XzomXctsS8NL9M7Q]{Serv-0 defensor}</li><li>@UUID[Compendium.drsc-es-compendio-foundry.abilities.Item.x8cGd4MC9YEW9isa]{Serv-0 reparador}</li><li>@UUID[Compendium.drsc-es-compendio-foundry.abilities.Item.FDG7hgrRNt4aHpP1]{Sobrecargar máquina}</li></ul><h2>Capacidades de tecnología de tercer rango</h2><ul><li>@UUID[Compendium.drsc-es-compendio-foundry.abilities.Item.Nyt7Z1xWqmnuu265]{Naveparlar}</li><li>@UUID[Compendium.drsc-es-compendio-foundry.abilities.Item.hIy0GMeL8WALvhEb]{Pies de nave}</li><li>@UUID[Compendium.drsc-es-compendio-foundry.abilities.Item.YIzrA5i8eBSPMFzj]{Rociada}</li><li>@UUID[Compendium.drsc-es-compendio-foundry.abilities.Item.9r6iNU2GH4oEH6vz]{Serv-0 escáner}</li><li>@UUID[Compendium.drsc-es-compendio-foundry.abilities.Item.7VYzHQvF1cz4cfUp]{Telepatía mecánica}</li></ul><h2>Capacidades de tecnología de cuarto rango</h2><ul><li>@UUID[Compendium.drsc-es-compendio-foundry.abilities.Item.NoKdHv0FSytZR4iF]{Cazador de robots}</li><li>@UUID[Compendium.drsc-es-compendio-foundry.abilities.Item.NcItnMHjeG9fgE1K]{Serv-0 apuntador}</li><li>@UUID[Compendium.drsc-es-compendio-foundry.abilities.Item.9YuQrJXAQO0qIFPj]{Serv-0 espía}</li><li>@UUID[Compendium.drsc-es-compendio-foundry.abilities.Item.lPqCQOQJF0JfoFRn]{Serv-0 peleador}</li><li>@UUID[Compendium.drsc-es-compendio-foundry.abilities.Item.2l9FIUVKimPzIXzU]{Vínculo con máquina}</li></ul><blockquote><p><strong>Nota del editor:</strong> Si un PJ elige @UUID[Compendium.drsc-es-compendio-foundry.abilities.Item.Nyt7Z1xWqmnuu265]{Naveparlar} en el tercer rango, necesita @UUID[Compendium.drsc-es-compendio-foundry.abilities.Item.2l9FIUVKimPzIXzU]{Vínculo con máquina}, que no está disponible hasta el cuarto rango. El DJ podría:</p><ul><li>Hacer que @UUID[Compendium.drsc-es-compendio-foundry.abilities.Item.2l9FIUVKimPzIXzU]{Vínculo con máquina} sea una capacidad de tercer rango.</li><li>Hacer que @UUID[Compendium.drsc-es-compendio-foundry.abilities.Item.Nyt7Z1xWqmnuu265]{Naveparlar} sea una capacidad de cuarto rango.</li><li>Usar la versión de Naveparlar del reglamento del Sistema Cypher de 2015, que no requiere Vínculo con máquina.</li></ul></blockquote><h2>Capacidades de tecnología de quinto rango</h2><ul><li>@UUID[Compendium.drsc-es-compendio-foundry.abilities.Item.XkFsMa9e9IY2FRcN]{Compañero máquina}</li><li>@UUID[Compendium.drsc-es-compendio-foundry.abilities.Item.FxohCBSksJIu1BSA]{Controlar máquina}</li><li>@UUID[Compendium.drsc-es-compendio-foundry.abilities.Item.KQDFvUEnIWed1ebo]{Jury-Rig}</li></ul><h2>Capacidades de tecnología de sexto rango</h2><ul><li>@UUID[Compendium.drsc-es-compendio-foundry.abilities.Item.PLyxuOlieOGsJx4h]{Recabar información}</li><li>@UUID[Compendium.drsc-es-compendio-foundry.abilities.Item.7QTTrXnxDHskYYhj]{Maestro de máquina}</li></ul>",
+        "markdown": ""
+      },
+      "video": {
+        "controls": true,
+        "volume": 0.5
+      },
+      "src": null,
+      "system": {},
+      "ownership": {
+        "default": -1
+      },
+      "flags": {},
+      "_key": "!journal.pages!nljou9QFHTRpm5EJ.nFk6xGO1JNKCrXbb"
+    },
+    {
+      "sort": 600000,
+      "name": "Magia",
+      "type": "text",
+      "_id": "eLSJNXdxqqIZUfN5",
+      "title": {
+        "show": true,
+        "level": 1
+      },
+      "image": {},
+      "text": {
+        "format": 1,
+        "content": "<p>Sabes un poco de magia. Puede que no seas un mago, pero sabes lo básico: cómo funciona y cómo lograr algunas cosas maravillosas.</p><p>En tu entorno, \"magia\" puede significar poderes psíquicos o mutantes, tecnología alienígena o cualquier otra cosa que produzca efectos interesantes y útiles.</p><p>Un Explorador con aspecto de magia podría ser un mago-cazador, y un Orador con aspecto de magia podría ser un hechicero-bardo. Aunque un Adepto con aspecto de magia sigue siendo un Adepto, puedes encontrar que cambiar algunas de las habilidades básicas del tipo con las que se dan aquí acerca su PJ al concepto que quiere.</p><h2>Capacidades mágicas de primer rango</h2><ul><li>@UUID[Compendium.drsc-es-compendio-foundry.abilities.Item.zArjjFcf9tHQvJTx]{Ardid mágico}</li><li>@UUID[Compendium.drsc-es-compendio-foundry.abilities.Item.I9m3nOdBZ2HoEmbj]{Bendición de los dioses}</li><li>@UUID[Compendium.drsc-es-compendio-foundry.abilities.Item.TPEcyzCeC3z5FyyQ]{Enlace mental}</li><li>@UUID[Compendium.drsc-es-compendio-foundry.abilities.Item.XQxN55rl0f5HFxEM]{Entrenamiento mágico}</li><li>@UUID[Compendium.drsc-es-compendio-foundry.abilities.Item.bM2Y62eaUKYKdcwq]{Fuerza enredante}</li><li>@UUID[Compendium.drsc-es-compendio-foundry.abilities.Item.SQ4RTDwdA0yiZ81b]{Mente cerrada}</li><li>@UUID[Compendium.drsc-es-compendio-foundry.abilities.Item.ZsI6553CPbGi0wtx]{Premonición}</li></ul><h2>Capacidades mágicas de segundo rango</h2><ul><li>@UUID[Compendium.drsc-es-compendio-foundry.abilities.Item.4fcns7ANpZF7pHaz]{Campo de fuerza}</li><li>@UUID[Compendium.drsc-es-compendio-foundry.abilities.Item.wNQ3q7VXtPHlPzqb]{Cerradura}</li><li>@UUID[Compendium.drsc-es-compendio-foundry.abilities.Item.Mfebb42AE5xt7k85]{Explosión contundente}</li><li>@UUID[Compendium.drsc-es-compendio-foundry.abilities.Item.rRDSzPJtUCwRVXFR]{Reparar carne}</li><li>@UUID[Compendium.drsc-es-compendio-foundry.abilities.Item.21Bi8yur01DCYz5f]{Traer}</li></ul><h2>Capacidades mágicas de tercer rango</h2><ul><li>@UUID[Compendium.drsc-es-compendio-foundry.abilities.Item.CAh0KStmP03kgv62]{Arrojar}</li><li>@UUID[Compendium.drsc-es-compendio-foundry.abilities.Item.NgHLZq3tZ3CFJvYv]{Floración de fuego}</li><li>@UUID[Compendium.drsc-es-compendio-foundry.abilities.Item.dDhnZrzAxDvK7QYa]{Fuerza a distancia}</li><li>@UUID[Compendium.drsc-es-compendio-foundry.abilities.Item.wEWyNKnVgVOjsyms]{Invocar araña gigante}</li><li>@UUID[Compendium.drsc-es-compendio-foundry.abilities.Item.MvyXo0ZUsxu8QQ22]{Visión a distancia}</li></ul><h2>Capacidades mágicas de cuarto rango</h2><ul><li>@UUID[Compendium.drsc-es-compendio-foundry.abilities.Item.blm1Z8JxvWOiFf0b]{Abrir de par en par}</li><li>@UUID[Compendium.drsc-es-compendio-foundry.abilities.Item.LLvJZvzbGQOrlqoE]{Ignición}</li><li>@UUID[Compendium.drsc-es-compendio-foundry.abilities.Item.XR8WeRW3OlbCIjlJ]{Protección elemental}</li></ul><h2>Capacidades mágicas de quinto rango</h2><ul><li>@UUID[Compendium.drsc-es-compendio-foundry.abilities.Item.HuhNjMfMxPkTlERH]{Crear}</li><li>@UUID[Compendium.drsc-es-compendio-foundry.abilities.Item.M1FHIlVPVv8O02LV]{Fauces de dragón}</li><li>@UUID[Compendium.drsc-es-compendio-foundry.abilities.Item.OkKNmMvLFwHxUv2r]{Intervención divina}</li><li>@UUID[Compendium.drsc-es-compendio-foundry.abilities.Item.MGzAkRaGd4LgfQti]{Sentidos verdaderos}</li><li>@UUID[Compendium.drsc-es-compendio-foundry.abilities.Item.IKicLElFbkRx5IaM]{Viaje rápido}</li></ul><h2>Capacidades mágicas de sexto rango</h2><ul><li>@UUID[Compendium.drsc-es-compendio-foundry.abilities.Item.PlKwEwo6ilGqwxwI]{Cruzar los mundos}</li><li>@UUID[Compendium.drsc-es-compendio-foundry.abilities.Item.LnZkUlKUuuD7iW3P]{Invocar Demonio}</li><li>@UUID[Compendium.drsc-es-compendio-foundry.abilities.Item.Gsre3acJaxhGBa0S]{Palabra de muerte}</li><li>@UUID[Compendium.drsc-es-compendio-foundry.abilities.Item.RBOc2zxAI9xMoWqW]{Reubicar}</li></ul>",
+        "markdown": ""
+      },
+      "video": {
+        "controls": true,
+        "volume": 0.5
+      },
+      "src": null,
+      "system": {},
+      "ownership": {
+        "default": -1
+      },
+      "flags": {},
+      "_key": "!journal.pages!nljou9QFHTRpm5EJ.eLSJNXdxqqIZUfN5"
+    },
+    {
+      "sort": 700000,
+      "name": "Combate",
+      "type": "text",
+      "_id": "T36znYXBqoUaxiBB",
+      "title": {
+        "show": true,
+        "level": 1
+      },
+      "image": {},
+      "text": {
+        "format": 1,
+        "content": "<p>El aspecto de combate hace que un personaje sea más marcial. Un Orador con aspecto de combate en una ambientación de fantasía sería un bardo de batalla. Un Explorador con aspecto de combate en un juego histórico podría ser un pirata. Un Adepto con aspecto de combate en una ambientación de ciencia ficción podría ser un veterano de mil guerras psíquicas.</p><h2>Capacidades de combate de primer rango</h2><ul><li>@UUID[Compendium.drsc-es-compendio-foundry.abilities.Item.o2ZDoteWQsFsqTJr]{Práctica en armaduras}</li><li>@UUID[Compendium.drsc-es-compendio-foundry.abilities.Item.NhijFGxYepJtaa0r]{Práctica en armas medias}</li><li>@UUID[Compendium.drsc-es-compendio-foundry.abilities.Item.UyQTRi5ZwWU5tMO0]{Sentido del peligro}</li></ul><h2>Capacidades de combate de segundo rango</h2><ul><li>@UUID[Compendium.drsc-es-compendio-foundry.abilities.Item.2x7nMe9ZGp3VjI8B]{Destreza en el combate}</li><li>@UUID[Compendium.drsc-es-compendio-foundry.abilities.Item.uatcX3o1oB2Stc4u]{Entrenado sin armadura}</li><li>@UUID[Compendium.drsc-es-compendio-foundry.abilities.Item.wyUQ3Atl3V1ItCFH]{Sed de sangre}</li></ul><blockquote><p><strong>Nota del editor:</strong> El reglamento del Sistema Cypher de 2015 incluye @UUID[Compendium.drsc-es-compendio-foundry.abilities.Item.7BS6IEcYlEp5v3OC]{Golpe}, @UUID[Compendium.drsc-es-compendio-foundry.abilities.Item.IPwnXtVrXauJXgFo]{Perforar} y @UUID[Compendium.drsc-es-compendio-foundry.abilities.Item.WO2Wg9PvscHMcQlH]{Estocada} entre las capacidades de combate de segundo rango.</p></blockquote><h2>Capacidades de combate de tercer rango</h2><ul><li>@UUID[Compendium.drsc-es-compendio-foundry.abilities.Item.36nlDXhOP5e5dfns]{Ataque sucesivo}</li><li>@UUID[Compendium.drsc-es-compendio-foundry.abilities.Item.CtRvLxfUlCynJv1B]{Habilidad defensiva}</li><li>@UUID[Compendium.drsc-es-compendio-foundry.abilities.Item.HHQzosgWahaIYPwk]{Habilidad ofensiva}</li><li>@UUID[Compendium.drsc-es-compendio-foundry.abilities.Item.yl2zo179wXZW5Xxc]{Práctica en todas las armas}</li></ul><h2>Capacidades de combate de cuarto rango</h2><ul><li>@UUID[Compendium.drsc-es-compendio-foundry.abilities.Item.lwJAowJa4eKlcDjb]{Desviar}</li><li>@UUID[Compendium.drsc-es-compendio-foundry.abilities.Item.73miZT5kYFyxnPOT]{Furia}</li><li>@UUID[Compendium.drsc-es-compendio-foundry.abilities.Item.gNRMG3mJTzWaCGph]{Guerrero competente}</li><li>@UUID[Compendium.drsc-es-compendio-foundry.abilities.Item.Rr4oB1lUzuzFHNHQ]{Puntería letal}</li><li>@UUID[Compendium.drsc-es-compendio-foundry.abilities.Item.YIzrA5i8eBSPMFzj]{Rociada}</li></ul><h2>Capacidades de combate de quinto rango</h2><ul><li>@UUID[Compendium.drsc-es-compendio-foundry.abilities.Item.GlXd4oFI9Fqq3rAX]{Defensor experto}</li><li>@UUID[Compendium.drsc-es-compendio-foundry.abilities.Item.S9QxUr8u2gtwY7ya]{Objetivo difícil}</li><li>@UUID[Compendium.drsc-es-compendio-foundry.abilities.Item.AmZDmnmP7CxSSN4h]{Parada}</li></ul><h2>Capacidades de combate de sexto rango</h2><ul><li>@UUID[Compendium.drsc-es-compendio-foundry.abilities.Item.oroWEBbp3cvrYwH9]{Habilidad ofensiva mayor}</li><li>@UUID[Compendium.drsc-es-compendio-foundry.abilities.Item.LTqgcoprvBF2ZkdH]{Maestría defensiva}</li><li>@UUID[Compendium.drsc-es-compendio-foundry.abilities.Item.4k5JFV78A5SiPjFo]{Maestría en armaduras}</li></ul>",
+        "markdown": ""
+      },
+      "video": {
+        "controls": true,
+        "volume": 0.5
+      },
+      "src": null,
+      "system": {},
+      "ownership": {
+        "default": -1
+      },
+      "flags": {},
+      "_key": "!journal.pages!nljou9QFHTRpm5EJ.T36znYXBqoUaxiBB"
+    },
+    {
+      "sort": 800000,
+      "name": "Habilidades y conocimientos",
+      "type": "text",
+      "_id": "h0SYDydFIc456rPv",
+      "title": {
+        "show": true,
+        "level": 1
+      },
+      "image": {},
+      "text": {
+        "format": 1,
+        "content": "<p>Este aspecto es para los personajes que desempeñan funciones que requieren más conocimientos y una mayor aplicación del talento en el mundo real. Es menos llamativo y dramático que los poderes sobrenaturales o la capacidad de despedazar a múltiples enemigos, pero a veces la pericia o el saber hacer son la verdadera solución a un problema.</p><p>Un Guerrero con aspecto de habilidades y conocimientos podría ser un ingeniero militar. Un Explorador aspecto de habilidades y conocimientos podría ser un científico de campo. Un Orador con este aspecto podría ser un profesor.</p><h2>Capacidades de habilidades y conocimientos de primer rango</h2><ul><li>@UUID[Compendium.drsc-es-compendio-foundry.abilities.Item.eEGFknWQZUBNXn99]{Habilidades de conocimiento}</li><li>@UUID[Compendium.drsc-es-compendio-foundry.abilities.Item.V765JZKDKQ00Buyn]{Habilidades de interacción}</li><li>@UUID[Compendium.drsc-es-compendio-foundry.abilities.Item.romswZIOmAmtzfCL]{Habilidades de investigación}</li><li>@UUID[Compendium.drsc-es-compendio-foundry.abilities.Item.wEjdodvc6SLf8yso]{Habilidades de viaje}</li><li>@UUID[Compendium.drsc-es-compendio-foundry.abilities.Item.noCgrKbB370cfzQg]{Habilidades físicas}</li></ul><h2>Capacidades de habilidades y conocimientos de segundo rango</h2><ul><li>@UUID[Compendium.drsc-es-compendio-foundry.abilities.Item.kv03xEihe4VZNkK5]{Comprensión}</li><li>@UUID[Compendium.drsc-es-compendio-foundry.abilities.Item.jx6DFmlbQrmltHgc]{Habilidad extra}</li><li>@UUID[Compendium.drsc-es-compendio-foundry.abilities.Item.k4LeTZ1lqN9L3hPS]{Maestría en herramientas}</li></ul><h2>Capacidades de habilidades y conocimientos de tercer rango</h2><ul><li>@UUID[Compendium.drsc-es-compendio-foundry.abilities.Item.dVh39nh5ARUxreUc]{Habilidad flexible}</li><li>@UUID[Compendium.drsc-es-compendio-foundry.abilities.Item.uhC4ubTGfhkNvIMX]{Improvisar}</li></ul><h2>Capacidades de habilidades y conocimientos de cuarto rango</h2><ul><li>@UUID[Compendium.drsc-es-compendio-foundry.abilities.Item.NaqoExT72j3xkWp3]{Especialización en tarea}</li><li>@UUID[Compendium.drsc-es-compendio-foundry.abilities.Item.4USzF8qKs8oZJH13]{Habilidades múltiples}</li><li>@UUID[Compendium.drsc-es-compendio-foundry.abilities.Item.Mac5S0sQe9Muf4Mv]{Ingenio rápido}</li></ul><h2>Capacidades de habilidades y conocimientos de quinto rango</h2><ul><li>@UUID[Compendium.drsc-es-compendio-foundry.abilities.Item.lbXg8UlSCG23yxO4]{Leer las señales}</li><li>@UUID[Compendium.drsc-es-compendio-foundry.abilities.Item.NhijFGxYepJtaa0r]{Práctica en armas medias}</li></ul><h2>Capacidades de habilidades y conocimientos de sexto rango</h2><ul><li>@UUID[Compendium.drsc-es-compendio-foundry.abilities.Item.CtRvLxfUlCynJv1B]{Habilidad defensiva}</li><li>@UUID[Compendium.drsc-es-compendio-foundry.abilities.Item.HHQzosgWahaIYPwk]{Habilidad ofensiva}</li></ul>",
+        "markdown": ""
+      },
+      "video": {
+        "controls": true,
+        "volume": 0.5
+      },
+      "src": null,
+      "system": {},
+      "ownership": {
+        "default": -1
+      },
+      "flags": {},
+      "_key": "!journal.pages!nljou9QFHTRpm5EJ.h0SYDydFIc456rPv"
+    },
+    {
+      "sort": 900000,
+      "name": "Adivinación",
+      "type": "text",
+      "_id": "8EgDGOd4jd1fn8Fd",
+      "title": {
+        "show": true,
+        "level": 1
+      },
+      "image": {},
+      "text": {
+        "format": 1,
+        "content": "<p>¡El conocimiento es poder! Los personajes con el aspecto de adivinación están familiarizados con el uso de la magia para obtener información, ver lugares ocultos y descubrir secretos.</p><h2>Capacidades de adivinación de primer rango</h2><ul><li>@UUID[Compendium.drsc-es-compendio-foundry.abilities.Item.r7uNiD9CGy4G3Hoq]{Babel}</li><li>@UUID[Compendium.drsc-es-compendio-foundry.abilities.Item.OPvXaxuRIVXLmkWl]{Escanear}</li><li>@UUID[Compendium.drsc-es-compendio-foundry.abilities.Item.WgjatSOUT6pT02A7]{Tercer ojo}</li></ul><h2>Capacidades de adivinación de segundo rango</h2><ul><li>@UUID[Compendium.drsc-es-compendio-foundry.abilities.Item.XzeD8vxW4L0e443o]{Diagnosticar dispositivo}</li><li>@UUID[Compendium.drsc-es-compendio-foundry.abilities.Item.W5Zt9qDKCtNr49BC]{Leer la mente}</li><li>@UUID[Compendium.drsc-es-compendio-foundry.abilities.Item.oTDJtTDkwxr5uSfU]{Mente abierta}</li><li>@UUID[Compendium.drsc-es-compendio-foundry.abilities.Item.ZsI6553CPbGi0wtx]{Premonición}</li><li>@UUID[Compendium.drsc-es-compendio-foundry.abilities.Item.83y32UMQWshRvbDG]{Ver historia}</li></ul><h2>Capacidades de adivinación de tercer rango</h2><ul><li>@UUID[Compendium.drsc-es-compendio-foundry.abilities.Item.YlzkyK6WEkk0cfhh]{Discernimiento de criaturas}</li><li>@UUID[Compendium.drsc-es-compendio-foundry.abilities.Item.ssfubNrUQC38zCkJ]{Discernimiento de dispositivos}</li><li>@UUID[Compendium.drsc-es-compendio-foundry.abilities.Item.E4PlTFpg3UtYQUjn]{Interrogar al yo pasado}</li><li>@UUID[Compendium.drsc-es-compendio-foundry.abilities.Item.fzx429jdEdbd0tHy]{Recuperar recuerdos}</li></ul><h2>Capacidades de adivinación de cuarto rango</h2><ul><li>@UUID[Compendium.drsc-es-compendio-foundry.abilities.Item.uPvNopNWTgHGIPyR]{Leer la habitación}</li><li>@UUID[Compendium.drsc-es-compendio-foundry.abilities.Item.KBjSpuK7XJc1abJv]{Visión remota}</li><li>@UUID[Compendium.drsc-es-compendio-foundry.abilities.Item.bzy1KzO0oPmZGu2b]{Sensor}</li></ul><h2>Capacidades de adivinación de quinto rango</h2><ul><li>@UUID[Compendium.drsc-es-compendio-foundry.abilities.Item.wlkPdME0r3hx9VbE]{Conocer lo desconocido}</li><li>@UUID[Compendium.drsc-es-compendio-foundry.abilities.Item.lbXg8UlSCG23yxO4]{Leer las señales}</li><li>@UUID[Compendium.drsc-es-compendio-foundry.abilities.Item.MGzAkRaGd4LgfQti]{Sentidos verdaderos}</li></ul><h2>Capacidades de adivinación de sexto rango</h2><ul><li>@UUID[Compendium.drsc-es-compendio-foundry.abilities.Item.PazO9rJ2YoE8VEUw]{Ver a través del tiempo}</li></ul>",
+        "markdown": ""
+      },
+      "video": {
+        "controls": true,
+        "volume": 0.5
+      },
+      "src": null,
+      "system": {},
+      "ownership": {
+        "default": -1
+      },
+      "flags": {},
+      "_key": "!journal.pages!nljou9QFHTRpm5EJ.8EgDGOd4jd1fn8Fd"
+    },
+    {
+      "sort": 1000000,
+      "name": "Encantos e ilusiones",
+      "type": "text",
+      "_id": "9OfLGfct9WhE8T52",
+      "title": {
+        "show": true,
+        "level": 1
+      },
+      "image": {},
+      "text": {
+        "format": 1,
+        "content": "<p>Crear ilusiones y afectar a la mente se consideran a veces disciplinas mágicas \"blandas\" (frente a las disciplinas \"duras\", que manipulan la energía o la materia física). Es habitual que un personaje interesado en una aprenda algunos hechizos de la otra.</p><h2>Capacidades de encantos e ilusiones de primer rango</h2><ul><li>@UUID[Compendium.drsc-es-compendio-foundry.abilities.Item.5zUCWM4vM3aTXgXZ]{Música de fondo}</li><li>@UUID[Compendium.drsc-es-compendio-foundry.abilities.Item.ulHj0pzmwc515fve]{Convencer}</li><li>@UUID[Compendium.drsc-es-compendio-foundry.abilities.Item.M2oXV5cRSdMlUZDm]{Incitar}</li><li>@UUID[Compendium.drsc-es-compendio-foundry.abilities.Item.GT0AiiarWPbGzxKs]{Impartir ideal}</li><li>@UUID[Compendium.drsc-es-compendio-foundry.abilities.Item.TPEcyzCeC3z5FyyQ]{Enlace mental}</li><li>@UUID[Compendium.drsc-es-compendio-foundry.abilities.Item.l60mmJrF1GupXLJB]{Ilusión menor}</li></ul><h2>Capacidades de encantos e ilusiones de segundo rango</h2><ul><li>@UUID[Compendium.drsc-es-compendio-foundry.abilities.Item.BggeJtN5IcutwLJg]{Calmar a un extraño}</li><li>@UUID[Compendium.drsc-es-compendio-foundry.abilities.Item.fg8V2R3kpLX2sHRn]{Nublar recuerdos personales}</li><li>@UUID[Compendium.drsc-es-compendio-foundry.abilities.Item.BjWI1UVg9kpY7FKO]{Duplicado ilusorio}</li><li>@UUID[Compendium.drsc-es-compendio-foundry.abilities.Item.OmfjqEmmIbrWST5U]{Desviar la culpa}</li></ul><h2>Capacidades de encantos e ilusiones de tercer rango</h2><ul><li>@UUID[Compendium.drsc-es-compendio-foundry.abilities.Item.zTsjsWVgzjQzl2MW]{Mando avanzado}</li><li>@UUID[Compendium.drsc-es-compendio-foundry.abilities.Item.asQqC0DepYcsPxRV]{Disfraz ilusorio}</li><li>@UUID[Compendium.drsc-es-compendio-foundry.abilities.Item.gT21nqWZ9Es576oC]{Apaciguar a la bestia}</li></ul><h2>Capacidades de encantos e ilusiones de cuarto rango</h2><ul><li>@UUID[Compendium.drsc-es-compendio-foundry.abilities.Item.CLObcsu2DKKKhzyK]{Calmar}</li><li>@UUID[Compendium.drsc-es-compendio-foundry.abilities.Item.hNsph7BRwllVSUre]{Ilusión mayor}</li><li>@UUID[Compendium.drsc-es-compendio-foundry.abilities.Item.Vcfc6yjbqX6WSzCf]{Control mental}</li><li>@UUID[Compendium.drsc-es-compendio-foundry.abilities.Item.Mc8L07dpf605FDo9]{Estallido psíquico}</li><li>@UUID[Compendium.drsc-es-compendio-foundry.abilities.Item.iRqXVpngq6vfgtEn]{Sugestión psíquica}</li></ul><h2>Capacidades de encantos e ilusiones de quinto rango</h2><ul><li>@UUID[Compendium.drsc-es-compendio-foundry.abilities.Item.crFxkKwBNdnD6tX4]{Control de multitudes}</li><li>@UUID[Compendium.drsc-es-compendio-foundry.abilities.Item.R9WffstnihzBuuvW]{Juegos mentales}</li><li>@UUID[Compendium.drsc-es-compendio-foundry.abilities.Item.8QwoYVraOedgr9kB]{Proyección}</li></ul><h2>Capacidades de encantos e ilusiones de sexto rango</h2><ul><li>@UUID[Compendium.drsc-es-compendio-foundry.abilities.Item.UyW320RhzarMNoss]{Huida}</li><li>@UUID[Compendium.drsc-es-compendio-foundry.abilities.Item.9cJ6gJZc7datpQwJ]{Imagen terrorífica}</li></ul>",
+        "markdown": ""
+      },
+      "video": {
+        "controls": true,
+        "volume": 0.5
+      },
+      "src": null,
+      "system": {},
+      "ownership": {
+        "default": -1
+      },
+      "flags": {},
+      "_key": "!journal.pages!nljou9QFHTRpm5EJ.9OfLGfct9WhE8T52"
+    },
+    {
+      "sort": 1100000,
+      "name": "Magia acogedora",
+      "type": "text",
+      "_id": "xsSdJBOOUIAW0gDe",
+      "title": {
+        "show": true,
+        "level": 1
+      },
+      "image": {},
+      "text": {
+        "format": 1,
+        "content": "<p>A veces a un hechicero no le interesan la magia de combate ni los secretos del universo. A veces basta con la \"magia acogedora\": crear lazos con un grupo de amigos íntimos, tener una casa bonita y dar apoyo y consuelo en los momentos de necesidad.</p><h2>Capacidades de magia acogedora de primer rango</h2><ul><li>@UUID[Compendium.drsc-es-compendio-foundry.abilities.Item.WrgqojoyWuTWpyQq]{Consejos de un amigo}</li><li>@UUID[Compendium.drsc-es-compendio-foundry.abilities.Item.LdZgqR6Aka4oCGVh]{Comprobar estado}</li><li>@UUID[Compendium.drsc-es-compendio-foundry.abilities.Item.66EGFjlzBmOx8mJ5]{Consuelo y ánimo}</li><li>@UUID[Compendium.drsc-es-compendio-foundry.abilities.Item.3ilwumRiLpeqrlEC]{Regalo apaciguador}</li></ul><h2>Capacidades de magia acogedora de segundo rango</h2><ul><li>@UUID[Compendium.drsc-es-compendio-foundry.abilities.Item.9hfIgC4XH85QNg4D]{Mascota de apoyo emocional}</li><li>@UUID[Compendium.drsc-es-compendio-foundry.abilities.Item.21Bi8yur01DCYz5f]{Traer}</li><li>@UUID[Compendium.drsc-es-compendio-foundry.abilities.Item.EmeGKuBt9nryxNDy]{Sexo seguro}</li><li>@UUID[Compendium.drsc-es-compendio-foundry.abilities.Item.CmMyG5bmhOnlAUSY]{Sirviente espectral}</li><li>@UUID[Compendium.drsc-es-compendio-foundry.abilities.Item.L2NOLfflU6HNleuT]{Telépata}</li></ul><h2>Capacidades de magia acogedora de tercer rango</h2><ul><li>@UUID[Compendium.drsc-es-compendio-foundry.abilities.Item.zg8dYuOdCXGwXOFd]{Informador}</li><li>@UUID[Compendium.drsc-es-compendio-foundry.abilities.Item.Ik3G0nQ6UaDteR6O]{Día de colada}</li><li>@UUID[Compendium.drsc-es-compendio-foundry.abilities.Item.e8HmJzdFa0dRkvvz]{Limpieza general}</li></ul><h2>Capacidades de magia acogedora de cuarto rango</h2><ul><li>@UUID[Compendium.drsc-es-compendio-foundry.abilities.Item.Eez3uExkDA20XJg3]{Ayuda eficaz}</li><li>@UUID[Compendium.drsc-es-compendio-foundry.abilities.Item.dIK67k9aoBbFBnkf]{Sigue la cadena}</li><li>@UUID[Compendium.drsc-es-compendio-foundry.abilities.Item.nJBrBxxs0ezweHKZ]{Pensar por adelantado}</li></ul><h2>Capacidades de magia acogedora de quinto rango</h2><ul><li>@UUID[Compendium.drsc-es-compendio-foundry.abilities.Item.hhBF8re7Azmce3Y9]{Amistad de grupo}</li><li>@UUID[Compendium.drsc-es-compendio-foundry.abilities.Item.IN9qNZDx4sBKNr8n]{Deshacer}</li></ul><h2>Capacidades de magia acogedora de sexto rango</h2><ul><li>@UUID[Compendium.drsc-es-compendio-foundry.abilities.Item.wztu6KcpILxwlFTU]{Aprovechar las experiencias de la vida}</li><li>@UUID[Compendium.drsc-es-compendio-foundry.abilities.Item.U9sgMUKkIkDIdRtK]{Estimular}</li><li>@UUID[Compendium.drsc-es-compendio-foundry.abilities.Item.K0C60k7wHBSpMQX4]{Red telepática}</li></ul>",
+        "markdown": ""
+      },
+      "video": {
+        "controls": true,
+        "volume": 0.5
+      },
+      "src": null,
+      "system": {},
+      "ownership": {
+        "default": -1
+      },
+      "flags": {},
+      "_key": "!journal.pages!nljou9QFHTRpm5EJ.xsSdJBOOUIAW0gDe"
+    },
+    {
+      "sort": 1200000,
+      "name": "Magia moderna",
+      "type": "text",
+      "_id": "j8JIa3C07GYao9Qn",
+      "title": {
+        "show": true,
+        "level": 1
+      },
+      "image": {},
+      "text": {
+        "format": 1,
+        "content": "<p>Los personajes que viven en un mundo moderno con magia y tecnología suelen saber un poco sobre cómo combinarlas. Estos personajes suelen aprender algunos hechizos útiles (como desbaratar magia hostil o inutilizar la pistola de un atracador) de diversas fuentes, igual que la gente suele aprender habilidades ajenas a su trabajo (como cocinar, bailar o tocar la guitarra).</p><h2>Capacidades de magia moderna de primer rango</h2><ul><li>@UUID[Compendium.drsc-es-compendio-foundry.cypher-journals.JournalEntry.AZ8fCQfABo24O0Mj.JournalEntryPage.RAxoeF6eEeEdR3Ld]{Trucos} (elige cuatro cualesquiera)</li><li>@UUID[Compendium.drsc-es-compendio-foundry.abilities.Item.yvD6hiUqMrT5XI8x]{Fastidiar aparatos electrónicos}</li><li>@UUID[Compendium.drsc-es-compendio-foundry.abilities.Item.SjKuHnd82FNYD4Nq]{Arcanófono}</li><li>@UUID[Compendium.drsc-es-compendio-foundry.abilities.Item.MKXbjCVptnU4tTBq]{Mejorar el atletismo}</li><li>@UUID[Compendium.drsc-es-compendio-foundry.abilities.Item.rawd30krwVOYRJFU]{Reloj de mago}</li><li>@UUID[Compendium.drsc-es-compendio-foundry.abilities.Item.Ieo9ZufzUg9IL5rT]{Pago hechizado}</li><li>@UUID[Compendium.drsc-es-compendio-foundry.abilities.Item.59mslpID7ogppzMA]{Protección}</li></ul><h2>Capacidades de magia moderna de segundo rango</h2><ul><li>@UUID[Compendium.drsc-es-compendio-foundry.abilities.Item.SeAlSU8Rim5CWsgV]{Encantar máquina}</li><li>@UUID[Compendium.drsc-es-compendio-foundry.abilities.Item.hJikCjCIfheUGT4L]{Disipar magia}</li><li>@UUID[Compendium.drsc-es-compendio-foundry.abilities.Item.kJRugxKhpvspkoQh]{Encasquillador}</li><li>@UUID[Compendium.drsc-es-compendio-foundry.abilities.Item.7tuSNQ3dXQgTvQCo]{Corriente mágica}</li><li>@UUID[Compendium.drsc-es-compendio-foundry.abilities.Item.g0Ewv5wBooSFYOlH]{Caída segura}</li><li>@UUID[Compendium.drsc-es-compendio-foundry.abilities.Item.EmeGKuBt9nryxNDy]{Sexo seguro}</li><li>@UUID[Compendium.drsc-es-compendio-foundry.abilities.Item.WgjatSOUT6pT02A7]{Tercer ojo}</li></ul><h2>Capacidades de magia moderna de tercer rango</h2><ul><li>@UUID[Compendium.drsc-es-compendio-foundry.abilities.Item.XzeD8vxW4L0e443o]{Diagnosticar dispositivo}</li><li>@UUID[Compendium.drsc-es-compendio-foundry.abilities.Item.2GicRKJcPO3hmlwD]{Pinchar la red}</li><li>@UUID[Compendium.drsc-es-compendio-foundry.abilities.Item.bzy1KzO0oPmZGu2b]{Sensor}</li></ul><h2>Capacidades de magia moderna de cuarto rango</h2><ul><li>@UUID[Compendium.drsc-es-compendio-foundry.abilities.Item.rdOJGRUQkGl2FIpe]{Reparar máquina}</li><li>@UUID[Compendium.drsc-es-compendio-foundry.abilities.Item.gT21nqWZ9Es576oC]{Apaciguar a la bestia}</li></ul><h2>Capacidades de magia moderna de quinto rango</h2><ul><li>@UUID[Compendium.drsc-es-compendio-foundry.abilities.Item.ZK9Ruc53rKBqU93i]{Muro de granito}</li><li>@UUID[Compendium.drsc-es-compendio-foundry.abilities.Item.2AIQhz00HyZhY7wM]{Torre de voluntad}</li></ul><h2>Capacidades de magia moderna de sexto rango</h2><ul><li>@UUID[Compendium.drsc-es-compendio-foundry.abilities.Item.PLyxuOlieOGsJx4h]{Recabar información}</li><li>@UUID[Compendium.drsc-es-compendio-foundry.abilities.Item.V7npSeuqG3JI4Dvv]{Confiar en la suerte}</li></ul>",
+        "markdown": ""
+      },
+      "video": {
+        "controls": true,
+        "volume": 0.5
+      },
+      "src": null,
+      "system": {},
+      "ownership": {
+        "default": -1
+      },
+      "flags": {},
+      "_key": "!journal.pages!nljou9QFHTRpm5EJ.j8JIa3C07GYao9Qn"
+    },
+    {
+      "sort": 1300000,
+      "name": "Protección",
+      "type": "text",
+      "_id": "92Oi5zYBPikJEmxL",
+      "title": {
+        "show": true,
+        "level": 1
+      },
+      "image": {},
+      "text": {
+        "format": 1,
+        "content": "<p>Los personajes con el aspecto de protección usan la magia para defenderse de entornos hostiles, sustancias peligrosas, criaturas peligrosas y poderes mentales intrusivos.</p><h2>Capacidades de protección de primer rango</h2><ul><li>@UUID[Compendium.drsc-es-compendio-foundry.abilities.Item.SQ4RTDwdA0yiZ81b]{Mente cerrada}</li><li>@UUID[Compendium.drsc-es-compendio-foundry.abilities.Item.Q8xKsSOvoFWL1ePP]{Campo de resonancia}</li><li>@UUID[Compendium.drsc-es-compendio-foundry.abilities.Item.59mslpID7ogppzMA]{Protección}</li></ul><h2>Capacidades de protección de segundo rango</h2><ul><li>@UUID[Compendium.drsc-es-compendio-foundry.abilities.Item.EmeGKuBt9nryxNDy]{Sexo seguro}</li><li>@UUID[Compendium.drsc-es-compendio-foundry.abilities.Item.uatcX3o1oB2Stc4u]{Entrenado sin armadura}</li><li>@UUID[Compendium.drsc-es-compendio-foundry.abilities.Item.3Xoq7NLpshgG3VPY]{Armadura de viento}</li></ul><h2>Capacidades de protección de tercer rango</h2><ul><li>@UUID[Compendium.drsc-es-compendio-foundry.abilities.Item.yz1w8JR23mtlDX49]{Protección contra energía}</li><li>@UUID[Compendium.drsc-es-compendio-foundry.abilities.Item.yPVZmXWhUxustVdq]{Barrera de fuerza}</li><li>@UUID[Compendium.drsc-es-compendio-foundry.abilities.Item.shmCfe4DKPV15trC]{Amuleto irrobable}</li></ul><h2>Capacidades de protección de cuarto rango</h2><ul><li>@UUID[Compendium.drsc-es-compendio-foundry.abilities.Item.BjlHRj3hANsoqhKq]{Contrarrestar el peligro}</li><li>@UUID[Compendium.drsc-es-compendio-foundry.abilities.Item.XR8WeRW3OlbCIjlJ]{Protección elemental}</li><li>@UUID[Compendium.drsc-es-compendio-foundry.abilities.Item.VsKeNcF252yKnh2O]{Resistencia al veneno}</li></ul><h2>Capacidades de protección de quinto rango</h2><ul><li>@UUID[Compendium.drsc-es-compendio-foundry.abilities.Item.FjXL6iSD1CJKbuGT]{Campo defensivo}</li><li>@UUID[Compendium.drsc-es-compendio-foundry.abilities.Item.lGbieMmnuoqsl4Jz]{Nada salvo defender}</li><li>@UUID[Compendium.drsc-es-compendio-foundry.abilities.Item.sq2JJtnRtSthJSYL]{Torre del intelecto}</li></ul><h2>Capacidades de protección de sexto rango</h2><ul><li>@UUID[Compendium.drsc-es-compendio-foundry.abilities.Item.cbXNxvPdWEbKF6nA]{Campo reactivo}</li><li>@UUID[Compendium.drsc-es-compendio-foundry.abilities.Item.QLRztjFH4YetYM6l]{Intocable}</li></ul><hr>",
+        "markdown": ""
+      },
+      "video": {
+        "controls": true,
+        "volume": 0.5
+      },
+      "src": null,
+      "system": {},
+      "ownership": {
+        "default": -1
+      },
+      "flags": {},
+      "_key": "!journal.pages!nljou9QFHTRpm5EJ.92Oi5zYBPikJEmxL"
+    }
+  ],
+  "categories": [],
+  "_key": "!journal!nljou9QFHTRpm5EJ"
+}

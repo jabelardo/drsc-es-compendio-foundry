@@ -1,0 +1,42 @@
+{
+  "type": "artifact",
+  "name": "Paraguas de no tocar",
+  "img": "systems/cyphersystem/icons/items/artifact.svg",
+  "system": {
+    "version": 2,
+    "description": "<p><strong>Nivel:</strong> 1d6 + 3</p><p><strong>Aspecto:</strong> Paraguas que se pliega hasta el tamaño de una tarjeta de crédito</p><p><strong>Efecto:</strong> Al abrirlo, el paraguas protege al usuario de algo más que la lluvia durante un minuto. Cualquier criatura que intente acercarse a distancia inmediata del usuario se detiene en seco y su turno termina si su nivel es igual o inferior al del paraguas. Los PJs pueden hacer una tirada de Defensa por Intelecto para superar el efecto.</p><p><strong>Agotamiento:</strong> 1 en 1d20 (tira en cada uso); después de agotarse, funciona como un paraguas normal</p>",
+    "archived": false,
+    "favorite": false,
+    "basic": {
+      "level": "1d6 + 3",
+      "depletion": "1 en [[/r 1d20 # Depletion roll]]",
+      "identified": true
+    },
+    "settings": {
+      "general": {
+        "nameUnidentified": ""
+      }
+    }
+  },
+  "effects": [],
+  "folder": null,
+  "flags": {},
+  "_stats": {
+    "compendiumSource": null,
+    "duplicateSource": null,
+    "coreVersion": "12.331",
+    "systemId": "cyphersystem",
+    "systemVersion": "3.1.1",
+    "createdTime": 1728664313328,
+    "modifiedTime": 1728664313328,
+    "lastModifiedBy": "8a7UeBuE2Te4Qbf0"
+  },
+  "_id": "ZEXvzP4YhjK8ut0Z",
+  "sort": 200000,
+  "ownership": {
+    "default": 0,
+    "Y5l4os2gH4UB8COB": 3,
+    "8a7UeBuE2Te4Qbf0": 3
+  },
+  "_key": "!items!ZEXvzP4YhjK8ut0Z"
+}

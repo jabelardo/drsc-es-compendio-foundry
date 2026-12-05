@@ -1,0 +1,173 @@
+{
+  "name": "Niño",
+  "type": "npc",
+  "img": "modules/drsc-es-compendio-foundry/img/tokens/humanoid_mundane.webp",
+  "system": {
+    "version": 4,
+    "basic": {
+      "level": 1
+    },
+    "pools": {
+      "health": {
+        "value": 3,
+        "max": 3
+      }
+    },
+    "combat": {
+      "damage": 1,
+      "armor": 0
+    },
+    "description": "",
+    "notes": "<p>Los niños juegan el papel de golfillos, hermanos, hijas, hijos, vagabundos, sirvientes, miembros de la familia real, novias infantiles y más.</p><p><strong>Motivación:</strong> Buscar seguridad, comodidad, dinero o comida; jugar; llevar alegría.</p><p><strong>Entorno:</strong> Con sus familias o perdidos en el mundo tratando de encontrar su camino. A veces al servicio o al cuidado de alguien que los ha encontrado, robado o de alguna manera se ha vuelto su guardián, cuidador o tutor.</p><p><strong>Salud:</strong> 3</p><p><strong>Daño que inflige:</strong> 1 punto</p><p><strong>Movimiento:</strong> Corto</p><p><strong>Ajustes:</strong> Nivel 2 para correr, esconderse, escabullirse y escapar; nivel 3 para conocimiento de la zona, la gente y las actividades cercanas</p><p><strong>Combate:</strong> La mayoría de los niños luchan sólo en respuesta a una provocación, amenaza o ataque. Suelen utilizar armas improvisadas, como los puños, un palo o un juguete.</p><p><strong>Interacción:</strong> Los niños suelen ser más listos, creativos y astutos de lo que se cree. Pueden tener muchos conocimientos sobre gente, lugares y actividades cercanas que pueden ayudar a los PJs, especialmente si hay un intercambio de comida, dinero u otras cosas de por medio.</p><p><strong>Uso:</strong> Alguien o algo está robando niños del pueblo, y el alcalde ofrece pagar una gran suma a cualquiera que localice a la criatura y rescate a los niños. Uno de los PJs atrapa a un niño robando de su mochila por la noche; el niño dice que ha estado perdido en el bosque durante días.</p><p><strong>Botín:</strong> Los niños suelen llevar muy poco encima, aunque pueden tener un recuerdo especial de su familia o de un amigo cercano.</p><blockquote><p><strong>Intromisión del DJ:</strong> El niño grita, ríe o habla demasiado alto, llamando accidentalmente la atención de un guardia cercano hacia un personaje. Alguien piensa erróneamente que un personaje ha robado al niño, y le ataca.</p></blockquote>",
+    "settings": {
+      "general": {
+        "initiativeBonus": 0,
+        "hideArchive": false
+      },
+      "equipment": {
+        "ammo": {
+          "active": false
+        },
+        "attacks": {
+          "active": false
+        },
+        "armor": {
+          "active": false
+        },
+        "cyphers": {
+          "active": false,
+          "label": ""
+        },
+        "artifacts": {
+          "active": false,
+          "label": ""
+        },
+        "oddities": {
+          "active": false,
+          "label": ""
+        },
+        "materials": {
+          "active": false,
+          "label": ""
+        }
+      }
+    }
+  },
+  "prototypeToken": {
+    "name": "Niño",
+    "displayName": 50,
+    "actorLink": false,
+    "texture": {
+      "src": "modules/drsc-es-compendio-foundry/img/tokens/humanoid_mundane.webp",
+      "scaleX": 1,
+      "scaleY": 1,
+      "offsetX": 0,
+      "offsetY": 0,
+      "rotation": 0,
+      "tint": "#ffffff",
+      "anchorX": 0.5,
+      "anchorY": 0.5,
+      "fit": "contain",
+      "alphaThreshold": 0.75
+    },
+    "width": 1,
+    "height": 1,
+    "lockRotation": false,
+    "rotation": 0,
+    "alpha": 1,
+    "disposition": -1,
+    "displayBars": 40,
+    "bar1": {
+      "attribute": "pools.health"
+    },
+    "bar2": {
+      "attribute": "basic.level"
+    },
+    "light": {
+      "alpha": 0.5,
+      "angle": 360,
+      "bright": 0,
+      "color": null,
+      "coloration": 1,
+      "dim": 0,
+      "attenuation": 0.5,
+      "luminosity": 0.5,
+      "saturation": 0,
+      "contrast": 0,
+      "shadows": 0,
+      "animation": {
+        "type": null,
+        "speed": 5,
+        "intensity": 5,
+        "reverse": false
+      },
+      "darkness": {
+        "min": 0,
+        "max": 1
+      },
+      "negative": false,
+      "priority": 0
+    },
+    "sight": {
+      "enabled": false,
+      "range": 0,
+      "angle": 360,
+      "visionMode": "basic",
+      "color": null,
+      "attenuation": 0.1,
+      "brightness": 0,
+      "saturation": 0,
+      "contrast": 0
+    },
+    "detectionModes": [],
+    "flags": {
+      "barbrawl": {
+        "resourceBars": {}
+      }
+    },
+    "randomImg": false,
+    "appendNumber": false,
+    "prependAdjective": false,
+    "hexagonalShape": 0,
+    "occludable": {
+      "radius": 0
+    },
+    "ring": {
+      "enabled": false,
+      "colors": {
+        "ring": null,
+        "background": null
+      },
+      "effects": 1,
+      "subject": {
+        "scale": 1,
+        "texture": null
+      }
+    }
+  },
+  "items": [],
+  "effects": [],
+  "ownership": {
+    "default": 0,
+    "yThCrv1jSfPXOC2U": 3
+  },
+  "flags": {
+    "core": {
+      "sourceId": "Actor.p4suoExgiLPf1Dl6"
+    }
+  },
+  "_stats": {
+    "systemId": "cyphersystem",
+    "systemVersion": "2.11.1",
+    "coreVersion": "12.331",
+    "createdTime": 1685376032095,
+    "modifiedTime": 1744894523691,
+    "lastModifiedBy": "8a7UeBuE2Te4Qbf0",
+    "compendiumSource": "Actor.p4suoExgiLPf1Dl6",
+    "duplicateSource": null
+  },
+  "folder": null,
+  "sort": 400000,
+  "_id": "FtArc8oisQiC2a8V",
+  "_key": "!actors!FtArc8oisQiC2a8V"
+}

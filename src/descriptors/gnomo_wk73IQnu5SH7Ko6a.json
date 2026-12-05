@@ -1,0 +1,41 @@
+{
+  "name": "Gnomo",
+  "_id": "wk73IQnu5SH7Ko6a",
+  "folder": null,
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {},
+  "categories": [],
+  "_key": "!journal!wk73IQnu5SH7Ko6a",
+  "pages": [
+    {
+      "name": "Gnomo",
+      "type": "text",
+      "_id": "OaV88XwkR6cHyFwe",
+      "sort": 0,
+      "title": {
+        "show": true,
+        "level": 1
+      },
+      "image": {},
+      "text": {
+        "format": 1,
+        "content": "<p>@descriptor</p><p>@UUID[Compendium.drsc-es-compendio-foundry.cypher-journals.JournalEntry.cTUDJ0NHtBbsccEs.JournalEntryPage.Q7POefaHzHX1U0Dj#gnomo-[gnome]]{Gnomo}</p><p>Eres curioso y te encanta descubrir formas de convertir objetos encontrados en arte, herramientas o armas. Puedes ser escultor, herrero, artista, cocinero, narrador o inventor. La alquimia, la magia y la ingeniería te fascinan. Puede que otros seres te vean como una extraña mezcla de elfo amante de la naturaleza y enano obsesionado con la artesanía, pero tú y los de tu clase sois personas únicas con pasión por la vida, la exploración y la creación.</p><p>Obtienes las siguientes características:</p><p><strong>Genio:</strong> +2 a tu Reserva de Intelecto.</p><p><strong>Habilidad:</strong> Eres competente en dos habilidades que se adapten a tu naturaleza creativa, como la alquimia, la herrería, la poesía, la cocina, la talla en madera o la alfarería.</p><p><strong>Habilidad:</strong> Tienes práctica en el uso de martillos.</p><p><strong>Afinidad natural:</strong> Obtienes una de las siguientes capacidades: @UUID[Compendium.drsc-es-compendio-foundry.abilities.Item.OIk4usP2NFT0tDu7]{Comunicación}, @UUID[Compendium.drsc-es-compendio-foundry.abilities.Item.xskKzxBoGvSrje4e]{Ojos adaptados} o @UUID[Compendium.drsc-es-compendio-foundry.abilities.Item.l60mmJrF1GupXLJB]{Ilusión menor}.</p><p><strong>Incapacidad:</strong> Tu pequeño tamaño dificulta algunas tareas físicas. Las tareas basadas en el Vigor se ven obstaculizadas.</p><p><strong>Equipo adicional:</strong> Tienes una bolsa de herramientas ligeras o una bolsa de herramientas pesadas.</p><p><strong>Vínculo con la aventura inicial:</strong> De la siguiente lista, elige cómo te involucraste en la primera aventura.</p><p>1. Crees que un objeto o material que has estado buscando puede encontrarse donde van los otros PJ.</p><p>2. Fuiste reclutado debido a tus conocimientos sobre un tema en particular.</p><p>3. Estabas aburrido y parecía que los PJs iban a hacer algo interesante.</p><p>4. Le debes un favor a uno de los PJs por un regalo útil en el pasado.</p><p>@intellect +2</p>",
+        "markdown": ""
+      },
+      "video": {
+        "controls": true,
+        "volume": 0.5
+      },
+      "src": null,
+      "system": {},
+      "ownership": {
+        "default": -1
+      },
+      "flags": {},
+      "_key": "!journal.pages!wk73IQnu5SH7Ko6a.OaV88XwkR6cHyFwe"
+    }
+  ]
+}

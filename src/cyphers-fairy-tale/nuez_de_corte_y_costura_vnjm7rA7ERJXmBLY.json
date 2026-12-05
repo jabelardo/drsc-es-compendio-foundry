@@ -1,0 +1,44 @@
+{
+  "name": "Nuez de corte y costura",
+  "type": "cypher",
+  "img": "systems/cyphersystem/icons/items/cypher.svg",
+  "system": {
+    "version": 2,
+    "description": "<p><strong>Nivel:</strong> 1d6 + 2</p><p><strong>Aspecto:</strong> Nuez de nogal u otra nuez con cáscara, con bisagras y un cierre</p><p><strong>Efecto:</strong> La nuez se abre para revelar un impresionante y espectacular vestido de baile, vestido de noche o esmoquin. El traje tiene el tamaño, la forma, el estilo y el color perfectos para la persona que desea llevarlo. Mientras se lleva puesto, el traje alivia todas las tareas relacionadas al encanto, la persuasión y la etiqueta durante una hora. Después de ello, el traje puede seguir usándose, pero ya no ofrece ningún beneficio.</p><blockquote><p>Los seres de todos los géneros pueden llevar cualquier forma de atuendo de la nuez de corte y costura y recibir los beneficios.</p></blockquote>",
+    "archived": false,
+    "favorite": false,
+    "basic": {
+      "level": "1d6+2",
+      "type": [
+        2,
+        1
+      ],
+      "identified": true
+    },
+    "settings": {
+      "general": {
+        "nameUnidentified": ""
+      }
+    }
+  },
+  "effects": [],
+  "flags": {},
+  "_stats": {
+    "systemId": "cyphersystem",
+    "systemVersion": "3.0.0",
+    "coreVersion": "12.330",
+    "createdTime": 1685277198051,
+    "modifiedTime": 1723474152170,
+    "lastModifiedBy": "8a7UeBuE2Te4Qbf0",
+    "compendiumSource": null,
+    "duplicateSource": null
+  },
+  "_id": "vnjm7rA7ERJXmBLY",
+  "folder": null,
+  "sort": 0,
+  "ownership": {
+    "default": 0,
+    "yThCrv1jSfPXOC2U": 3
+  },
+  "_key": "!items!vnjm7rA7ERJXmBLY"
+}

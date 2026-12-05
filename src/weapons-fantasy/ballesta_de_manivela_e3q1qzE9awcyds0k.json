@@ -1,0 +1,71 @@
+{
+  "name": "Ballesta de manivela",
+  "type": "attack",
+  "img": "systems/cyphersystem/icons/items/attack.svg",
+  "system": {
+    "version": 2,
+    "description": "<p>Un arma similar a una ballesta ligera, pero con un cargador con cinco virotes. Giras una pequeña manivela para pasar al siguiente virote (no es una acción). Acción para cargar un cargador vacío con cinco virotes, acción para recargar la ballesta con un nuevo cargador. Puede usarse como arma de disparo rápido.</p>",
+    "archived": false,
+    "favorite": false,
+    "settings": {
+      "rollButton": {
+        "pool": "Pool",
+        "skill": "Practiced",
+        "assets": "0",
+        "effort1": "0",
+        "effort2": "0",
+        "effort3": "0",
+        "stepModifier": "eased",
+        "additionalSteps": 0,
+        "additionalCost": 0,
+        "damage": 0,
+        "damagePerLOE": 3,
+        "teen": "",
+        "bonus": 0,
+        "macroUuid": "",
+        "macroExecuteAsGM": false
+      },
+      "general": {
+        "unmaskedForm": "Mask"
+      },
+      "linkedItems": {
+        "ability": "",
+        "attack": "",
+        "skill": ""
+      }
+    },
+    "basic": {
+      "type": "medium weapon",
+      "damage": 4,
+      "modifier": "eased",
+      "steps": 0,
+      "range": "long range",
+      "notes": "",
+      "skillRating": "Practiced"
+    }
+  },
+  "effects": [],
+  "ownership": {
+    "default": 0,
+    "yThCrv1jSfPXOC2U": 3
+  },
+  "flags": {
+    "core": {
+      "sourceId": "Item.wIa6CfllHDnIFkTR"
+    }
+  },
+  "_stats": {
+    "systemId": "cyphersystem",
+    "systemVersion": "2.12.0",
+    "coreVersion": "12.328",
+    "createdTime": 1676108693899,
+    "modifiedTime": 1704122922970,
+    "lastModifiedBy": "8a7UeBuE2Te4Qbf0",
+    "compendiumSource": "Item.wIa6CfllHDnIFkTR",
+    "duplicateSource": null
+  },
+  "folder": "uWLVh6Zbrq4JFZTH",
+  "sort": 106250,
+  "_id": "e3q1qzE9awcyds0k",
+  "_key": "!items!e3q1qzE9awcyds0k"
+}

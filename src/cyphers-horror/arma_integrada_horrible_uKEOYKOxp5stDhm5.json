@@ -1,0 +1,44 @@
+{
+  "name": "Arma integrada horrible",
+  "type": "cypher",
+  "img": "systems/cyphersystem/icons/items/cypher.svg",
+  "system": {
+    "version": 2,
+    "description": "<p><strong>Nivel:</strong> 1d6 + 3</p><p><strong>Aspecto:</strong> Arma que puedes sostener con una mano</p><p><strong>Efecto:</strong> El arma extiende tentáculos, piel, cables, nervios u otro material dentro y a través de la mano del usuario, conectándose físicamente al usuario durante una hora por nivel de Cypher. Mientras está conectada, el usuario obtiene un recurso en los ataques con el arma y no puede ser desarmado, pero no puede usar esa mano para nada excepto empuñar el arma. El usuario puede desconectar o volver a conectar el arma dedicando un minuto completo a concentrarse en su conexión física con su cuerpo. Cuando finaliza la duración, el arma se desprende y se convierte en un arma normal de su tipo. Tira un d20 para determinar el tipo de arma:</p><table><thead><tr><th>d20</th><th>Arma</th></tr></thead><tbody><tr><td>1-4</td><td>Cuchillo de caza</td></tr><tr><td>5-8</td><td>Machete</td></tr><tr><td>9-12</td><td>Porra de policía</td></tr><tr><td>13-16</td><td>Pistola ligera</td></tr><tr><td>17-20</td><td>Pistola media</td></tr></tbody></table>",
+    "archived": false,
+    "favorite": false,
+    "basic": {
+      "level": "1d6+3",
+      "type": [
+        2,
+        1
+      ],
+      "identified": true
+    },
+    "settings": {
+      "general": {
+        "nameUnidentified": ""
+      }
+    }
+  },
+  "effects": [],
+  "flags": {},
+  "_stats": {
+    "systemId": "cyphersystem",
+    "systemVersion": "3.0.0",
+    "coreVersion": "12.330",
+    "createdTime": 1683653705028,
+    "modifiedTime": 1723472869269,
+    "lastModifiedBy": "8a7UeBuE2Te4Qbf0",
+    "compendiumSource": null,
+    "duplicateSource": null
+  },
+  "_id": "uKEOYKOxp5stDhm5",
+  "folder": null,
+  "sort": 0,
+  "ownership": {
+    "default": 0,
+    "yThCrv1jSfPXOC2U": 3
+  },
+  "_key": "!items!uKEOYKOxp5stDhm5"
+}

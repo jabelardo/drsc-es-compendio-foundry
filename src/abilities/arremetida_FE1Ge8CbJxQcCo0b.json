@@ -1,0 +1,63 @@
+{
+  "_id": "FE1Ge8CbJxQcCo0b",
+  "name": "Arremetida",
+  "type": "ability",
+  "img": "systems/cyphersystem/icons/items/ability.svg",
+  "effects": [],
+  "folder": null,
+  "sort": 0,
+  "flags": {
+    "core": {
+      "sourceId": "Compendium.drsc-es-compendio-foundry.abilities.FE1Ge8CbJxQcCo0b"
+    }
+  },
+  "system": {
+    "version": 2,
+    "description": "<p>Atacas a un enemigo utilizando energías que agreden su forma física o su mente. En ambos casos, debes poder ver a tu objetivo. Si el ataque es físico, emites un <em><strong>rayo de fuerza</strong></em> de corto alcance que inflige 4 puntos de daño. Si el ataque es mental, concentras tu energía mental para hacer estallar los procesos mentales de otra criatura a corto alcance. Este <em><strong>corte mental</strong></em> inflige 2 puntos de daño de Intelecto (ignora la Armadura). Algunas criaturas sin mente (como los robots) pueden ser inmunes a tu corte mental. Acción.</p>",
+    "archived": false,
+    "favorite": false,
+    "settings": {
+      "rollButton": {
+        "pool": "Pool",
+        "skill": "Practiced",
+        "assets": "0",
+        "effort1": "0",
+        "effort2": "0",
+        "effort3": "0",
+        "stepModifier": "eased",
+        "additionalSteps": 0,
+        "additionalCost": 0,
+        "damage": 4,
+        "damagePerLOE": 3,
+        "teen": "",
+        "bonus": 0,
+        "macroUuid": "",
+        "macroExecuteAsGM": false
+      },
+      "general": {
+        "sorting": "Ability",
+        "spellTier": "low",
+        "unmaskedForm": "Mask"
+      }
+    },
+    "basic": {
+      "cost": "1",
+      "pool": "Intellect"
+    }
+  },
+  "ownership": {
+    "default": 0,
+    "k2TkElLx959B0lm5": 3
+  },
+  "_stats": {
+    "systemId": "cyphersystem",
+    "systemVersion": "2.8.4",
+    "coreVersion": "12.328",
+    "createdTime": null,
+    "modifiedTime": 1691608231776,
+    "lastModifiedBy": "8a7UeBuE2Te4Qbf0",
+    "compendiumSource": "Compendium.drsc-es-compendio-foundry.abilities.FE1Ge8CbJxQcCo0b",
+    "duplicateSource": null
+  },
+  "_key": "!items!FE1Ge8CbJxQcCo0b"
+}

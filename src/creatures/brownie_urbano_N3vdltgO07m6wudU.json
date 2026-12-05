@@ -1,0 +1,166 @@
+{
+  "name": "Brownie urbano",
+  "type": "npc",
+  "img": "modules/drsc-es-compendio-foundry/img/tokens/fey_faerie.webp",
+  "system": {
+    "version": 3,
+    "basic": {
+      "level": 3
+    },
+    "pools": {
+      "health": {
+        "value": 9,
+        "max": 9
+      }
+    },
+    "combat": {
+      "damage": 3,
+      "armor": 0
+    },
+    "description": "",
+    "notes": "<p>Aunque la mayoría de la gente conoce a los brownies rurales, con su aspecto arrugado y andrajoso y su afición a ayudar en las tareas del campo, el brownie urbano es un tipo de entidad muy distinto. Adaptados a vivir en ciudades y en pueblos de cierto tamaño, los brownies urbanos suelen preocuparse mucho más por su aspecto y prefieren trabajos que no sean al aire libre.</p><p>La mayoría visten con elegancia, y a menudo arreglan la ropa de muñecas grandes o de niños pequeños para crearse atuendos distinguidos. Prefieren tener sus propios espacios privados en las casas o los negocios de la gente, pero se instalan en pequeños refugios o rincones si no encuentran otro hogar. Muchos viven en cafeterías, donde consideran que las ofrendas de cafeína y bollería bien valen las tareas que realizan en agradecimiento (normalmente limpiar, hacer carteles con letra elegante y ordenar los armarios). Son más activos al anochecer y durante la noche, pero algunos deciden adaptarse al ritmo de la ciudad en la que viven y se los puede ver durante el día.</p><p>Un brownie que se siente insultado, despreciado o poco valorado se vuelve malicioso enseguida y difunde rumores sobre quien lo haya tratado tan mal.</p><p><strong>Motivación:</strong> Comodidad y seguridad</p><p><strong>Entorno:</strong> Casas y tiendas donde haya comida</p><p><strong>Salud:</strong> 9</p><p><strong>Daño que inflige:</strong> 3 puntos</p><p><strong>Movimiento:</strong> Corto</p><p><strong>Ajustes:</strong> Nivel 4 para Defensa por Velocidad y movimiento debido a su tamaño y rapidez; nivel 4 para percepción, acertijos y trucos</p><p><strong>Combate:</strong> Los brownies son embaucadores de los pies a la cabeza, y casi todas sus capacidades entran en esta categoría.</p><ul><li><p><strong>Remendar:</strong> Dedica dos rondas a remendar algo que está roto (hasta nivel 5). El objeto funciona durante dos rondas antes de volver a su estado roto. (Esta capacidad no funciona con Cyphers usados ni con artefactos agotados.)</p></li><li><p><strong>Aguja e hilo:</strong> Cose mágicamente la ropa, los zapatos, los accesorios o la piel de una criatura a otra cosa, lo que le dificulta moverse. Las acciones de la criatura se obstaculizan hasta que tenga éxito en una tirada de Defensa por Vigor de nivel 3 para soltarse.</p></li><li><p><strong>No me ves:</strong> Adopta la forma de un objeto pequeño de los alrededores, como un tarro de galletas, un zapato o un jarrón. El brownie es indistinguible del objeto, y el efecto dura un minuto o hasta que realiza una acción de combate.</p></li><li><p><strong>Pon eso donde sea:</strong> Mueve un objeto a corto alcance de forma que haga tropezar y hiera a un enemigo, como cerrar una puerta de golpe, tirar un rastrillo atravesado en un camino o hacer caer una lámpara de araña del techo. El enemigo sufre 3 puntos de daño y, según las circunstancias, puede quedar derribado si falla una tirada de Defensa por Vigor.</p></li><li><p><strong>Brilla, brilla, brilla:</strong> Dedica dos rondas a hacer que una persona (dispuesta), un lugar o una cosa sea tan bonita que resulte maravilloso contemplarla. Ningún enemigo puede apartar la mirada durante una ronda, y todos pierden su siguiente acción. Todos los aliados se sienten reforzados por la belleza y obtienen un recurso en su siguiente acción.</p></li></ul><p><strong>Interacción:</strong> Los brownies suelen ser traviesos y embaucadores, y les encantan los juegos de palabras, los acertijos y los rompecabezas. Aprecian a quienes los aprecian, y se parecen un poco a los cuervos en que recuerdan durante mucho tiempo la cara de quienes los han ayudado o perjudicado.</p><p><strong>Uso:</strong> Los brownies suelen ser personajes de apoyo en una historia, pero pueden ser embaucadores irritantes, o incluso antagonistas declarados si viven en una casa donde el enemigo principal (o un personaje jugador) los maltrata. Las personas no mágicas no suelen fijarse en ellos, así que a menudo presencian sucesos secretos y tienen información interesante.</p><blockquote><p>Los brownies rurales tienen los mismos atributos que los brownies urbanos. Las diferencias entre ellos son sobre todo de aspecto y personalidad, ya que los brownies rurales suelen vestir harapos, prefieren trabajar de noche y no tienen inconveniente en hacer trabajos manuales al aire libre con cualquier tiempo, siempre que se les recompense bien.</p></blockquote>",
+    "settings": {
+      "general": {
+        "initiativeBonus": 0,
+        "hideArchive": false
+      },
+      "equipment": {
+        "ammo": {
+          "active": false
+        },
+        "attacks": {
+          "active": false
+        },
+        "armor": {
+          "active": false
+        },
+        "cyphers": {
+          "active": false,
+          "label": ""
+        },
+        "artifacts": {
+          "active": false,
+          "label": ""
+        },
+        "oddities": {
+          "active": false,
+          "label": ""
+        },
+        "materials": {
+          "active": false,
+          "label": ""
+        }
+      }
+    }
+  },
+  "prototypeToken": {
+    "name": "Brownie urbano",
+    "displayName": 50,
+    "actorLink": false,
+    "appendNumber": false,
+    "prependAdjective": false,
+    "width": 1,
+    "height": 1,
+    "texture": {
+      "src": "modules/drsc-es-compendio-foundry/img/tokens/fey_faerie.webp",
+      "anchorX": 0.5,
+      "anchorY": 0.5,
+      "offsetX": 0,
+      "offsetY": 0,
+      "fit": "contain",
+      "scaleX": 1,
+      "scaleY": 1,
+      "rotation": 0,
+      "tint": "#ffffff",
+      "alphaThreshold": 0.75
+    },
+    "hexagonalShape": 0,
+    "lockRotation": false,
+    "rotation": 0,
+    "alpha": 1,
+    "disposition": -1,
+    "displayBars": 20,
+    "bar1": {
+      "attribute": "pools.health"
+    },
+    "bar2": {
+      "attribute": "basic.level"
+    },
+    "light": {
+      "negative": false,
+      "priority": 0,
+      "alpha": 0.5,
+      "angle": 360,
+      "bright": 0,
+      "color": null,
+      "coloration": 1,
+      "dim": 0,
+      "attenuation": 0.5,
+      "luminosity": 0.5,
+      "saturation": 0,
+      "contrast": 0,
+      "shadows": 0,
+      "animation": {
+        "type": null,
+        "speed": 5,
+        "intensity": 5,
+        "reverse": false
+      },
+      "darkness": {
+        "min": 0,
+        "max": 1
+      }
+    },
+    "sight": {
+      "enabled": false,
+      "range": 0,
+      "angle": 360,
+      "visionMode": "basic",
+      "color": null,
+      "attenuation": 0.1,
+      "brightness": 0,
+      "saturation": 0,
+      "contrast": 0
+    },
+    "detectionModes": [],
+    "occludable": {
+      "radius": 0
+    },
+    "ring": {
+      "enabled": false,
+      "colors": {
+        "ring": null,
+        "background": null
+      },
+      "effects": 0,
+      "subject": {
+        "scale": 1,
+        "texture": null
+      }
+    },
+    "flags": {},
+    "randomImg": false
+  },
+  "items": [],
+  "effects": [],
+  "folder": null,
+  "ownership": {
+    "default": 0,
+    "Y5l4os2gH4UB8COB": 3,
+    "8a7UeBuE2Te4Qbf0": 3
+  },
+  "flags": {},
+  "_stats": {
+    "compendiumSource": null,
+    "duplicateSource": null,
+    "coreVersion": "12.331",
+    "systemId": "cyphersystem",
+    "systemVersion": "3.1.1",
+    "createdTime": 1728666656369,
+    "modifiedTime": 1744893946950,
+    "lastModifiedBy": "8a7UeBuE2Te4Qbf0"
+  },
+  "_id": "N3vdltgO07m6wudU",
+  "sort": 0,
+  "_key": "!actors!N3vdltgO07m6wudU"
+}

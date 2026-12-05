@@ -1,0 +1,68 @@
+{
+  "name": "Disfrazar a otro",
+  "type": "ability",
+  "img": "systems/cyphersystem/icons/items/ability.svg",
+  "system": {
+    "version": 2,
+    "description": "<p>Aplicas tu capacidad de cambio de forma a otra criatura de tu tamaño o menor, dándole una forma que tú eres capaz de asumir. Esto dura unos diez minutos.</p><p>Además de las opciones normales para usar Esfuerzo, puedes elegir usar Esfuerzo para aumentar la duración; un nivel de Esfuerzo lo aumenta a una hora, dos lo aumenta a un día. Una criatura puede volver a su forma normal como acción, pero no puede volver a cambiar a la forma alterada. Acción.</p><p>Probablemente no puedas usar Disfrazar a otro para disfrazar a un tipo de criatura muy diferente a ti, como un humano disfrazando a un robot, animal o alienígena cristalino.</p>",
+    "archived": false,
+    "favorite": false,
+    "settings": {
+      "rollButton": {
+        "pool": "Pool",
+        "skill": "Practiced",
+        "assets": "0",
+        "effort1": "0",
+        "effort2": "0",
+        "effort3": "0",
+        "stepModifier": "eased",
+        "additionalSteps": 0,
+        "additionalCost": 0,
+        "damage": 0,
+        "damagePerLOE": 3,
+        "teen": "",
+        "bonus": 0,
+        "macroUuid": "",
+        "macroExecuteAsGM": false
+      },
+      "general": {
+        "sorting": "Ability",
+        "spellTier": "low",
+        "unmaskedForm": "Mask"
+      },
+      "linkedItems": {
+        "ability": "",
+        "attack": "",
+        "skill": ""
+      }
+    },
+    "basic": {
+      "cost": "4+",
+      "pool": "Intellect"
+    }
+  },
+  "effects": [],
+  "ownership": {
+    "default": 0,
+    "yThCrv1jSfPXOC2U": 3
+  },
+  "flags": {
+    "core": {
+      "sourceId": "Item.S4FlCC3tLdqYntny"
+    }
+  },
+  "_stats": {
+    "systemId": "cyphersystem",
+    "systemVersion": "2.5.0",
+    "coreVersion": "12.328",
+    "createdTime": 1681931801280,
+    "modifiedTime": 1681933794378,
+    "lastModifiedBy": "yThCrv1jSfPXOC2U",
+    "compendiumSource": "Item.S4FlCC3tLdqYntny",
+    "duplicateSource": null
+  },
+  "folder": null,
+  "sort": 0,
+  "_id": "NzRnWhbbZGjco13V",
+  "_key": "!items!NzRnWhbbZGjco13V"
+}

@@ -1,0 +1,42 @@
+{
+  "type": "artifact",
+  "name": "Regalo de la Reina de las Hadas",
+  "img": "systems/cyphersystem/icons/items/artifact.svg",
+  "system": {
+    "version": 2,
+    "description": "<p><strong>Nivel:</strong> 1d6 + 2</p><p><strong>Aspecto:</strong> Ojo de cristal que brilla con una hermosa luz interior</p><p><strong>Efecto:</strong> Mirar a través del ojo de cristal permite al usuario ver cualquier cosa oculta o invisible, incluida la magia, hasta el nivel del artefacto. Si se implanta el ojo de cristal quirúrgica o mágicamente (una tarea de dificultad igual al nivel del artefacto), también obtiene un recurso al usar la magia en todas sus formas, incluidas la fabricación, el combate y las defensas.</p><p><strong>Agotamiento:</strong> —</p>",
+    "archived": false,
+    "favorite": false,
+    "basic": {
+      "level": "1d6 + 1",
+      "depletion": "—",
+      "identified": true
+    },
+    "settings": {
+      "general": {
+        "nameUnidentified": ""
+      }
+    }
+  },
+  "effects": [],
+  "folder": null,
+  "flags": {},
+  "_stats": {
+    "compendiumSource": null,
+    "duplicateSource": null,
+    "coreVersion": "12.331",
+    "systemId": "cyphersystem",
+    "systemVersion": "3.1.1",
+    "createdTime": 1728664313328,
+    "modifiedTime": 1728664313328,
+    "lastModifiedBy": "8a7UeBuE2Te4Qbf0"
+  },
+  "_id": "WkmPYsDX7UHTbSUo",
+  "sort": 1700000,
+  "ownership": {
+    "default": 0,
+    "Y5l4os2gH4UB8COB": 3,
+    "8a7UeBuE2Te4Qbf0": 3
+  },
+  "_key": "!items!WkmPYsDX7UHTbSUo"
+}

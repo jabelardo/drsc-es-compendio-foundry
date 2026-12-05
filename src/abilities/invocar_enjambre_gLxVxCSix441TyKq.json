@@ -1,0 +1,63 @@
+{
+  "_id": "gLxVxCSix441TyKq",
+  "name": "Invocar enjambre",
+  "type": "ability",
+  "img": "systems/cyphersystem/icons/items/ability.svg",
+  "effects": [],
+  "folder": null,
+  "sort": 0,
+  "flags": {
+    "core": {
+      "sourceId": "Compendium.drsc-es-compendio-foundry.abilities.gLxVxCSix441TyKq"
+    }
+  },
+  "system": {
+    "version": 2,
+    "description": "<p>Si estás en un lugar donde es posible que acudan las criaturas de tu capacidad @UUID[Compendium.drsc-es-compendio-foundry.abilities.Item.ZEcFnsNXgcozJElT]{Influir enjambre}, invocas a un enjambre de ellas durante una hora. En esta hora, hacen lo que les ordenes telepáticamente siempre que estén en largo alcance. Pueden formar un enjambre y obstaculizar las tareas de cualquiera o de todos tus oponentes. Mientras las criaturas estén en largo alcance, puedes hablarles telepáticamente y percibir a través de sus sentidos. Acción para iniciar.</p>",
+    "archived": false,
+    "favorite": false,
+    "settings": {
+      "rollButton": {
+        "pool": "Pool",
+        "skill": "Practiced",
+        "assets": 0,
+        "effort1": 0,
+        "effort2": 0,
+        "effort3": 0,
+        "stepModifier": "eased",
+        "additionalSteps": 0,
+        "additionalCost": 0,
+        "damage": 0,
+        "damagePerLOE": 3,
+        "teen": "",
+        "bonus": 0,
+        "macroUuid": "",
+        "macroExecuteAsGM": false
+      },
+      "general": {
+        "sorting": "Ability",
+        "spellTier": "low",
+        "unmaskedForm": "Mask"
+      }
+    },
+    "basic": {
+      "cost": "4",
+      "pool": "Intellect"
+    }
+  },
+  "ownership": {
+    "default": 0,
+    "k2TkElLx959B0lm5": 3
+  },
+  "_stats": {
+    "systemId": "cyphersystem",
+    "systemVersion": "2.0.0-a1",
+    "coreVersion": "12.328",
+    "createdTime": null,
+    "modifiedTime": 1664959714581,
+    "lastModifiedBy": "rLeavHPrdkq6xjNt",
+    "compendiumSource": "Compendium.drsc-es-compendio-foundry.abilities.gLxVxCSix441TyKq",
+    "duplicateSource": null
+  },
+  "_key": "!items!gLxVxCSix441TyKq"
+}

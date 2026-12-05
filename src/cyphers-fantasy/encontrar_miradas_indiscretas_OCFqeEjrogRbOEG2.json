@@ -1,0 +1,48 @@
+{
+  "name": "Encontrar miradas indiscretas",
+  "type": "cypher",
+  "img": "systems/cyphersystem/icons/items/cypher.svg",
+  "system": {
+    "version": 2,
+    "description": "<p><strong>Nivel:</strong> 1d6 + 3</p><p><strong>Efecto:</strong> Descubre mágicamente si algo está observando o escuchando al usuario justo en ese momento, y revela la fuente. Los dispositivos de vigilancia electrónica, los visores de largo alcance, las cámaras ocultas y los intentos de Clarividencia mágica activan este efecto. En todos estos casos, la \"fuente\" es la representación más cercana. Así, se revela un micrófono oculto, pero no la ubicación del oyente.</p>",
+    "archived": false,
+    "favorite": false,
+    "basic": {
+      "level": "1d6+3",
+      "type": [
+        2,
+        1
+      ],
+      "identified": true
+    },
+    "settings": {
+      "general": {
+        "nameUnidentified": ""
+      }
+    }
+  },
+  "effects": [],
+  "ownership": {
+    "default": 0,
+    "yThCrv1jSfPXOC2U": 3
+  },
+  "flags": {
+    "core": {
+      "sourceId": "Item.uW4ltjAnmtr5hKRo"
+    }
+  },
+  "_stats": {
+    "systemId": "cyphersystem",
+    "systemVersion": "3.0.0",
+    "coreVersion": "12.330",
+    "createdTime": 1676187645795,
+    "modifiedTime": 1723469519627,
+    "lastModifiedBy": "8a7UeBuE2Te4Qbf0",
+    "compendiumSource": "Item.uW4ltjAnmtr5hKRo",
+    "duplicateSource": null
+  },
+  "folder": null,
+  "sort": 0,
+  "_id": "OCFqeEjrogRbOEG2",
+  "_key": "!items!OCFqeEjrogRbOEG2"
+}

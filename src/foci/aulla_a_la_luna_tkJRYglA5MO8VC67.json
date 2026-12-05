@@ -1,0 +1,41 @@
+{
+  "name": "Aúlla a la luna",
+  "_id": "tkJRYglA5MO8VC67",
+  "folder": null,
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {},
+  "categories": [],
+  "_key": "!journal!tkJRYglA5MO8VC67",
+  "pages": [
+    {
+      "name": "Aúlla a la luna",
+      "type": "text",
+      "_id": "RU8Bkln1j9VHajNs",
+      "sort": 0,
+      "title": {
+        "show": true,
+        "level": 1
+      },
+      "image": {},
+      "text": {
+        "format": 1,
+        "content": "<p>@focus</p><p>@UUID[Compendium.drsc-es-compendio-foundry.cypher-journals.JournalEntry.HU5p27cbP2MeMvJY.JournalEntryPage.ptMRfzsAml7upEUf]{Aúlla a la luna}</p><p>Por breves períodos, te conviertes en una criatura temible y poderosa con problemas de control.</p><p>@ability @Compendium[drsc-es-compendio-foundry.abilities.8DXGUr433iXaVCSv] @tier 1</p><p>@ability @Compendium[drsc-es-compendio-foundry.abilities.wIOwT1tjGLMYzZAb] @tier 2</p><p>Elige uno de:</p><p>@ability @Compendium[drsc-es-compendio-foundry.abilities.NIePQkLH2DTVjZR2] @tier 3</p><p>@ability @Compendium[drsc-es-compendio-foundry.abilities.Ee8QC6fkRvD1yw6h] @tier 3</p><p>@ability @Compendium[drsc-es-compendio-foundry.abilities.wqzexDdZolWgxAza] @tier 4</p><p>@ability @Compendium[drsc-es-compendio-foundry.abilities.A9uQnidn6SKTNHJA] @tier 5</p><p>Elige uno de:</p><p>@ability @Compendium[drsc-es-compendio-foundry.abilities.58CLKxSLgaT6W6Cj] @tier 6</p><p>@ability @Compendium[drsc-es-compendio-foundry.abilities.85DCcEDqvz6A0LkD] @tier 6</p>",
+        "markdown": ""
+      },
+      "video": {
+        "controls": true,
+        "volume": 0.5
+      },
+      "src": null,
+      "system": {},
+      "ownership": {
+        "default": -1
+      },
+      "flags": {},
+      "_key": "!journal.pages!tkJRYglA5MO8VC67.RU8Bkln1j9VHajNs"
+    }
+  ]
+}

@@ -1,0 +1,41 @@
+{
+  "name": "Blande dos armas a la vez",
+  "_id": "oJJsKllVGlJVBEQC",
+  "folder": null,
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {},
+  "categories": [],
+  "_key": "!journal!oJJsKllVGlJVBEQC",
+  "pages": [
+    {
+      "name": "Blande dos armas a la vez",
+      "type": "text",
+      "_id": "Z4Gpcq0NcLrFtTPs",
+      "sort": 0,
+      "title": {
+        "show": true,
+        "level": 1
+      },
+      "image": {},
+      "text": {
+        "format": 1,
+        "content": "<p>@focus</p><p>@UUID[Compendium.drsc-es-compendio-foundry.cypher-journals.JournalEntry.HU5p27cbP2MeMvJY.JournalEntryPage.kwIGfs9MsIgzt5RB]{Blande dos armas a la vez}</p><p>Llevas el acero con las dos manos, listo para enfrentarte a cualquier enemigo.</p><p>@ability @Compendium[drsc-es-compendio-foundry.abilities.NHns9zqufRvB3Tnl] @tier 1</p><p>@ability @Compendium[drsc-es-compendio-foundry.abilities.Pu5XGGLI6cCp1EQd] @tier 2</p><p>@ability @Compendium[drsc-es-compendio-foundry.abilities.369RISHwqzRXkwEG] @tier 2</p><p>Elige uno de:</p><p>@ability @Compendium[drsc-es-compendio-foundry.abilities.q9nALxXrBv5ubXaT] @tier 3</p><p>@ability @Compendium[drsc-es-compendio-foundry.abilities.rOxKh1Z7J686a0nv] @tier 3</p><p>@ability @Compendium[drsc-es-compendio-foundry.abilities.gVOzzvxS6PPu8Ofy] @tier 4</p><p>@ability @Compendium[drsc-es-compendio-foundry.abilities.3uGYyiXUUSz952zQ] @tier 5</p><p>Elige uno de:</p><p>@ability @Compendium[drsc-es-compendio-foundry.abilities.p1UMG2hrng7mLFDv] @tier 6</p><p>@ability @Compendium[drsc-es-compendio-foundry.abilities.KDZeCZJxjCQzlTxA] @tier 6</p>",
+        "markdown": ""
+      },
+      "video": {
+        "controls": true,
+        "volume": 0.5
+      },
+      "src": null,
+      "system": {},
+      "ownership": {
+        "default": -1
+      },
+      "flags": {},
+      "_key": "!journal.pages!oJJsKllVGlJVBEQC.Z4Gpcq0NcLrFtTPs"
+    }
+  ]
+}

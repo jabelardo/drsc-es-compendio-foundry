@@ -1,0 +1,45 @@
+{
+  "type": "cypher",
+  "name": "Aliviador de carga mental",
+  "img": "systems/cyphersystem/icons/items/cypher.svg",
+  "system": {
+    "version": 2,
+    "description": "<p><strong>Nivel:</strong> 1d6 + 4</p><p><strong>Aspecto:</strong> Piedra antiestrés, bolígrafo, figurilla</p><p><strong>Efecto:</strong> Se encarga de parte de la carga mental del usuario durante el día siguiente, como hacer listas de la compra, organizar el calendario, gestionar proyectos, trabajar en hechizos y tomar decisiones. Durante ese tiempo, el usuario obtiene +1 a su Ventaja de Intelecto y +5 a su Reserva de Intelecto (+7 a su Reserva de Intelecto si el Cypher es de nivel 9 o superior).</p>",
+    "archived": false,
+    "favorite": false,
+    "basic": {
+      "level": "1d6 + 4",
+      "type": [
+        2,
+        1
+      ],
+      "identified": true
+    },
+    "settings": {
+      "general": {
+        "nameUnidentified": ""
+      }
+    }
+  },
+  "effects": [],
+  "folder": null,
+  "flags": {},
+  "_stats": {
+    "compendiumSource": null,
+    "duplicateSource": null,
+    "coreVersion": "12.331",
+    "systemId": "cyphersystem",
+    "systemVersion": "3.1.1",
+    "createdTime": 1728664733345,
+    "modifiedTime": 1728665543881,
+    "lastModifiedBy": "8a7UeBuE2Te4Qbf0"
+  },
+  "_id": "N7jvJX3fvr6VS7hv",
+  "sort": 3100000,
+  "ownership": {
+    "default": 0,
+    "Y5l4os2gH4UB8COB": 3,
+    "8a7UeBuE2Te4Qbf0": 3
+  },
+  "_key": "!items!N7jvJX3fvr6VS7hv"
+}

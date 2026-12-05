@@ -1,0 +1,169 @@
+{
+  "name": "Espectro (fantasía)",
+  "type": "npc",
+  "img": "modules/drsc-es-compendio-foundry/img/tokens/undead_ghost.webp",
+  "system": {
+    "version": 4,
+    "basic": {
+      "level": 2
+    },
+    "pools": {
+      "health": {
+        "value": 6,
+        "max": 6
+      }
+    },
+    "combat": {
+      "damage": 3,
+      "armor": 1
+    },
+    "description": "",
+    "notes": "<p>Cuando el espíritu de una criatura muerta no encuentra el camino al más allá, escapa del mismo o es invocado por un nigromante, puede convertirse en un espectro: un espíritu sin cuerpo de rabia y pérdida. Un espectro aparece como una figura sombría o brumosa que puede parecerse a la figura humanoide que una vez fue, aunque los espectros tienden a agruparse, lo que dificulta distinguirlos unos de otros. Los espectros suelen carecer de mente, consumidos por su condición. Sin embargo, en ocasiones, un espectro no muy avanzado aún recuerda su vida y puede responder a preguntas o tratar de localizar a sus seres queridos o enemigos. Un espectro puede incluso intentar terminar una tarea que empezó en vida. Pero con el tiempo, incluso la mente del espíritu más fuerte se erosiona sin sustancia física que la renueve, y se convierte en un monstruo de destrucción casi sin mente.</p><p><strong>Motivación:</strong> Destrucción</p><p><strong>Entorno:</strong> Casi en cualquier lugar, individualmente o en grupos de seis a diez</p><p><strong>Salud:</strong> 6</p><p><strong>Daño que inflige:</strong> 3 puntos</p><p><strong>Armadura:</strong> 1</p><p><strong>Movimiento:</strong> Corto en vuelo</p><p><strong>Ajustes:</strong> Nivel 5 para sigilo</p><p><strong>Combate:</strong> Un espectro ataca con su toque, que pudre la carne y drena la vida.</p><p>Un espectro puede volverse completamente insustancial. Después de hacerlo, la criatura no puede volver a cambiar de estado hasta su siguiente turno. Mientras es insustancial, no puede afectar ni ser afectado por nada (excepto por armas y ataques que afecten específicamente a criaturas no muertas o en fase), y puede atravesar materia sólida sin impedimentos, pero incluso simples barreras mágicas pueden mantenerlo a raya. Mientras sea parcialmente insustancial (su estado normal), un espectro puede afectar a otros y ser afectado por ellos con normalidad.</p><p>Un grupo de cinco espectros puede actuar como un enjambre, concentrándose en un objetivo para realizar una tirada de ataque como una única criatura de nivel 4 que inflige 5 puntos de daño.</p><p><strong>Interacción:</strong> La mayoría de los espectros gimen y chillan de rabia. Los pocos que conservan la razón pueden hablar con voz sepulcral e incluso negociar. Cualquier alianza con un espectro suele durar poco, ya que la criatura acaba olvidándose de sí misma y desciende de lleno a la rabia y al deseo de sembrar la destrucción.</p><p><strong>Uso:</strong> Los PJs son atacados mientras asisten a un entierro, o pasan cerca o acampan cerca de un cementerio. Otro enjambre de espectros aparece en un lugar donde un grupo anterior fue destruido (indicando que un nigromante los está invocando).</p><blockquote><p><strong>Intromisión del DJ:</strong> El espectro grita, invocando 1d6 espectros más del más allá.</p></blockquote>",
+    "settings": {
+      "general": {
+        "initiativeBonus": 0,
+        "hideArchive": false
+      },
+      "equipment": {
+        "ammo": {
+          "active": false
+        },
+        "attacks": {
+          "active": false
+        },
+        "armor": {
+          "active": false
+        },
+        "cyphers": {
+          "active": false,
+          "label": ""
+        },
+        "artifacts": {
+          "active": false,
+          "label": ""
+        },
+        "oddities": {
+          "active": false,
+          "label": ""
+        },
+        "materials": {
+          "active": false,
+          "label": ""
+        }
+      }
+    }
+  },
+  "prototypeToken": {
+    "name": "Espectro (fantasía)",
+    "displayName": 50,
+    "actorLink": false,
+    "texture": {
+      "src": "modules/drsc-es-compendio-foundry/img/tokens/undead_ghost.webp",
+      "scaleX": 1,
+      "scaleY": 1,
+      "offsetX": 0,
+      "offsetY": 0,
+      "rotation": 0,
+      "tint": "#ffffff",
+      "anchorX": 0.5,
+      "anchorY": 0.5,
+      "fit": "contain",
+      "alphaThreshold": 0.75
+    },
+    "width": 1,
+    "height": 1,
+    "lockRotation": false,
+    "rotation": 0,
+    "alpha": 1,
+    "disposition": -1,
+    "displayBars": 20,
+    "bar1": {
+      "attribute": "pools.health"
+    },
+    "bar2": {
+      "attribute": "basic.level"
+    },
+    "light": {
+      "alpha": 0.5,
+      "angle": 360,
+      "bright": 0,
+      "color": null,
+      "coloration": 1,
+      "dim": 0,
+      "attenuation": 0.5,
+      "luminosity": 0.5,
+      "saturation": 0,
+      "contrast": 0,
+      "shadows": 0,
+      "animation": {
+        "type": null,
+        "speed": 5,
+        "intensity": 5,
+        "reverse": false
+      },
+      "darkness": {
+        "min": 0,
+        "max": 1
+      },
+      "negative": false,
+      "priority": 0
+    },
+    "sight": {
+      "enabled": false,
+      "range": 0,
+      "angle": 360,
+      "visionMode": "basic",
+      "color": null,
+      "attenuation": 0.1,
+      "brightness": 0,
+      "saturation": 0,
+      "contrast": 0
+    },
+    "detectionModes": [],
+    "flags": {},
+    "randomImg": false,
+    "appendNumber": false,
+    "prependAdjective": false,
+    "hexagonalShape": 0,
+    "occludable": {
+      "radius": 0
+    },
+    "ring": {
+      "enabled": false,
+      "colors": {
+        "ring": null,
+        "background": null
+      },
+      "effects": 1,
+      "subject": {
+        "scale": 1,
+        "texture": null
+      }
+    }
+  },
+  "items": [],
+  "effects": [],
+  "ownership": {
+    "default": 0,
+    "yThCrv1jSfPXOC2U": 3
+  },
+  "flags": {
+    "core": {
+      "sourceId": "Actor.fvEVfX386Iyoc5y9"
+    }
+  },
+  "_stats": {
+    "systemId": "cyphersystem",
+    "systemVersion": "2.11.1",
+    "coreVersion": "12.331",
+    "createdTime": 1676288745521,
+    "modifiedTime": 1744894304435,
+    "lastModifiedBy": "8a7UeBuE2Te4Qbf0",
+    "compendiumSource": "Actor.fvEVfX386Iyoc5y9",
+    "duplicateSource": null
+  },
+  "folder": null,
+  "sort": 8800000,
+  "_id": "OGMt7t7Xoz2uk7iY",
+  "_key": "!actors!OGMt7t7Xoz2uk7iY"
+}

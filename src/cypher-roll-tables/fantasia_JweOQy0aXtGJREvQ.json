@@ -1,0 +1,23 @@
+{
+  "name": "Fantasía",
+  "sorting": "a",
+  "folder": null,
+  "type": "RollTable",
+  "_id": "JweOQy0aXtGJREvQ",
+  "sort": 200000,
+  "color": null,
+  "flags": {},
+  "_stats": {
+    "systemId": null,
+    "systemVersion": null,
+    "coreVersion": "12.330",
+    "createdTime": null,
+    "modifiedTime": 1725028596834,
+    "lastModifiedBy": "8a7UeBuE2Te4Qbf0",
+    "compendiumSource": null,
+    "duplicateSource": null
+  },
+  "description": "",
+  "_key": "!folders!JweOQy0aXtGJREvQ",
+  "img": null
+}

@@ -1,0 +1,44 @@
+{
+  "name": "Botella de bruja",
+  "type": "cypher",
+  "img": "systems/cyphersystem/icons/items/cypher.svg",
+  "system": {
+    "version": 2,
+    "description": "<p><strong>Nivel:</strong> 1d6 + 1</p><p><strong>Aspecto:</strong> Botella ornamentada con tapón llena de vino, agua de mar o alfileres y agujas.</p><p><strong>Efecto:</strong> Captura a una bruja (de un nivel igual al nivel del Cypher). Al entrar en la botella, la bruja sufre un daño igual al nivel del Cypher y queda atrapada hasta que alguien susurra su nombre en la boca de la botella y la libera.</p>",
+    "archived": false,
+    "favorite": false,
+    "basic": {
+      "level": "1d6+1",
+      "type": [
+        2,
+        1
+      ],
+      "identified": true
+    },
+    "settings": {
+      "general": {
+        "nameUnidentified": ""
+      }
+    }
+  },
+  "effects": [],
+  "flags": {},
+  "_stats": {
+    "systemId": "cyphersystem",
+    "systemVersion": "3.0.0",
+    "coreVersion": "12.330",
+    "createdTime": 1685280815257,
+    "modifiedTime": 1723474150551,
+    "lastModifiedBy": "8a7UeBuE2Te4Qbf0",
+    "compendiumSource": null,
+    "duplicateSource": null
+  },
+  "_id": "6hapVRH2KhWUjdJc",
+  "folder": null,
+  "sort": 0,
+  "ownership": {
+    "default": 0,
+    "yThCrv1jSfPXOC2U": 3
+  },
+  "_key": "!items!6hapVRH2KhWUjdJc"
+}

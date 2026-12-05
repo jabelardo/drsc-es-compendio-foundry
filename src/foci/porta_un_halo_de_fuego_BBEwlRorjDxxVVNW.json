@@ -1,0 +1,41 @@
+{
+  "name": "Porta un halo de fuego",
+  "_id": "BBEwlRorjDxxVVNW",
+  "folder": null,
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {},
+  "categories": [],
+  "_key": "!journal!BBEwlRorjDxxVVNW",
+  "pages": [
+    {
+      "name": "Porta un halo de fuego",
+      "type": "text",
+      "_id": "xPDmqrJg7w1PPhcD",
+      "sort": 0,
+      "title": {
+        "show": true,
+        "level": 1
+      },
+      "image": {},
+      "text": {
+        "format": 1,
+        "content": "<p>@focus</p><p>@UUID[Compendium.drsc-es-compendio-foundry.cypher-journals.JournalEntry.HU5p27cbP2MeMvJY.JournalEntryPage.5ndZnF567C5bVm7p]{Porta un halo de fuego}</p><p>Puedes envolver tu cuerpo en llamas, lo que te protege y daña a tus enemigos.</p><p>@ability @Compendium[drsc-es-compendio-foundry.abilities.AzMtxh562JfrPdKZ] @tier 1</p><p>@ability @Compendium[drsc-es-compendio-foundry.abilities.NJjAmyf9zhjRTNme] @tier 2</p><p>Elige uno de:</p><p>@ability @Compendium[drsc-es-compendio-foundry.abilities.TWqyBv9PEjwJKd1y] @tier 3</p><p>@ability @Compendium[drsc-es-compendio-foundry.abilities.srn53BB1da8Elh1t] @tier 3</p><p>@ability @Compendium[drsc-es-compendio-foundry.abilities.tJQmvEiYq2xBv4ZJ] @tier 4</p><p>@ability @Compendium[drsc-es-compendio-foundry.abilities.6fpCYtBDCfW6m1b0] @tier 5</p><p>Elige uno de:</p><p>@ability @Compendium[drsc-es-compendio-foundry.abilities.NVdx8QjmTP5eOjDh] @tier 6</p><p>@ability @Compendium[drsc-es-compendio-foundry.abilities.PLsz8IqWScZt0Ott] @tier 6</p>",
+        "markdown": ""
+      },
+      "video": {
+        "controls": true,
+        "volume": 0.5
+      },
+      "src": null,
+      "system": {},
+      "ownership": {
+        "default": -1
+      },
+      "flags": {},
+      "_key": "!journal.pages!BBEwlRorjDxxVVNW.xPDmqrJg7w1PPhcD"
+    }
+  ]
+}

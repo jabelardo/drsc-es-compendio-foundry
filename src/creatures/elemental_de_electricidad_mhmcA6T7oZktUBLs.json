@@ -1,0 +1,166 @@
+{
+  "name": "Elemental de electricidad",
+  "type": "npc",
+  "img": "modules/drsc-es-compendio-foundry/img/tokens/elemental_energy.webp",
+  "system": {
+    "version": 3,
+    "basic": {
+      "level": 4
+    },
+    "pools": {
+      "health": {
+        "value": 24,
+        "max": 24
+      }
+    },
+    "combat": {
+      "damage": 4,
+      "armor": 0
+    },
+    "description": "",
+    "notes": "<p>Los elementales de electricidad alternan entre una forma de energía humanoide de aspecto salvaje y una nube casi esférica de chispas que brillan intensamente. Surgen de forma espontánea cuando se producen sucesos sobrenaturales cerca de cables de alta tensión o subestaciones eléctricas, y su gran velocidad hace que a menudo hayan recorrido cientos de kilómetros antes de que nadie se dé cuenta de que han aparecido. Muy móviles y curiosos, causan daños allá donde van, sin querer o a propósito.</p><p><strong>Motivación:</strong> Explorar y electrocutar</p><p><strong>Entorno:</strong> Cualquier lugar al que la electricidad pueda llegar con facilidad</p><p><strong>Salud:</strong> 24</p><p><strong>Daño que inflige:</strong> 4 puntos</p><p><strong>Movimiento:</strong> Corto; muy largo mediante conducción eléctrica</p><p><strong>Ajustes:</strong> Nivel 5 para ataques y Defensa por Velocidad debido a su rapidez; nivel 2 para sigilo debido a su zumbido</p><p><strong>Combate:</strong> Un elemental de electricidad golpea dos veces por ronda con una extremidad, o dispara un rayo eléctrico contra un objetivo a corto alcance.</p><p>Como su acción, un elemental puede curarse hasta 4 puntos de salud drenando la energía de una máquina eléctrica, una criatura (como un robot), un Cypher manifiesto o un artefacto que toque. Un objeto drenado desciende un grado en el @UUID[Compendium.drsc-es-compendio-foundry.cypher-journals.JournalEntry.mgiS3RdzS6b5sIPJ.JournalEntryPage.Bp8D4zn2J0CsrqaP#situacion-especial:-atacar-objetos]{Registro de Daño de Objeto}. Un robot drenado sufre 4 puntos de daño. Un Cypher manifiesto drenado se consume por completo y queda inservible. Un artefacto drenado comprueba de inmediato si se agota (los artefactos con un agotamiento de \"—\" son inmunes a esta capacidad o tienen un agotamiento de 1 en 1d10 a estos efectos).</p><p>Un elemental de electricidad puede atravesar materiales conductores a velocidad máxima, ignorando los obstáculos y el terreno difícil. Un elemental de electricidad puede alimentar cualquier dispositivo eléctrico que funcione con corriente doméstica, pero le resulta incómodo y no le gusta hacerlo.</p><p><strong>Interacción:</strong> Los elementales de electricidad son bastante inteligentes, pero perciben y piensan mucho más deprisa que los humanos, así que enseguida se frustran con la comunicación \"lenta\". Se los puede invocar y controlar con magia, pero hay un 10% de probabilidades de que el elemental se libere del hechizo y ataque o huya.</p><p><strong>Uso:</strong> Las fluctuaciones de la red eléctrica por toda la ciudad pueden deberse a un elemental de electricidad errante. Algo ha hecho explotar todas las baterías de los automóviles a lo largo de una calle principal. Algo ruidoso se ha apoderado del taller del inventor excéntrico.</p>",
+    "settings": {
+      "general": {
+        "initiativeBonus": 0,
+        "hideArchive": false
+      },
+      "equipment": {
+        "ammo": {
+          "active": false
+        },
+        "attacks": {
+          "active": false
+        },
+        "armor": {
+          "active": false
+        },
+        "cyphers": {
+          "active": false,
+          "label": ""
+        },
+        "artifacts": {
+          "active": false,
+          "label": ""
+        },
+        "oddities": {
+          "active": false,
+          "label": ""
+        },
+        "materials": {
+          "active": false,
+          "label": ""
+        }
+      }
+    }
+  },
+  "prototypeToken": {
+    "name": "Elemental de electricidad",
+    "displayName": 0,
+    "actorLink": false,
+    "appendNumber": false,
+    "prependAdjective": false,
+    "width": 1,
+    "height": 1,
+    "texture": {
+      "src": "modules/drsc-es-compendio-foundry/img/tokens/elemental_energy.webp",
+      "anchorX": 0.5,
+      "anchorY": 0.5,
+      "offsetX": 0,
+      "offsetY": 0,
+      "fit": "contain",
+      "scaleX": 1,
+      "scaleY": 1,
+      "rotation": 0,
+      "tint": "#ffffff",
+      "alphaThreshold": 0.75
+    },
+    "hexagonalShape": 0,
+    "lockRotation": false,
+    "rotation": 0,
+    "alpha": 1,
+    "disposition": -1,
+    "displayBars": 0,
+    "bar1": {
+      "attribute": "pools.health"
+    },
+    "bar2": {
+      "attribute": "basic.level"
+    },
+    "light": {
+      "negative": false,
+      "priority": 0,
+      "alpha": 0.5,
+      "angle": 360,
+      "bright": 0,
+      "color": null,
+      "coloration": 1,
+      "dim": 0,
+      "attenuation": 0.5,
+      "luminosity": 0.5,
+      "saturation": 0,
+      "contrast": 0,
+      "shadows": 0,
+      "animation": {
+        "type": null,
+        "speed": 5,
+        "intensity": 5,
+        "reverse": false
+      },
+      "darkness": {
+        "min": 0,
+        "max": 1
+      }
+    },
+    "sight": {
+      "enabled": false,
+      "range": 0,
+      "angle": 360,
+      "visionMode": "basic",
+      "color": null,
+      "attenuation": 0.1,
+      "brightness": 0,
+      "saturation": 0,
+      "contrast": 0
+    },
+    "detectionModes": [],
+    "occludable": {
+      "radius": 0
+    },
+    "ring": {
+      "enabled": false,
+      "colors": {
+        "ring": null,
+        "background": null
+      },
+      "effects": 1,
+      "subject": {
+        "scale": 1,
+        "texture": null
+      }
+    },
+    "flags": {},
+    "randomImg": false
+  },
+  "items": [],
+  "effects": [],
+  "folder": null,
+  "ownership": {
+    "default": 0,
+    "Y5l4os2gH4UB8COB": 3,
+    "8a7UeBuE2Te4Qbf0": 3
+  },
+  "flags": {},
+  "_stats": {
+    "compendiumSource": null,
+    "duplicateSource": null,
+    "coreVersion": "12.331",
+    "systemId": "cyphersystem",
+    "systemVersion": "3.1.1",
+    "createdTime": 1728666566592,
+    "modifiedTime": 1744887224853,
+    "lastModifiedBy": "8a7UeBuE2Te4Qbf0"
+  },
+  "_id": "mhmcA6T7oZktUBLs",
+  "sort": 0,
+  "_key": "!actors!mhmcA6T7oZktUBLs"
+}

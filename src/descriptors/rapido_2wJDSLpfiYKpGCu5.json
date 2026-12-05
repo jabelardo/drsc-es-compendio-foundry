@@ -1,0 +1,41 @@
+{
+  "name": "Rápido",
+  "_id": "2wJDSLpfiYKpGCu5",
+  "folder": null,
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {},
+  "categories": [],
+  "_key": "!journal!2wJDSLpfiYKpGCu5",
+  "pages": [
+    {
+      "name": "Rápido",
+      "type": "text",
+      "_id": "xqAEqz5uW1GuoVWL",
+      "sort": 0,
+      "title": {
+        "show": true,
+        "level": 1
+      },
+      "image": {},
+      "text": {
+        "format": 1,
+        "content": "<p>@descriptor</p><p>@UUID[Compendium.drsc-es-compendio-foundry.cypher-journals.JournalEntry.6Ql7mKUBM7evgCNf.JournalEntryPage.sdqQwdTxpcefJ3Ki]{Rápido}</p><p>Eres rápido de reflejos. Como eres rápido, puedes realizar tareas más rápidamente que los demás. Pero no sólo eres rápido con los pies, sino también con las manos, y piensas y reaccionas con rapidez. Incluso hablas rápido.</p><p>Obtienes las siguientes características:</p><ul><li><p><strong>Energético:</strong> +2 a tu Reserva de Velocidad.</p></li><li><p><strong>Habilidad:</strong> Eres competente en correr.</p></li><li><p><strong>Rápido:</strong> Puedes moverte una corta distancia y seguir haciendo otra acción en la misma ronda, o puedes moverte una larga distancia como tu acción sin necesidad de hacer ningún tipo de tirada.</p></li><li><p><strong>Incapacidad:</strong> Eres un velocista, no un corredor de fondo. No tienes mucha resistencia. Las tiradas de Defensa por Vigor se ven obstaculizadas.</p></li><li><p><strong>Vínculo con la aventura inicial:</strong> De la siguiente lista, elige cómo te involucraste en la primera aventura.</p></li></ul><ol><li>Te has lanzado a salvar a uno de los otros PJs que estaba en apuros.</li><li>Uno de los otros PJs te reclutó por tus talentos únicos.</li><li>Eres impulsivo y te pareció una buena idea en ese momento.</li><li>Esta misión está relacionada con un objetivo personal propio.</li></ol><p>@speed +2</p>",
+        "markdown": ""
+      },
+      "video": {
+        "controls": true,
+        "volume": 0.5
+      },
+      "src": null,
+      "system": {},
+      "ownership": {
+        "default": -1
+      },
+      "flags": {},
+      "_key": "!journal.pages!2wJDSLpfiYKpGCu5.xqAEqz5uW1GuoVWL"
+    }
+  ]
+}

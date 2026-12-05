@@ -1,0 +1,165 @@
+{
+  "folder": null,
+  "name": "Zombi de IA",
+  "type": "npc",
+  "img": "modules/drsc-es-compendio-foundry/img/tokens/undead_oblivious.webp",
+  "system": {
+    "version": 3,
+    "basic": {
+      "level": 3
+    },
+    "pools": {
+      "health": {
+        "value": 12,
+        "max": 12
+      }
+    },
+    "combat": {
+      "damage": 3,
+      "armor": 0
+    },
+    "description": "",
+    "notes": "<p>Una inteligencia artificial que se instala de forma permanente en el <em>wetware</em> (en este caso, el cerebro) de un humano u otra criatura sapiente crea un zombi de IA. La IA sustituye la personalidad y las motivaciones de la persona y la convierte en una criatura tambaleante que sólo cumple las órdenes de la IA, incluso mientras su cuerpo se descompone y se cae a pedazos (aunque la mayoría siguen tambaleándose gracias a una inyección de nanobots reparadores).</p><p>Los zombis de IA se mueven por una única motivación sencilla implantada por la inteligencia artificial original, normalmente relacionada con destruir recursos antes de que puedan usarlos instancias de IA rivales. No son lo bastante inteligentes para dirigirse a sí mismos ni para resolver problemas fuera de ese objetivo, salvo que la IA tome el control directo y use a un zombi de IA concreto como \"terminal\" remoto desde el que actuar y observar el mundo.</p><p><strong>Motivación:</strong> Seguir los dictados de la IA que los creó o que los controla</p><p><strong>Entorno:</strong> Casi en cualquier parte, en grupos de cinco a siete, o en hordas de decenas a cientos</p><p><strong>Salud:</strong> 12</p><p><strong>Daño que inflige:</strong> 3 puntos</p><p><strong>Movimiento:</strong> Inmediato</p><p><strong>Ajustes:</strong> Nivel 2 para Defensa por Velocidad; nivel 7 para tareas de percepción</p><p><strong>Combate:</strong> Los zombis de IA siguen luchando, sin importar las probabilidades, normalmente atacando a mordiscos.</p><p>Cuando los zombis de IA atacan en grupos de cinco a siete individuos, pueden hacer una sola tirada de ataque contra un objetivo como una criatura de nivel 5, infligiendo 5 puntos de daño.</p><p>Los zombis de IA son difíciles de rematar, porque la nanotecnología autorreparadora cosida a su carne les restaura 1 punto de salud cada ronda. Si su salud se reduce a 0, hay un 50 % de probabilidades de que la nanotecnología siga funcionando en el turno del zombi y permita a la criatura volver a la vida con un estremecimiento, con la piel bullendo de minúsculos robots \"sanadores\". (Si un zombi de IA queda aislado de las señales de radio ambientales, no recupera salud cada ronda.)</p><p>Esa misma nanotecnología hace que los zombis de IA sean infecciosos. Sus mordiscos propagan una enfermedad de nivel 6 (o, en algunos casos, de nivel 8) causada por máquinas minúsculas, que hace descender al objetivo un grado en el @UUID[Compendium.drsc-es-compendio-foundry.cypher-journals.JournalEntry.mgiS3RdzS6b5sIPJ.JournalEntryPage.Bp8D4zn2J0CsrqaP#registro-de-dano]{registro de daño} cada día que falle una tirada de Defensa por Vigor. Los objetivos que mueren por este proceso se animan después como zombis de IA, obligados a servir a una instancia de IA.</p><p><strong>Interacción:</strong> Los zombis de IA a menudo sirven a alguna IA lejana y a veces pueden hablar con su voz. Pero si se le aísla de su fuente de inteligencia, el propio zombi se convierte en un monstruo que busca comida, más propenso a comerse a alguien que a representar a una mente artificial.</p><p><strong>Uso:</strong> A los personajes se les pide que recuperen suministros de un hangar de aviones abandonado; abandonado, claro, salvo por unos cuantos zombis de IA que siguen por allí.</p>",
+    "settings": {
+      "general": {
+        "initiativeBonus": 0,
+        "hideArchive": false
+      },
+      "equipment": {
+        "ammo": {
+          "active": false
+        },
+        "attacks": {
+          "active": false
+        },
+        "armor": {
+          "active": false
+        },
+        "cyphers": {
+          "active": false,
+          "label": ""
+        },
+        "artifacts": {
+          "active": false,
+          "label": ""
+        },
+        "oddities": {
+          "active": false,
+          "label": ""
+        },
+        "materials": {
+          "active": false,
+          "label": ""
+        }
+      }
+    }
+  },
+  "prototypeToken": {
+    "name": "Zombi de IA",
+    "displayName": 0,
+    "actorLink": false,
+    "appendNumber": false,
+    "prependAdjective": false,
+    "width": 1,
+    "height": 1,
+    "texture": {
+      "src": "modules/drsc-es-compendio-foundry/img/tokens/undead_oblivious.webp",
+      "anchorX": 0.5,
+      "anchorY": 0.5,
+      "offsetX": 0,
+      "offsetY": 0,
+      "fit": "contain",
+      "scaleX": 1,
+      "scaleY": 1,
+      "rotation": 0,
+      "tint": "#ffffff",
+      "alphaThreshold": 0.75
+    },
+    "hexagonalShape": 0,
+    "lockRotation": false,
+    "rotation": 0,
+    "alpha": 1,
+    "disposition": -1,
+    "displayBars": 0,
+    "bar1": {
+      "attribute": "pools.health"
+    },
+    "bar2": {
+      "attribute": "basic.level"
+    },
+    "light": {
+      "negative": false,
+      "priority": 0,
+      "alpha": 0.5,
+      "angle": 360,
+      "bright": 0,
+      "color": null,
+      "coloration": 1,
+      "dim": 0,
+      "attenuation": 0.5,
+      "luminosity": 0.5,
+      "saturation": 0,
+      "contrast": 0,
+      "shadows": 0,
+      "animation": {
+        "type": null,
+        "speed": 5,
+        "intensity": 5,
+        "reverse": false
+      },
+      "darkness": {
+        "min": 0,
+        "max": 1
+      }
+    },
+    "sight": {
+      "enabled": false,
+      "range": 0,
+      "angle": 360,
+      "visionMode": "basic",
+      "color": null,
+      "attenuation": 0.1,
+      "brightness": 0,
+      "saturation": 0,
+      "contrast": 0
+    },
+    "detectionModes": [],
+    "occludable": {
+      "radius": 0
+    },
+    "ring": {
+      "enabled": false,
+      "colors": {
+        "ring": null,
+        "background": null
+      },
+      "effects": 1,
+      "subject": {
+        "scale": 1,
+        "texture": null
+      }
+    },
+    "flags": {},
+    "randomImg": false
+  },
+  "items": [],
+  "effects": [],
+  "ownership": {
+    "default": 0,
+    "8a7UeBuE2Te4Qbf0": 3
+  },
+  "flags": {},
+  "_stats": {
+    "compendiumSource": null,
+    "duplicateSource": null,
+    "coreVersion": "12.331",
+    "systemId": "cyphersystem",
+    "systemVersion": "3.0.0",
+    "createdTime": 1725196119974,
+    "modifiedTime": 1744886316685,
+    "lastModifiedBy": "8a7UeBuE2Te4Qbf0"
+  },
+  "_id": "bnRphCGUcIw6hah2",
+  "sort": 600000,
+  "_key": "!actors!bnRphCGUcIw6hah2"
+}

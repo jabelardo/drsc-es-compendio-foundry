@@ -1,0 +1,63 @@
+{
+  "_id": "OmfjqEmmIbrWST5U",
+  "name": "Desviar la culpa",
+  "type": "ability",
+  "img": "systems/cyphersystem/icons/items/ability.svg",
+  "effects": [],
+  "folder": null,
+  "sort": 0,
+  "flags": {
+    "core": {
+      "sourceId": "Compendium.drsc-es-compendio-foundry.abilities.OmfjqEmmIbrWST5U"
+    }
+  },
+  "system": {
+    "version": 2,
+    "description": "<p>Usando tus ingeniosas palabras y tu conocimiento de los demás, puedes intentar alterar la narrativa para que un objetivo de hasta nivel 3 a corto alcance se vuelva inseguro de su convicción en un área simple, como su convicción de que acabas de robar una fruta de su puesto o su creencia de que nunca te ha conocido. Este efecto suele durar sólo el periodo de tiempo que pasas hablando, y quizás hasta un minuto más, antes de que el objetivo se dé cuenta de su error. Además de las opciones normales para usar Esfuerzo, puedes elegir usar Esfuerzo para aumentar el nivel del objetivo que puede ser afectado. Después, todas tus tareas de persuasión o de interacción social con el objetivo se ven obstaculizadas. Acción.</p>",
+    "archived": false,
+    "favorite": false,
+    "settings": {
+      "rollButton": {
+        "pool": "Pool",
+        "skill": "Practiced",
+        "assets": 0,
+        "effort1": 0,
+        "effort2": 0,
+        "effort3": 0,
+        "stepModifier": "eased",
+        "additionalSteps": 0,
+        "additionalCost": 0,
+        "damage": 0,
+        "damagePerLOE": 3,
+        "teen": "",
+        "bonus": 0,
+        "macroUuid": "",
+        "macroExecuteAsGM": false
+      },
+      "general": {
+        "sorting": "Ability",
+        "spellTier": "low",
+        "unmaskedForm": "Mask"
+      }
+    },
+    "basic": {
+      "cost": "2+",
+      "pool": "Intellect"
+    }
+  },
+  "ownership": {
+    "default": 0,
+    "k2TkElLx959B0lm5": 3
+  },
+  "_stats": {
+    "systemId": "cyphersystem",
+    "systemVersion": "2.0.0-a1",
+    "coreVersion": "12.328",
+    "createdTime": null,
+    "modifiedTime": 1664959721613,
+    "lastModifiedBy": "rLeavHPrdkq6xjNt",
+    "compendiumSource": "Compendium.drsc-es-compendio-foundry.abilities.OmfjqEmmIbrWST5U",
+    "duplicateSource": null
+  },
+  "_key": "!items!OmfjqEmmIbrWST5U"
+}

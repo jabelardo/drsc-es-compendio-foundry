@@ -1,0 +1,63 @@
+{
+  "_id": "3wZZC07ADxO3mImS",
+  "name": "Sugestión",
+  "type": "ability",
+  "img": "systems/cyphersystem/icons/items/ability.svg",
+  "effects": [],
+  "folder": null,
+  "sort": 0,
+  "flags": {
+    "core": {
+      "sourceId": "Compendium.drsc-es-compendio-foundry.abilities.3wZZC07ADxO3mImS"
+    }
+  },
+  "system": {
+    "version": 2,
+    "description": "<p>Sugestionas a una criatura para realizar una acción dentro del alcance inmediato. Si la acción es algo que el objetivo podría hacer normalmente de todos modos, sigue tu sugestión. Si la sugestión es algo que está fuera de la naturaleza del objetivo o de su deber expreso (como pedir a un guardia que deje pasar a un intruso), la sugestión falla. La criatura debe ser de nivel 2 o inferior. El efecto de tu sugestión dura hasta un minuto.</p><p>Además de las opciones normales para usar Esfuerzo, puedes elegir usar Esfuerzo para aumentar el nivel máximo del objetivo que puedes afectar en 1. Así, para afectar a un objetivo de nivel 5 (tres niveles por encima del límite normal), debes aplicar tres niveles de Esfuerzo.</p><p>Cuando los efectos de la capacidad terminan, la criatura recuerda haber seguido la sugestión, pero puede ser persuadida de que eligió hacerlo voluntariamente. Acción para iniciar.</p>",
+    "archived": false,
+    "favorite": false,
+    "settings": {
+      "rollButton": {
+        "pool": "Pool",
+        "skill": "Practiced",
+        "assets": 0,
+        "effort1": 0,
+        "effort2": 0,
+        "effort3": 0,
+        "stepModifier": "eased",
+        "additionalSteps": 0,
+        "additionalCost": 0,
+        "damage": 0,
+        "damagePerLOE": 3,
+        "teen": "",
+        "bonus": 0,
+        "macroUuid": "",
+        "macroExecuteAsGM": false
+      },
+      "general": {
+        "sorting": "Ability",
+        "spellTier": "low",
+        "unmaskedForm": "Mask"
+      }
+    },
+    "basic": {
+      "cost": "5+",
+      "pool": "Intellect"
+    }
+  },
+  "ownership": {
+    "default": 0,
+    "k2TkElLx959B0lm5": 3
+  },
+  "_stats": {
+    "systemId": "cyphersystem",
+    "systemVersion": "2.0.0-a1",
+    "coreVersion": "12.328",
+    "createdTime": null,
+    "modifiedTime": 1664959724959,
+    "lastModifiedBy": "rLeavHPrdkq6xjNt",
+    "compendiumSource": "Compendium.drsc-es-compendio-foundry.abilities.3wZZC07ADxO3mImS",
+    "duplicateSource": null
+  },
+  "_key": "!items!3wZZC07ADxO3mImS"
+}

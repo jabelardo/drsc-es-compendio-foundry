@@ -1,0 +1,68 @@
+{
+  "name": "Teletransporte corto",
+  "type": "ability",
+  "img": "systems/cyphersystem/icons/items/ability.svg",
+  "system": {
+    "version": 2,
+    "description": "<p>Te teletransportas instantáneamente a cualquier lugar situado a una corta distancia que puedas ver. Además de las opciones normales para usar Esfuerzo, puedes elegir usar Esfuerzo para aumentar tu alcance, teletransportarte a un lugar que no puedas ver o llevar a otras personas contigo. Cada corta distancia adicional cuesta un nivel de Esfuerzo. Teletransportarse a un destino que no puedes ver cuesta un nivel de Esfuerzo. Cada objetivo adicional que traigas contigo cuesta un nivel de Esfuerzo (debes tocar cualquier objetivo adicional). Estos niveles de Esfuerzo se cuentan por separado, por lo que teletransportarse una corta distancia adicional a un lugar que no puedes ver con un pasajero cuesta un total de tres niveles de Esfuerzo. Acción.</p><p>Si ya tienes @UUID[Compendium.drsc-es-compendio-foundry.abilities.Item.Ylv7iJNIhf2XGx4R]{Teletransporte corto} cuando seleccionas @UUID[Compendium.drsc-es-compendio-foundry.abilities.Item.vjjtKYSCnmSfaUGN]{Teletransporte medio} o @UUID[Compendium.drsc-es-compendio-foundry.abilities.Item.IN3VI2LxDyYGbqnN]{Teletransporte}, puedes sustituir @UUID[Compendium.drsc-es-compendio-foundry.abilities.Item.Ylv7iJNIhf2XGx4R]{Teletransporte corto} por otra capacidad de tipo de rango 4.</p>",
+    "archived": false,
+    "favorite": false,
+    "settings": {
+      "rollButton": {
+        "pool": "Pool",
+        "skill": "Practiced",
+        "assets": "0",
+        "effort1": "0",
+        "effort2": "0",
+        "effort3": "0",
+        "stepModifier": "eased",
+        "additionalSteps": 0,
+        "additionalCost": 0,
+        "damage": 0,
+        "damagePerLOE": 3,
+        "teen": "",
+        "bonus": 0,
+        "macroUuid": "",
+        "macroExecuteAsGM": false
+      },
+      "general": {
+        "sorting": "Ability",
+        "spellTier": "low",
+        "unmaskedForm": "Mask"
+      },
+      "linkedItems": {
+        "ability": "",
+        "attack": "",
+        "skill": ""
+      }
+    },
+    "basic": {
+      "cost": "4+",
+      "pool": "Intellect"
+    }
+  },
+  "effects": [],
+  "ownership": {
+    "default": 0,
+    "yThCrv1jSfPXOC2U": 3
+  },
+  "flags": {
+    "core": {
+      "sourceId": "Item.raT7bc01y8oYMKqf"
+    }
+  },
+  "_stats": {
+    "systemId": "cyphersystem",
+    "systemVersion": "2.5.0",
+    "coreVersion": "12.328",
+    "createdTime": 1681932582673,
+    "modifiedTime": 1681933940739,
+    "lastModifiedBy": "yThCrv1jSfPXOC2U",
+    "compendiumSource": "Item.raT7bc01y8oYMKqf",
+    "duplicateSource": null
+  },
+  "folder": null,
+  "sort": 0,
+  "_id": "Ylv7iJNIhf2XGx4R",
+  "_key": "!items!Ylv7iJNIhf2XGx4R"
+}

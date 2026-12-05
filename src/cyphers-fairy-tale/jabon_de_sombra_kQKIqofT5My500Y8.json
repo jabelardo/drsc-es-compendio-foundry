@@ -1,0 +1,44 @@
+{
+  "name": "Jabón de sombra",
+  "type": "cypher",
+  "img": "systems/cyphersystem/icons/items/cypher.svg",
+  "system": {
+    "version": 2,
+    "description": "<p><strong>Nivel:</strong> 4</p><p><strong>Aspecto:</strong> Pequeño trozo de jabón</p><p><strong>Efecto:</strong> Cuando se frota sobre tu sombra visible, hace que se separe de ti.</p><p>La sombra actúa como una criatura de nivel 4 bajo el control del usuario durante una hora (o hasta que no haya luz). La sombra es bidimensional e insustancial, y al escabullirse, ocultarse y evitar ser detectada, actúa como una criatura de nivel 7. Cuando el efecto termina, la sombra (normalmente) vuelve al usuario.</p><blockquote><p>Se sabe que las sombras desarrollan una mente propia. A veces, tras probar un poco de libertad, se niegan a volver.</p></blockquote>",
+    "archived": false,
+    "favorite": false,
+    "basic": {
+      "level": "4",
+      "type": [
+        2,
+        1
+      ],
+      "identified": true
+    },
+    "settings": {
+      "general": {
+        "nameUnidentified": ""
+      }
+    }
+  },
+  "effects": [],
+  "flags": {},
+  "_stats": {
+    "systemId": "cyphersystem",
+    "systemVersion": "3.0.0",
+    "coreVersion": "12.330",
+    "createdTime": 1685280184058,
+    "modifiedTime": 1723474152012,
+    "lastModifiedBy": "8a7UeBuE2Te4Qbf0",
+    "compendiumSource": null,
+    "duplicateSource": null
+  },
+  "_id": "kQKIqofT5My500Y8",
+  "folder": null,
+  "sort": 0,
+  "ownership": {
+    "default": 0,
+    "yThCrv1jSfPXOC2U": 3
+  },
+  "_key": "!items!kQKIqofT5My500Y8"
+}

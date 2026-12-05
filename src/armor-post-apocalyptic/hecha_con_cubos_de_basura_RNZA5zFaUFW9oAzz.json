@@ -1,0 +1,43 @@
+{
+  "folder": "jC99NBUkCPqwJiJo",
+  "name": "Hecha con cubos de basura",
+  "type": "armor",
+  "_id": "RNZA5zFaUFW9oAzz",
+  "img": "systems/cyphersystem/icons/items/armor.svg",
+  "system": {
+    "version": 2,
+    "description": "<p>Tipo variable.</p>",
+    "archived": false,
+    "favorite": false,
+    "basic": {
+      "type": "n/a",
+      "rating": 0,
+      "cost": 0,
+      "notes": ""
+    },
+    "settings": {
+      "general": {
+        "unmaskedForm": "Mask"
+      }
+    },
+    "active": true
+  },
+  "effects": [],
+  "sort": 0,
+  "ownership": {
+    "default": 0,
+    "8a7UeBuE2Te4Qbf0": 3
+  },
+  "flags": {},
+  "_stats": {
+    "compendiumSource": null,
+    "duplicateSource": null,
+    "coreVersion": "12.330",
+    "systemId": "cyphersystem",
+    "systemVersion": "3.0.0",
+    "createdTime": 1723559797088,
+    "modifiedTime": 1723559813696,
+    "lastModifiedBy": "8a7UeBuE2Te4Qbf0"
+  },
+  "_key": "!items!RNZA5zFaUFW9oAzz"
+}

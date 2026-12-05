@@ -1,0 +1,275 @@
+{
+  "name": "Virgilius el Hechicero",
+  "type": "npc",
+  "img": "modules/drsc-es-compendio-foundry/img/dominio-publico/creature_virgilius.webp",
+  "system": {
+    "version": 4,
+    "basic": {
+      "level": 7
+    },
+    "pools": {
+      "health": {
+        "value": 21,
+        "max": 21
+      }
+    },
+    "combat": {
+      "damage": 5,
+      "armor": 2
+    },
+    "description": "",
+    "notes": "<p>El más renombrado de todos los poetas hechiceros, Virgilius estudia y utiliza el poder de la palabra escrita para potenciar sus capacidades mágicas. Guarda un libro negro, que es la fuente de sus hechizos, y crea criaturas de cobre para protegerle y defenderle. Le encantan los desafíos, como las batallas de magos, y los busca.</p><p><strong>Combate:</strong> Puede usar las siguientes habilidades: animar, sangre a la piedra, encantar, pasaje sin fin.</p><p><strong>Interacción:</strong> Virgilius es rápido de mente, astuto y lleno de planes interesantes. Aquellos que le entretengan durante más de un instante pueden encontrar en él un aliado muy útil. Sin embargo, también le mueve la venganza, especialmente contra aquellos que intentan humillarle o avergonzarle públicamente.</p><p><strong>Uso:</strong> Los personajes entran en una batalla de ingenio o voluntad, sólo para descubrir que están compitiendo con Virgilius.</p><p><strong>Botín:</strong> Lleva un libro negro</p><blockquote><p><strong>Libro negro (artefacto):</strong> nivel 6; permite al usuario lanzar animar, sangre en piedra, encantar o paso interminable. Lanzar un hechizo del libro negro cuesta 2 puntos de Intelecto y es una acción.</p><p><strong>Agotamiento:</strong> 1 en 1d6</p></blockquote>",
+    "settings": {
+      "general": {
+        "initiativeBonus": 0,
+        "hideArchive": false
+      },
+      "equipment": {
+        "ammo": {
+          "active": false
+        },
+        "attacks": {
+          "active": false
+        },
+        "armor": {
+          "active": false
+        },
+        "cyphers": {
+          "active": false,
+          "label": ""
+        },
+        "artifacts": {
+          "active": true,
+          "label": ""
+        },
+        "oddities": {
+          "active": false,
+          "label": ""
+        },
+        "materials": {
+          "active": false,
+          "label": ""
+        }
+      }
+    }
+  },
+  "prototypeToken": {
+    "name": "Virgilius el Hechicero",
+    "displayName": 50,
+    "actorLink": true,
+    "texture": {
+      "src": "modules/drsc-es-compendio-foundry/img/dominio-publico/creature_virgilius.webp",
+      "scaleX": 1,
+      "scaleY": 1,
+      "offsetX": 0,
+      "offsetY": 0,
+      "rotation": 0,
+      "tint": "#ffffff",
+      "anchorX": 0.5,
+      "anchorY": 0.5,
+      "fit": "contain",
+      "alphaThreshold": 0.75
+    },
+    "width": 1,
+    "height": 1,
+    "lockRotation": false,
+    "rotation": 0,
+    "alpha": 1,
+    "disposition": -1,
+    "displayBars": 20,
+    "bar1": {
+      "attribute": "pools.health"
+    },
+    "bar2": {
+      "attribute": "basic.level"
+    },
+    "light": {
+      "alpha": 0.5,
+      "angle": 360,
+      "bright": 0,
+      "color": null,
+      "coloration": 1,
+      "dim": 0,
+      "attenuation": 0.5,
+      "luminosity": 0.5,
+      "saturation": 0,
+      "contrast": 0,
+      "shadows": 0,
+      "animation": {
+        "type": null,
+        "speed": 5,
+        "intensity": 5,
+        "reverse": false
+      },
+      "darkness": {
+        "min": 0,
+        "max": 1
+      },
+      "negative": false,
+      "priority": 0
+    },
+    "sight": {
+      "enabled": false,
+      "range": 0,
+      "angle": 360,
+      "visionMode": "basic",
+      "color": null,
+      "attenuation": 0.1,
+      "brightness": 0,
+      "saturation": 0,
+      "contrast": 0
+    },
+    "detectionModes": [],
+    "flags": {
+      "barbrawl": {
+        "resourceBars": {
+          "bar1": {
+            "order": 0,
+            "id": "bar1",
+            "attribute": "pools.health",
+            "mincolor": "#FF0000",
+            "maxcolor": "#80FF00",
+            "position": "bottom-inner",
+            "otherVisibility": 0,
+            "ownerVisibility": 50,
+            "gmVisibility": -1,
+            "hideFull": false,
+            "hideEmpty": false,
+            "hideCombat": false,
+            "hideNoCombat": false,
+            "indentLeft": null,
+            "indentRight": null,
+            "shareHeight": false,
+            "style": "user",
+            "label": "",
+            "invert": false,
+            "invertDirection": false,
+            "subdivisions": null,
+            "subdivisionsOwner": false,
+            "fgImage": "",
+            "bgImage": "",
+            "opacity": null
+          },
+          "bar2": {
+            "order": 1,
+            "id": "bar2",
+            "attribute": "basic.level",
+            "max": null,
+            "mincolor": "#000080",
+            "maxcolor": "#80B3FF",
+            "position": "top-inner",
+            "otherVisibility": 0,
+            "ownerVisibility": 50,
+            "gmVisibility": -1,
+            "hideFull": false,
+            "hideEmpty": false,
+            "hideCombat": false,
+            "hideNoCombat": false,
+            "indentLeft": null,
+            "indentRight": null,
+            "shareHeight": false,
+            "style": "user",
+            "label": "",
+            "invert": false,
+            "invertDirection": false,
+            "subdivisions": null,
+            "subdivisionsOwner": false,
+            "fgImage": "",
+            "bgImage": "",
+            "opacity": null
+          }
+        }
+      }
+    },
+    "randomImg": false,
+    "appendNumber": false,
+    "prependAdjective": false,
+    "hexagonalShape": 0,
+    "occludable": {
+      "radius": 0
+    },
+    "ring": {
+      "enabled": false,
+      "colors": {
+        "ring": null,
+        "background": null
+      },
+      "effects": 1,
+      "subject": {
+        "scale": 1,
+        "texture": null
+      }
+    }
+  },
+  "items": [
+    {
+      "name": "Libro negro",
+      "type": "artifact",
+      "img": "systems/cyphersystem/icons/items/artifact.svg",
+      "system": {
+        "version": 3,
+        "description": "<p>Nivel 6; permite al usuario lanzar animar, sangre en piedra, encantar o paso interminable. Lanzar un hechizo del libro negro cuesta 2 puntos de Intelecto y es una acción.</p>",
+        "archived": false,
+        "favorite": false,
+        "basic": {
+          "level": "6",
+          "depletion": "1 in [[/r d6]]",
+          "identified": true
+        },
+        "settings": {
+          "general": {
+            "nameUnidentified": ""
+          }
+        }
+      },
+      "effects": [],
+      "ownership": {
+        "default": 0,
+        "yThCrv1jSfPXOC2U": 3
+      },
+      "flags": {
+        "core": {
+          "sourceId": "Item.IAVYM2AcA4uwJRDK"
+        },
+        "cyphersystem": {
+          "tags": [],
+          "recursions": []
+        }
+      },
+      "_stats": {
+        "systemId": "cyphersystem",
+        "systemVersion": "2.11.1",
+        "coreVersion": "12.328",
+        "createdTime": 1685358924347,
+        "modifiedTime": 1701786650454,
+        "lastModifiedBy": "Uisw3qTuRNq96b4I",
+        "compendiumSource": "Item.IAVYM2AcA4uwJRDK",
+        "duplicateSource": null
+      },
+      "folder": null,
+      "sort": 0,
+      "_id": "S29Nxh0DbY3gheKl",
+      "_key": "!actors.items!4dIvoNg3PN9MC6Nl.S29Nxh0DbY3gheKl"
+    }
+  ],
+  "effects": [],
+  "flags": {},
+  "_stats": {
+    "systemId": "cyphersystem",
+    "systemVersion": "2.11.1",
+    "coreVersion": "12.331",
+    "createdTime": 1685355867062,
+    "modifiedTime": 1744893986330,
+    "lastModifiedBy": "8a7UeBuE2Te4Qbf0",
+    "compendiumSource": null,
+    "duplicateSource": null
+  },
+  "_id": "4dIvoNg3PN9MC6Nl",
+  "folder": null,
+  "sort": 3500000,
+  "ownership": {
+    "default": 0,
+    "yThCrv1jSfPXOC2U": 3
+  },
+  "_key": "!actors!4dIvoNg3PN9MC6Nl"
+}

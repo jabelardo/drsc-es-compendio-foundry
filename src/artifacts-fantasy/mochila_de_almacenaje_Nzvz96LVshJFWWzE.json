@@ -1,0 +1,60 @@
+{
+  "name": "Mochila de almacenaje",
+  "type": "artifact",
+  "img": "systems/cyphersystem/icons/items/artifact.svg",
+  "effects": [],
+  "flags": {
+    "core": {
+      "sourceId": "Compendium.drsc-es-compendio-foundry.artifacts-fantasy.gRxwWpcwPNPbj2Vk"
+    }
+  },
+  "system": {
+    "version": 2,
+    "description": "<p><strong>Nivel:</strong> 1d6 + 1</p><p><strong>Aspecto:</strong> Mochila o morral de cuero con múltiples bolsillos</p><p><strong>Efecto:</strong> La boca de esta mochila puede aflojarse para abrirse hasta 2 m [6 pies] de diámetro. Es más grande por dentro que por fuera y puede transportar hasta 226 kg [500 libras] o 0,3 m cúbicos [10 pies cúbicos]. La mochila pesa aproximadamente una décima parte de lo que contiene.</p><p><strong>Agotamiento:</strong> 1 en 1d100 (comprobar cada vez que se añade algo a la mochila; al agotarse, todos los objetos son expulsados de la mochila).</p>",
+    "archived": false,
+    "favorite": false,
+    "basic": {
+      "level": "1d6+1",
+      "depletion": "1 en [[/r 1d100 # Depletion roll]]",
+      "identified": true
+    },
+    "settings": {
+      "general": {
+        "nameUnidentified": ""
+      }
+    },
+    "rollButton": {
+      "pool": "Pool",
+      "skill": "Practiced",
+      "assets": 0,
+      "effort1": 0,
+      "effort2": 0,
+      "effort3": 0,
+      "stepModifier": "eased",
+      "additionalSteps": 0,
+      "additionalCost": 0,
+      "damage": 0,
+      "damagePerLOE": 3,
+      "teen": "",
+      "bonus": 0
+    }
+  },
+  "_stats": {
+    "systemId": "cyphersystem",
+    "systemVersion": "2.3.0",
+    "coreVersion": "12.328",
+    "createdTime": 1676367597897,
+    "modifiedTime": 1676451419022,
+    "lastModifiedBy": "yThCrv1jSfPXOC2U",
+    "compendiumSource": "Compendium.drsc-es-compendio-foundry.artifacts-fantasy.gRxwWpcwPNPbj2Vk",
+    "duplicateSource": null
+  },
+  "folder": null,
+  "sort": 0,
+  "ownership": {
+    "default": 0,
+    "yThCrv1jSfPXOC2U": 3
+  },
+  "_id": "Nzvz96LVshJFWWzE",
+  "_key": "!items!Nzvz96LVshJFWWzE"
+}

@@ -1,0 +1,63 @@
+{
+  "name": "Maximizar Cypher",
+  "type": "ability",
+  "img": "systems/cyphersystem/icons/items/ability.svg",
+  "system": {
+    "version": 2,
+    "description": "<p>Elige un Cypher sutil que lleves. Su nivel se convierte en el nivel máximo posible para ese Cypher. Por ejemplo, una @UUID[Compendium.drsc-es-compendio-foundry.cyphers.Item.zqv51NhAhlMBm2lG]{Ayuda a la meditación} tiene un rango de nivel de 1d6 + 2, por lo que maximizar ese Cypher cambia su nivel a 8. Sólo puedes tener un Cypher sutil maximizado a la vez. No puedes volver a usar esta capacidad hasta que hayas realizado un acción de recuperación de 10 horas. Capacitador.</p>",
+    "archived": false,
+    "favorite": false,
+    "settings": {
+      "rollButton": {
+        "pool": "Pool",
+        "skill": "Practiced",
+        "assets": "0",
+        "effort1": "0",
+        "effort2": "0",
+        "effort3": "0",
+        "stepModifier": "eased",
+        "additionalSteps": 0,
+        "additionalCost": 0,
+        "damage": 0,
+        "damagePerLOE": 3,
+        "teen": "",
+        "bonus": 0,
+        "macroUuid": "",
+        "macroExecuteAsGM": false
+      },
+      "general": {
+        "sorting": "Ability",
+        "spellTier": "low",
+        "unmaskedForm": "Mask"
+      }
+    },
+    "basic": {
+      "cost": "0",
+      "pool": "Pool"
+    }
+  },
+  "effects": [],
+  "ownership": {
+    "default": 0,
+    "yThCrv1jSfPXOC2U": 3
+  },
+  "flags": {
+    "core": {
+      "sourceId": "Item.U0YxVnru5q4hzgmH"
+    }
+  },
+  "_stats": {
+    "systemId": "cyphersystem",
+    "systemVersion": "2.3.0",
+    "coreVersion": "12.328",
+    "createdTime": 1676106554988,
+    "modifiedTime": 1676106572708,
+    "lastModifiedBy": "yThCrv1jSfPXOC2U",
+    "compendiumSource": "Item.U0YxVnru5q4hzgmH",
+    "duplicateSource": null
+  },
+  "folder": null,
+  "sort": 0,
+  "_id": "UNCbO4WGTB8ZubpZ",
+  "_key": "!items!UNCbO4WGTB8ZubpZ"
+}

@@ -1,0 +1,41 @@
+{
+  "name": "Tranquilo",
+  "_id": "UcT4lNj3NA4NHXrO",
+  "folder": null,
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {},
+  "categories": [],
+  "_key": "!journal!UcT4lNj3NA4NHXrO",
+  "pages": [
+    {
+      "name": "Tranquilo",
+      "type": "text",
+      "_id": "GHQgSXcmYcVhx5zN",
+      "sort": 0,
+      "title": {
+        "show": true,
+        "level": 1
+      },
+      "image": {},
+      "text": {
+        "format": 1,
+        "content": "<p>@descriptor</p><p>@UUID[Compendium.drsc-es-compendio-foundry.cypher-journals.JournalEntry.6Ql7mKUBM7evgCNf.JournalEntryPage.fTQvNTOwnMBn5n1P]{Tranquilo}</p><p>Has pasado la mayor parte de tu vida en actividades sedentarias -libros, películas, pasatiempos, etc.- más que activas. Eres muy versado en todo tipo de actividades académicas o intelectuales, pero nada físico. No eres necesariamente débil o endeble (aunque es un buen calificativo para los personajes de edad avanzada), pero no tienes experiencia en actividades más físicas.</p><blockquote><p>Tranquilo es un gran descriptor para los personajes que nunca pretendieron tener aventuras, pero que fueron empujados a ellas, un cliché que ocurre a menudo en los juegos modernos y particularmente en los juegos de horror.</p></blockquote><p>Obtienes las siguientes características:</p><ul><li><p><strong>Conocedor de los libros:</strong> +2 a tu Reserva de Intelecto.</p></li><li><p><strong>Habilidades:</strong> Eres competente en cuatro habilidades no físicas a tu elección.</p></li><li><p><strong>Trivia:</strong> Puedes aportar un hecho al azar pertinente a la situación actual cuando lo desees. Siempre se trata de un hecho, no de conjeturas o suposiciones, y debe ser algo que lógicamente hayas podido leer o ver en el pasado. Puedes hacer esto una vez, aunque la habilidad se renueva cada vez que haces una Tirada de Recuperación.</p></li><li><p><strong>Incapacidad:</strong> No eres un luchador. Todos los ataques físicos se ven obstaculizados.</p></li><li><p><strong>Incapacidad:</strong> No eres del tipo de personas que se mueven al aire libre. Todas las tareas de escalar, correr, saltar y natación se ven obstaculizadas.</p></li><li><p><strong>Vínculo con la aventura inicial:</strong> De la siguiente lista, elige cómo te involucraste en la primera aventura.</p></li></ul><ol><li>Has leído sobre la situación actual en algún sitio y has decidido comprobarlo por ti mismo.</li><li>Estabas en el lugar correcto (¿equivocado?) en el momento correcto (¿equivocado?).</li><li>Mientras evitabas una situación totalmente diferente, te metiste en tu situación actual.</li><li>Uno de los otros PJs te arrastró a ello.</li></ol><p>@intellect +2</p>",
+        "markdown": ""
+      },
+      "video": {
+        "controls": true,
+        "volume": 0.5
+      },
+      "src": null,
+      "system": {},
+      "ownership": {
+        "default": -1
+      },
+      "flags": {},
+      "_key": "!journal.pages!UcT4lNj3NA4NHXrO.GHQgSXcmYcVhx5zN"
+    }
+  ]
+}

@@ -1,0 +1,41 @@
+{
+  "name": "Regulador de probabilidad",
+  "type": "artifact",
+  "img": "systems/cyphersystem/icons/items/artifact.svg",
+  "system": {
+    "version": 2,
+    "description": "<p><strong>Nivel:</strong> 1d6 + 4</p><p><strong>Aspecto:</strong> Sólido matemáticamente perfecto del tamaño de un puño de anchura constante de material desconocido</p><p><strong>Efecto:</strong> En tareas que usualmente son aleatorias, el usuario ejerce cierto nivel de control. Al coger una carta, tirar un dado, elegir un número o realizar una acción en la que la habilidad usualmente no es relevante, el usuario intenta una tarea de Intelecto cuya dificultad viene determinada por lo improbable que sea elegir correctamente, siempre que sea posible, aunque sea improbable. Lanzar una moneda al 50% tiene una dificultad de 1, mientras que elegir una serie de números con una probabilidad de 1 entre 300.000.000 tiene una dificultad de 10. Si tiene éxito, consigue el resultado deseado.</p><p><strong>Agotamiento:</strong> 1 × dificultad de la tarea en 1d20</p>",
+    "archived": false,
+    "favorite": false,
+    "basic": {
+      "level": "1d6+4",
+      "depletion": "1 × task difficulty en [[/r d20]]",
+      "identified": true
+    },
+    "settings": {
+      "general": {
+        "nameUnidentified": ""
+      }
+    }
+  },
+  "effects": [],
+  "flags": {},
+  "_stats": {
+    "systemId": "cyphersystem",
+    "systemVersion": "2.3.0",
+    "coreVersion": "12.328",
+    "createdTime": 1676817955486,
+    "modifiedTime": 1676818571515,
+    "lastModifiedBy": "yThCrv1jSfPXOC2U",
+    "compendiumSource": null,
+    "duplicateSource": null
+  },
+  "_id": "5XCj6uCF3rPYnVvb",
+  "folder": null,
+  "sort": 0,
+  "ownership": {
+    "default": 0,
+    "yThCrv1jSfPXOC2U": 3
+  },
+  "_key": "!items!5XCj6uCF3rPYnVvb"
+}

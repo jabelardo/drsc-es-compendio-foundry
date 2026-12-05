@@ -1,0 +1,60 @@
+{
+  "name": "Libro de hechizos de invocación elemental",
+  "type": "artifact",
+  "img": "systems/cyphersystem/icons/items/artifact.svg",
+  "effects": [],
+  "flags": {
+    "core": {
+      "sourceId": "Compendium.drsc-es-compendio-foundry.artifacts-fantasy.1RNbFGuopzVdoiLx"
+    }
+  },
+  "system": {
+    "version": 2,
+    "description": "<p><strong>Nivel:</strong> 1d6 + 1</p><p><strong>Aspecto:</strong> Tomo pesado lleno de páginas de runas de hechizos</p><p><strong>Efecto:</strong> Cuando el usuario conjura desde el libro de hechizos y tiene éxito en una tarea de Intelecto de nivel 3, puede invocar un elemental de un tipo específico descrito en el libro (tierra, fuego, espina o algún otro tipo). El elemental aparece y cumple las órdenes del invocador durante una hora, a menos que rompa el geas creado por el libro.</p><p><strong>Agotamiento:</strong> 1-3 en 1d20</p>",
+    "archived": false,
+    "favorite": false,
+    "basic": {
+      "level": "1d6+1",
+      "depletion": "1–3 en [[/r 1d20 # Depletion roll]]",
+      "identified": true
+    },
+    "settings": {
+      "general": {
+        "nameUnidentified": ""
+      }
+    },
+    "rollButton": {
+      "pool": "Pool",
+      "skill": "Practiced",
+      "assets": 0,
+      "effort1": 0,
+      "effort2": 0,
+      "effort3": 0,
+      "stepModifier": "eased",
+      "additionalSteps": 0,
+      "additionalCost": 0,
+      "damage": 0,
+      "damagePerLOE": 3,
+      "teen": "",
+      "bonus": 0
+    }
+  },
+  "_stats": {
+    "systemId": "cyphersystem",
+    "systemVersion": "2.3.0",
+    "coreVersion": "12.328",
+    "createdTime": 1676367597881,
+    "modifiedTime": 1676451419112,
+    "lastModifiedBy": "yThCrv1jSfPXOC2U",
+    "compendiumSource": "Compendium.drsc-es-compendio-foundry.artifacts-fantasy.1RNbFGuopzVdoiLx",
+    "duplicateSource": null
+  },
+  "folder": null,
+  "sort": 0,
+  "ownership": {
+    "default": 0,
+    "yThCrv1jSfPXOC2U": 3
+  },
+  "_id": "xwhdcUHIKt8HfkbT",
+  "_key": "!items!xwhdcUHIKt8HfkbT"
+}

@@ -1,0 +1,59 @@
+{
+  "folder": "r1Yqf1Hl0mNLRhUG",
+  "name": "Zarcillos en lugar de piernas o pies",
+  "type": "ability",
+  "_id": "vHqMuOh7mB58o9eP",
+  "img": "systems/cyphersystem/icons/items/ability.svg",
+  "system": {
+    "version": 2,
+    "description": "<p>Tus piernas o tus pies son zarcillos de 2 m [6 pies] de largo (o sólo una pierna o un pie es un zarcillo, si lo prefieres). Puedes seguir caminando y moviéndote con normalidad, y tienes un recurso en todas las tareas de agarrar o luchar cuerpo a cuerpo. Los zarcillos son lo bastante prensiles para agarrar objetos grandes. Tira también en la tabla de @UUID[Compendium.drsc-es-compendio-foundry.cypher-journals.JournalEntry.AZ8fCQfABo24O0Mj.JournalEntryPage.cQPBmXQh4PvWSqww#mutaciones-beneficiosas]{mutaciones beneficiosas}. Capacitador.</p>",
+    "archived": false,
+    "favorite": false,
+    "settings": {
+      "rollButton": {
+        "pool": "Pool",
+        "skill": "Practiced",
+        "assets": "0",
+        "effort1": "0",
+        "effort2": "0",
+        "effort3": "0",
+        "stepModifier": "eased",
+        "additionalSteps": 0,
+        "additionalCost": 0,
+        "damage": 0,
+        "damagePerLOE": 3,
+        "teen": "",
+        "bonus": 0,
+        "macroUuid": "",
+        "macroExecuteAsGM": false
+      },
+      "general": {
+        "sorting": "Ability",
+        "spellTier": "low",
+        "unmaskedForm": "Mask"
+      }
+    },
+    "basic": {
+      "cost": "0",
+      "pool": "Pool"
+    }
+  },
+  "effects": [],
+  "flags": {},
+  "_stats": {
+    "compendiumSource": null,
+    "duplicateSource": null,
+    "coreVersion": "12.330",
+    "systemId": "cyphersystem",
+    "systemVersion": "3.0.0",
+    "createdTime": 1722182055909,
+    "modifiedTime": 1722182055909,
+    "lastModifiedBy": "8a7UeBuE2Te4Qbf0"
+  },
+  "sort": 0,
+  "ownership": {
+    "default": 0,
+    "8a7UeBuE2Te4Qbf0": 3
+  },
+  "_key": "!items!vHqMuOh7mB58o9eP"
+}

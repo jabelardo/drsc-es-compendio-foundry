@@ -1,0 +1,60 @@
+{
+  "name": "Armadura fantasmal",
+  "type": "artifact",
+  "img": "systems/cyphersystem/icons/items/artifact.svg",
+  "effects": [],
+  "flags": {
+    "core": {
+      "sourceId": "Compendium.drsc-es-compendio-foundry.artifacts-fantasy.Eoi3d0re7ovRVxW7"
+    }
+  },
+  "system": {
+    "version": 2,
+    "description": "<p><strong>Nivel:</strong> 1d6 + 3</p><p><strong>Aspecto:</strong> Traje completo de armadura ligera, media o pesada.</p><p><strong>Efecto:</strong> Esta armadura está cuidadosamente elaborada y reforzada con magia para ser más fuerte y protectora que las armaduras típicas. Es una armadura según su tipo (ligera, media o pesada), pero otorga un +1 de Armadura adicional a lo que proporcionaría normalmente. Por ejemplo, la cota de malla es una armadura media (2 de Armadura), por lo que la cota de malla fantasmal proporciona 3 de Armadura.</p><p>Cuando se activa, la armadura convierte aleatoriamente al portador en fantasmal e inmaterial durante diez minutos (o durante una hora si el artefacto es de nivel 9 o superior), lo que obstaculiza los ataques al portador en dos grados sin obstaculizar ninguna de las capacidades del personaje. Las armas o ataques multidimensionales especiales (como las capacidades destinadas a dañar a los fantasmas) ignoran esta defensa.</p><p><strong>Agotamiento:</strong> 1 en 1d10 (para la capacidades de defensa fantasmal, pero tras el agotamiento, el traje sigue funcionando como una armadura normal y proporciona su valor de Armadura completo).</p><p>Para determinar al azar el tipo de armadura fantasmal, consulta @UUID[Compendium.drsc-es-compendio-foundry.cypher-journals.JournalEntry.cTUDJ0NHtBbsccEs.JournalEntryPage.yjABF9WG0JASOifr#descripciones-de-armas-de-fantasia]{Descripciones de armas de fantasía}.</p>",
+    "archived": false,
+    "favorite": false,
+    "basic": {
+      "level": "1d6+3",
+      "depletion": "1 en [[/r 1d10 # Depletion roll]]",
+      "identified": true
+    },
+    "settings": {
+      "general": {
+        "nameUnidentified": ""
+      }
+    },
+    "rollButton": {
+      "pool": "Pool",
+      "skill": "Practiced",
+      "assets": 0,
+      "effort1": 0,
+      "effort2": 0,
+      "effort3": 0,
+      "stepModifier": "eased",
+      "additionalSteps": 0,
+      "additionalCost": 0,
+      "damage": 0,
+      "damagePerLOE": 3,
+      "teen": "",
+      "bonus": 0
+    }
+  },
+  "_stats": {
+    "systemId": "cyphersystem",
+    "systemVersion": "2.3.0",
+    "coreVersion": "12.328",
+    "createdTime": 1676367597888,
+    "modifiedTime": 1676451418968,
+    "lastModifiedBy": "yThCrv1jSfPXOC2U",
+    "compendiumSource": "Compendium.drsc-es-compendio-foundry.artifacts-fantasy.Eoi3d0re7ovRVxW7",
+    "duplicateSource": null
+  },
+  "folder": null,
+  "sort": 0,
+  "ownership": {
+    "default": 0,
+    "yThCrv1jSfPXOC2U": 3
+  },
+  "_id": "ET3xyPetsqLloWL9",
+  "_key": "!items!ET3xyPetsqLloWL9"
+}

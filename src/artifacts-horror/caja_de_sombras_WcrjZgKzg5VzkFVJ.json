@@ -1,0 +1,56 @@
+{
+  "name": "Caja de sombras",
+  "type": "artifact",
+  "img": "systems/cyphersystem/icons/items/artifact.svg",
+  "effects": [],
+  "folder": null,
+  "sort": 0,
+  "flags": {},
+  "_id": "WcrjZgKzg5VzkFVJ",
+  "system": {
+    "version": 2,
+    "description": "<p><strong>Nivel:</strong> 7</p><p><strong>Aspecto:</strong> Caja de madera y metal negro, de unos 30 por 18 por 8 cm [12 por 7 por 3 pulgadas], con una tapa con bisagras y un cierre</p><p><strong>Efecto:</strong> Cuando la caja se abre, salen sombras. Estas sombras se unen en una forma que representa mejor un miedo profundo en el subconsciente de la persona que abrió la caja. El abridor debe hacer una tirada de Defensa por Intelecto para dominar a la cosa de sombras, que entonces actúa como una criatura de nivel 7 bajo su control durante cinco rondas antes de desvanecerse. Si la tirada falla, la criatura ataca al abridor y a cualquiera que esté cerca. Para empeorar las cosas, el abridor pasa la primera ronda congelado por el terror, sin hacer nada.</p><p><strong>Agotamiento:</strong> 1-2 en 1d6</p>",
+    "archived": false,
+    "favorite": false,
+    "basic": {
+      "level": "7",
+      "depletion": "1–2 en [[/r 1d6]]",
+      "identified": true
+    },
+    "settings": {
+      "general": {
+        "nameUnidentified": ""
+      }
+    },
+    "rollButton": {
+      "pool": "Pool",
+      "skill": "Practiced",
+      "assets": 0,
+      "effort1": 0,
+      "effort2": 0,
+      "effort3": 0,
+      "stepModifier": "eased",
+      "additionalSteps": 0,
+      "additionalCost": 0,
+      "damage": 0,
+      "damagePerLOE": 3,
+      "teen": "",
+      "bonus": 0
+    }
+  },
+  "ownership": {
+    "default": 0,
+    "k2TkElLx959B0lm5": 3
+  },
+  "_stats": {
+    "systemId": "cyphersystem",
+    "systemVersion": "2.0.0-a1",
+    "coreVersion": "12.328",
+    "createdTime": null,
+    "modifiedTime": 1664959727565,
+    "lastModifiedBy": "rLeavHPrdkq6xjNt",
+    "compendiumSource": null,
+    "duplicateSource": null
+  },
+  "_key": "!items!WcrjZgKzg5VzkFVJ"
+}

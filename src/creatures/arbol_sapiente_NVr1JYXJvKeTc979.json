@@ -1,0 +1,169 @@
+{
+  "name": "Árbol sapiente",
+  "type": "npc",
+  "img": "modules/drsc-es-compendio-foundry/img/tokens/plant.webp",
+  "system": {
+    "version": 4,
+    "basic": {
+      "level": 3
+    },
+    "pools": {
+      "health": {
+        "value": 16,
+        "max": 16
+      }
+    },
+    "combat": {
+      "damage": 4,
+      "armor": 3
+    },
+    "description": "",
+    "notes": "<p>Guardianes del bosque, los árboles sapientes permanecen eternamente vigilantes, a menudo en las afueras de su arboleda o bosque para mantener alejados a quienes podrían intentar hacerles daño a ellos o a otros árboles normales. Parecen árboles normales hasta que revelan su verdadera naturaleza, con extremidades en forma de ramas y caras en la corteza del tronco. No siempre se mueven, pero con esfuerzo pueden desarraigarse y caminar. Sin embargo, suelen hacerlo sólo cuando nadie está mirando. El origen y carácter de los árboles sapientes varía; pueden ser árboles encantados poseídos por espíritus, árboles animados por hechizos mágicos o antiguos seres míticos. Algunos son pacíficos y nobles, pero otros son de hecho malvados y crueles.</p><p><strong>Motivación:</strong> Defensa</p><p><strong>Entorno:</strong> Se encuentran en arboledas o bosquecillos de cinco a veinte ejemplares.</p><p><strong>Salud:</strong> 16</p><p><strong>Daño que inflige:</strong> 4 puntos</p><p><strong>Armadura:</strong> 3</p><p><strong>Movimiento:</strong> Corto</p><p><strong>Ajustes:</strong> Nivel 4 para iniciativa; nivel 2 para Defensa por Velocidad debido al tamaño.</p><p><strong>Combate:</strong> Cuando un árbol sapiente ataca, suele hacerlo por sorpresa, ya que al principio parece un árbol normal. Si un personaje a punto de ser atacado falla una tirada de Defensa por Intelecto, no percibe el ataque a tiempo y el ataque del árbol se alivia.</p><p>Si un árbol golpea en combate con una de sus ramas-brazo, puede elegir agarrar al enemigo (en lugar de infligirle daño) y lanzarlo a una distancia inmediata, infligiendo 2 puntos de daño ambiental si golpea el suelo u otro objeto sólido. Si son lanzados contra otra criatura, esa segunda criatura debe realizar una tirada de Defensa por Velocidad con éxito o también recibirá este daño.</p><p>A veces, un árbol sapiente que da frutos lanzará sus frutos a corto alcance, infligiendo 4 puntos de daño.</p><p><strong>Interacción:</strong> Los árboles sapientes suelen ser poco amistosos y estar indignados hacia la vida animal. Son temerosos y asumen que cualquier criatura que no sea nativa de su bosque es una amenaza. Es probable que ataquen primero antes que hablar, aunque pueden hablar con elocuencia, aunque a veces lentamente.</p><p><strong>Uso:</strong> Estos árboles pueblan los bosques mágicos. Pueden utilizarse para sorprender a los personajes con un ataque desde una dirección inesperada.</p><blockquote><p><strong>Intromisión del DJ:</strong> El árbol agarra al personaje y lo sujeta, sacudiéndolo. Sufre 4 puntos de daño cada ronda y no puede hacer nada más que intentar escapar (la tarea se ve obstaculiza en dos grados debido a las sacudidas).</p></blockquote>",
+    "settings": {
+      "general": {
+        "initiativeBonus": 0,
+        "hideArchive": false
+      },
+      "equipment": {
+        "ammo": {
+          "active": false
+        },
+        "attacks": {
+          "active": false
+        },
+        "armor": {
+          "active": false
+        },
+        "cyphers": {
+          "active": false,
+          "label": ""
+        },
+        "artifacts": {
+          "active": false,
+          "label": ""
+        },
+        "oddities": {
+          "active": false,
+          "label": ""
+        },
+        "materials": {
+          "active": false,
+          "label": ""
+        }
+      }
+    }
+  },
+  "prototypeToken": {
+    "name": "Árbol sapiente",
+    "displayName": 50,
+    "actorLink": false,
+    "texture": {
+      "src": "modules/drsc-es-compendio-foundry/img/tokens/plant.webp",
+      "scaleX": 1,
+      "scaleY": 1,
+      "offsetX": 0,
+      "offsetY": 0,
+      "rotation": 0,
+      "tint": "#ffffff",
+      "anchorX": 0.5,
+      "anchorY": 0.5,
+      "fit": "contain",
+      "alphaThreshold": 0.75
+    },
+    "width": 1,
+    "height": 1,
+    "lockRotation": false,
+    "rotation": 0,
+    "alpha": 1,
+    "disposition": -1,
+    "displayBars": 20,
+    "bar1": {
+      "attribute": "pools.health"
+    },
+    "bar2": {
+      "attribute": "basic.level"
+    },
+    "light": {
+      "alpha": 0.5,
+      "angle": 360,
+      "bright": 0,
+      "color": null,
+      "coloration": 1,
+      "dim": 0,
+      "attenuation": 0.5,
+      "luminosity": 0.5,
+      "saturation": 0,
+      "contrast": 0,
+      "shadows": 0,
+      "animation": {
+        "type": null,
+        "speed": 5,
+        "intensity": 5,
+        "reverse": false
+      },
+      "darkness": {
+        "min": 0,
+        "max": 1
+      },
+      "negative": false,
+      "priority": 0
+    },
+    "sight": {
+      "enabled": false,
+      "range": 0,
+      "angle": 360,
+      "visionMode": "basic",
+      "color": null,
+      "attenuation": 0.1,
+      "brightness": 0,
+      "saturation": 0,
+      "contrast": 0
+    },
+    "detectionModes": [],
+    "flags": {},
+    "randomImg": false,
+    "appendNumber": false,
+    "prependAdjective": false,
+    "hexagonalShape": 0,
+    "occludable": {
+      "radius": 0
+    },
+    "ring": {
+      "enabled": false,
+      "colors": {
+        "ring": null,
+        "background": null
+      },
+      "effects": 1,
+      "subject": {
+        "scale": 1,
+        "texture": null
+      }
+    }
+  },
+  "items": [],
+  "effects": [],
+  "ownership": {
+    "default": 0,
+    "yThCrv1jSfPXOC2U": 3
+  },
+  "flags": {
+    "core": {
+      "sourceId": "Actor.C50nYHLJQS5JpWqu"
+    }
+  },
+  "_stats": {
+    "systemId": "cyphersystem",
+    "systemVersion": "2.11.1",
+    "coreVersion": "12.331",
+    "createdTime": 1676287609684,
+    "modifiedTime": 1744893499463,
+    "lastModifiedBy": "8a7UeBuE2Te4Qbf0",
+    "compendiumSource": "Actor.C50nYHLJQS5JpWqu",
+    "duplicateSource": null
+  },
+  "folder": null,
+  "sort": 8600000,
+  "_id": "NVr1JYXJvKeTc979",
+  "_key": "!actors!NVr1JYXJvKeTc979"
+}

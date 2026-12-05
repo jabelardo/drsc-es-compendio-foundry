@@ -1,0 +1,172 @@
+{
+  "_id": "PlHlqDlwByGRX8T3",
+  "name": "Araña gigante",
+  "type": "npc",
+  "img": "modules/drsc-es-compendio-foundry/img/tokens/vermin_spider.webp",
+  "items": [],
+  "effects": [],
+  "folder": null,
+  "sort": 9700000,
+  "flags": {},
+  "system": {
+    "version": 4,
+    "basic": {
+      "level": 3
+    },
+    "pools": {
+      "health": {
+        "value": 12,
+        "max": 12
+      }
+    },
+    "combat": {
+      "damage": 3,
+      "armor": 0
+    },
+    "description": "",
+    "notes": "<p>Las arañas gigantes suelen ser el resultado de accidentes radiactivos, magia o manipulación genética. Cualquiera que sea su origen, son cazadores aterradores lo suficientemente grandes como para depredar a las personas. Las criaturas varían desde el tamaño de un perro grande hasta el de un caballo grande.</p><p><strong>Motivación:</strong> Alimentación (sangre)</p><p><strong>Entorno:</strong> Cualquier lugar en el que se puedan tejer telarañas en la oscuridad</p><p><strong>Salud:</strong> 12</p><p><strong>Daño que inflige:</strong> 3 puntos</p><p><strong>Movimiento:</strong> Corto; largo cuando se desplazan en sus telarañas</p><p><strong>Ajustes:</strong> Nivel 5 para percepción; nivel 4 para Defensa por Velocidad debido a la rapidez</p><p><strong>Combate:</strong> Los colmillos envenenados de una araña gigante infligen 3 puntos de daño, más 3 puntos de daño de Velocidad (ignora la Armadura) si la víctima falla una tirada de Defensa por Vigor. Las víctimas incapacitadas no mueren, sino que son envueltas en un capullo y colgadas para comerlas más tarde. Las telas de araña gigantes (nivel 4) pueden mantener a las víctimas inmóviles e incapaces de realizar acciones hasta que consigan liberarse.</p><p>Las arañas gigantes pierden su percepción y los ajustes de Defensa por Velocidad en la luz brillante y, por lo tanto, a menudo se retiran de la iluminación intensa.</p><p><strong>Interacción:</strong> La mayoría de las arañas gigantes son simples depredadores y reaccionan en consecuencia.</p><p><strong>Uso:</strong> Las telas de araña gigantes pueden infestar los callejones sin luz, los pasillos de las mazmorras, los bosques oscuros y los pasillos oscuros de los laboratorios genéticos clausurados.</p><p><strong>Botín:</strong> Los cadáveres de las víctimas anteriores que cuelgan en una tela de araña gigante a veces contienen todo tipo de objetos de valor, incluidos Cyphers.</p><blockquote><p><strong>Intromisión del DJ:</strong> Nacen huevos de araña gigante y un enjambre de arañas diminutas de nivel 3 ataca al personaje.</p></blockquote>",
+    "settings": {
+      "general": {
+        "initiativeBonus": 0,
+        "hideArchive": false
+      },
+      "equipment": {
+        "ammo": {
+          "active": false
+        },
+        "attacks": {
+          "active": false
+        },
+        "armor": {
+          "active": false
+        },
+        "cyphers": {
+          "active": false,
+          "label": ""
+        },
+        "artifacts": {
+          "active": false,
+          "label": ""
+        },
+        "oddities": {
+          "active": false,
+          "label": ""
+        },
+        "materials": {
+          "active": false,
+          "label": ""
+        }
+      },
+      "skills": {},
+      "abilities": {}
+    },
+    "teen": {
+      "pools": {},
+      "basic": {},
+      "settings": {}
+    }
+  },
+  "ownership": {
+    "default": 0,
+    "N1n5f3sdQOJFmoJe": 3
+  },
+  "prototypeToken": {
+    "name": "Araña gigante",
+    "displayName": 50,
+    "actorLink": false,
+    "width": 1,
+    "height": 1,
+    "lockRotation": false,
+    "rotation": 0,
+    "alpha": 1,
+    "light": {
+      "alpha": 0.5,
+      "angle": 360,
+      "bright": 0,
+      "coloration": 1,
+      "dim": 0,
+      "luminosity": 0.5,
+      "saturation": 0,
+      "contrast": 0,
+      "shadows": 0,
+      "animation": {
+        "speed": 5,
+        "intensity": 5,
+        "reverse": false,
+        "type": null
+      },
+      "darkness": {
+        "min": 0,
+        "max": 1
+      },
+      "attenuation": 0.5,
+      "color": null,
+      "negative": false,
+      "priority": 0
+    },
+    "disposition": -1,
+    "displayBars": 20,
+    "bar1": {
+      "attribute": "pools.health"
+    },
+    "bar2": {
+      "attribute": "basic.level"
+    },
+    "flags": {},
+    "randomImg": false,
+    "texture": {
+      "src": "modules/drsc-es-compendio-foundry/img/tokens/vermin_spider.webp",
+      "scaleX": 1,
+      "scaleY": 1,
+      "offsetX": 0,
+      "offsetY": 0,
+      "rotation": 0,
+      "tint": "#ffffff",
+      "anchorX": 0.5,
+      "anchorY": 0.5,
+      "fit": "contain",
+      "alphaThreshold": 0.75
+    },
+    "sight": {
+      "angle": 360,
+      "enabled": false,
+      "range": 0,
+      "brightness": 1,
+      "visionMode": "basic",
+      "color": null,
+      "attenuation": 0.1,
+      "saturation": 0,
+      "contrast": 0
+    },
+    "detectionModes": [],
+    "appendNumber": false,
+    "prependAdjective": false,
+    "hexagonalShape": 0,
+    "occludable": {
+      "radius": 0
+    },
+    "ring": {
+      "enabled": false,
+      "colors": {
+        "ring": null,
+        "background": null
+      },
+      "effects": 1,
+      "subject": {
+        "scale": 1,
+        "texture": null
+      }
+    }
+  },
+  "_stats": {
+    "systemId": "cyphersystem",
+    "systemVersion": "2.11.1",
+    "coreVersion": "12.331",
+    "createdTime": null,
+    "modifiedTime": 1744887481199,
+    "lastModifiedBy": "8a7UeBuE2Te4Qbf0",
+    "compendiumSource": null,
+    "duplicateSource": null
+  },
+  "_key": "!actors!PlHlqDlwByGRX8T3"
+}

@@ -1,0 +1,45 @@
+{
+  "type": "cypher",
+  "name": "Fundido a negro",
+  "img": "systems/cyphersystem/icons/items/cypher.svg",
+  "system": {
+    "version": 2,
+    "description": "<p><strong>Nivel:</strong> 1d6 + 2</p><p><strong>Aspecto:</strong> Espejo, pin de solapa, telaraña</p><p><strong>Efecto:</strong> Convierte al usuario en una sombra durante diez minutos por nivel del Cypher. Durante ese tiempo, el usuario tiene exactamente el aspecto de su propia sombra, es bidimensional y puede moverse por cualquier espacio por el que pueda pasar la luz. Como sombra, el usuario puede realizar ataques mágicos pero no físicos. No recibe daño físico. Sin embargo, cualquier ataque mágico con éxito contra él inflige 1 punto de daño adicional.</p>",
+    "archived": false,
+    "favorite": false,
+    "basic": {
+      "level": "1d6 + 2",
+      "type": [
+        2,
+        1
+      ],
+      "identified": true
+    },
+    "settings": {
+      "general": {
+        "nameUnidentified": ""
+      }
+    }
+  },
+  "effects": [],
+  "folder": null,
+  "flags": {},
+  "_stats": {
+    "compendiumSource": null,
+    "duplicateSource": null,
+    "coreVersion": "12.331",
+    "systemId": "cyphersystem",
+    "systemVersion": "3.1.1",
+    "createdTime": 1728664733345,
+    "modifiedTime": 1728665448551,
+    "lastModifiedBy": "8a7UeBuE2Te4Qbf0"
+  },
+  "_id": "cSRbxb4pxNOGqDEm",
+  "sort": 4100000,
+  "ownership": {
+    "default": 0,
+    "Y5l4os2gH4UB8COB": 3,
+    "8a7UeBuE2Te4Qbf0": 3
+  },
+  "_key": "!items!cSRbxb4pxNOGqDEm"
+}

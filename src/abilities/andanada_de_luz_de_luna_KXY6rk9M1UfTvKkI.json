@@ -1,0 +1,60 @@
+{
+  "type": "ability",
+  "name": "Andanada de luz de luna",
+  "img": "systems/cyphersystem/icons/items/ability.svg",
+  "system": {
+    "version": 2,
+    "description": "<p>Invocas docenas de rayos de luz de luna sobre un área corta adyacente. Todos los que estén en el área reciben 4 puntos de daño por frío místico y brillan con una tenue luz de luna, equivalente a una vela, durante un minuto (una criatura puede poner fin antes a este brillo usando una acción o entrando en un área en la que no penetre la luz de la luna, como una cueva profunda o una habitación sin ventanas). Sabes automáticamente si alguna criatura del área es un cambiaformas (como un hombre lobo), aunque esto no te dice de qué tipo de cambiaformas se trata ni cuál es su verdadera forma. Si aplicas Esfuerzo para aumentar el daño en lugar de aliviar la tarea, infliges 2 puntos de daño adicional por nivel de Esfuerzo (en lugar de 3); los objetivos del área reciben 1 punto de daño aunque falles la tirada de ataque. Acción.</p>",
+    "archived": false,
+    "favorite": false,
+    "settings": {
+      "rollButton": {
+        "pool": "Pool",
+        "skill": "Practiced",
+        "assets": "0",
+        "effort1": "0",
+        "effort2": "0",
+        "effort3": "0",
+        "stepModifier": "eased",
+        "additionalSteps": 0,
+        "additionalCost": 0,
+        "damage": 0,
+        "damagePerLOE": 3,
+        "teen": "",
+        "bonus": 0,
+        "macroUuid": "",
+        "macroExecuteAsGM": false
+      },
+      "general": {
+        "sorting": "Ability",
+        "spellTier": "low",
+        "unmaskedForm": "Mask"
+      }
+    },
+    "basic": {
+      "cost": "4+",
+      "pool": "Intellect"
+    }
+  },
+  "effects": [],
+  "folder": null,
+  "flags": {},
+  "_stats": {
+    "compendiumSource": null,
+    "duplicateSource": null,
+    "coreVersion": "12.331",
+    "systemId": "cyphersystem",
+    "systemVersion": "3.1.1",
+    "createdTime": 1728663366998,
+    "modifiedTime": 1728663366998,
+    "lastModifiedBy": "8a7UeBuE2Te4Qbf0"
+  },
+  "_id": "KXY6rk9M1UfTvKkI",
+  "sort": 1800000,
+  "ownership": {
+    "default": 0,
+    "Y5l4os2gH4UB8COB": 3,
+    "8a7UeBuE2Te4Qbf0": 3
+  },
+  "_key": "!items!KXY6rk9M1UfTvKkI"
+}

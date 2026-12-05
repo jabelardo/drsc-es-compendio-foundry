@@ -1,0 +1,172 @@
+{
+  "_id": "nBJ1PaZw7VugehNT",
+  "name": "Golem",
+  "type": "npc",
+  "img": "modules/drsc-es-compendio-foundry/img/tokens/construct_magical.webp",
+  "items": [],
+  "effects": [],
+  "folder": null,
+  "sort": 14500000,
+  "flags": {},
+  "system": {
+    "version": 4,
+    "basic": {
+      "level": 6
+    },
+    "pools": {
+      "health": {
+        "value": 30,
+        "max": 30
+      }
+    },
+    "combat": {
+      "damage": 8,
+      "armor": 5
+    },
+    "description": "",
+    "notes": "<p>Criaturas animadas de piedra creadas por la magia con un propósito específico, los gólems suelen servir de guardianes. Sin embargo, también pueden servir como soldados, mensajeros y portadores de estandartes. Los gólems que han cumplido su cometido pueden pasar años sin moverse, como estatuas colocadas en lugares inesperados: manchados, erosionados y abandonados. Pero si se le molesta, un gólem vuelve a moverse e intenta reiniciar la última tarea que le asignó su creador.</p><p><strong>Motivación:</strong> Cumplir los mandatos de su creador</p><p><strong>Entorno:</strong> Cualquier lugar que necesite un guardián mágico resistente</p><p><strong>Salud:</strong> 30</p><p><strong>Daño que inflige:</strong> 8 puntos</p><p><strong>Armadura:</strong> 5</p><p><strong>Movimiento:</strong> Corto</p><p><strong>Ajustes:</strong> Nivel 2 para Defensa por Intelecto; nivel 4 para Defensa por Velocidad debido a la lentitud</p><p><strong>Combate:</strong> Al usar armas grandes a dos manos, los gólems infligen 2 puntos de daño adicional (un total de 8 puntos). Los gólems no pueden ser aturdidos ni atontados. Son inmunes a la mayoría de los venenos y enfermedades, y 2 de sus 5 puntos de Armadura protegen contra el daño ambiental (daño ambiental, calor, frío, caída, etc).</p><p>Por otro lado, los gólems se activan con la luz, incluso con una luz tan tenue como la de una vela. En la oscuridad total, un gólem está ciego y sufre penalizaciones al atacar y defenderse normalmente. Un gólem sometido a la oscuridad total puede elegir congelarse en su lugar como una estatua. Cuando lo hace, su Armadura aumenta a 10 (y la Armadura contra el daño ambiental aumenta a 5), pero no puede realizar ninguna acción, incluidas las acciones puramente mentales. A menos que algo pueda dañar al gólem a través de su Armadura, éste permanecerá congelado indefinidamente o hasta que vuelva la luz.</p><p>Incluso si un gólem es destruido por completo, los escombros de su forma se vuelven a ensamblar lentamente en el transcurso de tres días, a menos que esos escombros sean molidos hasta la más fina grava y esparcidos ampliamente.</p><p><strong>Interacción:</strong> La mayoría de los gólems no pueden hablar. Los que pueden hacerlo se lamentan, y unos pocos se han vuelto crueles en su aislamiento, pero en el fondo, todos se sienten solos. Muchos también están cansados de su existencia de piedra, en la que pueden moverse pero no sentir realmente, y desean algún tipo de final definitivo.</p><p><strong>Uso:</strong> Los hechiceros poderosos a veces crean gólems y los ponen a su servicio con más hechizos. Estos gólems resultan ser duros guardaespaldas, pero a veces la inutilidad de tal servicio supera a un gólem y se vuelve contra el hechicero, liberándose de los hechizos vinculantes en su rabia por habérsele negado la paz de la muerte.</p><blockquote><p><strong>Intromisión del DJ:</strong> El personaje golpeado por el gólem también es agarrado y golpeado en la cabeza por 6 puntos de daño adicional. La víctima debe zafarse o liberarse, o de lo contrario permanecerá en las garras del gólem.</p></blockquote>",
+    "settings": {
+      "general": {
+        "initiativeBonus": 0,
+        "hideArchive": false
+      },
+      "equipment": {
+        "ammo": {
+          "active": false
+        },
+        "attacks": {
+          "active": false
+        },
+        "armor": {
+          "active": false
+        },
+        "cyphers": {
+          "active": false,
+          "label": ""
+        },
+        "artifacts": {
+          "active": false,
+          "label": ""
+        },
+        "oddities": {
+          "active": false,
+          "label": ""
+        },
+        "materials": {
+          "active": false,
+          "label": ""
+        }
+      },
+      "skills": {},
+      "abilities": {}
+    },
+    "teen": {
+      "pools": {},
+      "basic": {},
+      "settings": {}
+    }
+  },
+  "ownership": {
+    "default": 0,
+    "N1n5f3sdQOJFmoJe": 3
+  },
+  "prototypeToken": {
+    "name": "Golem",
+    "displayName": 50,
+    "actorLink": false,
+    "width": 1,
+    "height": 1,
+    "lockRotation": false,
+    "rotation": 0,
+    "alpha": 1,
+    "light": {
+      "alpha": 0.5,
+      "angle": 360,
+      "bright": 0,
+      "coloration": 1,
+      "dim": 0,
+      "luminosity": 0.5,
+      "saturation": 0,
+      "contrast": 0,
+      "shadows": 0,
+      "animation": {
+        "speed": 5,
+        "intensity": 5,
+        "reverse": false,
+        "type": null
+      },
+      "darkness": {
+        "min": 0,
+        "max": 1
+      },
+      "attenuation": 0.5,
+      "color": null,
+      "negative": false,
+      "priority": 0
+    },
+    "disposition": -1,
+    "displayBars": 20,
+    "bar1": {
+      "attribute": "pools.health"
+    },
+    "bar2": {
+      "attribute": "basic.level"
+    },
+    "flags": {},
+    "randomImg": false,
+    "texture": {
+      "src": "modules/drsc-es-compendio-foundry/img/tokens/construct_magical.webp",
+      "scaleX": 1,
+      "scaleY": 1,
+      "offsetX": 0,
+      "offsetY": 0,
+      "rotation": 0,
+      "tint": "#ffffff",
+      "anchorX": 0.5,
+      "anchorY": 0.5,
+      "fit": "contain",
+      "alphaThreshold": 0.75
+    },
+    "sight": {
+      "angle": 360,
+      "enabled": false,
+      "range": 0,
+      "brightness": 1,
+      "visionMode": "basic",
+      "color": null,
+      "attenuation": 0.1,
+      "saturation": 0,
+      "contrast": 0
+    },
+    "detectionModes": [],
+    "appendNumber": false,
+    "prependAdjective": false,
+    "hexagonalShape": 0,
+    "occludable": {
+      "radius": 0
+    },
+    "ring": {
+      "enabled": false,
+      "colors": {
+        "ring": null,
+        "background": null
+      },
+      "effects": 1,
+      "subject": {
+        "scale": 1,
+        "texture": null
+      }
+    }
+  },
+  "_stats": {
+    "systemId": "cyphersystem",
+    "systemVersion": "2.11.1",
+    "coreVersion": "12.331",
+    "createdTime": null,
+    "modifiedTime": 1744887515293,
+    "lastModifiedBy": "8a7UeBuE2Te4Qbf0",
+    "compendiumSource": null,
+    "duplicateSource": null
+  },
+  "_key": "!actors!nBJ1PaZw7VugehNT"
+}

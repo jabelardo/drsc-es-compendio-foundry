@@ -1,0 +1,68 @@
+{
+  "name": "Nube de Niebla",
+  "type": "ability",
+  "img": "systems/cyphersystem/icons/items/ability.svg",
+  "system": {
+    "version": 2,
+    "description": "<p>Creas una zona de niebla a una distancia inmediata. La nube dura aproximadamente un minuto, a menos que las condiciones (como el viento o temperaturas bajo cero) dicten lo contrario. Además de las opciones normales para usar Esfuerzo, puedes elegir usar Esfuerzo para aumentar el área (un nivel de Esfuerzo para llenar un área cercana, dos para llenar un área grande, o tres para llenar un área muy grande). Acción.</p>",
+    "archived": false,
+    "favorite": false,
+    "settings": {
+      "rollButton": {
+        "pool": "Pool",
+        "skill": "Practiced",
+        "assets": "0",
+        "effort1": "0",
+        "effort2": "0",
+        "effort3": "0",
+        "stepModifier": "eased",
+        "additionalSteps": 0,
+        "additionalCost": 0,
+        "damage": 0,
+        "damagePerLOE": 3,
+        "teen": "",
+        "bonus": 0,
+        "macroUuid": "",
+        "macroExecuteAsGM": false
+      },
+      "general": {
+        "sorting": "Ability",
+        "spellTier": "low",
+        "unmaskedForm": "Mask"
+      },
+      "linkedItems": {
+        "ability": "",
+        "attack": "",
+        "skill": ""
+      }
+    },
+    "basic": {
+      "cost": "1+",
+      "pool": "Intellect"
+    }
+  },
+  "effects": [],
+  "ownership": {
+    "default": 0,
+    "yThCrv1jSfPXOC2U": 3
+  },
+  "flags": {
+    "core": {
+      "sourceId": "Item.u6nnqsUYkNoShTpw"
+    }
+  },
+  "_stats": {
+    "systemId": "cyphersystem",
+    "systemVersion": "2.5.0",
+    "coreVersion": "12.328",
+    "createdTime": 1681932330788,
+    "modifiedTime": 1681934776373,
+    "lastModifiedBy": "yThCrv1jSfPXOC2U",
+    "compendiumSource": "Item.u6nnqsUYkNoShTpw",
+    "duplicateSource": null
+  },
+  "folder": null,
+  "sort": 0,
+  "_id": "2Ggo0vVWDU9l11IV",
+  "_key": "!items!2Ggo0vVWDU9l11IV"
+}

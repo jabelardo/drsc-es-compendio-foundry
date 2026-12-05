@@ -1,0 +1,42 @@
+{
+  "type": "artifact",
+  "name": "Pluma de dragón",
+  "img": "systems/cyphersystem/icons/items/artifact.svg",
+  "system": {
+    "version": 2,
+    "description": "<p><strong>Nivel:</strong> 1d6 + 2</p><p><strong>Aspecto:</strong> Pluma de escribir hecha con una pluma verde</p><p><strong>Efecto:</strong> El usuario puede mojar la pluma en tinta y dibujar un objeto o una criatura, que se vuelve real durante un minuto. El nivel del objeto o de la criatura es la mitad del nivel del artefacto, +1 nivel si el usuario es competente en dibujo o +2 niveles si es especialista. Una vez que sale de la página o de la superficie en la que se dibujó, el objeto o la criatura crece hasta alcanzar el tamaño adecuado, pero nunca más de una distancia inmediata de ancho, fondo y alto. Si se crea una criatura, esta cumple las órdenes del usuario.</p><p>Alguien familiarizado con la magia basada en dibujos o ilustraciones, como alguien con el rasgo @UUID[Compendium.drsc-es-compendio-foundry.cypher-journals.JournalEntry.HU5p27cbP2MeMvJY.JournalEntryPage.K6oVKFdXMoBousk6]{Tatúa hechizos en la piel}, puede usar la pluma al lanzar sus hechizos, lo que alivia la tarea de lanzarlos.</p><p><strong>Agotamiento:</strong> 1 en 1d10</p>",
+    "archived": false,
+    "favorite": false,
+    "basic": {
+      "level": "1d6 + 2",
+      "depletion": "1 en [[/r 1d10 # Depletion roll]]",
+      "identified": true
+    },
+    "settings": {
+      "general": {
+        "nameUnidentified": ""
+      }
+    }
+  },
+  "effects": [],
+  "folder": null,
+  "flags": {},
+  "_stats": {
+    "compendiumSource": null,
+    "duplicateSource": null,
+    "coreVersion": "12.331",
+    "systemId": "cyphersystem",
+    "systemVersion": "3.1.1",
+    "createdTime": 1728664313328,
+    "modifiedTime": 1728664313328,
+    "lastModifiedBy": "8a7UeBuE2Te4Qbf0"
+  },
+  "_id": "xbKv3kgfGU1hR4CB",
+  "sort": 3000000,
+  "ownership": {
+    "default": 0,
+    "Y5l4os2gH4UB8COB": 3,
+    "8a7UeBuE2Te4Qbf0": 3
+  },
+  "_key": "!items!xbKv3kgfGU1hR4CB"
+}

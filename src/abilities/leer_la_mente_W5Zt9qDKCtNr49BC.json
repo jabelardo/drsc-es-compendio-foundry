@@ -1,0 +1,63 @@
+{
+  "_id": "W5Zt9qDKCtNr49BC",
+  "name": "Leer la mente",
+  "type": "ability",
+  "img": "systems/cyphersystem/icons/items/ability.svg",
+  "effects": [],
+  "folder": null,
+  "sort": 0,
+  "flags": {
+    "core": {
+      "sourceId": "Compendium.drsc-es-compendio-foundry.abilities.W5Zt9qDKCtNr49BC"
+    }
+  },
+  "system": {
+    "version": 2,
+    "description": "<p>Puedes leer los pensamientos superficiales de una criatura a corto alcance, incluso si el objetivo no quiere que lo hagas. Debes poder ver a tu objetivo. Una vez establecido el contacto, puedes leer los pensamientos del objetivo durante un minuto. Si también tienes la capacidad @UUID[Compendium.drsc-es-compendio-foundry.abilities.Item.W5Zt9qDKCtNr49BC]{Leer la mente} de otra fuente, puedes usar esta capacidad a largo alcance, y no necesitas poder ver al objetivo (pero sí tienes que saber que el objetivo está dentro del alcance). Acción para iniciar.</p>",
+    "archived": false,
+    "favorite": false,
+    "settings": {
+      "rollButton": {
+        "pool": "Pool",
+        "skill": "Practiced",
+        "assets": "0",
+        "effort1": "0",
+        "effort2": "0",
+        "effort3": "0",
+        "stepModifier": "eased",
+        "additionalSteps": 0,
+        "additionalCost": 0,
+        "damage": 0,
+        "damagePerLOE": 3,
+        "teen": "",
+        "bonus": 0,
+        "macroUuid": "",
+        "macroExecuteAsGM": false
+      },
+      "general": {
+        "sorting": "Ability",
+        "spellTier": "low",
+        "unmaskedForm": "Mask"
+      }
+    },
+    "basic": {
+      "cost": "2",
+      "pool": "Intellect"
+    }
+  },
+  "ownership": {
+    "default": 0,
+    "k2TkElLx959B0lm5": 3
+  },
+  "_stats": {
+    "systemId": "cyphersystem",
+    "systemVersion": "2.12.0",
+    "coreVersion": "12.328",
+    "createdTime": null,
+    "modifiedTime": 1703234023625,
+    "lastModifiedBy": "8a7UeBuE2Te4Qbf0",
+    "compendiumSource": "Compendium.drsc-es-compendio-foundry.abilities.W5Zt9qDKCtNr49BC",
+    "duplicateSource": null
+  },
+  "_key": "!items!W5Zt9qDKCtNr49BC"
+}

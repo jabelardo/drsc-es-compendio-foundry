@@ -1,0 +1,41 @@
+{
+  "name": "Diablos y sastres",
+  "type": "artifact",
+  "img": "systems/cyphersystem/icons/items/artifact.svg",
+  "system": {
+    "version": 2,
+    "description": "<p><strong>Nivel:</strong> 1d6 + 2</p><p><strong>Aspecto:</strong> Tablero manchado de sangre con figuras de oro blanco, bronce y perlas.</p><p><strong>Efecto:</strong> Jugar contra alguien en una partida de damas alivia todas las interacciones sociales positivas del usuario con su oponente. Mientras juega, el usuario puede hacer un movimiento e interactuar con su oponente como una sola acción. El juego dura un número de rondas igual al nivel del artefacto.</p><p><strong>Agotamiento:</strong> 1 en 1d20 (comprobar cada partida jugada). Tras el agotamiento, el tablero sigue funcionando como un tablero normal.</p><blockquote><p>Puedes determinar el resultado de una partida haciendo que ambos jugadores tiren 2d6. El jugador con el mayor número de piezas que queden en el tablero (tirada más alta) es el ganador.</p></blockquote>",
+    "archived": false,
+    "favorite": false,
+    "basic": {
+      "level": "1d6+2",
+      "depletion": "1 en [[/r d20]]",
+      "identified": true
+    },
+    "settings": {
+      "general": {
+        "nameUnidentified": ""
+      }
+    }
+  },
+  "effects": [],
+  "flags": {},
+  "_stats": {
+    "systemId": "cyphersystem",
+    "systemVersion": "2.6.0",
+    "coreVersion": "12.328",
+    "createdTime": 1685299085435,
+    "modifiedTime": 1685302332334,
+    "lastModifiedBy": "yThCrv1jSfPXOC2U",
+    "compendiumSource": null,
+    "duplicateSource": null
+  },
+  "_id": "Z7ETBDyENvBVWOHE",
+  "folder": null,
+  "sort": 0,
+  "ownership": {
+    "default": 0,
+    "yThCrv1jSfPXOC2U": 3
+  },
+  "_key": "!items!Z7ETBDyENvBVWOHE"
+}

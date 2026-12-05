@@ -1,0 +1,165 @@
+{
+  "folder": null,
+  "name": "Gusano gamma",
+  "type": "npc",
+  "img": "modules/drsc-es-compendio-foundry/img/tokens/aberration.webp",
+  "system": {
+    "version": 3,
+    "basic": {
+      "level": 6
+    },
+    "pools": {
+      "health": {
+        "value": 18,
+        "max": 18
+      }
+    },
+    "combat": {
+      "damage": 6,
+      "armor": 2
+    },
+    "description": "",
+    "notes": "<p>Los gusanos gamma ocultan sus grandes cuerpos excavando bajo tierra y, cuando salen a la superficie, se ocultan tras campos de distorsión psíquica. La única pista de que alguien está siendo acechado es un olor a clavo sobre el tufillo rancio de la muerte. Por desgracia, si alguien huele el olor característico de un gusano gamma, probablemente ya es demasiado tarde.</p><p>Los gusanos gamma podrían ser fruto de la investigación militar, de mutaciones radiactivas, o de alienígenas u otros intrusos extraños que intentan erradicar la vida humana como parte de sus esfuerzos de terraformación para cambiar la Tierra a su gusto.</p><p><strong>Motivación:</strong> Ansia de carne; eliminar a los humanos</p><p><strong>Entorno:</strong> Casi en cualquier parte</p><p><strong>Salud:</strong> 18</p><p><strong>Daño que inflige:</strong> 6 puntos</p><p><strong>Armadura:</strong> 2 (inmune a la radiación)</p><p><strong>Movimiento:</strong> Corto; corto al excavar</p><p><strong>Ajustes:</strong> Nivel 8 para sigilo con el campo psíquico activo; nivel 5 para Defensa por Velocidad debido a su tamaño; nivel 4 para ver a través de engaños</p><p><strong>Combate:</strong> Los gusanos gamma atacan dos veces cada ronda con cuchillas que despliegan de sus cuerpos alargados de gusano. Otra opción es que, aproximadamente una vez por hora, un gusano gamma desate una lluvia de púas gamma contra hasta tres objetivos a corto alcance. Los objetivos alcanzados por las púas sufren daño y deben tener éxito en una tirada de Defensa por Vigor o perder el conocimiento. Los objetivos inconscientes despiertan unas rondas después, mareados y con el estómago algo revuelto: han contraído la @UUID[Compendium.drsc-es-compendio-foundry.cypher-journals.JournalEntry.KA91wsmAhFpK0XmD.JournalEntryPage.xoYkxGqXWSREKmLt#enfermedad:-enfermedad-por-radiacion]{enfermedad por radiación}.</p><p>Los gusanos gamma pueden usar su acción para generar un campo psíquico que, en la práctica, los hace invisibles. La invisibilidad dura hasta que atacan o se desplazan más de una distancia inmediata en su turno.</p><p>Los gusanos gamma son vulnerables al frío; en condiciones frías, su Defensa por Velocidad se obstaculiza cuatro grados. Además, los ataques de frío ignoran su Armadura.</p><p><strong>Interacción:</strong> Los gusanos gamma actúan como monstruos movidos por el instinto de caza, pero puede que tengan un lenguaje y un propósito secretos (si unos alienígenas los pusieron en la Tierra para acelerar el apocalipsis o para matar a los supervivientes del mundo post-apocalíptico).</p><p><strong>Uso:</strong> Unos gusanos gamma irradiados y hambrientos salen de las ruinas para cazar carne fresca en las comunidades periféricas.</p>",
+    "settings": {
+      "general": {
+        "initiativeBonus": 0,
+        "hideArchive": false
+      },
+      "equipment": {
+        "ammo": {
+          "active": false
+        },
+        "attacks": {
+          "active": false
+        },
+        "armor": {
+          "active": false
+        },
+        "cyphers": {
+          "active": false,
+          "label": ""
+        },
+        "artifacts": {
+          "active": false,
+          "label": ""
+        },
+        "oddities": {
+          "active": false,
+          "label": ""
+        },
+        "materials": {
+          "active": false,
+          "label": ""
+        }
+      }
+    }
+  },
+  "prototypeToken": {
+    "name": "Gusano gamma",
+    "displayName": 0,
+    "actorLink": false,
+    "appendNumber": false,
+    "prependAdjective": false,
+    "width": 1,
+    "height": 1,
+    "texture": {
+      "src": "modules/drsc-es-compendio-foundry/img/tokens/aberration.webp",
+      "anchorX": 0.5,
+      "anchorY": 0.5,
+      "offsetX": 0,
+      "offsetY": 0,
+      "fit": "contain",
+      "scaleX": 1,
+      "scaleY": 1,
+      "rotation": 0,
+      "tint": "#ffffff",
+      "alphaThreshold": 0.75
+    },
+    "hexagonalShape": 0,
+    "lockRotation": false,
+    "rotation": 0,
+    "alpha": 1,
+    "disposition": -1,
+    "displayBars": 0,
+    "bar1": {
+      "attribute": "pools.health"
+    },
+    "bar2": {
+      "attribute": "basic.level"
+    },
+    "light": {
+      "negative": false,
+      "priority": 0,
+      "alpha": 0.5,
+      "angle": 360,
+      "bright": 0,
+      "color": null,
+      "coloration": 1,
+      "dim": 0,
+      "attenuation": 0.5,
+      "luminosity": 0.5,
+      "saturation": 0,
+      "contrast": 0,
+      "shadows": 0,
+      "animation": {
+        "type": null,
+        "speed": 5,
+        "intensity": 5,
+        "reverse": false
+      },
+      "darkness": {
+        "min": 0,
+        "max": 1
+      }
+    },
+    "sight": {
+      "enabled": false,
+      "range": 0,
+      "angle": 360,
+      "visionMode": "basic",
+      "color": null,
+      "attenuation": 0.1,
+      "brightness": 0,
+      "saturation": 0,
+      "contrast": 0
+    },
+    "detectionModes": [],
+    "occludable": {
+      "radius": 0
+    },
+    "ring": {
+      "enabled": false,
+      "colors": {
+        "ring": null,
+        "background": null
+      },
+      "effects": 0,
+      "subject": {
+        "scale": 1,
+        "texture": null
+      }
+    },
+    "flags": {},
+    "randomImg": false
+  },
+  "items": [],
+  "effects": [],
+  "ownership": {
+    "default": 0,
+    "8a7UeBuE2Te4Qbf0": 3
+  },
+  "flags": {},
+  "_stats": {
+    "compendiumSource": null,
+    "duplicateSource": null,
+    "coreVersion": "12.331",
+    "systemId": "cyphersystem",
+    "systemVersion": "3.0.0",
+    "createdTime": 1725193374252,
+    "modifiedTime": 1744887401280,
+    "lastModifiedBy": "8a7UeBuE2Te4Qbf0"
+  },
+  "_id": "0NTzed8rMdAWMWfQ",
+  "sort": 1700000,
+  "_key": "!actors!0NTzed8rMdAWMWfQ"
+}

@@ -1,0 +1,41 @@
+{
+  "name": "Arde con resplandor",
+  "_id": "GKEIKQp5PxkEsBXp",
+  "folder": null,
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {},
+  "categories": [],
+  "_key": "!journal!GKEIKQp5PxkEsBXp",
+  "pages": [
+    {
+      "name": "Arde con resplandor",
+      "type": "text",
+      "_id": "yy0V8juisco0oLcl",
+      "sort": 0,
+      "title": {
+        "show": true,
+        "level": 1
+      },
+      "image": {},
+      "text": {
+        "format": 1,
+        "content": "<p>@focus</p><p>@UUID[Compendium.drsc-es-compendio-foundry.cypher-journals.JournalEntry.HU5p27cbP2MeMvJY.JournalEntryPage.aEc5qiuKsLGglTje]{Arde con resplandor}</p><p>Puedes crear luz, esculpirla, desviarla o recogerla para usarla como arma.</p><p>@ability @Compendium[drsc-es-compendio-foundry.abilities.ea7BzQy6fZqHQNET] @tier 1</p><p>@ability @Compendium[drsc-es-compendio-foundry.abilities.xZQXXjAWGBo7mTHU] @tier 1</p><p>@ability @Compendium[drsc-es-compendio-foundry.abilities.teFcKcbo5ZBFbfRl] @tier 2</p><p>Elige uno de:</p><p>@ability @Compendium[drsc-es-compendio-foundry.abilities.IUlsD8Zxp8AYbO4h] @tier 3</p><p>@ability @Compendium[drsc-es-compendio-foundry.abilities.CtRvLxfUlCynJv1B] @tier 3</p><p>@ability @Compendium[drsc-es-compendio-foundry.abilities.iIlgHiF1EN0fEpYx] @tier 4</p><p>@ability @Compendium[drsc-es-compendio-foundry.abilities.PyVeE7CtDVDksWG6] @tier 5</p><p>Elige uno de:</p><p>@ability @Compendium[drsc-es-compendio-foundry.abilities.cE7JPRHLqIdM3b9V] @tier 6</p><p>@ability @Compendium[drsc-es-compendio-foundry.abilities.FjXL6iSD1CJKbuGT] @tier 6</p>",
+        "markdown": ""
+      },
+      "video": {
+        "controls": true,
+        "volume": 0.5
+      },
+      "src": null,
+      "system": {},
+      "ownership": {
+        "default": -1
+      },
+      "flags": {},
+      "_key": "!journal.pages!GKEIKQp5PxkEsBXp.yy0V8juisco0oLcl"
+    }
+  ]
+}

@@ -1,0 +1,45 @@
+{
+  "type": "cypher",
+  "name": "Energía absoluta",
+  "img": "systems/cyphersystem/icons/items/cypher.svg",
+  "system": {
+    "version": 2,
+    "description": "<p><strong>Nivel:</strong> 1d6 + 4</p><p><strong>Aspecto:</strong> App, batería, hueso</p><p><strong>Efecto:</strong> Alimenta un único dispositivo durante un día. El dispositivo puede ser tan sencillo como un teléfono móvil o tan complejo como un avión a reacción, siempre que su necesidad de energía sea igual o inferior al nivel del Cypher. En general, algo como un teléfono móvil tiene una necesidad de energía de nivel 1, el motor de una barca de nivel 5 y un avión a reacción de nivel 10.</p>",
+    "archived": false,
+    "favorite": false,
+    "basic": {
+      "level": "1d6 + 4",
+      "type": [
+        2,
+        1
+      ],
+      "identified": true
+    },
+    "settings": {
+      "general": {
+        "nameUnidentified": ""
+      }
+    }
+  },
+  "effects": [],
+  "folder": null,
+  "flags": {},
+  "_stats": {
+    "compendiumSource": null,
+    "duplicateSource": null,
+    "coreVersion": "12.331",
+    "systemId": "cyphersystem",
+    "systemVersion": "3.1.1",
+    "createdTime": 1728664733345,
+    "modifiedTime": 1728665306589,
+    "lastModifiedBy": "8a7UeBuE2Te4Qbf0"
+  },
+  "_id": "8TMvdejXRLxN8AGY",
+  "sort": 5900000,
+  "ownership": {
+    "default": 0,
+    "Y5l4os2gH4UB8COB": 3,
+    "8a7UeBuE2Te4Qbf0": 3
+  },
+  "_key": "!items!8TMvdejXRLxN8AGY"
+}

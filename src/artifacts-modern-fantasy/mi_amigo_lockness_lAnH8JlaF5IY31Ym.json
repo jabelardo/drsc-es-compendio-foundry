@@ -1,0 +1,42 @@
+{
+  "type": "artifact",
+  "name": "Mi amigo Lockness",
+  "img": "systems/cyphersystem/icons/items/artifact.svg",
+  "system": {
+    "version": 2,
+    "description": "<p><strong>Nivel:</strong> 1d6 + 3</p><p><strong>Aspecto:</strong> Pin de solapa de plata con la forma del monstruo del lago Ness</p><p><strong>Efecto:</strong> Al activarlo, la parte de atrás del pin se abre y deja ver varias herramientas en miniatura útiles, como una ganzúa, unas pinzas, un destornillador, etc. Usar el pin da un recurso tanto en tareas mágicas como mundanas, como forzar cerraduras y fabricar. Además, permite al usuario percibir objetos, criaturas, hechizos y puertas que normalmente estarían ocultos, ya que alivia en dos grados sus tareas de percepción (tres grados si el artefacto es de nivel 7 o superior).</p><p><strong>Agotamiento:</strong> 1 en 1d100</p>",
+    "archived": false,
+    "favorite": false,
+    "basic": {
+      "level": "1d6 + 3",
+      "depletion": "1 en [[/r 1d100 # Depletion roll]]",
+      "identified": true
+    },
+    "settings": {
+      "general": {
+        "nameUnidentified": ""
+      }
+    }
+  },
+  "effects": [],
+  "folder": null,
+  "flags": {},
+  "_stats": {
+    "compendiumSource": null,
+    "duplicateSource": null,
+    "coreVersion": "12.331",
+    "systemId": "cyphersystem",
+    "systemVersion": "3.1.1",
+    "createdTime": 1728664313328,
+    "modifiedTime": 1728664313328,
+    "lastModifiedBy": "8a7UeBuE2Te4Qbf0"
+  },
+  "_id": "lAnH8JlaF5IY31Ym",
+  "sort": 900000,
+  "ownership": {
+    "default": 0,
+    "Y5l4os2gH4UB8COB": 3,
+    "8a7UeBuE2Te4Qbf0": 3
+  },
+  "_key": "!items!lAnH8JlaF5IY31Ym"
+}

@@ -1,0 +1,63 @@
+{
+  "name": "Movimiento encantado",
+  "type": "ability",
+  "img": "systems/cyphersystem/icons/items/ability.svg",
+  "system": {
+    "version": 2,
+    "description": "<p>Utilizas tu arma encantada para moverte a cualquier lugar dentro de una larga distancia que puedas ver, siempre que no haya obstáculos o barreras en tu camino. El modo exacto en que esto ocurre depende de tu arma; puedes lanzar tu martillo mágico y ser arrastrado tras él, disparar una flecha de tu arco que te arrastre hacia delante como una cuerda de arrastre, y así sucesivamente. Además de las opciones normales para utilizar el Esfuerzo, puedes elegir utilizar el Esfuerzo para aumentar la distancia recorrida; cada nivel de Esfuerzo utilizado de esta forma aumenta el alcance en otros 30 m [100 pies]. Si tienes otra capacidad (por ejemplo de tu tipo) que te permita atravesar una larga distancia, el alcance de dicha capacidad y de ésta aumenta a muy largo. Acción.</p>",
+    "archived": false,
+    "favorite": false,
+    "settings": {
+      "rollButton": {
+        "pool": "Pool",
+        "skill": "Practiced",
+        "assets": "0",
+        "effort1": "0",
+        "effort2": "0",
+        "effort3": "0",
+        "stepModifier": "eased",
+        "additionalSteps": 0,
+        "additionalCost": 0,
+        "damage": 0,
+        "damagePerLOE": 3,
+        "teen": "",
+        "bonus": 0,
+        "macroUuid": "",
+        "macroExecuteAsGM": false
+      },
+      "general": {
+        "sorting": "Ability",
+        "spellTier": "low",
+        "unmaskedForm": "Mask"
+      }
+    },
+    "basic": {
+      "cost": "4+",
+      "pool": "Intellect"
+    }
+  },
+  "effects": [],
+  "ownership": {
+    "default": 0,
+    "yThCrv1jSfPXOC2U": 3
+  },
+  "flags": {
+    "core": {
+      "sourceId": "Item.Rqng6M7Gpepkuvc9"
+    }
+  },
+  "_stats": {
+    "systemId": "cyphersystem",
+    "systemVersion": "2.3.0",
+    "coreVersion": "12.328",
+    "createdTime": 1676105988268,
+    "modifiedTime": 1676106011966,
+    "lastModifiedBy": "yThCrv1jSfPXOC2U",
+    "compendiumSource": "Item.Rqng6M7Gpepkuvc9",
+    "duplicateSource": null
+  },
+  "folder": null,
+  "sort": 0,
+  "_id": "RxI9TDy4wYR9eJKk",
+  "_key": "!items!RxI9TDy4wYR9eJKk"
+}

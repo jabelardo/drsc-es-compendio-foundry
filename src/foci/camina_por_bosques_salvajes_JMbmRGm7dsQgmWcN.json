@@ -1,0 +1,41 @@
+{
+  "name": "Camina por bosques salvajes",
+  "_id": "JMbmRGm7dsQgmWcN",
+  "folder": null,
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {},
+  "categories": [],
+  "_key": "!journal!JMbmRGm7dsQgmWcN",
+  "pages": [
+    {
+      "name": "Camina por bosques salvajes",
+      "type": "text",
+      "_id": "UZL6srlfYzmT8ePW",
+      "sort": 0,
+      "title": {
+        "show": true,
+        "level": 1
+      },
+      "image": {},
+      "text": {
+        "format": 1,
+        "content": "<p>@focus</p><p>@UUID[Compendium.drsc-es-compendio-foundry.cypher-journals.JournalEntry.HU5p27cbP2MeMvJY.JournalEntryPage.iZVMCTuKbhueD4ZD]{Camina por bosques salvajes}</p><p>Un adepto a la magia de la naturaleza que recurre al poder y la fuerza de los árboles.</p><p>@ability @Compendium[drsc-es-compendio-foundry.abilities.KqV5RSzOU3S3NK51] @tier 1</p><p>@ability @Compendium[drsc-es-compendio-foundry.abilities.SPTY1NXOvq2oRLJO] @tier 1</p><p>@ability @Compendium[drsc-es-compendio-foundry.abilities.ggQwr8b85bg7yzmK] @tier 2</p><p>Elige uno de:</p><p>@ability @Compendium[drsc-es-compendio-foundry.abilities.c3GBVwgz9atmtbgI] @tier 3</p><p>@ability @Compendium[drsc-es-compendio-foundry.abilities.CBdIPMJ2oOOesmod] @tier 3</p><p>@ability @Compendium[drsc-es-compendio-foundry.abilities.gQ9h8tGa60VLo6IH] @tier 4</p><p>@ability @Compendium[drsc-es-compendio-foundry.abilities.mAc6hl4jKLZz84VK] @tier 5</p><p>Elige uno de:</p><p>@ability @Compendium[drsc-es-compendio-foundry.abilities.pBX1EYNVGutNx3b5] @tier 6</p><p>@ability @Compendium[drsc-es-compendio-foundry.abilities.HUhj33woHX86SbX8] @tier 6</p>",
+        "markdown": ""
+      },
+      "video": {
+        "controls": true,
+        "volume": 0.5
+      },
+      "src": null,
+      "system": {},
+      "ownership": {
+        "default": -1
+      },
+      "flags": {},
+      "_key": "!journal.pages!JMbmRGm7dsQgmWcN.UZL6srlfYzmT8ePW"
+    }
+  ]
+}

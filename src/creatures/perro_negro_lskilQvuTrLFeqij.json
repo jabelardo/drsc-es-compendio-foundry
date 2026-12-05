@@ -1,0 +1,169 @@
+{
+  "name": "Perro negro",
+  "type": "npc",
+  "img": "modules/drsc-es-compendio-foundry/img/tokens/magical-beast.webp",
+  "system": {
+    "version": 4,
+    "basic": {
+      "level": 6
+    },
+    "pools": {
+      "health": {
+        "value": 20,
+        "max": 20
+      }
+    },
+    "combat": {
+      "damage": 8,
+      "armor": 2
+    },
+    "description": "",
+    "notes": "<p>Los perros negros reciben muchos nombres: sabuesos infernales, hellhounds, portadores de la muerte, sabuesos negros del destino y perros del diablo, por nombrar algunos. Normalmente son entidades espectrales o demoníacas que aparecen por la noche. Suelen ser siniestros, malévolos o dañinos a propósito (como el Barghest y el Black Shuck). Ocasionalmente, los perros negros son útiles y benévolos, protegiendo a la gente del peligro, ayudándoles a encontrar el camino correcto, o significando la muerte de alguien cercano.</p><p>Los perros negros suelen ser grandes, peludos y negros como la noche, con largas orejas y cola. Sin embargo, a pesar de su nombre, pueden ser de cualquier color. La verdadera diferencia es que no son perros normales y corrientes. Algunos tienen ojos de fuego, otros aúllan con un canto etéreo y fantasmal, y otros tienen marcas de brujas en el pecho o la espalda.</p><p>Los perros negros pueden ver fantasmas, brujas y otras entidades mágicas que no suelen ser visibles para otras criaturas. A veces son presagio de muerte, pero no siempre. Muchos llevan consigo un sentimiento inherente de tristeza y desesperación, que pueden transmitir a quienes les rodean.</p><p>Los perros negros sirven a veces como familiares de brujas y hechiceros.</p><p><strong>Motivación:</strong> Causar daño y dolor; ayudar y proteger</p><p><strong>Entorno:</strong> Encrucijadas, lugares de ejecución y caminos antiguos</p><p><strong>Salud:</strong> 20</p><p><strong>Daño que inflige:</strong> 8 puntos</p><p><strong>Armadura:</strong> 2</p><p><strong>Movimiento:</strong> Largo; muy largo al correr</p><p><strong>Ajustes:</strong> Nivel 7 para escabullirse, ocultarse y atacar por sorpresa o con ventaja como</p><p><strong>Combate:</strong> Los malévolos perros negros atacarán desde una posición de sorpresa o ventaja, infligiendo 8 puntos de daño con sus dientes y garras espectrales. Algunos perros negros causan un sentimiento tan profundo de desesperación y tristeza, sólo por estar cerca, que infligen 2 puntos de daño de Intelecto cada ronda a todo aquel que pueda verlos o sentir su presencia de otro modo.</p><p><strong>Interacción:</strong> Huir, al menos de los malévolos, suele ser la mejor opción. de acción. Tratar con perros negros serviciales suele ser una experiencia interesante e inesperada, ya que no hablan y no explican a quién ayudan ni por qué.</p><p><strong>Uso:</strong> Los personajes están luchando contra un enemigo extremadamente difícil cuando un perro negro interviene para ayudarles (o para ayudar a su enemigo). Los personajes están perdidos en el bosque, y un gran y amenazador perro negro sale del bosque y los lleva de vuelta a un lugar seguro.</p><p><strong>Botín:</strong> Los perros negros rara vez llevan algo de valor encima. Sin embargo, matar a un perro negro que atormente a quien le asestó el golpe mortal. Esa persona siente una ansiedad y desesperación tan profundas que todas sus acciones se ven obstaculizadas durante al menos un día, y a menudo durante más tiempo.</p><blockquote><p><strong>Intromisión del DJ:</strong> El perro negro aúlla, creando un sonido tan lúgubre que todo aquel que pueda oírlo a muy larga distancia recibe 4 puntos de daño de Intelecto. Un personaje que vea al perro negro se ve profundamente afectado por la tristeza y desciende un grado en el registro de daño.</p></blockquote>",
+    "settings": {
+      "general": {
+        "initiativeBonus": 0,
+        "hideArchive": false
+      },
+      "equipment": {
+        "ammo": {
+          "active": false
+        },
+        "attacks": {
+          "active": false
+        },
+        "armor": {
+          "active": false
+        },
+        "cyphers": {
+          "active": false,
+          "label": ""
+        },
+        "artifacts": {
+          "active": false,
+          "label": ""
+        },
+        "oddities": {
+          "active": false,
+          "label": ""
+        },
+        "materials": {
+          "active": false,
+          "label": ""
+        }
+      }
+    }
+  },
+  "prototypeToken": {
+    "name": "Perro negro",
+    "displayName": 50,
+    "actorLink": false,
+    "texture": {
+      "src": "modules/drsc-es-compendio-foundry/img/tokens/magical-beast.webp",
+      "scaleX": 1,
+      "scaleY": 1,
+      "offsetX": 0,
+      "offsetY": 0,
+      "rotation": 0,
+      "tint": "#ffffff",
+      "anchorX": 0.5,
+      "anchorY": 0.5,
+      "fit": "contain",
+      "alphaThreshold": 0.75
+    },
+    "width": 1,
+    "height": 1,
+    "lockRotation": false,
+    "rotation": 0,
+    "alpha": 1,
+    "disposition": -1,
+    "displayBars": 20,
+    "bar1": {
+      "attribute": "pools.health"
+    },
+    "bar2": {
+      "attribute": "basic.level"
+    },
+    "light": {
+      "alpha": 0.5,
+      "angle": 360,
+      "bright": 0,
+      "color": null,
+      "coloration": 1,
+      "dim": 0,
+      "attenuation": 0.5,
+      "luminosity": 0.5,
+      "saturation": 0,
+      "contrast": 0,
+      "shadows": 0,
+      "animation": {
+        "type": null,
+        "speed": 5,
+        "intensity": 5,
+        "reverse": false
+      },
+      "darkness": {
+        "min": 0,
+        "max": 1
+      },
+      "negative": false,
+      "priority": 0
+    },
+    "sight": {
+      "enabled": false,
+      "range": 0,
+      "angle": 360,
+      "visionMode": "basic",
+      "color": null,
+      "attenuation": 0.1,
+      "brightness": 0,
+      "saturation": 0,
+      "contrast": 0
+    },
+    "detectionModes": [],
+    "flags": {
+      "barbrawl": {
+        "resourceBars": {}
+      }
+    },
+    "randomImg": false,
+    "appendNumber": false,
+    "prependAdjective": false,
+    "hexagonalShape": 0,
+    "occludable": {
+      "radius": 0
+    },
+    "ring": {
+      "enabled": false,
+      "colors": {
+        "ring": null,
+        "background": null
+      },
+      "effects": 1,
+      "subject": {
+        "scale": 1,
+        "texture": null
+      }
+    }
+  },
+  "items": [],
+  "effects": [],
+  "flags": {},
+  "_stats": {
+    "systemId": "cyphersystem",
+    "systemVersion": "2.11.1",
+    "coreVersion": "12.331",
+    "createdTime": 1685352653232,
+    "modifiedTime": 1744886475661,
+    "lastModifiedBy": "8a7UeBuE2Te4Qbf0",
+    "compendiumSource": null,
+    "duplicateSource": null
+  },
+  "_id": "lskilQvuTrLFeqij",
+  "folder": null,
+  "sort": 14200000,
+  "ownership": {
+    "default": 0,
+    "yThCrv1jSfPXOC2U": 3
+  },
+  "_key": "!actors!lskilQvuTrLFeqij"
+}

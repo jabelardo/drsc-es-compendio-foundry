@@ -1,0 +1,39 @@
+{
+  "folder": "gRGfwO5l3ZgDNuSu",
+  "name": "Partes de animal poco común, no renovables",
+  "type": "material",
+  "img": "systems/cyphersystem/icons/items/material.svg",
+  "system": {
+    "version": 2,
+    "description": "<p>Mono, serpiente, lagarto.</p><blockquote><p>Las partes no renovables, por lo general, sólo pueden obtenerse dañando o matando a la criatura (huesos, dientes, piel, carne).</p></blockquote>",
+    "archived": false,
+    "favorite": false,
+    "basic": {
+      "level": null,
+      "quantity": 1
+    },
+    "price": {
+      "category": "moderate",
+      "priceTag": ""
+    }
+  },
+  "effects": [],
+  "flags": {},
+  "_stats": {
+    "compendiumSource": null,
+    "duplicateSource": null,
+    "coreVersion": "12.331",
+    "systemId": "cyphersystem",
+    "systemVersion": "3.2.1",
+    "createdTime": 1744831691872,
+    "modifiedTime": 1744831824274,
+    "lastModifiedBy": "8a7UeBuE2Te4Qbf0"
+  },
+  "_id": "EOFhoZvrcnnL9GWz",
+  "sort": 1100000,
+  "ownership": {
+    "default": 0,
+    "8a7UeBuE2Te4Qbf0": 3
+  },
+  "_key": "!items!EOFhoZvrcnnL9GWz"
+}

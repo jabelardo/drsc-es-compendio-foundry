@@ -1,0 +1,44 @@
+{
+  "name": "Lima metálica",
+  "type": "equipment",
+  "img": "systems/cyphersystem/icons/items/equipment.svg",
+  "system": {
+    "version": 2,
+    "description": "",
+    "archived": false,
+    "favorite": false,
+    "basic": {
+      "level": null,
+      "quantity": 1
+    },
+    "settings": {
+      "general": {
+        "sorting": "Equipment"
+      }
+    }
+  },
+  "effects": [],
+  "ownership": {
+    "default": 0,
+    "yThCrv1jSfPXOC2U": 3
+  },
+  "flags": {
+    "core": {
+      "sourceId": "Item.5NHcK3On49s5SZwh"
+    }
+  },
+  "_stats": {
+    "systemId": "cyphersystem",
+    "systemVersion": "2.6.0",
+    "coreVersion": "12.328",
+    "createdTime": 1685269837701,
+    "modifiedTime": 1685269841499,
+    "lastModifiedBy": "yThCrv1jSfPXOC2U",
+    "compendiumSource": "Item.5NHcK3On49s5SZwh",
+    "duplicateSource": null
+  },
+  "folder": null,
+  "sort": 0,
+  "_id": "nqdctt7AeZl6jkJK",
+  "_key": "!items!nqdctt7AeZl6jkJK"
+}

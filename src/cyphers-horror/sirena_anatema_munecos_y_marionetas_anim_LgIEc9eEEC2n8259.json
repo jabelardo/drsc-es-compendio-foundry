@@ -1,0 +1,48 @@
+{
+  "name": "Sirena anatema (muñecos y marionetas animados)",
+  "type": "cypher",
+  "img": "systems/cyphersystem/icons/items/cypher.svg",
+  "system": {
+    "version": 2,
+    "description": "<p><strong>Nivel:</strong> 1d6 + 2</p><p><strong>Aspecto:</strong> Amuleto o dispositivo</p><p><strong>Efecto:</strong> Crea un ruido extraño y molesto del volumen de un grito humano. El ruido es especialmente molesto para un tipo de criatura; las criaturas de este tipo ven todas sus acciones obstaculizadas en dos grados (obstaculizadas en tres grados si el nivel de Cypher es 7 o superior) mientras se encuentren a corto alcance del Cypher. El usuario debe utilizar su acción cada ronda para manipular el Cypher para que el ruido y sus efectos persistan, o se silencia y pierde todo su poder. La sirena puede usarse hasta un minuto por nivel de Cypher. Tira un d100 para determinar a qué tipo de criatura afecta:</p><table><thead><tr><th>d100</th><th>Criatura Afectada</th></tr></thead><tbody><tr><td>01-10</td><td>Alienígenas (probablemente un tipo específico de alienígena)</td></tr><tr><td>11-16</td><td>Muñecos y marionetas animados</td></tr><tr><td>17-22</td><td>Criptidos</td></tr><tr><td>23-32</td><td>Demonios</td></tr><tr><td>33-28</td><td>Doppelgangers</td></tr><tr><td>39-48</td><td>Fantasmas</td></tr><tr><td>49-54</td><td>Momias</td></tr><tr><td>55-64</td><td>Robots</td></tr><tr><td>65-70</td><td>Simulacros</td></tr><tr><td>71-80</td><td>Vampiros</td></tr><tr><td>81-90</td><td>Hombres lobo (u otras were-creaturas)</td></tr><tr><td>91-95</td><td>Criaturas extradimensionales</td></tr><tr><td>96-00</td><td>No muertos</td></tr></tbody></table>",
+    "archived": false,
+    "favorite": false,
+    "basic": {
+      "level": "1d6+2",
+      "type": [
+        2,
+        1
+      ],
+      "identified": true
+    },
+    "settings": {
+      "general": {
+        "nameUnidentified": ""
+      }
+    }
+  },
+  "effects": [],
+  "ownership": {
+    "default": 0,
+    "yThCrv1jSfPXOC2U": 3
+  },
+  "flags": {
+    "core": {
+      "sourceId": "Item.ZdwfeUzXvNSUgm5H"
+    }
+  },
+  "_stats": {
+    "systemId": "cyphersystem",
+    "systemVersion": "3.0.0",
+    "coreVersion": "12.330",
+    "createdTime": 1683650532312,
+    "modifiedTime": 1723469722630,
+    "lastModifiedBy": "8a7UeBuE2Te4Qbf0",
+    "compendiumSource": "Item.ZdwfeUzXvNSUgm5H",
+    "duplicateSource": null
+  },
+  "folder": null,
+  "sort": 0,
+  "_id": "LgIEc9eEEC2n8259",
+  "_key": "!items!LgIEc9eEEC2n8259"
+}

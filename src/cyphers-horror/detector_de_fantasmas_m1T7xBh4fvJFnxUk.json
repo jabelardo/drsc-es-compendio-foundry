@@ -1,0 +1,44 @@
+{
+  "name": "Detector de fantasmas",
+  "type": "cypher",
+  "img": "systems/cyphersystem/icons/items/cypher.svg",
+  "system": {
+    "version": 2,
+    "description": "<p><strong>Nivel:</strong> 1d6 + 1</p><p><strong>Aspecto:</strong> Amuleto, cristal o dispositivo</p><p><strong>Efecto:</strong> Indica automáticamente si un fantasma, espíritu o entidad similar se encuentra a corta distancia (a larga distancia si el Cypher es de nivel 6 o superior). Si el usuario realiza una acción para estudiar o centrar su atención en el Cypher, puede precisar en qué cuadrante de un círculo se encuentra el fantasma. Si el fantasma es normalmente invisible, se vuelve algo visible ( obstaculizando sus intentos de sigilo en un grado). El Cypher permanece activo durante diez minutos por nivel de Cypher.</p>",
+    "archived": false,
+    "favorite": false,
+    "basic": {
+      "level": "1d6+1",
+      "type": [
+        2,
+        1
+      ],
+      "identified": true
+    },
+    "settings": {
+      "general": {
+        "nameUnidentified": ""
+      }
+    }
+  },
+  "effects": [],
+  "flags": {},
+  "_stats": {
+    "systemId": "cyphersystem",
+    "systemVersion": "3.0.0",
+    "coreVersion": "12.330",
+    "createdTime": 1683651287149,
+    "modifiedTime": 1723472799938,
+    "lastModifiedBy": "8a7UeBuE2Te4Qbf0",
+    "compendiumSource": null,
+    "duplicateSource": null
+  },
+  "_id": "m1T7xBh4fvJFnxUk",
+  "folder": null,
+  "sort": 0,
+  "ownership": {
+    "default": 0,
+    "yThCrv1jSfPXOC2U": 3
+  },
+  "_key": "!items!m1T7xBh4fvJFnxUk"
+}

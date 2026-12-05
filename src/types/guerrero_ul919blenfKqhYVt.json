@@ -1,0 +1,41 @@
+{
+  "name": "Guerrero",
+  "_id": "ul919blenfKqhYVt",
+  "folder": null,
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {},
+  "categories": [],
+  "_key": "!journal!ul919blenfKqhYVt",
+  "pages": [
+    {
+      "name": "Guerrero",
+      "type": "text",
+      "_id": "hx2frqK3nZAljuuK",
+      "sort": 0,
+      "title": {
+        "show": true,
+        "level": 1
+      },
+      "image": {},
+      "text": {
+        "format": 1,
+        "content": "<p>@type</p><p>@UUID[Compendium.drsc-es-compendio-foundry.cypher-journals.JournalEntry.kAW8N0FzrRiXZmDB.JournalEntryPage.aDiqxJRuQAbhZ3cy]{Guerrero}</p><ul><li><p><strong>Fantasía/Cuento de hadas</strong> Guerrero, luchador, espadachín, caballero, bárbaro, soldado, mirmidón, valquiria</p></li><li><p><strong>Moderno/Horror/Romance:</strong> policía, soldado, vigilante, detective, guardia, pendenciero, rudo, atleta</p></li><li><p><strong>Ciencia ficción:</strong> oficial de seguridad, guerrero, soldado, mercenario</p></li><li><p><strong>Superhéroe/Post-apocalíptico:</strong> héroe, muro, matón</p></li></ul><p>Eres un buen aliado para tener en una pelea. Sabes utilizar las armas y defenderte. Dependiendo del género y del escenario en cuestión, esto puede significar blandir una espada y un escudo en una arena de gladiadores, un AK-47 y una bandolera de granadas en un tiroteo salvaje, o un rifle bláster y una armadura potenciada al explorar un planeta alienígena.</p><ul><li><p><strong>Rol individual:</strong> Los guerreros son personas físicas y orientadas a la acción. Es más probable que superen un reto utilizando la fuerza que por otros medios, y suelen tomar el camino más directo hacia sus objetivos.</p></li><li><p><strong>Rol en el grupo:</strong> Los guerreros suelen ser los que más castigo reciben en una situación de peligro. A menudo les corresponde proteger a los demás miembros del grupo de las amenazas. Esto a veces significa que los guerreros también asumen roles de liderazgo, al menos en el combate y en otros momentos de peligro.</p></li><li><p><strong>Rol en la sociedad:</strong> Los guerreros no siempre son soldados o mercenarios. Cualquiera que esté preparado para la violencia, o incluso para la violencia potencial, puede ser un Guerrero. Esto incluye guardias, vigilantes, policías, marineros o personas con otros roles o profesiones que sepan defenderse con habilidad.</p></li><li><p><strong>Guerreros avanzados:</strong> A medida que los guerreros avanzan, su habilidad en la batalla -ya sea defendiéndose o infligiendo daño- aumenta hasta niveles impresionantes. En los rangos más altos, a menudo pueden enfrentarse a grupos de enemigos por sí solos o enfrentarse a cualquiera.</p></li></ul><p>@might 10</p><p>@speed 10</p><p>@intellect 8</p><p>@effort 1</p><p>@skill @Compendium[drsc-es-compendio-foundry.basic-skills.GA74AkWhC7i4Z8sZ]</p><p>@skill @Compendium[drsc-es-compendio-foundry.basic-skills.wHxvX2zJOKo27GBe]</p><p>@skill @Compendium[drsc-es-compendio-foundry.basic-skills.d554SLnkyNqPDDOc]</p><h2>Guerrero de primer rango</h2><p>@ability @Compendium[drsc-es-compendio-foundry.abilities.8hiUfUNY3u2IpVDa] @tier 1</p><p>@ability @Compendium[drsc-es-compendio-foundry.abilities.6cMg5QXB71YNgoaM] @tier 1</p><p>@ability @Compendium[drsc-es-compendio-foundry.abilities.2x7nMe9ZGp3VjI8B] @tier 1</p><p>@ability @Compendium[drsc-es-compendio-foundry.abilities.uatcX3o1oB2Stc4u] @tier 1</p><p>@ability @Compendium[drsc-es-compendio-foundry.abilities.7BS6IEcYlEp5v3OC] @tier 1</p><p>@ability @Compendium[drsc-es-compendio-foundry.abilities.noCgrKbB370cfzQg] @tier 1</p><p>@ability @Compendium[drsc-es-compendio-foundry.abilities.yszDDDpH6m16dEoV] @tier 1</p><p>@ability @Compendium[drsc-es-compendio-foundry.abilities.o2ZDoteWQsFsqTJr] @tier 1</p><p>@ability @Compendium[drsc-es-compendio-foundry.abilities.YZB37b80VQGMUscp] @tier 1</p><p>@ability @Compendium[drsc-es-compendio-foundry.abilities.7X2zbrkFSNbyhA5G] @tier 1</p><p>@ability @Compendium[drsc-es-compendio-foundry.abilities.o2iiTUXdkMPREkvK] @tier 1</p><h2>Guerrero de segundo rango</h2><p>@ability @Compendium[drsc-es-compendio-foundry.abilities.36nlDXhOP5e5dfns] @tier 2</p><p>@ability @Compendium[drsc-es-compendio-foundry.abilities.EERMWn1af0S8wAWN] @tier 2</p><p>@ability @Compendium[drsc-es-compendio-foundry.abilities.CtRvLxfUlCynJv1B] @tier 2</p><p>@ability @Compendium[drsc-es-compendio-foundry.abilities.HHQzosgWahaIYPwk] @tier 2</p><p>@ability @Compendium[drsc-es-compendio-foundry.abilities.S3L1oym8fpx0NsAc] @tier 2</p><p>@ability @Compendium[drsc-es-compendio-foundry.abilities.szw7tHW0OjI2fjpJ] @tier 2</p><h2>Guerrero de tercer rango</h2><p>@ability @Compendium[drsc-es-compendio-foundry.abilities.bPr34XiLw2Dqb4VJ] @tier 3</p><p>@ability @Compendium[drsc-es-compendio-foundry.abilities.t3zUlk8c5WEBXXO8] @tier 3</p><p>@ability @Compendium[drsc-es-compendio-foundry.abilities.DhbLcVuqEZmS6Z2y] @tier 3</p><p>@ability @Compendium[drsc-es-compendio-foundry.abilities.4eCjeGPA0ovnwIfu] @tier 3</p><p>@ability @Compendium[drsc-es-compendio-foundry.abilities.73miZT5kYFyxnPOT] @tier 3</p><p>@ability @Compendium[drsc-es-compendio-foundry.abilities.Rr4oB1lUzuzFHNHQ] @tier 3</p><p>@ability @Compendium[drsc-es-compendio-foundry.abilities.XqGE5QLHnpIKB5rB] @tier 3</p><p>@ability @Compendium[drsc-es-compendio-foundry.abilities.bkQnnjRFJS9VpaY5] @tier 3</p><p>@ability @Compendium[drsc-es-compendio-foundry.abilities.M49EI6qapNJC2aLR] @tier 3</p><p>@ability @Compendium[drsc-es-compendio-foundry.abilities.YIzrA5i8eBSPMFzj] @tier 3</p><p>@ability @Compendium[drsc-es-compendio-foundry.abilities.4s3SAqu0lb5qzfzL] @tier 3</p><p>@ability @Compendium[drsc-es-compendio-foundry.abilities.u1GhDcfpVXITVtOc] @tier 3</p><h2>Guerrero de cuarto rango</h2><p>@ability @Compendium[drsc-es-compendio-foundry.abilities.blm1Z8JxvWOiFf0b] @tier 4</p><p>@ability @Compendium[drsc-es-compendio-foundry.abilities.GlXd4oFI9Fqq3rAX] @tier 4</p><p>@ability @Compendium[drsc-es-compendio-foundry.abilities.wxAZnuQkvWosLzkN] @tier 4</p><p>@ability @Compendium[drsc-es-compendio-foundry.abilities.mUizWF7k2XD7ykRJ] @tier 4</p><p>@ability @Compendium[drsc-es-compendio-foundry.abilities.M5QroBlhUCULt6MD] @tier 4</p><p>@ability @Compendium[drsc-es-compendio-foundry.abilities.RO8dmB90aRPOmCuJ] @tier 4</p><p>@ability @Compendium[drsc-es-compendio-foundry.abilities.gNRMG3mJTzWaCGph] @tier 4</p><p>@ability @Compendium[drsc-es-compendio-foundry.abilities.PTVAJGFiXDueX8az] @tier 4</p><p>@ability @Compendium[drsc-es-compendio-foundry.abilities.yJDNsRAG3Elm6PWp] @tier 4</p><h2>Guerrero de quinto rango</h2><p>@ability @Compendium[drsc-es-compendio-foundry.abilities.IFb8NX06xgWM7H98] @tier 5</p><p>@ability @Compendium[drsc-es-compendio-foundry.abilities.t6VEEwEsQUIImebW] @tier 5</p><p>@ability @Compendium[drsc-es-compendio-foundry.abilities.oroWEBbp3cvrYwH9] @tier 5</p><p>@ability @Compendium[drsc-es-compendio-foundry.abilities.LTqgcoprvBF2ZkdH] @tier 5</p><p>@ability @Compendium[drsc-es-compendio-foundry.abilities.4k5JFV78A5SiPjFo] @tier 5</p><p>@ability @Compendium[drsc-es-compendio-foundry.abilities.kNSRytTtQX0rU3aE] @tier 5</p><p>@ability @Compendium[drsc-es-compendio-foundry.abilities.AmZDmnmP7CxSSN4h] @tier 5</p><p>@ability @Compendium[drsc-es-compendio-foundry.abilities.WrJDw2X8JHcljjP4] @tier 5</p><p>@ability @Compendium[drsc-es-compendio-foundry.abilities.M0pjZXQ9996hfUPs] @tier 5</p><h2>Guerrero de sexto rango</h2><p>@ability @Compendium[drsc-es-compendio-foundry.abilities.s8NShtaUrW0Oxolo] @tier 6</p><p>@ability @Compendium[drsc-es-compendio-foundry.abilities.KNElOxbWobS1ygLv] @tier 6</p><p>@ability @Compendium[drsc-es-compendio-foundry.abilities.KDZeCZJxjCQzlTxA] @tier 6</p><p>@ability @Compendium[drsc-es-compendio-foundry.abilities.syJ3mkT2hHR2MY3o] @tier 6</p><p>@ability @Compendium[drsc-es-compendio-foundry.abilities.Cz0KkzZPnlX1oTYz] @tier 6</p><p>@ability @Compendium[drsc-es-compendio-foundry.abilities.MQewTo9NscKVUUNz] @tier 6</p>",
+        "markdown": ""
+      },
+      "video": {
+        "controls": true,
+        "volume": 0.5
+      },
+      "src": null,
+      "system": {},
+      "ownership": {
+        "default": -1
+      },
+      "flags": {},
+      "_key": "!journal.pages!ul919blenfKqhYVt.hx2frqK3nZAljuuK"
+    }
+  ]
+}

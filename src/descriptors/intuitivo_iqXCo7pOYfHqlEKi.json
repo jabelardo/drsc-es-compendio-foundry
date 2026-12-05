@@ -1,0 +1,41 @@
+{
+  "name": "Intuitivo",
+  "_id": "iqXCo7pOYfHqlEKi",
+  "folder": null,
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {},
+  "categories": [],
+  "_key": "!journal!iqXCo7pOYfHqlEKi",
+  "pages": [
+    {
+      "name": "Intuitivo",
+      "type": "text",
+      "_id": "IN2O1TbuaDdqifvE",
+      "sort": 0,
+      "title": {
+        "show": true,
+        "level": 1
+      },
+      "image": {},
+      "text": {
+        "format": 1,
+        "content": "<p>@descriptor</p><p>@UUID[Compendium.drsc-es-compendio-foundry.cypher-journals.JournalEntry.6Ql7mKUBM7evgCNf.JournalEntryPage.3PoltlhtnG6NMzaq]{Intuitivo}</p><p>A menudo le hace ilusión saber qué dirá alguien, cómo reaccionará o cómo se desarrollarán los acontecimientos. Tal vez tengas un sentido mutante, tal vez puedas ver unos momentos antes en el tiempo, o tal vez simplemente seas bueno leyendo a la gente y extrapolando una situación. Sea cual sea el caso, muchos de los que te miran a los ojos apartan inmediatamente la mirada, como si tuvieran miedo de lo que podrías ver en su expresión.</p><p>Obtienes las siguientes características:</p><ul><li><p><strong>Innato:</strong> +2 a tu Reserva de Intelecto.</p></li><li><p><strong>Habilidad:</strong> Eres competente en percepción.</p></li><li><p><strong>Saber qué hacer:</strong> Puedes actuar inmediatamente, aunque no sea tu turno. Después, en tu siguiente turno normal, cualquier acción que realices se verá obstaculizada. Puedes hacer esto una vez, aunque la habilidad se renueva cada vez que haces una Tirada de Recuperación.</p></li><li><p><strong>Vínculo con la aventura inicial:</strong> De la siguiente lista, elige cómo te involucraste en la primera aventura.</p></li></ul><ol><li>Sabías que tenías que venir.</li><li>Has convencido a uno de los otros PJs de que tu intuición es inestimable.</li><li>Sentiste que algo terrible sucedería si no ibas.</li><li>Confía en que la razón por la que ha llegado a este punto se aclarará pronto.</li></ol><p>@intellect +2</p>",
+        "markdown": ""
+      },
+      "video": {
+        "controls": true,
+        "volume": 0.5
+      },
+      "src": null,
+      "system": {},
+      "ownership": {
+        "default": -1
+      },
+      "flags": {},
+      "_key": "!journal.pages!iqXCo7pOYfHqlEKi.IN2O1TbuaDdqifvE"
+    }
+  ]
+}

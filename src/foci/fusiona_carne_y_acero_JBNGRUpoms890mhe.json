@@ -1,0 +1,41 @@
+{
+  "name": "Fusiona carne y acero",
+  "_id": "JBNGRUpoms890mhe",
+  "folder": null,
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {},
+  "categories": [],
+  "_key": "!journal!JBNGRUpoms890mhe",
+  "pages": [
+    {
+      "name": "Fusiona carne y acero",
+      "type": "text",
+      "_id": "VmGKR909NpRGtLRk",
+      "sort": 0,
+      "title": {
+        "show": true,
+        "level": 1
+      },
+      "image": {},
+      "text": {
+        "format": 1,
+        "content": "<p>@focus</p><p>@UUID[Compendium.drsc-es-compendio-foundry.cypher-journals.JournalEntry.HU5p27cbP2MeMvJY.JournalEntryPage.X1FbivbEyTqZNM1W]{Fusiona carne y acero}</p><p>Tu cuerpo es en parte una máquina.</p><p>@ability @Compendium[drsc-es-compendio-foundry.abilities.dPFQTFRzv7D7PYKq] @tier 1</p><p>@ability @Compendium[drsc-es-compendio-foundry.abilities.4dTGeclZRVjzn5tT] @tier 2</p><p>Elige uno de:</p><p>@ability @Compendium[drsc-es-compendio-foundry.abilities.syiylO75dZlcUp3i] @tier 3</p><p>@ability @Compendium[drsc-es-compendio-foundry.abilities.NFsoXUQaq3I5h2UY] @tier 3</p><p>@ability @Compendium[drsc-es-compendio-foundry.abilities.42sPqHxJEybiZ6Vh] @tier 4</p><p>@ability @Compendium[drsc-es-compendio-foundry.abilities.Uk6ceaEWFjcoHNTI] @tier 5</p><p>Elige uno de:</p><p>@ability @Compendium[drsc-es-compendio-foundry.abilities.laxdkyrDuOhxfWKc] @tier 6</p><p>@ability @Compendium[drsc-es-compendio-foundry.abilities.fkedtvx6UakJPOZN] @tier 6</p>",
+        "markdown": ""
+      },
+      "video": {
+        "controls": true,
+        "volume": 0.5
+      },
+      "src": null,
+      "system": {},
+      "ownership": {
+        "default": -1
+      },
+      "flags": {},
+      "_key": "!journal.pages!JBNGRUpoms890mhe.VmGKR909NpRGtLRk"
+    }
+  ]
+}

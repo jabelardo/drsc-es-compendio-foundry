@@ -1,0 +1,41 @@
+{
+  "name": "Habla por la tierra",
+  "_id": "v5WCT8pGCSaOhUvU",
+  "folder": null,
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {},
+  "categories": [],
+  "_key": "!journal!v5WCT8pGCSaOhUvU",
+  "pages": [
+    {
+      "name": "Habla por la tierra",
+      "type": "text",
+      "_id": "ai501MKTmAYNc13q",
+      "sort": 0,
+      "title": {
+        "show": true,
+        "level": 1
+      },
+      "image": {},
+      "text": {
+        "format": 1,
+        "content": "<p>@focus</p><p>@UUID[Compendium.drsc-es-compendio-foundry.cypher-journals.JournalEntry.HU5p27cbP2MeMvJY.JournalEntryPage.ydpLOlu9ld4wN4OI]{Habla por la tierra}</p><p>Tu conexión espiritual con la naturaleza y el medio ambiente te otorga habilidades místicas.</p><p>@ability @Compendium[drsc-es-compendio-foundry.abilities.0Wq39mJ9oXA415qx] @tier 1</p><p>@ability @Compendium[drsc-es-compendio-foundry.abilities.8KYjSKp6ieQ8YXUy] @tier 1</p><p>@ability @Compendium[drsc-es-compendio-foundry.abilities.zW0cZJQTR0tHUmn3] @tier 2</p><p>Elige uno de:</p><p>@ability @Compendium[drsc-es-compendio-foundry.abilities.gT21nqWZ9Es576oC] @tier 3</p><p>@ability @Compendium[drsc-es-compendio-foundry.abilities.OIk4usP2NFT0tDu7] @tier 3</p><p>@ability @Compendium[drsc-es-compendio-foundry.abilities.RfGCXsX7JXEr8fMw] @tier 4</p><p>@ability @Compendium[drsc-es-compendio-foundry.abilities.UJpMPRD25O7HvhbV] @tier 5</p><p>Elige uno de:</p><p>@ability @Compendium[drsc-es-compendio-foundry.abilities.2lhnVWUMX1Nu6KVj] @tier 6</p><p>@ability @Compendium[drsc-es-compendio-foundry.abilities.jhdgI9rV2mpH6JQU] @tier 6</p>",
+        "markdown": ""
+      },
+      "video": {
+        "controls": true,
+        "volume": 0.5
+      },
+      "src": null,
+      "system": {},
+      "ownership": {
+        "default": -1
+      },
+      "flags": {},
+      "_key": "!journal.pages!v5WCT8pGCSaOhUvU.ai501MKTmAYNc13q"
+    }
+  ]
+}

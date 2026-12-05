@@ -1,0 +1,169 @@
+{
+  "name": "Espectro (Ciencia Ficción)",
+  "type": "npc",
+  "img": "modules/drsc-es-compendio-foundry/img/tokens/humanoid_alien.webp",
+  "system": {
+    "version": 4,
+    "basic": {
+      "level": 4
+    },
+    "pools": {
+      "health": {
+        "value": 15,
+        "max": 15
+      }
+    },
+    "combat": {
+      "damage": 6,
+      "armor": 0
+    },
+    "description": "",
+    "notes": "<p>Los espectros (Homo vacuus) están diseñados genéticamente para vivir en el vacío del espacio metabolizando directamente las partículas cargadas de alta energía que abundan en el vacío. Aunque provienen de la estirpe humana, los espectros tienen un cuerpo alienígena, a veces ocultándose en capas de tejido similar a un sudario, otras veces revelándose como entes tenues y alargados de plasma rojo brillante. En algunos entornos, los espectros son socios de los humanos, trabajando en lugares donde a los humanos les resultaría difícil. En otros escenarios, los espectros siguieron su propio camino generaciones atrás, y redescubrirlos sería un escenario de primer contacto. Alternativamente, los espectros podrían ser una amenaza para los humanos, odiándolos por haber creado una especie forzada a pasar su existencia en el oscuro vacío del espacio.</p><p><strong>Motivación:</strong> Varía con el individuo o el escenario</p><p><strong>Entorno:</strong> Cualquier lugar en el vacío, aunque normalmente con acceso a algún tipo de fuente de radiación enriquecida. Entornos con 1 G o superior acaban matando a los espectros.</p><p><strong>Salud:</strong> 15</p><p><strong>Daño que inflige:</strong> 6 puntos</p><p><strong>Armadura:</strong> 15</p><p><strong>Movimiento:</strong> Corto al volar en G cero y baja</p><p><strong>Ajustes</strong>: Nivel 7 para tareas de percepción y sigilo</p><p><strong>Combate:</strong> Los espectros pueden desplegarse de sus mortajas de ocultación y atacar con extremidades radiactivas para causar 6 puntos de daño de Velocidad por radiación ionizante (ignora la mayoría de Armaduras), o si están disponibles, armas tecnológicas. Algunos pueden dirigir la radiación ionizante como ataques a distancia, aunque hacerlo le cuesta al espectro 1 punto de Salud. Los espectros son inmunes a la radiación, y los ataques que usan radiación curan la salud perdida de un espectro por la cantidad de daño que el ataque habría causado de otro modo. La gravedad de 1 G o superior obstaculiza todas las acciones de los espectros.</p><p><strong>Interacción:</strong> Los espectros se comunican por radio. Reaccionan ante los extraños según sea su rol en el escenario.</p><p><strong>Uso:</strong> Una estación espacial lejana interrumpe toda comunicación. Se envían investigadores para averiguar qué ha ocurrido. Una vez a bordo, desentrañan pistas que sugieren que los espectros pueden haber sido los responsables.</p><p><strong>Botín:</strong> Algunos espectros llevan objetos y equipo valiosos.</p><blockquote><p><strong>Intromisión del DJ:</strong> El personaje atacado también debe tener éxito en una Defensa por Vigor, o recibe 3 puntos adicionales de daño ambiental y contrae la enfermedad por radiación.</p></blockquote>",
+    "settings": {
+      "general": {
+        "initiativeBonus": 0,
+        "hideArchive": false
+      },
+      "equipment": {
+        "ammo": {
+          "active": false
+        },
+        "attacks": {
+          "active": false
+        },
+        "armor": {
+          "active": false
+        },
+        "cyphers": {
+          "active": false,
+          "label": ""
+        },
+        "artifacts": {
+          "active": false,
+          "label": ""
+        },
+        "oddities": {
+          "active": false,
+          "label": ""
+        },
+        "materials": {
+          "active": false,
+          "label": ""
+        }
+      }
+    }
+  },
+  "prototypeToken": {
+    "name": "Espectro (Ciencia Ficción)",
+    "displayName": 50,
+    "actorLink": false,
+    "texture": {
+      "src": "modules/drsc-es-compendio-foundry/img/tokens/humanoid_alien.webp",
+      "scaleX": 1,
+      "scaleY": 1,
+      "offsetX": 0,
+      "offsetY": 0,
+      "rotation": 0,
+      "tint": "#ffffff",
+      "anchorX": 0.5,
+      "anchorY": 0.5,
+      "fit": "contain",
+      "alphaThreshold": 0.75
+    },
+    "width": 1,
+    "height": 1,
+    "lockRotation": false,
+    "rotation": 0,
+    "alpha": 1,
+    "disposition": -1,
+    "displayBars": 20,
+    "bar1": {
+      "attribute": "pools.health"
+    },
+    "bar2": {
+      "attribute": "basic.level"
+    },
+    "light": {
+      "alpha": 0.5,
+      "angle": 360,
+      "bright": 0,
+      "color": null,
+      "coloration": 1,
+      "dim": 0,
+      "attenuation": 0.5,
+      "luminosity": 0.5,
+      "saturation": 0,
+      "contrast": 0,
+      "shadows": 0,
+      "animation": {
+        "type": null,
+        "speed": 5,
+        "intensity": 5,
+        "reverse": false
+      },
+      "darkness": {
+        "min": 0,
+        "max": 1
+      },
+      "negative": false,
+      "priority": 0
+    },
+    "sight": {
+      "enabled": false,
+      "range": 0,
+      "angle": 360,
+      "visionMode": "basic",
+      "color": null,
+      "attenuation": 0.1,
+      "brightness": 0,
+      "saturation": 0,
+      "contrast": 0
+    },
+    "detectionModes": [],
+    "flags": {},
+    "randomImg": false,
+    "appendNumber": false,
+    "prependAdjective": false,
+    "hexagonalShape": 0,
+    "occludable": {
+      "radius": 0
+    },
+    "ring": {
+      "enabled": false,
+      "colors": {
+        "ring": null,
+        "background": null
+      },
+      "effects": 1,
+      "subject": {
+        "scale": 1,
+        "texture": null
+      }
+    }
+  },
+  "items": [],
+  "effects": [],
+  "ownership": {
+    "default": 0,
+    "yThCrv1jSfPXOC2U": 3
+  },
+  "flags": {
+    "core": {
+      "sourceId": "Actor.IbXzuv5DF8KR4rkr"
+    }
+  },
+  "_stats": {
+    "systemId": "cyphersystem",
+    "systemVersion": "2.11.1",
+    "coreVersion": "12.331",
+    "createdTime": 1676462490442,
+    "modifiedTime": 1744894310963,
+    "lastModifiedBy": "8a7UeBuE2Te4Qbf0",
+    "compendiumSource": "Actor.IbXzuv5DF8KR4rkr",
+    "duplicateSource": null
+  },
+  "folder": null,
+  "sort": 5400000,
+  "_id": "Av60zqpEoWoq0HVt",
+  "_key": "!actors!Av60zqpEoWoq0HVt"
+}

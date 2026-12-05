@@ -1,0 +1,172 @@
+{
+  "_id": "StSE44DNprZ4X4t8",
+  "name": "Goblin",
+  "type": "npc",
+  "img": "modules/drsc-es-compendio-foundry/img/tokens/humanoid_goblinoid.webp",
+  "items": [],
+  "effects": [],
+  "folder": null,
+  "sort": 10300000,
+  "flags": {},
+  "system": {
+    "version": 4,
+    "basic": {
+      "level": 1
+    },
+    "pools": {
+      "health": {
+        "value": 3,
+        "max": 3
+      }
+    },
+    "combat": {
+      "damage": 2,
+      "armor": 0
+    },
+    "description": "",
+    "notes": "<p>Los goblins son duendes son malvados, codiciosos y perversamente ingeniosos. Por lo general, no son más grandes que los niños y pueden parecer una chusma molesta, pero esa ilusión esconde algo mucho más astuto. Los miembros de la tribu trabajan juntos para lograr sus objetivos de asesinato, secuestro y robo.</p><p><strong>Motivación:</strong> La codicia y el robo</p><p><strong>Entorno:</strong> Túneles y cuevas, en grupos de diez o más</p><p><strong>Salud:</strong> 3</p><p><strong>Daño que inflige:</strong> 2 puntos</p><p><strong>Movimiento:</strong> Corto</p><p><strong>Ajustes:</strong> Nivel 5 para tareas relacionadas con la percepción, el sigilo y la colocación de trampas</p><p><strong>Combate:</strong> Los goblins atacan desde las sombras con emboscadas y tácticas de golpear y huir. Cuando tienen sorpresa, atacan como criaturas de nivel 4 e infligen 2 puntos de daño adicional, e intentan atraer a las presas más grandes hacia las trampas de nivel 5 que han colocado previamente. Suelen huir ante el peligro real.</p><p><strong>Interacción:</strong> Los goblins son unos embaucadores mentirosos, pero se les puede acobardar para que cooperen durante periodos cortos.</p><p><strong>Uso:</strong> Ladrones y asesinos, los goblins son enemigos de todos, incluso de las tribus de goblins rivales.</p><p><strong>Botín:</strong> Aparte de las armas, cada goblin lleva un alijo personal, que incluye huesos, piedras brillantes, palos y otros trozos de basura sin valor, además de dinero equivalente a un objeto barato.</p><blockquote><p><strong>Intromisión del DJ:</strong> El goblin envenenó su cuchillo. Si es golpeado, el personaje debe hacer una tirada de Defensa por Vigor o descender inmediatamente un grado en el Registro de Daño.</p></blockquote>",
+    "settings": {
+      "general": {
+        "initiativeBonus": 0,
+        "hideArchive": false
+      },
+      "equipment": {
+        "ammo": {
+          "active": false
+        },
+        "attacks": {
+          "active": false
+        },
+        "armor": {
+          "active": false
+        },
+        "cyphers": {
+          "active": false,
+          "label": ""
+        },
+        "artifacts": {
+          "active": false,
+          "label": ""
+        },
+        "oddities": {
+          "active": false,
+          "label": ""
+        },
+        "materials": {
+          "active": false,
+          "label": ""
+        }
+      },
+      "skills": {},
+      "abilities": {}
+    },
+    "teen": {
+      "pools": {},
+      "basic": {},
+      "settings": {}
+    }
+  },
+  "ownership": {
+    "default": 0,
+    "N1n5f3sdQOJFmoJe": 3
+  },
+  "prototypeToken": {
+    "name": "Goblin",
+    "displayName": 50,
+    "actorLink": false,
+    "width": 1,
+    "height": 1,
+    "lockRotation": false,
+    "rotation": 0,
+    "alpha": 1,
+    "light": {
+      "alpha": 0.5,
+      "angle": 360,
+      "bright": 0,
+      "coloration": 1,
+      "dim": 0,
+      "luminosity": 0.5,
+      "saturation": 0,
+      "contrast": 0,
+      "shadows": 0,
+      "animation": {
+        "speed": 5,
+        "intensity": 5,
+        "reverse": false,
+        "type": null
+      },
+      "darkness": {
+        "min": 0,
+        "max": 1
+      },
+      "attenuation": 0.5,
+      "color": null,
+      "negative": false,
+      "priority": 0
+    },
+    "disposition": -1,
+    "displayBars": 20,
+    "bar1": {
+      "attribute": "pools.health"
+    },
+    "bar2": {
+      "attribute": "basic.level"
+    },
+    "flags": {},
+    "randomImg": false,
+    "texture": {
+      "src": "modules/drsc-es-compendio-foundry/img/tokens/humanoid_goblinoid.webp",
+      "scaleX": 1,
+      "scaleY": 1,
+      "offsetX": 0,
+      "offsetY": 0,
+      "rotation": 0,
+      "tint": "#ffffff",
+      "anchorX": 0.5,
+      "anchorY": 0.5,
+      "fit": "contain",
+      "alphaThreshold": 0.75
+    },
+    "sight": {
+      "angle": 360,
+      "enabled": false,
+      "range": 0,
+      "brightness": 1,
+      "visionMode": "basic",
+      "color": null,
+      "attenuation": 0.1,
+      "saturation": 0,
+      "contrast": 0
+    },
+    "detectionModes": [],
+    "appendNumber": false,
+    "prependAdjective": false,
+    "hexagonalShape": 0,
+    "occludable": {
+      "radius": 0
+    },
+    "ring": {
+      "enabled": false,
+      "colors": {
+        "ring": null,
+        "background": null
+      },
+      "effects": 1,
+      "subject": {
+        "scale": 1,
+        "texture": null
+      }
+    }
+  },
+  "_stats": {
+    "systemId": "cyphersystem",
+    "systemVersion": "2.11.1",
+    "coreVersion": "12.331",
+    "createdTime": null,
+    "modifiedTime": 1744887499536,
+    "lastModifiedBy": "8a7UeBuE2Te4Qbf0",
+    "compendiumSource": null,
+    "duplicateSource": null
+  },
+  "_key": "!actors!StSE44DNprZ4X4t8"
+}

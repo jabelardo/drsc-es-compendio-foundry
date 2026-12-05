@@ -1,0 +1,41 @@
+{
+  "name": "Osa",
+  "type": "artifact",
+  "img": "systems/cyphersystem/icons/items/artifact.svg",
+  "system": {
+    "version": 2,
+    "description": "<p><strong>Nivel:</strong> 1d6</p><p><strong>Aspecto:</strong> Trozo de madera tallado en forma de oso</p><p><strong>Efecto:</strong> Cuando se coloca en la boca, transforma al portador en una osa. Mientras está en esta forma, el usuario gana +4 a su Reserva de Vigor, +4 a su Reserva de Velocidad, y +1 a Armadura. También puede comunicarse con otros osos. El efecto dura diez minutos.</p><p><strong>Agotamiento:</strong> 1 en 1d6</p>",
+    "archived": false,
+    "favorite": false,
+    "basic": {
+      "level": "1d6",
+      "depletion": "1 en [[/r d6]]",
+      "identified": true
+    },
+    "settings": {
+      "general": {
+        "nameUnidentified": ""
+      }
+    }
+  },
+  "effects": [],
+  "flags": {},
+  "_stats": {
+    "systemId": "cyphersystem",
+    "systemVersion": "2.6.0",
+    "coreVersion": "12.328",
+    "createdTime": 1685301160309,
+    "modifiedTime": 1685302332335,
+    "lastModifiedBy": "yThCrv1jSfPXOC2U",
+    "compendiumSource": null,
+    "duplicateSource": null
+  },
+  "_id": "n6he3GNmrQZ0Qbbx",
+  "folder": null,
+  "sort": 0,
+  "ownership": {
+    "default": 0,
+    "yThCrv1jSfPXOC2U": 3
+  },
+  "_key": "!items!n6he3GNmrQZ0Qbbx"
+}

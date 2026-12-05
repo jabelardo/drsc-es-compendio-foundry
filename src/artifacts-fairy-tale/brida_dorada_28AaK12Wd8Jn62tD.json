@@ -1,0 +1,41 @@
+{
+  "name": "Brida dorada",
+  "type": "artifact",
+  "img": "systems/cyphersystem/icons/items/artifact.svg",
+  "system": {
+    "version": 2,
+    "description": "<p><strong>Nivel:</strong> 1d6 + 2</p><p><strong>Aspecto:</strong> Cabezada de oro</p><p><strong>Efecto:</strong> Para activar la brida, el usuario debe tener éxito en una interacción de Intelecto con una bestia cuyo nivel no supere el nivel del artefacto. La brida se une a la criatura, que inmediatamente se calma. La criatura espera las órdenes del usuario y las cumple lo mejor que pueda. La criatura permanece calmada durante un número de horas igual al nivel del artefacto menos el nivel de la criatura. (Si el resultado es 0 o menos, la criatura queda esclavizada sólo durante un minuto).</p><p><strong>Agotamiento:</strong> 1 en 1d10</p>",
+    "archived": false,
+    "favorite": false,
+    "basic": {
+      "level": "1d6+2",
+      "depletion": "1 en [[/r d10]]",
+      "identified": true
+    },
+    "settings": {
+      "general": {
+        "nameUnidentified": ""
+      }
+    }
+  },
+  "effects": [],
+  "flags": {},
+  "_stats": {
+    "systemId": "cyphersystem",
+    "systemVersion": "2.6.0",
+    "coreVersion": "12.328",
+    "createdTime": 1685299702723,
+    "modifiedTime": 1685302332334,
+    "lastModifiedBy": "yThCrv1jSfPXOC2U",
+    "compendiumSource": null,
+    "duplicateSource": null
+  },
+  "_id": "28AaK12Wd8Jn62tD",
+  "folder": null,
+  "sort": 0,
+  "ownership": {
+    "default": 0,
+    "yThCrv1jSfPXOC2U": 3
+  },
+  "_key": "!items!28AaK12Wd8Jn62tD"
+}

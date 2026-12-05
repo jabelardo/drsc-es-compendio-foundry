@@ -1,0 +1,41 @@
+{
+  "name": "Arriesgado",
+  "_id": "UjwEdlnSe9RGdFRn",
+  "folder": null,
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {},
+  "categories": [],
+  "_key": "!journal!UjwEdlnSe9RGdFRn",
+  "pages": [
+    {
+      "name": "Arriesgado",
+      "type": "text",
+      "_id": "DjM4c8oFpj5Q6sfW",
+      "sort": 0,
+      "title": {
+        "show": true,
+        "level": 1
+      },
+      "image": {},
+      "text": {
+        "format": 1,
+        "content": "<p>@descriptor</p><p>@UUID[Compendium.drsc-es-compendio-foundry.cypher-journals.JournalEntry.6Ql7mKUBM7evgCNf.JournalEntryPage.MJ4TeDqxjqkfo0C1]{Arriesgado}</p><p>Forma parte de tu naturaleza cuestionar lo que otros creen que no se puede o no se debe hacer. No estás loco, por supuesto; no intentarías saltar un abismo de un kilómetro de ancho sólo porque te atreves. Está lo imposible y lo apenas posible. A ti te gusta ir más lejos que los demás, porque te da un subidón de satisfacción y placer cuando lo consigues. Cuanto más lo consigues, más buscas el siguiente reto arriesgado con el que ponerte a prueba.</p><p>Obtienes las siguientes características:</p><ul><li><p><strong>Ágil:</strong> +4 a tu Reserva de Velocidad.</p></li><li><p><strong>Habilidad:</strong> Eres experto en aprovechar el riesgo, y eres competente en tareas que implican algún elemento de azar, como jugar o elegir entre dos o tres opciones aparentemente iguales.</p></li><li><p><strong>Presionar tu suerte:</strong> Puedes elegir tener éxito automáticamente en una tarea sin tirar, siempre que la dificultad de la tarea no sea superior a 6. Sin embargo, cuando lo haces, también activas una intromisión del DJ como si hubieras sacado un 1. La intromisión no invalida el éxito, pero probablemente lo califica de alguna manera. Puedes hacer esto una vez, aunque la habilidad se renueva cada vez que haces una Tirada de Recuperación de diez horas.</p></li><li><p><strong>Incapacidad:</strong> Eres ágil, pero no escurridizo. Las tareas relacionadas a escabullirse y permanecer en silencio son obstaculizadas.</p></li><li><p><strong>Vínculo con la aventura inicial:</strong> De la siguiente lista, elige cómo te involucraste en la primera aventura.</p></li></ul><ol><li>Parecía que había las mismas probabilidades de que los otros PJs no tuvieran éxito, lo que te parecía bien.</li><li>Crees que las tareas que tienes por delante te plantearán retos únicos y satisfactorios.</li><li>Uno de tus mayores riesgos no ha salido bien y necesitas dinero para pagar esa deuda.</li><li>Te jactaste de no haber visto nunca un riesgo que no te gustara, que es como has llegado a este punto.</li></ol><p>@speed +4</p>",
+        "markdown": ""
+      },
+      "video": {
+        "controls": true,
+        "volume": 0.5
+      },
+      "src": null,
+      "system": {},
+      "ownership": {
+        "default": -1
+      },
+      "flags": {},
+      "_key": "!journal.pages!UjwEdlnSe9RGdFRn.DjM4c8oFpj5Q6sfW"
+    }
+  ]
+}

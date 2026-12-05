@@ -1,0 +1,44 @@
+{
+  "name": "Hueso cantor",
+  "type": "cypher",
+  "img": "systems/cyphersystem/icons/items/cypher.svg",
+  "system": {
+    "version": 2,
+    "description": "<p><strong>Nivel:</strong> 1d6 + 3</p><p><strong>Aspecto:</strong> Hueso humano tallado en la boquilla de un instrumento musical.</p><p><strong>Efecto:</strong> Cuando se sopla en él, el hueso canta una canción que detalla las debilidades y defectos de un objetivo (hasta el nivel del Cypher) que el usuario elija. Durante diez minutos, todas las tareas relacionadas con el objetivo se alivian para todos los que hayan escuchado la canción del hueso.</p><blockquote><p>Para la mayoría de los objetos mágicos que implican sonido, no es necesario oír físicamente el objeto para obtener los beneficios. \"Oír\" puede implicar sentir vibraciones, telepatía mental mágica, un intérprete de lenguaje de signos, etc.</p></blockquote>",
+    "archived": false,
+    "favorite": false,
+    "basic": {
+      "level": "1d6+3",
+      "type": [
+        2,
+        1
+      ],
+      "identified": true
+    },
+    "settings": {
+      "general": {
+        "nameUnidentified": ""
+      }
+    }
+  },
+  "effects": [],
+  "flags": {},
+  "_stats": {
+    "systemId": "cyphersystem",
+    "systemVersion": "3.0.0",
+    "coreVersion": "12.330",
+    "createdTime": 1685280357900,
+    "modifiedTime": 1723474150672,
+    "lastModifiedBy": "8a7UeBuE2Te4Qbf0",
+    "compendiumSource": null,
+    "duplicateSource": null
+  },
+  "_id": "H1I8i4dEk81DXZbv",
+  "folder": null,
+  "sort": 0,
+  "ownership": {
+    "default": 0,
+    "yThCrv1jSfPXOC2U": 3
+  },
+  "_key": "!items!H1I8i4dEk81DXZbv"
+}

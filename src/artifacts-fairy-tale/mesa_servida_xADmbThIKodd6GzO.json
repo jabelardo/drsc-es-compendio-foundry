@@ -1,0 +1,41 @@
+{
+  "name": "Mesa servida",
+  "type": "artifact",
+  "img": "systems/cyphersystem/icons/items/artifact.svg",
+  "system": {
+    "version": 2,
+    "description": "<p><strong>Nivel:</strong> 1d6</p><p><strong>Aspecto:</strong> Mesa de madera de aspecto común</p><p><strong>Efecto:</strong> Poner la mesa y decir</p><p>\"Mesa servida\" automáticamente llena la mesa con tanta comida y bebida como quepa en su superficie. La mesa no se vacía mientras haya alguien a distancia que aún desee comer. Una vez que un personaje utiliza la capacidad de la mesa, no puede volver a hacerlo hasta después de hacer una tirada de recuperación de diez horas.</p><p><strong>Agotamiento:</strong> 1 en 1d100</p><blockquote><p>Además de las peculiaridades de los artefactos, el sentido común sugiere que los efectos de algunos artefactos atraerán oportunidades o peligros interesantes adicionales. Por ejemplo, si se usa Mesa servida en medio de un bosque, es probable que atraiga a osos y otras bestias hambrientas, mientras que si se usa en medio de la ciudad puede que los personajes consigan nuevos amigos o llamen la atención de los ladrones.</p></blockquote>",
+    "archived": false,
+    "favorite": false,
+    "basic": {
+      "level": "1d6",
+      "depletion": "1 en [[/r d100]]",
+      "identified": true
+    },
+    "settings": {
+      "general": {
+        "nameUnidentified": ""
+      }
+    }
+  },
+  "effects": [],
+  "flags": {},
+  "_stats": {
+    "systemId": "cyphersystem",
+    "systemVersion": "2.6.0",
+    "coreVersion": "12.328",
+    "createdTime": 1685301890834,
+    "modifiedTime": 1685302332336,
+    "lastModifiedBy": "yThCrv1jSfPXOC2U",
+    "compendiumSource": null,
+    "duplicateSource": null
+  },
+  "_id": "xADmbThIKodd6GzO",
+  "folder": null,
+  "sort": 0,
+  "ownership": {
+    "default": 0,
+    "yThCrv1jSfPXOC2U": 3
+  },
+  "_key": "!items!xADmbThIKodd6GzO"
+}

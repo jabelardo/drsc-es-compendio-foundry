@@ -1,0 +1,41 @@
+{
+  "name": "Aprendió de los clásicos",
+  "_id": "s8t5AFEyeSlp601C",
+  "folder": null,
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {},
+  "categories": [],
+  "_key": "!journal!s8t5AFEyeSlp601C",
+  "pages": [
+    {
+      "name": "Aprendió de los clásicos",
+      "type": "text",
+      "_id": "yOVNpapD95kgTQ8L",
+      "sort": 0,
+      "title": {
+        "show": true,
+        "level": 1
+      },
+      "image": {},
+      "text": {
+        "format": 1,
+        "content": "<p>@focus</p><p>@UUID[Compendium.drsc-es-compendio-foundry.cypher-journals.JournalEntry.HU5p27cbP2MeMvJY.JournalEntryPage.MmkvdeLOXhgq8Mas]{Aprendió de los clásicos}</p><p>La magia le resulta intuitiva a algunas personas, pero tú siempre has tenido que esforzarte un poco más. Por suerte, la investigación se te da de forma natural. Sabes qué preguntas hacer; sabes qué libros, páginas web o profesionales tendrán las respuestas. Pasaste años estudiando y practicando, y aprendiste por tu cuenta todo lo que sabes. Ahora eres un mago hábil, siempre deseoso de aprender más, como demuestra tu larga lista de lecturas.</p><p><strong>Conexión:</strong> Elige una de las siguientes, o una de las @UUID[Compendium.drsc-es-compendio-foundry.cypher-journals.JournalEntry.HU5p27cbP2MeMvJY.JournalEntryPage.j3jT3E4N9w3FCeaw]{conexiones del rasgo}.</p><p>1. Elige a otro PJ. Aprecia (aunque no necesariamente comparte) tu obsesión por los libros, las bibliotecas y la investigación.</p><p>2. Elige a otro PJ. Una vez le debiste mucho dinero a este personaje (o al revés), aunque la deuda ya está saldada.</p><p>3. Elige a otro PJ. Te recuerda a un autor poco conocido cuyos libros te encantan, y no puedes evitar que te caiga bien.</p><p>4. Elige a otro PJ. Crees que esta persona es lamentablemente ignorante en muchos temas importantes (historia, magia, ética, etc.).</p><p>@ability @Compendium[drsc-es-compendio-foundry.abilities.7GsuhcRTpDX0d1em] @tier 1</p><p>@ability @Compendium[drsc-es-compendio-foundry.abilities.yvzDmsm9fTyIHH1G] @tier 1</p><p>@ability @Compendium[drsc-es-compendio-foundry.abilities.dVh39nh5ARUxreUc] @tier 2</p><p>Elige uno de:</p><p>@ability @Compendium[drsc-es-compendio-foundry.abilities.FQPA8oY3xiZIL6aG] @tier 3</p><p>@ability @Compendium[drsc-es-compendio-foundry.abilities.0IEqh7sHIwkPBpPu] @tier 3</p><p>@ability @Compendium[drsc-es-compendio-foundry.abilities.wlkPdME0r3hx9VbE] @tier 4</p><p>@ability @Compendium[drsc-es-compendio-foundry.abilities.qbXP6HlN56bPt7cq] @tier 5</p><p>Elige uno de:</p><p>@ability @Compendium[drsc-es-compendio-foundry.abilities.34Ycb9VK8JwHgSl4] @tier 6</p><p>@ability @Compendium[drsc-es-compendio-foundry.abilities.c0TQKUcBhLLuUItq] @tier 6</p>",
+        "markdown": ""
+      },
+      "video": {
+        "controls": true,
+        "volume": 0.5
+      },
+      "src": null,
+      "system": {},
+      "ownership": {
+        "default": -1
+      },
+      "flags": {},
+      "_key": "!journal.pages!s8t5AFEyeSlp601C.yOVNpapD95kgTQ8L"
+    }
+  ]
+}

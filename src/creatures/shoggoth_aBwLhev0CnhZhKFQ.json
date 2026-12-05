@@ -1,0 +1,165 @@
+{
+  "name": "Shoggoth",
+  "type": "npc",
+  "img": "modules/drsc-es-compendio-foundry/img/tokens/outsider_cthulhuesque.webp",
+  "system": {
+    "version": 4,
+    "basic": {
+      "level": 7
+    },
+    "pools": {
+      "health": {
+        "value": 35,
+        "max": 35
+      }
+    },
+    "combat": {
+      "damage": 10,
+      "armor": 0
+    },
+    "description": "",
+    "notes": "<p>Los Shoggoths varían de tamaño, pero los más pequeños suelen medir al menos 3 m [10 pies]. Son el producto de una bioingeniería increíblemente avanzada llevada a cabo por una extraña especie en un pasado lejano. Son depredadores furiosos y despiadados, temidos por cualquiera que haya oído hablar de estas raras criaturas (o que se haya topado con ellas y haya sobrevivido para contarlo). Fueron creados por los @UUID[Compendium.drsc-es-compendio-foundry.creatures.Actor.QwzWClHXkOuhEwlh]{Primordiales}, pero derrocaron a sus amos y ahora vagan por las vastas y antiguas ciudades que han reclamado para ellos mismos.</p><p>Hay rumores de unos pocos shoggoths muy raros y particularmente inteligentes que reducen intencionadamente su propia masa y aprenden a adoptar formas humanas para poder integrarse en la sociedad (y cazar humanos a su antojo).</p><p><strong>Motivación:</strong> Alimentación (carne)</p><p><strong>Entorno:</strong> Cualquier lugar</p><p><strong>Salud:</strong> 35</p><p><strong>Daño que inflige:</strong> 10 puntos</p><p><strong>Armadura:</strong> 10 contra fuego, frío y electricidad</p><p><strong>Movimiento:</strong> Largo</p><p><strong>Ajustes:</strong> Nivel 6 para Defensa por Velocidad debido al tamaño</p><p><strong>Combate:</strong> A los shoggoths les brotan zarcillos y bocas y extienden sus amplias y amorfas formas, lo que les permite atacar a todos los enemigos dentro de su alcance inmediato. Los alcanzados por el ataque de un shoggoth son atrapados y engullidos por el cuerpo gelatinoso de la cosa y sufren daño cada ronda hasta que consiguen liberarse (las criaturas engullidas no pueden realizar ninguna otra acción física mientras estén atrapadas). En cada ronda de aprisionamiento, un objeto en posesión de la víctima es destruido por los asquerosos jugos del horror amorfo.</p><p>Los Shoggoths regeneran 5 puntos de salud cada ronda. Tienen protección contra el fuego, el frío y la electricidad.</p><p><strong>Interacción:</strong> No se puede razonar con un shoggoth.</p><p><strong>Uso:</strong> Los PJs encuentran una antigua estructura de metal y piedra. Deambulando por ella, observan que todas las superficies están limpias de suciedad y escombros. Pronto descubren por qué: un shoggoth se arrastra por los pasillos, absorbiendo todo lo que encuentra (y llena los pasadizos por los que se mueve, de suelo a techo, de pared a pared).</p><p><strong>Botín:</strong> El interior de un shoggoth podría contener un Cyphers.</p><blockquote><p><strong>Intromisión del DJ:</strong> El personaje es engullido por el shoggoth, su equipo desperdigado por la ondulante forma de la cosa, y su cuerpo de cabeza de modo que sus intentos de escape se ven obstaculizados.</p></blockquote>",
+    "settings": {
+      "general": {
+        "initiativeBonus": 0,
+        "hideArchive": false
+      },
+      "equipment": {
+        "ammo": {
+          "active": false
+        },
+        "attacks": {
+          "active": false
+        },
+        "armor": {
+          "active": false
+        },
+        "cyphers": {
+          "active": false,
+          "label": ""
+        },
+        "artifacts": {
+          "active": false,
+          "label": ""
+        },
+        "oddities": {
+          "active": false,
+          "label": ""
+        },
+        "materials": {
+          "active": false,
+          "label": ""
+        }
+      }
+    }
+  },
+  "prototypeToken": {
+    "name": "Shoggoth",
+    "displayName": 50,
+    "actorLink": false,
+    "texture": {
+      "src": "modules/drsc-es-compendio-foundry/img/tokens/outsider_cthulhuesque.webp",
+      "scaleX": 1,
+      "scaleY": 1,
+      "offsetX": 0,
+      "offsetY": 0,
+      "rotation": 0,
+      "tint": "#ffffff",
+      "anchorX": 0.5,
+      "anchorY": 0.5,
+      "fit": "contain",
+      "alphaThreshold": 0.75
+    },
+    "width": 1,
+    "height": 1,
+    "lockRotation": false,
+    "rotation": 0,
+    "alpha": 1,
+    "disposition": -1,
+    "displayBars": 20,
+    "bar1": {
+      "attribute": "pools.health"
+    },
+    "bar2": {
+      "attribute": "basic.level"
+    },
+    "light": {
+      "alpha": 0.5,
+      "angle": 360,
+      "bright": 0,
+      "color": null,
+      "coloration": 1,
+      "dim": 0,
+      "attenuation": 0.5,
+      "luminosity": 0.5,
+      "saturation": 0,
+      "contrast": 0,
+      "shadows": 0,
+      "animation": {
+        "type": null,
+        "speed": 5,
+        "intensity": 5,
+        "reverse": false
+      },
+      "darkness": {
+        "min": 0,
+        "max": 1
+      },
+      "negative": false,
+      "priority": 0
+    },
+    "sight": {
+      "enabled": false,
+      "range": 0,
+      "angle": 360,
+      "visionMode": "basic",
+      "color": null,
+      "attenuation": 0.1,
+      "brightness": 0,
+      "saturation": 0,
+      "contrast": 0
+    },
+    "detectionModes": [],
+    "flags": {},
+    "randomImg": false,
+    "appendNumber": false,
+    "prependAdjective": false,
+    "hexagonalShape": 0,
+    "occludable": {
+      "radius": 0
+    },
+    "ring": {
+      "enabled": false,
+      "colors": {
+        "ring": null,
+        "background": null
+      },
+      "effects": 1,
+      "subject": {
+        "scale": 1,
+        "texture": null
+      }
+    }
+  },
+  "items": [],
+  "effects": [],
+  "flags": {},
+  "_stats": {
+    "systemId": "cyphersystem",
+    "systemVersion": "2.11.1",
+    "coreVersion": "12.331",
+    "createdTime": 1683059982953,
+    "modifiedTime": 1744893556379,
+    "lastModifiedBy": "8a7UeBuE2Te4Qbf0",
+    "compendiumSource": null,
+    "duplicateSource": null
+  },
+  "_id": "aBwLhev0CnhZhKFQ",
+  "folder": null,
+  "sort": 11700000,
+  "ownership": {
+    "default": 0,
+    "yThCrv1jSfPXOC2U": 3
+  },
+  "_key": "!actors!aBwLhev0CnhZhKFQ"
+}

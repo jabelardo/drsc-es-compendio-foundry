@@ -1,0 +1,63 @@
+{
+  "_id": "7nUj7rxq4Qwg4FUM",
+  "name": "Interfaz a distancia",
+  "type": "ability",
+  "img": "systems/cyphersystem/icons/items/ability.svg",
+  "effects": [],
+  "folder": null,
+  "sort": 0,
+  "flags": {
+    "core": {
+      "sourceId": "Compendium.drsc-es-compendio-foundry.abilities.7nUj7rxq4Qwg4FUM"
+    }
+  },
+  "system": {
+    "version": 2,
+    "description": "<p>Puedes activar, desactivar o controlar una máquina a largo alcance como si estuvieras junto a ella, aunque normalmente tuvieras que tocarla o manejarla manualmente. Si nunca has interactuado con la máquina en cuestión, la tarea se ve obstaculizada en dos grados. Para usar esta capacidad, debes entender la función de la máquina, debe ser de tu tamaño o menor, y no puede estar conectada a otra inteligencia (o ser inteligente ella misma). Acción.</p><blockquote><p>En una ambientación ciberpunk, @UUID[Compendium.drsc-es-compendio-foundry.abilities.Item.7nUj7rxq4Qwg4FUM]{Interfaz a distancia} cuenta como un @UUID[Compendium.drsc-es-compendio-foundry.cypher-journals.JournalEntry.kzzte418ZOyhcw9z.JournalEntryPage.mCjexmQT1ocDPw8u#hackeos-de-capacidades]{hackeo}. Puedes usarla para afectar a los @UUID[Compendium.drsc-es-compendio-foundry.cypher-journals.JournalEntry.kzzte418ZOyhcw9z.JournalEntryPage.u3hR5vYpOipKBa76]{ciberimplantes} de un enemigo (como mover un brazo cibernético o desactivar un implante de visión nocturna), pero tu tirada de ataque se obstaculiza dos grados (como al controlar una máquina con la que nunca has interactuado).</p></blockquote>",
+    "archived": false,
+    "favorite": false,
+    "settings": {
+      "rollButton": {
+        "pool": "Pool",
+        "skill": "Practiced",
+        "assets": 0,
+        "effort1": 0,
+        "effort2": 0,
+        "effort3": 0,
+        "stepModifier": "eased",
+        "additionalSteps": 0,
+        "additionalCost": 0,
+        "damage": 0,
+        "damagePerLOE": 3,
+        "teen": "",
+        "bonus": 0,
+        "macroUuid": "",
+        "macroExecuteAsGM": false
+      },
+      "general": {
+        "sorting": "Ability",
+        "spellTier": "low",
+        "unmaskedForm": "Mask"
+      }
+    },
+    "basic": {
+      "cost": "2",
+      "pool": "Intellect"
+    }
+  },
+  "ownership": {
+    "default": 0,
+    "k2TkElLx959B0lm5": 3
+  },
+  "_stats": {
+    "systemId": "cyphersystem",
+    "systemVersion": "2.0.0-a1",
+    "coreVersion": "12.328",
+    "createdTime": null,
+    "modifiedTime": 1664959716464,
+    "lastModifiedBy": "rLeavHPrdkq6xjNt",
+    "compendiumSource": "Compendium.drsc-es-compendio-foundry.abilities.7nUj7rxq4Qwg4FUM",
+    "duplicateSource": null
+  },
+  "_key": "!items!7nUj7rxq4Qwg4FUM"
+}

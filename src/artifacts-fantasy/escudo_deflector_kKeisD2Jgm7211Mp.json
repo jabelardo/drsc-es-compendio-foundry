@@ -1,0 +1,60 @@
+{
+  "name": "Escudo deflector",
+  "type": "artifact",
+  "img": "systems/cyphersystem/icons/items/artifact.svg",
+  "effects": [],
+  "flags": {
+    "core": {
+      "sourceId": "Compendium.drsc-es-compendio-foundry.artifacts-fantasy.xKIa1aytMAOnIUCZ"
+    }
+  },
+  "system": {
+    "version": 2,
+    "description": "<p><strong>Nivel:</strong> 1d6 + 1</p><p><strong>Aspecto:</strong> Escudo ornamentado de metal o madera</p><p><strong>Efecto:</strong> Cuando un pequeño proyectil físico como una flecha, una piedra de honda o un cuchillo arrojado se acerca a menos de 10 cm [4 pulgadas] del portador, el escudo se mueve para interceptarlo o desviarlo, incluso aunque el portador no sea consciente del ataque. La Defensa por Velocidad del portador contra el ataque se alivia (o se alivia en dos grados si el artefacto es de nivel 6 o o superior). Si el proyectil aún golpea al portador, el escudo otorga +1 a Armadura contra el ataque.</p><p><strong>Agotamiento:</strong> 1 en 1d20</p>",
+    "archived": false,
+    "favorite": false,
+    "basic": {
+      "level": "1d6+1",
+      "depletion": "1 en [[/r 1d20 # Depletion roll]]",
+      "identified": true
+    },
+    "settings": {
+      "general": {
+        "nameUnidentified": ""
+      }
+    },
+    "rollButton": {
+      "pool": "Pool",
+      "skill": "Practiced",
+      "assets": 0,
+      "effort1": 0,
+      "effort2": 0,
+      "effort3": 0,
+      "stepModifier": "eased",
+      "additionalSteps": 0,
+      "additionalCost": 0,
+      "damage": 0,
+      "damagePerLOE": 3,
+      "teen": "",
+      "bonus": 0
+    }
+  },
+  "_stats": {
+    "systemId": "cyphersystem",
+    "systemVersion": "2.3.0",
+    "coreVersion": "12.328",
+    "createdTime": 1676367597898,
+    "modifiedTime": 1676451418896,
+    "lastModifiedBy": "yThCrv1jSfPXOC2U",
+    "compendiumSource": "Compendium.drsc-es-compendio-foundry.artifacts-fantasy.xKIa1aytMAOnIUCZ",
+    "duplicateSource": null
+  },
+  "folder": null,
+  "sort": 0,
+  "ownership": {
+    "default": 0,
+    "yThCrv1jSfPXOC2U": 3
+  },
+  "_id": "kKeisD2Jgm7211Mp",
+  "_key": "!items!kKeisD2Jgm7211Mp"
+}

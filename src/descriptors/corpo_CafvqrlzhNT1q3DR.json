@@ -1,0 +1,41 @@
+{
+  "name": "Corpo",
+  "_id": "CafvqrlzhNT1q3DR",
+  "folder": null,
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {},
+  "categories": [],
+  "_key": "!journal!CafvqrlzhNT1q3DR",
+  "pages": [
+    {
+      "name": "Corpo",
+      "type": "text",
+      "_id": "x9CxTrGD9XTH3u87",
+      "sort": 0,
+      "title": {
+        "show": true,
+        "level": 1
+      },
+      "image": {},
+      "text": {
+        "format": 1,
+        "content": "<p>@descriptor</p><p>@UUID[Compendium.drsc-es-compendio-foundry.cypher-journals.JournalEntry.kzzte418ZOyhcw9z.JournalEntryPage.abdTSNiBmMN2NbzJ#corpo-[corpo]]{Corpo}</p><p>Tienes (o tenías) una carrera de éxito en una megacorporación, en la que has ido subiendo escalones. Has hecho la pelota y has apuñalado por la espalda todo lo necesario para sobrevivir a la carrera de ratas capitalista. Eres listo, manipulador y observador. Quizá sigues trabajando allí, con un ascenso \"seguro\" que te da algo de tiempo para tomarte un respiro antes de tu siguiente objetivo. Quizá te despidieron con causa, o prescindieron de ti para mejorar los beneficios de fin de trimestre de la empresa. Podrías ser un leal que busca volver, o alguien con sed de venganza dispuesto a ver qué otras oportunidades se le presentan.</p><p>Obtienes las siguientes características:</p><p><strong>Trabajo en equipo:</strong> +2 a tu Reserva de Intelecto.</p><p><strong>Sonrisa falsa:</strong> Puedes sacar tu encanto para conseguir lo que quieres. Eres competente en las interacciones sociales positivas.</p><p><strong>Mirada fría:</strong> Puedes ser despiadado cuando te conviene. Eres competente en intimidación.</p><p><strong>Olfato para los negocios:</strong> Sabes cómo funcionan las megacorporaciones. Eres competente en burocracia y en negocios corporativos.</p><p><strong>Política de oficina:</strong> Sabes cómo otros pueden manipular y encandilar a la gente, y te das cuenta cuando usan esas tácticas contigo. Eres competente en resistir la persuasión y la seducción.</p><p><strong>Interesado:</strong> Siempre miras por el número uno: tú. Cuando ayudas a otro personaje, no obtiene ningún beneficio de tu ayuda a menos que seas competente o especialista en esa tarea.</p><p><strong>Incapacidad:</strong> La vida en una oficina corporativa climatizada te ha ablandado un poco. Las tareas de Defensa por Vigor se obstaculizan.</p><p><strong>Equipo adicional:</strong> Tu trabajo te ha permitido tener un colchón cómodo en tu cuenta de ahorros. Tu dinero inicial aumenta en 250 $.</p><p><strong>Vínculo con la aventura inicial:</strong> De la siguiente lista, elige cómo te involucraste en la primera aventura.</p><p>1. Encandilaste o intimidaste a otro PJ para que te llevara con él.</p><p>2. Los PJs sabían que les vendría bien alguien con conocimientos y contactos en las megacorporaciones, y te eligieron a ti.</p><p>3. Uno de los PJs te debía un favor, y has decidido que te lo pague así.</p><p>4. Sospechas que ayudar a los otros PJs podría darte una ventaja a largo plazo para tus objetivos o contra tus enemigos.</p><blockquote><p>Si tienes el descriptor Corpo, deberías elegir una de las megacorporaciones del escenario del DJ como parte de tu historial laboral.</p></blockquote><p>@intellect +2</p>",
+        "markdown": ""
+      },
+      "video": {
+        "controls": true,
+        "volume": 0.5
+      },
+      "src": null,
+      "system": {},
+      "ownership": {
+        "default": -1
+      },
+      "flags": {},
+      "_key": "!journal.pages!CafvqrlzhNT1q3DR.x9CxTrGD9XTH3u87"
+    }
+  ]
+}

@@ -1,0 +1,41 @@
+{
+  "name": "Perceptivo",
+  "_id": "O8a2YdqPsSHSCZW0",
+  "folder": null,
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {},
+  "categories": [],
+  "_key": "!journal!O8a2YdqPsSHSCZW0",
+  "pages": [
+    {
+      "name": "Perceptivo",
+      "type": "text",
+      "_id": "wYyuY9LgOYE1L9bS",
+      "sort": 0,
+      "title": {
+        "show": true,
+        "level": 1
+      },
+      "image": {},
+      "text": {
+        "format": 1,
+        "content": "<p>@descriptor</p><p>@UUID[Compendium.drsc-es-compendio-foundry.cypher-journals.JournalEntry.6Ql7mKUBM7evgCNf.JournalEntryPage.OEY8o8a0PPHA6jT2]{Perceptivo}</p><p>Te pierdes poco. Detectas los pequeños detalles del mundo que te rodea y eres hábil para hacer deducciones a partir de la información que encuentras. Tus dotes te convierten en un detective excepcional, un científico formidable o un explorador con talento.</p><p>Por muy experto que seas en encontrar pistas, no sabes captar señales sociales. No te percatas de lo ofensivo que puedan ser tus deducciones o lo incómodo que tus observaciones hagan sentir a la gente que te rodea. Tiendes a descartar a los demás por ser enanos intelectuales comparados contigo, lo que te sirve de poco cuando necesitas un favor.</p><p>Obtienes las siguientes características:</p><ul><li><p><strong>Inteligente:</strong> +2 a tu Reserva de Intelecto.</p></li><li><p><strong>Habilidad:</strong> Tienes ojo para los detalles. Eres competente en cualquier tarea que implique encontrar o notar pequeños detalles.</p></li><li><p><strong>Habilidad:</strong> Sabes un poco de todo. Eres competente en realizar cualquier tarea que implique identificar objetos o recordar un pequeño detalle o trivialidad.</p></li><li><p><strong>Habilidad:</strong> Tu habilidad para hacer deducciones puede ser imponente. Eres competente en cualquier tarea que implique intimidar a otra criatura.</p></li><li><p><strong>Incapacidad:</strong> Tu confianza en ti mismo se percibe como arrogancia ante las personas que no te conocen. Cualquier tarea que implique interacciones sociales positivas se ve obstaculizada.</p></li><li><p><strong>Equipo adicional:</strong> Una bolsa de herramientas ligeras.</p></li><li><p><strong>Vínculo con la aventura inicial:</strong> De la siguiente lista, elige cómo te involucraste en la primera aventura.</p></li></ul><ol><li>Escuchaste a los otros PJs discutir su misión y te ofreciste como voluntario.</li><li>Uno de los PJs le pidió que viniera, creyendo que sus talentos serían inestimables para la misión.</li><li>Crees que la misión de los PJs está relacionada de alguna manera con una de tus investigaciones.</li><li>Un tercero te reclutó para seguir a los PJs y ver qué hacían.</li></ol><p>@intellect +2</p>",
+        "markdown": ""
+      },
+      "video": {
+        "controls": true,
+        "volume": 0.5
+      },
+      "src": null,
+      "system": {},
+      "ownership": {
+        "default": -1
+      },
+      "flags": {},
+      "_key": "!journal.pages!O8a2YdqPsSHSCZW0.wYyuY9LgOYE1L9bS"
+    }
+  ]
+}

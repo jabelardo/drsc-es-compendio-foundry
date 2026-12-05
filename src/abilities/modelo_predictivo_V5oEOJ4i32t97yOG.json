@@ -1,0 +1,68 @@
+{
+  "_id": "V5oEOJ4i32t97yOG",
+  "name": "Modelo predictivo",
+  "type": "ability",
+  "img": "systems/cyphersystem/icons/items/ability.svg",
+  "effects": [],
+  "folder": null,
+  "sort": 0,
+  "flags": {
+    "core": {
+      "sourceId": "Compendium.drsc-es-compendio-foundry.abilities.V5oEOJ4i32t97yOG"
+    }
+  },
+  "system": {
+    "version": 2,
+    "description": "<p>Si has usado @UUID[Compendium.drsc-es-compendio-foundry.abilities.Item.vcbIe2sSMKJmawl4]{Ecuación predictiva} sobre una criatura, objeto o lugar en los últimos días, puedes aprender un hecho aleatorio sobre el sujeto que sea pertinente a un tema que designes. Si también tienes la capacidad de aspecto mágico @UUID[Compendium.drsc-es-compendio-foundry.abilities.Item.ZsI6553CPbGi0wtx]{Premonición}, un uso de cualquiera de las dos capacidades te otorga dos hechos aleatorios pero relacionados con el tema. Además, puedes usar @UUID[Compendium.drsc-es-compendio-foundry.abilities.Item.V5oEOJ4i32t97yOG]{Modelo predictivo} sobre el mismo tema varias veces (incluso si has aprendido el nivel de una criatura), pero cada vez que lo hagas, debes aplicar un nivel de Esfuerzo adicional que en tu uso anterior. Acción.</p>",
+    "archived": false,
+    "favorite": false,
+    "settings": {
+      "rollButton": {
+        "pool": "Pool",
+        "skill": "Practiced",
+        "assets": "0",
+        "effort1": "0",
+        "effort2": "0",
+        "effort3": "0",
+        "stepModifier": "eased",
+        "additionalSteps": 0,
+        "additionalCost": 0,
+        "damage": 0,
+        "damagePerLOE": 3,
+        "teen": "",
+        "bonus": 0,
+        "macroUuid": "",
+        "macroExecuteAsGM": false
+      },
+      "general": {
+        "sorting": "Ability",
+        "spellTier": "low",
+        "unmaskedForm": "Mask"
+      },
+      "linkedItems": {
+        "ability": "",
+        "attack": "",
+        "skill": ""
+      }
+    },
+    "basic": {
+      "cost": "2+",
+      "pool": "Intellect"
+    }
+  },
+  "ownership": {
+    "default": 0,
+    "k2TkElLx959B0lm5": 3
+  },
+  "_stats": {
+    "systemId": "cyphersystem",
+    "systemVersion": "2.6.2",
+    "coreVersion": "12.328",
+    "createdTime": null,
+    "modifiedTime": 1685637730225,
+    "lastModifiedBy": "7luxagQiisUFvSQn",
+    "compendiumSource": "Compendium.drsc-es-compendio-foundry.abilities.V5oEOJ4i32t97yOG",
+    "duplicateSource": null
+  },
+  "_key": "!items!V5oEOJ4i32t97yOG"
+}

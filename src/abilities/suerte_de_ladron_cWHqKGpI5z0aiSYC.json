@@ -1,0 +1,63 @@
+{
+  "_id": "cWHqKGpI5z0aiSYC",
+  "name": "Suerte de ladrón",
+  "type": "ability",
+  "img": "systems/cyphersystem/icons/items/ability.svg",
+  "effects": [],
+  "folder": null,
+  "sort": 0,
+  "flags": {
+    "core": {
+      "sourceId": "Compendium.drsc-es-compendio-foundry.abilities.cWHqKGpI5z0aiSYC"
+    }
+  },
+  "system": {
+    "version": 2,
+    "description": "<p>La suerte no es el caótico océano de azar que la mayoría de la gente cree que es. Si fallas en una tarea (incluyendo una tirada de ataque o una tirada de defensa), puedes cambiar el resultado del dado a un 20 natural. Aun así, eso podría no ser suficiente para tener éxito si la dificultad es superior a 6. Una vez que utilices esta capacidad, no estará disponible de nuevo hasta que realices una Tirada de Recuperación de diez horas. (@UUID[Compendium.drsc-es-compendio-foundry.abilities.Item.cWHqKGpI5z0aiSYC]{Suerte de ladrón} no funciona si sacas un 1 natural en un intento de tarea, a menos que también tengas y utilices la capacidad @UUID[Compendium.drsc-es-compendio-foundry.abilities.Item.6McxfJoPmf1SnbDR]{Luchar contra el azar}). Capacitador.</p>",
+    "archived": false,
+    "favorite": false,
+    "settings": {
+      "rollButton": {
+        "pool": "Pool",
+        "skill": "Practiced",
+        "assets": "0",
+        "effort1": "0",
+        "effort2": "0",
+        "effort3": "0",
+        "stepModifier": "eased",
+        "additionalSteps": "0",
+        "additionalCost": 0,
+        "damage": "0",
+        "damagePerLOE": "3",
+        "teen": "",
+        "bonus": "0",
+        "macroUuid": "",
+        "macroExecuteAsGM": false
+      },
+      "general": {
+        "sorting": "Ability",
+        "spellTier": "low",
+        "unmaskedForm": "Mask"
+      }
+    },
+    "basic": {
+      "cost": "0",
+      "pool": "Pool"
+    }
+  },
+  "ownership": {
+    "default": 0,
+    "k2TkElLx959B0lm5": 3
+  },
+  "_stats": {
+    "systemId": "cyphersystem",
+    "systemVersion": "2.0.0-a1",
+    "coreVersion": "12.328",
+    "createdTime": null,
+    "modifiedTime": 1664959725322,
+    "lastModifiedBy": "rLeavHPrdkq6xjNt",
+    "compendiumSource": "Compendium.drsc-es-compendio-foundry.abilities.cWHqKGpI5z0aiSYC",
+    "duplicateSource": null
+  },
+  "_key": "!items!cWHqKGpI5z0aiSYC"
+}

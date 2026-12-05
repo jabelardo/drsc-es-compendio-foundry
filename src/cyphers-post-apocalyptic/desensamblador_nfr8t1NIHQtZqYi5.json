@@ -1,0 +1,44 @@
+{
+  "folder": "4rw4pMmZFp5elvM5",
+  "name": "Desensamblador",
+  "type": "cypher",
+  "img": "systems/cyphersystem/icons/items/cypher.svg",
+  "system": {
+    "version": 2,
+    "description": "<p><strong>Nivel:</strong> 1d6 + 1</p><p><strong>Efecto:</strong> Recicla residuos u otro material no deseado descomponiéndolo en sus átomos y moléculas constituyentes. Si se usa de forma destructiva, este Cypher puede desensamblar un objeto a alcance inmediato cuyo nivel sea igual o inferior al del Cypher y que quepa en un cubo de 3,5 m [10 pies], o puede crear una cavidad del mismo volumen en un objeto más grande cuyo nivel sea inferior al del Cypher. Si se usa como arma contra criaturas, el Cypher puede lanzarse a corta distancia como una detonación; inflige un daño igual al nivel del Cypher en un área inmediata y reduce en 1 la eficacia de cualquier Armadura que lleven los objetivos.</p>",
+    "archived": false,
+    "favorite": false,
+    "basic": {
+      "level": "1d6 + 1",
+      "type": [
+        2,
+        0
+      ],
+      "identified": true
+    },
+    "settings": {
+      "general": {
+        "nameUnidentified": ""
+      }
+    }
+  },
+  "effects": [],
+  "ownership": {
+    "default": 0,
+    "8a7UeBuE2Te4Qbf0": 3
+  },
+  "flags": {},
+  "_stats": {
+    "compendiumSource": null,
+    "duplicateSource": null,
+    "coreVersion": "12.331",
+    "systemId": "cyphersystem",
+    "systemVersion": "3.0.0",
+    "createdTime": 1725173989593,
+    "modifiedTime": 1725173994411,
+    "lastModifiedBy": "8a7UeBuE2Te4Qbf0"
+  },
+  "_id": "nfr8t1NIHQtZqYi5",
+  "sort": 200000,
+  "_key": "!items!nfr8t1NIHQtZqYi5"
+}

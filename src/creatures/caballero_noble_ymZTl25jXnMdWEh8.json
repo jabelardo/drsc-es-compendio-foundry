@@ -1,0 +1,169 @@
+{
+  "name": "Caballero noble",
+  "type": "npc",
+  "img": "modules/drsc-es-compendio-foundry/img/tokens/humanoid_mundane.webp",
+  "system": {
+    "version": 4,
+    "basic": {
+      "level": 7
+    },
+    "pools": {
+      "health": {
+        "value": 50,
+        "max": 50
+      }
+    },
+    "combat": {
+      "damage": 10,
+      "armor": 3
+    },
+    "description": "",
+    "notes": "<p>Ya sean nobles o innobles, algunos caballeros alcanzan un dominio asombroso sobre las armas, el combate y las gracias cortesanas, eclipsando a guerreros y campeones menores. Las misiones de algunos caballeros nobles pueden llevarles lejos a través de la tierra, a nuevos y extraños territorios donde encuentran y derrotan a varias criaturas mágicas.</p><p><strong>Motivación:</strong> Llevar a cabo hazañas nobles (o innobles).</p><p><strong>Entorno:</strong> Casi cualquier lugar, a menudo solo, a veces con seguidores</p><p><strong>Salud:</strong> 50</p><p><strong>Daño que inflige:</strong> 10 puntos</p><p><strong>Armadura:</strong> 3</p><p><strong>Movimiento:</strong> Corto</p><p><strong>Ajustes:</strong> Nivel 8 para todas las tareas relacionadas con heráldica y caballería; nivel 8 para Defensa por Velocidad mientras sostiene el escudo.</p><p><strong>Combate:</strong> Los caballeros nobles van armados con armas macizas que pueden blandir con una sola mano, lo que significa que también pueden sostener un escudo. Son hábiles con las armas melé (como el hacha de guerra, el sable o la maza) e infligen un daño letal al impactar.</p><p>Los caballeros nobles también pueden contar con la ayuda de uno o dos artefactos mágicos y, posiblemente, de un corcel noble (<strong>Corcel noble:</strong> nivel 5; se mueve una larga distancia cada ronda). El artefacto puede ser la propia arma que un caballero empuñe en combate y podría otorgarle una o más de las siguientes habilidades adicionales:</p><p><strong>Fuerza Legendaria:</strong> El caballero noble puede invocar el artefacto para que le conceda una gran fuerza o fortaleza para realizar una tarea física concreta (como derribar una puerta, levantar una roca o derribar los pilares que sostienen una estructura), que intentará como si fuera de nivel 10.</p><p><strong>Regeneración:</strong> El caballero noble regenera 2 puntos de salud por ronda mientras el arma esté desenvainada.</p><p><strong>Resistencia:</strong> El caballero noble es inmune a los efectos que puedan influir en su mente, hechizarlo o dormirlo.</p><p><strong>Interacción:</strong> El lenguaje florido y los modales impecables muestran el origen noble de un caballero. Aquellos que negocian con él de buena fe suelen llevarse algo de valor. Sin embargo, a veces un caballero noble es corrupto y traiciona la confianza.</p><p><strong>Uso:</strong> Un caballero noble ha decidido que debe proteger un puente de cualquiera que quiera cruzarlo.</p><p><strong>Botín:</strong> Los caballeros nobles llevan armas, armaduras pesadas y quizás un Cypher o incluso un artefacto.</p><blockquote><p><strong>Intromisión del DJ:</strong> El personaje dañado por el ataque de un caballero noble debe tener éxito en una tirada de Defensa por Vigor o ser derribado de una montura, un puente o un acantilado, o, si nada es adecuado, es derribado al suelo y queda fuera del alcance inmediato del caballero.</p></blockquote>",
+    "settings": {
+      "general": {
+        "initiativeBonus": 0,
+        "hideArchive": false
+      },
+      "equipment": {
+        "ammo": {
+          "active": false
+        },
+        "attacks": {
+          "active": false
+        },
+        "armor": {
+          "active": false
+        },
+        "cyphers": {
+          "active": false,
+          "label": ""
+        },
+        "artifacts": {
+          "active": false,
+          "label": ""
+        },
+        "oddities": {
+          "active": false,
+          "label": ""
+        },
+        "materials": {
+          "active": false,
+          "label": ""
+        }
+      }
+    }
+  },
+  "prototypeToken": {
+    "name": "Caballero noble",
+    "displayName": 50,
+    "actorLink": false,
+    "texture": {
+      "src": "modules/drsc-es-compendio-foundry/img/tokens/humanoid_mundane.webp",
+      "scaleX": 1,
+      "scaleY": 1,
+      "offsetX": 0,
+      "offsetY": 0,
+      "rotation": 0,
+      "tint": "#ffffff",
+      "anchorX": 0.5,
+      "anchorY": 0.5,
+      "fit": "contain",
+      "alphaThreshold": 0.75
+    },
+    "width": 1,
+    "height": 1,
+    "lockRotation": false,
+    "rotation": 0,
+    "alpha": 1,
+    "disposition": -1,
+    "displayBars": 20,
+    "bar1": {
+      "attribute": "pools.health"
+    },
+    "bar2": {
+      "attribute": "basic.level"
+    },
+    "light": {
+      "alpha": 0.5,
+      "angle": 360,
+      "bright": 0,
+      "color": null,
+      "coloration": 1,
+      "dim": 0,
+      "attenuation": 0.5,
+      "luminosity": 0.5,
+      "saturation": 0,
+      "contrast": 0,
+      "shadows": 0,
+      "animation": {
+        "type": null,
+        "speed": 5,
+        "intensity": 5,
+        "reverse": false
+      },
+      "darkness": {
+        "min": 0,
+        "max": 1
+      },
+      "negative": false,
+      "priority": 0
+    },
+    "sight": {
+      "enabled": false,
+      "range": 0,
+      "angle": 360,
+      "visionMode": "basic",
+      "color": null,
+      "attenuation": 0.1,
+      "brightness": 0,
+      "saturation": 0,
+      "contrast": 0
+    },
+    "detectionModes": [],
+    "flags": {},
+    "randomImg": false,
+    "appendNumber": false,
+    "prependAdjective": false,
+    "hexagonalShape": 0,
+    "occludable": {
+      "radius": 0
+    },
+    "ring": {
+      "enabled": false,
+      "colors": {
+        "ring": null,
+        "background": null
+      },
+      "effects": 1,
+      "subject": {
+        "scale": 1,
+        "texture": null
+      }
+    }
+  },
+  "items": [],
+  "effects": [],
+  "ownership": {
+    "default": 0,
+    "yThCrv1jSfPXOC2U": 3
+  },
+  "flags": {
+    "core": {
+      "sourceId": "Actor.NftZOsRB61TjvVeM"
+    }
+  },
+  "_stats": {
+    "systemId": "cyphersystem",
+    "systemVersion": "2.11.1",
+    "coreVersion": "12.331",
+    "createdTime": 1676287359368,
+    "modifiedTime": 1744893211789,
+    "lastModifiedBy": "8a7UeBuE2Te4Qbf0",
+    "compendiumSource": "Actor.NftZOsRB61TjvVeM",
+    "duplicateSource": null
+  },
+  "folder": null,
+  "sort": 16900000,
+  "_id": "ymZTl25jXnMdWEh8",
+  "_key": "!actors!ymZTl25jXnMdWEh8"
+}

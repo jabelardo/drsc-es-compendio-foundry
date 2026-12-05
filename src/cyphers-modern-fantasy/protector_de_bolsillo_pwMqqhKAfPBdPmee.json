@@ -1,0 +1,45 @@
+{
+  "type": "cypher",
+  "name": "Protector de bolsillo",
+  "img": "systems/cyphersystem/icons/items/cypher.svg",
+  "system": {
+    "version": 2,
+    "description": "<p><strong>Nivel:</strong> 1d6 + 2</p><p><strong>Aspecto:</strong> Petaca metálica, mechero de tapa, libro</p><p><strong>Efecto:</strong> Si al usuario le alcanza una bala, una flecha u otro proyectil, el Cypher resulta estar justo en el lugar adecuado para protegerlo de todo el daño. A diferencia de un Cypher normal, este efecto protector se produce sin que el usuario realice ninguna acción para activarlo. Una vez usado para protegerlo de un ataque que elija el usuario, el Cypher se convierte en polvo.</p>",
+    "archived": false,
+    "favorite": false,
+    "basic": {
+      "level": "1d6 + 2",
+      "type": [
+        2,
+        1
+      ],
+      "identified": true
+    },
+    "settings": {
+      "general": {
+        "nameUnidentified": ""
+      }
+    }
+  },
+  "effects": [],
+  "folder": null,
+  "flags": {},
+  "_stats": {
+    "compendiumSource": null,
+    "duplicateSource": null,
+    "coreVersion": "12.331",
+    "systemId": "cyphersystem",
+    "systemVersion": "3.1.1",
+    "createdTime": 1728664733345,
+    "modifiedTime": 1728665561891,
+    "lastModifiedBy": "8a7UeBuE2Te4Qbf0"
+  },
+  "_id": "pwMqqhKAfPBdPmee",
+  "sort": 2100000,
+  "ownership": {
+    "default": 0,
+    "Y5l4os2gH4UB8COB": 3,
+    "8a7UeBuE2Te4Qbf0": 3
+  },
+  "_key": "!items!pwMqqhKAfPBdPmee"
+}

@@ -1,0 +1,59 @@
+{
+  "name": "Planta química",
+  "type": "cypher",
+  "img": "systems/cyphersystem/icons/items/cypher.svg",
+  "effects": [],
+  "folder": null,
+  "sort": 0,
+  "flags": {},
+  "_id": "k8SHSyIu2KzAZja7",
+  "system": {
+    "version": 2,
+    "description": "<p><strong>Nivel:</strong> 1d6</p><p><strong>Efecto:</strong> Después de una hora, el sudor del usuario produce 1d6 dosis de un valioso líquido (estas dosis no se consideran Cyphers). Deben utilizarse en el plazo de una semana. Tira un d100 para determinar el efecto.</p><table><thead></thead><tbody><tr><td>01-04</td><td>Eufórico durante 1d6 horas</td></tr><tr><td>05-08</td><td>Alucinógeno durante 1d6 horas</td></tr><tr><td>09-12</td><td>Estimulante durante 1d6 horas</td></tr><tr><td>13-16</td><td>Depresor durante 1d6 horas</td></tr><tr><td>17-20</td><td>Suplemento nutricional</td></tr><tr><td>21-25</td><td>Antiveneno</td></tr><tr><td>26-30</td><td>Cura enfermedades</td></tr><tr><td>31-35</td><td>Ver en la oscuridad durante una hora</td></tr><tr><td>36-45</td><td>Restaura un número de puntos de la Reserva de Vigor igual al nivel del Cypher</td></tr><tr><td>46-55</td><td>Restaura un número de puntos de la Reserva de Velocidad igual al nivel del Cypher</td></tr><tr><td>56-65</td><td>Restaura un número de puntos de la Reserva de Intelecto igual al nivel del Cypher</td></tr><tr><td>66-75</td><td>Aumenta en 1 la Ventaja de Vigor durante una hora</td></tr><tr><td>76-85</td><td>Aumenta en 1 la Ventaja de Velocidad durante una hora</td></tr><tr><td>86-95</td><td>Aumenta en 1 la Ventaja de Intelecto durante una hora</td></tr><tr><td>96-00</td><td>Restablece todas las Reservas al máximo</td></tr></tbody></table>",
+    "archived": false,
+    "favorite": false,
+    "basic": {
+      "level": "1d6",
+      "type": [
+        2,
+        1
+      ],
+      "identified": true
+    },
+    "settings": {
+      "general": {
+        "nameUnidentified": ""
+      }
+    },
+    "rollButton": {
+      "pool": "Pool",
+      "skill": "Practiced",
+      "assets": 0,
+      "effort1": 0,
+      "effort2": 0,
+      "effort3": 0,
+      "stepModifier": "eased",
+      "additionalSteps": 0,
+      "additionalCost": 0,
+      "damage": 0,
+      "damagePerLOE": 3,
+      "teen": "",
+      "bonus": 0
+    }
+  },
+  "ownership": {
+    "default": 0,
+    "k2TkElLx959B0lm5": 3
+  },
+  "_stats": {
+    "systemId": "cyphersystem",
+    "systemVersion": "3.0.0",
+    "coreVersion": "12.330",
+    "createdTime": null,
+    "modifiedTime": 1723472121197,
+    "lastModifiedBy": "8a7UeBuE2Te4Qbf0",
+    "compendiumSource": null,
+    "duplicateSource": null
+  },
+  "_key": "!items!k8SHSyIu2KzAZja7"
+}

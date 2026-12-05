@@ -1,0 +1,45 @@
+{
+  "type": "cypher",
+  "name": "Motocicleta instantánea",
+  "img": "systems/cyphersystem/icons/items/cypher.svg",
+  "system": {
+    "version": 2,
+    "description": "<p><strong>Nivel:</strong> 1d6 + 2</p><p><strong>Aspecto:</strong> Naipe, llave, petaca metálica</p><p><strong>Efecto:</strong> Crea o se transforma en una motocicleta que puede llevar cómodamente a una persona (o a dos sentadas en tándem). El usuario u otros personajes deben conducir la motocicleta con normalidad. Con un nivel de Cypher 4 o superior, la motocicleta otorga un recurso en todas las tareas relacionadas con su movimiento, y con un nivel de Cypher 7 o superior, la motocicleta puede moverse una corta distancia por ronda por sí sola. La motocicleta dura un día, tras el cual se desvanece.</p>",
+    "archived": false,
+    "favorite": false,
+    "basic": {
+      "level": "1d6 + 2",
+      "type": [
+        2,
+        1
+      ],
+      "identified": true
+    },
+    "settings": {
+      "general": {
+        "nameUnidentified": ""
+      }
+    }
+  },
+  "effects": [],
+  "folder": null,
+  "flags": {},
+  "_stats": {
+    "compendiumSource": null,
+    "duplicateSource": null,
+    "coreVersion": "12.331",
+    "systemId": "cyphersystem",
+    "systemVersion": "3.1.1",
+    "createdTime": 1728664733345,
+    "modifiedTime": 1728665519965,
+    "lastModifiedBy": "8a7UeBuE2Te4Qbf0"
+  },
+  "_id": "PReU3kkLFxzeceqD",
+  "sort": 3500000,
+  "ownership": {
+    "default": 0,
+    "Y5l4os2gH4UB8COB": 3,
+    "8a7UeBuE2Te4Qbf0": 3
+  },
+  "_key": "!items!PReU3kkLFxzeceqD"
+}

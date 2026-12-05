@@ -1,0 +1,60 @@
+{
+  "type": "ability",
+  "name": "Encasquillador",
+  "img": "systems/cyphersystem/icons/items/ability.svg",
+  "system": {
+    "version": 2,
+    "description": "<p>Puedes interferir con un arma de fuego para que la próxima vez que se use se encasquille o falle el disparo. El arma debe estar a corto alcance y debes poder verla. Haz un ataque basado en el Intelecto contra el arma o contra su portador (el que tenga el nivel más alto). Si tienes éxito, el siguiente ataque con el arma falla, y el arma no dispara hasta que alguien use una acción para corregir el problema. Si activas esta capacidad cuando no es tu turno, tu ataque contra el arma se ve obstaculizado. Además de las opciones normales para usar Esfuerzo, puedes usar Esfuerzo para afectar a más armas de fuego: cada nivel de Esfuerzo afecta a un objetivo más. Acción o Capacitador.</p>",
+    "archived": false,
+    "favorite": false,
+    "settings": {
+      "rollButton": {
+        "pool": "Pool",
+        "skill": "Practiced",
+        "assets": "0",
+        "effort1": "0",
+        "effort2": "0",
+        "effort3": "0",
+        "stepModifier": "eased",
+        "additionalSteps": 0,
+        "additionalCost": 0,
+        "damage": 0,
+        "damagePerLOE": 3,
+        "teen": "",
+        "bonus": 0,
+        "macroUuid": "",
+        "macroExecuteAsGM": false
+      },
+      "general": {
+        "sorting": "Ability",
+        "spellTier": "low",
+        "unmaskedForm": "Mask"
+      }
+    },
+    "basic": {
+      "cost": "2+",
+      "pool": "Intellect"
+    }
+  },
+  "effects": [],
+  "folder": null,
+  "flags": {},
+  "_stats": {
+    "compendiumSource": null,
+    "duplicateSource": null,
+    "coreVersion": "12.331",
+    "systemId": "cyphersystem",
+    "systemVersion": "3.1.1",
+    "createdTime": 1728663366998,
+    "modifiedTime": 1728663366998,
+    "lastModifiedBy": "8a7UeBuE2Te4Qbf0"
+  },
+  "_id": "kJRugxKhpvspkoQh",
+  "sort": 4500000,
+  "ownership": {
+    "default": 0,
+    "Y5l4os2gH4UB8COB": 3,
+    "8a7UeBuE2Te4Qbf0": 3
+  },
+  "_key": "!items!kJRugxKhpvspkoQh"
+}

@@ -1,0 +1,45 @@
+{
+  "type": "cypher",
+  "name": "Módulo de reparación",
+  "img": "systems/cyphersystem/icons/items/cypher.svg",
+  "system": {
+    "version": 2,
+    "description": "<p><strong>Nivel:</strong> 1d6 + 2</p><p><strong>Aspecto:</strong> Mando a distancia, bala, aguja e hilo</p><p><strong>Efecto:</strong> Repara una vez un único dispositivo o máquina de cualquier tipo (hasta el nivel del Cypher). Puede funcionar con un artefacto, un ordenador, un equipo de laboratorio, una prensa mecánica de sidra, una caldera, etc. El usuario no necesita saber nada de la máquina ni de lo que le pasa, pero debe poder tocarla y seguir haciéndolo durante toda la reparación. La reparación dura un minuto por nivel de la máquina.</p>",
+    "archived": false,
+    "favorite": false,
+    "basic": {
+      "level": "1d6 + 2",
+      "type": [
+        2,
+        1
+      ],
+      "identified": true
+    },
+    "settings": {
+      "general": {
+        "nameUnidentified": ""
+      }
+    }
+  },
+  "effects": [],
+  "folder": null,
+  "flags": {},
+  "_stats": {
+    "compendiumSource": null,
+    "duplicateSource": null,
+    "coreVersion": "12.331",
+    "systemId": "cyphersystem",
+    "systemVersion": "3.1.1",
+    "createdTime": 1728664733345,
+    "modifiedTime": 1728665591705,
+    "lastModifiedBy": "8a7UeBuE2Te4Qbf0"
+  },
+  "_id": "ZZ9eGi3a10hjlZO8",
+  "sort": 1400000,
+  "ownership": {
+    "default": 0,
+    "Y5l4os2gH4UB8COB": 3,
+    "8a7UeBuE2Te4Qbf0": 3
+  },
+  "_key": "!items!ZZ9eGi3a10hjlZO8"
+}

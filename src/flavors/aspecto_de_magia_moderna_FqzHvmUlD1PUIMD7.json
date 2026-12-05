@@ -1,0 +1,41 @@
+{
+  "name": "Aspecto de Magia moderna",
+  "_id": "FqzHvmUlD1PUIMD7",
+  "folder": null,
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {},
+  "categories": [],
+  "_key": "!journal!FqzHvmUlD1PUIMD7",
+  "pages": [
+    {
+      "name": "Aspecto de Magia moderna",
+      "type": "text",
+      "_id": "QA1coMJMZqYmoyaE",
+      "sort": 0,
+      "title": {
+        "show": true,
+        "level": 1
+      },
+      "image": {},
+      "text": {
+        "format": 1,
+        "content": "<p>@additional</p><p>@UUID[Compendium.drsc-es-compendio-foundry.cypher-journals.JournalEntry.nljou9QFHTRpm5EJ.JournalEntryPage.j8JIa3C07GYao9Qn]{Aspecto de Magia moderna}</p><p>Los personajes que viven en un mundo moderno con magia y tecnología suelen saber un poco sobre cómo combinarlas. Estos personajes suelen aprender algunos hechizos útiles (como desbaratar magia hostil o inutilizar la pistola de un atracador) de diversas fuentes, igual que la gente suele aprender habilidades ajenas a su trabajo (como cocinar, bailar o tocar la guitarra).</p><h2>Capacidades de magia moderna de primer rango</h2><p>@UUID[Compendium.drsc-es-compendio-foundry.cypher-journals.JournalEntry.AZ8fCQfABo24O0Mj.JournalEntryPage.RAxoeF6eEeEdR3Ld]{Trucos}</p><p>@ability @Compendium[drsc-es-compendio-foundry.abilities.yvD6hiUqMrT5XI8x] @tier 1</p><p>@ability @Compendium[drsc-es-compendio-foundry.abilities.SjKuHnd82FNYD4Nq] @tier 1</p><p>@ability @Compendium[drsc-es-compendio-foundry.abilities.MKXbjCVptnU4tTBq] @tier 1</p><p>@ability @Compendium[drsc-es-compendio-foundry.abilities.rawd30krwVOYRJFU] @tier 1</p><p>@ability @Compendium[drsc-es-compendio-foundry.abilities.Ieo9ZufzUg9IL5rT] @tier 1</p><p>@ability @Compendium[drsc-es-compendio-foundry.abilities.59mslpID7ogppzMA] @tier 1</p><h2>Capacidades de magia moderna de segundo rango</h2><p>@ability @Compendium[drsc-es-compendio-foundry.abilities.SeAlSU8Rim5CWsgV] @tier 2</p><p>@ability @Compendium[drsc-es-compendio-foundry.abilities.hJikCjCIfheUGT4L] @tier 2</p><p>@ability @Compendium[drsc-es-compendio-foundry.abilities.kJRugxKhpvspkoQh] @tier 2</p><p>@ability @Compendium[drsc-es-compendio-foundry.abilities.7tuSNQ3dXQgTvQCo] @tier 2</p><p>@ability @Compendium[drsc-es-compendio-foundry.abilities.g0Ewv5wBooSFYOlH] @tier 2</p><p>@ability @Compendium[drsc-es-compendio-foundry.abilities.EmeGKuBt9nryxNDy] @tier 2</p><p>@ability @Compendium[drsc-es-compendio-foundry.abilities.WgjatSOUT6pT02A7] @tier 2</p><h2>Capacidades de magia moderna de tercer rango</h2><p>@ability @Compendium[drsc-es-compendio-foundry.abilities.XzeD8vxW4L0e443o] @tier 3</p><p>@ability @Compendium[drsc-es-compendio-foundry.abilities.2GicRKJcPO3hmlwD] @tier 3</p><p>@ability @Compendium[drsc-es-compendio-foundry.abilities.bzy1KzO0oPmZGu2b] @tier 3</p><h2>Capacidades de magia moderna de cuarto rango</h2><p>@ability @Compendium[drsc-es-compendio-foundry.abilities.rdOJGRUQkGl2FIpe] @tier 4</p><p>@ability @Compendium[drsc-es-compendio-foundry.abilities.gT21nqWZ9Es576oC] @tier 4</p><h2>Capacidades de magia moderna de quinto rango</h2><p>@ability @Compendium[drsc-es-compendio-foundry.abilities.ZK9Ruc53rKBqU93i] @tier 5</p><p>@ability @Compendium[drsc-es-compendio-foundry.abilities.2AIQhz00HyZhY7wM] @tier 5</p><h2>Capacidades de magia moderna de sexto rango</h2><p>@ability @Compendium[drsc-es-compendio-foundry.abilities.PLyxuOlieOGsJx4h] @tier 6</p><p>@ability @Compendium[drsc-es-compendio-foundry.abilities.V7npSeuqG3JI4Dvv] @tier 6</p>",
+        "markdown": ""
+      },
+      "video": {
+        "controls": true,
+        "volume": 0.5
+      },
+      "src": null,
+      "system": {},
+      "ownership": {
+        "default": -1
+      },
+      "flags": {},
+      "_key": "!journal.pages!FqzHvmUlD1PUIMD7.QA1coMJMZqYmoyaE"
+    }
+  ]
+}

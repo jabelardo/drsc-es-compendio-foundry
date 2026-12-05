@@ -1,0 +1,63 @@
+{
+  "name": "Forma animal",
+  "type": "ability",
+  "img": "systems/cyphersystem/icons/items/ability.svg",
+  "system": {
+    "version": 2,
+    "description": "<p>Te transformas en un animal tan pequeño como una rata o hasta tu propio tamaño (como un perro grande o un oso pequeño) durante diez minutos. Cada vez que te transformas, puedes elegir un animal diferente. Tu equipo pasa a formar parte de la transformación, por lo que queda inutilizado a menos que tenga un efecto pasivo, como una armadura. En esta forma, tus atributos siguen siendo los mismos que en tu forma normal, pero puedes moverte y atacar según tu forma animal (los ataques de la mayoría de los animales de este tamaño son armas medias, que puedes utilizar sin penalización). Las tareas que requieren las manos (como usar picaportes o pulsar botones) se ven obstaculizadas cuando estás en forma animal. No puedes hablar, pero puedes utilizar capacidades que no dependen del habla. Ganas dos capacidades menores asociadas con la criatura en la que te conviertes (ver la tabla Capacidades menores de forma animal al final de ésta sección). Por ejemplo, si te transformas en murciélago, eres competente en percepción y puedes volar hasta una larga distancia cada ronda. Si te transformas en pulpo, eres competente en sigilo y puedes respirar bajo el agua. Si aplicas un nivel de Esfuerzo al utilizar esta capacidad, puedes convertirte en un animal parlante o adoptar una forma híbrida. La forma de animal parlante tiene el mismo aspecto que un animal normal, pero puedes hablar y usar cualquier capacidad que dependa del habla. La forma híbrida es como tu forma normal, pero con rasgos animales, aunque ese animal sea mucho más pequeño que tú (como un murciélago o una rata). En esta forma híbrida puedes hablar, utilizar todas tus capacidades, realizar ataques como un animal y llevar a cabo tareas con las manos sin ser obstaculizado. Cualquiera que te vea claramente en esta forma híbrida nunca te confundiría con un simple animal. Acción para cambiar o revertir.</p><p>\"Similar\" es un término amplio. Los leones son similares a los tigres y los leopardos, los halcones son similares a los cuervos y los cisnes, los perros son similares a los lobos y los zorros, etc.</p><p>Incluso si tu forma animal tiene múltiples tipos de ataque (como garras y mordisco), sólo puedes atacar una vez por ronda a menos que tengas alguna otra capacidad que te permita hacer ataques adicionales en tu turno.</p><p>Variante de forma animal: Si el concepto de tu personaje es que siempre adoptas la misma forma animal en lugar de poder elegir entre varios tipos de animales, duplica la duración de la capacidad @UUID[Compendium.drsc-es-compendio-foundry.abilities.Item.rJ4ZXuIcz0knY41H]{Forma animal} (a veinte minutos por uso). El DJ puede permitir a los personajes con esta restricción aprender formas animales adicionales gastando 4 PX como beneficio a largo plazo.</p>",
+    "archived": false,
+    "favorite": false,
+    "settings": {
+      "rollButton": {
+        "pool": "Pool",
+        "skill": "Practiced",
+        "assets": "0",
+        "effort1": "0",
+        "effort2": "0",
+        "effort3": "0",
+        "stepModifier": "eased",
+        "additionalSteps": 0,
+        "additionalCost": 0,
+        "damage": 0,
+        "damagePerLOE": 3,
+        "teen": "",
+        "bonus": 0,
+        "macroUuid": "",
+        "macroExecuteAsGM": false
+      },
+      "general": {
+        "sorting": "Ability",
+        "spellTier": "low",
+        "unmaskedForm": "Mask"
+      }
+    },
+    "basic": {
+      "cost": "3+",
+      "pool": "Intellect"
+    }
+  },
+  "effects": [],
+  "ownership": {
+    "default": 0,
+    "yThCrv1jSfPXOC2U": 3
+  },
+  "flags": {
+    "core": {
+      "sourceId": "Item.Q0wa2KrC3yGb6KlT"
+    }
+  },
+  "_stats": {
+    "systemId": "cyphersystem",
+    "systemVersion": "2.3.0",
+    "coreVersion": "12.328",
+    "createdTime": 1676105443251,
+    "modifiedTime": 1676220447440,
+    "lastModifiedBy": "yThCrv1jSfPXOC2U",
+    "compendiumSource": "Item.Q0wa2KrC3yGb6KlT",
+    "duplicateSource": null
+  },
+  "folder": null,
+  "sort": 0,
+  "_id": "rJ4ZXuIcz0knY41H",
+  "_key": "!items!rJ4ZXuIcz0knY41H"
+}

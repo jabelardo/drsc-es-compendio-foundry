@@ -1,0 +1,41 @@
+{
+  "name": "Mecánico",
+  "_id": "NUrls1oNcTaMRCmX",
+  "folder": null,
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {},
+  "categories": [],
+  "_key": "!journal!NUrls1oNcTaMRCmX",
+  "pages": [
+    {
+      "name": "Mecánico",
+      "type": "text",
+      "_id": "1nRjhAHCvn1yiMDT",
+      "sort": 0,
+      "title": {
+        "show": true,
+        "level": 1
+      },
+      "image": {},
+      "text": {
+        "format": 1,
+        "content": "<p>@descriptor</p><p>@UUID[Compendium.drsc-es-compendio-foundry.cypher-journals.JournalEntry.6Ql7mKUBM7evgCNf.JournalEntryPage.1VowYjnykSVvMv8d]{Mecánico}</p><p>Tienes un talento especial con las máquinas de todo tipo, y eres experto en entenderlas y, si es necesario, repararlas. Tal vez seas un poco inventor y crees nuevas máquinas de vez en cuando. Te llaman \"techie\", \"tech\", \"mecha\", \"gear-head\", \"motor-head\" o cualquier otro apodo. Los mecánicos suelen llevar ropa de trabajo práctica y muchas herramientas.</p><p>Obtienes las siguientes características:</p><ul><li><p><strong>Inteligente:</strong> +2 a tu Reserva de Intelecto.</p></li><li><p><strong>Habilidad:</strong> Eres competente en todas las acciones que implican identificar o entender las máquinas.</p></li><li><p><strong>Habilidad:</strong> Eres competente en todas las acciones que implican el uso, reparación o fabricación de máquinas.</p></li><li><p><strong>Equipo adicional:</strong> Se comienza con una variedad de máquinas herramientas.</p></li><li><p><strong>Vínculo con la aventura inicial:</strong> De la siguiente lista, elige cómo te involucraste en la primera aventura.</p></li></ul><ol><li>Mientras reparabas una máquina cercana, escuchaste a los otros PJs hablando.</li><li>Necesitas dinero para comprar herramientas y piezas.</li><li>Estaba claro que la misión no podría tener éxito sin sus habilidades y conocimientos.</li><li>Otro PJ te ha pedido que te unas a ellos.</li></ol><p>@intellect +2</p>",
+        "markdown": ""
+      },
+      "video": {
+        "controls": true,
+        "volume": 0.5
+      },
+      "src": null,
+      "system": {},
+      "ownership": {
+        "default": -1
+      },
+      "flags": {},
+      "_key": "!journal.pages!NUrls1oNcTaMRCmX.1nRjhAHCvn1yiMDT"
+    }
+  ]
+}

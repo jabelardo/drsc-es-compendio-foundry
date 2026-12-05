@@ -1,0 +1,44 @@
+{
+  "folder": "9KhWeMCONc74aWu5",
+  "name": "Ropa útil",
+  "type": "cypher",
+  "img": "systems/cyphersystem/icons/items/cypher.svg",
+  "system": {
+    "version": 2,
+    "description": "<p><strong>Nivel:</strong> 1d6 + 1</p><p><strong>Efecto:</strong> Se obtiene uno de los siguientes objetos; tira al azar. Si el nivel del Cypher es 6 o superior, el personaje puede elegir qué objeto obtiene.</p><table><thead><tr><th>d10</th><th>Prenda</th></tr></thead><tbody><tr><td>1</td><td>@UUID[Compendium.drsc-es-compendio-foundry.cypher-journals.JournalEntry.Y1n71AWv5BBg8T2n.JournalEntryPage.ZvWrTxI3bKHOeGS4#equipo-para-el-frio]{Abrigo para el frío}</td></tr><tr><td>2</td><td>Chubasquero</td></tr><tr><td>3</td><td>@UUID[Compendium.drsc-es-compendio-foundry.cypher-journals.JournalEntry.Y1n71AWv5BBg8T2n.JournalEntryPage.ZvWrTxI3bKHOeGS4#chaqueta-de-cuero]{Chaqueta de cuero (armadura ligera)}</td></tr><tr><td>4</td><td>Botas</td></tr><tr><td>5</td><td>Traje de cuero de motorista (armadura ligera)</td></tr><tr><td>6</td><td>@UUID[Compendium.drsc-es-compendio-foundry.cypher-journals.JournalEntry.Y1n71AWv5BBg8T2n.JournalEntryPage.ZvWrTxI3bKHOeGS4#chaleco-de-kevlar]{Chaleco de kevlar (armadura media)}</td></tr><tr><td>7</td><td>@UUID[Compendium.drsc-es-compendio-foundry.cypher-journals.JournalEntry.Y1n71AWv5BBg8T2n.JournalEntryPage.ZvWrTxI3bKHOeGS4#armadura-militar-ligera]{Armadura corporal ligera (armadura media; estorba como una armadura ligera)}</td></tr><tr><td>8</td><td>Equipo antidisturbios (armadura media)</td></tr><tr><td>9</td><td>@UUID[Compendium.drsc-es-compendio-foundry.cypher-journals.JournalEntry.Y1n71AWv5BBg8T2n.JournalEntryPage.ZvWrTxI3bKHOeGS4#armadura-militar]{Armadura corporal militar (armadura pesada)}</td></tr><tr><td>10</td><td>Traje de materiales peligrosos (armadura ligera, +2 a la Armadura contra el daño químico y de radiación)</td></tr></tbody></table>",
+    "archived": false,
+    "favorite": false,
+    "basic": {
+      "level": "1d6 + 1",
+      "type": [
+        1,
+        0
+      ],
+      "identified": true
+    },
+    "settings": {
+      "general": {
+        "nameUnidentified": ""
+      }
+    }
+  },
+  "effects": [],
+  "flags": {},
+  "_stats": {
+    "compendiumSource": null,
+    "duplicateSource": null,
+    "coreVersion": "12.331",
+    "systemId": "cyphersystem",
+    "systemVersion": "3.0.0",
+    "createdTime": 1725121493727,
+    "modifiedTime": 1725121493727,
+    "lastModifiedBy": "8a7UeBuE2Te4Qbf0"
+  },
+  "_id": "GVVqLeUesbJc9fxt",
+  "sort": 0,
+  "ownership": {
+    "default": 0,
+    "8a7UeBuE2Te4Qbf0": 3
+  },
+  "_key": "!items!GVVqLeUesbJc9fxt"
+}

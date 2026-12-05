@@ -1,0 +1,172 @@
+{
+  "_id": "CbyPd1QoYjZGISN9",
+  "name": "Sabueso de fusión",
+  "type": "npc",
+  "img": "modules/drsc-es-compendio-foundry/img/tokens/aberration.webp",
+  "items": [],
+  "effects": [],
+  "folder": null,
+  "sort": 5900000,
+  "flags": {},
+  "system": {
+    "version": 4,
+    "basic": {
+      "level": 3
+    },
+    "pools": {
+      "health": {
+        "value": 10,
+        "max": 10
+      }
+    },
+    "combat": {
+      "damage": 5,
+      "armor": 1
+    },
+    "description": "",
+    "notes": "<p>En los yermos azotados por la radiación, o las criaturas se adaptan a las energías mortales de su entorno, o mueren. Los sabuesos de la fusión son caninos mutantes capaces de absorber cantidades increíbles de radiación y prosperar con ella. Vagan en manadas, matando y devorando todo lo que encuentran.</p><p>Toda la cabeza de un sabueso de fusión parece una ráfaga de llamas, y de su cuerpo brotan chorros de peligrosa radiación.</p><p><strong>Motivación:</strong> Alimentación (carne)</p><p><strong>Entorno:</strong> Se pueden encontrar manadas de tres a ocho personas en casi cualquier lugar.</p><p><strong>Salud:</strong> 10</p><p><strong>Daño que inflige:</strong> 5 puntos</p><p><strong>Armadura:</strong> 1</p><p><strong>Movimiento:</strong> Largo</p><p><strong>Ajustes:</strong> Nivel 4 para Defensa por Velocidad; nivel 2 para sigilo y escalada</p><p><strong>Combate:</strong> Los sabuesos de fusión se mueven muy rápido y utilizan esa velocidad en su beneficio en el combate. Un sabueso puede moverse una larga distancia y aún así atacar como una sola acción. También puede utilizar su acción para correr de un lado a otro de forma aleatoria, obstaculizando los ataques contra él en dos grados.</p><p>La cabeza de un sabueso de fusión está completamente envuelta en un hervidero de energía radiactiva, por lo que, a diferencia de los caninos tradicionales, no tiene ataque de mordisco. En su lugar, se abalanza sobre la presa con sus garras, lo que provoca una explosión de radiación que sale de su cuerpo y quema todo lo que toca.</p><p>Cualquiera que se encuentre a distancia inmediata de un sabueso de fusión durante más de una ronda sufre 1 punto de daño en cada ronda después del primero.</p><p><strong>Interacción:</strong> Los sabuesos de fusión son animales. Las criaturas inmunes a la radiación a veces entrenan a los sabuesos para que se conviertan en guardianes o perros de caza, pero estas criaturas son raras.</p><p><strong>Uso:</strong> Un PNJ que entrega algo que los personajes necesitan nunca llegó al punto de encuentro. Si retroceden hasta el lugar de donde debería haber venido el PNJ, los PJs son atacados por una manada de sabuesos de fusión en el camino. Evidentemente, el mensajero también fue atacado por la manada, y los personajes deben descubrir si el PNJ está muerto o simplemente herido, y dónde se encuentra ahora el paquete.</p><blockquote><p><strong>Intromisión del DJ:</strong> El sabueso se enciende con energía y el personaje debe tener éxito en una tarea de defensa Poderoso o quedarse ciego durante diez minutos.</p></blockquote>",
+    "settings": {
+      "general": {
+        "initiativeBonus": 0,
+        "hideArchive": false
+      },
+      "equipment": {
+        "ammo": {
+          "active": false
+        },
+        "attacks": {
+          "active": false
+        },
+        "armor": {
+          "active": false
+        },
+        "cyphers": {
+          "active": false,
+          "label": ""
+        },
+        "artifacts": {
+          "active": false,
+          "label": ""
+        },
+        "oddities": {
+          "active": false,
+          "label": ""
+        },
+        "materials": {
+          "active": false,
+          "label": ""
+        }
+      },
+      "skills": {},
+      "abilities": {}
+    },
+    "teen": {
+      "pools": {},
+      "basic": {},
+      "settings": {}
+    }
+  },
+  "ownership": {
+    "default": 0,
+    "N1n5f3sdQOJFmoJe": 3
+  },
+  "prototypeToken": {
+    "name": "Sabueso de fusión",
+    "displayName": 50,
+    "actorLink": false,
+    "width": 1,
+    "height": 1,
+    "lockRotation": false,
+    "rotation": 0,
+    "alpha": 1,
+    "light": {
+      "alpha": 0.5,
+      "angle": 360,
+      "bright": 0,
+      "coloration": 1,
+      "dim": 0,
+      "luminosity": 0.5,
+      "saturation": 0,
+      "contrast": 0,
+      "shadows": 0,
+      "animation": {
+        "speed": 5,
+        "intensity": 5,
+        "reverse": false,
+        "type": null
+      },
+      "darkness": {
+        "min": 0,
+        "max": 1
+      },
+      "attenuation": 0.5,
+      "color": null,
+      "negative": false,
+      "priority": 0
+    },
+    "disposition": -1,
+    "displayBars": 20,
+    "bar1": {
+      "attribute": "pools.health"
+    },
+    "bar2": {
+      "attribute": "basic.level"
+    },
+    "flags": {},
+    "randomImg": false,
+    "texture": {
+      "src": "modules/drsc-es-compendio-foundry/img/tokens/aberration.webp",
+      "scaleX": 1,
+      "scaleY": 1,
+      "offsetX": 0,
+      "offsetY": 0,
+      "rotation": 0,
+      "tint": "#ffffff",
+      "anchorX": 0.5,
+      "anchorY": 0.5,
+      "fit": "contain",
+      "alphaThreshold": 0.75
+    },
+    "sight": {
+      "angle": 360,
+      "enabled": false,
+      "range": 0,
+      "brightness": 1,
+      "visionMode": "basic",
+      "color": null,
+      "attenuation": 0.1,
+      "saturation": 0,
+      "contrast": 0
+    },
+    "detectionModes": [],
+    "appendNumber": false,
+    "prependAdjective": false,
+    "hexagonalShape": 0,
+    "occludable": {
+      "radius": 0
+    },
+    "ring": {
+      "enabled": false,
+      "colors": {
+        "ring": null,
+        "background": null
+      },
+      "effects": 0,
+      "subject": {
+        "scale": 1,
+        "texture": null
+      }
+    }
+  },
+  "_stats": {
+    "systemId": "cyphersystem",
+    "systemVersion": "2.11.1",
+    "coreVersion": "12.331",
+    "createdTime": null,
+    "modifiedTime": 1744887388715,
+    "lastModifiedBy": "8a7UeBuE2Te4Qbf0",
+    "compendiumSource": null,
+    "duplicateSource": null
+  },
+  "_key": "!actors!CbyPd1QoYjZGISN9"
+}

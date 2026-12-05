@@ -1,0 +1,169 @@
+{
+  "name": "Esfinge",
+  "type": "npc",
+  "img": "modules/drsc-es-compendio-foundry/img/tokens/magical-beast.webp",
+  "system": {
+    "version": 4,
+    "basic": {
+      "level": 7
+    },
+    "pools": {
+      "health": {
+        "value": 25,
+        "max": 25
+      }
+    },
+    "combat": {
+      "damage": 7,
+      "armor": 2
+    },
+    "description": "",
+    "notes": "<p>Una esfinge es una criatura mágica con un gran cuerpo parecido al de un león, alas emplumadas y una cabeza parecida a la de un humano o a la de algún tipo de animal (normalmente un halcón o un carnero). Sabias y feroces, las esfinges tienen una conexión con lo divino y suelen encontrarse custodiando templos o personas de gran interés para los dioses (aunque el hecho de que sirvan al bien o al mal depende de cada esfinge). Independientemente del aspecto de su cabeza, una esfinge puede devorar criaturas con la misma facilidad y rapidez que un león.</p><p><strong>Motivación:</strong> Defensa, acertijos</p><p><strong>Entorno:</strong> Desiertos, llanuras y montañas</p><p><strong>Salud:</strong> 25</p><p><strong>Daño que inflige:</strong> 7 puntos</p><p><strong>Armadura:</strong> 2</p><p><strong>Movimiento:</strong> Corto; largo al volar</p><p><strong>Ajustes:</strong> Nivel 8 para Defensa por Intelecto y conocimiento mágico</p><p><strong>Combate:</strong> Una esfinge ataca con sus garras de león, dando dos golpes como acción. Una esfinge también tiene las siguientes habilidades mágicas:</p><ul><li><p><strong>Maldición:</strong> Maldice a una criatura a largo alcance, obstaculizando todas sus acciones físicas en dos grados hasta que alguna otra magia rompa la maldición.</p></li><li><p><strong>Curar:</strong> Restaura 10 puntos de salud a un PNJ, o permite a un PJ usar su siguiente acción para hacer una tirada de recuperación que no cuenta para su asignación normal. Puede usarse tres veces al día.</p></li><li><p><strong>Acertijo:</strong> Una criatura a largo alcance debe hacer una tirada de Defensa por Intelecto para responder a un acertijo difícil; fallar significa que la criatura se detiene confundida durante un minuto aunque sea atacada.</p></li><li><p><strong>Rompehechizos:</strong> Acaba con un efecto mágico en curso a corto alcance, como una maldición o un hechizo protector. Si hay varios efectos, la esfinge elige con cuál acabar. Puede apuntar a un área inmediata en lugar de a un efecto específico (como un área donde sospecha que se esconde un enemigo invisible).</p></li><li><p><strong>Teletransporte:</strong> Se desplaza instantáneamente a una muy larga distancia. Puede usarse una vez al día.</p></li></ul><p><strong>Interacción:</strong> Las esfinges son muy inteligentes y hablan varios idiomas (incluyendo al menos uno antiguo u oscuro). Si se satisfacen sus demandas (como responder a un acertijo o realizar un servicio), pueden ser bastante conversadoras, aunque arrogantes.</p><p><strong>Uso:</strong> Una esfinge vigila el camino principal de entrada a la ciudad, matando a cualquiera que no responda a su acertijo. Una esfinge se acerca y ofrece sabiduría secreta si los personajes pueden dirigirla a una pareja adecuada o a un templo abandonado que pueda restaurar y custodiar.</p><p><strong>Botín:</strong> Una esfinge suele tener una o dos Cyphers y quizás un pequeño artefacto que puede ponerse y usar.</p><blockquote><p><strong>Intromisión del DJ:</strong> La esfinge salta sobre su oponente, atacando con sus cuatro garras como acción.</p></blockquote>",
+    "settings": {
+      "general": {
+        "initiativeBonus": 0,
+        "hideArchive": false
+      },
+      "equipment": {
+        "ammo": {
+          "active": false
+        },
+        "attacks": {
+          "active": false
+        },
+        "armor": {
+          "active": false
+        },
+        "cyphers": {
+          "active": false,
+          "label": ""
+        },
+        "artifacts": {
+          "active": false,
+          "label": ""
+        },
+        "oddities": {
+          "active": false,
+          "label": ""
+        },
+        "materials": {
+          "active": false,
+          "label": ""
+        }
+      }
+    }
+  },
+  "prototypeToken": {
+    "name": "Esfinge",
+    "displayName": 50,
+    "actorLink": false,
+    "texture": {
+      "src": "modules/drsc-es-compendio-foundry/img/tokens/magical-beast.webp",
+      "scaleX": 1,
+      "scaleY": 1,
+      "offsetX": 0,
+      "offsetY": 0,
+      "rotation": 0,
+      "tint": "#ffffff",
+      "anchorX": 0.5,
+      "anchorY": 0.5,
+      "fit": "contain",
+      "alphaThreshold": 0.75
+    },
+    "width": 1,
+    "height": 1,
+    "lockRotation": false,
+    "rotation": 0,
+    "alpha": 1,
+    "disposition": -1,
+    "displayBars": 20,
+    "bar1": {
+      "attribute": "pools.health"
+    },
+    "bar2": {
+      "attribute": "basic.level"
+    },
+    "light": {
+      "alpha": 0.5,
+      "angle": 360,
+      "bright": 0,
+      "color": null,
+      "coloration": 1,
+      "dim": 0,
+      "attenuation": 0.5,
+      "luminosity": 0.5,
+      "saturation": 0,
+      "contrast": 0,
+      "shadows": 0,
+      "animation": {
+        "type": null,
+        "speed": 5,
+        "intensity": 5,
+        "reverse": false
+      },
+      "darkness": {
+        "min": 0,
+        "max": 1
+      },
+      "negative": false,
+      "priority": 0
+    },
+    "sight": {
+      "enabled": false,
+      "range": 0,
+      "angle": 360,
+      "visionMode": "basic",
+      "color": null,
+      "attenuation": 0.1,
+      "brightness": 0,
+      "saturation": 0,
+      "contrast": 0
+    },
+    "detectionModes": [],
+    "flags": {},
+    "randomImg": false,
+    "appendNumber": false,
+    "prependAdjective": false,
+    "hexagonalShape": 0,
+    "occludable": {
+      "radius": 0
+    },
+    "ring": {
+      "enabled": false,
+      "colors": {
+        "ring": null,
+        "background": null
+      },
+      "effects": 1,
+      "subject": {
+        "scale": 1,
+        "texture": null
+      }
+    }
+  },
+  "items": [],
+  "effects": [],
+  "ownership": {
+    "default": 0,
+    "yThCrv1jSfPXOC2U": 3
+  },
+  "flags": {
+    "core": {
+      "sourceId": "Actor.84bTjwS16m9IxGNU"
+    }
+  },
+  "_stats": {
+    "systemId": "cyphersystem",
+    "systemVersion": "2.11.1",
+    "coreVersion": "12.331",
+    "createdTime": 1676288199657,
+    "modifiedTime": 1744893776940,
+    "lastModifiedBy": "8a7UeBuE2Te4Qbf0",
+    "compendiumSource": "Actor.84bTjwS16m9IxGNU",
+    "duplicateSource": null
+  },
+  "folder": null,
+  "sort": 15100000,
+  "_id": "pWlIgXkaev2kpxE8",
+  "_key": "!actors!pWlIgXkaev2kpxE8"
+}

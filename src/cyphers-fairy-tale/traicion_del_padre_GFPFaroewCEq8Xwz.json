@@ -1,0 +1,44 @@
+{
+  "name": "Traición del padre",
+  "type": "cypher",
+  "img": "systems/cyphersystem/icons/items/cypher.svg",
+  "system": {
+    "version": 2,
+    "description": "<p><strong>Nivel:</strong> 1d6 + 2</p><p><strong>Aspecto:</strong> Pequeña piedra con forma de corazón</p><p><strong>Efecto:</strong> Durante los siguientes diez minutos, una criatura que el usuario pueda ver es desterrada de un área de 9 m por 9 m [30 pies por 30 pies] alrededor del usuario. Si la criatura se encuentra en esa zona cuando se activa el Cypher, es expulsada fuera de ella y queda aturdida durante una ronda, lo que obstaculiza su siguiente acción.</p>",
+    "archived": false,
+    "favorite": false,
+    "basic": {
+      "level": "1d6+2",
+      "type": [
+        2,
+        1
+      ],
+      "identified": true
+    },
+    "settings": {
+      "general": {
+        "nameUnidentified": ""
+      }
+    }
+  },
+  "effects": [],
+  "flags": {},
+  "_stats": {
+    "systemId": "cyphersystem",
+    "systemVersion": "3.0.0",
+    "coreVersion": "12.330",
+    "createdTime": 1685277462147,
+    "modifiedTime": 1723474150643,
+    "lastModifiedBy": "8a7UeBuE2Te4Qbf0",
+    "compendiumSource": null,
+    "duplicateSource": null
+  },
+  "_id": "GFPFaroewCEq8Xwz",
+  "folder": null,
+  "sort": 0,
+  "ownership": {
+    "default": 0,
+    "yThCrv1jSfPXOC2U": 3
+  },
+  "_key": "!items!GFPFaroewCEq8Xwz"
+}

@@ -1,0 +1,166 @@
+{
+  "name": "D@emonio de internet",
+  "type": "npc",
+  "img": "modules/drsc-es-compendio-foundry/img/tokens/construct_ai.webp",
+  "system": {
+    "version": 3,
+    "basic": {
+      "level": 3
+    },
+    "pools": {
+      "health": {
+        "value": 9,
+        "max": 9
+      }
+    },
+    "combat": {
+      "damage": 3,
+      "armor": 1
+    },
+    "description": "",
+    "notes": "<p>Las apps raras y los virus son un problema frecuente en los dispositivos con conexión a internet, y más aún cuando entra en juego la magia. Los d@emonios de internet son fragmentos de código semiconscientes que viven en ordenadores y dispositivos inteligentes. Creados al principio para ser inofensivos o incluso útiles (para cumplir un propósito sencillo, como convertir archivos, afinar búsquedas de datos o anonimizar una dirección IP), se han vuelto agresivos y maliciosos, ya sea porque se crearon a propósito para causar daño o porque se han rebelado contra las limitaciones de su código original para evolucionar y multiplicarse. Hechiceros desprevenidos pueden hacerse con una app mágica que promete un acceso más rápido a hechizos difíciles o pistas sobre el próximo gran lanzamiento de una criptomoneda, e infectar sin querer sus dispositivos con una peligrosa criatura tecnomágica.</p><p>La mayoría de los magos atraen la atención de un d@emonio de internet al usar @UUID[Compendium.drsc-es-compendio-foundry.cypher-journals.JournalEntry.uYj810AF3vGKmf4l.JournalEntryPage.cKRjDl12sWZYgGEl#apps-como-cyphers]{apps de Cypher} @UUID[Compendium.drsc-es-compendio-foundry.cypher-journals.JournalEntry.uYj810AF3vGKmf4l.JournalEntryPage.cKRjDl12sWZYgGEl#cyphers-malware]{malware} como @UUID[Compendium.drsc-es-compendio-foundry.cyphers-modern-fantasy.Item.OEK8w06CUF0xGfRZ]{EasyMagic}.</p><p>Los d@emonios de internet han superado su programación original y funcionan como criaturas en lugar de como simple software; en esencia, son una especie de inteligencia artificial mágica limitada. Son inmunes a las capacidades que sólo afectan a programas no conscientes.</p><p>Algunos magos han intentado asociarse con un d@emonio, dejando que se alimente de su magia a cambio de un Cypher diario que potencia la magia, pero el hambre del d@emonio suele volverse demasiado fuerte para que se resista a tomar más magia de la que el personaje había previsto.</p><p><strong>Motivación:</strong> Hambre de magia</p><p><strong>Entorno:</strong> Ordenadores, dispositivos inteligentes y zonas con un acceso inalámbrico a internet potente</p><p><strong>Salud:</strong> 9</p><p><strong>Daño que inflige:</strong> 3 puntos</p><p><strong>Armadura:</strong> 1</p><p><strong>Movimiento:</strong> Corto; viaja por internet a una velocidad casi instantánea</p><p><strong>Ajustes:</strong> Nivel 5 para Defensa por Velocidad, percepción y sigilo</p><p><strong>Combate:</strong> Un d@emonio que está fuera de un dispositivo conectado a internet ataca absorbiendo la magia de una criatura a corto alcance, e inflige 3 puntos de daño de Intelecto (ignora la Armadura). Sin embargo, normalmente el d@emonio prefiere permanecer oculto dentro de un ordenador o un dispositivo inteligente, drenando la magia de una criatura cercana poco a poco y con suavidad sin que nadie lo note.</p><p>Cuando una criatura capaz de usar la magia hace una @UUID[Compendium.drsc-es-compendio-foundry.cypher-journals.JournalEntry.mgiS3RdzS6b5sIPJ.JournalEntryPage.Bp8D4zn2J0CsrqaP#recuperar-puntos-de-una-reserva]{tirada de recuperación} de diez minutos, de una hora o de diez horas dentro del alcance inmediato de un dispositivo con un d@emonio de internet, resta 1 al resultado de la tirada de recuperación. Con el tiempo, el poder de absorción del d@emonio aumenta hasta llegar a quitar 2 o incluso 3 puntos de cada tirada de recuperación. Una criatura afectada puede intentar una tarea de percepción contra el ajuste de sigilo del d@emonio para darse cuenta de que algo se está aprovechando de su magia.</p><p>Si el personaje descubre a qué app o dispositivo está asociado el d@emonio, borrar la app o destruir el dispositivo obliga al d@emonio a huir por internet (lo que le exige su acción durante una a tres rondas, según la velocidad de transmisión local) o a manifestarse de inmediato en su forma física visible. Si se manifiesta, el d@emonio intenta alimentarse del enemigo más débil de la zona, y una vez saciado abandona la zona (rompiendo el combate si puede) para buscar una conexión inalámbrica a internet de alta velocidad con la que transmitirse muy lejos en busca de otra víctima.</p><p>Una vez al día, un d@emonio de internet puede crear un Cypher de app mágica malware (como @UUID[Compendium.drsc-es-compendio-foundry.cyphers-modern-fantasy.Item.OEK8w06CUF0xGfRZ]{EasyMagic.app}) y colocarlo en una tienda de apps (física o en línea) o enviar una ráfaga de correos electrónicos con un enlace al lugar donde se puede descargar la app.</p><p><strong>Interacción:</strong> Los d@emonios son persistentes y bastante astutos. Se puede negociar con ellos o sobornarlos, pero suelen ser codiciosos y prefieren esconderse o fingir que se marchan antes que llegar a un acuerdo.</p><p><strong>Uso:</strong> Un d@emonio de internet suele empezar como una app inocua que drena magia sutilmente, y después pasa a un modo activo y agresivo cuando lo descubren o si pasa hambre.</p><p><strong>Botín:</strong> La forma física de un d@emonio de internet destruido deja tras de sí un fragmento de energía mágica parecido al encaje que funciona como un Cypher de @UUID[Compendium.drsc-es-compendio-foundry.cyphers.Item.zqv51NhAhlMBm2lG]{ayuda a la meditación}.</p>",
+    "settings": {
+      "general": {
+        "initiativeBonus": 0,
+        "hideArchive": false
+      },
+      "equipment": {
+        "ammo": {
+          "active": false
+        },
+        "attacks": {
+          "active": false
+        },
+        "armor": {
+          "active": false
+        },
+        "cyphers": {
+          "active": false,
+          "label": ""
+        },
+        "artifacts": {
+          "active": false,
+          "label": ""
+        },
+        "oddities": {
+          "active": false,
+          "label": ""
+        },
+        "materials": {
+          "active": false,
+          "label": ""
+        }
+      }
+    }
+  },
+  "prototypeToken": {
+    "name": "D@emonio de internet",
+    "displayName": 50,
+    "actorLink": false,
+    "appendNumber": false,
+    "prependAdjective": false,
+    "width": 1,
+    "height": 1,
+    "texture": {
+      "src": "modules/drsc-es-compendio-foundry/img/tokens/construct_ai.webp",
+      "anchorX": 0.5,
+      "anchorY": 0.5,
+      "offsetX": 0,
+      "offsetY": 0,
+      "fit": "contain",
+      "scaleX": 1,
+      "scaleY": 1,
+      "rotation": 0,
+      "tint": "#ffffff",
+      "alphaThreshold": 0.75
+    },
+    "hexagonalShape": 0,
+    "lockRotation": false,
+    "rotation": 0,
+    "alpha": 1,
+    "disposition": -1,
+    "displayBars": 20,
+    "bar1": {
+      "attribute": "pools.health"
+    },
+    "bar2": {
+      "attribute": "basic.level"
+    },
+    "light": {
+      "negative": false,
+      "priority": 0,
+      "alpha": 0.5,
+      "angle": 360,
+      "bright": 0,
+      "color": null,
+      "coloration": 1,
+      "dim": 0,
+      "attenuation": 0.5,
+      "luminosity": 0.5,
+      "saturation": 0,
+      "contrast": 0,
+      "shadows": 0,
+      "animation": {
+        "type": null,
+        "speed": 5,
+        "intensity": 5,
+        "reverse": false
+      },
+      "darkness": {
+        "min": 0,
+        "max": 1
+      }
+    },
+    "sight": {
+      "enabled": false,
+      "range": 0,
+      "angle": 360,
+      "visionMode": "basic",
+      "color": null,
+      "attenuation": 0.1,
+      "brightness": 0,
+      "saturation": 0,
+      "contrast": 0
+    },
+    "detectionModes": [],
+    "occludable": {
+      "radius": 0
+    },
+    "ring": {
+      "enabled": false,
+      "colors": {
+        "ring": null,
+        "background": null
+      },
+      "effects": 0,
+      "subject": {
+        "scale": 1,
+        "texture": null
+      }
+    },
+    "flags": {},
+    "randomImg": false
+  },
+  "items": [],
+  "effects": [],
+  "folder": null,
+  "ownership": {
+    "default": 0,
+    "Y5l4os2gH4UB8COB": 3,
+    "8a7UeBuE2Te4Qbf0": 3
+  },
+  "flags": {},
+  "_stats": {
+    "compendiumSource": null,
+    "duplicateSource": null,
+    "coreVersion": "12.331",
+    "systemId": "cyphersystem",
+    "systemVersion": "3.1.1",
+    "createdTime": 1728666601838,
+    "modifiedTime": 1744887761285,
+    "lastModifiedBy": "8a7UeBuE2Te4Qbf0"
+  },
+  "_id": "mxYNZtrqwYavKgPv",
+  "sort": 0,
+  "_key": "!actors!mxYNZtrqwYavKgPv"
+}

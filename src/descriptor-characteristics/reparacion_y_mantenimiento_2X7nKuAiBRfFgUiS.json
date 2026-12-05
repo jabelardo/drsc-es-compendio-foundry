@@ -1,0 +1,63 @@
+{
+  "name": "Reparación y mantenimiento",
+  "type": "ability",
+  "img": "systems/cyphersystem/icons/items/ability.svg",
+  "system": {
+    "version": 2,
+    "description": "<p data-pm-slice=\"1 1 []\">Como entidad de carne viva y maquinaria zumbante, primero debes tener éxito en una tarea de reparación de dificultad 2 antes de hacer una tirada de recuperación. Si fallas, la tirada de recuperación no se utiliza; sin embargo, se aplican las reglas normales para volver a intentarlo, y debes utilizar el Esfuerzo en una nueva tirada si deseas volver a intentarlo. Además de las opciones normales para usar Esfuerzo, puedes elegir usar el Esfuerzo para curar puntos adicionales a tus Reservas (cada nivel de Esfuerzo cura 2 puntos adicionales a tus Reservas si tienes éxito).</p>",
+    "archived": false,
+    "favorite": false,
+    "settings": {
+      "rollButton": {
+        "pool": "Pool",
+        "skill": "Practiced",
+        "assets": "0",
+        "effort1": "0",
+        "effort2": "0",
+        "effort3": "0",
+        "stepModifier": "eased",
+        "additionalSteps": 0,
+        "additionalCost": 0,
+        "damage": 0,
+        "damagePerLOE": 3,
+        "teen": "",
+        "bonus": 0,
+        "macroUuid": "",
+        "macroExecuteAsGM": false
+      },
+      "general": {
+        "sorting": "Ability",
+        "spellTier": "low",
+        "unmaskedForm": "Mask"
+      }
+    },
+    "basic": {
+      "cost": "0",
+      "pool": "Pool"
+    }
+  },
+  "effects": [],
+  "ownership": {
+    "default": 0,
+    "rLeavHPrdkq6xjNt": 3
+  },
+  "flags": {
+    "core": {
+      "sourceId": "Item.NGnfmFz50x4MHVSd"
+    }
+  },
+  "_stats": {
+    "systemId": "cyphersystem",
+    "systemVersion": "2.0.0-b3",
+    "coreVersion": "12.330",
+    "createdTime": 1666971826631,
+    "modifiedTime": 1721997065243,
+    "lastModifiedBy": "8a7UeBuE2Te4Qbf0",
+    "compendiumSource": "Item.NGnfmFz50x4MHVSd",
+    "duplicateSource": null
+  },
+  "folder": null,
+  "sort": 400000,
+  "_id": "2X7nKuAiBRfFgUiS",
+  "_key": "!items!2X7nKuAiBRfFgUiS"
+}

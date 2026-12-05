@@ -1,0 +1,169 @@
+{
+  "name": "Druida",
+  "type": "npc",
+  "img": "modules/drsc-es-compendio-foundry/img/tokens/humanoid_magical.webp",
+  "system": {
+    "version": 4,
+    "basic": {
+      "level": 4
+    },
+    "pools": {
+      "health": {
+        "value": 12,
+        "max": 12
+      }
+    },
+    "combat": {
+      "damage": 4,
+      "armor": 1
+    },
+    "description": "",
+    "notes": "<p>Un druida es un servidor de una deidad de la naturaleza o de la naturaleza en su totalidad. Algunos tienen intereses específicos, como los animales, las plantas o las tormentas, con mayores poderes relacionados con esa devoción. Los druidas son líderes y consejeros en algunas culturas, ermitaños que odian la sociedad en otras.</p><p><strong>Motivación:</strong> Proteger la naturaleza</p><p><strong>Salud:</strong> 12</p><p><strong>Daño que inflige:</strong> 4 puntos</p><p><strong>Armadura:</strong> 1</p><p><strong>Movimiento:</strong> Corto</p><p><strong>Ajustes:</strong> Nivel 5 para conocimiento de la naturaleza, percepción y sigilo</p><p><strong>Combate:</strong> Los druidas utilizan armas sencillas fabricadas con materiales naturales, como lanzas, hondas y arcos, así como herramientas rituales como dagas y hoces.</p><p>Un druida conoce varios hechizos, como un ataque de corto alcance que utiliza electricidad o fuego, curar a una criatura tocada con 4 puntos de salud, calmar y entablar amistad con animales, viajar rápidamente, controlar el clima a largo alcance, transformarse en un animal o planta y manipular los elementos naturales. Un druida suele tener un compañero animal leal, como un oso negro, un halcón, una víbora o un lobo.</p><p><strong>Interacción:</strong> Los druidas son cautelosos cuando tratan con la gente de la ciudad, y actúan rápidamente para detener el uso imprudente del fuego o la explotación de la naturaleza. Suelen tener buenas relaciones con los animales locales y las criaturas mágicas de la naturaleza (hadas, árboles sapientes, sátiros, etc).</p><p><strong>Uso:</strong> Un druida ermitaño acude en ayuda de personajes heridos o perdidos en las tierras salvajes. Un druida ataca a leñadores y cazadores que se alejan demasiado de la civilización.</p><p><strong>Botín:</strong> Además de armas, armadura ligera y algunos objetos rituales de precio moderado, un druida puede tener un par de Cyphers o quizás un artefacto.</p>",
+    "settings": {
+      "general": {
+        "initiativeBonus": 0,
+        "hideArchive": false
+      },
+      "equipment": {
+        "ammo": {
+          "active": false
+        },
+        "attacks": {
+          "active": false
+        },
+        "armor": {
+          "active": false
+        },
+        "cyphers": {
+          "active": false,
+          "label": ""
+        },
+        "artifacts": {
+          "active": false,
+          "label": ""
+        },
+        "oddities": {
+          "active": false,
+          "label": ""
+        },
+        "materials": {
+          "active": false,
+          "label": ""
+        }
+      }
+    }
+  },
+  "prototypeToken": {
+    "name": "Druida",
+    "displayName": 50,
+    "actorLink": false,
+    "texture": {
+      "src": "modules/drsc-es-compendio-foundry/img/tokens/humanoid_magical.webp",
+      "scaleX": 1,
+      "scaleY": 1,
+      "offsetX": 0,
+      "offsetY": 0,
+      "rotation": 0,
+      "tint": "#ffffff",
+      "anchorX": 0.5,
+      "anchorY": 0.5,
+      "fit": "contain",
+      "alphaThreshold": 0.75
+    },
+    "width": 1,
+    "height": 1,
+    "lockRotation": false,
+    "rotation": 0,
+    "alpha": 1,
+    "disposition": -1,
+    "displayBars": 40,
+    "bar1": {
+      "attribute": "pools.health"
+    },
+    "bar2": {
+      "attribute": "basic.level"
+    },
+    "light": {
+      "alpha": 0.5,
+      "angle": 360,
+      "bright": 0,
+      "color": null,
+      "coloration": 1,
+      "dim": 0,
+      "attenuation": 0.5,
+      "luminosity": 0.5,
+      "saturation": 0,
+      "contrast": 0,
+      "shadows": 0,
+      "animation": {
+        "type": null,
+        "speed": 5,
+        "intensity": 5,
+        "reverse": false
+      },
+      "darkness": {
+        "min": 0,
+        "max": 1
+      },
+      "negative": false,
+      "priority": 0
+    },
+    "sight": {
+      "enabled": false,
+      "range": 0,
+      "angle": 360,
+      "visionMode": "basic",
+      "color": null,
+      "attenuation": 0.1,
+      "brightness": 0,
+      "saturation": 0,
+      "contrast": 0
+    },
+    "detectionModes": [],
+    "flags": {},
+    "randomImg": false,
+    "appendNumber": false,
+    "prependAdjective": false,
+    "hexagonalShape": 0,
+    "occludable": {
+      "radius": 0
+    },
+    "ring": {
+      "enabled": false,
+      "colors": {
+        "ring": null,
+        "background": null
+      },
+      "effects": 1,
+      "subject": {
+        "scale": 1,
+        "texture": null
+      }
+    }
+  },
+  "items": [],
+  "effects": [],
+  "ownership": {
+    "default": 0,
+    "yThCrv1jSfPXOC2U": 3
+  },
+  "flags": {
+    "core": {
+      "sourceId": "Actor.k6Xkuqu2e3aQc1R1"
+    }
+  },
+  "_stats": {
+    "systemId": "cyphersystem",
+    "systemVersion": "2.11.1",
+    "coreVersion": "12.331",
+    "createdTime": 1676289632605,
+    "modifiedTime": 1744894571206,
+    "lastModifiedBy": "8a7UeBuE2Te4Qbf0",
+    "compendiumSource": "Actor.k6Xkuqu2e3aQc1R1",
+    "duplicateSource": null
+  },
+  "folder": null,
+  "sort": 1400000,
+  "_id": "V5QVSSrm7OUffjmg",
+  "_key": "!actors!V5QVSSrm7OUffjmg"
+}

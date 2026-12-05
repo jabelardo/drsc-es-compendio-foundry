@@ -1,0 +1,68 @@
+{
+  "name": "Encoger a otros",
+  "type": "ability",
+  "img": "systems/cyphersystem/icons/items/ability.svg",
+  "system": {
+    "version": 2,
+    "description": "<p>Puedes usar @UUID[Compendium.drsc-es-compendio-foundry.abilities.Item.okgZVdHSgDVo4BhP]{Encogerse} sobre otras criaturas dispuestas que se encuentren a una distancia inmediata. Además de las opciones normales para usar Esfuerzo, puedes elegir usar Esfuerzo para afectar a más objetivos; cada nivel de Esfuerzo afecta a un objetivo adicional. A menos que estas criaturas tengan una capacidad para cambiar su tamaño, permanecen pequeñas hasta que la duración de un minuto de @UUID[Compendium.drsc-es-compendio-foundry.abilities.Item.okgZVdHSgDVo4BhP]{Encogerse} termina para ellas. Capacitador.</p>",
+    "archived": false,
+    "favorite": false,
+    "settings": {
+      "rollButton": {
+        "pool": "Pool",
+        "skill": "Practiced",
+        "assets": "0",
+        "effort1": "0",
+        "effort2": "0",
+        "effort3": "0",
+        "stepModifier": "eased",
+        "additionalSteps": 0,
+        "additionalCost": 0,
+        "damage": 0,
+        "damagePerLOE": 3,
+        "teen": "",
+        "bonus": 0,
+        "macroUuid": "",
+        "macroExecuteAsGM": false
+      },
+      "general": {
+        "sorting": "Ability",
+        "spellTier": "low",
+        "unmaskedForm": "Mask"
+      },
+      "linkedItems": {
+        "ability": "",
+        "attack": "",
+        "skill": ""
+      }
+    },
+    "basic": {
+      "cost": "0",
+      "pool": "Pool"
+    }
+  },
+  "effects": [],
+  "ownership": {
+    "default": 0,
+    "yThCrv1jSfPXOC2U": 3
+  },
+  "flags": {
+    "core": {
+      "sourceId": "Item.RtVto59qtzLquRM3"
+    }
+  },
+  "_stats": {
+    "systemId": "cyphersystem",
+    "systemVersion": "2.5.0",
+    "coreVersion": "12.328",
+    "createdTime": 1681932736863,
+    "modifiedTime": 1681933353315,
+    "lastModifiedBy": "yThCrv1jSfPXOC2U",
+    "compendiumSource": "Item.RtVto59qtzLquRM3",
+    "duplicateSource": null
+  },
+  "folder": null,
+  "sort": 0,
+  "_id": "TqEKXu3fU2WGCJJx",
+  "_key": "!items!TqEKXu3fU2WGCJJx"
+}

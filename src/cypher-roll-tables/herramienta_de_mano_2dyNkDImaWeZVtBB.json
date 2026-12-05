@@ -1,0 +1,189 @@
+{
+  "name": "Herramienta de mano",
+  "img": "icons/svg/d20-grey.svg",
+  "description": "<p>La herramienta adecuada para el trabajo proporciona un recurso en las tareas de reparación y fabricación.</p>",
+  "results": [
+    {
+      "type": "pack",
+      "documentCollection": "drsc-es-compendio-foundry.equipment-post-apocalyptic",
+      "weight": 1,
+      "range": [
+        1,
+        1
+      ],
+      "drawn": false,
+      "text": "Taladro manual",
+      "documentId": "EK7GSN3Cn0uJbLEZ",
+      "img": "systems/cyphersystem/icons/items/equipment.svg",
+      "_id": "WnvhHN3Y2qMyw714",
+      "flags": {},
+      "_key": "!tables.results!2dyNkDImaWeZVtBB.WnvhHN3Y2qMyw714"
+    },
+    {
+      "type": "pack",
+      "documentCollection": "drsc-es-compendio-foundry.equipment-post-apocalyptic",
+      "weight": 1,
+      "range": [
+        2,
+        2
+      ],
+      "drawn": false,
+      "text": "Martillo",
+      "documentId": "MXNA01Jle8RDmJyY",
+      "img": "systems/cyphersystem/icons/items/equipment.svg",
+      "_id": "W1OYRBqeYVoMHXLR",
+      "flags": {},
+      "_key": "!tables.results!2dyNkDImaWeZVtBB.W1OYRBqeYVoMHXLR"
+    },
+    {
+      "type": "pack",
+      "documentCollection": "drsc-es-compendio-foundry.equipment-post-apocalyptic",
+      "weight": 1,
+      "range": [
+        3,
+        3
+      ],
+      "drawn": false,
+      "text": "Cinta métrica",
+      "documentId": "m1MsFOHLaidXAGVC",
+      "img": "systems/cyphersystem/icons/items/equipment.svg",
+      "_id": "h1HMtqNAajJZfuKQ",
+      "flags": {},
+      "_key": "!tables.results!2dyNkDImaWeZVtBB.h1HMtqNAajJZfuKQ"
+    },
+    {
+      "type": "pack",
+      "documentCollection": "drsc-es-compendio-foundry.equipment-post-apocalyptic",
+      "weight": 1,
+      "range": [
+        4,
+        4
+      ],
+      "drawn": false,
+      "text": "Polipasto de palanca o trinquete",
+      "documentId": "HM4P3DFSi0yoPE6g",
+      "img": "systems/cyphersystem/icons/items/equipment.svg",
+      "_id": "ETeQVrrsw6vXCyqO",
+      "flags": {},
+      "_key": "!tables.results!2dyNkDImaWeZVtBB.ETeQVrrsw6vXCyqO"
+    },
+    {
+      "type": "pack",
+      "documentCollection": "drsc-es-compendio-foundry.equipment-post-apocalyptic",
+      "weight": 1,
+      "range": [
+        5,
+        5
+      ],
+      "drawn": false,
+      "text": "Destornillador de puntas intercambiables",
+      "documentId": "idQUHjazEsj4ozwA",
+      "img": "systems/cyphersystem/icons/items/equipment.svg",
+      "_id": "EGXkpWvbw6tgB22j",
+      "flags": {},
+      "_key": "!tables.results!2dyNkDImaWeZVtBB.EGXkpWvbw6tgB22j"
+    },
+    {
+      "type": "pack",
+      "documentCollection": "drsc-es-compendio-foundry.equipment-post-apocalyptic",
+      "weight": 1,
+      "range": [
+        6,
+        6
+      ],
+      "drawn": false,
+      "text": "Sierra",
+      "documentId": "p0xgmR2weyPQNJPG",
+      "img": "systems/cyphersystem/icons/items/equipment.svg",
+      "_id": "eelUbzojIi3DshE9",
+      "flags": {},
+      "_key": "!tables.results!2dyNkDImaWeZVtBB.eelUbzojIi3DshE9"
+    },
+    {
+      "type": "pack",
+      "documentCollection": "drsc-es-compendio-foundry.equipment-post-apocalyptic",
+      "weight": 1,
+      "range": [
+        7,
+        7
+      ],
+      "drawn": false,
+      "text": "Alicates",
+      "documentId": "z4TLHjYfEJp5HjNX",
+      "img": "systems/cyphersystem/icons/items/equipment.svg",
+      "_id": "bTWDptqlPOEhaDS2",
+      "flags": {},
+      "_key": "!tables.results!2dyNkDImaWeZVtBB.bTWDptqlPOEhaDS2"
+    },
+    {
+      "type": "pack",
+      "documentCollection": "drsc-es-compendio-foundry.equipment-post-apocalyptic",
+      "weight": 1,
+      "range": [
+        8,
+        8
+      ],
+      "drawn": false,
+      "text": "Llave inglesa",
+      "documentId": "wf8OaWTmQK5nW5Zo",
+      "img": "systems/cyphersystem/icons/items/equipment.svg",
+      "_id": "ELqmRV7W9fUJ9wTY",
+      "flags": {},
+      "_key": "!tables.results!2dyNkDImaWeZVtBB.ELqmRV7W9fUJ9wTY"
+    },
+    {
+      "type": "pack",
+      "documentCollection": "drsc-es-compendio-foundry.equipment-post-apocalyptic",
+      "weight": 1,
+      "range": [
+        9,
+        9
+      ],
+      "drawn": false,
+      "text": "Nivel",
+      "documentId": "i68LXJCyXpdnrxbT",
+      "img": "systems/cyphersystem/icons/items/equipment.svg",
+      "_id": "ypyJZ4kfToTLv9M9",
+      "flags": {},
+      "_key": "!tables.results!2dyNkDImaWeZVtBB.ypyJZ4kfToTLv9M9"
+    },
+    {
+      "type": "pack",
+      "documentCollection": "drsc-es-compendio-foundry.equipment-post-apocalyptic",
+      "weight": 1,
+      "range": [
+        10,
+        10
+      ],
+      "drawn": false,
+      "text": "Sargentos",
+      "documentId": "5FuQrXSs8tIPza4c",
+      "img": "systems/cyphersystem/icons/items/equipment.svg",
+      "_id": "7oQvMmjBikkfCT0R",
+      "flags": {},
+      "_key": "!tables.results!2dyNkDImaWeZVtBB.7oQvMmjBikkfCT0R"
+    }
+  ],
+  "replacement": true,
+  "displayRoll": true,
+  "folder": "the69YD0njIOc7cm",
+  "ownership": {
+    "default": 0,
+    "8a7UeBuE2Te4Qbf0": 3
+  },
+  "flags": {},
+  "_stats": {
+    "compendiumSource": null,
+    "duplicateSource": null,
+    "coreVersion": "12.330",
+    "systemId": "cyphersystem",
+    "systemVersion": "3.0.0",
+    "createdTime": 1723562607048,
+    "modifiedTime": 1723565249268,
+    "lastModifiedBy": "8a7UeBuE2Te4Qbf0"
+  },
+  "formula": "1d10",
+  "_id": "2dyNkDImaWeZVtBB",
+  "sort": 1100000,
+  "_key": "!tables!2dyNkDImaWeZVtBB"
+}

@@ -1,0 +1,41 @@
+{
+  "name": "Grácil",
+  "_id": "iS9Ce6mlDdPQa7Y6",
+  "folder": null,
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {},
+  "categories": [],
+  "_key": "!journal!iS9Ce6mlDdPQa7Y6",
+  "pages": [
+    {
+      "name": "Grácil",
+      "type": "text",
+      "_id": "VMqxH2CZp4mXcrts",
+      "sort": 0,
+      "title": {
+        "show": true,
+        "level": 1
+      },
+      "image": {},
+      "text": {
+        "format": 1,
+        "content": "<p>@descriptor</p><p>@UUID[Compendium.drsc-es-compendio-foundry.cypher-journals.JournalEntry.6Ql7mKUBM7evgCNf.JournalEntryPage.feUzA3O3j4gIIPvk]{Grácil}</p><p>Tienes un perfecto sentido del equilibrio, te mueves y hablas con gracia y belleza. Eres rápido, ágil, flexible y diestro. Tu cuerpo está perfectamente adaptado a la danza, y utilizas esa ventaja en el combate para esquivar los golpes. Es posible que lleves prendas que potencien tus ágiles movimientos y tu sentido del estilo.</p><p>Obtienes las siguientes características:</p><ul><li><p><strong>Ágil:</strong> +2 a tu Reserva de Velocidad.</p></li><li><p><strong>Habilidad:</strong> Eres competente en todas las tareas que implican equilibrio y movimiento cuidadoso.</p></li><li><p><strong>Habilidad:</strong> Eres competente en todas las tareas que implican artes escénicas físicas.</p></li><li><p><strong>Habilidad:</strong> Eres competente en todas las tareas de Defensa por Velocidad.</p></li><li><p><strong>Vínculo con la aventura inicial:</strong> De la siguiente lista, elige cómo te involucraste en la primera aventura.</p></li></ul><ol><li>En contra de su buen juicio, se unió a los otros PJs porque vio que estaban en peligro.</li><li>Uno de los otros PJs te convenció de que unirte al grupo sería lo mejor para ti.</li><li>Tienes miedo de lo que pueda pasar si los otros PJs fallan.</li><li>Hay una recompensa y necesitas el dinero.</li></ol><p>@speed +2</p>",
+        "markdown": ""
+      },
+      "video": {
+        "controls": true,
+        "volume": 0.5
+      },
+      "src": null,
+      "system": {},
+      "ownership": {
+        "default": -1
+      },
+      "flags": {},
+      "_key": "!journal.pages!iS9Ce6mlDdPQa7Y6.VMqxH2CZp4mXcrts"
+    }
+  ]
+}

@@ -1,0 +1,47 @@
+{
+  "name": "Traje de combate, de lujo",
+  "type": "armor",
+  "img": "systems/cyphersystem/icons/items/armor.svg",
+  "system": {
+    "version": 2,
+    "description": "<p>Como el @UUID[Compendium.drsc-es-compendio-foundry.armor-sci-fi.Bujb0Cz7cVN6K9H3]{traje de combate}, pero con armadura y asistente de energía; el traje de combate otorga un +1 adicional a la Armadura, además del 3 de Armadura que suele ofrecer la armadura pesada, y estorba como armadura media. El índice de Armadura también se aplica al daño que no suele reducir la armadura típica, como el daño por calor o frío (pero no el daño de Intelecto). Nivel 6.</p>",
+    "archived": false,
+    "favorite": false,
+    "basic": {
+      "type": "heavy armor",
+      "rating": 4,
+      "cost": 2,
+      "notes": ""
+    },
+    "settings": {
+      "general": {
+        "unmaskedForm": "Mask"
+      }
+    },
+    "active": true
+  },
+  "effects": [],
+  "ownership": {
+    "default": 0,
+    "yThCrv1jSfPXOC2U": 3
+  },
+  "flags": {
+    "core": {
+      "sourceId": "Item.3Yt0hxWSEbGI3rPq"
+    }
+  },
+  "_stats": {
+    "systemId": "cyphersystem",
+    "systemVersion": "2.6.2",
+    "coreVersion": "12.328",
+    "createdTime": 1676628381271,
+    "modifiedTime": 1685560899111,
+    "lastModifiedBy": "7luxagQiisUFvSQn",
+    "compendiumSource": "Item.3Yt0hxWSEbGI3rPq",
+    "duplicateSource": null
+  },
+  "folder": "Fyc96ihy8qfcfntR",
+  "sort": 200000,
+  "_id": "loTcQjzr41WJz50X",
+  "_key": "!items!loTcQjzr41WJz50X"
+}

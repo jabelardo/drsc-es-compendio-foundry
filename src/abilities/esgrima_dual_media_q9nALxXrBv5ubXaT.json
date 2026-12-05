@@ -1,0 +1,63 @@
+{
+  "_id": "q9nALxXrBv5ubXaT",
+  "name": "Esgrima dual media",
+  "type": "ability",
+  "img": "systems/cyphersystem/icons/items/ability.svg",
+  "effects": [],
+  "folder": null,
+  "sort": 0,
+  "flags": {
+    "core": {
+      "sourceId": "Compendium.drsc-es-compendio-foundry.abilities.q9nALxXrBv5ubXaT"
+    }
+  },
+  "system": {
+    "version": 2,
+    "description": "<p>Puedes usar dos armas ligeras o medias al mismo tiempo (o un arma ligera y un arma media), realizando dos ataques separados en tu turno como una sola acción. Por lo demás, esta capacidad funciona igual que la capacidad de @UUID[Compendium.drsc-es-compendio-foundry.abilities.Item.NHns9zqufRvB3Tnl]{Esgrima dual ligera}. Capacitador.</p>",
+    "archived": false,
+    "favorite": false,
+    "settings": {
+      "rollButton": {
+        "pool": "Pool",
+        "skill": "Practiced",
+        "assets": 0,
+        "effort1": 0,
+        "effort2": 0,
+        "effort3": 0,
+        "stepModifier": "eased",
+        "additionalSteps": 0,
+        "additionalCost": 0,
+        "damage": 0,
+        "damagePerLOE": 3,
+        "teen": "",
+        "bonus": 0,
+        "macroUuid": "",
+        "macroExecuteAsGM": false
+      },
+      "general": {
+        "sorting": "Ability",
+        "spellTier": "low",
+        "unmaskedForm": "Mask"
+      }
+    },
+    "basic": {
+      "cost": "0",
+      "pool": "Pool"
+    }
+  },
+  "ownership": {
+    "default": 0,
+    "k2TkElLx959B0lm5": 3
+  },
+  "_stats": {
+    "systemId": "cyphersystem",
+    "systemVersion": "2.0.0-a1",
+    "coreVersion": "12.328",
+    "createdTime": null,
+    "modifiedTime": 1664959716890,
+    "lastModifiedBy": "rLeavHPrdkq6xjNt",
+    "compendiumSource": "Compendium.drsc-es-compendio-foundry.abilities.q9nALxXrBv5ubXaT",
+    "duplicateSource": null
+  },
+  "_key": "!items!q9nALxXrBv5ubXaT"
+}

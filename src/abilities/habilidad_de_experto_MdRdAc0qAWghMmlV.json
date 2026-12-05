@@ -1,0 +1,63 @@
+{
+  "_id": "MdRdAc0qAWghMmlV",
+  "name": "Habilidad de experto",
+  "type": "ability",
+  "img": "systems/cyphersystem/icons/items/ability.svg",
+  "effects": [],
+  "folder": null,
+  "sort": 0,
+  "flags": {
+    "core": {
+      "sourceId": "Compendium.drsc-es-compendio-foundry.abilities.MdRdAc0qAWghMmlV"
+    }
+  },
+  "system": {
+    "version": 2,
+    "description": "<p>En lugar de tirar un d20, puedes elegir tener éxito automáticamente en una tarea en la que seas competente. La tarea debe ser de dificultad 4 o inferior, y no puede ser una tirada de ataque o de defensa. Capacitador. (Un PJ no puede aplicar Esfuerzo u otras capacidades a ninguna tarea que realice utilizando la @UUID[Compendium.drsc-es-compendio-foundry.abilities.Item.MdRdAc0qAWghMmlV]{Habilidad de experto}).</p><blockquote><p><strong>Nota del editor:</strong> La aclaración entre paréntesis del final de la capacidad aparece en el CSRD (y también en el reglamento del Sistema Cypher de 2015, donde la capacidad se llama Expert), pero no en el reglamento del Sistema Cypher de 2019. Incluso con esa aclaración, @UUID[Compendium.drsc-es-compendio-foundry.abilities.Item.MdRdAc0qAWghMmlV]{Habilidad de experto} no deja claro con qué frecuencia permite a un PJ evitar una tirada de tarea:</p><ul><li>¿La dificultad 4 se refiere a la que @UUID[Compendium.drsc-es-compendio-foundry.cypher-journals.JournalEntry.mgiS3RdzS6b5sIPJ.JournalEntryPage.UbOwFjerHcqSmGkv#determinar-la-dificultad-de-una-tarea]{determina el DJ} o a la que queda después de que el PJ @UUID[Compendium.drsc-es-compendio-foundry.cypher-journals.JournalEntry.mgiS3RdzS6b5sIPJ.JournalEntryPage.UbOwFjerHcqSmGkv#modificar-la-dificultad]{modifique la dificultad}? Si la respuesta es \"antes\", la capacidad resulta algo menos atractiva. Si es \"después\", la habilidad del PJ hace que la capacidad funcione en realidad con tareas de dificultad 5 si es competente, y de dificultad 6 si es especialista.</li><li>Está claro que no se puede usar el @UUID[Compendium.drsc-es-compendio-foundry.cypher-journals.JournalEntry.Dm0BRkeX6cIWXlAH.JournalEntryPage.16RLuSBjbmrUxJEI#esfuerzo]{Esfuerzo} para aliviar la tarea, como indica la aclaración, y también quedan excluidas las capacidades especiales que proporcionan @UUID[Compendium.drsc-es-compendio-foundry.cypher-journals.JournalEntry.mgiS3RdzS6b5sIPJ.JournalEntryPage.UbOwFjerHcqSmGkv#recursos]{recursos} o alivian la tarea de otro modo; pero ¿y si una capacidad especial como @UUID[Compendium.drsc-es-compendio-foundry.abilities.Item.romswZIOmAmtzfCL]{Habilidades de investigación} otorga competencia en una habilidad relevante? Probablemente sea una excepción.</li><li>¿Y otras fuentes de recursos, como el equipo o los Cyphers? Si pueden usarse para bajar la dificultad a 4, ¿puede el PJ usar @UUID[Compendium.drsc-es-compendio-foundry.abilities.Item.MdRdAc0qAWghMmlV]{Habilidad de experto} para evitar la tirada? Parece que aquí la respuesta podría ser \"sí\".</li></ul><p>En cualquier caso, si @UUID[Compendium.drsc-es-compendio-foundry.abilities.Item.MdRdAc0qAWghMmlV]{Habilidad de experto} trivializa demasiadas situaciones para ser una capacidad de @UUID[Compendium.drsc-es-compendio-foundry.cypher-journals.JournalEntry.AZ8fCQfABo24O0Mj.JournalEntryPage.Absb9o2JTVlQhyXo#rango-medio:]{rango medio}, el DJ puede decidir que solo funcione con tareas de dificultad 4–5 según las determine el DJ, sin tener en cuenta ninguna otra modificación. El DJ puede subir este límite a dificultad 5–6 para un PJ especialista. Por otro lado, permitir que los PJs conviertan algunas tareas en @UUID[Compendium.drsc-es-compendio-foundry.cypher-journals.JournalEntry.sWp8BUHcw33uPDiM.JournalEntryPage.d9FZ191NTDopidsN#acciones-rutinarias]{acciones rutinarias} tiene su mérito, y el DJ siempre puede complicar la situación proponiendo una @UUID[Compendium.drsc-es-compendio-foundry.cypher-journals.JournalEntry.guwvftrVMakrOS1v.JournalEntryPage.tKMcM6tjCw4v8OU0]{intromisión del DJ}.</p></blockquote>",
+    "archived": false,
+    "favorite": false,
+    "settings": {
+      "rollButton": {
+        "pool": "Pool",
+        "skill": "Practiced",
+        "assets": 0,
+        "effort1": 0,
+        "effort2": 0,
+        "effort3": 0,
+        "stepModifier": "eased",
+        "additionalSteps": 0,
+        "additionalCost": 0,
+        "damage": 0,
+        "damagePerLOE": 3,
+        "teen": "",
+        "bonus": 0,
+        "macroUuid": "",
+        "macroExecuteAsGM": false
+      },
+      "general": {
+        "sorting": "Ability",
+        "spellTier": "low",
+        "unmaskedForm": "Mask"
+      }
+    },
+    "basic": {
+      "cost": "0",
+      "pool": "Pool"
+    }
+  },
+  "ownership": {
+    "default": 0,
+    "k2TkElLx959B0lm5": 3
+  },
+  "_stats": {
+    "systemId": "cyphersystem",
+    "systemVersion": "2.0.0-a1",
+    "coreVersion": "12.328",
+    "createdTime": null,
+    "modifiedTime": 1664959717659,
+    "lastModifiedBy": "rLeavHPrdkq6xjNt",
+    "compendiumSource": "Compendium.drsc-es-compendio-foundry.abilities.MdRdAc0qAWghMmlV",
+    "duplicateSource": null
+  },
+  "_key": "!items!MdRdAc0qAWghMmlV"
+}

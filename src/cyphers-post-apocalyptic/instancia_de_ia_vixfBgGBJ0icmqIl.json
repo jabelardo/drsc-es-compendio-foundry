@@ -1,0 +1,44 @@
+{
+  "folder": "4rw4pMmZFp5elvM5",
+  "name": "Instancia de IA",
+  "type": "cypher",
+  "_id": "vixfBgGBJ0icmqIl",
+  "img": "systems/cyphersystem/icons/items/cypher.svg",
+  "system": {
+    "version": 2,
+    "description": "<p><strong>Nivel:</strong> 1d6 + 1</p><p><strong>Efecto:</strong> Instala una instancia de IA en un objeto inerte. La instancia persiste alrededor de un día. El nivel de la IA es igual al nivel de este Cypher. La IA es capaz de entender y sintetizar de forma audible casi cualquier idioma y puede responder preguntas. El DJ asigna un nivel a la pregunta, de modo que cuanto más oscura sea la respuesta, mayor será su nivel. La instancia sólo puede responder preguntas de nivel igual o inferior al suyo. En general, el conocimiento que podría encontrarse buscando en otro lugar distinto del actual es de nivel 1 o superior, y el conocimiento oscuro del pasado es de nivel 7. Es imposible obtener conocimiento del futuro. Si la IA responde una pregunta de nivel 5 o superior, la existencia de la instancia termina. Otra opción es usar la IA para enfrentarla a otra IA de la zona, que queda distraída y no puede realizar acciones directas durante un número de minutos igual al nivel de este Cypher. Pasado ese intervalo, la existencia de la instancia termina.</p>",
+    "archived": false,
+    "favorite": false,
+    "basic": {
+      "level": "1d6 + 1",
+      "type": [
+        2,
+        0
+      ],
+      "identified": true
+    },
+    "settings": {
+      "general": {
+        "nameUnidentified": ""
+      }
+    }
+  },
+  "effects": [],
+  "sort": 600000,
+  "ownership": {
+    "default": 0,
+    "8a7UeBuE2Te4Qbf0": 3
+  },
+  "flags": {},
+  "_stats": {
+    "compendiumSource": null,
+    "duplicateSource": null,
+    "coreVersion": "12.331",
+    "systemId": "cyphersystem",
+    "systemVersion": "3.0.0",
+    "createdTime": 1725173347148,
+    "modifiedTime": 1725173994411,
+    "lastModifiedBy": "8a7UeBuE2Te4Qbf0"
+  },
+  "_key": "!items!vixfBgGBJ0icmqIl"
+}

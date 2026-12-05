@@ -1,0 +1,173 @@
+{
+  "name": "Gráinne, la Hija Descarriada",
+  "type": "npc",
+  "img": "modules/drsc-es-compendio-foundry/img/tokens/fey_humanoid.webp",
+  "system": {
+    "version": 4,
+    "basic": {
+      "level": 9
+    },
+    "pools": {
+      "health": {
+        "value": 3,
+        "max": 3
+      }
+    },
+    "combat": {
+      "damage": 1,
+      "armor": 0
+    },
+    "description": "",
+    "notes": "<p>Gráinne es el Hada Reina de la Esperanza y la Desesperación, a veces también llamada la Hija Descarriada, la Reina del Invierno y la Oscura. Gráinne es para la oscuridad lo que áine es para la luz. Esto no significa que Gráinne sea malvada, sólo que representa lo que hay de bueno y de malo en el mundo que se oculta en las sombras, se entierra bajo la tierra y se revela por la noche. Ella tiene su propio código moral, uno que puede trabajar a favor de aquellos que son astutos y están dispuestos a mirar la oscuridad de sus propios corazones.</p><p><strong>Motivación:</strong> Honrar a la oscuridad, proteger su reino.</p><p><strong>Entorno:</strong> Comparte un reino de hadas con su hermana, donde gobierna en invierno. En verano, duerme en los Pesares, un reino subterráneo fuera del tiempo y del espacio.</p><p><strong>Salud:</strong> 99</p><p><strong>Daño que inflige:</strong> 12 puntos</p><p><strong>Armadura:</strong> 5</p><p><strong>Movimiento:</strong> Corto; largo al volar</p><p><strong>Combate:</strong> Gráinne es una combatiente con talento, y parece deleitarse con un enemigo que sea un desafío para ella. Lleva un bastón de cristal verde oscuro que emite una oscura espiral de energía rojiza que inflige 12 puntos de daño. También puede lanzar una nube de humo negro que inflige 9 puntos de daño a todas las criaturas en un área corta. También lleva la Tiara de Pailis, una tiara con forma de grifo que le permite volar. Gráinne dispone de diversas capacidades mágicas, entre las que se incluyen las siguientes:</p><p><strong>Comunicación con los animales:</strong> Gráinne tiene una afinidad especial con los tejones y puede pedirles ayuda. Cuando los llama (como acción), aparece un grupo de ocho grandes tejones. Actúan como dos criaturas de nivel 4; los seres atacados también deben tener éxito en una tirada de Defensa por Intelecto o ser transformados en tejón durante una ronda.</p><p><strong>Oneiroquinesis:</strong> Gráinne puede infiltrarse en los sueños de la gente para conversar con ellos. Como tal, puede implantar una idea en sus cabezas (como \"Voy a morir esta noche\" o \"Debería volver a casa\"). Cuando el personaje despierta, debe tener éxito en una tirada de Defensa por Intelecto de nivel 6 para deshacerse de la idea. De lo contrario, siente una fuerte necesidad de actuar en consecuencia, y se ve obstaculizado en cualquier tarea que vaya en contra de la idea (esto dura hasta que haga su próxima tirada de recuperación).</p><p><strong>Fusión de sombras:</strong> Gráinne se funde con las sombras, haciéndose casi intangible. En esta forma, no puede ser herida por ataques físicos, y sus ataques infligen 8 puntos de daño de Intelecto a cualquiera cuyo cuerpo esté oscurecido por su sombra.</p><p><strong>Interacción:</strong> Para aquellos a los que no les importe un poco de oscuridad y ambigüedad moral, Gráinne es una poderosa aliada.</p><p><strong>Uso:</strong> Los personajes tropiezan con un reino de hadas, sólo para encontrarse con su guardián recién despertado. Los personajes afligidos pueden encontrar las soluciones y el consuelo que buscan en la magia y el poder de Gráinne.</p><p><strong>Botín:</strong> Tiara de Pailis</p><blockquote><p><strong>Tiara de Pailis (artefacto) [Tiara of Pailis]:</strong> nivel 7; permite al portador volar una larga distancia cada ronda (como acción). El portador puede controlar su velocidad, dirección y altura.</p><p><strong>Agotamiento:</strong> 1 en 1d20</p></blockquote><blockquote><p><strong>Intromisión del DJ:</strong> El animal de compañía o montura de un personaje se ve afectado por la afinidad animal de Gráinne y cae bajo su poder.</p></blockquote>",
+    "settings": {
+      "general": {
+        "initiativeBonus": 0,
+        "hideArchive": false
+      },
+      "equipment": {
+        "ammo": {
+          "active": false
+        },
+        "attacks": {
+          "active": false
+        },
+        "armor": {
+          "active": false
+        },
+        "cyphers": {
+          "active": false,
+          "label": ""
+        },
+        "artifacts": {
+          "active": false,
+          "label": ""
+        },
+        "oddities": {
+          "active": false,
+          "label": ""
+        },
+        "materials": {
+          "active": false,
+          "label": ""
+        }
+      }
+    }
+  },
+  "prototypeToken": {
+    "name": "Gráinne, la Hija Descarriada",
+    "displayName": 50,
+    "actorLink": true,
+    "texture": {
+      "src": "modules/drsc-es-compendio-foundry/img/tokens/fey_humanoid.webp",
+      "scaleX": 1,
+      "scaleY": 1,
+      "offsetX": 0,
+      "offsetY": 0,
+      "rotation": 0,
+      "tint": "#ffffff",
+      "anchorX": 0.5,
+      "anchorY": 0.5,
+      "fit": "contain",
+      "alphaThreshold": 0.75
+    },
+    "width": 1,
+    "height": 1,
+    "lockRotation": false,
+    "rotation": 0,
+    "alpha": 1,
+    "disposition": -1,
+    "displayBars": 20,
+    "bar1": {
+      "attribute": "pools.health"
+    },
+    "bar2": {
+      "attribute": "basic.level"
+    },
+    "light": {
+      "alpha": 0.5,
+      "angle": 360,
+      "bright": 0,
+      "color": null,
+      "coloration": 1,
+      "dim": 0,
+      "attenuation": 0.5,
+      "luminosity": 0.5,
+      "saturation": 0,
+      "contrast": 0,
+      "shadows": 0,
+      "animation": {
+        "type": null,
+        "speed": 5,
+        "intensity": 5,
+        "reverse": false
+      },
+      "darkness": {
+        "min": 0,
+        "max": 1
+      },
+      "negative": false,
+      "priority": 0
+    },
+    "sight": {
+      "enabled": false,
+      "range": 0,
+      "angle": 360,
+      "visionMode": "basic",
+      "color": null,
+      "attenuation": 0.1,
+      "brightness": 0,
+      "saturation": 0,
+      "contrast": 0
+    },
+    "detectionModes": [],
+    "flags": {
+      "barbrawl": {
+        "resourceBars": {}
+      }
+    },
+    "randomImg": false,
+    "appendNumber": false,
+    "prependAdjective": false,
+    "hexagonalShape": 0,
+    "occludable": {
+      "radius": 0
+    },
+    "ring": {
+      "enabled": false,
+      "colors": {
+        "ring": null,
+        "background": null
+      },
+      "effects": 1,
+      "subject": {
+        "scale": 1,
+        "texture": null
+      }
+    }
+  },
+  "items": [],
+  "effects": [],
+  "ownership": {
+    "default": 0,
+    "yThCrv1jSfPXOC2U": 3
+  },
+  "flags": {
+    "core": {
+      "sourceId": "Actor.Kh3j8NVvbK7Sn9NP"
+    }
+  },
+  "_stats": {
+    "systemId": "cyphersystem",
+    "systemVersion": "2.11.1",
+    "coreVersion": "12.331",
+    "createdTime": 1685371540266,
+    "modifiedTime": 1744887577138,
+    "lastModifiedBy": "8a7UeBuE2Te4Qbf0",
+    "compendiumSource": "Actor.Kh3j8NVvbK7Sn9NP",
+    "duplicateSource": null
+  },
+  "folder": null,
+  "sort": 8700000,
+  "_id": "NpNiTTAbGdd6yYo1",
+  "_key": "!actors!NpNiTTAbGdd6yYo1"
+}

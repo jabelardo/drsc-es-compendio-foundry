@@ -1,0 +1,63 @@
+{
+  "_id": "tjxKTFdA8gqZDP90",
+  "name": "Designación",
+  "type": "ability",
+  "img": "systems/cyphersystem/icons/items/ability.svg",
+  "effects": [],
+  "folder": null,
+  "sort": 0,
+  "flags": {
+    "core": {
+      "sourceId": "Compendium.drsc-es-compendio-foundry.abilities.tjxKTFdA8gqZDP90"
+    }
+  },
+  "system": {
+    "version": 2,
+    "description": "<p>Asignas una etiqueta de inocente o culpable a una criatura dentro del alcance inmediato, basándote en tu evaluación de una situación determinada o en un sentimiento predominante. Es decir, alguien etiquetado como inocente puede ser inocente en una circunstancia determinada, o puede ser inocente de crímenes terribles en general (como asesinato, robo mayor, etc). De igual forma, puedes declarar que una criatura es culpable de un crimen concreto o de hechos terribles en general. La exactitud de tu evaluación no es importante mientras creas que es la verdad; el DJ puede requerir que des una justificación. En adelante, tus tareas de interacción social con alguien que designes como inocente ganan un recurso, y tus ataques contra aquellos que designes como culpables ganan un recurso. Puedes cambiar tu valoración, pero requiere otra acción de designación. Los beneficios de la designación duran hasta que la cambies o hasta que se te demuestre que es errónea. Acción. (Los beneficios dados por @UUID[Compendium.drsc-es-compendio-foundry.abilities.Item.tjxKTFdA8gqZDP90]{Designación} se aplican al personaje que utiliza la capacidad, a sus aliados y a cualquiera que oiga o se le comunique dicho juicio y crea en su evaluación).</p>",
+    "archived": false,
+    "favorite": false,
+    "settings": {
+      "rollButton": {
+        "pool": "Pool",
+        "skill": "Practiced",
+        "assets": 0,
+        "effort1": 0,
+        "effort2": 0,
+        "effort3": 0,
+        "stepModifier": "eased",
+        "additionalSteps": 0,
+        "additionalCost": 0,
+        "damage": 0,
+        "damagePerLOE": 3,
+        "teen": "",
+        "bonus": 0,
+        "macroUuid": "",
+        "macroExecuteAsGM": false
+      },
+      "general": {
+        "sorting": "Ability",
+        "spellTier": "low",
+        "unmaskedForm": "Mask"
+      }
+    },
+    "basic": {
+      "cost": "0",
+      "pool": "Pool"
+    }
+  },
+  "ownership": {
+    "default": 0,
+    "k2TkElLx959B0lm5": 3
+  },
+  "_stats": {
+    "systemId": "cyphersystem",
+    "systemVersion": "2.0.0-a1",
+    "coreVersion": "12.328",
+    "createdTime": null,
+    "modifiedTime": 1664959716164,
+    "lastModifiedBy": "rLeavHPrdkq6xjNt",
+    "compendiumSource": "Compendium.drsc-es-compendio-foundry.abilities.tjxKTFdA8gqZDP90",
+    "duplicateSource": null
+  },
+  "_key": "!items!tjxKTFdA8gqZDP90"
+}

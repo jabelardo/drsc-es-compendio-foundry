@@ -1,0 +1,63 @@
+{
+  "_id": "2K3b6cTuLEGZfYqa",
+  "name": "Noquear",
+  "type": "ability",
+  "img": "systems/cyphersystem/icons/items/ability.svg",
+  "effects": [],
+  "folder": null,
+  "sort": 0,
+  "flags": {
+    "core": {
+      "sourceId": "Compendium.drsc-es-compendio-foundry.abilities.2K3b6cTuLEGZfYqa"
+    }
+  },
+  "system": {
+    "version": 2,
+    "description": "<p>Realizas un ataque melé que no inflige daño. En cambio, si el ataque impacta, realiza una segunda tirada basada en Vigor. Si tienes éxito, un enemigo de nivel 3 o inferior queda inconsciente durante un minuto. Por cada nivel de Esfuerzo utilizado, puedes afectar a un enemigo de nivel superior, o puedes extender la duración durante un minuto adicional. Acción.</p><blockquote><p><strong>Nota del editor:</strong> <em>High Noon at Midnight</em> presenta una variante de la capacidad @UUID[Compendium.drsc-es-compendio-foundry.abilities.Item.2K3b6cTuLEGZfYqa]{Noquear}: Noqueo con botella.</p></blockquote>",
+    "archived": false,
+    "favorite": false,
+    "settings": {
+      "rollButton": {
+        "pool": "Pool",
+        "skill": "Practiced",
+        "assets": 0,
+        "effort1": 0,
+        "effort2": 0,
+        "effort3": 0,
+        "stepModifier": "eased",
+        "additionalSteps": 0,
+        "additionalCost": 0,
+        "damage": 0,
+        "damagePerLOE": 3,
+        "teen": "",
+        "bonus": 0,
+        "macroUuid": "",
+        "macroExecuteAsGM": false
+      },
+      "general": {
+        "sorting": "Ability",
+        "spellTier": "low",
+        "unmaskedForm": "Mask"
+      }
+    },
+    "basic": {
+      "cost": "5+",
+      "pool": "Might"
+    }
+  },
+  "ownership": {
+    "default": 0,
+    "k2TkElLx959B0lm5": 3
+  },
+  "_stats": {
+    "systemId": "cyphersystem",
+    "systemVersion": "2.0.0-a1",
+    "coreVersion": "12.328",
+    "createdTime": null,
+    "modifiedTime": 1664959720607,
+    "lastModifiedBy": "rLeavHPrdkq6xjNt",
+    "compendiumSource": "Compendium.drsc-es-compendio-foundry.abilities.2K3b6cTuLEGZfYqa",
+    "duplicateSource": null
+  },
+  "_key": "!items!2K3b6cTuLEGZfYqa"
+}

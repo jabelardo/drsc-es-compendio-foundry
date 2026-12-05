@@ -1,0 +1,60 @@
+{
+  "name": "Mano de gloria",
+  "type": "artifact",
+  "img": "systems/cyphersystem/icons/items/artifact.svg",
+  "effects": [],
+  "flags": {
+    "core": {
+      "sourceId": "Compendium.drsc-es-compendio-foundry.artifacts-fantasy.DvPvjbkzlL4ID20J"
+    }
+  },
+  "system": {
+    "version": 2,
+    "description": "<p><strong>Nivel:</strong> 1d6 + 3</p><p><strong>Aspecto:</strong> Mano humanoide seca con dedos terminados en velas</p><p><strong>Efecto:</strong> Una mano de gloria tiene varios usos potenciales, incluyendo los siguientes. En todos los casos, las velas que componen la mano deben estar encendidas y ardiendo para producir un efecto.</p><p><strong>Insensibilidad:</strong> Un objetivo a corto alcance se mantiene inmóvil e incapaz de realizar acciones mientras la mano encendida permanezca dentro del alcance (o hasta que el objetivo sea atacado o sacado del trance de otro modo).</p><p><strong>Invisibilidad:</strong> El usuario es invisible durante un minuto mientras sostiene la mano. Mientras es invisible, el usuario es especialista en sigilo y Defensa por Velocidad.</p><p><strong>Paso de ladrón:</strong> Una puerta cerrada o atrancada o un contenedor cuyo nivel sea inferior o igual al nivel de la mano se desbloquea al ser tocado por la mano.</p><p><strong>Agotamiento:</strong> 1 en 1d20</p>",
+    "archived": false,
+    "favorite": false,
+    "basic": {
+      "level": "1d6+3",
+      "depletion": "1 en [[/r 1d20 # Depletion roll]]",
+      "identified": true
+    },
+    "settings": {
+      "general": {
+        "nameUnidentified": ""
+      }
+    },
+    "rollButton": {
+      "pool": "Pool",
+      "skill": "Practiced",
+      "assets": 0,
+      "effort1": 0,
+      "effort2": 0,
+      "effort3": 0,
+      "stepModifier": "eased",
+      "additionalSteps": 0,
+      "additionalCost": 0,
+      "damage": 0,
+      "damagePerLOE": 3,
+      "teen": "",
+      "bonus": 0
+    }
+  },
+  "_stats": {
+    "systemId": "cyphersystem",
+    "systemVersion": "2.3.0",
+    "coreVersion": "12.328",
+    "createdTime": 1676367597888,
+    "modifiedTime": 1676451418989,
+    "lastModifiedBy": "yThCrv1jSfPXOC2U",
+    "compendiumSource": "Compendium.drsc-es-compendio-foundry.artifacts-fantasy.DvPvjbkzlL4ID20J",
+    "duplicateSource": null
+  },
+  "folder": null,
+  "sort": 0,
+  "ownership": {
+    "default": 0,
+    "yThCrv1jSfPXOC2U": 3
+  },
+  "_id": "iaXyv8KYBLRjK1Ea",
+  "_key": "!items!iaXyv8KYBLRjK1Ea"
+}

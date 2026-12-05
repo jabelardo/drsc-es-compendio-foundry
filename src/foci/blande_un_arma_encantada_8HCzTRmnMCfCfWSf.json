@@ -1,0 +1,41 @@
+{
+  "name": "Blande un arma encantada",
+  "_id": "8HCzTRmnMCfCfWSf",
+  "folder": null,
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {},
+  "categories": [],
+  "_key": "!journal!8HCzTRmnMCfCfWSf",
+  "pages": [
+    {
+      "name": "Blande un arma encantada",
+      "type": "text",
+      "_id": "j5bQ0mY5ET0sYbQF",
+      "sort": 0,
+      "title": {
+        "show": true,
+        "level": 1
+      },
+      "image": {},
+      "text": {
+        "format": 1,
+        "content": "<p>@focus</p><p>@UUID[Compendium.drsc-es-compendio-foundry.cypher-journals.JournalEntry.HU5p27cbP2MeMvJY.JournalEntryPage.tskGzMAjXNalDyyr]{Blande un arma encantada}</p><p>Tienes un arma con extrañas habilidades, y tu conocimiento de sus poderes te ha permitido crear un estilo único de combate con ella.</p><p>@ability @Compendium[drsc-es-compendio-foundry.abilities.OUOVkf3edHhnyRPk] @tier 1</p><p>@ability @Compendium[drsc-es-compendio-foundry.abilities.95judMTwajJoxNfy] @tier 1</p><p>@ability @Compendium[drsc-es-compendio-foundry.abilities.HVuhBuZVJkfYuGwp] @tier 1</p><p>@ability @Compendium[drsc-es-compendio-foundry.abilities.VNIcNhgET9z5MW5G] @tier 2</p><p>Elige uno de:</p><p>@ability @Compendium[drsc-es-compendio-foundry.abilities.YA5P5CBNr5NSmY6z] @tier 3</p><p>@ability @Compendium[drsc-es-compendio-foundry.abilities.Om3PoXrtnekrw0dF] @tier 3</p><p>@ability @Compendium[drsc-es-compendio-foundry.abilities.I7ScLgI1tBhWCkwf] @tier 4</p><p>@ability @Compendium[drsc-es-compendio-foundry.abilities.RxI9TDy4wYR9eJKk] @tier 5</p><p>Elige uno de:</p><p>@ability @Compendium[drsc-es-compendio-foundry.abilities.6P1CJvVMot3Y2xj0] @tier 6</p><p>@ability @Compendium[drsc-es-compendio-foundry.abilities.KDZeCZJxjCQzlTxA] @tier 6</p>",
+        "markdown": ""
+      },
+      "video": {
+        "controls": true,
+        "volume": 0.5
+      },
+      "src": null,
+      "system": {},
+      "ownership": {
+        "default": -1
+      },
+      "flags": {},
+      "_key": "!journal.pages!8HCzTRmnMCfCfWSf.j5bQ0mY5ET0sYbQF"
+    }
+  ]
+}

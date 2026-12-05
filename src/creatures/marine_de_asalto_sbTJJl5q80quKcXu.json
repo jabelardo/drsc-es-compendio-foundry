@@ -1,0 +1,169 @@
+{
+  "name": "Marine de asalto",
+  "type": "npc",
+  "img": "modules/drsc-es-compendio-foundry/img/tokens/humanoid_mundane.webp",
+  "system": {
+    "version": 4,
+    "basic": {
+      "level": 4
+    },
+    "pools": {
+      "health": {
+        "value": 15,
+        "max": 15
+      }
+    },
+    "combat": {
+      "damage": 6,
+      "armor": 4
+    },
+    "description": "",
+    "notes": "<p>El credo de los marines de asalto es un mantra repetido a menudo: \"Nunca me rendiré, sabiendo perfectamente que podría morir al servicio de la causa\". Ataviados con avanzados trajes de combate, drogados con un cóctel de fármacos militares experimentales y capaces de utilizar un conjunto de armas teledirigidas cibernéticas y conectadas a la red, pocas cosas pueden hacer frente a un equipo de fuego de marines de asalto. Los marines de asalto suelen trabajar para naciones-estado, conglomerados y entidades similares. Llevan a cabo su misión sin piedad, incluso si esa misión es acabar con un rival. Los marines de asalto que cuestionan sus órdenes son rápidamente despachados por sus compañeros.</p><p><strong>Motivación:</strong> Alcanzar los objetivos de la misión</p><p><strong>Entorno:</strong> Solo o en equipos de fuego de tres, en cualquier lugar donde las naciones-estado o entidades similares tengan un interés financiero o militar</p><p><strong>Salud:</strong> 15</p><p><strong>Daño que inflige:</strong> 6 puntos</p><p><strong>Armadura:</strong> 4</p><p><strong>Movimiento:</strong> Largo; vuela una larga distancia cada ronda</p><p><strong>Ajustes</strong>: Nivel 6 para percepción; nivel 5 para ataques debido al neuro-traje de combate.</p><p><strong>Combate:</strong> Gracias a su traje de combate, un marine de asalto tiene muchas opciones en combate. Pueden desplegar una hoja electrificada para atacar a todos los enemigos que se encuentren a su alcance inmediato como una sola acción, o utilizar un rifle pesado de energía de largo alcance que inflige 6 puntos de daño.</p><p>Un marine de asalto puede desplegar dos drones cañón de nivel 3 que disparan rayos de energía a dos objetivos diferentes a una distancia de hasta 800 m [2600 pies], infligiendo 6 puntos de daño. Si los drones se centran en un único objetivo, un impacto exitoso inflige 9 puntos de daño y desciende al objetivo un grado en su registro de daño. Los drones sólo pueden atacar una o dos veces antes de volver a sus receptáculos en el traje del marine de asalto durante varias rondas para recargarse.</p><p><strong>Interacción:</strong> Un marine de asalto puede negociar, pero es difícil conseguir que actúe en contra de su misión.</p><p><strong>Uso:</strong> Un equipo de fuego de marines de asalto es enviado para eliminar a los PJs o a alguien que los PJs conozcan bajo sospecha de ser elementos radicales con los que hay que acabar.</p><p><strong>Botín:</strong> A pesar de estar bio-bloqueados para cada marine de asalto particular, alguien que tenga éxito en una tarea de Intelecto de dificultad 8 podría reprogramar el traje y ganar un traje de batalla propio, menos los drones (que salen volando o se detonan).</p><blockquote><p><strong>Intromisión del DJ:</strong> Un personaje que apunta a un dron cañón en vez de al marine de asalto impacta al dron, pero el dron reacciona lanzándose hacia el personaje y explotando, infligiendo 6 puntos de daño al personaje y a cualquiera que se encuentre a su alcance inmediato.</p></blockquote>",
+    "settings": {
+      "general": {
+        "initiativeBonus": 0,
+        "hideArchive": false
+      },
+      "equipment": {
+        "ammo": {
+          "active": false
+        },
+        "attacks": {
+          "active": false
+        },
+        "armor": {
+          "active": false
+        },
+        "cyphers": {
+          "active": false,
+          "label": ""
+        },
+        "artifacts": {
+          "active": false,
+          "label": ""
+        },
+        "oddities": {
+          "active": false,
+          "label": ""
+        },
+        "materials": {
+          "active": false,
+          "label": ""
+        }
+      }
+    }
+  },
+  "prototypeToken": {
+    "name": "Marine de asalto",
+    "displayName": 50,
+    "actorLink": false,
+    "texture": {
+      "src": "modules/drsc-es-compendio-foundry/img/tokens/humanoid_mundane.webp",
+      "scaleX": 1,
+      "scaleY": 1,
+      "offsetX": 0,
+      "offsetY": 0,
+      "rotation": 0,
+      "tint": "#ffffff",
+      "anchorX": 0.5,
+      "anchorY": 0.5,
+      "fit": "contain",
+      "alphaThreshold": 0.75
+    },
+    "width": 1,
+    "height": 1,
+    "lockRotation": false,
+    "rotation": 0,
+    "alpha": 1,
+    "disposition": -1,
+    "displayBars": 20,
+    "bar1": {
+      "attribute": "pools.health"
+    },
+    "bar2": {
+      "attribute": "basic.level"
+    },
+    "light": {
+      "alpha": 0.5,
+      "angle": 360,
+      "bright": 0,
+      "color": null,
+      "coloration": 1,
+      "dim": 0,
+      "attenuation": 0.5,
+      "luminosity": 0.5,
+      "saturation": 0,
+      "contrast": 0,
+      "shadows": 0,
+      "animation": {
+        "type": null,
+        "speed": 5,
+        "intensity": 5,
+        "reverse": false
+      },
+      "darkness": {
+        "min": 0,
+        "max": 1
+      },
+      "negative": false,
+      "priority": 0
+    },
+    "sight": {
+      "enabled": false,
+      "range": 0,
+      "angle": 360,
+      "visionMode": "basic",
+      "color": null,
+      "attenuation": 0.1,
+      "brightness": 0,
+      "saturation": 0,
+      "contrast": 0
+    },
+    "detectionModes": [],
+    "flags": {},
+    "randomImg": false,
+    "appendNumber": false,
+    "prependAdjective": false,
+    "hexagonalShape": 0,
+    "occludable": {
+      "radius": 0
+    },
+    "ring": {
+      "enabled": false,
+      "colors": {
+        "ring": null,
+        "background": null
+      },
+      "effects": 1,
+      "subject": {
+        "scale": 1,
+        "texture": null
+      }
+    }
+  },
+  "items": [],
+  "effects": [],
+  "ownership": {
+    "default": 0,
+    "yThCrv1jSfPXOC2U": 3
+  },
+  "flags": {
+    "core": {
+      "sourceId": "Actor.r7u55jP7cwWe9u9j"
+    }
+  },
+  "_stats": {
+    "systemId": "cyphersystem",
+    "systemVersion": "2.11.1",
+    "coreVersion": "12.331",
+    "createdTime": 1676460267434,
+    "modifiedTime": 1744893793607,
+    "lastModifiedBy": "8a7UeBuE2Te4Qbf0",
+    "compendiumSource": "Actor.r7u55jP7cwWe9u9j",
+    "duplicateSource": null
+  },
+  "folder": null,
+  "sort": 15700000,
+  "_id": "sbTJJl5q80quKcXu",
+  "_key": "!actors!sbTJJl5q80quKcXu"
+}

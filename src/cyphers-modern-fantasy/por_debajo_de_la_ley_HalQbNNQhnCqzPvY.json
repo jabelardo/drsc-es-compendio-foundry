@@ -1,0 +1,45 @@
+{
+  "type": "cypher",
+  "name": "Por debajo de la ley",
+  "img": "systems/cyphersystem/icons/items/cypher.svg",
+  "system": {
+    "version": 2,
+    "description": "<p><strong>Nivel:</strong> 1d6 + 2</p><p><strong>Aspecto:</strong> App, tatuaje temporal, parche</p><p><strong>Efecto:</strong> Una vez activado, el Cypher hace que a cualquier agente de la ley o persona en una posición de poder le cueste percibirte, detenerte o castigarte. Esto incluye a la policía, los guardias, el alcalde, los jefes de la mafia, los jefes normales y corrientes, etc. Todas las tareas que impliquen actividades ilegales o no autorizadas se alivian, como robar, moverse a hurtadillas, huir, librarse de ataduras, etc. El efecto dura diez minutos por nivel del Cypher.</p>",
+    "archived": false,
+    "favorite": false,
+    "basic": {
+      "level": "1d6 + 2",
+      "type": [
+        2,
+        1
+      ],
+      "identified": true
+    },
+    "settings": {
+      "general": {
+        "nameUnidentified": ""
+      }
+    }
+  },
+  "effects": [],
+  "folder": null,
+  "flags": {},
+  "_stats": {
+    "compendiumSource": null,
+    "duplicateSource": null,
+    "coreVersion": "12.331",
+    "systemId": "cyphersystem",
+    "systemVersion": "3.1.1",
+    "createdTime": 1728664733345,
+    "modifiedTime": 1728665318025,
+    "lastModifiedBy": "8a7UeBuE2Te4Qbf0"
+  },
+  "_id": "HalQbNNQhnCqzPvY",
+  "sort": 5100000,
+  "ownership": {
+    "default": 0,
+    "Y5l4os2gH4UB8COB": 3,
+    "8a7UeBuE2Te4Qbf0": 3
+  },
+  "_key": "!items!HalQbNNQhnCqzPvY"
+}

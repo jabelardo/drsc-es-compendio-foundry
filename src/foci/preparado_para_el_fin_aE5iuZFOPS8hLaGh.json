@@ -1,0 +1,41 @@
+{
+  "name": "Preparado para el fin",
+  "_id": "aE5iuZFOPS8hLaGh",
+  "folder": null,
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {},
+  "categories": [],
+  "_key": "!journal!aE5iuZFOPS8hLaGh",
+  "pages": [
+    {
+      "name": "Preparado para el fin",
+      "type": "text",
+      "_id": "fzVrcnzkFCDEXsJz",
+      "sort": 0,
+      "title": {
+        "show": true,
+        "level": 1
+      },
+      "image": {},
+      "text": {
+        "format": 1,
+        "content": "<p>@focus</p><p>@UUID[Compendium.drsc-es-compendio-foundry.cypher-journals.JournalEntry.HU5p27cbP2MeMvJY.JournalEntryPage.NU78dWqI2chJ8z3V]{Preparado para el fin}</p><p>Te preparaste para el desastre definitivo, a diferencia de la mayoría de los borregos. Lo que significa que almacenaste comida, agua y otro equipo de supervivencia cuando las cosas aún iban bien. Te entrenaste para condiciones duras, para reparaciones básicas de máquinas y aparatos electrónicos y quizá incluso para tocar un instrumento musical con el que pasar el rato en el búnker cuando no hubiera otro entretenimiento. Destacarías en un pequeño grupo de supervivientes, pero estás listo para ir por tu cuenta si hace falta. Por encima de todo, estás preparado para superar lo que depare el futuro, por desfavorables que sean las probabilidades. Porque te preparaste con cabeza.</p><p><strong>Equipo adicional:</strong> Un arma de fuego a tu elección (con diez balas o cartuchos), un @UUID[Compendium.drsc-es-compendio-foundry.cypher-journals.JournalEntry.KA91wsmAhFpK0XmD.JournalEntryPage.OQ4AL9RpwzxLmmBV#kit-de-recarga-manual]{kit de recarga manual} y un instrumento musical pequeño (como una armónica).</p><p><strong>Conexión:</strong> Elige una de las siguientes, o una de las @UUID[Compendium.drsc-es-compendio-foundry.cypher-journals.JournalEntry.HU5p27cbP2MeMvJY.JournalEntryPage.j3jT3E4N9w3FCeaw]{conexiones del rasgo}.</p><p>1. Elige a otro PJ. Lo encontraste en tu escondite preparado, comiendo y bebiendo hasta hartarse. En lugar de vengarte por usar tus recursos, te hiciste su amigo.</p><p>2. Elige a otro PJ. Antes del apocalipsis jugabas con él a las cartas, y aún le debes dinero, aunque es difícil saber qué significa eso ahora.</p><p>3. Elige a otro PJ. Este personaje no parece querer nada de la comida ni del agua que tienes almacenadas.</p><p>4. Elige a otro PJ. Cuando estabas herido, te llevó a tu escondite preparado con gran riesgo para su vida.</p><p>@ability @Compendium[drsc-es-compendio-foundry.abilities.eLPkvJ9G16DJ1J8h] @tier 1</p><p>@ability @Compendium[drsc-es-compendio-foundry.abilities.thX3aCFREPwfpyoK] @tier 1</p><p>@ability @Compendium[drsc-es-compendio-foundry.abilities.tdWUkluNuMKqVAb9] @tier 1</p><p>@ability @Compendium[drsc-es-compendio-foundry.abilities.AFfburUYwZlBFq7N] @tier 2</p><p>@ability @Compendium[drsc-es-compendio-foundry.abilities.QGSHCRW46vn5Xdwu] @tier 2</p><p>Elige uno de:</p><p>@ability @Compendium[drsc-es-compendio-foundry.abilities.LO2PbKSwQPsgjLye] @tier 3</p><p>@ability @Compendium[drsc-es-compendio-foundry.abilities.ksckqhFFHaU3Gxh6] @tier 3</p><p>@ability @Compendium[drsc-es-compendio-foundry.abilities.YID6zEB7KkHGYAlD] @tier 4</p><p>@ability @Compendium[drsc-es-compendio-foundry.abilities.cS1RW48sdVY6ZJZd] @tier 5</p><p>Elige uno de:</p><p>@ability @Compendium[drsc-es-compendio-foundry.abilities.t3uyBYJqMApfEBWX] @tier 6</p><p>@ability @Compendium[drsc-es-compendio-foundry.abilities.XLb0ZIm98qIyN3tF] @tier 6</p>",
+        "markdown": ""
+      },
+      "video": {
+        "controls": true,
+        "volume": 0.5
+      },
+      "src": null,
+      "system": {},
+      "ownership": {
+        "default": -1
+      },
+      "flags": {},
+      "_key": "!journal.pages!aE5iuZFOPS8hLaGh.fzVrcnzkFCDEXsJz"
+    }
+  ]
+}

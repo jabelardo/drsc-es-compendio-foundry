@@ -1,0 +1,60 @@
+{
+  "type": "ability",
+  "name": "Truco de presentación",
+  "img": "systems/cyphersystem/icons/items/ability.svg",
+  "system": {
+    "version": 2,
+    "description": "<p>Teletransportas a tu mano abierta, con la palma hacia arriba, un objeto que esté a una distancia inmediata. El objeto tiene que ser algo que lleves encima (como una gema en tu bolsa o una daga en tu bota), algo que puedas ver (como una taza de café o un móvil al otro lado de la mesa) o algo que sepas que está dentro del alcance (como una nota que has visto a alguien guardarse en el bolsillo). El truco afecta a un objeto pequeño (por ejemplo, una taza o un móvil) o a hasta una docena de objetos más pequeños de un mismo lugar (quizá monedas o dados). Acción.</p>",
+    "archived": false,
+    "favorite": false,
+    "settings": {
+      "rollButton": {
+        "pool": "Pool",
+        "skill": "Practiced",
+        "assets": "0",
+        "effort1": "0",
+        "effort2": "0",
+        "effort3": "0",
+        "stepModifier": "eased",
+        "additionalSteps": 0,
+        "additionalCost": 0,
+        "damage": 0,
+        "damagePerLOE": 3,
+        "teen": "",
+        "bonus": 0,
+        "macroUuid": "",
+        "macroExecuteAsGM": false
+      },
+      "general": {
+        "sorting": "Ability",
+        "spellTier": "low",
+        "unmaskedForm": "Mask"
+      }
+    },
+    "basic": {
+      "cost": "1",
+      "pool": "Intellect"
+    }
+  },
+  "effects": [],
+  "folder": null,
+  "flags": {},
+  "_stats": {
+    "compendiumSource": null,
+    "duplicateSource": null,
+    "coreVersion": "12.331",
+    "systemId": "cyphersystem",
+    "systemVersion": "3.1.1",
+    "createdTime": 1728663288902,
+    "modifiedTime": 1728663288902,
+    "lastModifiedBy": "8a7UeBuE2Te4Qbf0"
+  },
+  "_id": "AD3cHapmCqfXfuL3",
+  "sort": 1300000,
+  "ownership": {
+    "default": 0,
+    "Y5l4os2gH4UB8COB": 3,
+    "8a7UeBuE2Te4Qbf0": 3
+  },
+  "_key": "!items!AD3cHapmCqfXfuL3"
+}

@@ -1,0 +1,172 @@
+{
+  "_id": "2BTNWIpNjjd696xa",
+  "name": "Nuppeppo",
+  "type": "npc",
+  "img": "modules/drsc-es-compendio-foundry/img/tokens/aberration.webp",
+  "items": [],
+  "effects": [],
+  "folder": null,
+  "sort": 2600000,
+  "flags": {},
+  "system": {
+    "version": 4,
+    "basic": {
+      "level": 2
+    },
+    "pools": {
+      "health": {
+        "value": 12,
+        "max": 12
+      }
+    },
+    "combat": {
+      "damage": 4,
+      "armor": 1
+    },
+    "description": "",
+    "notes": "<p>Los Nuppeppos son bultos animados de carne humana que caminan con extremidades vagamente definidas. Huelen a putrefacción y muerte. Se les ve en cementerios, campos de batalla, oficinas de forenses y otros lugares donde se guarda o entierra a los muertos. Cuando se ven en otros lugares, los nuppeppos parecen deambular por las calles sin rumbo, a veces solos, a veces en grupo, y a veces siguiendo a una persona viva que prefiere estar sola.</p><p>La información sobre estas criaturas es escasa. Podrían ser la consecuencia involuntaria de un intento de reanimación, capaz de catalizar su animación en tejidos igualmente muertos para formar más nuppeppos. Por otro lado, podrían ser espíritus de los muertos especialmente horripilantes.</p><p>Un nuppeppo a veces sigue a un individuo vivo como una mascota silenciosa y maloliente que no muestra ningún afecto. Nadie sabe por qué.</p><blockquote><p>Si un nuppeppo empieza a seguir a un personaje, las tareas de interacción de ese personaje y sus aliados se ven obstaculizadas. La mayoría de las demás criaturas se desaniman al ver un bulto de carne humana animada rondando cerca.</p></blockquote><p><strong>Motivación:</strong> Vagabundear, rozar la carne muerta</p><p><strong>Entorno:</strong> Cerca de lugares de muerte por la noche, solos o en grupos de hasta ocho</p><p><strong>Salud:</strong> 12</p><p><strong>Daño que inflige:</strong> 4 puntos</p><p><strong>Armadura:</strong> 1</p><p><strong>Movimiento:</strong> Corto</p><p><strong>Combate:</strong> Un nuppeppo puede aplastar a un enemigo con una de sus abultadas extremidades. Si un nuppeppo es tocado o golpeado en combate melé, el arma (o la mano) del atacante se queda pegada al nuppeppo y sólo puede liberarse con una tirada de Vigor de dificultad 5.</p><p>Una víctima del ataque de un nuppeppo (o alguien que toque a un nuppeppo) comienza a descomponerse a un ritmo de 1 punto de daño de Velocidad (ignora la Armadura) por ronda, comenzando en la ronda siguiente al contacto. Para detener la propagación de la descomposición, la víctima puede cortar la capa de carne afectada, lo que inflige 4 puntos de daño (ignora la Armadura).</p><p><strong>Interacción:</strong> Si se le aborda, un nuppeppo se gira para \"mirar\" a su interlocutor, pero no responde a preguntas u órdenes. Sin embargo, puede empezar a seguir a su interlocutor a partir de ese momento, a menos que se lo impidan físicamente, momento en el que el nuppeppo se vuelve violento.</p><p><strong>Uso:</strong> Los PJs abren una tumba, un ataúd o un laboratorio de investigación sellado, y varios nuppeppos se derraman. Si no se les detiene, las criaturas intentan \"adoptar\" a sus descubridores.</p><blockquote><p><strong>Intromisión del DJ:</strong> El personaje que permitió que el nuppeppo le siguiera a todas partes como si fuera una mascota (o que no ha podido evitarlo) se despierta y descubre que la criatura se ha posado sobre él durante la noche y está utilizando sus habilidades de toque-decepción para alimentarse. De hecho, el personaje podría estar ya incapacitado cuando se despierte.</p></blockquote>",
+    "settings": {
+      "general": {
+        "initiativeBonus": 0,
+        "hideArchive": false
+      },
+      "equipment": {
+        "ammo": {
+          "active": false
+        },
+        "attacks": {
+          "active": false
+        },
+        "armor": {
+          "active": false
+        },
+        "cyphers": {
+          "active": false,
+          "label": ""
+        },
+        "artifacts": {
+          "active": false,
+          "label": ""
+        },
+        "oddities": {
+          "active": false,
+          "label": ""
+        },
+        "materials": {
+          "active": false,
+          "label": ""
+        }
+      },
+      "skills": {},
+      "abilities": {}
+    },
+    "teen": {
+      "pools": {},
+      "basic": {},
+      "settings": {}
+    }
+  },
+  "ownership": {
+    "default": 0,
+    "N1n5f3sdQOJFmoJe": 3
+  },
+  "prototypeToken": {
+    "name": "Nuppeppo",
+    "displayName": 50,
+    "actorLink": false,
+    "width": 1,
+    "height": 1,
+    "lockRotation": false,
+    "rotation": 0,
+    "alpha": 1,
+    "light": {
+      "alpha": 0.5,
+      "angle": 360,
+      "bright": 0,
+      "coloration": 1,
+      "dim": 0,
+      "luminosity": 0.5,
+      "saturation": 0,
+      "contrast": 0,
+      "shadows": 0,
+      "animation": {
+        "speed": 5,
+        "intensity": 5,
+        "reverse": false,
+        "type": null
+      },
+      "darkness": {
+        "min": 0,
+        "max": 1
+      },
+      "attenuation": 0.5,
+      "color": null,
+      "negative": false,
+      "priority": 0
+    },
+    "disposition": -1,
+    "displayBars": 20,
+    "bar1": {
+      "attribute": "pools.health"
+    },
+    "bar2": {
+      "attribute": "basic.level"
+    },
+    "flags": {},
+    "randomImg": false,
+    "texture": {
+      "src": "modules/drsc-es-compendio-foundry/img/tokens/aberration.webp",
+      "scaleX": 1,
+      "scaleY": 1,
+      "offsetX": 0,
+      "offsetY": 0,
+      "rotation": 0,
+      "tint": "#ffffff",
+      "anchorX": 0.5,
+      "anchorY": 0.5,
+      "fit": "contain",
+      "alphaThreshold": 0.75
+    },
+    "sight": {
+      "angle": 360,
+      "enabled": false,
+      "range": 0,
+      "brightness": 1,
+      "visionMode": "basic",
+      "color": null,
+      "attenuation": 0.1,
+      "saturation": 0,
+      "contrast": 0
+    },
+    "detectionModes": [],
+    "appendNumber": false,
+    "prependAdjective": false,
+    "hexagonalShape": 0,
+    "occludable": {
+      "radius": 0
+    },
+    "ring": {
+      "enabled": false,
+      "colors": {
+        "ring": null,
+        "background": null
+      },
+      "effects": 1,
+      "subject": {
+        "scale": 1,
+        "texture": null
+      }
+    }
+  },
+  "_stats": {
+    "systemId": "cyphersystem",
+    "systemVersion": "2.11.1",
+    "coreVersion": "12.331",
+    "createdTime": null,
+    "modifiedTime": 1744893221079,
+    "lastModifiedBy": "8a7UeBuE2Te4Qbf0",
+    "compendiumSource": null,
+    "duplicateSource": null
+  },
+  "_key": "!actors!2BTNWIpNjjd696xa"
+}

@@ -1,0 +1,41 @@
+{
+  "name": "Inquisitivo",
+  "_id": "hZH8vvqaCP0FcnHm",
+  "folder": null,
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {},
+  "categories": [],
+  "_key": "!journal!hZH8vvqaCP0FcnHm",
+  "pages": [
+    {
+      "name": "Inquisitivo",
+      "type": "text",
+      "_id": "rCjNFPnYXMAAHe8J",
+      "sort": 0,
+      "title": {
+        "show": true,
+        "level": 1
+      },
+      "image": {},
+      "text": {
+        "format": 1,
+        "content": "<p>@descriptor</p><p>@UUID[Compendium.drsc-es-compendio-foundry.cypher-journals.JournalEntry.6Ql7mKUBM7evgCNf.JournalEntryPage.3P9YssdsRyKVe21z]{Inquisitivo}</p><p>El mundo es vasto y misterioso, con maravillas y secretos que te mantendrán asombrado durante varias vidas. Sientes el tirón de tu corazón, la llamada a explorar los restos de civilizaciones pasadas, a descubrir nuevos pueblos, nuevos lugares y cualquier maravilla extraña que puedas encontrar en el camino. Sin embargo, por mucho que sientas la atracción de vagar por el mundo, sabes que hay mucho peligro y tomas precauciones para asegurarte de que estás preparado para cualquier eventualidad. La investigación, la preparación y la disposición le ayudarán a vivir lo suficiente como para ver todo lo que quiere ver y hacer todo lo que quiere hacer.</p><p>Probablemente lleves encima una docena de libros y cuadernos de viaje sobre el mundo en cualquier momento. Cuando no te pones en marcha y miras a tu alrededor, pasas el tiempo con la nariz metida en un libro, aprendiendo todo lo que puedes sobre el lugar al que vas para saber qué esperar cuando llegues.</p><p>Obtienes las siguientes características:</p><ul><li><p><strong>Inteligente:</strong> +4 a tu Reserva de Intelecto.</p></li><li><p><strong>Habilidad:</strong> Tienes ganas de aprender. Eres competente en cualquier tarea que implique aprender algo nuevo, ya sea hablar con un lugareño para obtener información o rebuscar en libros antiguos para encontrar sabiduría.</p></li><li><p><strong>Habilidad:</strong> Has realizado un estudio del mundo. Eres competente en cualquier tarea relacionada con la geografía o la historia.</p></li><li><p><strong>Incapacidad:</strong> Tiendes a fijarte en los detalles, lo que te hace algo ajeno a lo que ocurre a tu alrededor. Cualquier tarea para escuchar o notar los peligros a tu alrededor se ve obstaculizada.</p></li><li><p><strong>Incapacidad:</strong> Cuando ves algo interesante, vacilas mientras asimilas todos los detalles. Las acciones de iniciativa (para determinar quién va primero en el combate) se ven obstaculizadas.</p></li><li><p><strong>Equipo adicional:</strong> Tienes tres libros sobre los temas que elijas.</p></li><li><p><strong>Vínculo con la aventura inicial:</strong> De la siguiente lista, elige cómo te involucraste en la primera aventura.</p></li></ul><ol><li>Uno de los PJs se acercó a ti para conocer información relacionada con la misión, habiendo oído que eras un experto.</li><li>Siempre has querido ver el lugar al que van los otros PJs.</li><li>Te interesaste por lo que hacían los otros PJs y decidiste acompañarlos.</li><li>Uno de los PJs te fascina, quizás por una capacidad especial o extraña que tiene.</li></ol><p>@intellect +4</p>",
+        "markdown": ""
+      },
+      "video": {
+        "controls": true,
+        "volume": 0.5
+      },
+      "src": null,
+      "system": {},
+      "ownership": {
+        "default": -1
+      },
+      "flags": {},
+      "_key": "!journal.pages!hZH8vvqaCP0FcnHm.rCjNFPnYXMAAHe8J"
+    }
+  ]
+}

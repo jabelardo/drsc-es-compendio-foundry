@@ -1,0 +1,41 @@
+{
+  "name": "Furioso",
+  "_id": "H41lMT1i2Flz5l2e",
+  "folder": null,
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {},
+  "categories": [],
+  "_key": "!journal!H41lMT1i2Flz5l2e",
+  "pages": [
+    {
+      "name": "Furioso",
+      "type": "text",
+      "_id": "BTzd5Q0x2keP5Vgk",
+      "sort": 0,
+      "title": {
+        "show": true,
+        "level": 1
+      },
+      "image": {},
+      "text": {
+        "format": 1,
+        "content": "<p>@descriptor</p><p>@UUID[Compendium.drsc-es-compendio-foundry.cypher-journals.JournalEntry.kzzte418ZOyhcw9z.JournalEntryPage.abdTSNiBmMN2NbzJ#furioso-[furious]]{Furioso}</p><p>Siempre sientes que estás a un pelo de dejarte llevar por una rabia irreflexiva. Puede que tengas una @UUID[Compendium.drsc-es-compendio-foundry.cypher-journals.JournalEntry.kzzte418ZOyhcw9z.JournalEntryPage.egRm10KA95VbQ6Bp]{CAGADA} leve, o que sufras una enfermedad o una lesión que te hace propenso a los arrebatos violentos. Puede que hagas todo lo posible por ocultarlo o controlarlo, o quizá hayas dejado de intentar domarlo y lo dejes campar a sus anchas. En cualquier caso, parece que te causa disgustos (a ti y a quienes te rodean) más a menudo que no.</p><p>Obtienes las siguientes características:</p><p><strong>Implacable:</strong> +2 a tu Reserva de Vigor y +2 a tu Reserva de Velocidad.</p><p><strong>Habilidad:</strong> Respondes rápido a las provocaciones. Eres competente en iniciativa.</p><p><strong>Hora de la violencia:</strong> Si no te gusta el resultado de tu tirada, puedes repetirla como si hubieras gastado 1 PX. Tanto si la tirada tiene éxito como si falla, usar esta capacidad provoca una @UUID[Compendium.drsc-es-compendio-foundry.cypher-journals.JournalEntry.kzzte418ZOyhcw9z.JournalEntryPage.gXy4z4jC7LmEr7j6#intromisiones-de-cagada]{intromisión del DJ de CAGADA} como si hubieras sacado un 1. Puedes hacerlo una vez, pero esta capacidad se renueva cada vez que haces una @UUID[Compendium.drsc-es-compendio-foundry.cypher-journals.JournalEntry.mgiS3RdzS6b5sIPJ.JournalEntryPage.Bp8D4zn2J0CsrqaP#recuperar-puntos-de-una-reserva]{tirada de recuperación} de diez horas.</p><p><strong>Incapacidad:</strong> Te cuesta contener la ira: se te escapa por los poros aunque no quieras, y hace que los demás se aparten. Las interacciones sociales positivas se obstaculizan.</p><p><strong>Incapacidad:</strong> A veces la ira se impone a tu sentido común y te hace actuar antes de evaluar bien la situación. La percepción se obstaculiza.</p><p><strong>Vínculo con la aventura inicial:</strong> De la siguiente lista, elige cómo te involucraste en la primera aventura.</p><p>1. Intentas controlar tu ira, y esperas que estar con los otros PJs te ayude a conseguirlo.</p><p>2. Hace poco dejaste que la ira te dominara, y ahora huyes de las consecuencias.</p><p>3. Crees que esta aventura te dará una forma de canalizar tu cólera y usarla para el bien.</p><p>4. Después de verte pelear, uno de los otros PJs te invitó a unirte.</p><blockquote><p>Una @UUID[Compendium.drsc-es-compendio-foundry.cypher-journals.JournalEntry.kzzte418ZOyhcw9z.JournalEntryPage.gXy4z4jC7LmEr7j6#intromisiones-de-cagada]{intromisión del DJ de CAGADA} suele significar que actúas de forma errática o irracional, lo que podría llevarte a herir a un aliado o a un transeúnte inocente, pero probablemente no te haga daño directo a ti. Normalmente puedes intentar una tirada de Defensa por Intelecto para ignorar o reducir el efecto de la intromisión, o gastar 1 PX para rechazarla.</p></blockquote><p>@might +2</p><p>@speed +2</p>",
+        "markdown": ""
+      },
+      "video": {
+        "controls": true,
+        "volume": 0.5
+      },
+      "src": null,
+      "system": {},
+      "ownership": {
+        "default": -1
+      },
+      "flags": {},
+      "_key": "!journal.pages!H41lMT1i2Flz5l2e.BTzd5Q0x2keP5Vgk"
+    }
+  ]
+}

@@ -1,0 +1,854 @@
+{
+  "folder": "237aplLK3QgKiDqp",
+  "name": "Efectos secundarios de superar el límite de Cyphers",
+  "_id": "msFSK8z0126Rrxs5",
+  "img": "icons/svg/d20-grey.svg",
+  "description": "",
+  "results": [
+    {
+      "type": "text",
+      "weight": 2,
+      "range": [
+        1,
+        2
+      ],
+      "drawn": false,
+      "_id": "tb8pDYGymV6IKApA",
+      "text": "El pelo de todos los que estén dentro del alcance inmediato se pone de punta",
+      "img": "icons/svg/d20-black.svg",
+      "documentId": null,
+      "flags": {},
+      "_key": "!tables.results!msFSK8z0126Rrxs5.tb8pDYGymV6IKApA"
+    },
+    {
+      "type": "text",
+      "weight": 2,
+      "range": [
+        3,
+        4
+      ],
+      "drawn": false,
+      "_id": "lF4a6i6KiJe95Ycg",
+      "text": "Aparecen caras feas en las superficies de la zona",
+      "img": "icons/svg/d20-black.svg",
+      "documentId": null,
+      "flags": {},
+      "_key": "!tables.results!msFSK8z0126Rrxs5.lF4a6i6KiJe95Ycg"
+    },
+    {
+      "type": "text",
+      "weight": 2,
+      "range": [
+        5,
+        6
+      ],
+      "drawn": false,
+      "_id": "aaV8aEWYTHojcJgK",
+      "text": "El color de la piel del personaje cambia a algo inusual (azul, naranja, morado)",
+      "img": "icons/svg/d20-black.svg",
+      "documentId": null,
+      "flags": {},
+      "_key": "!tables.results!msFSK8z0126Rrxs5.aaV8aEWYTHojcJgK"
+    },
+    {
+      "type": "text",
+      "weight": 2,
+      "range": [
+        7,
+        8
+      ],
+      "drawn": false,
+      "_id": "09MkLNvnaQg4hycZ",
+      "text": "Las huellas del personaje son flechas rojas brillantes",
+      "img": "icons/svg/d20-black.svg",
+      "documentId": null,
+      "flags": {},
+      "_key": "!tables.results!msFSK8z0126Rrxs5.09MkLNvnaQg4hycZ"
+    },
+    {
+      "type": "text",
+      "weight": 2,
+      "range": [
+        9,
+        10
+      ],
+      "drawn": false,
+      "_id": "zKLJdUwJwzDqKqhH",
+      "text": "Las flores a corto alcance se marchitan y se disuelven en un pringue apestoso",
+      "img": "icons/svg/d20-black.svg",
+      "documentId": null,
+      "flags": {},
+      "_key": "!tables.results!msFSK8z0126Rrxs5.zKLJdUwJwzDqKqhH"
+    },
+    {
+      "type": "text",
+      "weight": 2,
+      "range": [
+        11,
+        12
+      ],
+      "drawn": false,
+      "_id": "N1GJMFadu7S25WKL",
+      "text": "Al personaje le salen en la piel ojos de pez, que se secan y se caen como costras",
+      "img": "icons/svg/d20-black.svg",
+      "documentId": null,
+      "flags": {},
+      "_key": "!tables.results!msFSK8z0126Rrxs5.N1GJMFadu7S25WKL"
+    },
+    {
+      "type": "text",
+      "weight": 2,
+      "range": [
+        13,
+        14
+      ],
+      "drawn": false,
+      "_id": "3CTQ6wehMjKgwUrp",
+      "text": "La velocidad de internet a corto alcance se reduce a paso de tortuga",
+      "img": "icons/svg/d20-black.svg",
+      "documentId": null,
+      "flags": {},
+      "_key": "!tables.results!msFSK8z0126Rrxs5.3CTQ6wehMjKgwUrp"
+    },
+    {
+      "type": "text",
+      "weight": 2,
+      "range": [
+        15,
+        16
+      ],
+      "drawn": false,
+      "_id": "m0KlKKFh6oN6M6bT",
+      "text": "Al personaje le sale un sarpullido llamativo que parece logotipos de empresas",
+      "img": "icons/svg/d20-black.svg",
+      "documentId": null,
+      "flags": {},
+      "_key": "!tables.results!msFSK8z0126Rrxs5.m0KlKKFh6oN6M6bT"
+    },
+    {
+      "type": "text",
+      "weight": 2,
+      "range": [
+        17,
+        18
+      ],
+      "drawn": false,
+      "_id": "PdFvmhDhu83XXHZO",
+      "text": "El personaje dice la palabra \"sexy\" en lugar de cualquier adjetivo",
+      "img": "icons/svg/d20-black.svg",
+      "documentId": null,
+      "flags": {},
+      "_key": "!tables.results!msFSK8z0126Rrxs5.PdFvmhDhu83XXHZO"
+    },
+    {
+      "type": "text",
+      "weight": 2,
+      "range": [
+        19,
+        20
+      ],
+      "drawn": false,
+      "_id": "6dL1qPdkWseoHtVz",
+      "text": "Los perros le ladran con furia al personaje",
+      "img": "icons/svg/d20-black.svg",
+      "documentId": null,
+      "flags": {},
+      "_key": "!tables.results!msFSK8z0126Rrxs5.6dL1qPdkWseoHtVz"
+    },
+    {
+      "type": "text",
+      "weight": 2,
+      "range": [
+        21,
+        22
+      ],
+      "drawn": false,
+      "_id": "Q06BZ6FovnaHNkxR",
+      "text": "Al personaje se le caen las uñas, que enseguida se sustituyen por placas de circuitos",
+      "img": "icons/svg/d20-black.svg",
+      "documentId": null,
+      "flags": {},
+      "_key": "!tables.results!msFSK8z0126Rrxs5.Q06BZ6FovnaHNkxR"
+    },
+    {
+      "type": "text",
+      "weight": 2,
+      "range": [
+        23,
+        24
+      ],
+      "drawn": false,
+      "_id": "NLvfoRBVGRgz6V0d",
+      "text": "El personaje no para de ver ovnis",
+      "img": "icons/svg/d20-black.svg",
+      "documentId": null,
+      "flags": {},
+      "_key": "!tables.results!msFSK8z0126Rrxs5.NLvfoRBVGRgz6V0d"
+    },
+    {
+      "type": "text",
+      "weight": 2,
+      "range": [
+        25,
+        26
+      ],
+      "drawn": false,
+      "_id": "Qdyvs66804ZebD6P",
+      "text": "El Cypher cambia al azar los nombres y los iconos de las apps cercanas",
+      "img": "icons/svg/d20-black.svg",
+      "documentId": null,
+      "flags": {},
+      "_key": "!tables.results!msFSK8z0126Rrxs5.Qdyvs66804ZebD6P"
+    },
+    {
+      "type": "text",
+      "weight": 2,
+      "range": [
+        27,
+        28
+      ],
+      "drawn": false,
+      "_id": "Hcv8qeiVb5e4OCtu",
+      "text": "Cada hora, el personaje adopta el aspecto externo de otra especie inteligente (quimera, nix, etc.)",
+      "img": "icons/svg/d20-black.svg",
+      "documentId": null,
+      "flags": {},
+      "_key": "!tables.results!msFSK8z0126Rrxs5.Hcv8qeiVb5e4OCtu"
+    },
+    {
+      "type": "text",
+      "weight": 2,
+      "range": [
+        29,
+        30
+      ],
+      "drawn": false,
+      "_id": "QgsI7WK37g9dDdIp",
+      "text": "El Cypher se sobrecarga (actúa como +1 nivel) y se vuelve errático (las tareas para usarlo se obstaculizan)",
+      "img": "icons/svg/d20-black.svg",
+      "documentId": null,
+      "flags": {},
+      "_key": "!tables.results!msFSK8z0126Rrxs5.QgsI7WK37g9dDdIp"
+    },
+    {
+      "type": "text",
+      "weight": 2,
+      "range": [
+        31,
+        32
+      ],
+      "drawn": false,
+      "_id": "KcIroYSuWGMCmPU5",
+      "text": "A veces la mano del personaje se convierte en un duplicado de plástico maltrecho y se cae, y en unos segundos le crece una mano nueva",
+      "img": "icons/svg/d20-black.svg",
+      "documentId": null,
+      "flags": {},
+      "_key": "!tables.results!msFSK8z0126Rrxs5.KcIroYSuWGMCmPU5"
+    },
+    {
+      "type": "text",
+      "weight": 2,
+      "range": [
+        33,
+        34
+      ],
+      "drawn": false,
+      "_id": "02NWO1s3FfZ9Ndb9",
+      "text": "El personaje se siente obligado a rebuscar en las papeleras cercanas en busca de pilas desechadas",
+      "img": "icons/svg/d20-black.svg",
+      "documentId": null,
+      "flags": {},
+      "_key": "!tables.results!msFSK8z0126Rrxs5.02NWO1s3FfZ9Ndb9"
+    },
+    {
+      "type": "text",
+      "weight": 2,
+      "range": [
+        35,
+        36
+      ],
+      "drawn": false,
+      "_id": "OOKnmZhd1f5fPdUx",
+      "text": "La cabeza del personaje se rodea de ilusiones flotantes de gestos groseros y palabras inapropiadas",
+      "img": "icons/svg/d20-black.svg",
+      "documentId": null,
+      "flags": {},
+      "_key": "!tables.results!msFSK8z0126Rrxs5.OOKnmZhd1f5fPdUx"
+    },
+    {
+      "type": "text",
+      "weight": 2,
+      "range": [
+        37,
+        38
+      ],
+      "drawn": false,
+      "_id": "qGzwuUpKu8JUTlQW",
+      "text": "La visión del personaje se distorsiona de modo que todo lo escrito parece borroso e indescifrable",
+      "img": "icons/svg/d20-black.svg",
+      "documentId": null,
+      "flags": {},
+      "_key": "!tables.results!msFSK8z0126Rrxs5.qGzwuUpKu8JUTlQW"
+    },
+    {
+      "type": "text",
+      "weight": 2,
+      "range": [
+        39,
+        40
+      ],
+      "drawn": false,
+      "_id": "t5i4uymbYcyEp1fy",
+      "text": "Los pájaros siguen al personaje de forma inquietante y a veces lo llaman por su nombre",
+      "img": "icons/svg/d20-black.svg",
+      "documentId": null,
+      "flags": {},
+      "_key": "!tables.results!msFSK8z0126Rrxs5.t5i4uymbYcyEp1fy"
+    },
+    {
+      "type": "text",
+      "weight": 2,
+      "range": [
+        41,
+        42
+      ],
+      "drawn": false,
+      "_id": "TXo4EBxTLhyMZxSC",
+      "text": "Al personaje se le caen a menudo tarjetas de visita con enlaces públicos a su historial de navegación",
+      "img": "icons/svg/d20-black.svg",
+      "documentId": null,
+      "flags": {},
+      "_key": "!tables.results!msFSK8z0126Rrxs5.TXo4EBxTLhyMZxSC"
+    },
+    {
+      "type": "text",
+      "weight": 2,
+      "range": [
+        43,
+        44
+      ],
+      "drawn": false,
+      "_id": "48gguux7TY5n93zz",
+      "text": "El Cypher lee en voz alta todo el texto visible a corto alcance",
+      "img": "icons/svg/d20-black.svg",
+      "documentId": null,
+      "flags": {},
+      "_key": "!tables.results!msFSK8z0126Rrxs5.48gguux7TY5n93zz"
+    },
+    {
+      "type": "text",
+      "weight": 2,
+      "range": [
+        45,
+        46
+      ],
+      "drawn": false,
+      "_id": "8eLGw8LsG0vY81IE",
+      "text": "El Cypher pita con frecuencia como un camión grande dando marcha atrás",
+      "img": "icons/svg/d20-black.svg",
+      "documentId": null,
+      "flags": {},
+      "_key": "!tables.results!msFSK8z0126Rrxs5.8eLGw8LsG0vY81IE"
+    },
+    {
+      "type": "text",
+      "weight": 2,
+      "range": [
+        47,
+        48
+      ],
+      "drawn": false,
+      "_id": "RRvzhlevt0nLbyMh",
+      "text": "Al Cypher le salen patas duras y sigue ruidosamente al personaje, lo que obstaculiza las tareas de interacción y de sigilo",
+      "img": "icons/svg/d20-black.svg",
+      "documentId": null,
+      "flags": {},
+      "_key": "!tables.results!msFSK8z0126Rrxs5.RRvzhlevt0nLbyMh"
+    },
+    {
+      "type": "text",
+      "weight": 2,
+      "range": [
+        49,
+        50
+      ],
+      "drawn": false,
+      "_id": "BQCpXKyXk0fqnb8X",
+      "text": "El Cypher se recubre de una sustancia pegajosa parecida a la miel",
+      "img": "icons/svg/d20-black.svg",
+      "documentId": null,
+      "flags": {},
+      "_key": "!tables.results!msFSK8z0126Rrxs5.BQCpXKyXk0fqnb8X"
+    },
+    {
+      "type": "text",
+      "weight": 2,
+      "range": [
+        51,
+        52
+      ],
+      "drawn": false,
+      "_id": "v04qoJ1mUiKWA3UP",
+      "text": "Los pensamientos del personaje se transmiten a todos los que estén a largo alcance",
+      "img": "icons/svg/d20-black.svg",
+      "documentId": null,
+      "flags": {},
+      "_key": "!tables.results!msFSK8z0126Rrxs5.v04qoJ1mUiKWA3UP"
+    },
+    {
+      "type": "text",
+      "weight": 2,
+      "range": [
+        53,
+        54
+      ],
+      "drawn": false,
+      "_id": "2KZ25veb9Yw7hy8p",
+      "text": "Al personaje lo sigue una nube de polillas que comen ropa",
+      "img": "icons/svg/d20-black.svg",
+      "documentId": null,
+      "flags": {},
+      "_key": "!tables.results!msFSK8z0126Rrxs5.2KZ25veb9Yw7hy8p"
+    },
+    {
+      "type": "text",
+      "weight": 2,
+      "range": [
+        55,
+        56
+      ],
+      "drawn": false,
+      "_id": "dtmQ66fB2dIZ8o8y",
+      "text": "Un Cypher al azar desaparece y deja un puñado de tierra húmeda",
+      "img": "icons/svg/d20-black.svg",
+      "documentId": null,
+      "flags": {},
+      "_key": "!tables.results!msFSK8z0126Rrxs5.dtmQ66fB2dIZ8o8y"
+    },
+    {
+      "type": "text",
+      "weight": 2,
+      "range": [
+        57,
+        58
+      ],
+      "drawn": false,
+      "_id": "x6vQ174nyAOwMae6",
+      "text": "La voz del personaje se distorsiona digitalmente y cuesta entenderla, lo que obstaculiza las tareas de interacción",
+      "img": "icons/svg/d20-black.svg",
+      "documentId": null,
+      "flags": {},
+      "_key": "!tables.results!msFSK8z0126Rrxs5.x6vQ174nyAOwMae6"
+    },
+    {
+      "type": "text",
+      "weight": 2,
+      "range": [
+        59,
+        60
+      ],
+      "drawn": false,
+      "_id": "HuexqtencGcO5uZh",
+      "text": "El personaje cita sintonías y eslóganes publicitarios cada pocos minutos",
+      "img": "icons/svg/d20-black.svg",
+      "documentId": null,
+      "flags": {},
+      "_key": "!tables.results!msFSK8z0126Rrxs5.HuexqtencGcO5uZh"
+    },
+    {
+      "type": "text",
+      "weight": 2,
+      "range": [
+        61,
+        62
+      ],
+      "drawn": false,
+      "_id": "xV1BUyPXQKBs7y0m",
+      "text": "El personaje o el Cypher desprende un fuerte olor a asfalto o gasolina",
+      "img": "icons/svg/d20-black.svg",
+      "documentId": null,
+      "flags": {},
+      "_key": "!tables.results!msFSK8z0126Rrxs5.xV1BUyPXQKBs7y0m"
+    },
+    {
+      "type": "text",
+      "weight": 2,
+      "range": [
+        63,
+        64
+      ],
+      "drawn": false,
+      "_id": "7Waq29APOzedt0Pl",
+      "text": "Al hablar, al personaje se le meten a menudo bichos en la boca",
+      "img": "icons/svg/d20-black.svg",
+      "documentId": null,
+      "flags": {},
+      "_key": "!tables.results!msFSK8z0126Rrxs5.7Waq29APOzedt0Pl"
+    },
+    {
+      "type": "text",
+      "weight": 2,
+      "range": [
+        65,
+        66
+      ],
+      "drawn": false,
+      "_id": "bPgo1UNg511TElzq",
+      "text": "Las llamas abiertas a corto alcance sueltan chispas ruidosas como pequeños fuegos artificiales",
+      "img": "icons/svg/d20-black.svg",
+      "documentId": null,
+      "flags": {},
+      "_key": "!tables.results!msFSK8z0126Rrxs5.bPgo1UNg511TElzq"
+    },
+    {
+      "type": "text",
+      "weight": 2,
+      "range": [
+        67,
+        68
+      ],
+      "drawn": false,
+      "_id": "DcF4FikHc0uD71P2",
+      "text": "El personaje se siente como bajo los efectos de un alucinógeno leve, lo que obstaculiza todas sus tareas",
+      "img": "icons/svg/d20-black.svg",
+      "documentId": null,
+      "flags": {},
+      "_key": "!tables.results!msFSK8z0126Rrxs5.DcF4FikHc0uD71P2"
+    },
+    {
+      "type": "text",
+      "weight": 2,
+      "range": [
+        69,
+        70
+      ],
+      "drawn": false,
+      "_id": "ijM32BUACakGk8is",
+      "text": "El personaje hace saltar las alarmas de los automóviles cercanos",
+      "img": "icons/svg/d20-black.svg",
+      "documentId": null,
+      "flags": {},
+      "_key": "!tables.results!msFSK8z0126Rrxs5.ijM32BUACakGk8is"
+    },
+    {
+      "type": "text",
+      "weight": 2,
+      "range": [
+        71,
+        72
+      ],
+      "drawn": false,
+      "_id": "7GTcirQOfw6KedmL",
+      "text": "Los ojos del personaje brillan como linternas potentes, lo que obstaculiza sus tareas de percepción visual",
+      "img": "icons/svg/d20-black.svg",
+      "documentId": null,
+      "flags": {},
+      "_key": "!tables.results!msFSK8z0126Rrxs5.7GTcirQOfw6KedmL"
+    },
+    {
+      "type": "text",
+      "weight": 2,
+      "range": [
+        73,
+        74
+      ],
+      "drawn": false,
+      "_id": "CYNnryXGgAvqFAy1",
+      "text": "Cualquier café dentro del alcance inmediato sabe a monedas de níquel",
+      "img": "icons/svg/d20-black.svg",
+      "documentId": null,
+      "flags": {},
+      "_key": "!tables.results!msFSK8z0126Rrxs5.CYNnryXGgAvqFAy1"
+    },
+    {
+      "type": "text",
+      "weight": 2,
+      "range": [
+        75,
+        76
+      ],
+      "drawn": false,
+      "_id": "Han6nRcSf8Yg1bOw",
+      "text": "Provoca cortocircuitos en los aparatos electrónicos con cable cercanos",
+      "img": "icons/svg/d20-black.svg",
+      "documentId": null,
+      "flags": {},
+      "_key": "!tables.results!msFSK8z0126Rrxs5.Han6nRcSf8Yg1bOw"
+    },
+    {
+      "type": "text",
+      "weight": 2,
+      "range": [
+        77,
+        78
+      ],
+      "drawn": false,
+      "_id": "Ujjmg6lalLODwXqC",
+      "text": "El personaje recibe a menudo llamadas comerciales sobre servicios inexistentes (hidratación de motores, condensación de aspirinas, alineación de los chakras del piso)",
+      "img": "icons/svg/d20-black.svg",
+      "documentId": null,
+      "flags": {},
+      "_key": "!tables.results!msFSK8z0126Rrxs5.Ujjmg6lalLODwXqC"
+    },
+    {
+      "type": "text",
+      "weight": 2,
+      "range": [
+        79,
+        80
+      ],
+      "drawn": false,
+      "_id": "O9gYv42liuNBz0ag",
+      "text": "Al personaje lo siguen drones con cámara",
+      "img": "icons/svg/d20-black.svg",
+      "documentId": null,
+      "flags": {},
+      "_key": "!tables.results!msFSK8z0126Rrxs5.O9gYv42liuNBz0ag"
+    },
+    {
+      "type": "text",
+      "weight": 2,
+      "range": [
+        81,
+        82
+      ],
+      "drawn": false,
+      "_id": "FVSBzT7rrYA0NHmr",
+      "text": "La interferencia mágica anula la función del Cypher a menos que el personaje gaste 4 puntos de Intelecto para purificar su aura",
+      "img": "icons/svg/d20-black.svg",
+      "documentId": null,
+      "flags": {},
+      "_key": "!tables.results!msFSK8z0126Rrxs5.FVSBzT7rrYA0NHmr"
+    },
+    {
+      "type": "text",
+      "weight": 2,
+      "range": [
+        83,
+        84
+      ],
+      "drawn": false,
+      "_id": "JmzIBwX5Oq59W2Jm",
+      "text": "La interferencia mágica reduce en 2 la Ventaja de Intelecto del personaje",
+      "img": "icons/svg/d20-black.svg",
+      "documentId": null,
+      "flags": {},
+      "_key": "!tables.results!msFSK8z0126Rrxs5.JmzIBwX5Oq59W2Jm"
+    },
+    {
+      "type": "text",
+      "weight": 2,
+      "range": [
+        85,
+        86
+      ],
+      "drawn": false,
+      "_id": "4sx1FjrU00OFAX1A",
+      "text": "Atrae a un d@emonio de internet",
+      "img": "icons/svg/d20-black.svg",
+      "documentId": null,
+      "flags": {},
+      "_key": "!tables.results!msFSK8z0126Rrxs5.4sx1FjrU00OFAX1A"
+    },
+    {
+      "type": "text",
+      "weight": 2,
+      "range": [
+        87,
+        88
+      ],
+      "drawn": false,
+      "_id": "uU70A6gmDCMUKy2i",
+      "text": "Atrae a un zorp",
+      "img": "icons/svg/d20-black.svg",
+      "documentId": null,
+      "flags": {},
+      "_key": "!tables.results!msFSK8z0126Rrxs5.uU70A6gmDCMUKy2i"
+    },
+    {
+      "type": "text",
+      "weight": 2,
+      "range": [
+        89,
+        90
+      ],
+      "drawn": false,
+      "_id": "3bUuPIGGphmfbSVh",
+      "text": "El personaje se pone nervioso (tareas basadas en la Velocidad obstaculizadas) a menos que fume un cigarrillo tras otro",
+      "img": "icons/svg/d20-black.svg",
+      "documentId": null,
+      "flags": {},
+      "_key": "!tables.results!msFSK8z0126Rrxs5.3bUuPIGGphmfbSVh"
+    },
+    {
+      "type": "text",
+      "weight": 1,
+      "range": [
+        91,
+        91
+      ],
+      "drawn": false,
+      "_id": "EYy0jqQVmPjUjntw",
+      "text": "Los huesos del personaje se vuelven quebradizos, lo que obstaculiza sus tareas de Vigor",
+      "img": "icons/svg/d20-black.svg",
+      "documentId": null,
+      "flags": {},
+      "_key": "!tables.results!msFSK8z0126Rrxs5.EYy0jqQVmPjUjntw"
+    },
+    {
+      "type": "text",
+      "weight": 1,
+      "range": [
+        92,
+        92
+      ],
+      "drawn": false,
+      "_id": "pp0DYW846UHzMoCU",
+      "text": "El Cypher está dolorosamente frío al tacto e inflige 1 punto de daño cada ronda que toca piel desnuda",
+      "img": "icons/svg/d20-black.svg",
+      "documentId": null,
+      "flags": {},
+      "_key": "!tables.results!msFSK8z0126Rrxs5.pp0DYW846UHzMoCU"
+    },
+    {
+      "type": "text",
+      "weight": 1,
+      "range": [
+        93,
+        93
+      ],
+      "drawn": false,
+      "_id": "dQwenJnCQU2Qx1jM",
+      "text": "De vez en cuando, el personaje sale despedido en horizontal una distancia inmediata con gran fuerza (normalmente 4 puntos de daño ambiental)",
+      "img": "icons/svg/d20-black.svg",
+      "documentId": null,
+      "flags": {},
+      "_key": "!tables.results!msFSK8z0126Rrxs5.dQwenJnCQU2Qx1jM"
+    },
+    {
+      "type": "text",
+      "weight": 1,
+      "range": [
+        94,
+        94
+      ],
+      "drawn": false,
+      "_id": "y5nz3ifpY7zqtyCx",
+      "text": "Al personaje le sale una alergia grave a un ingrediente común (trigo, huevo, cítricos)",
+      "img": "icons/svg/d20-black.svg",
+      "documentId": null,
+      "flags": {},
+      "_key": "!tables.results!msFSK8z0126Rrxs5.y5nz3ifpY7zqtyCx"
+    },
+    {
+      "type": "text",
+      "weight": 1,
+      "range": [
+        95,
+        95
+      ],
+      "drawn": false,
+      "_id": "JjaegsV7s9URP407",
+      "text": "Los latiguillos de freno de los vehículos a corto alcance se rompen de forma espectacular",
+      "img": "icons/svg/d20-black.svg",
+      "documentId": null,
+      "flags": {},
+      "_key": "!tables.results!msFSK8z0126Rrxs5.JjaegsV7s9URP407"
+    },
+    {
+      "type": "text",
+      "weight": 1,
+      "range": [
+        96,
+        96
+      ],
+      "drawn": false,
+      "_id": "pRZZLPLJyjkeiC2j",
+      "text": "Los dispositivos electrónicos a corto alcance tienden a quedarse sin energía, sobrecalentarse o incendiarse",
+      "img": "icons/svg/d20-black.svg",
+      "documentId": null,
+      "flags": {},
+      "_key": "!tables.results!msFSK8z0126Rrxs5.pRZZLPLJyjkeiC2j"
+    },
+    {
+      "type": "text",
+      "weight": 1,
+      "range": [
+        97,
+        97
+      ],
+      "drawn": false,
+      "_id": "qq1e8lEty4OF6ELX",
+      "text": "El personaje pisa a menudo clavos, cristales rotos u otras cosas afiladas (1 o 2 puntos de daño, ignora la Armadura)",
+      "img": "icons/svg/d20-black.svg",
+      "documentId": null,
+      "flags": {},
+      "_key": "!tables.results!msFSK8z0126Rrxs5.qq1e8lEty4OF6ELX"
+    },
+    {
+      "type": "text",
+      "weight": 1,
+      "range": [
+        98,
+        98
+      ],
+      "drawn": false,
+      "_id": "oC8nh3Ficehq8xQz",
+      "text": "El personaje siempre se muerde la lengua (1 punto de daño, ignora la Armadura) cada vez que lanza un hechizo",
+      "img": "icons/svg/d20-black.svg",
+      "documentId": null,
+      "flags": {},
+      "_key": "!tables.results!msFSK8z0126Rrxs5.oC8nh3Ficehq8xQz"
+    },
+    {
+      "type": "text",
+      "weight": 1,
+      "range": [
+        99,
+        99
+      ],
+      "drawn": false,
+      "_id": "78phaz56uPDrI9xY",
+      "text": "Dos Cyphers empiezan a pelearse con navajas automáticas y descargas de energía; hay que sujetarlos o separarlos",
+      "img": "icons/svg/d20-black.svg",
+      "documentId": null,
+      "flags": {},
+      "_key": "!tables.results!msFSK8z0126Rrxs5.78phaz56uPDrI9xY"
+    },
+    {
+      "type": "text",
+      "weight": 1,
+      "range": [
+        100,
+        999
+      ],
+      "drawn": false,
+      "_id": "uB67j6KhFFsnGnFh",
+      "text": "El Cypher funciona con normalidad, pero explota como una granada poco después de activarse o de terminar la magia",
+      "img": "icons/svg/d20-black.svg",
+      "documentId": null,
+      "flags": {},
+      "_key": "!tables.results!msFSK8z0126Rrxs5.uB67j6KhFFsnGnFh"
+    }
+  ],
+  "replacement": true,
+  "displayRoll": true,
+  "sort": 0,
+  "ownership": {
+    "default": 0,
+    "8a7UeBuE2Te4Qbf0": 3
+  },
+  "flags": {},
+  "_stats": {
+    "compendiumSource": null,
+    "duplicateSource": null,
+    "coreVersion": "12.331",
+    "systemId": "cyphersystem",
+    "systemVersion": "3.2.1",
+    "createdTime": 1739968055525,
+    "modifiedTime": 1739969036977,
+    "lastModifiedBy": "8a7UeBuE2Te4Qbf0"
+  },
+  "formula": "1d100",
+  "_key": "!tables!msFSK8z0126Rrxs5"
+}

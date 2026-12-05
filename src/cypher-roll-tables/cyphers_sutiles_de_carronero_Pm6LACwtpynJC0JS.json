@@ -1,0 +1,237 @@
+{
+  "name": "Cyphers sutiles de carroñero",
+  "img": "icons/svg/d20-grey.svg",
+  "description": "<p>La escasez de recursos, como la falta de agua y comida, amenaza a los PJs en la mayoría de los escenarios post‑apocalípticos. Aquí entran los Cyphers sutiles de carroñero. Dan a los PJs una forma más de encontrar cosas útiles, como comida comestible, agua potable, una herramienta útil, munición extra u otras cosas necesarias.</p>",
+  "results": [
+    {
+      "type": "pack",
+      "documentCollection": "drsc-es-compendio-foundry.cyphers-post-apocalyptic",
+      "weight": 2,
+      "range": [
+        1,
+        2
+      ],
+      "drawn": false,
+      "text": "Munición",
+      "documentId": "5Qv0HQZvZwMDW1tY",
+      "img": "systems/cyphersystem/icons/items/cypher.svg",
+      "_id": "TCPTkyLM4BIKyJ8B",
+      "flags": {},
+      "_key": "!tables.results!Pm6LACwtpynJC0JS.TCPTkyLM4BIKyJ8B"
+    },
+    {
+      "type": "pack",
+      "documentCollection": "drsc-es-compendio-foundry.cyphers-post-apocalyptic",
+      "weight": 2,
+      "range": [
+        3,
+        4
+      ],
+      "drawn": false,
+      "text": "Suministro de construcción",
+      "documentId": "Ibys4eywM1fsU34o",
+      "img": "systems/cyphersystem/icons/items/cypher.svg",
+      "_id": "Ra16MgvIyJ62sNZK",
+      "flags": {},
+      "_key": "!tables.results!Pm6LACwtpynJC0JS.Ra16MgvIyJ62sNZK"
+    },
+    {
+      "type": "pack",
+      "documentCollection": "drsc-es-compendio-foundry.cyphers-post-apocalyptic",
+      "weight": 2,
+      "range": [
+        5,
+        6
+      ],
+      "drawn": false,
+      "text": "Alimento comestible",
+      "documentId": "oCJeZfsFJNwsbmyI",
+      "img": "systems/cyphersystem/icons/items/cypher.svg",
+      "_id": "uhTSj2STWZAAWQMS",
+      "flags": {},
+      "_key": "!tables.results!Pm6LACwtpynJC0JS.uhTSj2STWZAAWQMS"
+    },
+    {
+      "type": "pack",
+      "documentCollection": "drsc-es-compendio-foundry.cyphers-post-apocalyptic",
+      "weight": 1,
+      "range": [
+        7,
+        7
+      ],
+      "drawn": false,
+      "text": "Arma de fuego",
+      "documentId": "ElBYLzrKsbGtao3c",
+      "img": "systems/cyphersystem/icons/items/cypher.svg",
+      "_id": "LL2ZGLVnTn238cn2",
+      "flags": {},
+      "_key": "!tables.results!Pm6LACwtpynJC0JS.LL2ZGLVnTn238cn2"
+    },
+    {
+      "type": "pack",
+      "documentCollection": "drsc-es-compendio-foundry.cyphers-post-apocalyptic",
+      "weight": 2,
+      "range": [
+        8,
+        9
+      ],
+      "drawn": false,
+      "text": "Primeros auxilios",
+      "documentId": "ts0g7yINdNyhI03N",
+      "img": "systems/cyphersystem/icons/items/cypher.svg",
+      "_id": "eEiGnuaCnozkpAee",
+      "flags": {},
+      "_key": "!tables.results!Pm6LACwtpynJC0JS.eEiGnuaCnozkpAee"
+    },
+    {
+      "type": "pack",
+      "documentCollection": "drsc-es-compendio-foundry.cyphers-post-apocalyptic",
+      "weight": 2,
+      "range": [
+        10,
+        11
+      ],
+      "drawn": false,
+      "text": "Manual práctico",
+      "documentId": "YgLcskW2eIVdHRS9",
+      "img": "systems/cyphersystem/icons/items/cypher.svg",
+      "_id": "Hn9bZ19WzVGf9maj",
+      "flags": {},
+      "_key": "!tables.results!Pm6LACwtpynJC0JS.Hn9bZ19WzVGf9maj"
+    },
+    {
+      "type": "pack",
+      "documentCollection": "drsc-es-compendio-foundry.cyphers-post-apocalyptic",
+      "weight": 1,
+      "range": [
+        12,
+        12
+      ],
+      "drawn": false,
+      "text": "Medicamento",
+      "documentId": "vqFxgjzp4yI23LXM",
+      "img": "systems/cyphersystem/icons/items/cypher.svg",
+      "_id": "GvvAn5PJMkJ5nqJ5",
+      "flags": {},
+      "_key": "!tables.results!Pm6LACwtpynJC0JS.GvvAn5PJMkJ5nqJ5"
+    },
+    {
+      "type": "pack",
+      "documentCollection": "drsc-es-compendio-foundry.cyphers-post-apocalyptic",
+      "weight": 2,
+      "range": [
+        13,
+        14
+      ],
+      "drawn": false,
+      "text": "Arma cuerpo a cuerpo",
+      "documentId": "dOvEVL7RSbECTdJO",
+      "img": "systems/cyphersystem/icons/items/cypher.svg",
+      "_id": "mOuowCVabAx2tHOq",
+      "flags": {},
+      "_key": "!tables.results!Pm6LACwtpynJC0JS.mOuowCVabAx2tHOq"
+    },
+    {
+      "type": "pack",
+      "documentCollection": "drsc-es-compendio-foundry.cyphers-post-apocalyptic",
+      "weight": 1,
+      "range": [
+        15,
+        15
+      ],
+      "drawn": false,
+      "text": "Líquido potable",
+      "documentId": "QPGpgH1JULsnT714",
+      "img": "systems/cyphersystem/icons/items/cypher.svg",
+      "_id": "g2rJ4MGdbeGCfMma",
+      "flags": {},
+      "_key": "!tables.results!Pm6LACwtpynJC0JS.g2rJ4MGdbeGCfMma"
+    },
+    {
+      "type": "pack",
+      "documentCollection": "drsc-es-compendio-foundry.cyphers-post-apocalyptic",
+      "weight": 1,
+      "range": [
+        16,
+        16
+      ],
+      "drawn": false,
+      "text": "Transporte",
+      "documentId": "o9ry0M1I8LRV0Awv",
+      "img": "systems/cyphersystem/icons/items/cypher.svg",
+      "_id": "XrYW19tEViUUgaRR",
+      "flags": {},
+      "_key": "!tables.results!Pm6LACwtpynJC0JS.XrYW19tEViUUgaRR"
+    },
+    {
+      "type": "pack",
+      "documentCollection": "drsc-es-compendio-foundry.cyphers-post-apocalyptic",
+      "weight": 1,
+      "range": [
+        17,
+        17
+      ],
+      "drawn": false,
+      "text": "Ropa útil",
+      "documentId": "GVVqLeUesbJc9fxt",
+      "img": "systems/cyphersystem/icons/items/cypher.svg",
+      "_id": "ers2zNoIHUZdH6HF",
+      "flags": {},
+      "_key": "!tables.results!Pm6LACwtpynJC0JS.ers2zNoIHUZdH6HF"
+    },
+    {
+      "type": "pack",
+      "documentCollection": "drsc-es-compendio-foundry.cyphers-post-apocalyptic",
+      "weight": 1,
+      "range": [
+        18,
+        18
+      ],
+      "drawn": false,
+      "text": "Cosa útil",
+      "documentId": "PghL9Rf6oHHQqHeH",
+      "img": "systems/cyphersystem/icons/items/cypher.svg",
+      "_id": "r4NVzHYHx8asAO0g",
+      "flags": {},
+      "_key": "!tables.results!Pm6LACwtpynJC0JS.r4NVzHYHx8asAO0g"
+    },
+    {
+      "type": "pack",
+      "documentCollection": "drsc-es-compendio-foundry.cyphers-post-apocalyptic",
+      "weight": 2,
+      "range": [
+        19,
+        20
+      ],
+      "drawn": false,
+      "text": "Herramienta útil",
+      "documentId": "22ziTGFnJmplRzm3",
+      "img": "systems/cyphersystem/icons/items/cypher.svg",
+      "_id": "BrRSC76LAuGeH0Y8",
+      "flags": {},
+      "_key": "!tables.results!Pm6LACwtpynJC0JS.BrRSC76LAuGeH0Y8"
+    }
+  ],
+  "replacement": true,
+  "displayRoll": true,
+  "folder": "NV5YGw19yfPB1kTD",
+  "ownership": {
+    "default": 0,
+    "8a7UeBuE2Te4Qbf0": 3
+  },
+  "flags": {},
+  "_stats": {
+    "compendiumSource": null,
+    "duplicateSource": null,
+    "coreVersion": "12.331",
+    "systemId": "cyphersystem",
+    "systemVersion": "3.0.0",
+    "createdTime": 1725121847161,
+    "modifiedTime": 1725121847161,
+    "lastModifiedBy": "8a7UeBuE2Te4Qbf0"
+  },
+  "formula": "1d20",
+  "_id": "Pm6LACwtpynJC0JS",
+  "sort": 0,
+  "_key": "!tables!Pm6LACwtpynJC0JS"
+}

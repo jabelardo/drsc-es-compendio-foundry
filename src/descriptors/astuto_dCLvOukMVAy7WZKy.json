@@ -1,0 +1,41 @@
+{
+  "name": "Astuto",
+  "_id": "dCLvOukMVAy7WZKy",
+  "folder": null,
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {},
+  "categories": [],
+  "_key": "!journal!dCLvOukMVAy7WZKy",
+  "pages": [
+    {
+      "name": "Astuto",
+      "type": "text",
+      "_id": "eCu3jvPtLGKFFtlZ",
+      "sort": 0,
+      "title": {
+        "show": true,
+        "level": 1
+      },
+      "image": {},
+      "text": {
+        "format": 1,
+        "content": "<p>@descriptor</p><p>@UUID[Compendium.drsc-es-compendio-foundry.cypher-journals.JournalEntry.6Ql7mKUBM7evgCNf.JournalEntryPage.PdN1S03JdgJMHbbf]{Astuto}</p><p>Eres rápido de reflejos, piensas bien sobre la marcha. Entiendes a la gente, por lo que puedes engañarla, pero rara vez te engañan. Gracias a tu facilidad para ver las cosas tal y como son, captas rápidamente el terreno, evalúas las amenazas y los aliados y valoras las situaciones con precisión. Tal vez seas físicamente atractivo, o tal vez utilices tu ingenio para superar cualquier imperfección física o mental que tengas.</p><p>Obtienes las siguientes características:</p><ul><li><p><strong>Listo:</strong> +2 a tu Reserva de Intelecto.</p></li><li><p><strong>Habilidad:</strong> Eres competente en todas las interacciones que impliquen mentiras o engaños.</p></li><li><p><strong>Habilidad:</strong> Eres competente en tiradas de defensa para resistir efectos mentales.</p></li><li><p><strong>Habilidad:</strong> Eres competente en todas las tareas que implican identificar o evaluar el peligro, las mentiras, la calidad, la importancia, la función o el poder.</p></li><li><p><strong>Incapacidad:</strong> Nunca fuiste bueno para estudiar o retener conocimientos triviales. Cualquier tarea que implique saber, conocimiento o comprensión se ve obstaculizada.</p></li><li><p><strong>Equipo adicional:</strong> Ves a través de los planes de los demás y ocasionalmente los convences para que te crean, incluso cuando, tal vez, no deberían hacerlo. Gracias a tu comportamiento astuto, tienes un objeto adicional caro.</p></li><li><p><strong>Vínculo con la aventura inicial:</strong> De la siguiente lista, elige cómo te involucraste en la primera aventura.</p></li></ul><ol><li>Has convencido a uno de los otros PJs para que te diga lo que están haciendo.</li><li>Desde lejos, observaste que algo interesante estaba sucediendo.</li><li>Te involucraste en la situación porque pensaste que podrías ganar algo de dinero.</li><li>Sospechas que los otros PJs no tendrán éxito sin ti.</li></ol><p>@intellect +2</p>",
+        "markdown": ""
+      },
+      "video": {
+        "controls": true,
+        "volume": 0.5
+      },
+      "src": null,
+      "system": {},
+      "ownership": {
+        "default": -1
+      },
+      "flags": {},
+      "_key": "!journal.pages!dCLvOukMVAy7WZKy.eCu3jvPtLGKFFtlZ"
+    }
+  ]
+}

@@ -1,0 +1,60 @@
+{
+  "type": "ability",
+  "name": "Acallar",
+  "img": "systems/cyphersystem/icons/items/ability.svg",
+  "system": {
+    "version": 2,
+    "description": "<p>Creas una burbuja transparente a corto alcance que amortigua los sonidos muy fuertes que se producen en su interior, como alarmas, sirenas, sopladores de hojas y bebés llorando. La burbuja mide aproximadamente 1 m [3 pies] de diámetro, y ningún ruido que salga de ella suena más fuerte que una voz hablando con normalidad. La burbuja dura un minuto y se mueve con el objetivo. Además de las opciones normales para usar Esfuerzo, puedes usar Esfuerzo para aumentar la duración: un nivel de Esfuerzo la aumenta a diez minutos, dos niveles a una hora y tres niveles a diez horas. Acción.</p>",
+    "archived": false,
+    "favorite": false,
+    "settings": {
+      "rollButton": {
+        "pool": "Pool",
+        "skill": "Practiced",
+        "assets": "0",
+        "effort1": "0",
+        "effort2": "0",
+        "effort3": "0",
+        "stepModifier": "eased",
+        "additionalSteps": 0,
+        "additionalCost": 0,
+        "damage": 0,
+        "damagePerLOE": 3,
+        "teen": "",
+        "bonus": 0,
+        "macroUuid": "",
+        "macroExecuteAsGM": false
+      },
+      "general": {
+        "sorting": "Ability",
+        "spellTier": "low",
+        "unmaskedForm": "Mask"
+      }
+    },
+    "basic": {
+      "cost": "1+",
+      "pool": "Intellect"
+    }
+  },
+  "effects": [],
+  "folder": null,
+  "flags": {},
+  "_stats": {
+    "compendiumSource": null,
+    "duplicateSource": null,
+    "coreVersion": "12.331",
+    "systemId": "cyphersystem",
+    "systemVersion": "3.1.1",
+    "createdTime": 1728663366998,
+    "modifiedTime": 1728663366998,
+    "lastModifiedBy": "8a7UeBuE2Te4Qbf0"
+  },
+  "_id": "hRYmMUVChmodJAI5",
+  "sort": 6900000,
+  "ownership": {
+    "default": 0,
+    "Y5l4os2gH4UB8COB": 3,
+    "8a7UeBuE2Te4Qbf0": 3
+  },
+  "_key": "!items!hRYmMUVChmodJAI5"
+}

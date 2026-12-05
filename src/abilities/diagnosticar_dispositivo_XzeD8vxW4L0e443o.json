@@ -1,0 +1,60 @@
+{
+  "type": "ability",
+  "name": "Diagnosticar dispositivo",
+  "img": "systems/cyphersystem/icons/items/ability.svg",
+  "system": {
+    "version": 2,
+    "description": "<p>Alivias en dos grados la tarea de diagnosticar qué le pasa a un dispositivo o sistema electrónico o mecánico fabricado por humanos (como un ordenador, una secadora o un inodoro) que esté dañado, funcione mal o esté averiado. Debes tocar el dispositivo para diagnosticarlo. Normalmente, una tirada con éxito significa que averiguas el problema principal y su causa. Por ejemplo, podrías saber que un teléfono que no responde está infectado de malware, que una tubería está atascada con toallitas \"desechables por el inodoro\" o que un motor que traquetea necesita aceite. En el mejor de los casos, esta capacidad es poco fiable con dispositivos alienígenas, de alta tecnología u otros dispositivos misteriosos. Acción.</p>",
+    "archived": false,
+    "favorite": false,
+    "settings": {
+      "rollButton": {
+        "pool": "Pool",
+        "skill": "Practiced",
+        "assets": "0",
+        "effort1": "0",
+        "effort2": "0",
+        "effort3": "0",
+        "stepModifier": "eased",
+        "additionalSteps": 0,
+        "additionalCost": 0,
+        "damage": 0,
+        "damagePerLOE": 3,
+        "teen": "",
+        "bonus": 0,
+        "macroUuid": "",
+        "macroExecuteAsGM": false
+      },
+      "general": {
+        "sorting": "Ability",
+        "spellTier": "low",
+        "unmaskedForm": "Mask"
+      }
+    },
+    "basic": {
+      "cost": "2",
+      "pool": "Intellect"
+    }
+  },
+  "effects": [],
+  "folder": null,
+  "flags": {},
+  "_stats": {
+    "compendiumSource": null,
+    "duplicateSource": null,
+    "coreVersion": "12.331",
+    "systemId": "cyphersystem",
+    "systemVersion": "3.1.1",
+    "createdTime": 1728663366998,
+    "modifiedTime": 1728663366998,
+    "lastModifiedBy": "8a7UeBuE2Te4Qbf0"
+  },
+  "_id": "XzeD8vxW4L0e443o",
+  "sort": 3800000,
+  "ownership": {
+    "default": 0,
+    "Y5l4os2gH4UB8COB": 3,
+    "8a7UeBuE2Te4Qbf0": 3
+  },
+  "_key": "!items!XzeD8vxW4L0e443o"
+}

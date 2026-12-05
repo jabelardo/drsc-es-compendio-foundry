@@ -1,0 +1,63 @@
+{
+  "_id": "3SiJ5Drao8XtmgzV",
+  "name": "Lavado de cerebro",
+  "type": "ability",
+  "img": "systems/cyphersystem/icons/items/ability.svg",
+  "effects": [],
+  "folder": null,
+  "sort": 0,
+  "flags": {
+    "core": {
+      "sourceId": "Compendium.drsc-es-compendio-foundry.abilities.3SiJ5Drao8XtmgzV"
+    }
+  },
+  "system": {
+    "version": 2,
+    "description": "<p>Utilizas trucos, mentiras bien dichas y productos químicos que afectan a la mente (u otros medios, como la magia o la alta tecnología) para hacer que otros hagan temporalmente lo que tú quieres que hagan. Controlas las acciones de otra criatura que toques. Este efecto dura un minuto. El objetivo debe ser de nivel 3 o inferior. Puedes permitirle actuar libremente o anular su control en cada caso, siempre que puedas verlo. Además de las opciones normales para usar Esfuerzo, puedes elegir usar Esfuerzo para aumentar el nivel máximo del objetivo o aumentar la duración en un minuto. Así, para controlar la mente de un objetivo de nivel 6 (tres niveles por encima del límite normal) o controlar un objetivo durante cuatro minutos (tres minutos por encima de la duración normal), debes aplicar tres niveles de Esfuerzo. Cuando la duración termina, la criatura no recuerda haber sido controlada ni nada de lo que hizo mientras estaba bajo tu influencia. Acción para iniciar.</p>",
+    "archived": false,
+    "favorite": false,
+    "settings": {
+      "rollButton": {
+        "pool": "Pool",
+        "skill": "Practiced",
+        "assets": 0,
+        "effort1": 0,
+        "effort2": 0,
+        "effort3": 0,
+        "stepModifier": "eased",
+        "additionalSteps": 0,
+        "additionalCost": 0,
+        "damage": 0,
+        "damagePerLOE": 3,
+        "teen": "",
+        "bonus": 0,
+        "macroUuid": "",
+        "macroExecuteAsGM": false
+      },
+      "general": {
+        "sorting": "Ability",
+        "spellTier": "low",
+        "unmaskedForm": "Mask"
+      }
+    },
+    "basic": {
+      "cost": "6+",
+      "pool": "Intellect"
+    }
+  },
+  "ownership": {
+    "default": 0,
+    "k2TkElLx959B0lm5": 3
+  },
+  "_stats": {
+    "systemId": "cyphersystem",
+    "systemVersion": "2.0.0-a1",
+    "coreVersion": "12.328",
+    "createdTime": null,
+    "modifiedTime": 1664959714380,
+    "lastModifiedBy": "rLeavHPrdkq6xjNt",
+    "compendiumSource": "Compendium.drsc-es-compendio-foundry.abilities.3SiJ5Drao8XtmgzV",
+    "duplicateSource": null
+  },
+  "_key": "!items!3SiJ5Drao8XtmgzV"
+}

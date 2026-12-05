@@ -1,0 +1,41 @@
+{
+  "name": "Virtuoso",
+  "_id": "5BbKidoxOJE0Zvaf",
+  "folder": null,
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {},
+  "categories": [],
+  "_key": "!journal!5BbKidoxOJE0Zvaf",
+  "pages": [
+    {
+      "name": "Virtuoso",
+      "type": "text",
+      "_id": "BaKQmaFgLibLpeRJ",
+      "sort": 0,
+      "title": {
+        "show": true,
+        "level": 1
+      },
+      "image": {},
+      "text": {
+        "format": 1,
+        "content": "<p>@descriptor</p><p>@UUID[Compendium.drsc-es-compendio-foundry.cypher-journals.JournalEntry.6Ql7mKUBM7evgCNf.JournalEntryPage.JfuLMVmv7pHIojZg]{Virtuoso}</p><p>Hacer lo correcto es una forma de vida. Vives según un código, y ese código es algo a lo que prestas atención cada día. Cada vez que tienes un desliz, te reprochas tu debilidad y vuelves a ponerte en marcha. Tu código probablemente incluye la moderación, el respeto a los demás, la limpieza y otras características que la mayoría de la gente consideraría virtudes, mientras que evitas sus opuestos: la pereza, la avaricia, la gula, etc.</p><p>Obtienes las siguientes características:</p><ul><li><p><strong>Intrépido:</strong> +2 a tu Reserva de Vigor.</p></li><li><p><strong>Habilidad:</strong> Eres competente en discernir los verdaderos motivos de las personas o ver a través de las mentiras.</p></li><li><p><strong>Habilidad:</strong> Tu adhesión a un estricto código moral ha endurecido tu mente contra el miedo, la duda y la influencia externa. Eres competente en las tareas de Defensa por Intelecto.</p></li><li><p><strong>Vínculo con la aventura inicial:</strong> De la siguiente lista, elige cómo te involucraste en la primera aventura.</p></li></ul><ol><li>Los PJs están haciendo algo virtuoso, y tú eres todo un experto en eso.</li><li>Los PJs están en el camino de la perdición, y crees que debes enrumbarlos en moral adecuada.</li><li>Uno de los otros PJs te invitó, oyendo hablar de tus maneras virtuosas.</li><li>Antepusiste la virtud a la sensatez y defendiste el honor de alguien frente a una organización o poder mucho mayor que tú. 5. Te uniste a los PJs porque te ofrecieron ayuda y amistad cuando, por miedo a las represalias, nadie más lo hizo.</li></ol><p>@might +2</p>",
+        "markdown": ""
+      },
+      "video": {
+        "controls": true,
+        "volume": 0.5
+      },
+      "src": null,
+      "system": {},
+      "ownership": {
+        "default": -1
+      },
+      "flags": {},
+      "_key": "!journal.pages!5BbKidoxOJE0Zvaf.BaKQmaFgLibLpeRJ"
+    }
+  ]
+}

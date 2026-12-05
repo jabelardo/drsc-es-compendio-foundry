@@ -1,0 +1,169 @@
+{
+  "name": "Devorador de almas",
+  "type": "npc",
+  "img": "modules/drsc-es-compendio-foundry/img/tokens/aberration.webp",
+  "system": {
+    "version": 4,
+    "basic": {
+      "level": 5
+    },
+    "pools": {
+      "health": {
+        "value": 15,
+        "max": 15
+      }
+    },
+    "combat": {
+      "damage": 5,
+      "armor": 1
+    },
+    "description": "",
+    "notes": "<p>Un devorador de almas es la cabeza animada de un poderoso mago que abandonó este mundo mortal para convertirse en una criatura no muerta sin ética, sentimientos ni sentido de la moralidad. Estas criaturas, también llamadas calaveras temibles, mantienen su existencia absorbiendo ocasionalmente el espíritu o la mente de víctimas vivas. El \"alma\" absorbida se quema, por lo que las calaveras temibles están envueltas en llamas; es el subproducto de la comida anterior de la criatura.</p><p><strong>Motivación:</strong> Alimentación (almas)</p><p><strong>Entorno:</strong> Normalmente en el centro de las tumbas</p><p><strong>Salud:</strong> 15</p><p><strong>Daño que inflige:</strong> 5 puntos</p><p><strong>Armadura:</strong> 1</p><p><strong>Movimiento:</strong> Largo al volar</p><p><strong>Ajustes:</strong> Nivel 7 para resistir ataques mentales y engaños; nivel 7 para Defensa por Velocidad debido a su tamaño y rapidez; nivel 8 para conocimiento de metodologías y rituales arcanos</p><p><strong>Combate:</strong> Un devorador de almas dispone de una biblioteca de capacidades mágicas a las que puede recurrir, entre las que se incluyen ataques de fuego o frío de largo alcance contra todos los objetivos que se encuentren dentro del alcance inmediato entre sí, la capacidad de leer la mente de una víctima a corto alcance con una tirada de defensa fallida de Intelecto y la capacidad de camuflarse en la ilusión de un humano normal durante un máximo de una hora cada vez.</p><p>Además, una calavera temible puede extraer la consciencia de una víctima y absorberla en una llamarada de fuego sobrenatural. Para hacerlo, la criatura debe morder a un objetivo, lo que inflige 5 puntos de daño; el objetivo debe tener éxito en una tirada de Defensa por Intelecto o recibir 5 puntos adicionales de daño de Intelecto (ignora Armadura).</p><p>Si una calavera temible drena la Reserva de Intelecto de un personaje hasta 0 mediante mordiscos repetidos, el alma del personaje es absorbida por la calavera y el cuerpo queda inerte. Una vez absorbida por la calavera, la esencia de la víctima queda atrapada y se consume lentamente durante las siguientes veinticuatro horas. Durante este periodo, la calavera regenera 1 punto de salud por ronda.</p><p>Si no se destruye la calavera temible en las veinticuatro horas siguientes a la ingestión de un alma, la esencia de la víctima se consume por completo. Si el devorador de almas es derrotado y su cráneo se destroza antes de ese plazo, todas las almas no consumidas vuelven a sus cuerpos.</p><p><strong>Interacción:</strong> Las calaveras terribles están ligeramente locas pero son infernalmente inteligentes, lo que significa que a veces negociarán para conseguir lo que quieren.</p><p><strong>Uso:</strong> Los devoradores de almas recuerdan un poco del conocimiento de la esencia de cada criatura que consumen. Los PJs necesitan aprender la palabra de mando de un artefacto que han encontrado, pero el único que la sabía fue consumido por una calavera terrible.</p><p><strong>Botín:</strong> A veces las calaveras terribles guardan tesoros como trofeos de victorias pasadas, consistentes en 1d6 Cyphers y quizás un artefacto.</p><blockquote><p><strong>Intromisión del DJ:</strong> El personaje que usa un Cypher contra la calavera debe hacer una tirada de Defensa por Intelecto. En una tirada fallida, el Cypher comienza a arder en llamas, causando al personaje 5 puntos de daño y destruyendo el Cypher en el proceso.</p></blockquote>",
+    "settings": {
+      "general": {
+        "initiativeBonus": 0,
+        "hideArchive": false
+      },
+      "equipment": {
+        "ammo": {
+          "active": false
+        },
+        "attacks": {
+          "active": false
+        },
+        "armor": {
+          "active": false
+        },
+        "cyphers": {
+          "active": false,
+          "label": ""
+        },
+        "artifacts": {
+          "active": false,
+          "label": ""
+        },
+        "oddities": {
+          "active": false,
+          "label": ""
+        },
+        "materials": {
+          "active": false,
+          "label": ""
+        }
+      }
+    }
+  },
+  "prototypeToken": {
+    "name": "Devorador de almas",
+    "displayName": 50,
+    "actorLink": false,
+    "texture": {
+      "src": "modules/drsc-es-compendio-foundry/img/tokens/aberration.webp",
+      "scaleX": 1,
+      "scaleY": 1,
+      "offsetX": 0,
+      "offsetY": 0,
+      "rotation": 0,
+      "tint": "#ffffff",
+      "anchorX": 0.5,
+      "anchorY": 0.5,
+      "fit": "contain",
+      "alphaThreshold": 0.75
+    },
+    "width": 1,
+    "height": 1,
+    "lockRotation": false,
+    "rotation": 0,
+    "alpha": 1,
+    "disposition": -1,
+    "displayBars": 20,
+    "bar1": {
+      "attribute": "pools.health"
+    },
+    "bar2": {
+      "attribute": "basic.level"
+    },
+    "light": {
+      "alpha": 0.5,
+      "angle": 360,
+      "bright": 0,
+      "color": null,
+      "coloration": 1,
+      "dim": 0,
+      "attenuation": 0.5,
+      "luminosity": 0.5,
+      "saturation": 0,
+      "contrast": 0,
+      "shadows": 0,
+      "animation": {
+        "type": null,
+        "speed": 5,
+        "intensity": 5,
+        "reverse": false
+      },
+      "darkness": {
+        "min": 0,
+        "max": 1
+      },
+      "negative": false,
+      "priority": 0
+    },
+    "sight": {
+      "enabled": false,
+      "range": 0,
+      "angle": 360,
+      "visionMode": "basic",
+      "color": null,
+      "attenuation": 0.1,
+      "brightness": 0,
+      "saturation": 0,
+      "contrast": 0
+    },
+    "detectionModes": [],
+    "flags": {},
+    "randomImg": false,
+    "appendNumber": false,
+    "prependAdjective": false,
+    "hexagonalShape": 0,
+    "occludable": {
+      "radius": 0
+    },
+    "ring": {
+      "enabled": false,
+      "colors": {
+        "ring": null,
+        "background": null
+      },
+      "effects": 1,
+      "subject": {
+        "scale": 1,
+        "texture": null
+      }
+    }
+  },
+  "items": [],
+  "effects": [],
+  "ownership": {
+    "default": 0,
+    "yThCrv1jSfPXOC2U": 3
+  },
+  "flags": {
+    "core": {
+      "sourceId": "Actor.OamRRw1WHLe3od4N"
+    }
+  },
+  "_stats": {
+    "systemId": "cyphersystem",
+    "systemVersion": "2.11.1",
+    "coreVersion": "12.331",
+    "createdTime": 1676288091344,
+    "modifiedTime": 1744893741735,
+    "lastModifiedBy": "8a7UeBuE2Te4Qbf0",
+    "compendiumSource": "Actor.OamRRw1WHLe3od4N",
+    "duplicateSource": null
+  },
+  "folder": null,
+  "sort": 4600000,
+  "_id": "8jekrDTBJXTNDcVe",
+  "_key": "!actors!8jekrDTBJXTNDcVe"
+}

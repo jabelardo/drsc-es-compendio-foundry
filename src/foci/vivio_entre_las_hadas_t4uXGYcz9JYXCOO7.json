@@ -1,0 +1,41 @@
+{
+  "name": "Vivió entre las hadas",
+  "_id": "t4uXGYcz9JYXCOO7",
+  "folder": null,
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {},
+  "categories": [],
+  "_key": "!journal!t4uXGYcz9JYXCOO7",
+  "pages": [
+    {
+      "name": "Vivió entre las hadas",
+      "type": "text",
+      "_id": "JvKeVnkyVBkzkNmo",
+      "sort": 0,
+      "title": {
+        "show": true,
+        "level": 1
+      },
+      "image": {},
+      "text": {
+        "format": 1,
+        "content": "<p>@focus</p><p>@UUID[Compendium.drsc-es-compendio-foundry.cypher-journals.JournalEntry.HU5p27cbP2MeMvJY.JournalEntryPage.7b4tJSztV55wLKiZ]{Vivió entre las hadas}</p><p>Pasaste mucho tiempo en otro mundo, uno que los demás no creen que exista realmente. Lo que aprendiste allí te da una perspicacia y una visión que la mayoría de la gente no tiene. Has visto cosas. Cosas hermosas. Cosas indescriptibles. Algunas volvieron contigo y te acompañan hasta el día de hoy.</p><p>@ability @Compendium[drsc-es-compendio-foundry.abilities.jq6Wm9xYxJA0bRaR] @tier 1</p><p>@ability @Compendium[drsc-es-compendio-foundry.abilities.XToLeZ4ksSj3MA5I] @tier 2</p><p>Elige uno de:</p><p>@ability @Compendium[drsc-es-compendio-foundry.abilities.FBCpBF9PXlEtIX4m] @tier 3</p><p>@ability @Compendium[drsc-es-compendio-foundry.abilities.Mu5knvNfGyaeaiTB] @tier 3</p><p>@ability @Compendium[drsc-es-compendio-foundry.abilities.dIK67k9aoBbFBnkf] @tier 4</p><p>@ability @Compendium[drsc-es-compendio-foundry.abilities.pUbqCBV3dBOWFgmv] @tier 5</p><p>Elige uno de:</p><p>@ability @Compendium[drsc-es-compendio-foundry.abilities.rYOt0poxNGA8b3FP] @tier 6</p><p>@ability @Compendium[drsc-es-compendio-foundry.abilities.wztu6KcpILxwlFTU] @tier 6</p>",
+        "markdown": ""
+      },
+      "video": {
+        "controls": true,
+        "volume": 0.5
+      },
+      "src": null,
+      "system": {},
+      "ownership": {
+        "default": -1
+      },
+      "flags": {},
+      "_key": "!journal.pages!t4uXGYcz9JYXCOO7.JvKeVnkyVBkzkNmo"
+    }
+  ]
+}

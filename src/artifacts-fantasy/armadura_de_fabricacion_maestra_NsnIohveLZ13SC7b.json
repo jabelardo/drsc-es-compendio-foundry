@@ -1,0 +1,60 @@
+{
+  "name": "Armadura de fabricación maestra",
+  "type": "artifact",
+  "img": "systems/cyphersystem/icons/items/artifact.svg",
+  "effects": [],
+  "flags": {
+    "core": {
+      "sourceId": "Compendium.drsc-es-compendio-foundry.artifacts-fantasy.22ShRKq6ZZ4cWV1r"
+    }
+  },
+  "system": {
+    "version": 2,
+    "description": "<p><strong>Nivel:</strong> 1d6</p><p><strong>Aspecto:</strong> Armadura de calidad excepcional</p><p><strong>Efecto:</strong> Esta armadura otorga a su portador un recurso para las tiradas de Defensa por Velocidad.</p><p><strong>Agotamiento:</strong> -</p><p>Dependiendo del mundo de juego, las armaduras de fabricación maestra pueden ser mágicas, mundanas y de calidad excepcional, o ambas. Para determinar al azar el tipo de armadura de fabricación maestra, consulta @UUID[Compendium.drsc-es-compendio-foundry.cypher-journals.JournalEntry.cTUDJ0NHtBbsccEs.JournalEntryPage.yjABF9WG0JASOifr#descripciones-de-armas-de-fantasia]{Descripciones de armas de fantasía}.</p>",
+    "archived": false,
+    "favorite": false,
+    "basic": {
+      "level": "1d6",
+      "depletion": "—",
+      "identified": true
+    },
+    "settings": {
+      "general": {
+        "nameUnidentified": ""
+      }
+    },
+    "rollButton": {
+      "pool": "Pool",
+      "skill": "Practiced",
+      "assets": 0,
+      "effort1": 0,
+      "effort2": 0,
+      "effort3": 0,
+      "stepModifier": "eased",
+      "additionalSteps": 0,
+      "additionalCost": 0,
+      "damage": 0,
+      "damagePerLOE": 3,
+      "teen": "",
+      "bonus": 0
+    }
+  },
+  "_stats": {
+    "systemId": "cyphersystem",
+    "systemVersion": "2.3.0",
+    "coreVersion": "12.328",
+    "createdTime": 1676367597882,
+    "modifiedTime": 1676451419005,
+    "lastModifiedBy": "yThCrv1jSfPXOC2U",
+    "compendiumSource": "Compendium.drsc-es-compendio-foundry.artifacts-fantasy.22ShRKq6ZZ4cWV1r",
+    "duplicateSource": null
+  },
+  "folder": null,
+  "sort": 0,
+  "ownership": {
+    "default": 0,
+    "yThCrv1jSfPXOC2U": 3
+  },
+  "_id": "NsnIohveLZ13SC7b",
+  "_key": "!items!NsnIohveLZ13SC7b"
+}

@@ -1,0 +1,41 @@
+{
+  "name": "Cuerno de destrucción",
+  "type": "artifact",
+  "img": "systems/cyphersystem/icons/items/artifact.svg",
+  "system": {
+    "version": 2,
+    "description": "<p><strong>Nivel:</strong> 1d6 + 3</p><p><strong>Aspecto:</strong> Gran cuerno de latón</p><p><strong>Efecto:</strong> Al soplar en el cuerno se destruyen todos los objetos de un área inmediata que se encuentre hasta una gran distancia, convirtiéndolo todo en escombros y cascotes. Los seres vivos dentro del área reciben 2 puntos de daño ambiental (ignora Armadura).</p><p><strong>Agotamiento:</strong> 1 en 1d6</p><blockquote><p>Es costumbre que quien empuña el cuerno de destrucción se llame a sí mismo el Rey de los Escombros y Desechos y lleve una corona hecha de guijarros y cascotes.</p></blockquote>",
+    "archived": false,
+    "favorite": false,
+    "basic": {
+      "level": "1d6+3",
+      "depletion": "1 en [[/r d6]]",
+      "identified": true
+    },
+    "settings": {
+      "general": {
+        "nameUnidentified": ""
+      }
+    }
+  },
+  "effects": [],
+  "flags": {},
+  "_stats": {
+    "systemId": "cyphersystem",
+    "systemVersion": "2.6.0",
+    "coreVersion": "12.328",
+    "createdTime": 1685300038131,
+    "modifiedTime": 1685302332334,
+    "lastModifiedBy": "yThCrv1jSfPXOC2U",
+    "compendiumSource": null,
+    "duplicateSource": null
+  },
+  "_id": "NQfQzmwOoday9kpX",
+  "folder": null,
+  "sort": 0,
+  "ownership": {
+    "default": 0,
+    "yThCrv1jSfPXOC2U": 3
+  },
+  "_key": "!items!NQfQzmwOoday9kpX"
+}

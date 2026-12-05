@@ -1,0 +1,60 @@
+{
+  "name": "Hoja rúnica demoníaca",
+  "type": "artifact",
+  "img": "systems/cyphersystem/icons/items/artifact.svg",
+  "effects": [],
+  "flags": {
+    "core": {
+      "sourceId": "Compendium.drsc-es-compendio-foundry.artifacts-fantasy.Bip7Z28e2E5X6GyM"
+    }
+  },
+  "system": {
+    "version": 2,
+    "description": "<p><strong>Nivel:</strong> 1d6 + 4</p><p><strong>Aspecto:</strong> Espada inscrita con runas demoníacas</p><p><strong>Efecto:</strong> Esta espada larga funciona como un arma media, pero en realidad es un poderoso demonio transformado en la forma de una espada. El demonio no puede hablar directamente con el que la empuña, pero puede dar a conocer sus deseos emitiendo retumbos graves y melodías funebres, y tirando en la dirección de su deseo. La espada alivia un grado todos los ataques realizados con ella, e inflige 4 puntos de daño adicionales (para un total de 8 puntos).</p><p>Si el portador mata a una criatura con la espada, ésta se come el espíritu de la criatura y transfiere parte de su energía al portador, añadiendo 5 puntos a su Reserva de Vigor y aumentando su Ventaja de Vigor en 1. Esto dura una hora y permite al portador superar sus atributos normales de Reserva de Vigor y Ventaja de Vigor.</p><p>Si el portador falla un ataque, a veces la hoja golpea a un aliado del portador (esto siempre ocurre con una tirada de ataque de 1).</p><p><strong>Agotamiento:</strong> 1 en 1d10 (comprobación cada vez que se absorbe la fuerza vital de una criatura asesinada; si se agota, las habilidades mágicas de la espada pueden recargarse si mata a una criatura \"inocente\").</p>",
+    "archived": false,
+    "favorite": false,
+    "basic": {
+      "level": "1d6+4",
+      "depletion": "1 en [[/r 1d10 # Depletion roll]]",
+      "identified": true
+    },
+    "settings": {
+      "general": {
+        "nameUnidentified": ""
+      }
+    },
+    "rollButton": {
+      "pool": "Pool",
+      "skill": "Practiced",
+      "assets": 0,
+      "effort1": 0,
+      "effort2": 0,
+      "effort3": 0,
+      "stepModifier": "eased",
+      "additionalSteps": 0,
+      "additionalCost": 0,
+      "damage": 0,
+      "damagePerLOE": 3,
+      "teen": "",
+      "bonus": 0
+    }
+  },
+  "_stats": {
+    "systemId": "cyphersystem",
+    "systemVersion": "2.3.0",
+    "coreVersion": "12.328",
+    "createdTime": 1676367597888,
+    "modifiedTime": 1676451418903,
+    "lastModifiedBy": "yThCrv1jSfPXOC2U",
+    "compendiumSource": "Compendium.drsc-es-compendio-foundry.artifacts-fantasy.Bip7Z28e2E5X6GyM",
+    "duplicateSource": null
+  },
+  "folder": null,
+  "sort": 0,
+  "ownership": {
+    "default": 0,
+    "yThCrv1jSfPXOC2U": 3
+  },
+  "_id": "9ePVXWxTpO2eEVpr",
+  "_key": "!items!9ePVXWxTpO2eEVpr"
+}

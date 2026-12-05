@@ -1,0 +1,169 @@
+{
+  "name": "Gato Sidhe",
+  "type": "npc",
+  "img": "modules/drsc-es-compendio-foundry/img/tokens/magical-beast.webp",
+  "system": {
+    "version": 4,
+    "basic": {
+      "level": 4
+    },
+    "pools": {
+      "health": {
+        "value": 15,
+        "max": 15
+      }
+    },
+    "combat": {
+      "damage": 6,
+      "armor": 0
+    },
+    "description": "",
+    "notes": "<p>Los gatos sidhes, a veces llamados gatos fantasma, son felinos del tamaño de un perro que una vez fueron brujos y ahora han cambiado permanentemente a forma de gato. Son todos negros excepto por un símbolo blanco en el pecho, que es su nombre.</p><p>Cuando los gatos sidhes se forman (porque una bruja se ha transformado en gato por novena vez), ganan nueve colas. Cada vez que un gato sidhe sería aniquilado, puede elegir perder una de sus colas en su lugar. Cuando a un gato sidhe ya no le quedan colas, su muerte es definitiva.</p><p>Aunque los gatos sidhe infligen daño con sus ataques de robo de alma, el elemento de rol de un personaje que pierde parte de su alma es posiblemente más importante que el efecto en el juego. Considera eliminar algo del personaje que le afecte de forma interesante e inusual.</p><p><strong>Motivación:</strong> Robar almas, ganar poder</p><p><strong>Entorno:</strong> Tierras altas, montañas y bosques</p><p><strong>Salud:</strong> 15</p><p><strong>Daño que inflige:</strong> 6 puntos</p><p><strong>Movimiento:</strong> Largo</p><p><strong>Ajustes:</strong> Nivel 6 para Defensa por Velocidad debido a su rapidez y agilidad</p><p><strong>Combate:</strong> Los gatos sidhes pueden atacar con sus garras para causar 6 puntos de daño, pero prefieren enfrentarse a larga distancia, utilizando su capacidad única de lanzar maldiciones que roban parte o la totalidad del alma de la víctima. Pueden atacar a un enemigo utilizando los siguientes tipos de maldiciones robaalmas. Los personajes que tengan éxito en una tirada de Defensa por Intelecto resisten el efecto, pero sufren 1 punto de daño de Intelecto debido al esfuerzo. Si alguien puede leer el símbolo en el pecho del gato y pronunciarlo, gana +1 de Armadura contra los ataques del gato.</p><p><strong>Decaer</strong>. Elimina una parte favorecida de la personalidad de la criatura, como su sentido del humor, valentía o amabilidad. La criatura no olvida que tenía esa parte de su personalidad; simplemente no puede recordar cómo acceder a ella de nuevo. Todas las interacciones sociales se ven obstaculizadas.</p><p><strong>Infectar</strong>. Sustituye una parte del alma del personaje por una idea, un falso recuerdo o un pensamiento que, una vez colocado, crece hasta convertirse en algo insidioso y peligroso en su interior. El personaje no recibe daño en ese momento, pero cada vez que hace una tirada de recuperación, recibe 2 puntos de daño de Intelecto.</p><p><strong>Olvidar</strong>. Elimina algo de la memoria de la criatura, como todos los sustantivos (incluido su propio nombre), el rostro de un ser querido, su propósito actual, una capacidad o una habilidad. Esto inflige 3 puntos de daño de Intelecto y hace que el personaje olvide la cosa específica.</p><p><strong>Interacción:</strong> Tras haber sido brujas, los gatos sidhes son inteligentes, astutos y peligrosos. A la mayoría no les interesan las conversaciones ni los tratos, a menos que sufran algún tipo de daño. Ellos pueden, sin embargo, a veces distraerse de su propósito de robar almas con acertijos, música y juegos de niños.</p><p><strong>Uso:</strong> Un gato sidhe acecha un bosque por el que pasan los personajes de camino a otro lugar. Alguien envía a los personajes a capturar a un gato \"perdido\", que resulta ser un gato sidhe.</p><p><strong>Botín:</strong> Cuando un gato sidhe muere, desaparece, dejando sólo el símbolo que una vez fue blanco en su pecho en forma de medallón.</p><blockquote><p><strong>Intromisión del DJ:</strong> El gato sidhe aúlla, haciendo que un segundo gato sidhe aparezca de su escondite.</p></blockquote>",
+    "settings": {
+      "general": {
+        "initiativeBonus": 0,
+        "hideArchive": false
+      },
+      "equipment": {
+        "ammo": {
+          "active": false
+        },
+        "attacks": {
+          "active": false
+        },
+        "armor": {
+          "active": false
+        },
+        "cyphers": {
+          "active": false,
+          "label": ""
+        },
+        "artifacts": {
+          "active": false,
+          "label": ""
+        },
+        "oddities": {
+          "active": false,
+          "label": ""
+        },
+        "materials": {
+          "active": false,
+          "label": ""
+        }
+      }
+    }
+  },
+  "prototypeToken": {
+    "name": "Gato Sidhe",
+    "displayName": 50,
+    "actorLink": false,
+    "texture": {
+      "src": "modules/drsc-es-compendio-foundry/img/tokens/magical-beast.webp",
+      "scaleX": 1,
+      "scaleY": 1,
+      "offsetX": 0,
+      "offsetY": 0,
+      "rotation": 0,
+      "tint": "#ffffff",
+      "anchorX": 0.5,
+      "anchorY": 0.5,
+      "fit": "contain",
+      "alphaThreshold": 0.75
+    },
+    "width": 1,
+    "height": 1,
+    "lockRotation": false,
+    "rotation": 0,
+    "alpha": 1,
+    "disposition": -1,
+    "displayBars": 20,
+    "bar1": {
+      "attribute": "pools.health"
+    },
+    "bar2": {
+      "attribute": "basic.level"
+    },
+    "light": {
+      "alpha": 0.5,
+      "angle": 360,
+      "bright": 0,
+      "color": null,
+      "coloration": 1,
+      "dim": 0,
+      "attenuation": 0.5,
+      "luminosity": 0.5,
+      "saturation": 0,
+      "contrast": 0,
+      "shadows": 0,
+      "animation": {
+        "type": null,
+        "speed": 5,
+        "intensity": 5,
+        "reverse": false
+      },
+      "darkness": {
+        "min": 0,
+        "max": 1
+      },
+      "negative": false,
+      "priority": 0
+    },
+    "sight": {
+      "enabled": false,
+      "range": 0,
+      "angle": 360,
+      "visionMode": "basic",
+      "color": null,
+      "attenuation": 0.1,
+      "brightness": 0,
+      "saturation": 0,
+      "contrast": 0
+    },
+    "detectionModes": [],
+    "flags": {
+      "barbrawl": {
+        "resourceBars": {}
+      }
+    },
+    "randomImg": false,
+    "appendNumber": false,
+    "prependAdjective": false,
+    "hexagonalShape": 0,
+    "occludable": {
+      "radius": 0
+    },
+    "ring": {
+      "enabled": false,
+      "colors": {
+        "ring": null,
+        "background": null
+      },
+      "effects": 1,
+      "subject": {
+        "scale": 1,
+        "texture": null
+      }
+    }
+  },
+  "items": [],
+  "effects": [],
+  "flags": {},
+  "_stats": {
+    "systemId": "cyphersystem",
+    "systemVersion": "2.11.1",
+    "coreVersion": "12.331",
+    "createdTime": 1685352878821,
+    "modifiedTime": 1744886690860,
+    "lastModifiedBy": "8a7UeBuE2Te4Qbf0",
+    "compendiumSource": null,
+    "duplicateSource": null
+  },
+  "_id": "uDPPcJ10ru8rNpGK",
+  "folder": null,
+  "sort": 16400000,
+  "ownership": {
+    "default": 0,
+    "yThCrv1jSfPXOC2U": 3
+  },
+  "_key": "!actors!uDPPcJ10ru8rNpGK"
+}

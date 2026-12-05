@@ -1,0 +1,41 @@
+{
+  "name": "Steorraform",
+  "type": "artifact",
+  "img": "systems/cyphersystem/icons/items/artifact.svg",
+  "system": {
+    "version": 2,
+    "description": "<p><strong>Nivel:</strong> 1d6 + 3</p><p><strong>Aspecto:</strong> Estrella de siete puntas de material desconocido del tamaño de una insignia</p><p><strong>Efecto:</strong> Si el portador quedara incapacitado o muriera, la steorraform usada lo impide restaurando instantáneamente la salud (a una criatura o a un PNJ) o los puntos de una Reserva (a un personaje jugador). Si el portador muere de vejez, enfermedad o veneno, el artefacto lo evita retrasando el reloj unas décadas, eliminando la enfermedad o desnaturalizando el veneno. El artefacto es ineficaz para prevenir la muerte cuando esas condiciones duran varias rondas o más, como caer en la lava, el sol, una singularidad, etc.</p><p><strong>Agotamiento:</strong> 1 × número de usos anteriores en 1d20</p>",
+    "archived": false,
+    "favorite": false,
+    "basic": {
+      "level": "1d6+3",
+      "depletion": "1 × previous uses en [[/r d20]]",
+      "identified": true
+    },
+    "settings": {
+      "general": {
+        "nameUnidentified": ""
+      }
+    }
+  },
+  "effects": [],
+  "flags": {},
+  "_stats": {
+    "systemId": "cyphersystem",
+    "systemVersion": "2.3.0",
+    "coreVersion": "12.328",
+    "createdTime": 1676817955486,
+    "modifiedTime": 1676818571515,
+    "lastModifiedBy": "yThCrv1jSfPXOC2U",
+    "compendiumSource": null,
+    "duplicateSource": null
+  },
+  "_id": "2dFBmLaV45QNASym",
+  "folder": null,
+  "sort": 0,
+  "ownership": {
+    "default": 0,
+    "yThCrv1jSfPXOC2U": 3
+  },
+  "_key": "!items!2dFBmLaV45QNASym"
+}

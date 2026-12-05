@@ -1,0 +1,63 @@
+{
+  "_id": "q80xvRDX6XwFXgma",
+  "name": "Ojo de puntería",
+  "type": "ability",
+  "img": "systems/cyphersystem/icons/items/ability.svg",
+  "effects": [],
+  "folder": null,
+  "sort": 0,
+  "flags": {
+    "core": {
+      "sourceId": "Compendium.drsc-es-compendio-foundry.abilities.q80xvRDX6XwFXgma"
+    }
+  },
+  "system": {
+    "version": 2,
+    "description": "<p>Eres competente en cualquier ataque físico a distancia que sea una capacidad del personaje o provenga de un dispositivo. Por ejemplo, eres competente cuando usas @UUID[Compendium.drsc-es-compendio-foundry.abilities.Item.FE1Ge8CbJxQcCo0b]{Arremetida} como ráfaga de fuerza porque es un ataque físico, pero no cuando usas @UUID[Compendium.drsc-es-compendio-foundry.abilities.Item.FE1Ge8CbJxQcCo0b]{Arremetida} como corte mental porque es un ataque mental. Capacitador.</p>",
+    "archived": false,
+    "favorite": false,
+    "settings": {
+      "rollButton": {
+        "pool": "Pool",
+        "skill": "Practiced",
+        "assets": 0,
+        "effort1": 0,
+        "effort2": 0,
+        "effort3": 0,
+        "stepModifier": "eased",
+        "additionalSteps": 0,
+        "additionalCost": 0,
+        "damage": 0,
+        "damagePerLOE": 3,
+        "teen": "",
+        "bonus": 0,
+        "macroUuid": "",
+        "macroExecuteAsGM": false
+      },
+      "general": {
+        "sorting": "Ability",
+        "spellTier": "low",
+        "unmaskedForm": "Mask"
+      }
+    },
+    "basic": {
+      "cost": "0",
+      "pool": "Pool"
+    }
+  },
+  "ownership": {
+    "default": 0,
+    "k2TkElLx959B0lm5": 3
+  },
+  "_stats": {
+    "systemId": "cyphersystem",
+    "systemVersion": "2.0.0-a1",
+    "coreVersion": "12.328",
+    "createdTime": null,
+    "modifiedTime": 1664959725136,
+    "lastModifiedBy": "rLeavHPrdkq6xjNt",
+    "compendiumSource": "Compendium.drsc-es-compendio-foundry.abilities.q80xvRDX6XwFXgma",
+    "duplicateSource": null
+  },
+  "_key": "!items!q80xvRDX6XwFXgma"
+}

@@ -1,0 +1,41 @@
+{
+  "name": "Aspecto de Magia acogedora",
+  "_id": "1wkyRu4kj0jnxgOY",
+  "folder": null,
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {},
+  "categories": [],
+  "_key": "!journal!1wkyRu4kj0jnxgOY",
+  "pages": [
+    {
+      "name": "Aspecto de Magia acogedora",
+      "type": "text",
+      "_id": "jckKZS6jC76PoxD8",
+      "sort": 0,
+      "title": {
+        "show": true,
+        "level": 1
+      },
+      "image": {},
+      "text": {
+        "format": 1,
+        "content": "<p>@additional</p><p>@UUID[Compendium.drsc-es-compendio-foundry.cypher-journals.JournalEntry.nljou9QFHTRpm5EJ.JournalEntryPage.xsSdJBOOUIAW0gDe]{Aspecto de Magia acogedora}</p><p>A veces a un hechicero no le interesan la magia de combate ni los secretos del universo. A veces basta con la \"magia acogedora\": crear lazos con un grupo de amigos íntimos, tener una casa bonita y dar apoyo y consuelo en los momentos de necesidad.</p><h2>Capacidades de magia acogedora de primer rango</h2><p>@ability @Compendium[drsc-es-compendio-foundry.abilities.WrgqojoyWuTWpyQq] @tier 1</p><p>@ability @Compendium[drsc-es-compendio-foundry.abilities.LdZgqR6Aka4oCGVh] @tier 1</p><p>@ability @Compendium[drsc-es-compendio-foundry.abilities.66EGFjlzBmOx8mJ5] @tier 1</p><p>@ability @Compendium[drsc-es-compendio-foundry.abilities.3ilwumRiLpeqrlEC] @tier 1</p><h2>Capacidades de magia acogedora de segundo rango</h2><p>@ability @Compendium[drsc-es-compendio-foundry.abilities.9hfIgC4XH85QNg4D] @tier 2</p><p>@ability @Compendium[drsc-es-compendio-foundry.abilities.21Bi8yur01DCYz5f] @tier 2</p><p>@ability @Compendium[drsc-es-compendio-foundry.abilities.EmeGKuBt9nryxNDy] @tier 2</p><p>@ability @Compendium[drsc-es-compendio-foundry.abilities.CmMyG5bmhOnlAUSY] @tier 2</p><p>@ability @Compendium[drsc-es-compendio-foundry.abilities.L2NOLfflU6HNleuT] @tier 2</p><h2>Capacidades de magia acogedora de tercer rango</h2><p>@ability @Compendium[drsc-es-compendio-foundry.abilities.zg8dYuOdCXGwXOFd] @tier 3</p><p>@ability @Compendium[drsc-es-compendio-foundry.abilities.Ik3G0nQ6UaDteR6O] @tier 3</p><p>@ability @Compendium[drsc-es-compendio-foundry.abilities.e8HmJzdFa0dRkvvz] @tier 3</p><h2>Capacidades de magia acogedora de cuarto rango</h2><p>@ability @Compendium[drsc-es-compendio-foundry.abilities.Eez3uExkDA20XJg3] @tier 4</p><p>@ability @Compendium[drsc-es-compendio-foundry.abilities.dIK67k9aoBbFBnkf] @tier 4</p><p>@ability @Compendium[drsc-es-compendio-foundry.abilities.nJBrBxxs0ezweHKZ] @tier 4</p><h2>Capacidades de magia acogedora de quinto rango</h2><p>@ability @Compendium[drsc-es-compendio-foundry.abilities.hhBF8re7Azmce3Y9] @tier 5</p><p>@ability @Compendium[drsc-es-compendio-foundry.abilities.IN9qNZDx4sBKNr8n] @tier 5</p><h2>Capacidades de magia acogedora de sexto rango</h2><p>@ability @Compendium[drsc-es-compendio-foundry.abilities.wztu6KcpILxwlFTU] @tier 6</p><p>@ability @Compendium[drsc-es-compendio-foundry.abilities.U9sgMUKkIkDIdRtK] @tier 6</p><p>@ability @Compendium[drsc-es-compendio-foundry.abilities.K0C60k7wHBSpMQX4] @tier 6</p>",
+        "markdown": ""
+      },
+      "video": {
+        "controls": true,
+        "volume": 0.5
+      },
+      "src": null,
+      "system": {},
+      "ownership": {
+        "default": -1
+      },
+      "flags": {},
+      "_key": "!journal.pages!1wkyRu4kj0jnxgOY.jckKZS6jC76PoxD8"
+    }
+  ]
+}

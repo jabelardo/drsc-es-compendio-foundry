@@ -1,0 +1,41 @@
+{
+  "name": "Busca problemas",
+  "_id": "A9DORHq78NSzYo5v",
+  "folder": null,
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {},
+  "categories": [],
+  "_key": "!journal!A9DORHq78NSzYo5v",
+  "pages": [
+    {
+      "name": "Busca problemas",
+      "type": "text",
+      "_id": "f3uLdpvUkwUVn4eV",
+      "sort": 0,
+      "title": {
+        "show": true,
+        "level": 1
+      },
+      "image": {},
+      "text": {
+        "format": 1,
+        "content": "<p>@focus</p><p>@UUID[Compendium.drsc-es-compendio-foundry.cypher-journals.JournalEntry.HU5p27cbP2MeMvJY.JournalEntryPage.W6sfZvhcbTQIDidg]{Busca problemas}</p><p>Eres un luchador y te encanta una buena pelea.</p><p>@ability @Compendium[drsc-es-compendio-foundry.abilities.Hgr8QZmzjXmYorfs] @tier 1</p><p>@ability @Compendium[drsc-es-compendio-foundry.abilities.XseI77zSp7iHkEWq] @tier 1</p><p>@ability @Compendium[drsc-es-compendio-foundry.abilities.qp1jDaFiRR5xPPMn] @tier 2</p><p>@ability @Compendium[drsc-es-compendio-foundry.abilities.tFhd4dEGikOd1g1K] @tier 2</p><p>Elige uno de:</p><p>@ability @Compendium[drsc-es-compendio-foundry.abilities.HHQzosgWahaIYPwk] @tier 3</p><p>@ability @Compendium[drsc-es-compendio-foundry.abilities.4necR0YTsaij4ojD] @tier 3</p><p>@ability @Compendium[drsc-es-compendio-foundry.abilities.2K3b6cTuLEGZfYqa] @tier 4</p><p>@ability @Compendium[drsc-es-compendio-foundry.abilities.kNSRytTtQX0rU3aE] @tier 5</p><p>Elige uno de:</p><p>@ability @Compendium[drsc-es-compendio-foundry.abilities.R9KnCCvGoEHvV1p0] @tier 6</p><p>@ability @Compendium[drsc-es-compendio-foundry.abilities.58CLKxSLgaT6W6Cj] @tier 6</p>",
+        "markdown": ""
+      },
+      "video": {
+        "controls": true,
+        "volume": 0.5
+      },
+      "src": null,
+      "system": {},
+      "ownership": {
+        "default": -1
+      },
+      "flags": {},
+      "_key": "!journal.pages!A9DORHq78NSzYo5v.f3uLdpvUkwUVn4eV"
+    }
+  ]
+}

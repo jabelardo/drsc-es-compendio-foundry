@@ -1,0 +1,44 @@
+{
+  "name": "Escalera de bruja",
+  "type": "cypher",
+  "img": "systems/cyphersystem/icons/items/cypher.svg",
+  "system": {
+    "version": 2,
+    "description": "<p><strong>Nivel:</strong> 1d6 + 2</p><p><strong>Aspecto:</strong> Guirnalda de cuerda anudada, plumas, dientes y cascabeles.</p><p><strong>Efecto:</strong> Almacena de forma segura una maldición para usarla en otro momento. La maldición almacenada sólo puede ser liberada y lanzada por la persona que la almacenó, o por alguien que haya recibido su permiso para hacerlo.</p>",
+    "archived": false,
+    "favorite": false,
+    "basic": {
+      "level": "1d6+2",
+      "type": [
+        2,
+        1
+      ],
+      "identified": true
+    },
+    "settings": {
+      "general": {
+        "nameUnidentified": ""
+      }
+    }
+  },
+  "effects": [],
+  "flags": {},
+  "_stats": {
+    "systemId": "cyphersystem",
+    "systemVersion": "3.0.0",
+    "coreVersion": "12.330",
+    "createdTime": 1685280843972,
+    "modifiedTime": 1723474151558,
+    "lastModifiedBy": "8a7UeBuE2Te4Qbf0",
+    "compendiumSource": null,
+    "duplicateSource": null
+  },
+  "_id": "S7XmaEsc3VlG6EJE",
+  "folder": null,
+  "sort": 0,
+  "ownership": {
+    "default": 0,
+    "yThCrv1jSfPXOC2U": 3
+  },
+  "_key": "!items!S7XmaEsc3VlG6EJE"
+}

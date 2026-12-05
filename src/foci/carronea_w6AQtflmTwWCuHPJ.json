@@ -1,0 +1,41 @@
+{
+  "name": "Carroñea",
+  "_id": "w6AQtflmTwWCuHPJ",
+  "folder": null,
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {},
+  "categories": [],
+  "_key": "!journal!w6AQtflmTwWCuHPJ",
+  "pages": [
+    {
+      "name": "Carroñea",
+      "type": "text",
+      "_id": "OaZ5U19f2BAwwDuq",
+      "sort": 0,
+      "title": {
+        "show": true,
+        "level": 1
+      },
+      "image": {},
+      "text": {
+        "format": 1,
+        "content": "<p>@focus</p><p>@UUID[Compendium.drsc-es-compendio-foundry.cypher-journals.JournalEntry.HU5p27cbP2MeMvJY.JournalEntryPage.lFQWygpSz75cQWWX]{Carroñea}</p><p>Cuando no estás huyendo y escondiéndote, escudriñas las ruinas de la civilización en busca de restos útiles para asegurar tu supervivencia.</p><p>@ability @Compendium[drsc-es-compendio-foundry.abilities.OjGaIl0JEepjDrla] @tier 1</p><p>@ability @Compendium[drsc-es-compendio-foundry.abilities.ZOfmWQFbwSJQB4wm] @tier 1</p><p>@ability @Compendium[drsc-es-compendio-foundry.abilities.IswvUEdCBBZDRme6] @tier 2</p><p>Elige uno de:</p><p>@ability @Compendium[drsc-es-compendio-foundry.abilities.B4U7RiMrZElfOQyj] @tier 3</p><p>@ability @Compendium[drsc-es-compendio-foundry.abilities.b776WTF2u1roh3n0] @tier 3</p><p>@ability @Compendium[drsc-es-compendio-foundry.abilities.YID6zEB7KkHGYAlD] @tier 4</p><p>@ability @Compendium[drsc-es-compendio-foundry.abilities.EjBzy1Ue1AA8i6ry] @tier 5</p><p>Elige uno de:</p><p>@ability @Compendium[drsc-es-compendio-foundry.abilities.MJE1k2RmCM6HRwFV] @tier 6</p><p>@ability @Compendium[drsc-es-compendio-foundry.abilities.cbXNxvPdWEbKF6nA] @tier 6</p>",
+        "markdown": ""
+      },
+      "video": {
+        "controls": true,
+        "volume": 0.5
+      },
+      "src": null,
+      "system": {},
+      "ownership": {
+        "default": -1
+      },
+      "flags": {},
+      "_key": "!journal.pages!w6AQtflmTwWCuHPJ.OaZ5U19f2BAwwDuq"
+    }
+  ]
+}

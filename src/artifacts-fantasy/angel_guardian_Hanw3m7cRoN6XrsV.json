@@ -1,0 +1,56 @@
+{
+  "name": "Ángel guardián",
+  "type": "artifact",
+  "img": "systems/cyphersystem/icons/items/artifact.svg",
+  "effects": [],
+  "folder": null,
+  "sort": 0,
+  "flags": {},
+  "_id": "Hanw3m7cRoN6XrsV",
+  "system": {
+    "version": 2,
+    "description": "<p><strong>Nivel:</strong> 1d6 + 2</p><p><strong>Aspecto:</strong> Pequeña estatuilla de un ángel alado</p><p><strong>Efecto:</strong> Una vez activado, el espíritu de la estatuilla emerge y se convierte en un ángel alado de tamaño humano que brilla. Sigue a menos de 1 m [3 pies] del propietario de la estatuilla. Todo lo que se encuentre a largo alcance y ataque al propietario es atacado por el ángel guardian, que envía un rayo de energía que corroe la carne, causando un daño igual al nivel del artefacto. Una vez activado, funciona durante un día.</p><p><strong>Agotamiento:</strong> 1 en 1d10</p>",
+    "archived": false,
+    "favorite": false,
+    "basic": {
+      "level": "1d6 + 2",
+      "depletion": "1 en [[/r 1d10]]",
+      "identified": true
+    },
+    "settings": {
+      "general": {
+        "nameUnidentified": ""
+      }
+    },
+    "rollButton": {
+      "pool": "Pool",
+      "skill": "Practiced",
+      "assets": 0,
+      "effort1": 0,
+      "effort2": 0,
+      "effort3": 0,
+      "stepModifier": "eased",
+      "additionalSteps": 0,
+      "additionalCost": 0,
+      "damage": 0,
+      "damagePerLOE": 3,
+      "teen": "",
+      "bonus": 0
+    }
+  },
+  "ownership": {
+    "default": 0,
+    "k2TkElLx959B0lm5": 3
+  },
+  "_stats": {
+    "systemId": "cyphersystem",
+    "systemVersion": "2.0.0-a1",
+    "coreVersion": "12.328",
+    "createdTime": null,
+    "modifiedTime": 1664959727501,
+    "lastModifiedBy": "rLeavHPrdkq6xjNt",
+    "compendiumSource": null,
+    "duplicateSource": null
+  },
+  "_key": "!items!Hanw3m7cRoN6XrsV"
+}

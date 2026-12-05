@@ -1,0 +1,63 @@
+{
+  "_id": "Vcfc6yjbqX6WSzCf",
+  "name": "Control mental",
+  "type": "ability",
+  "img": "systems/cyphersystem/icons/items/ability.svg",
+  "effects": [],
+  "folder": null,
+  "sort": 0,
+  "flags": {
+    "core": {
+      "sourceId": "Compendium.drsc-es-compendio-foundry.abilities.Vcfc6yjbqX6WSzCf"
+    }
+  },
+  "system": {
+    "version": 2,
+    "description": "<p>Controlas las acciones de otra criatura que toques. Este efecto dura un minuto. El objetivo debe ser de nivel 2 o inferior. Una vez que has establecido el control, mantienes el contacto mental con el objetivo y percibes lo que siente. Puedes permitirle actuar libremente o anular su control caso por caso. Además de las opciones normales para usar Esfuerzo, puedes elegir usar Esfuerzo para aumentar el nivel máximo del objetivo o aumentar la duración en un minuto. Así, para controlar la mente de un objetivo de nivel 5 (tres niveles por encima del límite normal) o controlar un objetivo durante cuatro minutos (tres minutos por encima de la duración normal), debes aplicar tres niveles de Esfuerzo. Cuando la duración termina, la criatura no recuerda haber sido controlada ni nada de lo que hizo mientras estaba bajo tu mando. Acción para iniciar.</p>",
+    "archived": false,
+    "favorite": false,
+    "settings": {
+      "rollButton": {
+        "pool": "Pool",
+        "skill": "Practiced",
+        "assets": 0,
+        "effort1": 0,
+        "effort2": 0,
+        "effort3": 0,
+        "stepModifier": "eased",
+        "additionalSteps": 0,
+        "additionalCost": 0,
+        "damage": 0,
+        "damagePerLOE": 3,
+        "teen": "",
+        "bonus": 0,
+        "macroUuid": "",
+        "macroExecuteAsGM": false
+      },
+      "general": {
+        "sorting": "Ability",
+        "spellTier": "low",
+        "unmaskedForm": "Mask"
+      }
+    },
+    "basic": {
+      "cost": "6+",
+      "pool": "Intellect"
+    }
+  },
+  "ownership": {
+    "default": 0,
+    "k2TkElLx959B0lm5": 3
+  },
+  "_stats": {
+    "systemId": "cyphersystem",
+    "systemVersion": "2.0.0-a1",
+    "coreVersion": "12.328",
+    "createdTime": null,
+    "modifiedTime": 1664959721374,
+    "lastModifiedBy": "rLeavHPrdkq6xjNt",
+    "compendiumSource": "Compendium.drsc-es-compendio-foundry.abilities.Vcfc6yjbqX6WSzCf",
+    "duplicateSource": null
+  },
+  "_key": "!items!Vcfc6yjbqX6WSzCf"
+}

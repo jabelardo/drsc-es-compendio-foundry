@@ -1,0 +1,41 @@
+{
+  "name": "Pelea sucio",
+  "_id": "lI2EJApJs0JOQ8SX",
+  "folder": null,
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {},
+  "categories": [],
+  "_key": "!journal!lI2EJApJs0JOQ8SX",
+  "pages": [
+    {
+      "name": "Pelea sucio",
+      "type": "text",
+      "_id": "RZVNg2XghuOFhA8M",
+      "sort": 0,
+      "title": {
+        "show": true,
+        "level": 1
+      },
+      "image": {},
+      "text": {
+        "format": 1,
+        "content": "<p>@focus</p><p>@UUID[Compendium.drsc-es-compendio-foundry.cypher-journals.JournalEntry.HU5p27cbP2MeMvJY.JournalEntryPage.w0o3XbZZ9v8AqJZR]{Pelea sucio}</p><p>Harás cualquier cosa para ganar una pelea: morder, arañar, patear, engañar y cosas peores.</p><p>@ability @Compendium[drsc-es-compendio-foundry.abilities.VAGafmOiBpvU2eq0] @tier 1</p><p>@ability @Compendium[drsc-es-compendio-foundry.abilities.gwMRhz3h9zxbVQXt] @tier 1</p><p>@ability @Compendium[drsc-es-compendio-foundry.abilities.sHdBJdVshvtAqz1K] @tier 2</p><p>@ability @Compendium[drsc-es-compendio-foundry.abilities.FEkLEYwk7r9KE7oC] @tier 2</p><p>Elige uno de:</p><p>@ability @Compendium[drsc-es-compendio-foundry.abilities.7Gxuqkwo4i47yHe3] @tier 3</p><p>@ability @Compendium[drsc-es-compendio-foundry.abilities.uG2ACHNAPoZirp0b] @tier 3</p><p>@ability @Compendium[drsc-es-compendio-foundry.abilities.R9WffstnihzBuuvW] @tier 4</p><p>@ability @Compendium[drsc-es-compendio-foundry.abilities.gNRMG3mJTzWaCGph] @tier 4</p><p>@ability @Compendium[drsc-es-compendio-foundry.abilities.vhGEeFVgyqX1gzRr] @tier 5</p><p>Elige uno de:</p><p>@ability @Compendium[drsc-es-compendio-foundry.abilities.Z4QcjOxgltEJPm96] @tier 6</p><p>@ability @Compendium[drsc-es-compendio-foundry.abilities.KNElOxbWobS1ygLv] @tier 6</p>",
+        "markdown": ""
+      },
+      "video": {
+        "controls": true,
+        "volume": 0.5
+      },
+      "src": null,
+      "system": {},
+      "ownership": {
+        "default": -1
+      },
+      "flags": {},
+      "_key": "!journal.pages!lI2EJApJs0JOQ8SX.RZVNg2XghuOFhA8M"
+    }
+  ]
+}

@@ -1,0 +1,23 @@
+{
+  "name": "Armas medias",
+  "sorting": "a",
+  "folder": null,
+  "type": "Item",
+  "_id": "4dvXHRbKYxzYaRmD",
+  "description": "",
+  "sort": 0,
+  "color": null,
+  "flags": {},
+  "_stats": {
+    "compendiumSource": null,
+    "duplicateSource": null,
+    "coreVersion": "12.330",
+    "systemId": "cyphersystem",
+    "systemVersion": "3.0.0",
+    "createdTime": 1723553503659,
+    "modifiedTime": 1723553503659,
+    "lastModifiedBy": "8a7UeBuE2Te4Qbf0"
+  },
+  "_key": "!folders!4dvXHRbKYxzYaRmD",
+  "img": null
+}

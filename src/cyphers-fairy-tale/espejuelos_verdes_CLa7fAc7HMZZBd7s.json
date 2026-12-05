@@ -1,0 +1,44 @@
+{
+  "name": "Espejuelos verdes",
+  "type": "cypher",
+  "img": "systems/cyphersystem/icons/items/cypher.svg",
+  "system": {
+    "version": 2,
+    "description": "<p><strong>Nivel:</strong> 1d6</p><p><strong>Aspecto:</strong> Un par de gafas con cristales de color verde brillante</p><p><strong>Efecto:</strong> Una vez activadas, protegen al portador de quedar ciego o ver afectada su visión de otra forma durante un día. El portador puede ver a través de ilusiones del nivel del Cypher o inferior y puede ver en la oscuridad como si fuera de día.</p>",
+    "archived": false,
+    "favorite": false,
+    "basic": {
+      "level": "1d6",
+      "type": [
+        2,
+        1
+      ],
+      "identified": true
+    },
+    "settings": {
+      "general": {
+        "nameUnidentified": ""
+      }
+    }
+  },
+  "effects": [],
+  "flags": {},
+  "_stats": {
+    "systemId": "cyphersystem",
+    "systemVersion": "3.0.0",
+    "coreVersion": "12.330",
+    "createdTime": 1685277968627,
+    "modifiedTime": 1723474150595,
+    "lastModifiedBy": "8a7UeBuE2Te4Qbf0",
+    "compendiumSource": null,
+    "duplicateSource": null
+  },
+  "_id": "CLa7fAc7HMZZBd7s",
+  "folder": null,
+  "sort": 0,
+  "ownership": {
+    "default": 0,
+    "yThCrv1jSfPXOC2U": 3
+  },
+  "_key": "!items!CLa7fAc7HMZZBd7s"
+}

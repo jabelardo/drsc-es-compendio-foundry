@@ -1,0 +1,173 @@
+{
+  "name": "Energía",
+  "img": "icons/svg/d20-grey.svg",
+  "description": "",
+  "results": [
+    {
+      "type": "pack",
+      "documentCollection": "drsc-es-compendio-foundry.equipment-post-apocalyptic",
+      "weight": 1,
+      "range": [
+        1,
+        1
+      ],
+      "drawn": false,
+      "text": "Generador (de gasolina)",
+      "documentId": "Xs2DmzBN8U7QHgO5",
+      "img": "systems/cyphersystem/icons/items/equipment.svg",
+      "_id": "ptHzLdaKOZdgrAvM",
+      "flags": {},
+      "_key": "!tables.results!j707cdxIRyoNLM1Q.ptHzLdaKOZdgrAvM"
+    },
+    {
+      "type": "pack",
+      "documentCollection": "drsc-es-compendio-foundry.equipment-post-apocalyptic",
+      "weight": 2,
+      "range": [
+        2,
+        3
+      ],
+      "drawn": false,
+      "text": "Pilas, paquete de 4, domésticas",
+      "documentId": "eRpczuvqSyvDATFo",
+      "img": "systems/cyphersystem/icons/items/equipment.svg",
+      "_id": "YJxiZ2UXvYYQnvPL",
+      "flags": {},
+      "_key": "!tables.results!j707cdxIRyoNLM1Q.YJxiZ2UXvYYQnvPL"
+    },
+    {
+      "type": "pack",
+      "documentCollection": "drsc-es-compendio-foundry.equipment-post-apocalyptic",
+      "weight": 1,
+      "range": [
+        4,
+        4
+      ],
+      "drawn": false,
+      "text": "Pilas, paquete de 4, domésticas (recargables)",
+      "documentId": "uzk6m20rBLWamTZP",
+      "img": "systems/cyphersystem/icons/items/equipment.svg",
+      "_id": "tgkRKq8anC7JPZPG",
+      "flags": {},
+      "_key": "!tables.results!j707cdxIRyoNLM1Q.tgkRKq8anC7JPZPG"
+    },
+    {
+      "type": "pack",
+      "documentCollection": "drsc-es-compendio-foundry.equipment-post-apocalyptic",
+      "weight": 1,
+      "range": [
+        5,
+        5
+      ],
+      "drawn": false,
+      "text": "Cargador de pilas doméstico",
+      "documentId": "wq2X5ssFTWXdSbRh",
+      "img": "systems/cyphersystem/icons/items/equipment.svg",
+      "_id": "Dclw1e8nChBiHPX8",
+      "flags": {},
+      "_key": "!tables.results!j707cdxIRyoNLM1Q.Dclw1e8nChBiHPX8"
+    },
+    {
+      "type": "pack",
+      "documentCollection": "drsc-es-compendio-foundry.equipment-post-apocalyptic",
+      "weight": 1,
+      "range": [
+        6,
+        6
+      ],
+      "drawn": false,
+      "text": "Batería de coche (12 V)",
+      "documentId": "InDU46HmkXeI0oNV",
+      "img": "systems/cyphersystem/icons/items/equipment.svg",
+      "_id": "lCiuWiP4C7WfzUtK",
+      "flags": {},
+      "_key": "!tables.results!j707cdxIRyoNLM1Q.lCiuWiP4C7WfzUtK"
+    },
+    {
+      "type": "pack",
+      "documentCollection": "drsc-es-compendio-foundry.equipment-post-apocalyptic",
+      "weight": 1,
+      "range": [
+        7,
+        7
+      ],
+      "drawn": false,
+      "text": "Estación de energía portátil (recargable)",
+      "documentId": "Jbv84dFT5mSdUoPG",
+      "img": "systems/cyphersystem/icons/items/equipment.svg",
+      "_id": "xITcL6M5Nt5FRMpN",
+      "flags": {},
+      "_key": "!tables.results!j707cdxIRyoNLM1Q.xITcL6M5Nt5FRMpN"
+    },
+    {
+      "type": "pack",
+      "documentCollection": "drsc-es-compendio-foundry.equipment-post-apocalyptic",
+      "weight": 1,
+      "range": [
+        8,
+        8
+      ],
+      "drawn": false,
+      "text": "Gasolina",
+      "documentId": "r1YlRlEdb9gsibfT",
+      "img": "systems/cyphersystem/icons/items/equipment.svg",
+      "_id": "9mEfs03kXu1U595H",
+      "flags": {},
+      "_key": "!tables.results!j707cdxIRyoNLM1Q.9mEfs03kXu1U595H"
+    },
+    {
+      "type": "pack",
+      "documentCollection": "drsc-es-compendio-foundry.equipment-post-apocalyptic",
+      "weight": 1,
+      "range": [
+        9,
+        9
+      ],
+      "drawn": false,
+      "text": "Paneles solares portátiles",
+      "documentId": "roKRpylnKr1jDc2y",
+      "img": "systems/cyphersystem/icons/items/equipment.svg",
+      "_id": "61ULh7ZILqmkRvIs",
+      "flags": {},
+      "_key": "!tables.results!j707cdxIRyoNLM1Q.61ULh7ZILqmkRvIs"
+    },
+    {
+      "type": "pack",
+      "documentCollection": "drsc-es-compendio-foundry.equipment-post-apocalyptic",
+      "weight": 1,
+      "range": [
+        10,
+        10
+      ],
+      "drawn": false,
+      "text": "Batería doméstica (a menudo conectada a placas solares)",
+      "documentId": "IYAHYNhECZWw9FTM",
+      "img": "systems/cyphersystem/icons/items/equipment.svg",
+      "_id": "rkRBUrK92xpcD61C",
+      "flags": {},
+      "_key": "!tables.results!j707cdxIRyoNLM1Q.rkRBUrK92xpcD61C"
+    }
+  ],
+  "replacement": true,
+  "displayRoll": true,
+  "folder": "the69YD0njIOc7cm",
+  "ownership": {
+    "default": 0,
+    "8a7UeBuE2Te4Qbf0": 3
+  },
+  "flags": {},
+  "_stats": {
+    "compendiumSource": null,
+    "duplicateSource": null,
+    "coreVersion": "12.330",
+    "systemId": "cyphersystem",
+    "systemVersion": "3.0.0",
+    "createdTime": 1723565164170,
+    "modifiedTime": 1723565249268,
+    "lastModifiedBy": "8a7UeBuE2Te4Qbf0"
+  },
+  "formula": "1d10",
+  "_id": "j707cdxIRyoNLM1Q",
+  "sort": 400000,
+  "_key": "!tables!j707cdxIRyoNLM1Q"
+}

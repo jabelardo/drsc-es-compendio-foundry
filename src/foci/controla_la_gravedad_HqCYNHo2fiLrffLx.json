@@ -1,0 +1,41 @@
+{
+  "name": "Controla la gravedad",
+  "_id": "HqCYNHo2fiLrffLx",
+  "folder": null,
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {},
+  "categories": [],
+  "_key": "!journal!HqCYNHo2fiLrffLx",
+  "pages": [
+    {
+      "name": "Controla la gravedad",
+      "type": "text",
+      "_id": "QW36vtEj0JL2ASmJ",
+      "sort": 0,
+      "title": {
+        "show": true,
+        "level": 1
+      },
+      "image": {},
+      "text": {
+        "format": 1,
+        "content": "<p>@focus</p><p>@UUID[Compendium.drsc-es-compendio-foundry.cypher-journals.JournalEntry.HU5p27cbP2MeMvJY.JournalEntryPage.U7j8RqJEV9spwK2x]{Controla la gravedad}</p><p>Puedes hacer oscilar la atracción de la propia gravedad.</p><p><strong>Opción de intercambio de tipo:</strong> @UUID[Compendium.drsc-es-compendio-foundry.abilities.Item.cwZIpP2FTLIVGhbm]{Apesarar}</p><p>@ability @Compendium[drsc-es-compendio-foundry.abilities.UCR0rx32kEsTcgnF] @tier 1</p><p>@ability @Compendium[drsc-es-compendio-foundry.abilities.QH3l6ojVnasZm5U8] @tier 2</p><p>Elige uno de:</p><p>@ability @Compendium[drsc-es-compendio-foundry.abilities.SHMGbt30RfePtyNE] @tier 3</p><p>@ability @Compendium[drsc-es-compendio-foundry.abilities.jbhcWHMiQQaR9ukO] @tier 3</p><p>@ability @Compendium[drsc-es-compendio-foundry.abilities.eJpNT3QObtYiDfXY] @tier 4</p><p>@ability @Compendium[drsc-es-compendio-foundry.abilities.abdAcwYE8L00VakL] @tier 5</p><p>Elige uno de:</p><p>@ability @Compendium[drsc-es-compendio-foundry.abilities.Cnvf8fv0EEKU3iSn] @tier 6</p><p>@ability @Compendium[drsc-es-compendio-foundry.abilities.tMOeiKWrhp5P5CCQ] @tier 6</p>",
+        "markdown": ""
+      },
+      "video": {
+        "controls": true,
+        "volume": 0.5
+      },
+      "src": null,
+      "system": {},
+      "ownership": {
+        "default": -1
+      },
+      "flags": {},
+      "_key": "!journal.pages!HqCYNHo2fiLrffLx.QW36vtEj0JL2ASmJ"
+    }
+  ]
+}

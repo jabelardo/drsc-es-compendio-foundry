@@ -1,0 +1,68 @@
+{
+  "name": "Modificar Cyphers",
+  "type": "ability",
+  "img": "systems/cyphersystem/icons/items/ability.svg",
+  "system": {
+    "version": 2,
+    "description": "<p>Puedes tomar dos Cyphers manifiestos cualesquiera e improvisar rápidamente un nuevo Cypher manifiesto del mismo nivel que el Cypher de nivel más bajo. Tú determinas la función del nuevo Cypher, pero debe ser el de un Cypher que hayas usado antes (pero no necesariamente uno que hayas construido). El nuevo Cypher es un Cypher temperamental, como los creados con @UUID[Compendium.drsc-es-compendio-foundry.abilities.Item.IFScf9sus35OaDlO]{Siempre trasteando}. Los dos Cypher originales se consumen en este proceso. Esta capacidad no funciona si una o más de los Cypher originales son Cypher temperamentales. Acción.</p>",
+    "archived": false,
+    "favorite": false,
+    "settings": {
+      "rollButton": {
+        "pool": "Pool",
+        "skill": "Practiced",
+        "assets": "0",
+        "effort1": "0",
+        "effort2": "0",
+        "effort3": "0",
+        "stepModifier": "eased",
+        "additionalSteps": 0,
+        "additionalCost": 0,
+        "damage": 0,
+        "damagePerLOE": 3,
+        "teen": "",
+        "bonus": 0,
+        "macroUuid": "",
+        "macroExecuteAsGM": false
+      },
+      "general": {
+        "sorting": "Ability",
+        "spellTier": "low",
+        "unmaskedForm": "Mask"
+      },
+      "linkedItems": {
+        "ability": "",
+        "attack": "",
+        "skill": ""
+      }
+    },
+    "basic": {
+      "cost": "0",
+      "pool": "Pool"
+    }
+  },
+  "effects": [],
+  "ownership": {
+    "default": 0,
+    "yThCrv1jSfPXOC2U": 3
+  },
+  "flags": {
+    "core": {
+      "sourceId": "Item.7dGIKuT83H6Ki50x"
+    }
+  },
+  "_stats": {
+    "systemId": "cyphersystem",
+    "systemVersion": "2.5.0",
+    "coreVersion": "12.328",
+    "createdTime": 1681932360373,
+    "modifiedTime": 1681934386194,
+    "lastModifiedBy": "yThCrv1jSfPXOC2U",
+    "compendiumSource": "Item.7dGIKuT83H6Ki50x",
+    "duplicateSource": null
+  },
+  "folder": null,
+  "sort": 0,
+  "_id": "pQIYBneMC9XttacO",
+  "_key": "!items!pQIYBneMC9XttacO"
+}

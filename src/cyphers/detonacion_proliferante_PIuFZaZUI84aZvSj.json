@@ -1,0 +1,59 @@
+{
+  "name": "Detonación (proliferante)",
+  "type": "cypher",
+  "img": "systems/cyphersystem/icons/items/cypher.svg",
+  "effects": [],
+  "folder": null,
+  "sort": 0,
+  "flags": {},
+  "_id": "PIuFZaZUI84aZvSj",
+  "system": {
+    "version": 2,
+    "description": "<p><strong>Nivel:</strong> 1d6 + 2</p><p><strong>Efecto:</strong> Proyecta un pequeño explosivo físico hasta una larga distancia que explota en un radio inmediato, cegando a todos los que se encuentran en él durante un minuto e infligiendo un daño igual al nivel del Cypher. El estallido genera 1d6 detonaciones adicionales; en la siguiente ronda, cada detonación adicional vuela a un punto aleatorio a corto alcance y explota en un radio inmediato. Tira un d100 para determinar el tipo de daño causado por todas las detonaciones:</p><table><thead></thead><tbody><tr><td>01-10</td><td>Disrupción celular (sólo daña la carne)</td></tr><tr><td>11-30</td><td>Corrosivo</td></tr><tr><td>31-40</td><td>Descarga eléctrica</td></tr><tr><td>41-50</td><td>Drenaje de calor (frío)</td></tr><tr><td>51-75</td><td>Fuego</td></tr><tr><td>76-00</td><td>Metralla</td></tr></tbody></table><blockquote><p>Todas las detonaciones dañinas infligen un mínimo de 2 puntos de daño a los que están en el radio, independientemente de las tiradas de ataque o defensa.</p></blockquote>",
+    "archived": false,
+    "favorite": false,
+    "basic": {
+      "level": "1d6 + 2",
+      "type": [
+        2,
+        0
+      ],
+      "identified": true
+    },
+    "settings": {
+      "general": {
+        "nameUnidentified": ""
+      }
+    },
+    "rollButton": {
+      "pool": "Pool",
+      "skill": "Practiced",
+      "assets": 0,
+      "effort1": 0,
+      "effort2": 0,
+      "effort3": 0,
+      "stepModifier": "eased",
+      "additionalSteps": 0,
+      "additionalCost": 0,
+      "damage": 0,
+      "damagePerLOE": 3,
+      "teen": "",
+      "bonus": 0
+    }
+  },
+  "ownership": {
+    "default": 0,
+    "k2TkElLx959B0lm5": 3
+  },
+  "_stats": {
+    "systemId": "cyphersystem",
+    "systemVersion": "3.0.0",
+    "coreVersion": "12.330",
+    "createdTime": null,
+    "modifiedTime": 1723472255360,
+    "lastModifiedBy": "8a7UeBuE2Te4Qbf0",
+    "compendiumSource": null,
+    "duplicateSource": null
+  },
+  "_key": "!items!PIuFZaZUI84aZvSj"
+}

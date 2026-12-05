@@ -1,0 +1,48 @@
+{
+  "name": "Controlar animal",
+  "type": "cypher",
+  "img": "systems/cyphersystem/icons/items/cypher.svg",
+  "system": {
+    "version": 2,
+    "description": "<p><strong>Nivel:</strong> 1d6 + 2</p><p><strong>Efecto:</strong> Para activar el Cypher, el usuario debe tener éxito en un ataque de Intelecto contra una bestia cuyo nivel no supere el nivel de el Cypher. Si tiene éxito, la bestia se calma inmediatamente. La bestia espera las órdenes del usuario y las cumple lo mejor que puede. El objetivo permanece esclavizado durante un número de horas igual al nivel de el Cypher menos el nivel del objetivo. (Si el resultado es 0, el objetivo es esclavizado por sólo un minuto). La bestia puede atacar o defenderse, un perro puede seguir un rastro o recuperar un objeto, un tejón puede cavar un hoyo, etc.</p><p>El Cypher no otorga al usuario ninguna habilidad especial para entender al objetivo o percibir a través de sus sentidos. Por ejemplo, el usuario puede ordenar a un águila que vuele por encima de un grupo de enemigos, pero el águila no puede describir lo que ve y el usuario no puede mirar a través de sus ojos.</p><p>\"Bestia\" en este sentido se refiere a criaturas de inteligencia de nivel animal y puede incluir criaturas mágicas no inteligentes como basiliscos, pegasos, etc.</p>",
+    "archived": false,
+    "favorite": false,
+    "basic": {
+      "level": "1d6+2",
+      "type": [
+        2,
+        1
+      ],
+      "identified": true
+    },
+    "settings": {
+      "general": {
+        "nameUnidentified": ""
+      }
+    }
+  },
+  "effects": [],
+  "flags": {
+    "core": {
+      "sourceId": "Item.maBLgVh0syYE86pC"
+    }
+  },
+  "_stats": {
+    "systemId": "cyphersystem",
+    "systemVersion": "3.0.0",
+    "coreVersion": "12.330",
+    "createdTime": 1676300184371,
+    "modifiedTime": 1723469490618,
+    "lastModifiedBy": "8a7UeBuE2Te4Qbf0",
+    "compendiumSource": "Item.maBLgVh0syYE86pC",
+    "duplicateSource": null
+  },
+  "_id": "uaY6Kl7NZONYYxZD",
+  "folder": null,
+  "sort": 0,
+  "ownership": {
+    "default": 0,
+    "yThCrv1jSfPXOC2U": 3
+  },
+  "_key": "!items!uaY6Kl7NZONYYxZD"
+}

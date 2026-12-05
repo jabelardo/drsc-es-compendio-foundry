@@ -1,0 +1,59 @@
+{
+  "_id": "88PKQNeHojZRVZLd",
+  "name": "Removedor de condición",
+  "type": "cypher",
+  "img": "systems/cyphersystem/icons/items/cypher.svg",
+  "effects": [],
+  "folder": null,
+  "sort": 0,
+  "flags": {},
+  "system": {
+    "version": 2,
+    "description": "<p><strong>Nivel:</strong> 1d6 + 3</p><p><strong>Efecto:</strong> Cura una ocurrencia de una condición de salud específica del nivel del Cypher o inferior. No previene la posibilidad de que se produzcan futuros casos de la misma condición. Tira un d20 para determinar qué cura.</p><table><thead></thead><tbody><tr><td>1</td><td>Adicción a una sustancia</td></tr><tr><td>2</td><td>Enfermedad autoinmune</td></tr><tr><td>3</td><td>Infección bacteriana</td></tr><tr><td>4</td><td>Mal aliento</td></tr><tr><td>5</td><td>Ampollas</td></tr><tr><td>6</td><td>Hinchazón</td></tr><tr><td>7</td><td>Cáncer</td></tr><tr><td>8</td><td>Labios agrietados</td></tr><tr><td>9</td><td>Flato</td></tr><tr><td>10</td><td>Resaca</td></tr><tr><td>11</td><td>Acidez estomacal</td></tr><tr><td>12</td><td>Hipo</td></tr><tr><td>13</td><td>Vellos encarnados</td></tr><tr><td>14</td><td>Insomnio</td></tr><tr><td>15</td><td>Problema articular</td></tr><tr><td>16</td><td>Calambre muscular</td></tr><tr><td>17</td><td>Espinillas</td></tr><tr><td>18</td><td>Psicosis</td></tr><tr><td>19</td><td>Cuello rígido</td></tr><tr><td>20</td><td>Infección vírica</td></tr></tbody></table>",
+    "archived": false,
+    "favorite": false,
+    "basic": {
+      "level": "1d6 + 3",
+      "type": [
+        1,
+        1
+      ],
+      "identified": true
+    },
+    "settings": {
+      "general": {
+        "nameUnidentified": ""
+      }
+    },
+    "rollButton": {
+      "pool": "Pool",
+      "skill": "Practiced",
+      "assets": 0,
+      "effort1": 0,
+      "effort2": 0,
+      "effort3": 0,
+      "stepModifier": "eased",
+      "additionalSteps": 0,
+      "additionalCost": 0,
+      "damage": 0,
+      "damagePerLOE": 3,
+      "teen": "",
+      "bonus": 0
+    }
+  },
+  "ownership": {
+    "default": 0,
+    "k2TkElLx959B0lm5": 3
+  },
+  "_stats": {
+    "systemId": "cyphersystem",
+    "systemVersion": "3.0.0",
+    "coreVersion": "12.330",
+    "createdTime": null,
+    "modifiedTime": 1723472149127,
+    "lastModifiedBy": "8a7UeBuE2Te4Qbf0",
+    "compendiumSource": null,
+    "duplicateSource": null
+  },
+  "_key": "!items!88PKQNeHojZRVZLd"
+}

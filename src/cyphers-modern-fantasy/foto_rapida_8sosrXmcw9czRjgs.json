@@ -1,0 +1,45 @@
+{
+  "type": "cypher",
+  "name": "Foto rápida",
+  "img": "systems/cyphersystem/icons/items/cypher.svg",
+  "system": {
+    "version": 2,
+    "description": "<p><strong>Nivel:</strong> 1d6 + 2</p><p><strong>Aspecto:</strong> App, bolígrafo, piedra con un agujero</p><p><strong>Efecto:</strong> Permite al usuario tomar una imagen rápida de cualquier cosa a la que apunte con él. La imagen se queda perfectamente grabada en su mente durante las 24 horas siguientes. Tocando un dispositivo adecuado, puede descargar la imagen, imprimirla o alterarla digitalmente. Al cabo de 24 horas, todas las versiones de la imagen, incluida la que tiene en la cabeza, desaparecen.</p>",
+    "archived": false,
+    "favorite": false,
+    "basic": {
+      "level": "1d6 + 2",
+      "type": [
+        2,
+        1
+      ],
+      "identified": true
+    },
+    "settings": {
+      "general": {
+        "nameUnidentified": ""
+      }
+    }
+  },
+  "effects": [],
+  "folder": null,
+  "flags": {},
+  "_stats": {
+    "compendiumSource": null,
+    "duplicateSource": null,
+    "coreVersion": "12.331",
+    "systemId": "cyphersystem",
+    "systemVersion": "3.1.1",
+    "createdTime": 1728664733345,
+    "modifiedTime": 1728665583881,
+    "lastModifiedBy": "8a7UeBuE2Te4Qbf0"
+  },
+  "_id": "8sosrXmcw9czRjgs",
+  "sort": 1000000,
+  "ownership": {
+    "default": 0,
+    "Y5l4os2gH4UB8COB": 3,
+    "8a7UeBuE2Te4Qbf0": 3
+  },
+  "_key": "!items!8sosrXmcw9czRjgs"
+}

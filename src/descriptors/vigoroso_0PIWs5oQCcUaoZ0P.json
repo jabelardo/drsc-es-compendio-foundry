@@ -1,0 +1,41 @@
+{
+  "name": "Vigoroso",
+  "_id": "0PIWs5oQCcUaoZ0P",
+  "folder": null,
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {},
+  "categories": [],
+  "_key": "!journal!0PIWs5oQCcUaoZ0P",
+  "pages": [
+    {
+      "name": "Vigoroso",
+      "type": "text",
+      "_id": "BeZEAmuQawbtwAZj",
+      "sort": 0,
+      "title": {
+        "show": true,
+        "level": 1
+      },
+      "image": {},
+      "text": {
+        "format": 1,
+        "content": "<p>@descriptor</p><p>@UUID[Compendium.drsc-es-compendio-foundry.cypher-journals.JournalEntry.6Ql7mKUBM7evgCNf.JournalEntryPage.eBs07C9Eswakf9nP]{Vigoroso}</p><p>Tu cuerpo está hecho para resistir. Ya sea apurando tragos fuertes mientras te sostienes de una barra en tu antro favorito o intercambiando golpes con un matón en un callejón, tu sigues adelante, encogiéndote de hombros ante heridas y lesiones que podrían enlentecer o incapacitar a una persona menos resistente. Ni el hambre ni la sed, ni la piel herida ni los huesos rotos pueden detenerte. Te limitas a aguantar el dolor y continuar.</p><p>Por muy sano y en forma que estés, los signos del desgaste se notan en las innumerables cicatrices que cruzan tu cuerpo, tu nariz tres veces rota, tus orejas de coliflor y cualquier otra desfiguración que llevas con orgullo.</p><p>Obtienes las siguientes características:</p><ul><li><p><strong>Poderoso:</strong> +4 a tu Reserva de Vigor.</p></li><li><p><strong>Curación rápida:</strong> Reduces a la mitad el tiempo que tardas en hacer una Tirada de Recuperación (mínimo una acción).</p></li><li><p><strong>Casi imparable:</strong> Mientras estás lesionado en el @UUID[Compendium.drsc-es-compendio-foundry.cypher-journals.JournalEntry.mgiS3RdzS6b5sIPJ.JournalEntryPage.Bp8D4zn2J0CsrqaP#registro-de-dano]{Registro de Daño} funcionas como si estuvieras ileso. Mientras estás incapacitado, funcionas como si estuvieras lesionado. En otras palabras, no sufres los efectos de estar lesionado hasta que quedas incapacitado, y nunca sufres los efectos de estar incapacitado. Sigues muriendo si todas tus Reservas de atributo son 0.</p></li><li><p><strong>Habilidad:</strong> Eres competente en acciones de Defensa por Vigor.</p></li><li><p><strong>Incapacidad:</strong> Su cuerpo grande y fuerte es lento para reaccionar. Cualquier tarea que implique iniciativa se ve obstaculizada.</p></li><li><p><strong>Pesado:</strong> Cuando aplicas Esfuerzo al hacer una tirada de Velocidad, debes gastar 1 punto extra de tu Reserva de Velocidad.</p></li><li><p><strong>Vínculo con la aventura inicial:</strong> De la siguiente lista, elige cómo te involucraste en la primera aventura.</p></li></ul><ol><li>Los PJs te reclutaron tras conocer tu reputación de superviviente.</li><li>Te has unido a los PJs porque quieres o necesitas el dinero.</li><li>Los PJs te ofrecieron un reto igual a tu poder físico.</li><li>Crees que la única manera de que los PJs tengan éxito es que tú estés a su lado para protegerlos.</li></ol><p>@might +4</p>",
+        "markdown": ""
+      },
+      "video": {
+        "controls": true,
+        "volume": 0.5
+      },
+      "src": null,
+      "system": {},
+      "ownership": {
+        "default": -1
+      },
+      "flags": {},
+      "_key": "!journal.pages!0PIWs5oQCcUaoZ0P.BeZEAmuQawbtwAZj"
+    }
+  ]
+}

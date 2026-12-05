@@ -1,0 +1,45 @@
+{
+  "type": "cypher",
+  "name": "Colega de la bebida",
+  "img": "systems/cyphersystem/icons/items/cypher.svg",
+  "system": {
+    "version": 2,
+    "description": "<p><strong>Nivel:</strong> 1d6</p><p><strong>Aspecto:</strong> App, taza, amuleto</p><p><strong>Efecto:</strong> El usuario elige a alguien que conoce, y esa persona recibirá su bebida mañanera favorita junto a la cama en el momento exacto en que esté lista para tomarla. El usuario no necesita saber cuál es la bebida favorita de esa persona, dónde está ni cuándo la querrá: la magia se encarga de todo.</p>",
+    "archived": false,
+    "favorite": false,
+    "basic": {
+      "level": "1d6",
+      "type": [
+        2,
+        1
+      ],
+      "identified": true
+    },
+    "settings": {
+      "general": {
+        "nameUnidentified": ""
+      }
+    }
+  },
+  "effects": [],
+  "folder": null,
+  "flags": {},
+  "_stats": {
+    "compendiumSource": null,
+    "duplicateSource": null,
+    "coreVersion": "12.331",
+    "systemId": "cyphersystem",
+    "systemVersion": "3.1.1",
+    "createdTime": 1728664733345,
+    "modifiedTime": 1728665324265,
+    "lastModifiedBy": "8a7UeBuE2Te4Qbf0"
+  },
+  "_id": "IiO6FLpN5QgHNm0D",
+  "sort": 5400000,
+  "ownership": {
+    "default": 0,
+    "Y5l4os2gH4UB8COB": 3,
+    "8a7UeBuE2Te4Qbf0": 3
+  },
+  "_key": "!items!IiO6FLpN5QgHNm0D"
+}

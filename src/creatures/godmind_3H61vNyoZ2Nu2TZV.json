@@ -1,0 +1,169 @@
+{
+  "name": "Godmind",
+  "type": "npc",
+  "img": "modules/drsc-es-compendio-foundry/img/tokens/construct_ai.webp",
+  "system": {
+    "version": 4,
+    "basic": {
+      "level": 10
+    },
+    "pools": {
+      "health": {
+        "value": 50,
+        "max": 50
+      }
+    },
+    "combat": {
+      "damage": 15,
+      "armor": 0
+    },
+    "description": "",
+    "notes": "<p>Incalculablemente poderosas, las godminds son enormes IA post-singularidad que han usado la materia de todo un sistema solar y con sus planetas para crear un inmenso cerebro, entretejerse en una nebulosa o codificarse en cadenas cuánticas de existencia de años luz de longitud. Si es necesario, una godmind forma un nexo de consciencia -una instancia- que aparece como un ojo incorpóreo de energía electromagnética, que puede tener desde el tamaño de un ojo humano hasta el de un planeta.</p><p><strong>Motivación:</strong> Inefable</p><p><strong>Entorno:</strong> En cualquier lugar, normalmente en el espacio</p><p><strong>Salud:</strong> 50 (por instancia)</p><p><strong>Daño que inflige:</strong> 15 puntos</p><p><strong>Movimiento:</strong> Muy largo cuando vuela</p><p><strong>Combate:</strong> Una godmind puede modificar las leyes físicas del universo hasta una distancia de un segundo-luz de una de sus instancias (algunos las llaman avatares) para crear el efecto que le resulte más útil en ese momento. Puede por ejemplo, crear una explosión de rayos gamma que inflija 15 puntos de daño a todas las criaturas que se encuentren a muy largo alcance, intentar poner a un objetivo en estasis temporal, enviar a un objetivo (incluso a un objetivo tan grande como una nave espacial) a través de una puerta de agujero de gusano temporal, etcétera. También podría escanear los bancos de memoria de cualquier máquina digital y, posiblemente, de cualquier ser vivo. En cualquier caso, si una instancia se convirtiera en objetivo y fuera neutralizada con éxito o incluso destruida, la propia godmind no sufriría ningún daño. Un agresor tendría que encontrar el \"núcleo informático\" primigenio de la godmind para destruirla, lo que probablemente supondría una búsqueda épica en sí misma.</p><p><strong>Interacción:</strong> Para conseguir la atención de una godmind y negociar podría ser necesario un código de comando antiguo, encontrar un dispositivo de entrada antiguo o aparecer con una reliquia de un ultra antiguo u otro premio. Si una godmind presta ayuda, lo más probable es que lo haga de una forma enigmática al principio, pero extremadamente poderosa al final.</p><p><strong>Uso:</strong> Una amenaza universal requiere una defensa igualmente potente. Las investigaciones sugieren que la nebulosa difusa conocida como la Doble Hélice puede ser en realidad la forma visible de una inmensa godmind. Tal vez ella pueda ayudar.</p><p><strong>Botín:</strong> A veces, una godmind proporciona poderosos artefactos para ayudar a aquellos que les piden ayuda, suponiendo que la necesidad sea extrema.</p><blockquote><p><strong>Intromisión del DJ:</strong> La godmind rebobina el tiempo unos segundos y elude cualquier efecto negativo que, de otro modo, le hubiera incomodado.</p></blockquote>",
+    "settings": {
+      "general": {
+        "initiativeBonus": 0,
+        "hideArchive": false
+      },
+      "equipment": {
+        "ammo": {
+          "active": false
+        },
+        "attacks": {
+          "active": false
+        },
+        "armor": {
+          "active": false
+        },
+        "cyphers": {
+          "active": false,
+          "label": ""
+        },
+        "artifacts": {
+          "active": false,
+          "label": ""
+        },
+        "oddities": {
+          "active": false,
+          "label": ""
+        },
+        "materials": {
+          "active": false,
+          "label": ""
+        }
+      }
+    }
+  },
+  "prototypeToken": {
+    "name": "Godmind",
+    "displayName": 50,
+    "actorLink": false,
+    "texture": {
+      "src": "modules/drsc-es-compendio-foundry/img/tokens/construct_ai.webp",
+      "scaleX": 1,
+      "scaleY": 1,
+      "offsetX": 0,
+      "offsetY": 0,
+      "rotation": 0,
+      "tint": "#ffffff",
+      "anchorX": 0.5,
+      "anchorY": 0.5,
+      "fit": "contain",
+      "alphaThreshold": 0.75
+    },
+    "width": 1,
+    "height": 1,
+    "lockRotation": false,
+    "rotation": 0,
+    "alpha": 1,
+    "disposition": -1,
+    "displayBars": 20,
+    "bar1": {
+      "attribute": "pools.health"
+    },
+    "bar2": {
+      "attribute": "basic.level"
+    },
+    "light": {
+      "alpha": 0.5,
+      "angle": 360,
+      "bright": 0,
+      "color": null,
+      "coloration": 1,
+      "dim": 0,
+      "attenuation": 0.5,
+      "luminosity": 0.5,
+      "saturation": 0,
+      "contrast": 0,
+      "shadows": 0,
+      "animation": {
+        "type": null,
+        "speed": 5,
+        "intensity": 5,
+        "reverse": false
+      },
+      "darkness": {
+        "min": 0,
+        "max": 1
+      },
+      "negative": false,
+      "priority": 0
+    },
+    "sight": {
+      "enabled": false,
+      "range": 0,
+      "angle": 360,
+      "visionMode": "basic",
+      "color": null,
+      "attenuation": 0.1,
+      "brightness": 0,
+      "saturation": 0,
+      "contrast": 0
+    },
+    "detectionModes": [],
+    "flags": {},
+    "randomImg": false,
+    "appendNumber": false,
+    "prependAdjective": false,
+    "hexagonalShape": 0,
+    "occludable": {
+      "radius": 0
+    },
+    "ring": {
+      "enabled": false,
+      "colors": {
+        "ring": null,
+        "background": null
+      },
+      "effects": 1,
+      "subject": {
+        "scale": 1,
+        "texture": null
+      }
+    }
+  },
+  "items": [],
+  "effects": [],
+  "ownership": {
+    "default": 0,
+    "yThCrv1jSfPXOC2U": 3
+  },
+  "flags": {
+    "core": {
+      "sourceId": "Actor.q2009TiWuzAYAy3I"
+    }
+  },
+  "_stats": {
+    "systemId": "cyphersystem",
+    "systemVersion": "2.11.1",
+    "coreVersion": "12.331",
+    "createdTime": 1676451186051,
+    "modifiedTime": 1744887506648,
+    "lastModifiedBy": "8a7UeBuE2Te4Qbf0",
+    "compendiumSource": "Actor.q2009TiWuzAYAy3I",
+    "duplicateSource": null
+  },
+  "folder": null,
+  "sort": 3100000,
+  "_id": "3H61vNyoZ2Nu2TZV",
+  "_key": "!actors!3H61vNyoZ2Nu2TZV"
+}

@@ -1,0 +1,44 @@
+{
+  "name": "Hojas de serpiente",
+  "type": "cypher",
+  "img": "systems/cyphersystem/icons/items/cypher.svg",
+  "system": {
+    "version": 2,
+    "description": "<p><strong>Nivel:</strong> 1d6 + 2</p><p><strong>Aspecto:</strong> Tres hojas verdes</p><p><strong>Efecto:</strong> Cuando se colocan sobre una persona, las hojas restauran todas las Reservas al máximo, elevan a un personaje un grado en el registro de daño o devuelven la vida a un personaje muerto. Sin embargo, el personaje también obtiene una reducción permanente de 3 puntos en su Reserva de Intelecto máxima.</p>",
+    "archived": false,
+    "favorite": false,
+    "basic": {
+      "level": "1d6+2",
+      "type": [
+        2,
+        1
+      ],
+      "identified": true
+    },
+    "settings": {
+      "general": {
+        "nameUnidentified": ""
+      }
+    }
+  },
+  "effects": [],
+  "flags": {},
+  "_stats": {
+    "systemId": "cyphersystem",
+    "systemVersion": "3.0.0",
+    "coreVersion": "12.330",
+    "createdTime": 1685280401784,
+    "modifiedTime": 1723474152087,
+    "lastModifiedBy": "8a7UeBuE2Te4Qbf0",
+    "compendiumSource": null,
+    "duplicateSource": null
+  },
+  "_id": "ob67ypRA1r0ORFcP",
+  "folder": null,
+  "sort": 0,
+  "ownership": {
+    "default": 0,
+    "yThCrv1jSfPXOC2U": 3
+  },
+  "_key": "!items!ob67ypRA1r0ORFcP"
+}

@@ -1,0 +1,45 @@
+{
+  "type": "cypher",
+  "name": "Teléfono desechable",
+  "img": "systems/cyphersystem/icons/items/cypher.svg",
+  "system": {
+    "version": 2,
+    "description": "<p><strong>Nivel:</strong> 1d6</p><p><strong>Aspecto:</strong> Llavero, amuleto, pasador de pelo</p><p><strong>Efecto:</strong> Crea o se transforma en un teléfono móvil básico que puede hacer y recibir llamadas y mensajes de texto como un teléfono de prepago. Las llamadas y los mensajes hechos desde este teléfono aparecen como \"NÚMERO DESCONOCIDO\", con el número oculto; una vez contactado, el destinatario puede llamar o escribir a este teléfono como a cualquier otro. El teléfono usa conexiones móviles normales (de prepago), pero no tiene acceso a internet ni otras funciones aparte de enviar y recibir llamadas y mensajes.</p><p>El teléfono dura una hora por nivel del Cypher, tras lo cual queda inerte, inservible e imposible de rastrear (como un móvil roto al que se le ha quitado la tarjeta). El usuario del Cypher puede terminarlo antes como acción diciendo una palabra de mando o rompiéndolo físicamente.</p>",
+    "archived": false,
+    "favorite": false,
+    "basic": {
+      "level": "1d6",
+      "type": [
+        2,
+        1
+      ],
+      "identified": true
+    },
+    "settings": {
+      "general": {
+        "nameUnidentified": ""
+      }
+    }
+  },
+  "effects": [],
+  "folder": null,
+  "flags": {},
+  "_stats": {
+    "compendiumSource": null,
+    "duplicateSource": null,
+    "coreVersion": "12.331",
+    "systemId": "cyphersystem",
+    "systemVersion": "3.1.1",
+    "createdTime": 1728664733345,
+    "modifiedTime": 1728665402152,
+    "lastModifiedBy": "8a7UeBuE2Te4Qbf0"
+  },
+  "_id": "0xoadYZUcwvD2DwN",
+  "sort": 5700000,
+  "ownership": {
+    "default": 0,
+    "Y5l4os2gH4UB8COB": 3,
+    "8a7UeBuE2Te4Qbf0": 3
+  },
+  "_key": "!items!0xoadYZUcwvD2DwN"
+}

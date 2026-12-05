@@ -1,0 +1,63 @@
+{
+  "_id": "OkKNmMvLFwHxUv2r",
+  "name": "Intervención divina",
+  "type": "ability",
+  "img": "systems/cyphersystem/icons/items/ability.svg",
+  "effects": [],
+  "folder": null,
+  "sort": 0,
+  "flags": {
+    "core": {
+      "sourceId": "Compendium.drsc-es-compendio-foundry.abilities.OkKNmMvLFwHxUv2r"
+    }
+  },
+  "system": {
+    "version": 2,
+    "description": "<p>Pides a una divinidad que intervenga en tu favor, usualmente contra una criatura a largo alcance, cambiando el curso de su vida en una pequeña medida introduciendo un efecto especial mayor sobre ella. Este efecto es similar a lo que ocurre cuando sacas un 20 natural en un ataque. Si quieres intentar un efecto aún mayor, y si el DJ lo permite, puedes intentar una intervención divina cuyo efecto se asemeja a una intromisión del DJ sobre sus jugadores. En este caso, la @UUID[Compendium.drsc-es-compendio-foundry.abilities.Item.OkKNmMvLFwHxUv2r]{Intervención divina} también cuesta 4 PX, el efecto puede no funcionar exactamente como esperas, y no puedes hacer otra petición de intervención divina durante una semana. Acción.</p>",
+    "archived": false,
+    "favorite": false,
+    "settings": {
+      "rollButton": {
+        "pool": "Pool",
+        "skill": "Practiced",
+        "assets": "0",
+        "effort1": "0",
+        "effort2": "0",
+        "effort3": "0",
+        "stepModifier": "eased",
+        "additionalSteps": 0,
+        "additionalCost": 0,
+        "damage": 0,
+        "damagePerLOE": 3,
+        "teen": "",
+        "bonus": 0,
+        "macroUuid": "",
+        "macroExecuteAsGM": false
+      },
+      "general": {
+        "sorting": "Ability",
+        "spellTier": "low",
+        "unmaskedForm": "Mask"
+      }
+    },
+    "basic": {
+      "cost": "2*",
+      "pool": "Intellect"
+    }
+  },
+  "ownership": {
+    "default": 0,
+    "k2TkElLx959B0lm5": 3
+  },
+  "_stats": {
+    "systemId": "cyphersystem",
+    "systemVersion": "2.13.1",
+    "coreVersion": "12.328",
+    "createdTime": null,
+    "modifiedTime": 1716046547925,
+    "lastModifiedBy": "8a7UeBuE2Te4Qbf0",
+    "compendiumSource": "Compendium.drsc-es-compendio-foundry.abilities.OkKNmMvLFwHxUv2r",
+    "duplicateSource": null
+  },
+  "_key": "!items!OkKNmMvLFwHxUv2r"
+}

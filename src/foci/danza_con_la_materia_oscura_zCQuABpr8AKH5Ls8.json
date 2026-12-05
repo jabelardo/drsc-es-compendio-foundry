@@ -1,0 +1,41 @@
+{
+  "name": "Danza con la materia oscura",
+  "_id": "zCQuABpr8AKH5Ls8",
+  "folder": null,
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {},
+  "categories": [],
+  "_key": "!journal!zCQuABpr8AKH5Ls8",
+  "pages": [
+    {
+      "name": "Danza con la materia oscura",
+      "type": "text",
+      "_id": "Y76PpS2Yv2avNP8A",
+      "sort": 0,
+      "title": {
+        "show": true,
+        "level": 1
+      },
+      "image": {},
+      "text": {
+        "format": 1,
+        "content": "<p>@focus</p><p>@UUID[Compendium.drsc-es-compendio-foundry.cypher-journals.JournalEntry.HU5p27cbP2MeMvJY.JournalEntryPage.PbUA2W245UcqNyTg]{Danza con la materia oscura}</p><p>Puedes manipular la sombra y la materia \"oscura\".</p><p>@ability @Compendium[drsc-es-compendio-foundry.abilities.7aCeBDGZqu8A9hMQ] @tier 1</p><p>@ability @Compendium[drsc-es-compendio-foundry.abilities.VWehoqF0N6s0WMLK] @tier 2</p><p>Elige uno de:</p><p>@ability @Compendium[drsc-es-compendio-foundry.abilities.XYbtbbVKFYmDfmjO] @tier 3</p><p>@ability @Compendium[drsc-es-compendio-foundry.abilities.MqGMnSIkHK4rOFSm] @tier 3</p><p>@ability @Compendium[drsc-es-compendio-foundry.abilities.yB4tnpDNVSOxgruq] @tier 4</p><p>@ability @Compendium[drsc-es-compendio-foundry.abilities.b44vvK2YjdSeYPJc] @tier 5</p><p>Elige uno de:</p><p>@ability @Compendium[drsc-es-compendio-foundry.abilities.JUn27j5YI3dRh2jJ] @tier 6</p><p>@ability @Compendium[drsc-es-compendio-foundry.abilities.apQwshUTjCQPym8A] @tier 6</p>",
+        "markdown": ""
+      },
+      "video": {
+        "controls": true,
+        "volume": 0.5
+      },
+      "src": null,
+      "system": {},
+      "ownership": {
+        "default": -1
+      },
+      "flags": {},
+      "_key": "!journal.pages!zCQuABpr8AKH5Ls8.Y76PpS2Yv2avNP8A"
+    }
+  ]
+}

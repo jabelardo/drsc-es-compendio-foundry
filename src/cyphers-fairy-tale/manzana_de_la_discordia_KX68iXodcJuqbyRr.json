@@ -1,0 +1,44 @@
+{
+  "name": "Manzana de la discordia",
+  "type": "cypher",
+  "img": "systems/cyphersystem/icons/items/cypher.svg",
+  "system": {
+    "version": 2,
+    "description": "<p><strong>Nivel:</strong> 1d6 + 1</p><p><strong>Aspecto:</strong> Hermosa manzana dorada que llama la atención de todos los que la ven</p><p><strong>Efecto:</strong> Cuando se lanza a gran distancia, afecta a todos los enemigos que se encuentren a corto alcance de la manzana, provocando que intenten cogerla para sí. Los enemigos pasan sus dos acciones siguientes sin hacer nada más que luchar entre ellos por la posesión de la manzana.</p>",
+    "archived": false,
+    "favorite": false,
+    "basic": {
+      "level": "1d6+1",
+      "type": [
+        2,
+        1
+      ],
+      "identified": true
+    },
+    "settings": {
+      "general": {
+        "nameUnidentified": ""
+      }
+    }
+  },
+  "effects": [],
+  "flags": {},
+  "_stats": {
+    "systemId": "cyphersystem",
+    "systemVersion": "3.0.0",
+    "coreVersion": "12.330",
+    "createdTime": 1685275810885,
+    "modifiedTime": 1723474150847,
+    "lastModifiedBy": "8a7UeBuE2Te4Qbf0",
+    "compendiumSource": null,
+    "duplicateSource": null
+  },
+  "_id": "KX68iXodcJuqbyRr",
+  "folder": null,
+  "sort": 0,
+  "ownership": {
+    "default": 0,
+    "yThCrv1jSfPXOC2U": 3
+  },
+  "_key": "!items!KX68iXodcJuqbyRr"
+}

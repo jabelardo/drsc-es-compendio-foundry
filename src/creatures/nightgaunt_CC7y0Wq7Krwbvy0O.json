@@ -1,0 +1,165 @@
+{
+  "name": "Nightgaunt",
+  "type": "npc",
+  "img": "modules/drsc-es-compendio-foundry/img/tokens/aberration.webp",
+  "system": {
+    "version": 4,
+    "basic": {
+      "level": 3
+    },
+    "pools": {
+      "health": {
+        "value": 9,
+        "max": 9
+      }
+    },
+    "combat": {
+      "damage": 4,
+      "armor": 1
+    },
+    "description": "",
+    "notes": "<p>Las manos y los pies de un nightgaunt no tienen dedos oponibles. Todos sus dedos pueden agarrar con una fuerza firme pero desagradable. Los nightgaunts hambrientos caen en picado en medio de la noche, atrapan a su presa y vuelan hacia la oscuridad. Las criaturas a veces \"trabajan\" para otros organismos, aunque a menudo sus objetivos son oscuros.</p><p><strong>Motivación:</strong> Incognoscible</p><p><strong>Entorno:</strong> Cualquier lugar oscuro, normalmente en grupos de cuatro a siete</p><p><strong>Salud:</strong> 9</p><p><strong>Daño que inflige:</strong> 4 puntos</p><p><strong>Armadura:</strong> 1</p><p><strong>Movimiento:</strong> Inmediato; largo al volar (corto al volar con una víctima)</p><p><strong>Ajustes:</strong> Nivel 4 para percepción y Defensa por Velocidad; nivel 7 para sigilo</p><p><strong>Combate:</strong> Un Nightgaunt puede atacar con su cola de púas. Para atrapar a un enemigo, se lanza en picado por el aire justo desde fuera del corto alcance. Cuando lo hace, se desplaza 30 m [100 pies] en una ronda e intenta agarrar a una víctima cerca del punto medio de su movimiento. Un objetivo que falle una tirada de Defensa por Velocidad (y que no sea más del doble de grande que el nightgaunt) es arrastrado por las garras deshuesadas de la criatura y elevado, encontrándose a sí mismo suspendido a una altura de 15 m [50 pies].</p><p>El Nightgaunt cosquillea automáticamente a sus víctimas con su cola espinosa. Esta sutil forma de tortura obstaculiza todas las acciones de la víctima en dos grados.</p><p><strong>Interacción:</strong> Los Nightgaunts nunca hablan e ignoran a cualquiera que intente interactuar con ellos, ya sea en forma de órdenes, súplicas o ruegos frenéticos. Así son los Nightgaunts.</p><p><strong>Uso:</strong> Alguien que guarda rencor a uno o más de los PJs descubre un tomo de hechizos e invoca una bandada de bestias nocturnas, que parten en busca de su presa.</p><p><strong>Botín:</strong> Uno de cada tres Nightguant tiene un souvenir valioso de una víctima pasada, que puede ser un reloj caro, un anillo, un amuleto, o a veces un Cypher.</p><blockquote><p><strong>Intromisión del DJ:</strong> El personaje es asustado por el Nightgaunt y corre el riesgo de sufrir demencia temporal. Si falla una tirada de Defensa por Intelecto, el personaje grita y se desmaya (o, a elección del DJ, balbucea, babea, ríe, etc). El personaje puede intentar una nueva tirada de Defensa por Intelecto cada ronda para volver a la normalidad.</p></blockquote>",
+    "settings": {
+      "general": {
+        "initiativeBonus": 0,
+        "hideArchive": false
+      },
+      "equipment": {
+        "ammo": {
+          "active": false
+        },
+        "attacks": {
+          "active": false
+        },
+        "armor": {
+          "active": false
+        },
+        "cyphers": {
+          "active": false,
+          "label": ""
+        },
+        "artifacts": {
+          "active": false,
+          "label": ""
+        },
+        "oddities": {
+          "active": false,
+          "label": ""
+        },
+        "materials": {
+          "active": false,
+          "label": ""
+        }
+      }
+    }
+  },
+  "prototypeToken": {
+    "name": "Nightgaunt",
+    "displayName": 50,
+    "actorLink": false,
+    "texture": {
+      "src": "modules/drsc-es-compendio-foundry/img/tokens/aberration.webp",
+      "scaleX": 1,
+      "scaleY": 1,
+      "offsetX": 0,
+      "offsetY": 0,
+      "rotation": 0,
+      "tint": "#ffffff",
+      "anchorX": 0.5,
+      "anchorY": 0.5,
+      "fit": "contain",
+      "alphaThreshold": 0.75
+    },
+    "width": 1,
+    "height": 1,
+    "lockRotation": false,
+    "rotation": 0,
+    "alpha": 1,
+    "disposition": -1,
+    "displayBars": 20,
+    "bar1": {
+      "attribute": "pools.health"
+    },
+    "bar2": {
+      "attribute": "basic.level"
+    },
+    "light": {
+      "alpha": 0.5,
+      "angle": 360,
+      "bright": 0,
+      "color": null,
+      "coloration": 1,
+      "dim": 0,
+      "attenuation": 0.5,
+      "luminosity": 0.5,
+      "saturation": 0,
+      "contrast": 0,
+      "shadows": 0,
+      "animation": {
+        "type": null,
+        "speed": 5,
+        "intensity": 5,
+        "reverse": false
+      },
+      "darkness": {
+        "min": 0,
+        "max": 1
+      },
+      "negative": false,
+      "priority": 0
+    },
+    "sight": {
+      "enabled": false,
+      "range": 0,
+      "angle": 360,
+      "visionMode": "basic",
+      "color": null,
+      "attenuation": 0.1,
+      "brightness": 0,
+      "saturation": 0,
+      "contrast": 0
+    },
+    "detectionModes": [],
+    "flags": {},
+    "randomImg": false,
+    "appendNumber": false,
+    "prependAdjective": false,
+    "hexagonalShape": 0,
+    "occludable": {
+      "radius": 0
+    },
+    "ring": {
+      "enabled": false,
+      "colors": {
+        "ring": null,
+        "background": null
+      },
+      "effects": 1,
+      "subject": {
+        "scale": 1,
+        "texture": null
+      }
+    }
+  },
+  "items": [],
+  "effects": [],
+  "flags": {},
+  "_stats": {
+    "systemId": "cyphersystem",
+    "systemVersion": "2.11.1",
+    "coreVersion": "12.331",
+    "createdTime": 1683059652469,
+    "modifiedTime": 1744893204225,
+    "lastModifiedBy": "8a7UeBuE2Te4Qbf0",
+    "compendiumSource": null,
+    "duplicateSource": null
+  },
+  "_id": "CC7y0Wq7Krwbvy0O",
+  "folder": null,
+  "sort": 5800000,
+  "ownership": {
+    "default": 0,
+    "yThCrv1jSfPXOC2U": 3
+  },
+  "_key": "!actors!CC7y0Wq7Krwbvy0O"
+}

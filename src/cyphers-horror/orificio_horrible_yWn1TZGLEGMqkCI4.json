@@ -1,0 +1,44 @@
+{
+  "name": "Orificio horrible",
+  "type": "cypher",
+  "img": "systems/cyphersystem/icons/items/cypher.svg",
+  "system": {
+    "version": 2,
+    "description": "<p><strong>Nivel:</strong> 1d6 + 3</p><p><strong>Aspecto:</strong> Dispositivo, inyección o píldora</p><p><strong>Efecto:</strong> El cuerpo del usuario hace crecer rápidamente un extraño orificio en su torso, lo suficientemente grande como para que quepa un puño humano pero lo suficientemente flexible como para contener un disco compacto o una cinta de videocasete. Un Cypher contenido en el orificio no cuenta para el límite de Cyphers del usuario. Como acción, el usuario puede hacer que el orificio aparezca o desaparezca (cuando el orificio no está presente, todo lo que contiene es inaccesible salvo mediante cirugía). El orificio permanece durante una hora por nivel de Cypher, tras lo cual expulsa su contenido y desaparece.</p><p>Alguien que entienda perfectamente cómo funciona un Cypher de orificio horrible podría ser capaz de programar al usuario con nuevos recuerdos o controlar su mente insertando dispositivos de datos en el orificio.</p>",
+    "archived": false,
+    "favorite": false,
+    "basic": {
+      "level": "1d6+3",
+      "type": [
+        2,
+        1
+      ],
+      "identified": true
+    },
+    "settings": {
+      "general": {
+        "nameUnidentified": ""
+      }
+    }
+  },
+  "effects": [],
+  "flags": {},
+  "_stats": {
+    "systemId": "cyphersystem",
+    "systemVersion": "3.0.0",
+    "coreVersion": "12.330",
+    "createdTime": 1683654115331,
+    "modifiedTime": 1723472882135,
+    "lastModifiedBy": "8a7UeBuE2Te4Qbf0",
+    "compendiumSource": null,
+    "duplicateSource": null
+  },
+  "_id": "yWn1TZGLEGMqkCI4",
+  "folder": null,
+  "sort": 0,
+  "ownership": {
+    "default": 0,
+    "yThCrv1jSfPXOC2U": 3
+  },
+  "_key": "!items!yWn1TZGLEGMqkCI4"
+}

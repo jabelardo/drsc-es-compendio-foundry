@@ -1,0 +1,68 @@
+{
+  "name": "Multi-desvanecer",
+  "type": "ability",
+  "img": "systems/cyphersystem/icons/items/ability.svg",
+  "system": {
+    "version": 2,
+    "description": "<p>Haces invisibles hasta cinco criaturas u objetos de tamaño humano durante un breve periodo de tiempo. Los objetivos que elijas deben estar dentro de un área inmediata y a corto alcance de ti (si estás en el área, puedes hacerte invisible y no cuentas para el límite de cinco objetivos invisibles). Cualquier cosa invisible tiene un recurso en las tareas de sigilo y defensa de Velocidad. Las criaturas afectadas pueden verse entre sí de forma limitada, y tú puedes verlas claramente.</p><p>La invisibilidad termina al final de tu siguiente turno. Si una de las criaturas afectadas hace algo que revele su presencia o posición -atacar, usar una capacidad, mover un objeto grande, etc.- la invisibilidad termina antes para esa criatura. Además de las opciones normales para usar Esfuerzo, puedes elegir usar Esfuerzo para aumentar la duración; cada nivel de Esfuerzo usado de esta manera aumenta la duración en una ronda (pero las criaturas aún pueden terminarla antes para sí mismas). Acción.</p>",
+    "archived": false,
+    "favorite": false,
+    "settings": {
+      "rollButton": {
+        "pool": "Pool",
+        "skill": "Practiced",
+        "assets": "0",
+        "effort1": "0",
+        "effort2": "0",
+        "effort3": "0",
+        "stepModifier": "eased",
+        "additionalSteps": 0,
+        "additionalCost": 0,
+        "damage": 0,
+        "damagePerLOE": 3,
+        "teen": "",
+        "bonus": 0,
+        "macroUuid": "",
+        "macroExecuteAsGM": false
+      },
+      "general": {
+        "sorting": "Ability",
+        "spellTier": "low",
+        "unmaskedForm": "Mask"
+      },
+      "linkedItems": {
+        "ability": "",
+        "attack": "",
+        "skill": ""
+      }
+    },
+    "basic": {
+      "cost": "4+",
+      "pool": "Intellect"
+    }
+  },
+  "effects": [],
+  "ownership": {
+    "default": 0,
+    "yThCrv1jSfPXOC2U": 3
+  },
+  "flags": {
+    "core": {
+      "sourceId": "Item.KEMOjGXyf6tyCUZz"
+    }
+  },
+  "_stats": {
+    "systemId": "cyphersystem",
+    "systemVersion": "2.5.0",
+    "coreVersion": "12.328",
+    "createdTime": 1681932430963,
+    "modifiedTime": 1681934250939,
+    "lastModifiedBy": "yThCrv1jSfPXOC2U",
+    "compendiumSource": "Item.KEMOjGXyf6tyCUZz",
+    "duplicateSource": null
+  },
+  "folder": null,
+  "sort": 0,
+  "_id": "9mglCmjkC7lyomVe",
+  "_key": "!items!9mglCmjkC7lyomVe"
+}

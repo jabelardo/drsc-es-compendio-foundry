@@ -1,0 +1,44 @@
+{
+  "name": "Cuchara de madera",
+  "type": "cypher",
+  "img": "systems/cyphersystem/icons/items/cypher.svg",
+  "system": {
+    "version": 2,
+    "description": "<p><strong>Nivel:</strong> 1d6 + 4</p><p><strong>Aspecto:</strong> Cuchara de madera</p><p><strong>Efecto:</strong> Cuando se agita en el aire, restaura la energía y vitalidad del usuario. El usuario gana dos acciones adicionales en su siguiente turno. Por ejemplo, puede moverse una gran distancia, usar una tirada de recuperación de una acción y activar un Cypher en su turno, o atacar a un enemigo tres veces.</p>",
+    "archived": false,
+    "favorite": false,
+    "basic": {
+      "level": "1d6+4",
+      "type": [
+        2,
+        1
+      ],
+      "identified": true
+    },
+    "settings": {
+      "general": {
+        "nameUnidentified": ""
+      }
+    }
+  },
+  "effects": [],
+  "flags": {},
+  "_stats": {
+    "systemId": "cyphersystem",
+    "systemVersion": "3.0.0",
+    "coreVersion": "12.330",
+    "createdTime": 1685280870556,
+    "modifiedTime": 1723474152060,
+    "lastModifiedBy": "8a7UeBuE2Te4Qbf0",
+    "compendiumSource": null,
+    "duplicateSource": null
+  },
+  "_id": "njIhWQ9Skbv8rjPU",
+  "folder": null,
+  "sort": 0,
+  "ownership": {
+    "default": 0,
+    "yThCrv1jSfPXOC2U": 3
+  },
+  "_key": "!items!njIhWQ9Skbv8rjPU"
+}

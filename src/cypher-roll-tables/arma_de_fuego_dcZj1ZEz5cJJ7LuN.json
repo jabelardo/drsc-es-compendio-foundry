@@ -1,0 +1,157 @@
+{
+  "name": "Arma de fuego",
+  "img": "icons/svg/d20-grey.svg",
+  "description": "<p>Normalmente se encuentra con unas 10 balas o cartuchos.</p>",
+  "results": [
+    {
+      "type": "pack",
+      "documentCollection": "drsc-es-compendio-foundry.weapons-post-apocalyptic",
+      "weight": 2,
+      "range": [
+        1,
+        2
+      ],
+      "drawn": false,
+      "text": "Pistola ligera",
+      "documentId": "No16yTw3UwboqQIm",
+      "img": "systems/cyphersystem/icons/items/attack.svg",
+      "_id": "0sQSLffWmg0ahVSM",
+      "flags": {},
+      "_key": "!tables.results!dcZj1ZEz5cJJ7LuN.0sQSLffWmg0ahVSM"
+    },
+    {
+      "type": "pack",
+      "documentCollection": "drsc-es-compendio-foundry.weapons-post-apocalyptic",
+      "weight": 2,
+      "range": [
+        3,
+        4
+      ],
+      "drawn": false,
+      "text": "Pistola media",
+      "documentId": "9bouKeK3gopoC6vv",
+      "img": "systems/cyphersystem/icons/items/attack.svg",
+      "_id": "D2IFMRfInSBiWidH",
+      "flags": {},
+      "_key": "!tables.results!dcZj1ZEz5cJJ7LuN.D2IFMRfInSBiWidH"
+    },
+    {
+      "type": "pack",
+      "documentCollection": "drsc-es-compendio-foundry.weapons-post-apocalyptic",
+      "weight": 1,
+      "range": [
+        5,
+        5
+      ],
+      "drawn": false,
+      "text": "Rifle",
+      "documentId": "wV9tUHsLKVCNMFOi",
+      "img": "systems/cyphersystem/icons/items/attack.svg",
+      "_id": "hs37lBwyow0bNpHM",
+      "flags": {},
+      "_key": "!tables.results!dcZj1ZEz5cJJ7LuN.hs37lBwyow0bNpHM"
+    },
+    {
+      "type": "pack",
+      "documentCollection": "drsc-es-compendio-foundry.weapons-post-apocalyptic",
+      "weight": 1,
+      "range": [
+        6,
+        6
+      ],
+      "drawn": false,
+      "text": "Escopeta",
+      "documentId": "4UrUm1Vi0aR5h9XZ",
+      "img": "systems/cyphersystem/icons/items/attack.svg",
+      "_id": "HA2lhIQnKNy2kxSe",
+      "flags": {},
+      "_key": "!tables.results!dcZj1ZEz5cJJ7LuN.HA2lhIQnKNy2kxSe"
+    },
+    {
+      "type": "pack",
+      "documentCollection": "drsc-es-compendio-foundry.weapons-post-apocalyptic",
+      "weight": 1,
+      "range": [
+        7,
+        7
+      ],
+      "drawn": false,
+      "text": "Pistola pesada",
+      "documentId": "FZtpR2emITnIbWpz",
+      "img": "systems/cyphersystem/icons/items/attack.svg",
+      "_id": "VtzHNi5Tm4M7s4Oy",
+      "flags": {},
+      "_key": "!tables.results!dcZj1ZEz5cJJ7LuN.VtzHNi5Tm4M7s4Oy"
+    },
+    {
+      "type": "pack",
+      "documentCollection": "drsc-es-compendio-foundry.weapons-post-apocalyptic",
+      "weight": 1,
+      "range": [
+        8,
+        8
+      ],
+      "drawn": false,
+      "text": "Rifle de asalto",
+      "documentId": "P9xqS3GOS9KjwQ97",
+      "img": "systems/cyphersystem/icons/items/attack.svg",
+      "_id": "l3noNFSXMclAHCH8",
+      "flags": {},
+      "_key": "!tables.results!dcZj1ZEz5cJJ7LuN.l3noNFSXMclAHCH8"
+    },
+    {
+      "type": "pack",
+      "documentCollection": "drsc-es-compendio-foundry.weapons-post-apocalyptic",
+      "weight": 1,
+      "range": [
+        9,
+        9
+      ],
+      "drawn": false,
+      "text": "Rifle pesado",
+      "documentId": "vKtqDM9iSwpzLtI2",
+      "img": "systems/cyphersystem/icons/items/attack.svg",
+      "_id": "eq8HjruQG98DcQ9A",
+      "flags": {},
+      "_key": "!tables.results!dcZj1ZEz5cJJ7LuN.eq8HjruQG98DcQ9A"
+    },
+    {
+      "type": "pack",
+      "documentCollection": "drsc-es-compendio-foundry.weapons-post-apocalyptic",
+      "weight": 1,
+      "range": [
+        10,
+        10
+      ],
+      "drawn": false,
+      "text": "Subfusil",
+      "documentId": "OmTDr2MIRReB3tpl",
+      "img": "systems/cyphersystem/icons/items/attack.svg",
+      "_id": "eMLtaMwtKi0OpP4M",
+      "flags": {},
+      "_key": "!tables.results!dcZj1ZEz5cJJ7LuN.eMLtaMwtKi0OpP4M"
+    }
+  ],
+  "replacement": true,
+  "displayRoll": true,
+  "folder": "the69YD0njIOc7cm",
+  "ownership": {
+    "default": 0,
+    "8a7UeBuE2Te4Qbf0": 3
+  },
+  "flags": {},
+  "_stats": {
+    "compendiumSource": null,
+    "duplicateSource": null,
+    "coreVersion": "12.330",
+    "systemId": "cyphersystem",
+    "systemVersion": "3.0.0",
+    "createdTime": 1723565022244,
+    "modifiedTime": 1723565249268,
+    "lastModifiedBy": "8a7UeBuE2Te4Qbf0"
+  },
+  "formula": "1d10",
+  "_id": "dcZj1ZEz5cJJ7LuN",
+  "sort": 200000,
+  "_key": "!tables!dcZj1ZEz5cJJ7LuN"
+}

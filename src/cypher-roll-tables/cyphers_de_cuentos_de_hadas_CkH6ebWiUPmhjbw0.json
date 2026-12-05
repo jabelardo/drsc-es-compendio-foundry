@@ -1,0 +1,1633 @@
+{
+  "name": "Cyphers de cuentos de hadas",
+  "img": "icons/svg/d20-grey.svg",
+  "description": "",
+  "results": [
+    {
+      "type": "pack",
+      "weight": 1,
+      "range": [
+        1,
+        1
+      ],
+      "drawn": false,
+      "text": "Adderstone",
+      "img": "systems/cyphersystem/icons/items/cypher.svg",
+      "documentCollection": "drsc-es-compendio-foundry.cyphers-fairy-tale",
+      "documentId": "kM1hKpoAd1E3Mk4H",
+      "_id": "dJPKdzPHm3r6oKHS",
+      "flags": {},
+      "_key": "!tables.results!CkH6ebWiUPmhjbw0.dJPKdzPHm3r6oKHS"
+    },
+    {
+      "type": "pack",
+      "weight": 1,
+      "range": [
+        2,
+        2
+      ],
+      "drawn": false,
+      "text": "Ojo de ágata",
+      "img": "systems/cyphersystem/icons/items/cypher.svg",
+      "documentCollection": "drsc-es-compendio-foundry.cyphers-fairy-tale",
+      "documentId": "0RqxreaB9IZY3qTs",
+      "_id": "jji0CeiSKelRaFbA",
+      "flags": {},
+      "_key": "!tables.results!CkH6ebWiUPmhjbw0.jji0CeiSKelRaFbA"
+    },
+    {
+      "type": "pack",
+      "weight": 1,
+      "range": [
+        3,
+        3
+      ],
+      "drawn": false,
+      "text": "Madera animada",
+      "img": "systems/cyphersystem/icons/items/cypher.svg",
+      "documentCollection": "drsc-es-compendio-foundry.cyphers-fairy-tale",
+      "documentId": "s2Ap1xnxNgZ1hnoC",
+      "_id": "zk0Z6iUWvlfhJa1J",
+      "flags": {},
+      "_key": "!tables.results!CkH6ebWiUPmhjbw0.zk0Z6iUWvlfhJa1J"
+    },
+    {
+      "type": "pack",
+      "weight": 1,
+      "range": [
+        4,
+        4
+      ],
+      "drawn": false,
+      "text": "Puerta en cualquier lugar",
+      "img": "systems/cyphersystem/icons/items/cypher.svg",
+      "documentCollection": "drsc-es-compendio-foundry.cyphers-fairy-tale",
+      "documentId": "IPB1SJosIOajOwJb",
+      "_id": "m7y2myhdAZkK5DOv",
+      "flags": {},
+      "_key": "!tables.results!CkH6ebWiUPmhjbw0.m7y2myhdAZkK5DOv"
+    },
+    {
+      "type": "pack",
+      "weight": 1,
+      "range": [
+        5,
+        5
+      ],
+      "drawn": false,
+      "text": "Manzana de la discordia",
+      "img": "systems/cyphersystem/icons/items/cypher.svg",
+      "documentCollection": "drsc-es-compendio-foundry.cyphers-fairy-tale",
+      "documentId": "KX68iXodcJuqbyRr",
+      "_id": "cxFOLDKTHgrPwBKX",
+      "flags": {},
+      "_key": "!tables.results!CkH6ebWiUPmhjbw0.cxFOLDKTHgrPwBKX"
+    },
+    {
+      "type": "pack",
+      "weight": 1,
+      "range": [
+        6,
+        6
+      ],
+      "drawn": false,
+      "text": "Polvo celeste",
+      "img": "systems/cyphersystem/icons/items/cypher.svg",
+      "documentCollection": "drsc-es-compendio-foundry.cyphers-fairy-tale",
+      "documentId": "BSpMVREwmZkYTPpZ",
+      "_id": "0qb4T5ACIQS2WPEs",
+      "flags": {},
+      "_key": "!tables.results!CkH6ebWiUPmhjbw0.0qb4T5ACIQS2WPEs"
+    },
+    {
+      "type": "pack",
+      "weight": 1,
+      "range": [
+        7,
+        7
+      ],
+      "drawn": false,
+      "text": "Galleta con especias de Baba Yaga",
+      "img": "systems/cyphersystem/icons/items/cypher.svg",
+      "documentCollection": "drsc-es-compendio-foundry.cyphers-fairy-tale",
+      "documentId": "X3qlewfv9dNRD6hJ",
+      "_id": "JC8fOtkUKuTPpYhW",
+      "flags": {},
+      "_key": "!tables.results!CkH6ebWiUPmhjbw0.JC8fOtkUKuTPpYhW"
+    },
+    {
+      "type": "pack",
+      "weight": 1,
+      "range": [
+        8,
+        8
+      ],
+      "drawn": false,
+      "text": "Mapa oceánico de Bellman",
+      "img": "systems/cyphersystem/icons/items/cypher.svg",
+      "documentCollection": "drsc-es-compendio-foundry.cyphers-fairy-tale",
+      "documentId": "JaDk6zK8xN1IXDUM",
+      "_id": "rJxGAtxn7gZkGFzw",
+      "flags": {},
+      "_key": "!tables.results!CkH6ebWiUPmhjbw0.rJxGAtxn7gZkGFzw"
+    },
+    {
+      "type": "pack",
+      "weight": 1,
+      "range": [
+        9,
+        9
+      ],
+      "drawn": false,
+      "text": "Beso del amado",
+      "img": "systems/cyphersystem/icons/items/cypher.svg",
+      "documentCollection": "drsc-es-compendio-foundry.cyphers-fairy-tale",
+      "documentId": "bBmnvKph7X6li9Eg",
+      "_id": "BDEArZmNIUhencoE",
+      "flags": {},
+      "_key": "!tables.results!CkH6ebWiUPmhjbw0.BDEArZmNIUhencoE"
+    },
+    {
+      "type": "pack",
+      "weight": 1,
+      "range": [
+        10,
+        10
+      ],
+      "drawn": false,
+      "text": "Corona de nido de pájaro",
+      "img": "systems/cyphersystem/icons/items/cypher.svg",
+      "documentCollection": "drsc-es-compendio-foundry.cyphers-fairy-tale",
+      "documentId": "IACdWGA6X92Ivice",
+      "_id": "OChCotHwasJSxI74",
+      "flags": {},
+      "_key": "!tables.results!CkH6ebWiUPmhjbw0.OChCotHwasJSxI74"
+    },
+    {
+      "type": "pack",
+      "weight": 1,
+      "range": [
+        11,
+        11
+      ],
+      "drawn": false,
+      "text": "Pastel de mirlo",
+      "img": "systems/cyphersystem/icons/items/cypher.svg",
+      "documentCollection": "drsc-es-compendio-foundry.cyphers-fairy-tale",
+      "documentId": "eeWClO0ucsaeNRw4",
+      "_id": "YAwItnimbRD5CiCQ",
+      "flags": {},
+      "_key": "!tables.results!CkH6ebWiUPmhjbw0.YAwItnimbRD5CiCQ"
+    },
+    {
+      "type": "pack",
+      "weight": 1,
+      "range": [
+        12,
+        12
+      ],
+      "drawn": false,
+      "text": "Flor de perla sangre",
+      "img": "systems/cyphersystem/icons/items/cypher.svg",
+      "documentCollection": "drsc-es-compendio-foundry.cyphers-fairy-tale",
+      "documentId": "MZVgVKZMzUEYQijh",
+      "_id": "ggUpukh0UeUWPhdC",
+      "flags": {},
+      "_key": "!tables.results!CkH6ebWiUPmhjbw0.ggUpukh0UeUWPhdC"
+    },
+    {
+      "type": "pack",
+      "weight": 1,
+      "range": [
+        13,
+        13
+      ],
+      "drawn": false,
+      "text": "Llave de hueso",
+      "img": "systems/cyphersystem/icons/items/cypher.svg",
+      "documentCollection": "drsc-es-compendio-foundry.cyphers-fairy-tale",
+      "documentId": "ARDlbgfJMIjFMWS8",
+      "_id": "YFxlib37GD5v884x",
+      "flags": {},
+      "_key": "!tables.results!CkH6ebWiUPmhjbw0.YFxlib37GD5v884x"
+    },
+    {
+      "type": "pack",
+      "weight": 1,
+      "range": [
+        14,
+        14
+      ],
+      "drawn": false,
+      "text": "Huesos del querido",
+      "img": "systems/cyphersystem/icons/items/cypher.svg",
+      "documentCollection": "drsc-es-compendio-foundry.cyphers-fairy-tale",
+      "documentId": "vxsLhNx9QajZ5XcC",
+      "_id": "SHqt8eZD5HnlRm2x",
+      "flags": {},
+      "_key": "!tables.results!CkH6ebWiUPmhjbw0.SHqt8eZD5HnlRm2x"
+    },
+    {
+      "type": "pack",
+      "weight": 1,
+      "range": [
+        15,
+        15
+      ],
+      "drawn": false,
+      "text": "Tazón de papilla de avena",
+      "img": "systems/cyphersystem/icons/items/cypher.svg",
+      "documentCollection": "drsc-es-compendio-foundry.cyphers-fairy-tale",
+      "documentId": "K6Y0w5vhXFWLT0rc",
+      "_id": "3y5eYZTGNEGVb1l8",
+      "flags": {},
+      "_key": "!tables.results!CkH6ebWiUPmhjbw0.3y5eYZTGNEGVb1l8"
+    },
+    {
+      "type": "pack",
+      "weight": 1,
+      "range": [
+        16,
+        16
+      ],
+      "drawn": false,
+      "text": "Medallón de Gato Sidhe",
+      "img": "systems/cyphersystem/icons/items/cypher.svg",
+      "documentCollection": "drsc-es-compendio-foundry.cyphers-fairy-tale",
+      "documentId": "LXuCUs95yungAj4q",
+      "_id": "6yitI8V1lzxHt0xh",
+      "flags": {},
+      "_key": "!tables.results!CkH6ebWiUPmhjbw0.6yitI8V1lzxHt0xh"
+    },
+    {
+      "type": "pack",
+      "weight": 1,
+      "range": [
+        17,
+        17
+      ],
+      "drawn": false,
+      "text": "Sonrisa de Cheshire",
+      "img": "systems/cyphersystem/icons/items/cypher.svg",
+      "documentCollection": "drsc-es-compendio-foundry.cyphers-fairy-tale",
+      "documentId": "VMJ1ZQqxuFymCR7x",
+      "_id": "4YBQO7BoKTTvUKlY",
+      "flags": {},
+      "_key": "!tables.results!CkH6ebWiUPmhjbw0.4YBQO7BoKTTvUKlY"
+    },
+    {
+      "type": "pack",
+      "weight": 1,
+      "range": [
+        18,
+        18
+      ],
+      "drawn": false,
+      "text": "Bálsamo de barba de Coalheart",
+      "img": "systems/cyphersystem/icons/items/cypher.svg",
+      "documentCollection": "drsc-es-compendio-foundry.cyphers-fairy-tale",
+      "documentId": "PQ8f8vFGbOWdF1DR",
+      "_id": "9m5CEuiPKJKUndcG",
+      "flags": {},
+      "_key": "!tables.results!CkH6ebWiUPmhjbw0.9m5CEuiPKJKUndcG"
+    },
+    {
+      "type": "pack",
+      "weight": 1,
+      "range": [
+        19,
+        19
+      ],
+      "drawn": false,
+      "text": "Reloj de cocodrilo",
+      "img": "systems/cyphersystem/icons/items/cypher.svg",
+      "documentCollection": "drsc-es-compendio-foundry.cyphers-fairy-tale",
+      "documentId": "QChHlhiJabJfvz5K",
+      "_id": "9nM2EZWHsEcDzZ9R",
+      "flags": {},
+      "_key": "!tables.results!CkH6ebWiUPmhjbw0.9nM2EZWHsEcDzZ9R"
+    },
+    {
+      "type": "pack",
+      "weight": 1,
+      "range": [
+        20,
+        20
+      ],
+      "drawn": false,
+      "text": "Joya de la Corona",
+      "img": "systems/cyphersystem/icons/items/cypher.svg",
+      "documentCollection": "drsc-es-compendio-foundry.cyphers-fairy-tale",
+      "documentId": "WrOLVcQuFlHepPGq",
+      "_id": "0kPaCzj3636MPIlL",
+      "flags": {},
+      "_key": "!tables.results!CkH6ebWiUPmhjbw0.0kPaCzj3636MPIlL"
+    },
+    {
+      "type": "pack",
+      "weight": 1,
+      "range": [
+        21,
+        21
+      ],
+      "drawn": false,
+      "text": "Gato de la Dama Trot",
+      "img": "systems/cyphersystem/icons/items/cypher.svg",
+      "documentCollection": "drsc-es-compendio-foundry.cyphers-fairy-tale",
+      "documentId": "MkRH6BMonGScTUcx",
+      "_id": "zIWcU2pdpN7cVcMR",
+      "flags": {},
+      "_key": "!tables.results!CkH6ebWiUPmhjbw0.zIWcU2pdpN7cVcMR"
+    },
+    {
+      "type": "pack",
+      "weight": 1,
+      "range": [
+        22,
+        22
+      ],
+      "drawn": false,
+      "text": "Aguja de zurcir",
+      "img": "systems/cyphersystem/icons/items/cypher.svg",
+      "documentCollection": "drsc-es-compendio-foundry.cyphers-fairy-tale",
+      "documentId": "IR3jkz9cLxkpLmLQ",
+      "_id": "aky3bHGEeY7Kx0gb",
+      "flags": {},
+      "_key": "!tables.results!CkH6ebWiUPmhjbw0.aky3bHGEeY7Kx0gb"
+    },
+    {
+      "type": "pack",
+      "weight": 1,
+      "range": [
+        23,
+        23
+      ],
+      "drawn": false,
+      "text": "Agua muerta",
+      "img": "systems/cyphersystem/icons/items/cypher.svg",
+      "documentCollection": "drsc-es-compendio-foundry.cyphers-fairy-tale",
+      "documentId": "mp8dvS9QqlZ8hsjr",
+      "_id": "fBy0zVgbdNlmuqbm",
+      "flags": {},
+      "_key": "!tables.results!CkH6ebWiUPmhjbw0.fBy0zVgbdNlmuqbm"
+    },
+    {
+      "type": "pack",
+      "weight": 1,
+      "range": [
+        24,
+        24
+      ],
+      "drawn": false,
+      "text": "Inmortalidad",
+      "img": "systems/cyphersystem/icons/items/cypher.svg",
+      "documentCollection": "drsc-es-compendio-foundry.cyphers-fairy-tale",
+      "documentId": "JFcTI6bVA65iqEky",
+      "_id": "mHAgKVMNzkK8KmBd",
+      "flags": {},
+      "_key": "!tables.results!CkH6ebWiUPmhjbw0.mHAgKVMNzkK8KmBd"
+    },
+    {
+      "type": "pack",
+      "weight": 1,
+      "range": [
+        25,
+        25
+      ],
+      "drawn": false,
+      "text": "Vela de la muerte",
+      "img": "systems/cyphersystem/icons/items/cypher.svg",
+      "documentCollection": "drsc-es-compendio-foundry.cyphers-fairy-tale",
+      "documentId": "WVrjMQWj6kEfK10n",
+      "_id": "8X0OWIyZLPfi8q6Z",
+      "flags": {},
+      "_key": "!tables.results!CkH6ebWiUPmhjbw0.8X0OWIyZLPfi8q6Z"
+    },
+    {
+      "type": "pack",
+      "weight": 1,
+      "range": [
+        26,
+        26
+      ],
+      "drawn": false,
+      "text": "Mensajeros de la muerte",
+      "img": "systems/cyphersystem/icons/items/cypher.svg",
+      "documentCollection": "drsc-es-compendio-foundry.cyphers-fairy-tale",
+      "documentId": "TpMIKtMGfYPKSJSR",
+      "_id": "kJ5janEfuedFaNuz",
+      "flags": {},
+      "_key": "!tables.results!CkH6ebWiUPmhjbw0.kJ5janEfuedFaNuz"
+    },
+    {
+      "type": "pack",
+      "weight": 1,
+      "range": [
+        27,
+        27
+      ],
+      "drawn": false,
+      "text": "Diadema de muerte",
+      "img": "systems/cyphersystem/icons/items/cypher.svg",
+      "documentCollection": "drsc-es-compendio-foundry.cyphers-fairy-tale",
+      "documentId": "Ik5lk31LXgGqXOU3",
+      "_id": "WmBPgXC3YobtsVub",
+      "flags": {},
+      "_key": "!tables.results!CkH6ebWiUPmhjbw0.WmBPgXC3YobtsVub"
+    },
+    {
+      "type": "pack",
+      "weight": 1,
+      "range": [
+        28,
+        28
+      ],
+      "drawn": false,
+      "text": "Sangre de dragón",
+      "img": "systems/cyphersystem/icons/items/cypher.svg",
+      "documentCollection": "drsc-es-compendio-foundry.cyphers-fairy-tale",
+      "documentId": "oBq6YAg3KPsWjUMG",
+      "_id": "bvQJ7Whomfk3wbiV",
+      "flags": {},
+      "_key": "!tables.results!CkH6ebWiUPmhjbw0.bvQJ7Whomfk3wbiV"
+    },
+    {
+      "type": "pack",
+      "weight": 1,
+      "range": [
+        29,
+        29
+      ],
+      "drawn": false,
+      "text": "Dientes de dragón",
+      "img": "systems/cyphersystem/icons/items/cypher.svg",
+      "documentCollection": "drsc-es-compendio-foundry.cyphers-fairy-tale",
+      "documentId": "CuLwgUqCO3QYb9Ww",
+      "_id": "28oZeSwpC67ptheW",
+      "flags": {},
+      "_key": "!tables.results!CkH6ebWiUPmhjbw0.28oZeSwpC67ptheW"
+    },
+    {
+      "type": "pack",
+      "weight": 1,
+      "range": [
+        30,
+        30
+      ],
+      "drawn": false,
+      "text": "Nuez de corte y costura",
+      "img": "systems/cyphersystem/icons/items/cypher.svg",
+      "documentCollection": "drsc-es-compendio-foundry.cyphers-fairy-tale",
+      "documentId": "vnjm7rA7ERJXmBLY",
+      "_id": "3bvjNwHRcTpXdYel",
+      "flags": {},
+      "_key": "!tables.results!CkH6ebWiUPmhjbw0.3bvjNwHRcTpXdYel"
+    },
+    {
+      "type": "pack",
+      "weight": 1,
+      "range": [
+        31,
+        31
+      ],
+      "drawn": false,
+      "text": "Bébeme",
+      "img": "systems/cyphersystem/icons/items/cypher.svg",
+      "documentCollection": "drsc-es-compendio-foundry.cyphers-fairy-tale",
+      "documentId": "f8vry7unF2Ca1jRd",
+      "_id": "rxgkTMbfqpaUtvvV",
+      "flags": {},
+      "_key": "!tables.results!CkH6ebWiUPmhjbw0.rxgkTMbfqpaUtvvV"
+    },
+    {
+      "type": "pack",
+      "weight": 1,
+      "range": [
+        32,
+        32
+      ],
+      "drawn": false,
+      "text": "Polvo del soñador",
+      "img": "systems/cyphersystem/icons/items/cypher.svg",
+      "documentCollection": "drsc-es-compendio-foundry.cyphers-fairy-tale",
+      "documentId": "mXadVAnWIMvjF02C",
+      "_id": "wrYfnzX4AATTeY0Q",
+      "flags": {},
+      "_key": "!tables.results!CkH6ebWiUPmhjbw0.wrYfnzX4AATTeY0Q"
+    },
+    {
+      "type": "pack",
+      "weight": 1,
+      "range": [
+        33,
+        33
+      ],
+      "drawn": false,
+      "text": "Cómeme",
+      "img": "systems/cyphersystem/icons/items/cypher.svg",
+      "documentCollection": "drsc-es-compendio-foundry.cyphers-fairy-tale",
+      "documentId": "ZsdLXmwFmPuEKA9X",
+      "_id": "eYaQW1HYRwdnS4lN",
+      "flags": {},
+      "_key": "!tables.results!CkH6ebWiUPmhjbw0.eYaQW1HYRwdnS4lN"
+    },
+    {
+      "type": "pack",
+      "weight": 1,
+      "range": [
+        34,
+        34
+      ],
+      "drawn": false,
+      "text": "Traje nuevo del emperador",
+      "img": "systems/cyphersystem/icons/items/cypher.svg",
+      "documentCollection": "drsc-es-compendio-foundry.cyphers-fairy-tale",
+      "documentId": "CXfilOmqD0NweTP4",
+      "_id": "AyCPwlxgrLVKVozx",
+      "flags": {},
+      "_key": "!tables.results!CkH6ebWiUPmhjbw0.AyCPwlxgrLVKVozx"
+    },
+    {
+      "type": "pack",
+      "weight": 1,
+      "range": [
+        35,
+        35
+      ],
+      "drawn": false,
+      "text": "Copa feérica",
+      "img": "systems/cyphersystem/icons/items/cypher.svg",
+      "documentCollection": "drsc-es-compendio-foundry.cyphers-fairy-tale",
+      "documentId": "h594uSaHxKMDC4Hv",
+      "_id": "9e72eiFxvqyv2Ime",
+      "flags": {},
+      "_key": "!tables.results!CkH6ebWiUPmhjbw0.9e72eiFxvqyv2Ime"
+    },
+    {
+      "type": "pack",
+      "weight": 1,
+      "range": [
+        36,
+        36
+      ],
+      "drawn": false,
+      "text": "Falsa abuela",
+      "img": "systems/cyphersystem/icons/items/cypher.svg",
+      "documentCollection": "drsc-es-compendio-foundry.cyphers-fairy-tale",
+      "documentId": "trLa84FmCzXX55xR",
+      "_id": "Sr52RUK0N4x7gjUC",
+      "flags": {},
+      "_key": "!tables.results!CkH6ebWiUPmhjbw0.Sr52RUK0N4x7gjUC"
+    },
+    {
+      "type": "pack",
+      "weight": 1,
+      "range": [
+        37,
+        37
+      ],
+      "drawn": false,
+      "text": "Traición del padre",
+      "img": "systems/cyphersystem/icons/items/cypher.svg",
+      "documentCollection": "drsc-es-compendio-foundry.cyphers-fairy-tale",
+      "documentId": "GFPFaroewCEq8Xwz",
+      "_id": "Q9LcLDnoEjZA0oNt",
+      "flags": {},
+      "_key": "!tables.results!CkH6ebWiUPmhjbw0.Q9LcLDnoEjZA0oNt"
+    },
+    {
+      "type": "pack",
+      "weight": 1,
+      "range": [
+        38,
+        38
+      ],
+      "drawn": false,
+      "text": "Flecha flameante",
+      "img": "systems/cyphersystem/icons/items/cypher.svg",
+      "documentCollection": "drsc-es-compendio-foundry.cyphers-fairy-tale",
+      "documentId": "T5LSdNUjaxyXdGng",
+      "_id": "WH2K1g8HW5iDyTjg",
+      "flags": {},
+      "_key": "!tables.results!CkH6ebWiUPmhjbw0.WH2K1g8HW5iDyTjg"
+    },
+    {
+      "type": "pack",
+      "weight": 1,
+      "range": [
+        39,
+        39
+      ],
+      "drawn": false,
+      "text": "Flores para la abuela",
+      "img": "systems/cyphersystem/icons/items/cypher.svg",
+      "documentCollection": "drsc-es-compendio-foundry.cyphers-fairy-tale",
+      "documentId": "18XOBziHsU5vvQfO",
+      "_id": "ZaMAySRrBzTNpeZ0",
+      "flags": {},
+      "_key": "!tables.results!CkH6ebWiUPmhjbw0.ZaMAySRrBzTNpeZ0"
+    },
+    {
+      "type": "pack",
+      "weight": 1,
+      "range": [
+        40,
+        40
+      ],
+      "drawn": false,
+      "text": "Anuda recuerdo",
+      "img": "systems/cyphersystem/icons/items/cypher.svg",
+      "documentCollection": "drsc-es-compendio-foundry.cyphers-fairy-tale",
+      "documentId": "nEiOEFXDGBUoFk5u",
+      "_id": "e4ACi14cl6zRQ7YT",
+      "flags": {},
+      "_key": "!tables.results!CkH6ebWiUPmhjbw0.e4ACi14cl6zRQ7YT"
+    },
+    {
+      "type": "pack",
+      "weight": 1,
+      "range": [
+        41,
+        41
+      ],
+      "drawn": false,
+      "text": "Pañuelo de Genio",
+      "img": "systems/cyphersystem/icons/items/cypher.svg",
+      "documentCollection": "drsc-es-compendio-foundry.cyphers-fairy-tale",
+      "documentId": "tIa12LfIH6rdz5dL",
+      "_id": "aozbKuMnyz5jg1za",
+      "flags": {},
+      "_key": "!tables.results!CkH6ebWiUPmhjbw0.aozbKuMnyz5jg1za"
+    },
+    {
+      "type": "pack",
+      "weight": 1,
+      "range": [
+        42,
+        42
+      ],
+      "drawn": false,
+      "text": "Concha dorada",
+      "img": "systems/cyphersystem/icons/items/cypher.svg",
+      "documentCollection": "drsc-es-compendio-foundry.cyphers-fairy-tale",
+      "documentId": "foeQv80sZ1EuKx7b",
+      "_id": "kxx3gsQK5hMj3GAW",
+      "flags": {},
+      "_key": "!tables.results!CkH6ebWiUPmhjbw0.kxx3gsQK5hMj3GAW"
+    },
+    {
+      "type": "pack",
+      "weight": 1,
+      "range": [
+        43,
+        43
+      ],
+      "drawn": false,
+      "text": "Hombre de pan de jengibre",
+      "img": "systems/cyphersystem/icons/items/cypher.svg",
+      "documentCollection": "drsc-es-compendio-foundry.cyphers-fairy-tale",
+      "documentId": "1SzhkYUcrpQqyf9w",
+      "_id": "xybgK35ZtYIKivcd",
+      "flags": {},
+      "_key": "!tables.results!CkH6ebWiUPmhjbw0.xybgK35ZtYIKivcd"
+    },
+    {
+      "type": "pack",
+      "weight": 1,
+      "range": [
+        44,
+        44
+      ],
+      "drawn": false,
+      "text": "Libro de Imágenes del Padrino",
+      "img": "systems/cyphersystem/icons/items/cypher.svg",
+      "documentCollection": "drsc-es-compendio-foundry.cyphers-fairy-tale",
+      "documentId": "LvFfkF9DnyeAU1f9",
+      "_id": "LAWIpcaPVKVzGA51",
+      "flags": {},
+      "_key": "!tables.results!CkH6ebWiUPmhjbw0.LAWIpcaPVKVzGA51"
+    },
+    {
+      "type": "pack",
+      "weight": 1,
+      "range": [
+        45,
+        45
+      ],
+      "drawn": false,
+      "text": "Escarabajo dorado",
+      "img": "systems/cyphersystem/icons/items/cypher.svg",
+      "documentCollection": "drsc-es-compendio-foundry.cyphers-fairy-tale",
+      "documentId": "immGJXATiDm1gJhc",
+      "_id": "RwD2kO64S0aRB313",
+      "flags": {},
+      "_key": "!tables.results!CkH6ebWiUPmhjbw0.RwD2kO64S0aRB313"
+    },
+    {
+      "type": "pack",
+      "weight": 1,
+      "range": [
+        46,
+        46
+      ],
+      "drawn": false,
+      "text": "Vanidad dorada",
+      "img": "systems/cyphersystem/icons/items/cypher.svg",
+      "documentCollection": "drsc-es-compendio-foundry.cyphers-fairy-tale",
+      "documentId": "pRBQtzlYnk2r8dQt",
+      "_id": "KXJgo0JKoP8qsG1X",
+      "flags": {},
+      "_key": "!tables.results!CkH6ebWiUPmhjbw0.KXJgo0JKoP8qsG1X"
+    },
+    {
+      "type": "pack",
+      "weight": 1,
+      "range": [
+        47,
+        47
+      ],
+      "drawn": false,
+      "text": "Espejuelos verdes",
+      "img": "systems/cyphersystem/icons/items/cypher.svg",
+      "documentCollection": "drsc-es-compendio-foundry.cyphers-fairy-tale",
+      "documentId": "CLa7fAc7HMZZBd7s",
+      "_id": "2MCKeL85SWH13rND",
+      "flags": {},
+      "_key": "!tables.results!CkH6ebWiUPmhjbw0.2MCKeL85SWH13rND"
+    },
+    {
+      "type": "pack",
+      "weight": 1,
+      "range": [
+        48,
+        48
+      ],
+      "drawn": false,
+      "text": "Corazón de ciervo",
+      "img": "systems/cyphersystem/icons/items/cypher.svg",
+      "documentCollection": "drsc-es-compendio-foundry.cyphers-fairy-tale",
+      "documentId": "jrJheJ3u5kFQkwc1",
+      "_id": "W4kRHr9qX5qwg5m7",
+      "flags": {},
+      "_key": "!tables.results!CkH6ebWiUPmhjbw0.W4kRHr9qX5qwg5m7"
+    },
+    {
+      "type": "pack",
+      "weight": 1,
+      "range": [
+        49,
+        49
+      ],
+      "drawn": false,
+      "text": "Corazón de una estrella",
+      "img": "systems/cyphersystem/icons/items/cypher.svg",
+      "documentCollection": "drsc-es-compendio-foundry.cyphers-fairy-tale",
+      "documentId": "kNZzOsroUF5hQFZU",
+      "_id": "FsUtCZ4ooIxiO4UV",
+      "flags": {},
+      "_key": "!tables.results!CkH6ebWiUPmhjbw0.FsUtCZ4ooIxiO4UV"
+    },
+    {
+      "type": "pack",
+      "weight": 1,
+      "range": [
+        50,
+        50
+      ],
+      "drawn": false,
+      "text": "Tarta del corazón",
+      "img": "systems/cyphersystem/icons/items/cypher.svg",
+      "documentCollection": "drsc-es-compendio-foundry.cyphers-fairy-tale",
+      "documentId": "NBtZkDYl9yXDQhwb",
+      "_id": "RxjOEmIcgXNWyYYl",
+      "flags": {},
+      "_key": "!tables.results!CkH6ebWiUPmhjbw0.RxjOEmIcgXNWyYYl"
+    },
+    {
+      "type": "pack",
+      "weight": 1,
+      "range": [
+        51,
+        51
+      ],
+      "drawn": false,
+      "text": "Bollos cruzados calientes",
+      "img": "systems/cyphersystem/icons/items/cypher.svg",
+      "documentCollection": "drsc-es-compendio-foundry.cyphers-fairy-tale",
+      "documentId": "YNLsfRaG6HoYi72K",
+      "_id": "DHFFXRN4c2f6KLjU",
+      "flags": {},
+      "_key": "!tables.results!CkH6ebWiUPmhjbw0.DHFFXRN4c2f6KLjU"
+    },
+    {
+      "type": "pack",
+      "weight": 1,
+      "range": [
+        52,
+        52
+      ],
+      "drawn": false,
+      "text": "Bandas de hierro de tres",
+      "img": "systems/cyphersystem/icons/items/cypher.svg",
+      "documentCollection": "drsc-es-compendio-foundry.cyphers-fairy-tale",
+      "documentId": "oXWFmnhmSQjoLiil",
+      "_id": "v9hyHLdHBM95iwqk",
+      "flags": {},
+      "_key": "!tables.results!CkH6ebWiUPmhjbw0.v9hyHLdHBM95iwqk"
+    },
+    {
+      "type": "pack",
+      "weight": 1,
+      "range": [
+        53,
+        53
+      ],
+      "drawn": false,
+      "text": "Itsy Bitsy Araña",
+      "img": "systems/cyphersystem/icons/items/cypher.svg",
+      "documentCollection": "drsc-es-compendio-foundry.cyphers-fairy-tale",
+      "documentId": "pISB3d7eMl7Xmlwq",
+      "_id": "5je1xPG37QkvMDU5",
+      "flags": {},
+      "_key": "!tables.results!CkH6ebWiUPmhjbw0.5je1xPG37QkvMDU5"
+    },
+    {
+      "type": "pack",
+      "weight": 1,
+      "range": [
+        54,
+        54
+      ],
+      "drawn": false,
+      "text": "Candelabro de Jack",
+      "img": "systems/cyphersystem/icons/items/cypher.svg",
+      "documentCollection": "drsc-es-compendio-foundry.cyphers-fairy-tale",
+      "documentId": "V46ad6JwT5k5QtNK",
+      "_id": "rJAPDjVZR252MUFb",
+      "flags": {},
+      "_key": "!tables.results!CkH6ebWiUPmhjbw0.rJAPDjVZR252MUFb"
+    },
+    {
+      "type": "pack",
+      "weight": 1,
+      "range": [
+        55,
+        55
+      ],
+      "drawn": false,
+      "text": "Pepito Grillo",
+      "img": "systems/cyphersystem/icons/items/cypher.svg",
+      "documentCollection": "drsc-es-compendio-foundry.cyphers-fairy-tale",
+      "documentId": "0Mi9xL3CoXPImuQU",
+      "_id": "YHwmmb13Ec333zul",
+      "flags": {},
+      "_key": "!tables.results!CkH6ebWiUPmhjbw0.YHwmmb13Ec333zul"
+    },
+    {
+      "type": "pack",
+      "weight": 1,
+      "range": [
+        56,
+        56
+      ],
+      "drawn": false,
+      "text": "La Llave de saber",
+      "img": "systems/cyphersystem/icons/items/cypher.svg",
+      "documentCollection": "drsc-es-compendio-foundry.cyphers-fairy-tale",
+      "documentId": "fcrubEnI1jyU5pZJ",
+      "_id": "dUEAi94ecElRyo8P",
+      "flags": {},
+      "_key": "!tables.results!CkH6ebWiUPmhjbw0.dUEAi94ecElRyo8P"
+    },
+    {
+      "type": "pack",
+      "weight": 1,
+      "range": [
+        57,
+        57
+      ],
+      "drawn": false,
+      "text": "Sota de corazones",
+      "img": "systems/cyphersystem/icons/items/cypher.svg",
+      "documentCollection": "drsc-es-compendio-foundry.cyphers-fairy-tale",
+      "documentId": "UuQulVx7NTj01Xi5",
+      "_id": "KvKz06kEwvR3ZMZl",
+      "flags": {},
+      "_key": "!tables.results!CkH6ebWiUPmhjbw0.KvKz06kEwvR3ZMZl"
+    },
+    {
+      "type": "pack",
+      "weight": 1,
+      "range": [
+        58,
+        58
+      ],
+      "drawn": false,
+      "text": "Coraje de león",
+      "img": "systems/cyphersystem/icons/items/cypher.svg",
+      "documentCollection": "drsc-es-compendio-foundry.cyphers-fairy-tale",
+      "documentId": "tpQn01W3RqAqMiYf",
+      "_id": "XeaeggrRiRryW45w",
+      "flags": {},
+      "_key": "!tables.results!CkH6ebWiUPmhjbw0.XeaeggrRiRryW45w"
+    },
+    {
+      "type": "pack",
+      "weight": 1,
+      "range": [
+        59,
+        59
+      ],
+      "drawn": false,
+      "text": "Agua viva",
+      "img": "systems/cyphersystem/icons/items/cypher.svg",
+      "documentCollection": "drsc-es-compendio-foundry.cyphers-fairy-tale",
+      "documentId": "5a8n7n00CsY5e7mc",
+      "_id": "TEDGaIKU5TnplfXD",
+      "flags": {},
+      "_key": "!tables.results!CkH6ebWiUPmhjbw0.TEDGaIKU5TnplfXD"
+    },
+    {
+      "type": "pack",
+      "weight": 1,
+      "range": [
+        60,
+        60
+      ],
+      "drawn": false,
+      "text": "Habas mágicas",
+      "img": "systems/cyphersystem/icons/items/cypher.svg",
+      "documentCollection": "drsc-es-compendio-foundry.cyphers-fairy-tale",
+      "documentId": "Mc0RNZsiX1cDr1WW",
+      "_id": "ZdkQ92KA7n6fGgBx",
+      "flags": {},
+      "_key": "!tables.results!CkH6ebWiUPmhjbw0.ZdkQ92KA7n6fGgBx"
+    },
+    {
+      "type": "pack",
+      "weight": 1,
+      "range": [
+        61,
+        61
+      ],
+      "drawn": false,
+      "text": "Cerilla de memoria",
+      "img": "systems/cyphersystem/icons/items/cypher.svg",
+      "documentCollection": "drsc-es-compendio-foundry.cyphers-fairy-tale",
+      "documentId": "L2xS1YssnhzWx1Zh",
+      "_id": "wX6As1GtFAPAdBYp",
+      "flags": {},
+      "_key": "!tables.results!CkH6ebWiUPmhjbw0.wX6As1GtFAPAdBYp"
+    },
+    {
+      "type": "pack",
+      "weight": 1,
+      "range": [
+        62,
+        62
+      ],
+      "drawn": false,
+      "text": "Lágrima de sirena",
+      "img": "systems/cyphersystem/icons/items/cypher.svg",
+      "documentCollection": "drsc-es-compendio-foundry.cyphers-fairy-tale",
+      "documentId": "hLTcIRqIkYaNnlvI",
+      "_id": "tUUx9Ubh5bX1XFcW",
+      "flags": {},
+      "_key": "!tables.results!CkH6ebWiUPmhjbw0.tUUx9Ubh5bX1XFcW"
+    },
+    {
+      "type": "pack",
+      "weight": 1,
+      "range": [
+        63,
+        63
+      ],
+      "drawn": false,
+      "text": "Nuncaperdido",
+      "img": "systems/cyphersystem/icons/items/cypher.svg",
+      "documentCollection": "drsc-es-compendio-foundry.cyphers-fairy-tale",
+      "documentId": "Mv9k05yrfrogQybv",
+      "_id": "JB1jMBP2EAp8nrSP",
+      "flags": {},
+      "_key": "!tables.results!CkH6ebWiUPmhjbw0.JB1jMBP2EAp8nrSP"
+    },
+    {
+      "type": "pack",
+      "weight": 1,
+      "range": [
+        64,
+        64
+      ],
+      "drawn": false,
+      "text": "Poema sinsentido",
+      "img": "systems/cyphersystem/icons/items/cypher.svg",
+      "documentCollection": "drsc-es-compendio-foundry.cyphers-fairy-tale",
+      "documentId": "NNXpxlir8F6SQDvJ",
+      "_id": "Ovr5N0ojy37KEOOV",
+      "flags": {},
+      "_key": "!tables.results!CkH6ebWiUPmhjbw0.Ovr5N0ojy37KEOOV"
+    },
+    {
+      "type": "pack",
+      "weight": 1,
+      "range": [
+        65,
+        65
+      ],
+      "drawn": false,
+      "text": "Haba omnisciente",
+      "img": "systems/cyphersystem/icons/items/cypher.svg",
+      "documentCollection": "drsc-es-compendio-foundry.cyphers-fairy-tale",
+      "documentId": "2ROlP6QKrmm11wR6",
+      "_id": "XBx7jAo5lbUPSCdj",
+      "flags": {},
+      "_key": "!tables.results!CkH6ebWiUPmhjbw0.XBx7jAo5lbUPSCdj"
+    },
+    {
+      "type": "pack",
+      "weight": 1,
+      "range": [
+        66,
+        66
+      ],
+      "drawn": false,
+      "text": "Libro sin imágenes",
+      "img": "systems/cyphersystem/icons/items/cypher.svg",
+      "documentCollection": "drsc-es-compendio-foundry.cyphers-fairy-tale",
+      "documentId": "3niH2LzuiLFmkqPN",
+      "_id": "u6FSSi07yOtAjMt5",
+      "flags": {},
+      "_key": "!tables.results!CkH6ebWiUPmhjbw0.u6FSSi07yOtAjMt5"
+    },
+    {
+      "type": "pack",
+      "weight": 1,
+      "range": [
+        67,
+        67
+      ],
+      "drawn": false,
+      "text": "Veneno para tu hija",
+      "img": "systems/cyphersystem/icons/items/cypher.svg",
+      "documentCollection": "drsc-es-compendio-foundry.cyphers-fairy-tale",
+      "documentId": "mY8nIYbYYHfeHs6q",
+      "_id": "fEc03MRIaezfjhDx",
+      "flags": {},
+      "_key": "!tables.results!CkH6ebWiUPmhjbw0.fEc03MRIaezfjhDx"
+    },
+    {
+      "type": "pack",
+      "weight": 1,
+      "range": [
+        68,
+        68
+      ],
+      "drawn": false,
+      "text": "Manzana envenenada",
+      "img": "systems/cyphersystem/icons/items/cypher.svg",
+      "documentCollection": "drsc-es-compendio-foundry.cyphers-fairy-tale",
+      "documentId": "sXWKcA8RqSu50vD6",
+      "_id": "CkX9c2H17mf0mMy9",
+      "flags": {},
+      "_key": "!tables.results!CkH6ebWiUPmhjbw0.CkX9c2H17mf0mMy9"
+    },
+    {
+      "type": "pack",
+      "weight": 1,
+      "range": [
+        69,
+        69
+      ],
+      "drawn": false,
+      "text": "Figurilla (Daño)",
+      "img": "systems/cyphersystem/icons/items/cypher.svg",
+      "documentCollection": "drsc-es-compendio-foundry.cyphers-fairy-tale",
+      "documentId": "baRQVLj5vIryzbtI",
+      "_id": "CR8hd7jIOctnEiNQ",
+      "flags": {},
+      "_key": "!tables.results!CkH6ebWiUPmhjbw0.CR8hd7jIOctnEiNQ"
+    },
+    {
+      "type": "pack",
+      "weight": 1,
+      "range": [
+        70,
+        70
+      ],
+      "drawn": false,
+      "text": "Figurilla (Amor)",
+      "img": "systems/cyphersystem/icons/items/cypher.svg",
+      "documentCollection": "drsc-es-compendio-foundry.cyphers-fairy-tale",
+      "documentId": "UlVOHgRjUtONPm5m",
+      "_id": "8L39Mn6X2HGre30s",
+      "flags": {},
+      "_key": "!tables.results!CkH6ebWiUPmhjbw0.8L39Mn6X2HGre30s"
+    },
+    {
+      "type": "pack",
+      "weight": 1,
+      "range": [
+        71,
+        71
+      ],
+      "drawn": false,
+      "text": "Figurilla (Prosperidad)",
+      "img": "systems/cyphersystem/icons/items/cypher.svg",
+      "documentCollection": "drsc-es-compendio-foundry.cyphers-fairy-tale",
+      "documentId": "OtdkrPm5Ja2REiFJ",
+      "_id": "yiAKFcOi2WIl179H",
+      "flags": {},
+      "_key": "!tables.results!CkH6ebWiUPmhjbw0.yiAKFcOi2WIl179H"
+    },
+    {
+      "type": "pack",
+      "weight": 1,
+      "range": [
+        72,
+        72
+      ],
+      "drawn": false,
+      "text": "Figurilla (Silencio)",
+      "img": "systems/cyphersystem/icons/items/cypher.svg",
+      "documentCollection": "drsc-es-compendio-foundry.cyphers-fairy-tale",
+      "documentId": "GbA7i3okoIIOJqHQ",
+      "_id": "B9eqD9nkVeVOZWp3",
+      "flags": {},
+      "_key": "!tables.results!CkH6ebWiUPmhjbw0.B9eqD9nkVeVOZWp3"
+    },
+    {
+      "type": "pack",
+      "weight": 1,
+      "range": [
+        73,
+        73
+      ],
+      "drawn": false,
+      "text": "Polvo de vida",
+      "img": "systems/cyphersystem/icons/items/cypher.svg",
+      "documentCollection": "drsc-es-compendio-foundry.cyphers-fairy-tale",
+      "documentId": "FaZpmC7t8bzlAS0u",
+      "_id": "ecKofTjjGLCmhFFi",
+      "flags": {},
+      "_key": "!tables.results!CkH6ebWiUPmhjbw0.ecKofTjjGLCmhFFi"
+    },
+    {
+      "type": "pack",
+      "weight": 1,
+      "range": [
+        74,
+        74
+      ],
+      "drawn": false,
+      "text": "Guisante de la Princesa",
+      "img": "systems/cyphersystem/icons/items/cypher.svg",
+      "documentCollection": "drsc-es-compendio-foundry.cyphers-fairy-tale",
+      "documentId": "A7fx6VZM8KFLR17v",
+      "_id": "W2uOop1aBYTucidI",
+      "flags": {},
+      "_key": "!tables.results!CkH6ebWiUPmhjbw0.W2uOop1aBYTucidI"
+    },
+    {
+      "type": "pack",
+      "weight": 1,
+      "range": [
+        75,
+        75
+      ],
+      "drawn": false,
+      "text": "Agujero de conejo",
+      "img": "systems/cyphersystem/icons/items/cypher.svg",
+      "documentCollection": "drsc-es-compendio-foundry.cyphers-fairy-tale",
+      "documentId": "ZUjtw3rHUOXc1I7F",
+      "_id": "14TPsdUPXBed65Tl",
+      "flags": {},
+      "_key": "!tables.results!CkH6ebWiUPmhjbw0.14TPsdUPXBed65Tl"
+    },
+    {
+      "type": "pack",
+      "weight": 1,
+      "range": [
+        76,
+        76
+      ],
+      "drawn": false,
+      "text": "Hoja de Rapunzel",
+      "img": "systems/cyphersystem/icons/items/cypher.svg",
+      "documentCollection": "drsc-es-compendio-foundry.cyphers-fairy-tale",
+      "documentId": "gfzpcNr5DryyOEVL",
+      "_id": "BRE0MFrQqdQ5YByX",
+      "flags": {},
+      "_key": "!tables.results!CkH6ebWiUPmhjbw0.BRE0MFrQqdQ5YByX"
+    },
+    {
+      "type": "pack",
+      "weight": 1,
+      "range": [
+        77,
+        77
+      ],
+      "drawn": false,
+      "text": "Rosa de rojo",
+      "img": "systems/cyphersystem/icons/items/cypher.svg",
+      "documentCollection": "drsc-es-compendio-foundry.cyphers-fairy-tale",
+      "documentId": "PUnED0AHZWQDisux",
+      "_id": "1KEyFakqu6qZEgQe",
+      "flags": {},
+      "_key": "!tables.results!CkH6ebWiUPmhjbw0.1KEyFakqu6qZEgQe"
+    },
+    {
+      "type": "pack",
+      "weight": 1,
+      "range": [
+        78,
+        78
+      ],
+      "drawn": false,
+      "text": "Jabón de sombra",
+      "img": "systems/cyphersystem/icons/items/cypher.svg",
+      "documentCollection": "drsc-es-compendio-foundry.cyphers-fairy-tale",
+      "documentId": "kQKIqofT5My500Y8",
+      "_id": "urswPxPgNt2zb11b",
+      "flags": {},
+      "_key": "!tables.results!CkH6ebWiUPmhjbw0.urswPxPgNt2zb11b"
+    },
+    {
+      "type": "pack",
+      "weight": 1,
+      "range": [
+        79,
+        79
+      ],
+      "drawn": false,
+      "text": "Fragmento de la Luna",
+      "img": "systems/cyphersystem/icons/items/cypher.svg",
+      "documentCollection": "drsc-es-compendio-foundry.cyphers-fairy-tale",
+      "documentId": "TfsNS4r1H9YUCYsH",
+      "_id": "uyeQq39rJvvvoaqw",
+      "flags": {},
+      "_key": "!tables.results!CkH6ebWiUPmhjbw0.uyeQq39rJvvvoaqw"
+    },
+    {
+      "type": "pack",
+      "weight": 1,
+      "range": [
+        80,
+        80
+      ],
+      "drawn": false,
+      "text": "Cuchillo reluciente",
+      "img": "systems/cyphersystem/icons/items/cypher.svg",
+      "documentCollection": "drsc-es-compendio-foundry.cyphers-fairy-tale",
+      "documentId": "MfnnzMwiUIqR0PlC",
+      "_id": "3n4zH7dQ1ZE0m8Po",
+      "flags": {},
+      "_key": "!tables.results!CkH6ebWiUPmhjbw0.3n4zH7dQ1ZE0m8Po"
+    },
+    {
+      "type": "pack",
+      "weight": 1,
+      "range": [
+        81,
+        81
+      ],
+      "drawn": false,
+      "text": "Zapatillas de plata",
+      "img": "systems/cyphersystem/icons/items/cypher.svg",
+      "documentCollection": "drsc-es-compendio-foundry.cyphers-fairy-tale",
+      "documentId": "Hl3E5itxgLJ1t9G8",
+      "_id": "g5QdDUZfRpnE5Hrq",
+      "flags": {},
+      "_key": "!tables.results!CkH6ebWiUPmhjbw0.g5QdDUZfRpnE5Hrq"
+    },
+    {
+      "type": "pack",
+      "weight": 1,
+      "range": [
+        82,
+        82
+      ],
+      "drawn": false,
+      "text": "Hueso cantor",
+      "img": "systems/cyphersystem/icons/items/cypher.svg",
+      "documentCollection": "drsc-es-compendio-foundry.cyphers-fairy-tale",
+      "documentId": "H1I8i4dEk81DXZbv",
+      "_id": "MEbUhz126ZxEszAk",
+      "flags": {},
+      "_key": "!tables.results!CkH6ebWiUPmhjbw0.MEbUhz126ZxEszAk"
+    },
+    {
+      "type": "pack",
+      "weight": 1,
+      "range": [
+        83,
+        83
+      ],
+      "drawn": false,
+      "text": "Hojas de serpiente",
+      "img": "systems/cyphersystem/icons/items/cypher.svg",
+      "documentCollection": "drsc-es-compendio-foundry.cyphers-fairy-tale",
+      "documentId": "ob67ypRA1r0ORFcP",
+      "_id": "luroUFBosQkgc52q",
+      "flags": {},
+      "_key": "!tables.results!CkH6ebWiUPmhjbw0.luroUFBosQkgc52q"
+    },
+    {
+      "type": "pack",
+      "weight": 1,
+      "range": [
+        84,
+        84
+      ],
+      "drawn": false,
+      "text": "Snickersnee",
+      "img": "systems/cyphersystem/icons/items/cypher.svg",
+      "documentCollection": "drsc-es-compendio-foundry.cyphers-fairy-tale",
+      "documentId": "0VDuQuitdFPSfsZz",
+      "_id": "GholLwoKjCcxOJoR",
+      "flags": {},
+      "_key": "!tables.results!CkH6ebWiUPmhjbw0.GholLwoKjCcxOJoR"
+    },
+    {
+      "type": "pack",
+      "weight": 1,
+      "range": [
+        85,
+        85
+      ],
+      "drawn": false,
+      "text": "Canción de los muertos",
+      "img": "systems/cyphersystem/icons/items/cypher.svg",
+      "documentCollection": "drsc-es-compendio-foundry.cyphers-fairy-tale",
+      "documentId": "hB7xEhFu35oecvwy",
+      "_id": "xbQxXO6lHw4I64J8",
+      "flags": {},
+      "_key": "!tables.results!CkH6ebWiUPmhjbw0.xbQxXO6lHw4I64J8"
+    },
+    {
+      "type": "pack",
+      "weight": 1,
+      "range": [
+        86,
+        86
+      ],
+      "drawn": false,
+      "text": "Llave esqueleto del Hechicero",
+      "img": "systems/cyphersystem/icons/items/cypher.svg",
+      "documentCollection": "drsc-es-compendio-foundry.cyphers-fairy-tale",
+      "documentId": "pEmI7sFdxsdV2Ih9",
+      "_id": "vTvjiZKSR01nd27h",
+      "flags": {},
+      "_key": "!tables.results!CkH6ebWiUPmhjbw0.vTvjiZKSR01nd27h"
+    },
+    {
+      "type": "pack",
+      "weight": 1,
+      "range": [
+        87,
+        87
+      ],
+      "drawn": false,
+      "text": "Anillo de espíritu",
+      "img": "systems/cyphersystem/icons/items/cypher.svg",
+      "documentCollection": "drsc-es-compendio-foundry.cyphers-fairy-tale",
+      "documentId": "jxXK0BxLklgdemV2",
+      "_id": "yRiOpfrXposYRZCh",
+      "flags": {},
+      "_key": "!tables.results!CkH6ebWiUPmhjbw0.yRiOpfrXposYRZCh"
+    },
+    {
+      "type": "pack",
+      "weight": 1,
+      "range": [
+        88,
+        88
+      ],
+      "drawn": false,
+      "text": "Sombrero teletransportador",
+      "img": "systems/cyphersystem/icons/items/cypher.svg",
+      "documentCollection": "drsc-es-compendio-foundry.cyphers-fairy-tale",
+      "documentId": "y8EJPwSZ1KzEvY5W",
+      "_id": "H9o2uybd0e1sXp3K",
+      "flags": {},
+      "_key": "!tables.results!CkH6ebWiUPmhjbw0.H9o2uybd0e1sXp3K"
+    },
+    {
+      "type": "pack",
+      "weight": 1,
+      "range": [
+        89,
+        89
+      ],
+      "drawn": false,
+      "text": "Tres agujas",
+      "img": "systems/cyphersystem/icons/items/cypher.svg",
+      "documentCollection": "drsc-es-compendio-foundry.cyphers-fairy-tale",
+      "documentId": "IuSlVnHJcz3E7021",
+      "_id": "FfPe9eWIR0Depopy",
+      "flags": {},
+      "_key": "!tables.results!CkH6ebWiUPmhjbw0.FfPe9eWIR0Depopy"
+    },
+    {
+      "type": "pack",
+      "weight": 1,
+      "range": [
+        90,
+        90
+      ],
+      "drawn": false,
+      "text": "Lágrimas del Hombre de Hojalata",
+      "img": "systems/cyphersystem/icons/items/cypher.svg",
+      "documentCollection": "drsc-es-compendio-foundry.cyphers-fairy-tale",
+      "documentId": "KeHsHdk3nYFePkkZ",
+      "_id": "IN1M2EQpFSzeEtLo",
+      "flags": {},
+      "_key": "!tables.results!CkH6ebWiUPmhjbw0.IN1M2EQpFSzeEtLo"
+    },
+    {
+      "type": "pack",
+      "weight": 1,
+      "range": [
+        91,
+        91
+      ],
+      "drawn": false,
+      "text": "Para Pedro con amor",
+      "img": "systems/cyphersystem/icons/items/cypher.svg",
+      "documentCollection": "drsc-es-compendio-foundry.cyphers-fairy-tale",
+      "documentId": "GBmFF475Ys9DYdJX",
+      "_id": "zJ254VcPbHaULhPM",
+      "flags": {},
+      "_key": "!tables.results!CkH6ebWiUPmhjbw0.zJ254VcPbHaULhPM"
+    },
+    {
+      "type": "pack",
+      "weight": 1,
+      "range": [
+        92,
+        92
+      ],
+      "drawn": false,
+      "text": "Piedra de afilar valerosa",
+      "img": "systems/cyphersystem/icons/items/cypher.svg",
+      "documentCollection": "drsc-es-compendio-foundry.cyphers-fairy-tale",
+      "documentId": "V8AvyXjumY79MiCv",
+      "_id": "1VDGeeKZX7eXJ4Zp",
+      "flags": {},
+      "_key": "!tables.results!CkH6ebWiUPmhjbw0.1VDGeeKZX7eXJ4Zp"
+    },
+    {
+      "type": "pack",
+      "weight": 1,
+      "range": [
+        93,
+        93
+      ],
+      "drawn": false,
+      "text": "Jarrón de lágrimas",
+      "img": "systems/cyphersystem/icons/items/cypher.svg",
+      "documentCollection": "drsc-es-compendio-foundry.cyphers-fairy-tale",
+      "documentId": "U0BNabahPa5Xatee",
+      "_id": "qvJWlUsYkTmTGJLz",
+      "flags": {},
+      "_key": "!tables.results!CkH6ebWiUPmhjbw0.qvJWlUsYkTmTGJLz"
+    },
+    {
+      "type": "pack",
+      "weight": 1,
+      "range": [
+        94,
+        94
+      ],
+      "drawn": false,
+      "text": "Serpiente blanca",
+      "img": "systems/cyphersystem/icons/items/cypher.svg",
+      "documentCollection": "drsc-es-compendio-foundry.cyphers-fairy-tale",
+      "documentId": "QexjdrGUxEsgtQCw",
+      "_id": "Nhzj4BPkWVwZD0VO",
+      "flags": {},
+      "_key": "!tables.results!CkH6ebWiUPmhjbw0.Nhzj4BPkWVwZD0VO"
+    },
+    {
+      "type": "pack",
+      "weight": 1,
+      "range": [
+        95,
+        95
+      ],
+      "drawn": false,
+      "text": "Perla de los deseos",
+      "img": "systems/cyphersystem/icons/items/cypher.svg",
+      "documentCollection": "drsc-es-compendio-foundry.cyphers-fairy-tale",
+      "documentId": "1MGS1bQnWlYyZ8Db",
+      "_id": "rC0r7r9HPtAqtR94",
+      "flags": {},
+      "_key": "!tables.results!CkH6ebWiUPmhjbw0.rC0r7r9HPtAqtR94"
+    },
+    {
+      "type": "pack",
+      "weight": 1,
+      "range": [
+        96,
+        96
+      ],
+      "drawn": false,
+      "text": "Botella de bruja",
+      "img": "systems/cyphersystem/icons/items/cypher.svg",
+      "documentCollection": "drsc-es-compendio-foundry.cyphers-fairy-tale",
+      "documentId": "6hapVRH2KhWUjdJc",
+      "_id": "CSoCz3WbiEWFgAnu",
+      "flags": {},
+      "_key": "!tables.results!CkH6ebWiUPmhjbw0.CSoCz3WbiEWFgAnu"
+    },
+    {
+      "type": "pack",
+      "weight": 1,
+      "range": [
+        97,
+        97
+      ],
+      "drawn": false,
+      "text": "Escalera de bruja",
+      "img": "systems/cyphersystem/icons/items/cypher.svg",
+      "documentCollection": "drsc-es-compendio-foundry.cyphers-fairy-tale",
+      "documentId": "S7XmaEsc3VlG6EJE",
+      "_id": "U9NyLO6f7c8a5mtB",
+      "flags": {},
+      "_key": "!tables.results!CkH6ebWiUPmhjbw0.U9NyLO6f7c8a5mtB"
+    },
+    {
+      "type": "pack",
+      "weight": 1,
+      "range": [
+        98,
+        98
+      ],
+      "drawn": false,
+      "text": "Cuchara de madera",
+      "img": "systems/cyphersystem/icons/items/cypher.svg",
+      "documentCollection": "drsc-es-compendio-foundry.cyphers-fairy-tale",
+      "documentId": "njIhWQ9Skbv8rjPU",
+      "_id": "YNZveYSZkw6ehytD",
+      "flags": {},
+      "_key": "!tables.results!CkH6ebWiUPmhjbw0.YNZveYSZkw6ehytD"
+    },
+    {
+      "type": "pack",
+      "weight": 1,
+      "range": [
+        99,
+        99
+      ],
+      "drawn": false,
+      "text": "Hilo de Yonder",
+      "img": "systems/cyphersystem/icons/items/cypher.svg",
+      "documentCollection": "drsc-es-compendio-foundry.cyphers-fairy-tale",
+      "documentId": "PiQE98bu3tZGuO47",
+      "_id": "NEFhO0mGtbTjUZrD",
+      "flags": {},
+      "_key": "!tables.results!CkH6ebWiUPmhjbw0.NEFhO0mGtbTjUZrD"
+    },
+    {
+      "type": "text",
+      "weight": 1,
+      "range": [
+        100,
+        100
+      ],
+      "drawn": false,
+      "documentCollection": "",
+      "_id": "jxSR4cXwhk332pQv",
+      "text": "Tira en las tablas de Cyphers del Cypher System Rulebook",
+      "img": "icons/svg/d20-black.svg",
+      "documentId": null,
+      "flags": {},
+      "_key": "!tables.results!CkH6ebWiUPmhjbw0.jxSR4cXwhk332pQv"
+    }
+  ],
+  "formula": "1d100",
+  "replacement": true,
+  "displayRoll": true,
+  "ownership": {
+    "default": 0,
+    "yThCrv1jSfPXOC2U": 3
+  },
+  "flags": {
+    "core": {
+      "sourceId": "RollTable.F4u13ELpVd7cSViB"
+    }
+  },
+  "_stats": {
+    "systemId": "cyphersystem",
+    "systemVersion": "2.6.2",
+    "coreVersion": "12.328",
+    "createdTime": 1685281290152,
+    "modifiedTime": 1685560308636,
+    "lastModifiedBy": "7luxagQiisUFvSQn",
+    "compendiumSource": "RollTable.F4u13ELpVd7cSViB",
+    "duplicateSource": null
+  },
+  "folder": "0RS7WhapO2MR1n3V",
+  "sort": 125000,
+  "_id": "CkH6ebWiUPmhjbw0",
+  "_key": "!tables!CkH6ebWiUPmhjbw0"
+}

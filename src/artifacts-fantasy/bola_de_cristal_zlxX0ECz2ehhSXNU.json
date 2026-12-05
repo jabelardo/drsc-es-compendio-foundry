@@ -1,0 +1,60 @@
+{
+  "name": "Bola de cristal",
+  "type": "artifact",
+  "img": "systems/cyphersystem/icons/items/artifact.svg",
+  "effects": [],
+  "flags": {
+    "core": {
+      "sourceId": "Compendium.drsc-es-compendio-foundry.artifacts-fantasy.CTaneLFTcpJLvNxu"
+    }
+  },
+  "system": {
+    "version": 2,
+    "description": "<p><strong>Nivel:</strong> 1d6 + 3</p><p><strong>Aspecto:</strong> Orbe cristalino o de vidrio del tamaño de un melón, con o sin soporte de apoyo.</p><p><strong>Efecto:</strong> Permite al usuario escudriñar (ver) lugares y criaturas remotas. El usuario debe hacer una tarea de Intelecto de dificultad 2 para activar la bola de cristal, luego usar una acción intentando que muestre una persona o localización que conozca. El usuario debe tener éxito en una tarea de Intelecto contra el nivel del objetivo; de lo contrario, el cristal sólo muestra imágenes indistintas o engañosas. La tirada de tarea se ve modificada por lo familiar que sea el objetivo para el usuario, lo disponible que esté para ser visto y lo lejos que esté.</p><table><thead><tr><th>Familiaridad</th><th>Dificultad</th></tr></thead><tbody><tr><td>Sólo tienen nombre o descripción</td><td>Obstaculizado</td></tr><tr><td>El objetivo ha sido visitado</td><td>Aliviado</td></tr><tr><td>El usuario conoce bien el objetivo</td><td>Aliviado</td></tr></tbody></table><table><thead><tr><th>Disponibilidad</th><th>Dificultad</th></tr></thead><tbody><tr><td>El objetivo está dispuesto</td><td>Aliviado</td></tr><tr><td>El objetivo no está dispuesto</td><td>Obstaculizado</td></tr></tbody></table><table><thead><tr><th>Distancia</th><th>Dificultad</th></tr></thead><tbody><tr><td>Más de 1,6 km [1 milla]</td><td>Obstaculizado</td></tr><tr><td>Más de 16 km [10 millas]</td><td>Obstaculizado</td></tr><tr><td>Más de 160 km [100 millas]</td><td>Obstaculizado</td></tr></tbody></table><p>Estos modificadores son acumulativos, por lo que intentar ver a un objetivo de nivel 4 al que el usuario sólo conoce de nombre (+1 grado), no está dispuesto (+1 grado) y se encuentra a 32 km [20 millas] de distancia (+2 grados) es una tarea de dificultad 8.</p><p>El cristal muestra la criatura o el área durante un minuto antes de que la imagen se vuelva confusa y el artefacto deba activarse de nuevo.</p><p>Además de las opciones normales para usar Esfuerzo, el usuario puede elegir aplicar un nivel de Esfuerzo para abrir una comunicación bidireccional con el área visualizada. Todas las criaturas de la zona pueden sentir la presencia del usuario y oír su voz, y las criaturas pueden hablar con el usuario y ser oídas por él.</p><p><strong>Agotamiento:</strong> 1 en 1d20</p><p>Las defensas de una criatura no dispuesta contra ataques mágicos y de Intelecto deben obstaculizar los intentos de Clarividencia del mismo modo que lo harían contra un hechizo mental directamente dañino.</p>",
+    "archived": false,
+    "favorite": false,
+    "basic": {
+      "level": "1d6+3",
+      "depletion": "1 en [[/r 1d20 # Depletion roll]]",
+      "identified": true
+    },
+    "settings": {
+      "general": {
+        "nameUnidentified": ""
+      }
+    },
+    "rollButton": {
+      "pool": "Pool",
+      "skill": "Practiced",
+      "assets": 0,
+      "effort1": 0,
+      "effort2": 0,
+      "effort3": 0,
+      "stepModifier": "eased",
+      "additionalSteps": 0,
+      "additionalCost": 0,
+      "damage": 0,
+      "damagePerLOE": 3,
+      "teen": "",
+      "bonus": 0
+    }
+  },
+  "_stats": {
+    "systemId": "cyphersystem",
+    "systemVersion": "2.3.0",
+    "coreVersion": "12.328",
+    "createdTime": 1676367597888,
+    "modifiedTime": 1676451418881,
+    "lastModifiedBy": "yThCrv1jSfPXOC2U",
+    "compendiumSource": "Compendium.drsc-es-compendio-foundry.artifacts-fantasy.CTaneLFTcpJLvNxu",
+    "duplicateSource": null
+  },
+  "folder": null,
+  "sort": 0,
+  "ownership": {
+    "default": 0,
+    "yThCrv1jSfPXOC2U": 3
+  },
+  "_id": "zlxX0ECz2ehhSXNU",
+  "_key": "!items!zlxX0ECz2ehhSXNU"
+}

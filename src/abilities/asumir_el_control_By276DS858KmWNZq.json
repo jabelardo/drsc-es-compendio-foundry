@@ -1,0 +1,63 @@
+{
+  "_id": "By276DS858KmWNZq",
+  "name": "Asumir el control",
+  "type": "ability",
+  "img": "systems/cyphersystem/icons/items/ability.svg",
+  "effects": [],
+  "folder": null,
+  "sort": 0,
+  "flags": {
+    "core": {
+      "sourceId": "Compendium.drsc-es-compendio-foundry.abilities.By276DS858KmWNZq"
+    }
+  },
+  "system": {
+    "version": 2,
+    "description": "<p>Controlas las acciones de otra criatura con la que hayas interactuado o que hayas estudiado durante al menos una ronda. Este efecto dura diez minutos. El objetivo debe ser de nivel 2 o inferior. Una vez que has asumido el control, el objetivo actúa como si quisiera cumplir tu deseo lo mejor posible, utilizando libremente su propio juicio, a menos que utilices una acción para darle una instrucción específica asunto por asunto. Además de las opciones normales para usar Esfuerzo, puedes elegir usar Esfuerzo para aumentar el nivel máximo del objetivo. Así, para intentar ordenar a un objetivo de nivel 5 (tres niveles por encima del límite normal), debes aplicar tres niveles de Esfuerzo. Cuando el efecto termina, el objetivo recuerda todo lo sucedido y reacciona según su naturaleza y tu relación con él; asumir el control puede agriar esa relación si antes era positiva. Acción para iniciar.</p>",
+    "archived": false,
+    "favorite": false,
+    "settings": {
+      "rollButton": {
+        "pool": "Pool",
+        "skill": "Practiced",
+        "assets": 0,
+        "effort1": 0,
+        "effort2": 0,
+        "effort3": 0,
+        "stepModifier": "eased",
+        "additionalSteps": 0,
+        "additionalCost": 0,
+        "damage": 0,
+        "damagePerLOE": 3,
+        "teen": "",
+        "bonus": 0,
+        "macroUuid": "",
+        "macroExecuteAsGM": false
+      },
+      "general": {
+        "sorting": "Ability",
+        "spellTier": "low",
+        "unmaskedForm": "Mask"
+      }
+    },
+    "basic": {
+      "cost": "6+",
+      "pool": "Intellect"
+    }
+  },
+  "ownership": {
+    "default": 0,
+    "k2TkElLx959B0lm5": 3
+  },
+  "_stats": {
+    "systemId": "cyphersystem",
+    "systemVersion": "2.0.0-a1",
+    "coreVersion": "12.328",
+    "createdTime": null,
+    "modifiedTime": 1664959713595,
+    "lastModifiedBy": "rLeavHPrdkq6xjNt",
+    "compendiumSource": "Compendium.drsc-es-compendio-foundry.abilities.By276DS858KmWNZq",
+    "duplicateSource": null
+  },
+  "_key": "!items!By276DS858KmWNZq"
+}

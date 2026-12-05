@@ -1,0 +1,63 @@
+{
+  "_id": "dPFQTFRzv7D7PYKq",
+  "name": "Cuerpo mejorado",
+  "type": "ability",
+  "img": "systems/cyphersystem/icons/items/ability.svg",
+  "effects": [],
+  "folder": null,
+  "sort": 0,
+  "flags": {
+    "core": {
+      "sourceId": "Compendium.drsc-es-compendio-foundry.abilities.dPFQTFRzv7D7PYKq"
+    }
+  },
+  "system": {
+    "version": 2,
+    "description": "<p>Tus partes de máquina te otorgan +1 a la Armadura, +3 a tu Reserva de Vigor y +3 a tu Reserva de Velocidad. Las habilidades, medicinas y técnicas de curación tradicionales te funcionan sólo a medias. Cada vez que empiezas con la salud completa, los primeros 5 puntos de daño que recibes no pueden curarse de estas formas ni recuperarse normalmente. En su lugar, deberás utilizar habilidades y destrezas de reparación para restaurar esos puntos. Por ejemplo, si empiezas con una Reserva de Vigor completa de 10 y recibes 8 puntos de daño, puedes usar Tiradas de Recuperación para restaurar 3 puntos, pero los 5 puntos restantes debes restaurarlos con tareas de reparación. Capacitador.</p>",
+    "archived": false,
+    "favorite": false,
+    "settings": {
+      "rollButton": {
+        "pool": "Pool",
+        "skill": "Practiced",
+        "assets": "0",
+        "effort1": "0",
+        "effort2": "0",
+        "effort3": "0",
+        "stepModifier": "eased",
+        "additionalSteps": 0,
+        "additionalCost": 0,
+        "damage": 0,
+        "damagePerLOE": 3,
+        "teen": "",
+        "bonus": 0,
+        "macroUuid": "",
+        "macroExecuteAsGM": false
+      },
+      "general": {
+        "sorting": "Ability",
+        "spellTier": "low",
+        "unmaskedForm": "Mask"
+      }
+    },
+    "basic": {
+      "cost": "0",
+      "pool": "Pool"
+    }
+  },
+  "ownership": {
+    "default": 0,
+    "k2TkElLx959B0lm5": 3
+  },
+  "_stats": {
+    "systemId": "cyphersystem",
+    "systemVersion": "2.10.3",
+    "coreVersion": "12.328",
+    "createdTime": null,
+    "modifiedTime": 1698392036683,
+    "lastModifiedBy": "8a7UeBuE2Te4Qbf0",
+    "compendiumSource": "Compendium.drsc-es-compendio-foundry.abilities.dPFQTFRzv7D7PYKq",
+    "duplicateSource": null
+  },
+  "_key": "!items!dPFQTFRzv7D7PYKq"
+}

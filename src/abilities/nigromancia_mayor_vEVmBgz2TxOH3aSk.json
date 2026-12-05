@@ -1,0 +1,63 @@
+{
+  "_id": "vEVmBgz2TxOH3aSk",
+  "name": "Nigromancia mayor",
+  "type": "ability",
+  "img": "systems/cyphersystem/icons/items/ability.svg",
+  "effects": [],
+  "folder": null,
+  "sort": 0,
+  "flags": {
+    "core": {
+      "sourceId": "Compendium.drsc-es-compendio-foundry.abilities.vEVmBgz2TxOH3aSk"
+    }
+  },
+  "system": {
+    "version": 2,
+    "description": "<p>Esta capacidad funciona como la de @UUID[Compendium.drsc-es-compendio-foundry.abilities.Item.yaLHxRtVBhveqHJA]{Nigromancia}, excepto que crea una criatura de nivel 3. Acción para animar.</p>",
+    "archived": false,
+    "favorite": false,
+    "settings": {
+      "rollButton": {
+        "pool": "Pool",
+        "skill": "Practiced",
+        "assets": "0",
+        "effort1": "0",
+        "effort2": "0",
+        "effort3": "0",
+        "stepModifier": "eased",
+        "additionalSteps": 0,
+        "additionalCost": 0,
+        "damage": 0,
+        "damagePerLOE": 3,
+        "teen": "",
+        "bonus": 0,
+        "macroUuid": "",
+        "macroExecuteAsGM": false
+      },
+      "general": {
+        "sorting": "Ability",
+        "spellTier": "low",
+        "unmaskedForm": "Mask"
+      }
+    },
+    "basic": {
+      "cost": "5+",
+      "pool": "Intellect"
+    }
+  },
+  "ownership": {
+    "default": 0,
+    "k2TkElLx959B0lm5": 3
+  },
+  "_stats": {
+    "systemId": "cyphersystem",
+    "systemVersion": "2.10.3",
+    "coreVersion": "12.328",
+    "createdTime": null,
+    "modifiedTime": 1698391882729,
+    "lastModifiedBy": "8a7UeBuE2Te4Qbf0",
+    "compendiumSource": "Compendium.drsc-es-compendio-foundry.abilities.vEVmBgz2TxOH3aSk",
+    "duplicateSource": null
+  },
+  "_key": "!items!vEVmBgz2TxOH3aSk"
+}

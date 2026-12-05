@@ -1,0 +1,45 @@
+{
+  "name": "Anillo portal",
+  "type": "artifact",
+  "img": "systems/cyphersystem/icons/items/artifact.svg",
+  "system": {
+    "version": 2,
+    "description": "<p><strong>Nivel:</strong> 1d6 + 4</p><p><strong>Aspecto:</strong> Anillo ponible de material desconocido</p><p><strong>Efecto:</strong> Crea un escudo de tamaño completo que puede usarse como escudo normal en combate para un personaje, dando una ventaja en las tiradas de Defensa por Velocidad por ese combate, tras el cual vuelve a su forma de anillo. También, el portador puede ordenar al escudo desplegado que se convierta en una puerta estelar funcional que permanece abierta durante una hora, que conduce a un destino extraño (que el portador pudiera conocer, si realizó suficientes análisis en el anillo u obtuvo la información antes de usar la función).</p><p><strong>Agotamiento:</strong> Automático (si se forma la puerta)</p>",
+    "archived": false,
+    "favorite": false,
+    "basic": {
+      "level": "1d6+4",
+      "depletion": "automático",
+      "identified": true
+    },
+    "settings": {
+      "general": {
+        "nameUnidentified": ""
+      }
+    }
+  },
+  "effects": [],
+  "ownership": {
+    "default": 0,
+    "yThCrv1jSfPXOC2U": 3
+  },
+  "flags": {
+    "core": {
+      "sourceId": "Item.atORCBgFMRcQOetE"
+    }
+  },
+  "_stats": {
+    "systemId": "cyphersystem",
+    "systemVersion": "2.3.0",
+    "coreVersion": "12.328",
+    "createdTime": 1676998216515,
+    "modifiedTime": 1676998290531,
+    "lastModifiedBy": "yThCrv1jSfPXOC2U",
+    "compendiumSource": "Item.atORCBgFMRcQOetE",
+    "duplicateSource": null
+  },
+  "folder": null,
+  "sort": 0,
+  "_id": "2UCNN99ZdN1hHnLj",
+  "_key": "!items!2UCNN99ZdN1hHnLj"
+}

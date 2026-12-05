@@ -1,0 +1,253 @@
+{
+  "name": "Cyphers de monstruos clásicos",
+  "img": "icons/svg/d20-grey.svg",
+  "description": "",
+  "results": [
+    {
+      "type": "pack",
+      "weight": 1,
+      "range": [
+        1,
+        1
+      ],
+      "drawn": false,
+      "text": "Sirena anatema (críptidos)",
+      "img": "systems/cyphersystem/icons/items/cypher.svg",
+      "documentCollection": "drsc-es-compendio-foundry.cyphers-horror",
+      "documentId": "7FHH2dQFzDuO5tRi",
+      "_id": "cbu8ezZQBfkkNFSR",
+      "flags": {},
+      "_key": "!tables.results!XlzSKRHx5dqVkYmD.cbu8ezZQBfkkNFSR"
+    },
+    {
+      "type": "pack",
+      "weight": 1,
+      "range": [
+        2,
+        2
+      ],
+      "drawn": false,
+      "text": "Sirena anatema (momias)",
+      "img": "systems/cyphersystem/icons/items/cypher.svg",
+      "documentCollection": "drsc-es-compendio-foundry.cyphers-horror",
+      "documentId": "XgCPT7ToRpfuVEMm",
+      "_id": "1qPgYaXpiKDCld2t",
+      "flags": {},
+      "_key": "!tables.results!XlzSKRHx5dqVkYmD.1qPgYaXpiKDCld2t"
+    },
+    {
+      "type": "pack",
+      "weight": 2,
+      "range": [
+        3,
+        4
+      ],
+      "drawn": false,
+      "text": "Sirena anatema (no muertos)",
+      "img": "systems/cyphersystem/icons/items/cypher.svg",
+      "documentCollection": "drsc-es-compendio-foundry.cyphers-horror",
+      "documentId": "Dy9Wwb2GIMgtreTS",
+      "_id": "NseECMRNQIDEQLj0",
+      "flags": {},
+      "_key": "!tables.results!XlzSKRHx5dqVkYmD.NseECMRNQIDEQLj0"
+    },
+    {
+      "type": "pack",
+      "weight": 2,
+      "range": [
+        5,
+        6
+      ],
+      "drawn": false,
+      "text": "Sirena anatema (vampiros)",
+      "img": "systems/cyphersystem/icons/items/cypher.svg",
+      "documentCollection": "drsc-es-compendio-foundry.cyphers-horror",
+      "documentId": "rbyrTS2eYk1x90iu",
+      "_id": "T3JK0WhEHWmjugqA",
+      "flags": {},
+      "_key": "!tables.results!XlzSKRHx5dqVkYmD.T3JK0WhEHWmjugqA"
+    },
+    {
+      "type": "pack",
+      "weight": 2,
+      "range": [
+        7,
+        8
+      ],
+      "drawn": false,
+      "text": "Sirena anatema (hombres lobo)",
+      "img": "systems/cyphersystem/icons/items/cypher.svg",
+      "documentCollection": "drsc-es-compendio-foundry.cyphers-horror",
+      "documentId": "qqBrauJkPHI5qG0S",
+      "_id": "x8FZPLig1zlTPISA",
+      "flags": {},
+      "_key": "!tables.results!XlzSKRHx5dqVkYmD.x8FZPLig1zlTPISA"
+    },
+    {
+      "type": "pack",
+      "weight": 1,
+      "range": [
+        9,
+        9
+      ],
+      "drawn": false,
+      "text": "Vivisector cerebral ascendente",
+      "img": "systems/cyphersystem/icons/items/cypher.svg",
+      "documentCollection": "drsc-es-compendio-foundry.cyphers-horror",
+      "documentId": "EuX5466nLH7L4gmw",
+      "_id": "7AKUkPtRzyFbiDzM",
+      "flags": {},
+      "_key": "!tables.results!XlzSKRHx5dqVkYmD.7AKUkPtRzyFbiDzM"
+    },
+    {
+      "type": "pack",
+      "weight": 1,
+      "range": [
+        10,
+        10
+      ],
+      "drawn": false,
+      "text": "Vivisector de carne ascendente",
+      "img": "systems/cyphersystem/icons/items/cypher.svg",
+      "documentCollection": "drsc-es-compendio-foundry.cyphers-horror",
+      "documentId": "ohfJFNFl46EuNd7i",
+      "_id": "n9R2OTsBIl7uNF1d",
+      "flags": {},
+      "_key": "!tables.results!XlzSKRHx5dqVkYmD.n9R2OTsBIl7uNF1d"
+    },
+    {
+      "type": "pack",
+      "weight": 1,
+      "range": [
+        11,
+        11
+      ],
+      "drawn": false,
+      "text": "Vaso canopo corrupto",
+      "img": "systems/cyphersystem/icons/items/cypher.svg",
+      "documentCollection": "drsc-es-compendio-foundry.cyphers-horror",
+      "documentId": "sNTD3ATn9TzL3iKk",
+      "_id": "RihaSwZnmtCZSFSR",
+      "flags": {},
+      "_key": "!tables.results!XlzSKRHx5dqVkYmD.RihaSwZnmtCZSFSR"
+    },
+    {
+      "type": "pack",
+      "weight": 1,
+      "range": [
+        12,
+        12
+      ],
+      "drawn": false,
+      "text": "Longevidad decapitativa",
+      "img": "systems/cyphersystem/icons/items/cypher.svg",
+      "documentCollection": "drsc-es-compendio-foundry.cyphers-horror",
+      "documentId": "IyXc8FqOHE3robtW",
+      "_id": "RoiKLjykUITrIJ5Z",
+      "flags": {},
+      "_key": "!tables.results!XlzSKRHx5dqVkYmD.RoiKLjykUITrIJ5Z"
+    },
+    {
+      "type": "pack",
+      "weight": 1,
+      "range": [
+        13,
+        13
+      ],
+      "drawn": false,
+      "text": "Detector de fantasmas",
+      "img": "systems/cyphersystem/icons/items/cypher.svg",
+      "documentCollection": "drsc-es-compendio-foundry.cyphers-horror",
+      "documentId": "m1T7xBh4fvJFnxUk",
+      "_id": "j1juRSwqEBzKTWDO",
+      "flags": {},
+      "_key": "!tables.results!XlzSKRHx5dqVkYmD.j1juRSwqEBzKTWDO"
+    },
+    {
+      "type": "pack",
+      "weight": 3,
+      "range": [
+        14,
+        16
+      ],
+      "drawn": false,
+      "text": "Suero de invisibilidad",
+      "img": "systems/cyphersystem/icons/items/cypher.svg",
+      "documentCollection": "drsc-es-compendio-foundry.cyphers-horror",
+      "documentId": "00hW0Qry5d8OFA51",
+      "_id": "d4ciWqQ8ApKQKBcM",
+      "flags": {},
+      "_key": "!tables.results!XlzSKRHx5dqVkYmD.d4ciWqQ8ApKQKBcM"
+    },
+    {
+      "type": "pack",
+      "weight": 1,
+      "range": [
+        17,
+        17
+      ],
+      "drawn": false,
+      "text": "Reanimador",
+      "img": "systems/cyphersystem/icons/items/cypher.svg",
+      "documentCollection": "drsc-es-compendio-foundry.cyphers-horror",
+      "documentId": "4cJZ5BwpbnA2t6Pc",
+      "_id": "BsoKCFkaO85wMBGS",
+      "flags": {},
+      "_key": "!tables.results!XlzSKRHx5dqVkYmD.BsoKCFkaO85wMBGS"
+    },
+    {
+      "type": "pack",
+      "weight": 2,
+      "range": [
+        18,
+        19
+      ],
+      "drawn": false,
+      "text": "Infusión de plajobe",
+      "img": "systems/cyphersystem/icons/items/cypher.svg",
+      "documentCollection": "drsc-es-compendio-foundry.cyphers-horror",
+      "documentId": "DRkZcUXoNn7GX9fb",
+      "_id": "m2SKnEuL3lA9Cbz1",
+      "flags": {},
+      "_key": "!tables.results!XlzSKRHx5dqVkYmD.m2SKnEuL3lA9Cbz1"
+    },
+    {
+      "type": "pack",
+      "weight": 1,
+      "range": [
+        20,
+        20
+      ],
+      "drawn": false,
+      "text": "Miembro afantasmizado",
+      "img": "systems/cyphersystem/icons/items/cypher.svg",
+      "documentCollection": "drsc-es-compendio-foundry.cyphers-horror",
+      "documentId": "TatHl9OP8JBFNkvY",
+      "_id": "2x9UVvN4MdIAL2QD",
+      "flags": {},
+      "_key": "!tables.results!XlzSKRHx5dqVkYmD.2x9UVvN4MdIAL2QD"
+    }
+  ],
+  "formula": "1d20",
+  "replacement": true,
+  "displayRoll": true,
+  "flags": {},
+  "_stats": {
+    "systemId": "cyphersystem",
+    "systemVersion": "2.6.2",
+    "coreVersion": "12.328",
+    "createdTime": 1683655610548,
+    "modifiedTime": 1685560202375,
+    "lastModifiedBy": "7luxagQiisUFvSQn",
+    "compendiumSource": null,
+    "duplicateSource": null
+  },
+  "_id": "XlzSKRHx5dqVkYmD",
+  "folder": "Y2TN81x3OW1ojdbn",
+  "sort": 150000,
+  "ownership": {
+    "default": 0,
+    "yThCrv1jSfPXOC2U": 3
+  },
+  "_key": "!tables!XlzSKRHx5dqVkYmD"
+}

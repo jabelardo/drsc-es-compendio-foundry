@@ -1,0 +1,63 @@
+{
+  "_id": "h3G0Ven2SoaPCbk4",
+  "name": "Salvamento y confort",
+  "type": "ability",
+  "img": "systems/cyphersystem/icons/items/ability.svg",
+  "effects": [],
+  "folder": null,
+  "sort": 0,
+  "flags": {
+    "core": {
+      "sourceId": "Compendium.drsc-es-compendio-foundry.abilities.h3G0Ven2SoaPCbk4"
+    }
+  },
+  "system": {
+    "version": 2,
+    "description": "<p>Estás familiarizado con el espacio abierto. Si dedicas una hora a utilizar los sensores de tu nave espacial y haces una tirada de Intelecto de dificultad 3, puedes encontrar salvamento en forma de naves espaciales abandonadas, motas de materia a la deriva que alguna vez estuvieron habitadas, o un lugar para esconderse de la persecución en lo que la mayoría de la gente asumiría como espacio vacío (como en una nebulosa, un campo de asteroides o la sombra de una luna). El salvamento que se encuentra incluye suficiente comida y agua para ti y para varias personas, así como la posibilidad de que haya armas, ropa, artefactos tecnológicos, supervivientes u otros objetos utilizables. En otros contextos, esta capacidad cuenta como competencia en tareas relacionadas con la percepción. Acción para iniciar, una hora para completar.</p>",
+    "archived": false,
+    "favorite": false,
+    "settings": {
+      "rollButton": {
+        "pool": "Pool",
+        "skill": "Practiced",
+        "assets": 0,
+        "effort1": 0,
+        "effort2": 0,
+        "effort3": 0,
+        "stepModifier": "eased",
+        "additionalSteps": 0,
+        "additionalCost": 0,
+        "damage": 0,
+        "damagePerLOE": 3,
+        "teen": "",
+        "bonus": 0,
+        "macroUuid": "",
+        "macroExecuteAsGM": false
+      },
+      "general": {
+        "sorting": "Ability",
+        "spellTier": "low",
+        "unmaskedForm": "Mask"
+      }
+    },
+    "basic": {
+      "cost": "2",
+      "pool": "Intellect"
+    }
+  },
+  "ownership": {
+    "default": 0,
+    "k2TkElLx959B0lm5": 3
+  },
+  "_stats": {
+    "systemId": "cyphersystem",
+    "systemVersion": "2.0.0-a1",
+    "coreVersion": "12.328",
+    "createdTime": null,
+    "modifiedTime": 1664959723715,
+    "lastModifiedBy": "rLeavHPrdkq6xjNt",
+    "compendiumSource": "Compendium.drsc-es-compendio-foundry.abilities.h3G0Ven2SoaPCbk4",
+    "duplicateSource": null
+  },
+  "_key": "!items!h3G0Ven2SoaPCbk4"
+}

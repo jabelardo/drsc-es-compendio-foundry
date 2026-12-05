@@ -1,0 +1,173 @@
+{
+  "_id": "Ds2TiPhzGcBio6uy",
+  "name": "Cronófago",
+  "type": "npc",
+  "img": "modules/drsc-es-compendio-foundry/img/tokens/magical-beast.webp",
+  "items": [],
+  "effects": [],
+  "folder": null,
+  "sort": 6500000,
+  "flags": {},
+  "system": {
+    "version": 4,
+    "basic": {
+      "level": 4,
+      "biography": ""
+    },
+    "pools": {
+      "health": {
+        "value": 18,
+        "max": 18
+      }
+    },
+    "combat": {
+      "damage": 5,
+      "armor": 1
+    },
+    "description": "",
+    "notes": "<p>Estas criaturas segmentadas de 2 m [6 pies] de largo parecen en parte larvas que han crecido gigantescas y violentas. Aparecen en lugares donde el tiempo se mueve más lento o más rápido de lo normal, donde las bolas y los líquidos fluyen hacia arriba, o donde un viajero del tiempo ha visitado.</p><p><strong>Motivación:</strong> Alimentación (carne de los que crean, o fueron creados por anomalías de tiempo)</p><p><strong>Entorno:</strong> Grupos de cuatro a ocho aparecen de la nada a un largo alcance de fracturas espacio-temporales en casi cualquier lugar.</p><p><strong>Salud:</strong> 18</p><p><strong>Daño que inflige:</strong> 5 puntos</p><p><strong>Armadura:</strong> 1</p><p><strong>Movimiento:</strong> Corto; puede desfasarse en la dimensión del tiempo (y desaparecer) como movimiento. En su siguiente acción, puede volver a entrar en el mundo hasta 90 m [300 pies] desde donde desapareció (como una acción).</p><p><strong>Ajustes:</strong> Nivel 5 para percepción</p><p><strong>Combate:</strong> Un cronófago ataca con sus mandíbulas aplastantes.</p><p>Un cronófago puede entrar y salir de su dimensión de origen, y utiliza esta habilidad con gran efecto cuando caza una presa. Por ejemplo, puede acercarse a una presa protegida por barreras o elementos del paisaje. También puede utilizar esta habilidad para llamar la atención de la víctima y lanzar un ataque sorpresa por detrás después de haberse teletransportado. Sin embargo, es una acción para que la criatura cambie su fase entre la dimensión del tiempo y la realidad normal.</p><p><strong>Interacción:</strong> Los cronófagos son inquebrantables en su afán por encontrar una presa. Una vez que uno marca su objetivo, sólo matando a la criatura puede alejarse de la presa.</p><p><strong>Uso:</strong> Cuando los PJs dan con un lugar en el que las reglas del espacio-tiempo son poco estrictas y maleables, o si los PJs activan un Cypher u otro dispositivo que interfiere con el flujo regular del tiempo, un grupo de cronófagos puede llegar pronto.</p><p><strong>Botín:</strong> La piel de un cronófago puede ser reutilizada para crear una capa plateada que refleja su entorno, pero el reflejo se retrasa una hora respecto al presente.</p><blockquote><p><strong>Intromisión del DJ:</strong> Si la presa de un cronófago falla su tirada de Defensa por Velocidad, el ataque ignora la Armadura, y la presa debe hacer una tirada de Defensa por Intelecto (dificultad 4) o ser desfasada a la dimensión temporal de origen del cronófago. Las víctimas vuelven automáticamente a la realidad en su siguiente turno, pero son desplazadas 30 m [100 pies] en línea recta hacia arriba o hacia el espacio abierto más cercano. Esto suele provocar una caída que potencialmente causa 10 puntos de daño, deja a las víctimas boca abajo y las aturde, obstaculizando todas las acciones durante una ronda.</p></blockquote>",
+    "settings": {
+      "general": {
+        "initiativeBonus": 0,
+        "hideArchive": false
+      },
+      "equipment": {
+        "ammo": {
+          "active": false
+        },
+        "attacks": {
+          "active": false
+        },
+        "armor": {
+          "active": false
+        },
+        "cyphers": {
+          "active": false,
+          "label": ""
+        },
+        "artifacts": {
+          "active": false,
+          "label": ""
+        },
+        "oddities": {
+          "active": false,
+          "label": ""
+        },
+        "materials": {
+          "active": false,
+          "label": ""
+        }
+      },
+      "skills": {},
+      "abilities": {}
+    },
+    "teen": {
+      "pools": {},
+      "basic": {},
+      "settings": {}
+    }
+  },
+  "ownership": {
+    "default": 0,
+    "N1n5f3sdQOJFmoJe": 3
+  },
+  "prototypeToken": {
+    "name": "Cronófago",
+    "displayName": 50,
+    "actorLink": false,
+    "width": 1,
+    "height": 1,
+    "lockRotation": false,
+    "rotation": 0,
+    "alpha": 1,
+    "light": {
+      "alpha": 0.5,
+      "angle": 360,
+      "bright": 0,
+      "coloration": 1,
+      "dim": 0,
+      "luminosity": 0.5,
+      "saturation": 0,
+      "contrast": 0,
+      "shadows": 0,
+      "animation": {
+        "speed": 5,
+        "intensity": 5,
+        "reverse": false,
+        "type": null
+      },
+      "darkness": {
+        "min": 0,
+        "max": 1
+      },
+      "attenuation": 0.5,
+      "color": null,
+      "negative": false,
+      "priority": 0
+    },
+    "disposition": -1,
+    "displayBars": 20,
+    "bar1": {
+      "attribute": "pools.health"
+    },
+    "bar2": {
+      "attribute": "basic.level"
+    },
+    "flags": {},
+    "randomImg": false,
+    "texture": {
+      "src": "modules/drsc-es-compendio-foundry/img/tokens/magical-beast.webp",
+      "scaleX": 1,
+      "scaleY": 1,
+      "offsetX": 0,
+      "offsetY": 0,
+      "rotation": 0,
+      "tint": "#ffffff",
+      "anchorX": 0.5,
+      "anchorY": 0.5,
+      "fit": "contain",
+      "alphaThreshold": 0.75
+    },
+    "sight": {
+      "angle": 360,
+      "enabled": false,
+      "range": 0,
+      "brightness": 1,
+      "visionMode": "basic",
+      "color": null,
+      "attenuation": 0.1,
+      "saturation": 0,
+      "contrast": 0
+    },
+    "detectionModes": [],
+    "appendNumber": false,
+    "prependAdjective": false,
+    "hexagonalShape": 0,
+    "occludable": {
+      "radius": 0
+    },
+    "ring": {
+      "enabled": false,
+      "colors": {
+        "ring": null,
+        "background": null
+      },
+      "effects": 1,
+      "subject": {
+        "scale": 1,
+        "texture": null
+      }
+    }
+  },
+  "_stats": {
+    "systemId": "cyphersystem",
+    "systemVersion": "2.11.1",
+    "coreVersion": "12.331",
+    "createdTime": null,
+    "modifiedTime": 1744886710794,
+    "lastModifiedBy": "8a7UeBuE2Te4Qbf0",
+    "compendiumSource": null,
+    "duplicateSource": null
+  },
+  "_key": "!actors!Ds2TiPhzGcBio6uy"
+}

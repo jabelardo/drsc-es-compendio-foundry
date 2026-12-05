@@ -1,0 +1,47 @@
+{
+  "name": "Piel de animal",
+  "type": "armor",
+  "img": "systems/cyphersystem/icons/items/armor.svg",
+  "system": {
+    "version": 2,
+    "description": "",
+    "archived": false,
+    "favorite": false,
+    "basic": {
+      "type": "light armor",
+      "rating": 1,
+      "cost": 1,
+      "notes": "su olor obstaculiza las tareas de sigilo"
+    },
+    "settings": {
+      "general": {
+        "unmaskedForm": "Mask"
+      }
+    },
+    "active": true
+  },
+  "effects": [],
+  "ownership": {
+    "default": 0,
+    "rLeavHPrdkq6xjNt": 3
+  },
+  "flags": {
+    "core": {
+      "sourceId": "Item.xZfMq8ZIMGvaRCst"
+    }
+  },
+  "_stats": {
+    "systemId": "cyphersystem",
+    "systemVersion": "3.0.0",
+    "coreVersion": "12.330",
+    "createdTime": 1667122090597,
+    "modifiedTime": 1723554101966,
+    "lastModifiedBy": "8a7UeBuE2Te4Qbf0",
+    "compendiumSource": "Item.xZfMq8ZIMGvaRCst",
+    "duplicateSource": null
+  },
+  "folder": "2xO5uflxArLRGH3s",
+  "sort": 100000,
+  "_id": "WnIcqsOLyuyQKSpZ",
+  "_key": "!items!WnIcqsOLyuyQKSpZ"
+}

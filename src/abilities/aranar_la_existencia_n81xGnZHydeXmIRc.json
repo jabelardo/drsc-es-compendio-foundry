@@ -1,0 +1,63 @@
+{
+  "_id": "n81xGnZHydeXmIRc",
+  "name": "Arañar la existencia",
+  "type": "ability",
+  "img": "systems/cyphersystem/icons/items/ability.svg",
+  "effects": [],
+  "folder": null,
+  "sort": 0,
+  "flags": {
+    "core": {
+      "sourceId": "Compendium.drsc-es-compendio-foundry.abilities.n81xGnZHydeXmIRc"
+    }
+  },
+  "system": {
+    "version": 2,
+    "description": "<p>Puedes elegir desfasar de forma que \"arañas\" la materia normal en una larga racha mientras corres usando @UUID[Compendium.drsc-es-compendio-foundry.abilities.Item.3t1QshyGYnCSo12z]{Esprint en fase}. Esto también te rasga un poco a ti, lo que se refleja en el coste de Vigor. Cuando usas @UUID[Compendium.drsc-es-compendio-foundry.abilities.Item.3t1QshyGYnCSo12z]{Esprint en fase}, infliges 2 puntos de daño (ignora la Armadura) a un objetivo que elijas mientras pasas dentro del alcance inmediato, sin activar el @UUID[Compendium.drsc-es-compendio-foundry.abilities.Item.7f6ulMjWFw2BOK76]{Toque perturbador}. Además de las opciones normales para usar Esfuerzo, puedes elegir usar Esfuerzo para aumentar el número de objetivos a lo largo de tu camino que puedes atacar como parte de la misma acción. Haz una tirada de ataque distinta para cada enemigo. Sigues estando limitado por la cantidad de Esfuerzo que puedes aplicar en una acción. Cualquier cosa que modifique tu ataque o daño se aplica a todos estos ataques.</p><p>Alternativamente, si aplicas Esfuerzo para aumentar el daño en lugar de aliviar la tarea, infliges 2 puntos de daño adicional por nivel de Esfuerzo (en lugar de 3 puntos); el objetivo recibe 1 punto de daño incluso si fallas la tirada de ataque. Capacitador.</p>",
+    "archived": false,
+    "favorite": false,
+    "settings": {
+      "rollButton": {
+        "pool": "Pool",
+        "skill": "Practiced",
+        "assets": 0,
+        "effort1": 0,
+        "effort2": 0,
+        "effort3": 0,
+        "stepModifier": "eased",
+        "additionalSteps": 0,
+        "additionalCost": 0,
+        "damage": 0,
+        "damagePerLOE": 3,
+        "teen": "",
+        "bonus": 0,
+        "macroUuid": "",
+        "macroExecuteAsGM": false
+      },
+      "general": {
+        "sorting": "Ability",
+        "spellTier": "low",
+        "unmaskedForm": "Mask"
+      }
+    },
+    "basic": {
+      "cost": "1+",
+      "pool": "Might"
+    }
+  },
+  "ownership": {
+    "default": 0,
+    "k2TkElLx959B0lm5": 3
+  },
+  "_stats": {
+    "systemId": "cyphersystem",
+    "systemVersion": "2.0.0-a1",
+    "coreVersion": "12.328",
+    "createdTime": null,
+    "modifiedTime": 1664959723776,
+    "lastModifiedBy": "rLeavHPrdkq6xjNt",
+    "compendiumSource": "Compendium.drsc-es-compendio-foundry.abilities.n81xGnZHydeXmIRc",
+    "duplicateSource": null
+  },
+  "_key": "!items!n81xGnZHydeXmIRc"
+}

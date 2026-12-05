@@ -1,0 +1,41 @@
+{
+  "name": "Caza",
+  "_id": "u1WC6ukYW0fdvp85",
+  "folder": null,
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {},
+  "categories": [],
+  "_key": "!journal!u1WC6ukYW0fdvp85",
+  "pages": [
+    {
+      "name": "Caza",
+      "type": "text",
+      "_id": "JgjzImiZrqB8J2s8",
+      "sort": 0,
+      "title": {
+        "show": true,
+        "level": 1
+      },
+      "image": {},
+      "text": {
+        "format": 1,
+        "content": "<p>@focus</p><p>@UUID[Compendium.drsc-es-compendio-foundry.cypher-journals.JournalEntry.HU5p27cbP2MeMvJY.JournalEntryPage.4Sd1hL1GoXUUxC9e]{Caza}</p><p>Eres un cazador al acecho que destaca por abatir a la presa seleccionada.</p><p>@ability @Compendium[drsc-es-compendio-foundry.abilities.b8rtgyatE8o9FaRS] @tier 1</p><p>@ability @Compendium[drsc-es-compendio-foundry.abilities.VAGafmOiBpvU2eq0] @tier 1</p><p>@ability @Compendium[drsc-es-compendio-foundry.abilities.FEkLEYwk7r9KE7oC] @tier 2</p><p>@ability @Compendium[drsc-es-compendio-foundry.abilities.sHdBJdVshvtAqz1K] @tier 2</p><p>Elige uno de:</p><p>@ability @Compendium[drsc-es-compendio-foundry.abilities.aBfj6w1y6noOzB7d] @tier 3</p><p>@ability @Compendium[drsc-es-compendio-foundry.abilities.57txEIyzuPUQOqVP] @tier 3</p><p>@ability @Compendium[drsc-es-compendio-foundry.abilities.uG2ACHNAPoZirp0b] @tier 4</p><p>@ability @Compendium[drsc-es-compendio-foundry.abilities.LE8NtDKG9TzXBv5B] @tier 5</p><p>Elige uno de:</p><p>@ability @Compendium[drsc-es-compendio-foundry.abilities.oroWEBbp3cvrYwH9] @tier 6</p><p>@ability @Compendium[drsc-es-compendio-foundry.abilities.ENO71nxs3MSKzvq6] @tier 6</p>",
+        "markdown": ""
+      },
+      "video": {
+        "controls": true,
+        "volume": 0.5
+      },
+      "src": null,
+      "system": {},
+      "ownership": {
+        "default": -1
+      },
+      "flags": {},
+      "_key": "!journal.pages!u1WC6ukYW0fdvp85.JgjzImiZrqB8J2s8"
+    }
+  ]
+}

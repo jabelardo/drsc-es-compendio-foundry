@@ -1,0 +1,60 @@
+{
+  "type": "ability",
+  "name": "Conocimiento de brujas",
+  "img": "systems/cyphersystem/icons/items/ability.svg",
+  "system": {
+    "version": 2,
+    "description": "<p>Eres competente en los nombres tradicionales, las costumbres, las supuestas guaridas y otros temas relacionados con las brujas de tu mundo. Conoces lo suficiente de al menos una lengua cuasimágica (como el latín o el griego antiguo) para hacerte entender por ellas. Capacitador.</p><blockquote><p>Lo que es una \"bruja\" depende del escenario. En un escenario en el que la magia es rara o secreta, la gente supersticiosa podría considerar una bruja peligrosa a cualquiera que use magia. En otro escenario, \"bruja\" podría referirse a una organización concreta de personas que saben usar la magia.</p></blockquote><blockquote><p><strong>Nota del editor:</strong> En el capítulo de PNJs se describen algunas @UUID[Compendium.drsc-es-compendio-foundry.creatures.Actor.2nv7KEvkNXsUOykU]{brujas} destacadas.</p></blockquote>",
+    "archived": false,
+    "favorite": false,
+    "settings": {
+      "rollButton": {
+        "pool": "Pool",
+        "skill": "Practiced",
+        "assets": "0",
+        "effort1": "0",
+        "effort2": "0",
+        "effort3": "0",
+        "stepModifier": "eased",
+        "additionalSteps": 0,
+        "additionalCost": 0,
+        "damage": 0,
+        "damagePerLOE": 3,
+        "teen": "",
+        "bonus": 0,
+        "macroUuid": "",
+        "macroExecuteAsGM": false
+      },
+      "general": {
+        "sorting": "Ability",
+        "spellTier": "low",
+        "unmaskedForm": "Mask"
+      }
+    },
+    "basic": {
+      "cost": "0",
+      "pool": "Pool"
+    }
+  },
+  "effects": [],
+  "folder": null,
+  "flags": {},
+  "_stats": {
+    "compendiumSource": null,
+    "duplicateSource": null,
+    "coreVersion": "12.331",
+    "systemId": "cyphersystem",
+    "systemVersion": "3.1.1",
+    "createdTime": 1728663366998,
+    "modifiedTime": 1728663366998,
+    "lastModifiedBy": "8a7UeBuE2Te4Qbf0"
+  },
+  "_id": "OfhCGv1YsNRHte14",
+  "sort": 200000,
+  "ownership": {
+    "default": 0,
+    "Y5l4os2gH4UB8COB": 3,
+    "8a7UeBuE2Te4Qbf0": 3
+  },
+  "_key": "!items!OfhCGv1YsNRHte14"
+}

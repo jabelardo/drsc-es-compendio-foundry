@@ -1,0 +1,63 @@
+{
+  "_id": "JUn27j5YI3dRh2jJ",
+  "name": "Estructura de materia oscura",
+  "type": "ability",
+  "img": "systems/cyphersystem/icons/items/ability.svg",
+  "effects": [],
+  "folder": null,
+  "sort": 0,
+  "flags": {
+    "core": {
+      "sourceId": "Compendium.drsc-es-compendio-foundry.abilities.JUn27j5YI3dRh2jJ"
+    }
+  },
+  "system": {
+    "version": 2,
+    "description": "<p>Puedes formar la materia oscura en una gran estructura que consta de hasta diez cubos de 3 m [10 pies]. La estructura puede ser algo compleja, aunque todo tiene el mismo color negro mate del que no brilla la luz. Por lo demás, la estructura puede poseer diferentes densidades, texturas y capacidades. Esto significa que puede incluir ventanas, puertas con cerraduras, mobiliario e incluso decoración, siempre que todo sea negro como la brea. Por ejemplo, se puede dar forma a la materia oscura en una estructura grande y defendible; un puente robusto de 30 m [100 pies]; o cualquier cosa similar. La estructura es una creación de nivel 6 y dura 24 horas. No puedes mantener sólida más de una estructura de este tipo a la vez. Acción.</p>",
+    "archived": false,
+    "favorite": false,
+    "settings": {
+      "rollButton": {
+        "pool": "Pool",
+        "skill": "Practiced",
+        "assets": 0,
+        "effort1": 0,
+        "effort2": 0,
+        "effort3": 0,
+        "stepModifier": "eased",
+        "additionalSteps": 0,
+        "additionalCost": 0,
+        "damage": 0,
+        "damagePerLOE": 3,
+        "teen": "",
+        "bonus": 0,
+        "macroUuid": "",
+        "macroExecuteAsGM": false
+      },
+      "general": {
+        "sorting": "Ability",
+        "spellTier": "low",
+        "unmaskedForm": "Mask"
+      }
+    },
+    "basic": {
+      "cost": "5",
+      "pool": "Intellect"
+    }
+  },
+  "ownership": {
+    "default": 0,
+    "k2TkElLx959B0lm5": 3
+  },
+  "_stats": {
+    "systemId": "cyphersystem",
+    "systemVersion": "2.0.0-a1",
+    "coreVersion": "12.328",
+    "createdTime": null,
+    "modifiedTime": 1664959715885,
+    "lastModifiedBy": "rLeavHPrdkq6xjNt",
+    "compendiumSource": "Compendium.drsc-es-compendio-foundry.abilities.JUn27j5YI3dRh2jJ",
+    "duplicateSource": null
+  },
+  "_key": "!items!JUn27j5YI3dRh2jJ"
+}

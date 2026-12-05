@@ -1,0 +1,41 @@
+{
+  "name": "Decidido",
+  "_id": "oOrPDZnmlUfgXMBZ",
+  "folder": null,
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {},
+  "categories": [],
+  "_key": "!journal!oOrPDZnmlUfgXMBZ",
+  "pages": [
+    {
+      "name": "Decidido",
+      "type": "text",
+      "_id": "M7AqZX4sgYN53GYp",
+      "sort": 0,
+      "title": {
+        "show": true,
+        "level": 1
+      },
+      "image": {},
+      "text": {
+        "format": 1,
+        "content": "<p>@descriptor</p><p>@UUID[Compendium.drsc-es-compendio-foundry.cypher-journals.JournalEntry.6Ql7mKUBM7evgCNf.JournalEntryPage.uTPksiYFN3SC5Q7a]{Decidido}</p><p>Tienes una mentalidad dura, eres voluntarioso e independiente. Nadie puede convencerte de nada ni hacerte cambiar de opinión cuando tú no quieres hacerlo. Esta cualidad no te hace necesariamente inteligente, pero sí te convierte en un baluarte de la fuerza de voluntad y la determinación. Es probable que te vistas y actúes con un estilo único y elegante, sin importarte lo que piensen los demás.</p><p>Obtienes las siguientes características:</p><ul><li><p><strong>Voluntad:</strong> +4 a tu Reserva de Intelecto.</p></li><li><p><strong>Habilidad:</strong> Eres competente en resistir los efectos mentales.</p></li><li><p><strong>Habilidad:</strong> Eres competente en tareas que requieren una atención o concentración increíbles.</p></li><li><p><strong>Incapacidad:</strong> Voluntad no significa brillantez. Cualquier tarea que implique resolver rompecabezas o problemas, memorizar cosas o utilizar la sabiduría se ve obstaculizada.</p></li><li><p><strong>Vínculo con la aventura inicial:</strong> De la siguiente lista, elige cómo te involucraste en la primera aventura.</p></li></ul><ol><li>En contra de tu buen juicio, te uniste a los otros PJs porque viste que estaban en peligro.</li><li>Uno de los otros PJs te convenció de que unirte al grupo sería lo mejor para ti.</li><li>Tienes miedo de lo que pueda pasar si los otros PJs fallan.</li><li>Hay una recompensa en juego, y necesitas el dinero.</li></ol><p>@intellect +4</p>",
+        "markdown": ""
+      },
+      "video": {
+        "controls": true,
+        "volume": 0.5
+      },
+      "src": null,
+      "system": {},
+      "ownership": {
+        "default": -1
+      },
+      "flags": {},
+      "_key": "!journal.pages!oOrPDZnmlUfgXMBZ.M7AqZX4sgYN53GYp"
+    }
+  ]
+}

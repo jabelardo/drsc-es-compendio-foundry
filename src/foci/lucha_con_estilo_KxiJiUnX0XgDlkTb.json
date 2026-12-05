@@ -1,0 +1,41 @@
+{
+  "name": "Lucha con estilo",
+  "_id": "KxiJiUnX0XgDlkTb",
+  "folder": null,
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {},
+  "categories": [],
+  "_key": "!journal!KxiJiUnX0XgDlkTb",
+  "pages": [
+    {
+      "name": "Lucha con estilo",
+      "type": "text",
+      "_id": "j3EfmKTRL9aFcuUe",
+      "sort": 0,
+      "title": {
+        "show": true,
+        "level": 1
+      },
+      "image": {},
+      "text": {
+        "format": 1,
+        "content": "<p>@focus</p><p>@UUID[Compendium.drsc-es-compendio-foundry.cypher-journals.JournalEntry.HU5p27cbP2MeMvJY.JournalEntryPage.ImEepBo90hDw0u7E]{Lucha con estilo}</p><p>Eres un temerario de capa y espada que lucha con un estilo extravagante y entretenido.</p><p>@ability @Compendium[drsc-es-compendio-foundry.abilities.b8rtgyatE8o9FaRS] @tier 1</p><p>@ability @Compendium[drsc-es-compendio-foundry.abilities.GQeO9RXVzeriLsfy] @tier 2</p><p>Elige uno de:</p><p>@ability @Compendium[drsc-es-compendio-foundry.abilities.ra0A8MtQjZEYhJPr] @tier 3</p><p>@ability @Compendium[drsc-es-compendio-foundry.abilities.tmrSKjGmjbxfIqPI] @tier 3</p><p>@ability @Compendium[drsc-es-compendio-foundry.abilities.3JWMtJBjf3oUWaxP] @tier 4</p><p>@ability @Compendium[drsc-es-compendio-foundry.abilities.jaGs9nmLaywdRMUN] @tier 4</p><p>@ability @Compendium[drsc-es-compendio-foundry.abilities.vhGEeFVgyqX1gzRr] @tier 5</p><p>Elige uno de:</p><p>@ability @Compendium[drsc-es-compendio-foundry.abilities.cuK7oPGFdlOPoc44] @tier 6</p><p>@ability @Compendium[drsc-es-compendio-foundry.abilities.G5bTthwpEf5azVHA] @tier 6</p>",
+        "markdown": ""
+      },
+      "video": {
+        "controls": true,
+        "volume": 0.5
+      },
+      "src": null,
+      "system": {},
+      "ownership": {
+        "default": -1
+      },
+      "flags": {},
+      "_key": "!journal.pages!KxiJiUnX0XgDlkTb.j3EfmKTRL9aFcuUe"
+    }
+  ]
+}

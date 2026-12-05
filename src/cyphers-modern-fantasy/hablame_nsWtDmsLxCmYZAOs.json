@@ -1,0 +1,45 @@
+{
+  "type": "cypher",
+  "name": "Háblame",
+  "img": "systems/cyphersystem/icons/items/cypher.svg",
+  "system": {
+    "version": 2,
+    "description": "<p><strong>Nivel:</strong> 1d6 + 2</p><p><strong>Aspecto:</strong> Telaraña, folleto, piezas de construcción</p><p><strong>Efecto:</strong> El usuario puede hablar con cualquier criatura que forme parte de una estructura, como una sirena de la estatua de una fuente, una gárgola de piedra de un rascacielos o un timbre con forma de dragón de una casa particular. El usuario puede hacerle un número de preguntas igual al nivel del Cypher y obtener respuestas verídicas. Las preguntas deben tratar de algo que la criatura pueda saber, como algo que haya visto u oído en la zona, algo que haya sentido o quién la hizo.</p>",
+    "archived": false,
+    "favorite": false,
+    "basic": {
+      "level": "1d6 + 2",
+      "type": [
+        2,
+        1
+      ],
+      "identified": true
+    },
+    "settings": {
+      "general": {
+        "nameUnidentified": ""
+      }
+    }
+  },
+  "effects": [],
+  "folder": null,
+  "flags": {},
+  "_stats": {
+    "compendiumSource": null,
+    "duplicateSource": null,
+    "coreVersion": "12.331",
+    "systemId": "cyphersystem",
+    "systemVersion": "3.1.1",
+    "createdTime": 1728664733345,
+    "modifiedTime": 1728665609482,
+    "lastModifiedBy": "8a7UeBuE2Te4Qbf0"
+  },
+  "_id": "nsWtDmsLxCmYZAOs",
+  "sort": 400000,
+  "ownership": {
+    "default": 0,
+    "Y5l4os2gH4UB8COB": 3,
+    "8a7UeBuE2Te4Qbf0": 3
+  },
+  "_key": "!items!nsWtDmsLxCmYZAOs"
+}

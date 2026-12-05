@@ -1,0 +1,173 @@
+{
+  "name": "Cazador/Leñador",
+  "type": "npc",
+  "img": "modules/drsc-es-compendio-foundry/img/tokens/humanoid_mundane.webp",
+  "system": {
+    "version": 4,
+    "basic": {
+      "level": 2
+    },
+    "pools": {
+      "health": {
+        "value": 8,
+        "max": 8
+      }
+    },
+    "combat": {
+      "damage": 2,
+      "armor": 1
+    },
+    "description": "",
+    "notes": "<p>Un cazador puede estar al servicio de un poderoso usuario de magia, protegiendo una sección de los bosques que considera suya, o simplemente intentando mantener a su familia cortando leña y cazando animales.</p><p><strong>Motivación:</strong> Seguir órdenes, apoyar a sus seres queridos, proteger a los inocentes</p><p><strong>Entorno:</strong> Bosques y otras tierras silvestres</p><p><strong>Salud:</strong> 8</p><p><strong>Daño que inflige:</strong> 2 puntos</p><p><strong>Armadura:</strong> 1</p><p><strong>Movimiento:</strong> Corto</p><p><strong>Ajustes:</strong> Nivel 4 para rastrear y encontrar caminos</p><p><strong>Combate:</strong> Tanto los cazadores como los leñadores conocen el poder del disparo o el golpe perfectamente dirigido. Se toman su tiempo, estabilizan la mano y la respiración, y golpean con precisión y fuerza.</p><p>Cuando no realizan ninguna acción en un turno, su siguiente ataque inflige el doble del daño normal.</p><p><strong>Interacción:</strong> Muchos cazadores y leñadores están motivados por una profunda necesidad de ser leales, pero también son blandos de corazón y tienen un fuerte centro moral. Si se les encarga algo que consideran inaceptable, pueden renunciar a sus promesas y rebelarse.</p><p><strong>Uso:</strong> Dan caza a los personajes por orden de una autoridad superior. Salvan a los PJs Ser amigo de un artesano a menudo tiene beneficios obvios a largo plazo, mientras que robarles tiene ventajas a corto plazo (y posibles desventajas a largo plazo).</p><p><strong>Botín:</strong> Además de su ropa y arma mundana, es probable que tengan un objeto costoso como muestra de la promesa o el afecto a alguien a quien han ayudado o a quien deben lealtad.</p><blockquote><p><strong>Intromisión del DJ:</strong> Un corte perfectamente sincronizado hace caer un árbol en dirección al personaje.</p></blockquote>",
+    "settings": {
+      "general": {
+        "initiativeBonus": 0,
+        "hideArchive": false
+      },
+      "equipment": {
+        "ammo": {
+          "active": false
+        },
+        "attacks": {
+          "active": false
+        },
+        "armor": {
+          "active": false
+        },
+        "cyphers": {
+          "active": false,
+          "label": ""
+        },
+        "artifacts": {
+          "active": false,
+          "label": ""
+        },
+        "oddities": {
+          "active": false,
+          "label": ""
+        },
+        "materials": {
+          "active": false,
+          "label": ""
+        }
+      }
+    }
+  },
+  "prototypeToken": {
+    "name": "Cazador/Leñador",
+    "displayName": 50,
+    "actorLink": false,
+    "texture": {
+      "src": "modules/drsc-es-compendio-foundry/img/tokens/humanoid_mundane.webp",
+      "scaleX": 1,
+      "scaleY": 1,
+      "offsetX": 0,
+      "offsetY": 0,
+      "rotation": 0,
+      "tint": "#ffffff",
+      "anchorX": 0.5,
+      "anchorY": 0.5,
+      "fit": "contain",
+      "alphaThreshold": 0.75
+    },
+    "width": 1,
+    "height": 1,
+    "lockRotation": false,
+    "rotation": 0,
+    "alpha": 1,
+    "disposition": -1,
+    "displayBars": 40,
+    "bar1": {
+      "attribute": "pools.health"
+    },
+    "bar2": {
+      "attribute": "basic.level"
+    },
+    "light": {
+      "alpha": 0.5,
+      "angle": 360,
+      "bright": 0,
+      "color": null,
+      "coloration": 1,
+      "dim": 0,
+      "attenuation": 0.5,
+      "luminosity": 0.5,
+      "saturation": 0,
+      "contrast": 0,
+      "shadows": 0,
+      "animation": {
+        "type": null,
+        "speed": 5,
+        "intensity": 5,
+        "reverse": false
+      },
+      "darkness": {
+        "min": 0,
+        "max": 1
+      },
+      "negative": false,
+      "priority": 0
+    },
+    "sight": {
+      "enabled": false,
+      "range": 0,
+      "angle": 360,
+      "visionMode": "basic",
+      "color": null,
+      "attenuation": 0.1,
+      "brightness": 0,
+      "saturation": 0,
+      "contrast": 0
+    },
+    "detectionModes": [],
+    "flags": {
+      "barbrawl": {
+        "resourceBars": {}
+      }
+    },
+    "randomImg": false,
+    "appendNumber": false,
+    "prependAdjective": false,
+    "hexagonalShape": 0,
+    "occludable": {
+      "radius": 0
+    },
+    "ring": {
+      "enabled": false,
+      "colors": {
+        "ring": null,
+        "background": null
+      },
+      "effects": 1,
+      "subject": {
+        "scale": 1,
+        "texture": null
+      }
+    }
+  },
+  "items": [],
+  "effects": [],
+  "ownership": {
+    "default": 0,
+    "yThCrv1jSfPXOC2U": 3
+  },
+  "flags": {
+    "core": {
+      "sourceId": "Actor.fbSRynrfOk7wZkG3"
+    }
+  },
+  "_stats": {
+    "systemId": "cyphersystem",
+    "systemVersion": "2.11.1",
+    "coreVersion": "12.331",
+    "createdTime": 1685376294896,
+    "modifiedTime": 1744894642255,
+    "lastModifiedBy": "8a7UeBuE2Te4Qbf0",
+    "compendiumSource": "Actor.fbSRynrfOk7wZkG3",
+    "duplicateSource": null
+  },
+  "folder": null,
+  "sort": 1000000,
+  "_id": "PnLhVe7OOaDb2Kks",
+  "_key": "!actors!PnLhVe7OOaDb2Kks"
+}

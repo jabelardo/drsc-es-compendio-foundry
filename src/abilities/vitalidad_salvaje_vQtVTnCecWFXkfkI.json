@@ -1,0 +1,63 @@
+{
+  "_id": "vQtVTnCecWFXkfkI",
+  "name": "Vitalidad salvaje",
+  "type": "ability",
+  "img": "systems/cyphersystem/icons/items/ability.svg",
+  "effects": [],
+  "folder": null,
+  "sort": 0,
+  "flags": {
+    "core": {
+      "sourceId": "Compendium.drsc-es-compendio-foundry.abilities.vQtVTnCecWFXkfkI"
+    }
+  },
+  "system": {
+    "version": 2,
+    "description": "<p>Te sintonizas con la fuerza vital de una criatura natural (de tu tamaño o mayor) hasta un largo alcance que puedas ver. Esta es una tarea de nivel 2 de Intelecto. Si tienes éxito, la criatura no resulta dañada, pero a través de la resonancia con su vitalidad salvaje, obtienes varios beneficios durante un minuto: un recurso a todas tus tareas basadas en Vigor (incluyendo ataques y defensas), +2 a tu Ventaja de Vigor y Ventaja de Velocidad, y 2 puntos adicionales de daño en todos los ataques melé con éxito. Acción para iniciar.</p>",
+    "archived": false,
+    "favorite": false,
+    "settings": {
+      "rollButton": {
+        "pool": "Pool",
+        "skill": "Practiced",
+        "assets": 0,
+        "effort1": 0,
+        "effort2": 0,
+        "effort3": 0,
+        "stepModifier": "eased",
+        "additionalSteps": 0,
+        "additionalCost": 0,
+        "damage": 0,
+        "damagePerLOE": 3,
+        "teen": "",
+        "bonus": 0,
+        "macroUuid": "",
+        "macroExecuteAsGM": false
+      },
+      "general": {
+        "sorting": "Ability",
+        "spellTier": "low",
+        "unmaskedForm": "Mask"
+      }
+    },
+    "basic": {
+      "cost": "4",
+      "pool": "Intellect"
+    }
+  },
+  "ownership": {
+    "default": 0,
+    "k2TkElLx959B0lm5": 3
+  },
+  "_stats": {
+    "systemId": "cyphersystem",
+    "systemVersion": "2.0.0-a1",
+    "coreVersion": "12.328",
+    "createdTime": null,
+    "modifiedTime": 1664959726431,
+    "lastModifiedBy": "rLeavHPrdkq6xjNt",
+    "compendiumSource": "Compendium.drsc-es-compendio-foundry.abilities.vQtVTnCecWFXkfkI",
+    "duplicateSource": null
+  },
+  "_key": "!items!vQtVTnCecWFXkfkI"
+}

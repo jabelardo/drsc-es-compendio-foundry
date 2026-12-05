@@ -1,0 +1,40 @@
+{
+  "name": "Matriz graser",
+  "type": "equipment",
+  "img": "systems/cyphersystem/icons/items/equipment.svg",
+  "system": {
+    "version": 2,
+    "description": "<p>Como la @UUID[Compendium.drsc-es-compendio-foundry.equipment-sci-fi.GoMgtgauSRSK84hS]{matriz láser}, pero colima los rayos gamma, que divergen mucho menos rápido que la luz, permitiendo la comunicación entre planetas. También funciona como sistema de armamento de naves espaciales (pero todas las tareas de ataque que lo utilizan se ven obstaculizadas).</p>",
+    "archived": false,
+    "favorite": false,
+    "basic": {
+      "level": 5,
+      "quantity": 1
+    },
+    "settings": {
+      "general": {
+        "sorting": "Equipment"
+      }
+    }
+  },
+  "effects": [],
+  "flags": {},
+  "_stats": {
+    "systemId": "cyphersystem",
+    "systemVersion": "2.6.2",
+    "coreVersion": "12.328",
+    "createdTime": 1676537518977,
+    "modifiedTime": 1686393667890,
+    "lastModifiedBy": "ZyqFG5NpQtVrpwj7",
+    "compendiumSource": null,
+    "duplicateSource": null
+  },
+  "_id": "NByD58SnAC4iwsi0",
+  "folder": "40FMwVrL57gMPm5j",
+  "sort": 600000,
+  "ownership": {
+    "default": 0,
+    "yThCrv1jSfPXOC2U": 3
+  },
+  "_key": "!items!NByD58SnAC4iwsi0"
+}

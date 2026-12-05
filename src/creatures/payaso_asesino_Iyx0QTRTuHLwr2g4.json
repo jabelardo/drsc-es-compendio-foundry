@@ -1,0 +1,232 @@
+{
+  "_id": "Iyx0QTRTuHLwr2g4",
+  "name": "Payaso asesino",
+  "type": "npc",
+  "img": "modules/drsc-es-compendio-foundry/img/tokens/humanoid_mundane.webp",
+  "items": [],
+  "effects": [],
+  "folder": null,
+  "sort": 7900000,
+  "flags": {},
+  "system": {
+    "version": 4,
+    "basic": {
+      "level": 5
+    },
+    "pools": {
+      "health": {
+        "value": 3,
+        "max": 3
+      }
+    },
+    "combat": {
+      "damage": 1,
+      "armor": 0
+    },
+    "description": "",
+    "notes": "<p>Un payaso -ya sea un muñeco o lo que parece ser una persona maquillada de payaso- podría ser totalmente benigno. Pero si ves uno sentado solo en una habitación oscura, tumbado bajo tu cama o mirándote a través de la rejilla de la alcantarilla de la calle, podría ser un payaso asesino. Los payasos asesinos pueden ser espíritus malignos que poseen a alguien o una persona demente que vive una fantasía homicida. En cualquier caso, son tan peligrosos como cualquier otra cosa que puedas encontrar. Si ves un payaso, corre. Porque podría ser un asesino.</p><p><strong>Motivación:</strong> Homicidio</p><p><strong>Entorno:</strong> Prácticamente en cualquier lugar</p><p><strong>Salud:</strong> 25</p><p><strong>Daño que inflige:</strong> 5 puntos</p><p><strong>Movimiento:</strong> Corto</p><p><strong>Ajustes:</strong> Nivel 7 para detectar falsedades, engaños y persuasión</p><p><strong>Combate:</strong> Un payaso asesino intenta engañar a su víctima haciéndole creer que es un amigo. En realidad, el payaso está preparando una emboscada en la que la víctima puede morir estrangulada en privado. Cuando un payaso asesino ataca con éxito, inflige 5 puntos de daño y pone sus manos alrededor del cuello de la víctima. En cada ronda que la víctima no escape, sufre 5 puntos de daño por ser estrangulada.</p><p>Algunos payasos asesinos conocen trucos que rozan lo sobrenatural. Un payaso de este tipo puede hacer una de las siguientes acciones durante el combate.</p><table><thead><tr><th>d6</th><th>Truco de payaso</th></tr></thead><tbody><tr><td>1</td><td>Revela un secreto que un personaje está ocultando a uno o más de sus aliados.</td></tr><tr><td>2</td><td>Golpea al objetivo en los ojos como ataque de nivel 6, cegando al objetivo durante un minuto.</td></tr><tr><td>3</td><td>Activa una trampilla debajo de la víctima que la hace caer 6 m [20 pies] en un sótano o bodega.</td></tr><tr><td>4</td><td>Desaparece en una puerta o escotilla secreta y reaparece en algún lugar oculto a corto alcance.</td></tr><tr><td>5</td><td>Golpea al objetivo en la garganta como ataque de nivel 6; el ataque de tos resultante hace que el objetivo pierda su siguiente acción.</td></tr><tr><td>6</td><td>Toma un elixir o una bebida energética que cura al payaso asesino de todo el daño sufrido.</td></tr></tbody></table><p><strong>Interacción:</strong> Un payaso asesino es todo bromas, trucos de magia y malabares, hasta que decide que es hora de atacar.</p><p><strong>Uso:</strong> El espeluznante circo que acaba de llegar a la ciudad está custodiado por un payaso asesino, como pronto descubren los investigadores de la noche.</p><p><strong>Botín:</strong> Un payaso asesino puede tener uno o dos Cyphers en forma de zumbido de alegría, tarjetas y baratijas baratas.</p><blockquote><p><strong>Intromisión del DJ:</strong> El payaso arrebata un arma, un Cypher u otro objeto de la mano del personaje como ataque de nivel 6 y, si tiene éxito, lo utiliza inmediatamente contra el personaje.</p></blockquote>",
+    "settings": {
+      "general": {
+        "initiativeBonus": 0,
+        "hideArchive": false
+      },
+      "equipment": {
+        "ammo": {
+          "active": false
+        },
+        "attacks": {
+          "active": false
+        },
+        "armor": {
+          "active": false
+        },
+        "cyphers": {
+          "active": false,
+          "label": ""
+        },
+        "artifacts": {
+          "active": false,
+          "label": ""
+        },
+        "oddities": {
+          "active": false,
+          "label": ""
+        },
+        "materials": {
+          "active": false,
+          "label": ""
+        }
+      },
+      "skills": {},
+      "abilities": {}
+    },
+    "teen": {
+      "pools": {},
+      "basic": {},
+      "settings": {}
+    }
+  },
+  "ownership": {
+    "default": 0,
+    "N1n5f3sdQOJFmoJe": 3
+  },
+  "prototypeToken": {
+    "name": "Payaso asesino",
+    "displayName": 50,
+    "actorLink": false,
+    "width": 1,
+    "height": 1,
+    "lockRotation": false,
+    "rotation": 0,
+    "alpha": 1,
+    "light": {
+      "alpha": 0.5,
+      "angle": 360,
+      "bright": 0,
+      "coloration": 1,
+      "dim": 0,
+      "luminosity": 0.5,
+      "saturation": 0,
+      "contrast": 0,
+      "shadows": 0,
+      "animation": {
+        "speed": 5,
+        "intensity": 5,
+        "reverse": false,
+        "type": null
+      },
+      "darkness": {
+        "min": 0,
+        "max": 1
+      },
+      "attenuation": 0.5,
+      "color": null,
+      "negative": false,
+      "priority": 0
+    },
+    "disposition": -1,
+    "displayBars": 20,
+    "bar1": {
+      "attribute": "pools.health"
+    },
+    "bar2": {
+      "attribute": "basic.level"
+    },
+    "flags": {
+      "barbrawl": {
+        "resourceBars": {
+          "bar1": {
+            "order": 0,
+            "id": "bar1",
+            "attribute": "pools.health",
+            "mincolor": "#FF0000",
+            "maxcolor": "#80FF00",
+            "position": "bottom-inner",
+            "otherVisibility": 0,
+            "ownerVisibility": 50,
+            "gmVisibility": -1,
+            "hideFull": false,
+            "hideEmpty": false,
+            "hideCombat": false,
+            "hideNoCombat": false,
+            "indentLeft": null,
+            "indentRight": null,
+            "shareHeight": false,
+            "style": "user",
+            "label": "",
+            "invert": false,
+            "invertDirection": false,
+            "subdivisions": null,
+            "subdivisionsOwner": false,
+            "fgImage": "",
+            "bgImage": "",
+            "opacity": null
+          },
+          "bar2": {
+            "order": 1,
+            "id": "bar2",
+            "attribute": "basic.level",
+            "max": null,
+            "mincolor": "#000080",
+            "maxcolor": "#80B3FF",
+            "position": "top-inner",
+            "otherVisibility": 0,
+            "ownerVisibility": 50,
+            "gmVisibility": -1,
+            "hideFull": false,
+            "hideEmpty": false,
+            "hideCombat": false,
+            "hideNoCombat": false,
+            "indentLeft": null,
+            "indentRight": null,
+            "shareHeight": false,
+            "style": "user",
+            "label": "",
+            "invert": false,
+            "invertDirection": false,
+            "subdivisions": null,
+            "subdivisionsOwner": false,
+            "fgImage": "",
+            "bgImage": "",
+            "opacity": null
+          }
+        }
+      }
+    },
+    "randomImg": false,
+    "texture": {
+      "src": "modules/drsc-es-compendio-foundry/img/tokens/humanoid_mundane.webp",
+      "scaleX": 1,
+      "scaleY": 1,
+      "offsetX": 0,
+      "offsetY": 0,
+      "rotation": 0,
+      "tint": "#ffffff",
+      "anchorX": 0.5,
+      "anchorY": 0.5,
+      "fit": "contain",
+      "alphaThreshold": 0.75
+    },
+    "sight": {
+      "angle": 360,
+      "enabled": false,
+      "range": 0,
+      "brightness": 1,
+      "visionMode": "basic",
+      "color": null,
+      "attenuation": 0.1,
+      "saturation": 0,
+      "contrast": 0
+    },
+    "detectionModes": [],
+    "appendNumber": false,
+    "prependAdjective": false,
+    "hexagonalShape": 0,
+    "occludable": {
+      "radius": 0
+    },
+    "ring": {
+      "enabled": false,
+      "colors": {
+        "ring": null,
+        "background": null
+      },
+      "effects": 1,
+      "subject": {
+        "scale": 1,
+        "texture": null
+      }
+    }
+  },
+  "_stats": {
+    "systemId": "cyphersystem",
+    "systemVersion": "2.11.1",
+    "coreVersion": "12.331",
+    "createdTime": null,
+    "modifiedTime": 1744887826492,
+    "lastModifiedBy": "8a7UeBuE2Te4Qbf0",
+    "compendiumSource": null,
+    "duplicateSource": null
+  },
+  "_key": "!actors!Iyx0QTRTuHLwr2g4"
+}

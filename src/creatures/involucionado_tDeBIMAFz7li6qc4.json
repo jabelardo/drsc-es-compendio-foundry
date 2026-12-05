@@ -1,0 +1,169 @@
+{
+  "name": "Involucionado",
+  "type": "npc",
+  "img": "modules/drsc-es-compendio-foundry/img/tokens/aberration.webp",
+  "system": {
+    "version": 4,
+    "basic": {
+      "level": 4
+    },
+    "pools": {
+      "health": {
+        "value": 21,
+        "max": 21
+      }
+    },
+    "combat": {
+      "damage": 6,
+      "armor": 0
+    },
+    "description": "",
+    "notes": "<p>Las filiales de seguridad de los conglomerados experimentan regularmente con nuevas formas de crear supersoldados, ya sea para suministrarlos a un gobierno por contrato o para utilizarlos ellos mismos. Estos experimentos han dado lugar a cientos de callejones sin salida, literalmente, además de algunos fracasos peligrosos. Los involucionados son uno de esos peligrosos fracasos. Estos brutos malformados y horribles comparten una herencia común, pero muestran una amplia gama de enfermedades y mutaciones en la carne, como miembros marchitos o manchas elefantinas de piel gruesa y escamosa, partes del cuerpo mal colocadas y anomalías mentales. De mente simple y aquejados de dolor por sus formas retorcidas y rotas, los involucionados descargan todo su odio e ira contra todos los demás.</p><p>Incluso los supersoldados creados con éxito necesitan un régimen regular de medicamentos especializados para mantenerse sanos. La mayoría son enviados a luchar en frentes lejanos, ya sea en una estación espacial distante, en una luna o en otro sistema estelar. Sin sus fármacos, pueden involucionar.</p><p><strong>Motivación:</strong> Alimentación (carne)</p><p><strong>Entorno:</strong> Grupos de tres a cinco, normalmente en lugares donde la seguridad organizada no puede llegar fácilmente</p><p><strong>Salud:</strong> 21 Daño que inflige: 6 a 12 puntos</p><p><strong>Movimiento:</strong> Corto</p><p><strong>Ajustes:</strong> Nivel 6 para tareas de intimidación; nivel 2 para Defensa por Intelecto y Defensa por Velocidad debido a su naturaleza malformada</p><p><strong>Combate:</strong> Los involucionados atacan con una garra, un mordisco o alguna otra parte del cuerpo, infligiendo 6 puntos de daño. Se lanzan sobre sus enemigos con una ferocidad descerebrada y poca consideración por su propia seguridad. Fácilmente frustrado, un involucionado se hace más fuerte a medida que aumenta su furia. Cada vez que falla un ataque, el siguiente se alivia en un grado adicional y el daño que inflige aumenta en 2 puntos (hasta un máximo de 12 puntos). Una vez que el involucionado consigue infligir daño a un objetivo, la cantidad de daño que inflige y la dificultad de sus ataques vuelven a la normalidad. El ciclo vuelve a empezar.</p><p><strong>Interacción:</strong> Los involucionados hablan cuando deben, puntuando sus afirmaciones con gruñidos y ladridos. Su entendimiento parece limitarse a lo que pueden percibir inmediatamente, y tienen dificultades con los conceptos abstractos.</p><p><strong>Uso</strong>: Una expedición a una instalación de investigación de conglomerados en ruinas descubre un quiste de involucionados que viven en sus búnkeres.</p><p><strong>Botín:</strong> Por cada tres involucionados, es probable que uno lleve un Cypher.</p><blockquote><p><strong>Intromisión del DJ:</strong> El involuciona detona al morir, infligiendo 6 puntos de daño a todo lo que esté a su alcance inmediato.</p></blockquote>",
+    "settings": {
+      "general": {
+        "initiativeBonus": 0,
+        "hideArchive": false
+      },
+      "equipment": {
+        "ammo": {
+          "active": false
+        },
+        "attacks": {
+          "active": false
+        },
+        "armor": {
+          "active": false
+        },
+        "cyphers": {
+          "active": false,
+          "label": ""
+        },
+        "artifacts": {
+          "active": false,
+          "label": ""
+        },
+        "oddities": {
+          "active": false,
+          "label": ""
+        },
+        "materials": {
+          "active": false,
+          "label": ""
+        }
+      }
+    }
+  },
+  "prototypeToken": {
+    "name": "Involucionado",
+    "displayName": 50,
+    "actorLink": false,
+    "texture": {
+      "src": "modules/drsc-es-compendio-foundry/img/tokens/aberration.webp",
+      "scaleX": 1,
+      "scaleY": 1,
+      "offsetX": 0,
+      "offsetY": 0,
+      "rotation": 0,
+      "tint": "#ffffff",
+      "anchorX": 0.5,
+      "anchorY": 0.5,
+      "fit": "contain",
+      "alphaThreshold": 0.75
+    },
+    "width": 1,
+    "height": 1,
+    "lockRotation": false,
+    "rotation": 0,
+    "alpha": 1,
+    "disposition": -1,
+    "displayBars": 20,
+    "bar1": {
+      "attribute": "pools.health"
+    },
+    "bar2": {
+      "attribute": "basic.level"
+    },
+    "light": {
+      "alpha": 0.5,
+      "angle": 360,
+      "bright": 0,
+      "color": null,
+      "coloration": 1,
+      "dim": 0,
+      "attenuation": 0.5,
+      "luminosity": 0.5,
+      "saturation": 0,
+      "contrast": 0,
+      "shadows": 0,
+      "animation": {
+        "type": null,
+        "speed": 5,
+        "intensity": 5,
+        "reverse": false
+      },
+      "darkness": {
+        "min": 0,
+        "max": 1
+      },
+      "negative": false,
+      "priority": 0
+    },
+    "sight": {
+      "enabled": false,
+      "range": 0,
+      "angle": 360,
+      "visionMode": "basic",
+      "color": null,
+      "attenuation": 0.1,
+      "brightness": 0,
+      "saturation": 0,
+      "contrast": 0
+    },
+    "detectionModes": [],
+    "flags": {},
+    "randomImg": false,
+    "appendNumber": false,
+    "prependAdjective": false,
+    "hexagonalShape": 0,
+    "occludable": {
+      "radius": 0
+    },
+    "ring": {
+      "enabled": false,
+      "colors": {
+        "ring": null,
+        "background": null
+      },
+      "effects": 1,
+      "subject": {
+        "scale": 1,
+        "texture": null
+      }
+    }
+  },
+  "items": [],
+  "effects": [],
+  "ownership": {
+    "default": 0,
+    "yThCrv1jSfPXOC2U": 3
+  },
+  "flags": {
+    "core": {
+      "sourceId": "Actor.8c8hD3VeO4qvS5T3"
+    }
+  },
+  "_stats": {
+    "systemId": "cyphersystem",
+    "systemVersion": "2.11.1",
+    "coreVersion": "12.331",
+    "createdTime": 1676450896293,
+    "modifiedTime": 1744887103719,
+    "lastModifiedBy": "8a7UeBuE2Te4Qbf0",
+    "compendiumSource": "Actor.8c8hD3VeO4qvS5T3",
+    "duplicateSource": null
+  },
+  "folder": null,
+  "sort": 16000000,
+  "_id": "tDeBIMAFz7li6qc4",
+  "_key": "!actors!tDeBIMAFz7li6qc4"
+}

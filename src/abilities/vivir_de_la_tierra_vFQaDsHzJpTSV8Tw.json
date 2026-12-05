@@ -1,0 +1,63 @@
+{
+  "_id": "vFQaDsHzJpTSV8Tw",
+  "name": "Vivir de la tierra",
+  "type": "ability",
+  "img": "systems/cyphersystem/icons/items/ability.svg",
+  "effects": [],
+  "folder": null,
+  "sort": 0,
+  "flags": {
+    "core": {
+      "sourceId": "Compendium.drsc-es-compendio-foundry.abilities.vFQaDsHzJpTSV8Tw"
+    }
+  },
+  "system": {
+    "version": 2,
+    "description": "<p>En una hora más o menos, siempre puedes encontrar alimentos comestibles y agua potable en la naturaleza. Incluso puedes encontrar lo suficiente para un pequeño grupo de personas, si es necesario. Además, como eres tan vigoroso y has ganado resistencia con el tiempo, eres competente en resistir los efectos de los venenos naturales (como los de plantas o criaturas vivas).</p><p>También eres inmune a las enfermedades naturales. Capacitador.</p>",
+    "archived": false,
+    "favorite": false,
+    "settings": {
+      "rollButton": {
+        "pool": "Pool",
+        "skill": "Practiced",
+        "assets": "0",
+        "effort1": "0",
+        "effort2": "0",
+        "effort3": "0",
+        "stepModifier": "eased",
+        "additionalSteps": 0,
+        "additionalCost": 0,
+        "damage": 0,
+        "damagePerLOE": 3,
+        "teen": "",
+        "bonus": 0,
+        "macroUuid": "",
+        "macroExecuteAsGM": false
+      },
+      "general": {
+        "sorting": "Ability",
+        "spellTier": "low",
+        "unmaskedForm": "Mask"
+      }
+    },
+    "basic": {
+      "cost": "0",
+      "pool": "Pool"
+    }
+  },
+  "ownership": {
+    "default": 0,
+    "k2TkElLx959B0lm5": 3
+  },
+  "_stats": {
+    "systemId": "cyphersystem",
+    "systemVersion": "2.12.0",
+    "coreVersion": "12.328",
+    "createdTime": null,
+    "modifiedTime": 1703233650586,
+    "lastModifiedBy": "8a7UeBuE2Te4Qbf0",
+    "compendiumSource": "Compendium.drsc-es-compendio-foundry.abilities.vFQaDsHzJpTSV8Tw",
+    "duplicateSource": null
+  },
+  "_key": "!items!vFQaDsHzJpTSV8Tw"
+}

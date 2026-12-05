@@ -1,0 +1,45 @@
+{
+  "type": "cypher",
+  "name": "El mejor regalo",
+  "img": "systems/cyphersystem/icons/items/cypher.svg",
+  "system": {
+    "version": 2,
+    "description": "<p><strong>Nivel:</strong> 1d6</p><p><strong>Aspecto:</strong> Cuadrado de ganchillo, llave, vela</p><p><strong>Efecto:</strong> El usuario elige a alguien que conoce, y el Cypher se transforma en una caja bellamente envuelta que esa persona puede sostener en la mano. Dentro hay un regalo pequeño y considerado (cuyo valor no supera el de un artículo @UUID[Compendium.drsc-es-compendio-foundry.cypher-journals.JournalEntry.7Ihgd5WyQWeu13h3.JournalEntryPage.S3Mc6JATu0lfRjqS]{de precio moderado}) que al destinatario le encantará de verdad.</p>",
+    "archived": false,
+    "favorite": false,
+    "basic": {
+      "level": "1d6",
+      "type": [
+        2,
+        1
+      ],
+      "identified": true
+    },
+    "settings": {
+      "general": {
+        "nameUnidentified": ""
+      }
+    }
+  },
+  "effects": [],
+  "folder": null,
+  "flags": {},
+  "_stats": {
+    "compendiumSource": null,
+    "duplicateSource": null,
+    "coreVersion": "12.331",
+    "systemId": "cyphersystem",
+    "systemVersion": "3.1.1",
+    "createdTime": 1728664733345,
+    "modifiedTime": 1728665320569,
+    "lastModifiedBy": "8a7UeBuE2Te4Qbf0"
+  },
+  "_id": "oJ6WFs8nczTfErW3",
+  "sort": 5200000,
+  "ownership": {
+    "default": 0,
+    "Y5l4os2gH4UB8COB": 3,
+    "8a7UeBuE2Te4Qbf0": 3
+  },
+  "_key": "!items!oJ6WFs8nczTfErW3"
+}

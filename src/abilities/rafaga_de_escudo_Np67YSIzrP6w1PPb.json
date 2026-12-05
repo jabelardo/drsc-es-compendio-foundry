@@ -1,0 +1,63 @@
+{
+  "_id": "Np67YSIzrP6w1PPb",
+  "name": "Ráfaga de escudo",
+  "type": "ability",
+  "img": "systems/cyphersystem/icons/items/ability.svg",
+  "effects": [],
+  "folder": null,
+  "sort": 0,
+  "flags": {
+    "core": {
+      "sourceId": "Compendium.drsc-es-compendio-foundry.abilities.Np67YSIzrP6w1PPb"
+    }
+  },
+  "system": {
+    "version": 2,
+    "description": "<p>Cuando realizas un ataque melé o a distancia y golpeas con tu @UUID[Compendium.drsc-es-compendio-foundry.abilities.Item.yb5PaVIPimrcJxFg]{Escudo de campo de fuerza}, éste libera una explosión de energía que inflige 2 puntos de daño adicional al objetivo y a todo lo que esté dentro del alcance inmediato del objetivo. Si aplicaste Esfuerzo para infligir daño adicional como parte del ataque, cada nivel de Esfuerzo inflige sólo 2 puntos adicionales a todos los objetivos en lugar de 3 puntos. Si utilizas @UUID[Compendium.drsc-es-compendio-foundry.abilities.Item.Np67YSIzrP6w1PPb]{Ráfaga de escudo} con un ataque melé, tú y las criaturas que están detrás de ti no se ven afectadas por esta explosión. Si usas @UUID[Compendium.drsc-es-compendio-foundry.abilities.Item.Np67YSIzrP6w1PPb]{Ráfaga de escudo} con un ataque a distancia, el escudo se disipa tras el ataque y luego se vuelve a formar en tu poder. Capacitador.</p>",
+    "archived": false,
+    "favorite": false,
+    "settings": {
+      "rollButton": {
+        "pool": "Pool",
+        "skill": "Practiced",
+        "assets": "0",
+        "effort1": "0",
+        "effort2": "0",
+        "effort3": "0",
+        "stepModifier": "eased",
+        "additionalSteps": 0,
+        "additionalCost": 0,
+        "damage": 0,
+        "damagePerLOE": 3,
+        "teen": "",
+        "bonus": 0,
+        "macroUuid": "",
+        "macroExecuteAsGM": false
+      },
+      "general": {
+        "sorting": "Ability",
+        "spellTier": "low",
+        "unmaskedForm": "Mask"
+      }
+    },
+    "basic": {
+      "cost": "0",
+      "pool": "Pool"
+    }
+  },
+  "ownership": {
+    "default": 0,
+    "k2TkElLx959B0lm5": 3
+  },
+  "_stats": {
+    "systemId": "cyphersystem",
+    "systemVersion": "2.1.0",
+    "coreVersion": "12.328",
+    "createdTime": null,
+    "modifiedTime": 1670335867275,
+    "lastModifiedBy": "yThCrv1jSfPXOC2U",
+    "compendiumSource": "Compendium.drsc-es-compendio-foundry.abilities.Np67YSIzrP6w1PPb",
+    "duplicateSource": null
+  },
+  "_key": "!items!Np67YSIzrP6w1PPb"
+}

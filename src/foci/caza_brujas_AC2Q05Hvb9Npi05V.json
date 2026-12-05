@@ -1,0 +1,41 @@
+{
+  "name": "Caza brujas",
+  "_id": "AC2Q05Hvb9Npi05V",
+  "folder": null,
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {},
+  "categories": [],
+  "_key": "!journal!AC2Q05Hvb9Npi05V",
+  "pages": [
+    {
+      "name": "Caza brujas",
+      "type": "text",
+      "_id": "p5qEqDTm27m63PrK",
+      "sort": 0,
+      "title": {
+        "show": true,
+        "level": 1
+      },
+      "image": {},
+      "text": {
+        "format": 1,
+        "content": "<p>@focus</p><p>@UUID[Compendium.drsc-es-compendio-foundry.cypher-journals.JournalEntry.HU5p27cbP2MeMvJY.JournalEntryPage.JydkIIS4PeC38XuN]{Caza brujas}</p><p>Sabes lo suficiente sobre magia como para desconfiar de cualquiera que la use, sobre todo de las brujas: gente que estudia rituales antiguos, hace pactos con criaturas malignas y usa su poder en beneficio propio. Deformadas por sus capacidades, son amenazas peligrosas para la gente corriente, y depende de personas como tú encontrar y eliminar esas amenazas. Claro, algunas brujas dicen ser buenas e incluso se muestran amistosas, pero has visto demasiadas veces cómo acaba eso, y no volverás a dejarte engañar. Siempre llevas armas para luchar contra brujas, o al menos sabes qué herramientas comunes te servirán como arma en un apuro. Vistes de forma apropiada a la región y la época (sobre todo si la gente corriente no sabe nada de la magia ni de las brujas y tienes que ocultar lo que haces). Puede que lleves una ficha, un icono u otro recordatorio de tu propósito, como una moneda de la suerte, un libro sagrado o una bolsita de hierbas contra la magia que te dio tu mentor.</p><p><strong>Equipo adicional:</strong> Un libro de saber sobre brujas, transmitido por antiguos cazadores de brujas y actualizado a lo largo de los años (o décadas, o siglos) con sus consejos y descubrimientos sobre las brujas.</p><p><strong>Conexión:</strong> Elige una de las siguientes, o una de las @UUID[Compendium.drsc-es-compendio-foundry.cypher-journals.JournalEntry.HU5p27cbP2MeMvJY.JournalEntryPage.j3jT3E4N9w3FCeaw]{conexiones del rasgo}.</p><p>1. Elige a otro PJ. Son amigos, y odiarías que le pasara algo malo.</p><p>2. Elige a otro PJ. Sabes que alguna cualidad misteriosa suya hace que las brujas suelan elegirlo como objetivo antes que a otras personas.</p><p>3. Elige a otro PJ. Sabes que ya ha tenido un encontronazo con una bruja, y quieres oír cómo acabó.</p><p>4. Elige a otro PJ. Conoces a esta persona desde hace bastante tiempo y, de hecho, fue un ataque de una bruja contra ella lo que te convenció para empezar a cazar brujas.</p><p>@ability @Compendium[drsc-es-compendio-foundry.abilities.4Xw70sj1CJg9N2ng] @tier 1</p><p>@ability @Compendium[drsc-es-compendio-foundry.abilities.OfhCGv1YsNRHte14] @tier 1</p><p>@ability @Compendium[drsc-es-compendio-foundry.abilities.lw0otGU2Iaorppdc] @tier 2</p><p>Elige uno de:</p><p>@ability @Compendium[drsc-es-compendio-foundry.abilities.NkmAs9bazk2zcnZc] @tier 3</p><p>@ability @Compendium[drsc-es-compendio-foundry.abilities.lwJAowJa4eKlcDjb] @tier 3</p><p>@ability @Compendium[drsc-es-compendio-foundry.abilities.su4S0ZGlcEBSHLO9] @tier 4</p><p>@ability @Compendium[drsc-es-compendio-foundry.abilities.oroWEBbp3cvrYwH9] @tier 5</p><p>Elige uno de:</p><p>@ability @Compendium[drsc-es-compendio-foundry.abilities.KGzAHs3qln0fNDjt] @tier 6</p><p>@ability @Compendium[drsc-es-compendio-foundry.abilities.bPdQZSbVVl9CyhqG] @tier 6</p>",
+        "markdown": ""
+      },
+      "video": {
+        "controls": true,
+        "volume": 0.5
+      },
+      "src": null,
+      "system": {},
+      "ownership": {
+        "default": -1
+      },
+      "flags": {},
+      "_key": "!journal.pages!AC2Q05Hvb9Npi05V.p5qEqDTm27m63PrK"
+    }
+  ]
+}

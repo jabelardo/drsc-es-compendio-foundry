@@ -1,0 +1,44 @@
+{
+  "name": "Inmortalidad",
+  "type": "cypher",
+  "img": "systems/cyphersystem/icons/items/cypher.svg",
+  "system": {
+    "version": 2,
+    "description": "<p><strong>Nivel:</strong> 1d6 + 3</p><p><strong>Aspecto:</strong> Aguja dentro de un huevo</p><p><strong>Efecto:</strong> Cuando un personaje coloca su alma dentro de la aguja y coloca la aguja dentro del huevo, queda protegido de su próxima muerte. Cuando el personaje muere, vuelve a la vida en la siguiente ronda, con todos sus Reservas llenas.</p><p>El uso de la Inmortalidad no protege al personaje de recibir daño o de descender en el registro de daño. Colocar el alma y volver a la vida son acciones. Una vez que el Cypher contiene el alma del usuario, ya no cuenta para su límite de Cyphers.</p><blockquote><p>Si alguien se apodera del alma de otra persona, tiene un gran poder sobre ella (por ejemplo, puede reducir en tres grados todas las acciones en su contra). Aquellos que usen una Inmortalidad deben asegurarse de que está bien escondida y bien protegida.</p></blockquote>",
+    "archived": false,
+    "favorite": false,
+    "basic": {
+      "level": "1d6+3",
+      "type": [
+        2,
+        1
+      ],
+      "identified": true
+    },
+    "settings": {
+      "general": {
+        "nameUnidentified": ""
+      }
+    }
+  },
+  "effects": [],
+  "flags": {},
+  "_stats": {
+    "systemId": "cyphersystem",
+    "systemVersion": "3.0.0",
+    "coreVersion": "12.330",
+    "createdTime": 1685276716791,
+    "modifiedTime": 1723474150818,
+    "lastModifiedBy": "8a7UeBuE2Te4Qbf0",
+    "compendiumSource": null,
+    "duplicateSource": null
+  },
+  "_id": "JFcTI6bVA65iqEky",
+  "folder": null,
+  "sort": 0,
+  "ownership": {
+    "default": 0,
+    "yThCrv1jSfPXOC2U": 3
+  },
+  "_key": "!items!JFcTI6bVA65iqEky"
+}

@@ -1,0 +1,59 @@
+{
+  "folder": "r1Yqf1Hl0mNLRhUG",
+  "name": "Probóscide",
+  "type": "ability",
+  "_id": "2zYH0A0drFlL40nC",
+  "img": "systems/cyphersystem/icons/items/ability.svg",
+  "system": {
+    "version": 2,
+    "description": "<p>En lugar de boca tienes una probóscide larga, como la de una polilla. Puedes hablar, pero tu voz suena un poco amortiguada. Te alimentas sólo de líquidos, pero puedes nutrirte de la mayoría de las plantas clavándoles la punta afilada de tu probóscide. También puedes alimentarte de la sangre de criaturas vivas (o que lo estaban hace poco). Tira también en la tabla de @UUID[Compendium.drsc-es-compendio-foundry.cypher-journals.JournalEntry.AZ8fCQfABo24O0Mj.JournalEntryPage.cQPBmXQh4PvWSqww#mutaciones-beneficiosas]{mutaciones beneficiosas}. Capacitador.</p>",
+    "archived": false,
+    "favorite": false,
+    "settings": {
+      "rollButton": {
+        "pool": "Pool",
+        "skill": "Practiced",
+        "assets": "0",
+        "effort1": "0",
+        "effort2": "0",
+        "effort3": "0",
+        "stepModifier": "eased",
+        "additionalSteps": 0,
+        "additionalCost": 0,
+        "damage": 0,
+        "damagePerLOE": 3,
+        "teen": "",
+        "bonus": 0,
+        "macroUuid": "",
+        "macroExecuteAsGM": false
+      },
+      "general": {
+        "sorting": "Ability",
+        "spellTier": "low",
+        "unmaskedForm": "Mask"
+      }
+    },
+    "basic": {
+      "cost": "0",
+      "pool": "Pool"
+    }
+  },
+  "effects": [],
+  "flags": {},
+  "_stats": {
+    "compendiumSource": null,
+    "duplicateSource": null,
+    "coreVersion": "12.330",
+    "systemId": "cyphersystem",
+    "systemVersion": "3.0.0",
+    "createdTime": 1722182055909,
+    "modifiedTime": 1722182055909,
+    "lastModifiedBy": "8a7UeBuE2Te4Qbf0"
+  },
+  "sort": 0,
+  "ownership": {
+    "default": 0,
+    "8a7UeBuE2Te4Qbf0": 3
+  },
+  "_key": "!items!2zYH0A0drFlL40nC"
+}

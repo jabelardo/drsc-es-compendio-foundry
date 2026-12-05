@@ -1,0 +1,41 @@
+{
+  "name": "Muda de piel",
+  "_id": "FVCBUanFrxSW86M7",
+  "folder": null,
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {},
+  "categories": [],
+  "_key": "!journal!FVCBUanFrxSW86M7",
+  "pages": [
+    {
+      "name": "Muda de piel",
+      "type": "text",
+      "_id": "lA2NJLJQ6MB4pe68",
+      "sort": 0,
+      "title": {
+        "show": true,
+        "level": 1
+      },
+      "image": {},
+      "text": {
+        "format": 1,
+        "content": "<p>@focus</p><p>@UUID[Compendium.drsc-es-compendio-foundry.cypher-journals.JournalEntry.HU5p27cbP2MeMvJY.JournalEntryPage.7qrVkn7mdl90wvXo]{Muda de piel}</p><p>Tienes un yo secreto. En la quietud y el silencio, te conviertes no en otra persona, sino en otra cosa. Un ser de colmillo y garra, de aleta y cola, de crin y luna. Pero crees que, para sobrevivir y prosperar, debes mantener en secreto tu otra forma, a salvo de miradas indiscretas y oídos atentos.</p><p>@ability @Compendium[drsc-es-compendio-foundry.abilities.8DXGUr433iXaVCSv] @tier 1</p><p>@ability @Compendium[drsc-es-compendio-foundry.abilities.wIOwT1tjGLMYzZAb] @tier 2</p><p>Elige uno de:</p><p>@ability @Compendium[drsc-es-compendio-foundry.abilities.Ee8QC6fkRvD1yw6h] @tier 3</p><p>@ability @Compendium[drsc-es-compendio-foundry.abilities.YOHGDC5hx24SqbQz] @tier 3</p><p>@ability @Compendium[drsc-es-compendio-foundry.abilities.wqzexDdZolWgxAza] @tier 4</p><p>@ability @Compendium[drsc-es-compendio-foundry.abilities.RE24qvMuPhasaCP3] @tier 5</p><p>Elige uno de:</p><p>@ability @Compendium[drsc-es-compendio-foundry.abilities.FzJe2XEwhtUajTWI] @tier 6</p><p>@ability @Compendium[drsc-es-compendio-foundry.abilities.85DCcEDqvz6A0LkD] @tier 6</p>",
+        "markdown": ""
+      },
+      "video": {
+        "controls": true,
+        "volume": 0.5
+      },
+      "src": null,
+      "system": {},
+      "ownership": {
+        "default": -1
+      },
+      "flags": {},
+      "_key": "!journal.pages!FVCBUanFrxSW86M7.lA2NJLJQ6MB4pe68"
+    }
+  ]
+}

@@ -1,0 +1,165 @@
+{
+  "folder": null,
+  "name": "Caudillo (saqueador)",
+  "type": "npc",
+  "img": "modules/drsc-es-compendio-foundry/img/tokens/humanoid_mundane.webp",
+  "system": {
+    "version": 3,
+    "basic": {
+      "level": 5
+    },
+    "pools": {
+      "health": {
+        "value": 25,
+        "max": 25
+      }
+    },
+    "combat": {
+      "damage": 5,
+      "armor": 3
+    },
+    "description": "",
+    "notes": "<p>Un caudillo goza de autoridad suprema sobre otros saqueadores. Gobernantes brutales, los caudillos son un símbolo viviente de poder y fuerza allí donde la supervivencia se valora por encima de todo.</p><p>Los caudillos se engalanan con trofeos de enemigos vencidos, como cráneos dorados o pieles desolladas. Algunos llevan yelmos estridentes diseñados para intimidar. Siempre tienen a mano un arma impresionante, sobre todo algo de los tiempos de antes. Es raro encontrar a un caudillo sin saqueadores y otros lacayos a su servicio que luchen en su nombre.</p><p><strong>Motivación:</strong> Controlar mediante el miedo y la brutalidad</p><p><strong>Entorno:</strong> Normalmente en compañía de entre cinco y veinte saqueadores</p><p><strong>Salud:</strong> 25</p><p><strong>Daño que inflige:</strong> 5 puntos</p><p><strong>Armadura:</strong> 3</p><p><strong>Movimiento:</strong> Corto</p><p><strong>Ajustes:</strong> Nivel 6 para defenderse, porque hay saqueadores cerca dispuestos a no hacer otra cosa que defender al caudillo</p><p><strong>Combate:</strong> Los caudillos atacan dos veces cada ronda con armas cuerpo a cuerpo de filo o con pinchos, o con armas de fuego a distancia. Cuando pueden, luchan desde un vehículo con capota abierta (que conduce otro saqueador).</p><p>Un caudillo dirige directamente a los saqueadores que tiene a su mando, luchando en primera línea pero también dando órdenes. Sus subordinados infligen 1 punto de daño adicional cuando el caudillo puede verlos y darles órdenes.</p><p>La mayoría de los caudillos tienen una ventaja adicional concreta que pueden sacar para ganar una pelea. Consulta la tabla siguiente.</p><p><strong>Ventaja única del caudillo</strong></p><table><thead><tr><th>d6</th><th>Ventaja</th></tr></thead><tbody><tr><td>1</td><td>Lanzacohetes (nivel 7): arma de largo alcance que inflige 7 puntos de daño a los objetivos de un área inmediata (agotamiento: 1–2 en 1d6)</td></tr><tr><td>2</td><td>Lanzallamas (nivel 7): arma de alcance inmediato que inflige 7 puntos de daño a todos los objetivos a alcance inmediato (agotamiento: 1 en 1d10)</td></tr><tr><td>3</td><td>Suelten a la bestia: da la orden de \"soltar a la bestia\"; un @UUID[Compendium.drsc-es-compendio-foundry.creatures.Actor.4P9cBcFUQ1znxpFX]{fundido} leal al caudillo se lanza al combate</td></tr><tr><td>4</td><td>Escudo de fuerza (nivel 5): un campo estático bloquea todos los ataques contra el caudillo durante una ronda (agotamiento: 1–2 en 1d10)</td></tr><tr><td>5</td><td>Guantelete de poder: el guantelete de poder del caudillo agarra a un enemigo y le inflige automáticamente daño por aplastamiento hasta que el enemigo escapa</td></tr><tr><td>6</td><td>Ataque celeste: pide un \"ataque celeste\" desde una muñequera maltrecha; una ronda después, un misil lanzado desde un satélite de los tiempos de antes impacta cerca e inflige 10 puntos de daño a todas las criaturas de un área corta que fallen una tirada de Defensa por Velocidad, y 2 puntos a las que tengan éxito (agotamiento: automático)</td></tr></tbody></table><p><strong>Interacción:</strong> Los caudillos tienen lacayos y lugartenientes que tratan con los forasteros. Prefieren hacer proclamas y lanzar amenazas desde lo alto.</p><p><strong>Uso:</strong> El museo, el laboratorio u otra estructura importante que los personajes querían visitar para cumplir su misión ha caído bajo el control de un caudillo y de una docena o más de saqueadores.</p><p><strong>Botín:</strong> Un caudillo puede llevar un artefacto.</p>",
+    "settings": {
+      "general": {
+        "initiativeBonus": 0,
+        "hideArchive": false
+      },
+      "equipment": {
+        "ammo": {
+          "active": false
+        },
+        "attacks": {
+          "active": false
+        },
+        "armor": {
+          "active": false
+        },
+        "cyphers": {
+          "active": false,
+          "label": ""
+        },
+        "artifacts": {
+          "active": false,
+          "label": ""
+        },
+        "oddities": {
+          "active": false,
+          "label": ""
+        },
+        "materials": {
+          "active": false,
+          "label": ""
+        }
+      }
+    }
+  },
+  "prototypeToken": {
+    "name": "Caudillo (saqueador)",
+    "displayName": 0,
+    "actorLink": false,
+    "appendNumber": false,
+    "prependAdjective": false,
+    "width": 1,
+    "height": 1,
+    "texture": {
+      "src": "modules/drsc-es-compendio-foundry/img/tokens/humanoid_mundane.webp",
+      "anchorX": 0.5,
+      "anchorY": 0.5,
+      "offsetX": 0,
+      "offsetY": 0,
+      "fit": "contain",
+      "scaleX": 1,
+      "scaleY": 1,
+      "rotation": 0,
+      "tint": "#ffffff",
+      "alphaThreshold": 0.75
+    },
+    "hexagonalShape": 0,
+    "lockRotation": false,
+    "rotation": 0,
+    "alpha": 1,
+    "disposition": -1,
+    "displayBars": 0,
+    "bar1": {
+      "attribute": "pools.health"
+    },
+    "bar2": {
+      "attribute": "basic.level"
+    },
+    "light": {
+      "negative": false,
+      "priority": 0,
+      "alpha": 0.5,
+      "angle": 360,
+      "bright": 0,
+      "color": null,
+      "coloration": 1,
+      "dim": 0,
+      "attenuation": 0.5,
+      "luminosity": 0.5,
+      "saturation": 0,
+      "contrast": 0,
+      "shadows": 0,
+      "animation": {
+        "type": null,
+        "speed": 5,
+        "intensity": 5,
+        "reverse": false
+      },
+      "darkness": {
+        "min": 0,
+        "max": 1
+      }
+    },
+    "sight": {
+      "enabled": false,
+      "range": 0,
+      "angle": 360,
+      "visionMode": "basic",
+      "color": null,
+      "attenuation": 0.1,
+      "brightness": 0,
+      "saturation": 0,
+      "contrast": 0
+    },
+    "detectionModes": [],
+    "occludable": {
+      "radius": 0
+    },
+    "ring": {
+      "enabled": false,
+      "colors": {
+        "ring": null,
+        "background": null
+      },
+      "effects": 0,
+      "subject": {
+        "scale": 1,
+        "texture": null
+      }
+    },
+    "flags": {},
+    "randomImg": false
+  },
+  "items": [],
+  "effects": [],
+  "ownership": {
+    "default": 0,
+    "8a7UeBuE2Te4Qbf0": 3
+  },
+  "flags": {},
+  "_stats": {
+    "compendiumSource": null,
+    "duplicateSource": null,
+    "coreVersion": "12.331",
+    "systemId": "cyphersystem",
+    "systemVersion": "3.0.0",
+    "createdTime": 1725195967386,
+    "modifiedTime": 1744894035641,
+    "lastModifiedBy": "8a7UeBuE2Te4Qbf0"
+  },
+  "_id": "yffynrv0rAr6fgD6",
+  "sort": 1000000,
+  "_key": "!actors!yffynrv0rAr6fgD6"
+}

@@ -1,0 +1,59 @@
+{
+  "name": "Traje de combate (reglamento básico)",
+  "type": "armor",
+  "img": "systems/cyphersystem/icons/items/armor.svg",
+  "effects": [],
+  "folder": "Fyc96ihy8qfcfntR",
+  "flags": {},
+  "system": {
+    "version": 2,
+    "description": "<p>Armadura pesada, también <span style=\"font-family: Signika, sans-serif\">funciona como </span>@UUID[Compendium.drsc-es-compendio-foundry.equipment-sci-fi.MtCq6owCDm7GG8Pw]{traje ambiental}</p>",
+    "archived": false,
+    "favorite": false,
+    "basic": {
+      "type": "heavy armor",
+      "rating": 3,
+      "cost": 3,
+      "notes": ""
+    },
+    "settings": {
+      "general": {
+        "unmaskedForm": "Mask"
+      }
+    },
+    "active": true,
+    "price": "",
+    "rollButton": {
+      "pool": "Pool",
+      "skill": "Practiced",
+      "assets": 0,
+      "effort1": 0,
+      "effort2": 0,
+      "effort3": 0,
+      "stepModifier": "eased",
+      "additionalSteps": 0,
+      "additionalCost": 0,
+      "damage": 0,
+      "damagePerLOE": 3,
+      "teen": "",
+      "bonus": 0
+    }
+  },
+  "ownership": {
+    "default": 0,
+    "8a7UeBuE2Te4Qbf0": 3
+  },
+  "_stats": {
+    "compendiumSource": null,
+    "duplicateSource": null,
+    "coreVersion": "12.330",
+    "systemId": "cyphersystem",
+    "systemVersion": "3.0.0",
+    "createdTime": 1723539026650,
+    "modifiedTime": 1723539026650,
+    "lastModifiedBy": "8a7UeBuE2Te4Qbf0"
+  },
+  "_id": "xCmeJ6ah78V7Xh4h",
+  "sort": 0,
+  "_key": "!items!xCmeJ6ah78V7Xh4h"
+}

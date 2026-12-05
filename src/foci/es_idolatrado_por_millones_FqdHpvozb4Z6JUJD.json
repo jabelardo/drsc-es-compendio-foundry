@@ -1,0 +1,41 @@
+{
+  "name": "Es idolatrado por millones",
+  "_id": "FqdHpvozb4Z6JUJD",
+  "folder": null,
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {},
+  "categories": [],
+  "_key": "!journal!FqdHpvozb4Z6JUJD",
+  "pages": [
+    {
+      "name": "Es idolatrado por millones",
+      "type": "text",
+      "_id": "czVsUFn5IGFLa7jB",
+      "sort": 0,
+      "title": {
+        "show": true,
+        "level": 1
+      },
+      "image": {},
+      "text": {
+        "format": 1,
+        "content": "<p>@focus</p><p>@UUID[Compendium.drsc-es-compendio-foundry.cypher-journals.JournalEntry.HU5p27cbP2MeMvJY.JournalEntryPage.LKOGyeXZH2PzgnLR]{Es idolatrado por millones}</p><p>Eres una celebridad y la mayoría de la gente te adora.</p><p>@ability @Compendium[drsc-es-compendio-foundry.abilities.ZK4CUb9HH4J5A8IN] @tier 1</p><p>@ability @Compendium[drsc-es-compendio-foundry.abilities.zGoUoC6i0f1SbUqE] @tier 1</p><p>@ability @Compendium[drsc-es-compendio-foundry.abilities.6QXGJBsJPDFgcdq5] @tier 2</p><p>Elige uno de:</p><p>@ability @Compendium[drsc-es-compendio-foundry.abilities.b776WTF2u1roh3n0] @tier 3</p><p>@ability @Compendium[drsc-es-compendio-foundry.abilities.HHQzosgWahaIYPwk] @tier 3</p><p>@ability @Compendium[drsc-es-compendio-foundry.abilities.mUhnX0UmEw2BROkI] @tier 4</p><p>@ability @Compendium[drsc-es-compendio-foundry.abilities.ETGBAqAc1ApFH5cx] @tier 4</p><p>@ability @Compendium[drsc-es-compendio-foundry.abilities.1W0sBVHxG7LESCPl] @tier 5</p><p>Elige uno de:</p><p>@ability @Compendium[drsc-es-compendio-foundry.abilities.zZYSSAFXtJcuezxM] @tier 6</p><p>@ability @Compendium[drsc-es-compendio-foundry.abilities.0IlHHY1ktkN2L5Sp] @tier 6</p>",
+        "markdown": ""
+      },
+      "video": {
+        "controls": true,
+        "volume": 0.5
+      },
+      "src": null,
+      "system": {},
+      "ownership": {
+        "default": -1
+      },
+      "flags": {},
+      "_key": "!journal.pages!FqdHpvozb4Z6JUJD.czVsUFn5IGFLa7jB"
+    }
+  ]
+}

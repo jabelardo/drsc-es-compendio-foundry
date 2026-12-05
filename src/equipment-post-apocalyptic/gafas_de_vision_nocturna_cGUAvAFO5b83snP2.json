@@ -1,0 +1,44 @@
+{
+  "name": "Gafas de visión nocturna",
+  "type": "equipment",
+  "img": "systems/cyphersystem/icons/items/equipment.svg",
+  "system": {
+    "version": 2,
+    "description": "<p>Permiten ver en la oscuridad como si hubiera poca luz a largo alcance.</p>",
+    "archived": false,
+    "favorite": false,
+    "basic": {
+      "level": null,
+      "quantity": 1
+    },
+    "settings": {
+      "general": {
+        "sorting": "Equipment"
+      }
+    }
+  },
+  "effects": [],
+  "ownership": {
+    "default": 0,
+    "rLeavHPrdkq6xjNt": 3
+  },
+  "flags": {
+    "core": {
+      "sourceId": "Item.wCHwjyxUYyIvNETZ"
+    }
+  },
+  "_stats": {
+    "systemId": "cyphersystem",
+    "systemVersion": "3.0.0",
+    "coreVersion": "12.330",
+    "createdTime": 1667122506902,
+    "modifiedTime": 1723555702864,
+    "lastModifiedBy": "8a7UeBuE2Te4Qbf0",
+    "compendiumSource": "Item.wCHwjyxUYyIvNETZ",
+    "duplicateSource": null
+  },
+  "folder": null,
+  "sort": 3500000,
+  "_id": "cGUAvAFO5b83snP2",
+  "_key": "!items!cGUAvAFO5b83snP2"
+}

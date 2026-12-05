@@ -1,0 +1,733 @@
+{
+  "name": "Comida y agua",
+  "img": "icons/svg/d20-grey.svg",
+  "description": "<p>Suficiente para cinco personas durante un día.</p>",
+  "results": [
+    {
+      "type": "pack",
+      "documentCollection": "drsc-es-compendio-foundry.equipment-post-apocalyptic",
+      "weight": 2,
+      "range": [
+        1,
+        2
+      ],
+      "drawn": false,
+      "text": "Potitos",
+      "documentId": "VsD1cfXAWMlayLE2",
+      "img": "systems/cyphersystem/icons/items/equipment.svg",
+      "_id": "nRvhub03ZCVWMDRq",
+      "flags": {},
+      "_key": "!tables.results!PnZQFN6osrxIYXbI.nRvhub03ZCVWMDRq"
+    },
+    {
+      "type": "pack",
+      "documentCollection": "drsc-es-compendio-foundry.equipment-post-apocalyptic",
+      "weight": 4,
+      "range": [
+        3,
+        6
+      ],
+      "drawn": false,
+      "text": "Legumbres secas",
+      "documentId": "cTYmAMrdVJOYKoog",
+      "img": "systems/cyphersystem/icons/items/equipment.svg",
+      "_id": "hAn8dOrI4O6Zr9DM",
+      "flags": {},
+      "_key": "!tables.results!PnZQFN6osrxIYXbI.hAn8dOrI4O6Zr9DM"
+    },
+    {
+      "type": "pack",
+      "documentCollection": "drsc-es-compendio-foundry.equipment-post-apocalyptic",
+      "weight": 2,
+      "range": [
+        7,
+        8
+      ],
+      "drawn": false,
+      "text": "Legumbres en lata",
+      "documentId": "ht6ZtMiotyzlZ4j2",
+      "img": "systems/cyphersystem/icons/items/equipment.svg",
+      "_id": "ELYID6f3wxBbycaV",
+      "flags": {},
+      "_key": "!tables.results!PnZQFN6osrxIYXbI.ELYID6f3wxBbycaV"
+    },
+    {
+      "type": "pack",
+      "documentCollection": "drsc-es-compendio-foundry.equipment-post-apocalyptic",
+      "weight": 4,
+      "range": [
+        9,
+        12
+      ],
+      "drawn": false,
+      "text": "Pastillas de caldo",
+      "documentId": "nvhvXRfvD0p1Xowh",
+      "img": "systems/cyphersystem/icons/items/equipment.svg",
+      "_id": "sRAE0u0VUKafUa3f",
+      "flags": {},
+      "_key": "!tables.results!PnZQFN6osrxIYXbI.sRAE0u0VUKafUa3f"
+    },
+    {
+      "type": "pack",
+      "documentCollection": "drsc-es-compendio-foundry.equipment-post-apocalyptic",
+      "weight": 2,
+      "range": [
+        13,
+        14
+      ],
+      "drawn": false,
+      "text": "Pasta en lata",
+      "documentId": "lJ8bTsRHFndRpIpZ",
+      "img": "systems/cyphersystem/icons/items/equipment.svg",
+      "_id": "DSzm55UZBzynkshK",
+      "flags": {},
+      "_key": "!tables.results!PnZQFN6osrxIYXbI.DSzm55UZBzynkshK"
+    },
+    {
+      "type": "pack",
+      "documentCollection": "drsc-es-compendio-foundry.equipment-post-apocalyptic",
+      "weight": 2,
+      "range": [
+        15,
+        16
+      ],
+      "drawn": false,
+      "text": "Cereales de desayuno",
+      "documentId": "s1X4yszJntfvaaAs",
+      "img": "systems/cyphersystem/icons/items/equipment.svg",
+      "_id": "jdFXjHEUvgLYZn1Z",
+      "flags": {},
+      "_key": "!tables.results!PnZQFN6osrxIYXbI.jdFXjHEUvgLYZn1Z"
+    },
+    {
+      "type": "pack",
+      "documentCollection": "drsc-es-compendio-foundry.equipment-post-apocalyptic",
+      "weight": 2,
+      "range": [
+        17,
+        18
+      ],
+      "drawn": false,
+      "text": "Queso en cera",
+      "documentId": "mpX0AQwPlUrPpi17",
+      "img": "systems/cyphersystem/icons/items/equipment.svg",
+      "_id": "CaB4KADW7WAg6H6l",
+      "flags": {},
+      "_key": "!tables.results!PnZQFN6osrxIYXbI.CaB4KADW7WAg6H6l"
+    },
+    {
+      "type": "pack",
+      "documentCollection": "drsc-es-compendio-foundry.equipment-post-apocalyptic",
+      "weight": 2,
+      "range": [
+        19,
+        20
+      ],
+      "drawn": false,
+      "text": "Chocolate negro",
+      "documentId": "CtRtzUHby0K8VtWx",
+      "img": "systems/cyphersystem/icons/items/equipment.svg",
+      "_id": "rsaLTukR8PyClT1o",
+      "flags": {},
+      "_key": "!tables.results!PnZQFN6osrxIYXbI.rsaLTukR8PyClT1o"
+    },
+    {
+      "type": "pack",
+      "documentCollection": "drsc-es-compendio-foundry.equipment-post-apocalyptic",
+      "weight": 2,
+      "range": [
+        21,
+        22
+      ],
+      "drawn": false,
+      "text": "Café soluble",
+      "documentId": "U85u9kY9SxCs6BkZ",
+      "img": "systems/cyphersystem/icons/items/equipment.svg",
+      "_id": "iSvumkmhyR7cCIqS",
+      "flags": {},
+      "_key": "!tables.results!PnZQFN6osrxIYXbI.iSvumkmhyR7cCIqS"
+    },
+    {
+      "type": "pack",
+      "documentCollection": "drsc-es-compendio-foundry.equipment-post-apocalyptic",
+      "weight": 1,
+      "range": [
+        23,
+        23
+      ],
+      "drawn": false,
+      "text": "Huevos frescos",
+      "documentId": "WlvtOJf2U3YsxePF",
+      "img": "systems/cyphersystem/icons/items/equipment.svg",
+      "_id": "fZPnU1iZtyWfoLYF",
+      "flags": {},
+      "_key": "!tables.results!PnZQFN6osrxIYXbI.fZPnU1iZtyWfoLYF"
+    },
+    {
+      "type": "pack",
+      "documentCollection": "drsc-es-compendio-foundry.equipment-post-apocalyptic",
+      "weight": 1,
+      "range": [
+        24,
+        24
+      ],
+      "drawn": false,
+      "text": "Huevo en polvo",
+      "documentId": "F1C3WWMvlZKLzGpk",
+      "img": "systems/cyphersystem/icons/items/equipment.svg",
+      "_id": "AhXRE7NLAUaFekZw",
+      "flags": {},
+      "_key": "!tables.results!PnZQFN6osrxIYXbI.AhXRE7NLAUaFekZw"
+    },
+    {
+      "type": "pack",
+      "documentCollection": "drsc-es-compendio-foundry.equipment-post-apocalyptic",
+      "weight": 2,
+      "range": [
+        25,
+        26
+      ],
+      "drawn": false,
+      "text": "Barrita energética",
+      "documentId": "scjN6prJcEDkHGmo",
+      "img": "systems/cyphersystem/icons/items/equipment.svg",
+      "_id": "wDQKKHc42MuANoma",
+      "flags": {},
+      "_key": "!tables.results!PnZQFN6osrxIYXbI.wDQKKHc42MuANoma"
+    },
+    {
+      "type": "pack",
+      "documentCollection": "drsc-es-compendio-foundry.equipment-post-apocalyptic",
+      "weight": 2,
+      "range": [
+        27,
+        28
+      ],
+      "drawn": false,
+      "text": "Fruta en lata",
+      "documentId": "31E2fu1l2GJJcxud",
+      "img": "systems/cyphersystem/icons/items/equipment.svg",
+      "_id": "rWXXM9KkaSLACbsH",
+      "flags": {},
+      "_key": "!tables.results!PnZQFN6osrxIYXbI.rWXXM9KkaSLACbsH"
+    },
+    {
+      "type": "pack",
+      "documentCollection": "drsc-es-compendio-foundry.equipment-post-apocalyptic",
+      "weight": 2,
+      "range": [
+        29,
+        30
+      ],
+      "drawn": false,
+      "text": "Fruta seca",
+      "documentId": "h3ToIi0wSkVCUVSO",
+      "img": "systems/cyphersystem/icons/items/equipment.svg",
+      "_id": "X85HkdAUdoangkeE",
+      "flags": {},
+      "_key": "!tables.results!PnZQFN6osrxIYXbI.X85HkdAUdoangkeE"
+    },
+    {
+      "type": "pack",
+      "documentCollection": "drsc-es-compendio-foundry.equipment-post-apocalyptic",
+      "weight": 2,
+      "range": [
+        31,
+        32
+      ],
+      "drawn": false,
+      "text": "Fruta fresca",
+      "documentId": "RdAV09wX8Ik0E1Ot",
+      "img": "systems/cyphersystem/icons/items/equipment.svg",
+      "_id": "7sa8EwivAPgDWLlM",
+      "flags": {},
+      "_key": "!tables.results!PnZQFN6osrxIYXbI.7sa8EwivAPgDWLlM"
+    },
+    {
+      "type": "pack",
+      "documentCollection": "drsc-es-compendio-foundry.equipment-post-apocalyptic",
+      "weight": 2,
+      "range": [
+        33,
+        34
+      ],
+      "drawn": false,
+      "text": "Harina blanca",
+      "documentId": "ZKfnkKxGcNzOTTo2",
+      "img": "systems/cyphersystem/icons/items/equipment.svg",
+      "_id": "0XSvUK0TXiW992q6",
+      "flags": {},
+      "_key": "!tables.results!PnZQFN6osrxIYXbI.0XSvUK0TXiW992q6"
+    },
+    {
+      "type": "pack",
+      "documentCollection": "drsc-es-compendio-foundry.equipment-post-apocalyptic",
+      "weight": 2,
+      "range": [
+        35,
+        36
+      ],
+      "drawn": false,
+      "text": "Otras harinas",
+      "documentId": "DhoZQggJVE5tcAZn",
+      "img": "systems/cyphersystem/icons/items/equipment.svg",
+      "_id": "SeaKzPfJxwYi6aGr",
+      "flags": {},
+      "_key": "!tables.results!PnZQFN6osrxIYXbI.SeaKzPfJxwYi6aGr"
+    },
+    {
+      "type": "pack",
+      "documentCollection": "drsc-es-compendio-foundry.equipment-post-apocalyptic",
+      "weight": 2,
+      "range": [
+        37,
+        38
+      ],
+      "drawn": false,
+      "text": "Miel",
+      "documentId": "uUPzphzC5iKgVAv1",
+      "img": "systems/cyphersystem/icons/items/equipment.svg",
+      "_id": "bMByD11fiLjYtCCV",
+      "flags": {},
+      "_key": "!tables.results!PnZQFN6osrxIYXbI.bMByD11fiLjYtCCV"
+    },
+    {
+      "type": "pack",
+      "documentCollection": "drsc-es-compendio-foundry.equipment-post-apocalyptic",
+      "weight": 2,
+      "range": [
+        39,
+        40
+      ],
+      "drawn": false,
+      "text": "Licor",
+      "documentId": "8Bl5HKAwFx5au6fa",
+      "img": "systems/cyphersystem/icons/items/equipment.svg",
+      "_id": "zYfO7mLto3jVa0a5",
+      "flags": {},
+      "_key": "!tables.results!PnZQFN6osrxIYXbI.zYfO7mLto3jVa0a5"
+    },
+    {
+      "type": "pack",
+      "documentCollection": "drsc-es-compendio-foundry.equipment-post-apocalyptic",
+      "weight": 2,
+      "range": [
+        41,
+        42
+      ],
+      "drawn": false,
+      "text": "Mayonesa",
+      "documentId": "bZyPB9XU15AiKHz5",
+      "img": "systems/cyphersystem/icons/items/equipment.svg",
+      "_id": "BRjGkUAKECc9SFdR",
+      "flags": {},
+      "_key": "!tables.results!PnZQFN6osrxIYXbI.BRjGkUAKECc9SFdR"
+    },
+    {
+      "type": "pack",
+      "documentCollection": "drsc-es-compendio-foundry.equipment-post-apocalyptic",
+      "weight": 2,
+      "range": [
+        43,
+        44
+      ],
+      "drawn": false,
+      "text": "Carne en lata",
+      "documentId": "uPnU2eioSY1RVaID",
+      "img": "systems/cyphersystem/icons/items/equipment.svg",
+      "_id": "fCgpjVvlNDFxsCL8",
+      "flags": {},
+      "_key": "!tables.results!PnZQFN6osrxIYXbI.fCgpjVvlNDFxsCL8"
+    },
+    {
+      "type": "pack",
+      "documentCollection": "drsc-es-compendio-foundry.equipment-post-apocalyptic",
+      "weight": 1,
+      "range": [
+        45,
+        45
+      ],
+      "drawn": false,
+      "text": "Leche fresca",
+      "documentId": "m7OZ9CCbDiTK8wKP",
+      "img": "systems/cyphersystem/icons/items/equipment.svg",
+      "_id": "p58D8HdFR5vCep60",
+      "flags": {},
+      "_key": "!tables.results!PnZQFN6osrxIYXbI.p58D8HdFR5vCep60"
+    },
+    {
+      "type": "pack",
+      "documentCollection": "drsc-es-compendio-foundry.equipment-post-apocalyptic",
+      "weight": 1,
+      "range": [
+        46,
+        46
+      ],
+      "drawn": false,
+      "text": "Leche en polvo",
+      "documentId": "0sCFOstCqtZrIBub",
+      "img": "systems/cyphersystem/icons/items/equipment.svg",
+      "_id": "p3NHHNxDzLldLKrN",
+      "flags": {},
+      "_key": "!tables.results!PnZQFN6osrxIYXbI.p3NHHNxDzLldLKrN"
+    },
+    {
+      "type": "pack",
+      "documentCollection": "drsc-es-compendio-foundry.equipment-post-apocalyptic",
+      "weight": 2,
+      "range": [
+        47,
+        48
+      ],
+      "drawn": false,
+      "text": "Mostaza",
+      "documentId": "aXZqvIWSudKVIRcn",
+      "img": "systems/cyphersystem/icons/items/equipment.svg",
+      "_id": "acIIzvR6jx2B6JW8",
+      "flags": {},
+      "_key": "!tables.results!PnZQFN6osrxIYXbI.acIIzvR6jx2B6JW8"
+    },
+    {
+      "type": "pack",
+      "documentCollection": "drsc-es-compendio-foundry.equipment-post-apocalyptic",
+      "weight": 2,
+      "range": [
+        49,
+        50
+      ],
+      "drawn": false,
+      "text": "Frutos secos",
+      "documentId": "mOmJIZnrPYWNdIAE",
+      "img": "systems/cyphersystem/icons/items/equipment.svg",
+      "_id": "lCkGdNthENdeP2gO",
+      "flags": {},
+      "_key": "!tables.results!PnZQFN6osrxIYXbI.lCkGdNthENdeP2gO"
+    },
+    {
+      "type": "pack",
+      "documentCollection": "drsc-es-compendio-foundry.equipment-post-apocalyptic",
+      "weight": 2,
+      "range": [
+        51,
+        52
+      ],
+      "drawn": false,
+      "text": "Copos de avena",
+      "documentId": "GIUxajSP4BBr9cdZ",
+      "img": "systems/cyphersystem/icons/items/equipment.svg",
+      "_id": "ebikoJfPbhelV1tU",
+      "flags": {},
+      "_key": "!tables.results!PnZQFN6osrxIYXbI.ebikoJfPbhelV1tU"
+    },
+    {
+      "type": "pack",
+      "documentCollection": "drsc-es-compendio-foundry.equipment-post-apocalyptic",
+      "weight": 2,
+      "range": [
+        53,
+        54
+      ],
+      "drawn": false,
+      "text": "Aceite en lata sellada",
+      "documentId": "aKyU9kzolXZYg7EU",
+      "img": "systems/cyphersystem/icons/items/equipment.svg",
+      "_id": "3XUfDyjdDJ8JZuuH",
+      "flags": {},
+      "_key": "!tables.results!PnZQFN6osrxIYXbI.3XUfDyjdDJ8JZuuH"
+    },
+    {
+      "type": "pack",
+      "documentCollection": "drsc-es-compendio-foundry.equipment-post-apocalyptic",
+      "weight": 2,
+      "range": [
+        55,
+        56
+      ],
+      "drawn": false,
+      "text": "Pasta seca",
+      "documentId": "bVEB89lNHdNUbZKI",
+      "img": "systems/cyphersystem/icons/items/equipment.svg",
+      "_id": "R80rgL0p3cZWyYyr",
+      "flags": {},
+      "_key": "!tables.results!PnZQFN6osrxIYXbI.R80rgL0p3cZWyYyr"
+    },
+    {
+      "type": "pack",
+      "documentCollection": "drsc-es-compendio-foundry.equipment-post-apocalyptic",
+      "weight": 2,
+      "range": [
+        57,
+        58
+      ],
+      "drawn": false,
+      "text": "Comida para mascotas en lata",
+      "documentId": "AyNTX88aqjHmnD9f",
+      "img": "systems/cyphersystem/icons/items/equipment.svg",
+      "_id": "08oUXpXBXMvnPYsS",
+      "flags": {},
+      "_key": "!tables.results!PnZQFN6osrxIYXbI.08oUXpXBXMvnPYsS"
+    },
+    {
+      "type": "pack",
+      "documentCollection": "drsc-es-compendio-foundry.equipment-post-apocalyptic",
+      "weight": 2,
+      "range": [
+        59,
+        60
+      ],
+      "drawn": false,
+      "text": "Arroz",
+      "documentId": "IRQwCxXQKPAzbpjO",
+      "img": "systems/cyphersystem/icons/items/equipment.svg",
+      "_id": "7pqqyUWhavbMlYfz",
+      "flags": {},
+      "_key": "!tables.results!PnZQFN6osrxIYXbI.7pqqyUWhavbMlYfz"
+    },
+    {
+      "type": "pack",
+      "documentCollection": "drsc-es-compendio-foundry.equipment-post-apocalyptic",
+      "weight": 2,
+      "range": [
+        61,
+        62
+      ],
+      "drawn": false,
+      "text": "Sal",
+      "documentId": "NHgpXkfECpUrxVpT",
+      "img": "systems/cyphersystem/icons/items/equipment.svg",
+      "_id": "liSaZtyvuAk1ehzH",
+      "flags": {},
+      "_key": "!tables.results!PnZQFN6osrxIYXbI.liSaZtyvuAk1ehzH"
+    },
+    {
+      "type": "pack",
+      "documentCollection": "drsc-es-compendio-foundry.equipment-post-apocalyptic",
+      "weight": 1,
+      "range": [
+        63,
+        63
+      ],
+      "drawn": false,
+      "text": "Bolsa de aperitivos, patatas fritas, etc.",
+      "documentId": "5GsPibiE7lNslYoN",
+      "img": "systems/cyphersystem/icons/items/equipment.svg",
+      "_id": "Mu2t7YQTvN67q45f",
+      "flags": {},
+      "_key": "!tables.results!PnZQFN6osrxIYXbI.Mu2t7YQTvN67q45f"
+    },
+    {
+      "type": "pack",
+      "documentCollection": "drsc-es-compendio-foundry.equipment-post-apocalyptic",
+      "weight": 1,
+      "range": [
+        64,
+        64
+      ],
+      "drawn": false,
+      "text": "Golosina o bollería",
+      "documentId": "HjvZWvBnTtTGHMXH",
+      "img": "systems/cyphersystem/icons/items/equipment.svg",
+      "_id": "Mhnybu3wiN1b3aAC",
+      "flags": {},
+      "_key": "!tables.results!PnZQFN6osrxIYXbI.Mhnybu3wiN1b3aAC"
+    },
+    {
+      "type": "pack",
+      "documentCollection": "drsc-es-compendio-foundry.equipment-post-apocalyptic",
+      "weight": 2,
+      "range": [
+        65,
+        66
+      ],
+      "drawn": false,
+      "text": "Refresco en lata",
+      "documentId": "4mZp4t78a6yj5YIs",
+      "img": "systems/cyphersystem/icons/items/equipment.svg",
+      "_id": "qTtuGNapM2CAt9UK",
+      "flags": {},
+      "_key": "!tables.results!PnZQFN6osrxIYXbI.qTtuGNapM2CAt9UK"
+    },
+    {
+      "type": "pack",
+      "documentCollection": "drsc-es-compendio-foundry.equipment-post-apocalyptic",
+      "weight": 2,
+      "range": [
+        67,
+        68
+      ],
+      "drawn": false,
+      "text": "Especias",
+      "documentId": "DvCatYOCmaPXeonR",
+      "img": "systems/cyphersystem/icons/items/equipment.svg",
+      "_id": "HDfIYpgzDuOSqOjH",
+      "flags": {},
+      "_key": "!tables.results!PnZQFN6osrxIYXbI.HDfIYpgzDuOSqOjH"
+    },
+    {
+      "type": "pack",
+      "documentCollection": "drsc-es-compendio-foundry.equipment-post-apocalyptic",
+      "weight": 2,
+      "range": [
+        69,
+        70
+      ],
+      "drawn": false,
+      "text": "Azúcar",
+      "documentId": "okFQ5t8S2FQpSfB2",
+      "img": "systems/cyphersystem/icons/items/equipment.svg",
+      "_id": "rfczRF22ZkbHuyMS",
+      "flags": {},
+      "_key": "!tables.results!PnZQFN6osrxIYXbI.rfczRF22ZkbHuyMS"
+    },
+    {
+      "type": "pack",
+      "documentCollection": "drsc-es-compendio-foundry.equipment-post-apocalyptic",
+      "weight": 3,
+      "range": [
+        71,
+        73
+      ],
+      "drawn": false,
+      "text": "Té en lata",
+      "documentId": "h78CAJRZw9eXINPU",
+      "img": "systems/cyphersystem/icons/items/equipment.svg",
+      "_id": "KkbG0t45jqs3F7iw",
+      "flags": {},
+      "_key": "!tables.results!PnZQFN6osrxIYXbI.KkbG0t45jqs3F7iw"
+    },
+    {
+      "type": "pack",
+      "documentCollection": "drsc-es-compendio-foundry.equipment-post-apocalyptic",
+      "weight": 2,
+      "range": [
+        74,
+        75
+      ],
+      "drawn": false,
+      "text": "Levadura seca",
+      "documentId": "Vc0l6OufrYi02SQh",
+      "img": "systems/cyphersystem/icons/items/equipment.svg",
+      "_id": "0gVt5z7dfF9sNhiy",
+      "flags": {},
+      "_key": "!tables.results!PnZQFN6osrxIYXbI.0gVt5z7dfF9sNhiy"
+    },
+    {
+      "type": "pack",
+      "documentCollection": "drsc-es-compendio-foundry.equipment-post-apocalyptic",
+      "weight": 2,
+      "range": [
+        76,
+        77
+      ],
+      "drawn": false,
+      "text": "Verduras en lata",
+      "documentId": "7ThYL4XSXA8Lanz9",
+      "img": "systems/cyphersystem/icons/items/equipment.svg",
+      "_id": "yUskooMj7ZFXh9M4",
+      "flags": {},
+      "_key": "!tables.results!PnZQFN6osrxIYXbI.yUskooMj7ZFXh9M4"
+    },
+    {
+      "type": "pack",
+      "documentCollection": "drsc-es-compendio-foundry.equipment-post-apocalyptic",
+      "weight": 2,
+      "range": [
+        78,
+        79
+      ],
+      "drawn": false,
+      "text": "Verduras frescas",
+      "documentId": "steBrQ7ns3MpsEeX",
+      "img": "systems/cyphersystem/icons/items/equipment.svg",
+      "_id": "Grf7HUroA76rnbfC",
+      "flags": {},
+      "_key": "!tables.results!PnZQFN6osrxIYXbI.Grf7HUroA76rnbfC"
+    },
+    {
+      "type": "pack",
+      "documentCollection": "drsc-es-compendio-foundry.equipment-post-apocalyptic",
+      "weight": 8,
+      "range": [
+        80,
+        87
+      ],
+      "drawn": false,
+      "text": "Agua embotellada",
+      "documentId": "xYQTipqnr8nf6eSl",
+      "img": "systems/cyphersystem/icons/items/equipment.svg",
+      "_id": "wmemzgNKsXXCW4JF",
+      "flags": {},
+      "_key": "!tables.results!PnZQFN6osrxIYXbI.wmemzgNKsXXCW4JF"
+    },
+    {
+      "type": "pack",
+      "documentCollection": "drsc-es-compendio-foundry.equipment-post-apocalyptic",
+      "weight": 9,
+      "range": [
+        88,
+        96
+      ],
+      "drawn": false,
+      "text": "Agua en lata",
+      "documentId": "k8YDg7ZkipQ2BdLh",
+      "img": "systems/cyphersystem/icons/items/equipment.svg",
+      "_id": "XSvbkA6lCUnOe3HN",
+      "flags": {},
+      "_key": "!tables.results!PnZQFN6osrxIYXbI.XSvbkA6lCUnOe3HN"
+    },
+    {
+      "type": "pack",
+      "documentCollection": "drsc-es-compendio-foundry.equipment-post-apocalyptic",
+      "weight": 2,
+      "range": [
+        97,
+        98
+      ],
+      "drawn": false,
+      "text": "Vino corriente",
+      "documentId": "n45CgXsd2B7fRT8C",
+      "img": "systems/cyphersystem/icons/items/equipment.svg",
+      "_id": "b33AHSv5eWsriztI",
+      "flags": {},
+      "_key": "!tables.results!PnZQFN6osrxIYXbI.b33AHSv5eWsriztI"
+    },
+    {
+      "type": "pack",
+      "documentCollection": "drsc-es-compendio-foundry.equipment-post-apocalyptic",
+      "weight": 2,
+      "range": [
+        99,
+        100
+      ],
+      "drawn": false,
+      "text": "Vino de calidad",
+      "documentId": "KNNigkLtGdGM3vhT",
+      "img": "systems/cyphersystem/icons/items/equipment.svg",
+      "_id": "VeXRLv2SiyLqPdOU",
+      "flags": {},
+      "_key": "!tables.results!PnZQFN6osrxIYXbI.VeXRLv2SiyLqPdOU"
+    }
+  ],
+  "replacement": true,
+  "displayRoll": true,
+  "folder": "the69YD0njIOc7cm",
+  "ownership": {
+    "default": 0,
+    "8a7UeBuE2Te4Qbf0": 3
+  },
+  "flags": {},
+  "_stats": {
+    "compendiumSource": null,
+    "duplicateSource": null,
+    "coreVersion": "12.330",
+    "systemId": "cyphersystem",
+    "systemVersion": "3.0.0",
+    "createdTime": 1723563035376,
+    "modifiedTime": 1723565249268,
+    "lastModifiedBy": "8a7UeBuE2Te4Qbf0"
+  },
+  "formula": "1d100",
+  "_id": "PnZQFN6osrxIYXbI",
+  "sort": 900000,
+  "_key": "!tables!PnZQFN6osrxIYXbI"
+}

@@ -1,0 +1,56 @@
+{
+  "name": "Brote metabólico",
+  "type": "artifact",
+  "img": "systems/cyphersystem/icons/items/artifact.svg",
+  "effects": [],
+  "folder": null,
+  "sort": 0,
+  "flags": {},
+  "_id": "BrWNyEr0tRbOkOW9",
+  "system": {
+    "version": 2,
+    "description": "<p><strong>Nivel:</strong> 1d6</p><p><strong>Aspecto:</strong> Vaina orgánica, casi como un pequeño trozo de cerebro semiesférico; una vez injertada en un huésped, la carne de éste crece sobre la vaina hasta que sólo es un bulto</p><p><strong>Efecto:</strong> La vaina se injerta en cualquier huésped vivo (normalmente cerca del cerebro o la columna vertebral) y le inyecta sustancias químicas que aumentan el metabolismo de la criatura. Esto aumenta permanentemente la Reserva de Velocidad del huésped en 5 puntos.</p><p><strong>Agotamiento:</strong> -</p>",
+    "archived": false,
+    "favorite": false,
+    "basic": {
+      "level": "1d6",
+      "depletion": "—",
+      "identified": true
+    },
+    "settings": {
+      "general": {
+        "nameUnidentified": ""
+      }
+    },
+    "rollButton": {
+      "pool": "Pool",
+      "skill": "Practiced",
+      "assets": 0,
+      "effort1": 0,
+      "effort2": 0,
+      "effort3": 0,
+      "stepModifier": "eased",
+      "additionalSteps": 0,
+      "additionalCost": 0,
+      "damage": 0,
+      "damagePerLOE": 3,
+      "teen": "",
+      "bonus": 0
+    }
+  },
+  "ownership": {
+    "default": 0,
+    "k2TkElLx959B0lm5": 3
+  },
+  "_stats": {
+    "systemId": "cyphersystem",
+    "systemVersion": "2.0.0-a1",
+    "coreVersion": "12.328",
+    "createdTime": null,
+    "modifiedTime": 1664959727733,
+    "lastModifiedBy": "rLeavHPrdkq6xjNt",
+    "compendiumSource": null,
+    "duplicateSource": null
+  },
+  "_key": "!items!BrWNyEr0tRbOkOW9"
+}

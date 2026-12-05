@@ -1,0 +1,40 @@
+{
+  "name": "Cápsula de estasis",
+  "type": "equipment",
+  "img": "systems/cyphersystem/icons/items/equipment.svg",
+  "system": {
+    "version": 2,
+    "description": "<p>Como la @UUID[Compendium.drsc-es-compendio-foundry.equipment-sci-fi.468IRJZrRuKshDCX]{cápsula de hibernación}, pero suspende el tiempo para el objetivo indefinidamente, hasta que el programa termine o la cápsula se abra.</p>",
+    "archived": false,
+    "favorite": false,
+    "basic": {
+      "level": 5,
+      "quantity": 1
+    },
+    "settings": {
+      "general": {
+        "sorting": "Equipment"
+      }
+    }
+  },
+  "effects": [],
+  "flags": {},
+  "_stats": {
+    "systemId": "cyphersystem",
+    "systemVersion": "2.6.2",
+    "coreVersion": "12.328",
+    "createdTime": 1676552114448,
+    "modifiedTime": 1686394234771,
+    "lastModifiedBy": "ZyqFG5NpQtVrpwj7",
+    "compendiumSource": null,
+    "duplicateSource": null
+  },
+  "_id": "Kd5acPFyfvcpZb7a",
+  "folder": "7rmYjOb7uxsMhqw2",
+  "sort": 1800000,
+  "ownership": {
+    "default": 0,
+    "yThCrv1jSfPXOC2U": 3
+  },
+  "_key": "!items!Kd5acPFyfvcpZb7a"
+}

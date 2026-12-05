@@ -1,0 +1,253 @@
+{
+  "name": "Mutaciones perjudiciales",
+  "img": "icons/svg/d20-grey.svg",
+  "description": "<p>Salvo que se indique lo contrario, las siguientes mutaciones son visibles y evidentes. No ofrecen ningún beneficio, sólo inconvenientes.</p>",
+  "results": [
+    {
+      "type": "pack",
+      "documentCollection": "drsc-es-compendio-foundry.mutations",
+      "weight": 10,
+      "range": [
+        1,
+        10
+      ],
+      "drawn": false,
+      "text": "Pierna deforme",
+      "documentId": "q2rI5rgC6rYqSJh1",
+      "img": "systems/cyphersystem/icons/items/ability.svg",
+      "_id": "SUz8ZbcLRbnGbqQm",
+      "flags": {},
+      "_key": "!tables.results!d2R76h9nwovnhAjQ.SUz8ZbcLRbnGbqQm"
+    },
+    {
+      "type": "pack",
+      "documentCollection": "drsc-es-compendio-foundry.mutations",
+      "weight": 10,
+      "range": [
+        11,
+        20
+      ],
+      "drawn": false,
+      "text": "Cara o aspecto deforme",
+      "documentId": "YvNurNLcKZpUr8Tl",
+      "img": "systems/cyphersystem/icons/items/ability.svg",
+      "_id": "qY3MvH57Zh582nFm",
+      "flags": {},
+      "_key": "!tables.results!d2R76h9nwovnhAjQ.qY3MvH57Zh582nFm"
+    },
+    {
+      "type": "pack",
+      "documentCollection": "drsc-es-compendio-foundry.mutations",
+      "weight": 10,
+      "range": [
+        21,
+        30
+      ],
+      "drawn": false,
+      "text": "Brazo o mano deforme",
+      "documentId": "E0oCPYKXWdWyYnIP",
+      "img": "systems/cyphersystem/icons/items/ability.svg",
+      "_id": "zOEQ3NOkxbLRBmmw",
+      "flags": {},
+      "_key": "!tables.results!d2R76h9nwovnhAjQ.zOEQ3NOkxbLRBmmw"
+    },
+    {
+      "type": "pack",
+      "documentCollection": "drsc-es-compendio-foundry.mutations",
+      "weight": 10,
+      "range": [
+        31,
+        40
+      ],
+      "drawn": false,
+      "text": "Cerebro malformado",
+      "documentId": "Sjdyq8tP2YXRSiof",
+      "img": "systems/cyphersystem/icons/items/ability.svg",
+      "_id": "pu7Lq0opkADiGD36",
+      "flags": {},
+      "_key": "!tables.results!d2R76h9nwovnhAjQ.pu7Lq0opkADiGD36"
+    },
+    {
+      "type": "pack",
+      "documentCollection": "drsc-es-compendio-foundry.mutations",
+      "weight": 5,
+      "range": [
+        41,
+        45
+      ],
+      "drawn": false,
+      "text": "Mentalmente vulnerable",
+      "documentId": "9KCl3xfvNolXbtDT",
+      "img": "systems/cyphersystem/icons/items/ability.svg",
+      "_id": "5x1YbmjGG1Rdygx8",
+      "flags": {},
+      "_key": "!tables.results!d2R76h9nwovnhAjQ.5x1YbmjGG1Rdygx8"
+    },
+    {
+      "type": "pack",
+      "documentCollection": "drsc-es-compendio-foundry.mutations",
+      "weight": 5,
+      "range": [
+        46,
+        50
+      ],
+      "drawn": false,
+      "text": "Lento y torpe",
+      "documentId": "36EOFnzVW2Tn7AsQ",
+      "img": "systems/cyphersystem/icons/items/ability.svg",
+      "_id": "mZa86QhWnUdZpNNA",
+      "flags": {},
+      "_key": "!tables.results!d2R76h9nwovnhAjQ.mZa86QhWnUdZpNNA"
+    },
+    {
+      "type": "pack",
+      "documentCollection": "drsc-es-compendio-foundry.mutations",
+      "weight": 10,
+      "range": [
+        51,
+        60
+      ],
+      "drawn": false,
+      "text": "Enfermizo",
+      "documentId": "HdDYddG1artr9umo",
+      "img": "systems/cyphersystem/icons/items/ability.svg",
+      "_id": "Y2OmooDt0px9AFf1",
+      "flags": {},
+      "_key": "!tables.results!d2R76h9nwovnhAjQ.Y2OmooDt0px9AFf1"
+    },
+    {
+      "type": "pack",
+      "documentCollection": "drsc-es-compendio-foundry.mutations",
+      "weight": 3,
+      "range": [
+        61,
+        63
+      ],
+      "drawn": false,
+      "text": "Crecimiento horrible",
+      "documentId": "zdww9TRCPbyQis0B",
+      "img": "systems/cyphersystem/icons/items/ability.svg",
+      "_id": "lcw8fcHYdOzkwwro",
+      "flags": {},
+      "_key": "!tables.results!d2R76h9nwovnhAjQ.lcw8fcHYdOzkwwro"
+    },
+    {
+      "type": "pack",
+      "documentCollection": "drsc-es-compendio-foundry.mutations",
+      "weight": 3,
+      "range": [
+        64,
+        66
+      ],
+      "drawn": false,
+      "text": "Extremidad inútil",
+      "documentId": "4heysxZtqo3QhCJI",
+      "img": "systems/cyphersystem/icons/items/ability.svg",
+      "_id": "glrJ0nTPp8ayCr3l",
+      "flags": {},
+      "_key": "!tables.results!d2R76h9nwovnhAjQ.glrJ0nTPp8ayCr3l"
+    },
+    {
+      "type": "pack",
+      "documentCollection": "drsc-es-compendio-foundry.mutations",
+      "weight": 5,
+      "range": [
+        67,
+        71
+      ],
+      "drawn": false,
+      "text": "Ojo inútil",
+      "documentId": "nNIhiOYNEGOqxIWU",
+      "img": "systems/cyphersystem/icons/items/ability.svg",
+      "_id": "yyYt7uRjL8HLb5it",
+      "flags": {},
+      "_key": "!tables.results!d2R76h9nwovnhAjQ.yyYt7uRjL8HLb5it"
+    },
+    {
+      "type": "pack",
+      "documentCollection": "drsc-es-compendio-foundry.mutations",
+      "weight": 5,
+      "range": [
+        72,
+        76
+      ],
+      "drawn": false,
+      "text": "Oído inútil",
+      "documentId": "wStO33g3uZSNPJkP",
+      "img": "systems/cyphersystem/icons/items/ability.svg",
+      "_id": "LCMidqeggXz9h0gR",
+      "flags": {},
+      "_key": "!tables.results!d2R76h9nwovnhAjQ.LCMidqeggXz9h0gR"
+    },
+    {
+      "type": "pack",
+      "documentCollection": "drsc-es-compendio-foundry.mutations",
+      "weight": 8,
+      "range": [
+        77,
+        84
+      ],
+      "drawn": false,
+      "text": "Debilidad de Vigor",
+      "documentId": "993btBILHgPOKV6w",
+      "img": "systems/cyphersystem/icons/items/ability.svg",
+      "_id": "wos6RDiKNFR87lix",
+      "flags": {},
+      "_key": "!tables.results!d2R76h9nwovnhAjQ.wos6RDiKNFR87lix"
+    },
+    {
+      "type": "pack",
+      "documentCollection": "drsc-es-compendio-foundry.mutations",
+      "weight": 8,
+      "range": [
+        85,
+        92
+      ],
+      "drawn": false,
+      "text": "Debilidad de Velocidad",
+      "documentId": "waxrt0vF0lBMvZze",
+      "img": "systems/cyphersystem/icons/items/ability.svg",
+      "_id": "gmNlkDpTYiFUaEWG",
+      "flags": {},
+      "_key": "!tables.results!d2R76h9nwovnhAjQ.gmNlkDpTYiFUaEWG"
+    },
+    {
+      "type": "pack",
+      "documentCollection": "drsc-es-compendio-foundry.mutations",
+      "weight": 8,
+      "range": [
+        93,
+        100
+      ],
+      "drawn": false,
+      "text": "Debilidad de Intelecto",
+      "documentId": "U0gaBM79sWYhUF6x",
+      "img": "systems/cyphersystem/icons/items/ability.svg",
+      "_id": "N5qO1gjqKgOp55s5",
+      "flags": {},
+      "_key": "!tables.results!d2R76h9nwovnhAjQ.N5qO1gjqKgOp55s5"
+    }
+  ],
+  "replacement": true,
+  "displayRoll": true,
+  "folder": "gdt026VFGyPB0bjs",
+  "ownership": {
+    "default": 0,
+    "8a7UeBuE2Te4Qbf0": 3
+  },
+  "flags": {},
+  "_stats": {
+    "compendiumSource": null,
+    "duplicateSource": null,
+    "coreVersion": "12.331",
+    "systemId": "cyphersystem",
+    "systemVersion": "3.0.0",
+    "createdTime": 1722162915169,
+    "modifiedTime": 1725174193035,
+    "lastModifiedBy": "8a7UeBuE2Te4Qbf0"
+  },
+  "formula": "1d100",
+  "_id": "d2R76h9nwovnhAjQ",
+  "sort": 600000,
+  "_key": "!tables!d2R76h9nwovnhAjQ"
+}

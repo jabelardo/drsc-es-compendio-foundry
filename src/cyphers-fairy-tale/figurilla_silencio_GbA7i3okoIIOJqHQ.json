@@ -1,0 +1,44 @@
+{
+  "name": "Figurilla (Silencio)",
+  "type": "cypher",
+  "img": "systems/cyphersystem/icons/items/cypher.svg",
+  "system": {
+    "version": 2,
+    "description": "<p><strong>Nivel:</strong> 1d6 + 2</p><p><strong>Aspecto:</strong> Pequeña figura tallada en madera o piedra, con la boca abierta</p><p><strong>Efecto:</strong> Rellenar la boca abierta con algo que pertenezca a un ser vivo (como pelo, dientes o tela) conecta la figura con ese ser. Durante el día siguiente, el ser es incapaz de hablar, señalar, ver o relacionarse de cualquier otro modo con la persona que activó la figura.</p>",
+    "archived": false,
+    "favorite": false,
+    "basic": {
+      "level": "1d6+2",
+      "type": [
+        2,
+        1
+      ],
+      "identified": true
+    },
+    "settings": {
+      "general": {
+        "nameUnidentified": ""
+      }
+    }
+  },
+  "effects": [],
+  "flags": {},
+  "_stats": {
+    "systemId": "cyphersystem",
+    "systemVersion": "3.0.0",
+    "coreVersion": "12.330",
+    "createdTime": 1685279470151,
+    "modifiedTime": 1723474150651,
+    "lastModifiedBy": "8a7UeBuE2Te4Qbf0",
+    "compendiumSource": null,
+    "duplicateSource": null
+  },
+  "_id": "GbA7i3okoIIOJqHQ",
+  "folder": null,
+  "sort": 0,
+  "ownership": {
+    "default": 0,
+    "yThCrv1jSfPXOC2U": 3
+  },
+  "_key": "!items!GbA7i3okoIIOJqHQ"
+}

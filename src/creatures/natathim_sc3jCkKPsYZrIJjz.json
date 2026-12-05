@@ -1,0 +1,169 @@
+{
+  "name": "Natathim",
+  "type": "npc",
+  "img": "modules/drsc-es-compendio-foundry/img/tokens/humanoid_lizardfolk.webp",
+  "system": {
+    "version": 4,
+    "basic": {
+      "level": 3
+    },
+    "pools": {
+      "health": {
+        "value": 9,
+        "max": 9
+      }
+    },
+    "combat": {
+      "damage": 4,
+      "armor": 2
+    },
+    "description": "",
+    "notes": "<p>Diseñados genéticamente para vivir en los océanos de agua descubiertos bajo las costras de hielo de varias lunas solares, los natathim (Homo aquus) tienen antepasados humanos, pero apenas lo parecen. La supervivencia en las profundidades heladas y sin luz de los océanos extraterrestres requirió una adaptación extrema. Predominantemente azul oscuro, su parte inferior se tiñe de blanco puro. Aunque humanoides, su fisiología es aerodinámica, lo que da a sus cabezas una forma parecida a la de un pez, con branquias y grandes ojos para recoger la luz de las profundidades. Sus cuerpos están decorados con aletas y demás, incluida una larga cola en forma de tiburón, y tienen extremidades palmeadas con garras retráctiles.</p><p>Dependiendo de la ambientación, los natathim pueden ser aliados humanos con la misma tecnología (o incluso más avanzada), enemigos con la misma tecnología o más avanzada, o anomalías genéticas tratadas como ratas de laboratorio que arden de furia genocida por lo que les han hecho. Alternativamente, los natathim podrían ser descubiertos en los océanos más profundos de la Tierra, su origen misterioso, pero capaces de cruzarse con los humanos como método para mantener su línea.</p><p><strong>Motivación:</strong> Al igual que los humanos, los natathim tienen muchas y variadas motivaciones e impulsos.</p><p><strong>Entorno:</strong> En cualquier lugar dentro o cerca del agua, o en trajes/aviones con ambiente marino, en cardúmenes de tres a doce. Los natathim pueden actuar normalmente en el aire hasta veinticuatro horas antes de tener que volver al agua.</p><p><strong>Salud:</strong> 9</p><p><strong>Daño que inflige:</strong> 4 puntos</p><p><strong>Armadura:</strong> 2</p><p><strong>Movimiento:</strong> Corto en tierra; largo en el agua</p><p><strong>Ajustes</strong>: Nivel 6 para nadar</p><p><strong>Combate:</strong> Los natathim atacan con sus garras retráctiles o, si disponen de ellas, con armas tecnológicas. Algunos tienen una habilidad de magnetorrecepción que les permite ver en frecuencias que otras criaturas no pueden, o incluso habilidades más extrañas para interactuar magnéticamente con su entorno, aunque esto se entiende poco.</p><p><strong>Interacción:</strong> Los Natathim pueden simpatizar con los humanos, ser socios en la exploración espacial, o considerar a los humanos como enemigos acérrimos por haber creado su especie en primer lugar, dependiendo de la ambientación.</p><p><strong>Uso:</strong> Los PJs encuentran pruebas de un experimento ilegal de adaptación genética, con pruebas que apuntan a que la investigación se está llevando a cabo en algún lugar de la Opulencia de Planetas Exteriores.</p><p><strong>Botín:</strong> Algunos natathim llevan objetos y equipo valiosos.</p><blockquote><p><strong>Intromisión del DJ:</strong> De manera espontánea el natathim magnetiza las posesiones del personaje, lo que le mantiene indefenso contra la pared o el suelo más cercano (si también son metálicos). El PJ no puede realizar más acciones que intentar escapar.</p></blockquote>",
+    "settings": {
+      "general": {
+        "initiativeBonus": 0,
+        "hideArchive": false
+      },
+      "equipment": {
+        "ammo": {
+          "active": false
+        },
+        "attacks": {
+          "active": false
+        },
+        "armor": {
+          "active": false
+        },
+        "cyphers": {
+          "active": false,
+          "label": ""
+        },
+        "artifacts": {
+          "active": false,
+          "label": ""
+        },
+        "oddities": {
+          "active": false,
+          "label": ""
+        },
+        "materials": {
+          "active": false,
+          "label": ""
+        }
+      }
+    }
+  },
+  "prototypeToken": {
+    "name": "Natathim",
+    "displayName": 50,
+    "actorLink": false,
+    "texture": {
+      "src": "modules/drsc-es-compendio-foundry/img/tokens/humanoid_lizardfolk.webp",
+      "scaleX": 1,
+      "scaleY": 1,
+      "offsetX": 0,
+      "offsetY": 0,
+      "rotation": 0,
+      "tint": "#ffffff",
+      "anchorX": 0.5,
+      "anchorY": 0.5,
+      "fit": "contain",
+      "alphaThreshold": 0.75
+    },
+    "width": 1,
+    "height": 1,
+    "lockRotation": false,
+    "rotation": 0,
+    "alpha": 1,
+    "disposition": -1,
+    "displayBars": 20,
+    "bar1": {
+      "attribute": "pools.health"
+    },
+    "bar2": {
+      "attribute": "basic.level"
+    },
+    "light": {
+      "alpha": 0.5,
+      "angle": 360,
+      "bright": 0,
+      "color": null,
+      "coloration": 1,
+      "dim": 0,
+      "attenuation": 0.5,
+      "luminosity": 0.5,
+      "saturation": 0,
+      "contrast": 0,
+      "shadows": 0,
+      "animation": {
+        "type": null,
+        "speed": 5,
+        "intensity": 5,
+        "reverse": false
+      },
+      "darkness": {
+        "min": 0,
+        "max": 1
+      },
+      "negative": false,
+      "priority": 0
+    },
+    "sight": {
+      "enabled": false,
+      "range": 0,
+      "angle": 360,
+      "visionMode": "basic",
+      "color": null,
+      "attenuation": 0.1,
+      "brightness": 0,
+      "saturation": 0,
+      "contrast": 0
+    },
+    "detectionModes": [],
+    "flags": {},
+    "randomImg": false,
+    "appendNumber": false,
+    "prependAdjective": false,
+    "hexagonalShape": 0,
+    "occludable": {
+      "radius": 0
+    },
+    "ring": {
+      "enabled": false,
+      "colors": {
+        "ring": null,
+        "background": null
+      },
+      "effects": 1,
+      "subject": {
+        "scale": 1,
+        "texture": null
+      }
+    }
+  },
+  "items": [],
+  "effects": [],
+  "ownership": {
+    "default": 0,
+    "yThCrv1jSfPXOC2U": 3
+  },
+  "flags": {
+    "core": {
+      "sourceId": "Actor.YVqhsuMs2ruCUl3q"
+    }
+  },
+  "_stats": {
+    "systemId": "cyphersystem",
+    "systemVersion": "2.11.1",
+    "coreVersion": "12.331",
+    "createdTime": 1676452844685,
+    "modifiedTime": 1744893188329,
+    "lastModifiedBy": "8a7UeBuE2Te4Qbf0",
+    "compendiumSource": "Actor.YVqhsuMs2ruCUl3q",
+    "duplicateSource": null
+  },
+  "folder": null,
+  "sort": 15800000,
+  "_id": "sc3jCkKPsYZrIJjz",
+  "_key": "!actors!sc3jCkKPsYZrIJjz"
+}

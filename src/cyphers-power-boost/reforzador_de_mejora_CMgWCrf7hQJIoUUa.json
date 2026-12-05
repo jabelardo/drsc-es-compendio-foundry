@@ -1,0 +1,44 @@
+{
+  "name": "Reforzador de mejora",
+  "type": "cypher",
+  "img": "systems/cyphersystem/icons/items/cypher.svg",
+  "system": {
+    "version": 2,
+    "description": "<p><strong>Nivel:</strong> 1d6 + 2</p><p><strong>Efecto:</strong> Este Cypher potencia a una mejora de poder que el usuario ya tenga, otorgándole una mejora de poder adicional en esa categoría que dura una ronda. Por ejemplo, si el usuario tiene una mejora en resiliencia, puede usar este Cypher para ganar una mejora adicional en resiliencia durante una ronda. Si el usuario tiene más de un tipo de mejora de poder (como destreza y fuerza), elige qué tipo de mejora de poder reforzará.</p>",
+    "archived": false,
+    "favorite": false,
+    "basic": {
+      "level": "1d6+2",
+      "identified": true
+    },
+    "settings": {
+      "general": {
+        "nameUnidentified": ""
+      }
+    }
+  },
+  "effects": [],
+  "ownership": {
+    "default": 0,
+    "yThCrv1jSfPXOC2U": 3
+  },
+  "flags": {
+    "core": {
+      "sourceId": "Item.8gzZR252dtGa1kvA"
+    }
+  },
+  "_stats": {
+    "systemId": "cyphersystem",
+    "systemVersion": "2.5.0",
+    "coreVersion": "12.328",
+    "createdTime": 1682098090265,
+    "modifiedTime": 1682098375935,
+    "lastModifiedBy": "yThCrv1jSfPXOC2U",
+    "compendiumSource": "Item.8gzZR252dtGa1kvA",
+    "duplicateSource": null
+  },
+  "folder": null,
+  "sort": 0,
+  "_id": "CMgWCrf7hQJIoUUa",
+  "_key": "!items!CMgWCrf7hQJIoUUa"
+}

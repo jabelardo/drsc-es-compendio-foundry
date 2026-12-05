@@ -1,0 +1,44 @@
+{
+  "name": "Adderstone",
+  "type": "cypher",
+  "img": "systems/cyphersystem/icons/items/cypher.svg",
+  "system": {
+    "version": 2,
+    "description": "<p><strong>Nivel:</strong> 1d6 + 3</p><p><strong>Aspecto:</strong> Piedra con un agujero en el centro</p><p><strong>Efecto:</strong> Durante el día siguiente, proporciona al personaje uno de los siguientes beneficios. Tira un d20 o elige de la tabla.</p><p>Las adderstone a veces también se llaman hagstones, piedras videntes y piedras agujereadas.</p><p>Ten cuidado con las falsas adderstones, que son fabricadas por estafadores emprendedores que taladran o tallan un agujero en una piedra normal e intentan hacerla pasar por algo más.</p><p>Si un personaje no tiene cabello con el que atar una adderstones, tal vez pueda \"tomarlo prestado\" de un amigo, un animal doméstico o un enemigo.</p><table><thead><tr><th>d20</th><th>Efecto</th></tr></thead><tbody><tr><td>1-3</td><td>Al mirar a través del agujero, el usuario obtiene un recurso para ver cosas que normalmente son invisibles a los ojos, incluidos portales, seres, espíritus, efectos mágicos, etc.</td></tr><tr><td>4-6</td><td>Cuando se usa en el dedo como anillo, aleja a los espíritus de los muertos (otorga +1 a la Armadura contra ataques de fantasmas, embrujos y otros espíritus de los muertos).</td></tr><tr><td>7-9</td><td>Cuando se ata a una armadura física, añade 1 a la Armadura que proporciona (añade 2 a la Armadura si el Cypher es de nivel 6 o superior).</td></tr><tr><td>10-12</td><td>Cuando se mantiene en la boca, protege contra venenos (hasta el nivel de la Cypher).</td></tr><tr><td>13-15</td><td>Cuando se coloca en el dedo de otro con buena intención, suma 1 a las tiradas de recuperación tanto del usuario como del portador.</td></tr><tr><td>16-18</td><td>Cuando se lleva en una cuerda alrededor del cuello, otorga competencia en dos habilidades no de combate a elección del usuario en las que no sea competente.</td></tr><tr><td>19-20</td><td>Cuando se ata en el cabello, alivia en dos grados todas las tareas de defensa contra maldiciones.</td></tr></tbody></table>",
+    "archived": false,
+    "favorite": false,
+    "basic": {
+      "level": "1d6+3",
+      "type": [
+        2,
+        1
+      ],
+      "identified": true
+    },
+    "settings": {
+      "general": {
+        "nameUnidentified": ""
+      }
+    }
+  },
+  "effects": [],
+  "flags": {},
+  "_stats": {
+    "systemId": "cyphersystem",
+    "systemVersion": "3.0.0",
+    "coreVersion": "12.330",
+    "createdTime": 1685274832569,
+    "modifiedTime": 1723474295824,
+    "lastModifiedBy": "8a7UeBuE2Te4Qbf0",
+    "compendiumSource": null,
+    "duplicateSource": null
+  },
+  "_id": "kM1hKpoAd1E3Mk4H",
+  "folder": null,
+  "sort": 0,
+  "ownership": {
+    "default": 0,
+    "yThCrv1jSfPXOC2U": 3
+  },
+  "_key": "!items!kM1hKpoAd1E3Mk4H"
+}

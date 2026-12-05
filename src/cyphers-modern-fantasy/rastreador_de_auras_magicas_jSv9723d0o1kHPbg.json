@@ -1,0 +1,45 @@
+{
+  "type": "cypher",
+  "name": "Rastreador de auras mágicas",
+  "img": "systems/cyphersystem/icons/items/cypher.svg",
+  "system": {
+    "version": 2,
+    "description": "<p><strong>Nivel:</strong> 1d6</p><p><strong>Aspecto:</strong> App, billete de autobús, gafas 3D</p><p><strong>Efecto:</strong> El usuario puede consultar los símbolos del Cypher para ver si el poder ambiental de la magia en la zona es normal, alto (capacidades aumentadas o propenso a oleadas disruptivas), bajo (efectos reducidos o escasez) o inexistente. También se puede configurar para mostrar los niveles de poder de tipos concretos de magia (fuego, nigromancia, ilusión) por separado de las lecturas estándar. Esto dura cinco horas por nivel del Cypher.</p>",
+    "archived": false,
+    "favorite": false,
+    "basic": {
+      "level": "1d6",
+      "type": [
+        2,
+        1
+      ],
+      "identified": true
+    },
+    "settings": {
+      "general": {
+        "nameUnidentified": ""
+      }
+    }
+  },
+  "effects": [],
+  "folder": null,
+  "flags": {},
+  "_stats": {
+    "compendiumSource": null,
+    "duplicateSource": null,
+    "coreVersion": "12.331",
+    "systemId": "cyphersystem",
+    "systemVersion": "3.1.1",
+    "createdTime": 1728664733345,
+    "modifiedTime": 1728665538805,
+    "lastModifiedBy": "8a7UeBuE2Te4Qbf0"
+  },
+  "_id": "jSv9723d0o1kHPbg",
+  "sort": 3000000,
+  "ownership": {
+    "default": 0,
+    "Y5l4os2gH4UB8COB": 3,
+    "8a7UeBuE2Te4Qbf0": 3
+  },
+  "_key": "!items!jSv9723d0o1kHPbg"
+}

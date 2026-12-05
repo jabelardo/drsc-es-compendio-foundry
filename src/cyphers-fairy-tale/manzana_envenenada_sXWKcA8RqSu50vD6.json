@@ -1,0 +1,44 @@
+{
+  "name": "Manzana envenenada",
+  "type": "cypher",
+  "img": "systems/cyphersystem/icons/items/cypher.svg",
+  "system": {
+    "version": 2,
+    "description": "<p><strong>Nivel:</strong> 1d6 + 2</p><p><strong>Aspecto:</strong> Manzana mitad blanca y mitad roja</p><p><strong>Efecto:</strong> Comer de la mitad blanca cura al usuario, restaurando un número de puntos igual al nivel del Cypher a su Reserva de Vigor. Comer de la mitad roja envenena al usuario, infligiendo un daño igual al nivel del Cypher. Cada mitad de la manzana sólo puede afectar a una criatura.</p><p>Ambas mitades de la manzana pueden ser usadas por la misma o por diferentes personas, siempre que se haga con pocas rondas de diferencia. Sin embargo, para que el Cypher surta efecto, el usuario debe darle un mordisco voluntariamente. Es imposible, por ejemplo, forzar a alguien a comer parte de la manzana y que el Cypher se active.</p>",
+    "archived": false,
+    "favorite": false,
+    "basic": {
+      "level": "1d6+2",
+      "type": [
+        2,
+        1
+      ],
+      "identified": true
+    },
+    "settings": {
+      "general": {
+        "nameUnidentified": ""
+      }
+    }
+  },
+  "effects": [],
+  "flags": {},
+  "_stats": {
+    "systemId": "cyphersystem",
+    "systemVersion": "3.0.0",
+    "coreVersion": "12.330",
+    "createdTime": 1685279214992,
+    "modifiedTime": 1723474152135,
+    "lastModifiedBy": "8a7UeBuE2Te4Qbf0",
+    "compendiumSource": null,
+    "duplicateSource": null
+  },
+  "_id": "sXWKcA8RqSu50vD6",
+  "folder": null,
+  "sort": 0,
+  "ownership": {
+    "default": 0,
+    "yThCrv1jSfPXOC2U": 3
+  },
+  "_key": "!items!sXWKcA8RqSu50vD6"
+}

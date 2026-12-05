@@ -1,0 +1,41 @@
+{
+  "folder": "gntQbrBVqkOzpLNt",
+  "name": "Discos de transferencia",
+  "type": "artifact",
+  "img": "systems/cyphersystem/icons/items/artifact.svg",
+  "system": {
+    "version": 2,
+    "description": "<p><strong>Nivel:</strong> 1d6 + 1</p><p><strong>Aspecto:</strong> Dos o más discos a juego de 1 m [3 pies] de diámetro</p><p><strong>Efecto:</strong> El usuario puede pasar de un disco de transferencia desplegado a otro y teletransportarse a cualquier distancia. Si hay una serie de discos desplegados en red, el usuario recibe un mapa mental de los discos al pisar cualquiera de ellos, y puede desplazarse pisando cada uno de los discos intermedios entre su ubicación actual y la que desea. Para desplegar un disco como acción, el usuario lo coloca sobre una superficie segura y más o menos nivelada y debe tener éxito en una tirada basada en el Intelecto de dificultad 3.</p><p><strong>Agotamiento:</strong> 1 en 1d20 (se comprueba después de cada día de uso)</p>",
+    "archived": false,
+    "favorite": false,
+    "basic": {
+      "level": "1d6 + 1",
+      "depletion": "1 en [[/r d20]]",
+      "identified": true
+    },
+    "settings": {
+      "general": {
+        "nameUnidentified": ""
+      }
+    }
+  },
+  "effects": [],
+  "ownership": {
+    "default": 0,
+    "8a7UeBuE2Te4Qbf0": 3
+  },
+  "flags": {},
+  "_stats": {
+    "compendiumSource": null,
+    "duplicateSource": null,
+    "coreVersion": "12.331",
+    "systemId": "cyphersystem",
+    "systemVersion": "3.0.0",
+    "createdTime": 1725177848528,
+    "modifiedTime": 1725177848528,
+    "lastModifiedBy": "8a7UeBuE2Te4Qbf0"
+  },
+  "_id": "NiBrzv78CxijA7UY",
+  "sort": 0,
+  "_key": "!items!NiBrzv78CxijA7UY"
+}

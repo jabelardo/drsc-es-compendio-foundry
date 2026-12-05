@@ -1,0 +1,41 @@
+{
+  "name": "Cabalga el relámpago",
+  "_id": "9R2U9sozlaJWOtUa",
+  "folder": null,
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {},
+  "categories": [],
+  "_key": "!journal!9R2U9sozlaJWOtUa",
+  "pages": [
+    {
+      "name": "Cabalga el relámpago",
+      "type": "text",
+      "_id": "qgzehtPIL057cNP6",
+      "sort": 0,
+      "title": {
+        "show": true,
+        "level": 1
+      },
+      "image": {},
+      "text": {
+        "format": 1,
+        "content": "<p>@focus</p><p>@UUID[Compendium.drsc-es-compendio-foundry.cypher-journals.JournalEntry.HU5p27cbP2MeMvJY.JournalEntryPage.XbT0PNDUvFk8VnG0]{Cabalga el relámpago}</p><p>Creas y descargas energía eléctrica.</p><p>@ability @Compendium[drsc-es-compendio-foundry.abilities.3btRIiWxY8oMcVMo] @tier 1</p><p>@ability @Compendium[drsc-es-compendio-foundry.abilities.essJhO2eqoHmIQaa] @tier 1</p><p>@ability @Compendium[drsc-es-compendio-foundry.abilities.uh1t4rnkZ2jOCjHJ] @tier 2</p><p>Elige uno de:</p><p>@ability @Compendium[drsc-es-compendio-foundry.abilities.76HF09q7MdGek863] @tier 3</p><p>@ability @Compendium[drsc-es-compendio-foundry.abilities.A6H8xi93t6Zrexz9] @tier 3</p><p>@ability @Compendium[drsc-es-compendio-foundry.abilities.YDKULtvV0pMJDxi2] @tier 4</p><p>@ability @Compendium[drsc-es-compendio-foundry.abilities.etGUYa9dQSvjLvXX] @tier 5</p><p>Elige uno de:</p><p>@ability @Compendium[drsc-es-compendio-foundry.abilities.2TaqNf6bhxijKELX] @tier 6</p><p>@ability @Compendium[drsc-es-compendio-foundry.abilities.Bny0sFdqf40pJeOp] @tier 6</p>",
+        "markdown": ""
+      },
+      "video": {
+        "controls": true,
+        "volume": 0.5
+      },
+      "src": null,
+      "system": {},
+      "ownership": {
+        "default": -1
+      },
+      "flags": {},
+      "_key": "!journal.pages!9R2U9sozlaJWOtUa.qgzehtPIL057cNP6"
+    }
+  ]
+}

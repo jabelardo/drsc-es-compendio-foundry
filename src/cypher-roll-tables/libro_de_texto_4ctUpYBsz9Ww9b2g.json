@@ -1,0 +1,189 @@
+{
+  "name": "Libro de texto",
+  "img": "icons/svg/d20-grey.svg",
+  "description": "<p>Recurso para una tarea de conocimiento relacionada si se estudia durante una hora más o menos.</p>",
+  "results": [
+    {
+      "type": "pack",
+      "documentCollection": "drsc-es-compendio-foundry.equipment-post-apocalyptic",
+      "weight": 1,
+      "range": [
+        1,
+        1
+      ],
+      "drawn": false,
+      "text": "Libro de texto de fontanería",
+      "documentId": "XNiYG5CT9BzrhqhX",
+      "img": "systems/cyphersystem/icons/items/equipment.svg",
+      "_id": "Y9E5Eky9JoOUqp6g",
+      "flags": {},
+      "_key": "!tables.results!4ctUpYBsz9Ww9b2g.Y9E5Eky9JoOUqp6g"
+    },
+    {
+      "type": "pack",
+      "documentCollection": "drsc-es-compendio-foundry.equipment-post-apocalyptic",
+      "weight": 1,
+      "range": [
+        2,
+        2
+      ],
+      "drawn": false,
+      "text": "Libro de texto de electrónica",
+      "documentId": "0FTLZDhTZHVzcJtM",
+      "img": "systems/cyphersystem/icons/items/equipment.svg",
+      "_id": "BWAA9xDHQThHzMjk",
+      "flags": {},
+      "_key": "!tables.results!4ctUpYBsz9Ww9b2g.BWAA9xDHQThHzMjk"
+    },
+    {
+      "type": "pack",
+      "documentCollection": "drsc-es-compendio-foundry.equipment-post-apocalyptic",
+      "weight": 1,
+      "range": [
+        3,
+        3
+      ],
+      "drawn": false,
+      "text": "Libro de texto de jardinería",
+      "documentId": "HobL4umzWOuNBe63",
+      "img": "systems/cyphersystem/icons/items/equipment.svg",
+      "_id": "2Z1GRzxa2fiyHbks",
+      "flags": {},
+      "_key": "!tables.results!4ctUpYBsz9Ww9b2g.2Z1GRzxa2fiyHbks"
+    },
+    {
+      "type": "pack",
+      "documentCollection": "drsc-es-compendio-foundry.equipment-post-apocalyptic",
+      "weight": 1,
+      "range": [
+        4,
+        4
+      ],
+      "drawn": false,
+      "text": "Libro de texto de agricultura",
+      "documentId": "ASkKE34lc3emV9JQ",
+      "img": "systems/cyphersystem/icons/items/equipment.svg",
+      "_id": "bjdT8gP3dhlTxfjW",
+      "flags": {},
+      "_key": "!tables.results!4ctUpYBsz9Ww9b2g.bjdT8gP3dhlTxfjW"
+    },
+    {
+      "type": "pack",
+      "documentCollection": "drsc-es-compendio-foundry.equipment-post-apocalyptic",
+      "weight": 1,
+      "range": [
+        5,
+        5
+      ],
+      "drawn": false,
+      "text": "Libro de texto de ingeniería civil",
+      "documentId": "BCXmHcz5Wz9XTxsL",
+      "img": "systems/cyphersystem/icons/items/equipment.svg",
+      "_id": "3xpZM5YpEz2gzDFx",
+      "flags": {},
+      "_key": "!tables.results!4ctUpYBsz9Ww9b2g.3xpZM5YpEz2gzDFx"
+    },
+    {
+      "type": "pack",
+      "documentCollection": "drsc-es-compendio-foundry.equipment-post-apocalyptic",
+      "weight": 1,
+      "range": [
+        6,
+        6
+      ],
+      "drawn": false,
+      "text": "Libro de texto de robótica",
+      "documentId": "gzovpJpl0oiDBG9V",
+      "img": "systems/cyphersystem/icons/items/equipment.svg",
+      "_id": "cPJeRfdCzPkoPk0q",
+      "flags": {},
+      "_key": "!tables.results!4ctUpYBsz9Ww9b2g.cPJeRfdCzPkoPk0q"
+    },
+    {
+      "type": "pack",
+      "documentCollection": "drsc-es-compendio-foundry.equipment-post-apocalyptic",
+      "weight": 1,
+      "range": [
+        7,
+        7
+      ],
+      "drawn": false,
+      "text": "Libro de texto de salud",
+      "documentId": "BdS1QrGxinKCGiAH",
+      "img": "systems/cyphersystem/icons/items/equipment.svg",
+      "_id": "bMM04YVE2vLQJHiD",
+      "flags": {},
+      "_key": "!tables.results!4ctUpYBsz9Ww9b2g.bMM04YVE2vLQJHiD"
+    },
+    {
+      "type": "pack",
+      "documentCollection": "drsc-es-compendio-foundry.equipment-post-apocalyptic",
+      "weight": 1,
+      "range": [
+        8,
+        8
+      ],
+      "drawn": false,
+      "text": "Libro de texto de energías renovables (solar, eólica)",
+      "documentId": "mqFEN6LJDCEroFJS",
+      "img": "systems/cyphersystem/icons/items/equipment.svg",
+      "_id": "DUiL4hlqVGx62b50",
+      "flags": {},
+      "_key": "!tables.results!4ctUpYBsz9Ww9b2g.DUiL4hlqVGx62b50"
+    },
+    {
+      "type": "pack",
+      "documentCollection": "drsc-es-compendio-foundry.equipment-post-apocalyptic",
+      "weight": 1,
+      "range": [
+        9,
+        9
+      ],
+      "drawn": false,
+      "text": "Libro de texto de herrería",
+      "documentId": "JWJamLLNHW0C11OZ",
+      "img": "systems/cyphersystem/icons/items/equipment.svg",
+      "_id": "7VGoLNhpcmzx63q8",
+      "flags": {},
+      "_key": "!tables.results!4ctUpYBsz9Ww9b2g.7VGoLNhpcmzx63q8"
+    },
+    {
+      "type": "pack",
+      "documentCollection": "drsc-es-compendio-foundry.equipment-post-apocalyptic",
+      "weight": 1,
+      "range": [
+        10,
+        10
+      ],
+      "drawn": false,
+      "text": "Libro de texto de química",
+      "documentId": "kTkv0vTxIilHrsHi",
+      "img": "systems/cyphersystem/icons/items/equipment.svg",
+      "_id": "YZeDkv3HrvsOEam6",
+      "flags": {},
+      "_key": "!tables.results!4ctUpYBsz9Ww9b2g.YZeDkv3HrvsOEam6"
+    }
+  ],
+  "replacement": true,
+  "displayRoll": true,
+  "folder": "the69YD0njIOc7cm",
+  "ownership": {
+    "default": 0,
+    "8a7UeBuE2Te4Qbf0": 3
+  },
+  "flags": {},
+  "_stats": {
+    "compendiumSource": null,
+    "duplicateSource": null,
+    "coreVersion": "12.330",
+    "systemId": "cyphersystem",
+    "systemVersion": "3.0.0",
+    "createdTime": 1723564655407,
+    "modifiedTime": 1723565249268,
+    "lastModifiedBy": "8a7UeBuE2Te4Qbf0"
+  },
+  "formula": "1d10",
+  "_id": "4ctUpYBsz9Ww9b2g",
+  "sort": 500000,
+  "_key": "!tables!4ctUpYBsz9Ww9b2g"
+}

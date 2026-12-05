@@ -1,0 +1,41 @@
+{
+  "name": "Extrae energía",
+  "_id": "XHs4Hjnp1wyMgQPu",
+  "folder": null,
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {},
+  "categories": [],
+  "_key": "!journal!XHs4Hjnp1wyMgQPu",
+  "pages": [
+    {
+      "name": "Extrae energía",
+      "type": "text",
+      "_id": "ew1lAFDeLKvICx0Y",
+      "sort": 0,
+      "title": {
+        "show": true,
+        "level": 1
+      },
+      "image": {},
+      "text": {
+        "format": 1,
+        "content": "<p>@focus</p><p>@UUID[Compendium.drsc-es-compendio-foundry.cypher-journals.JournalEntry.HU5p27cbP2MeMvJY.JournalEntryPage.BN3xQQMskrMThuu1]{Extrae energía}</p><p>Absorbes energía tanto de las máquinas como de las criaturas para potenciarte a ti mismo.</p><blockquote><p>Los robots y otras máquinas vivas deben tratarse como criaturas, no como máquinas, para poder extraerles energía.</p></blockquote><p>@ability @Compendium[drsc-es-compendio-foundry.abilities.JyAovhallyh9m6oW] @tier 1</p><p>@ability @Compendium[drsc-es-compendio-foundry.abilities.gWvMJQPBSmeaP8yN] @tier 2</p><p>Elige uno de:</p><p>@ability @Compendium[drsc-es-compendio-foundry.abilities.wEj2uvWI3w0W9HWH] @tier 3</p><p>@ability @Compendium[drsc-es-compendio-foundry.abilities.P73TBXcNDbZCVsdE] @tier 3</p><p>@ability @Compendium[drsc-es-compendio-foundry.abilities.gn1jtMLhp6qPNXUL] @tier 4</p><p>@ability @Compendium[drsc-es-compendio-foundry.abilities.4Xvgo62UVSOI9Acx] @tier 5</p><p>Elige uno de:</p><p>@ability @Compendium[drsc-es-compendio-foundry.abilities.Be1ehHb90jtLc8l0] @tier 6</p><p>@ability @Compendium[drsc-es-compendio-foundry.abilities.xbYD729j3km6ZDCA] @tier 6</p>",
+        "markdown": ""
+      },
+      "video": {
+        "controls": true,
+        "volume": 0.5
+      },
+      "src": null,
+      "system": {},
+      "ownership": {
+        "default": -1
+      },
+      "flags": {},
+      "_key": "!journal.pages!XHs4Hjnp1wyMgQPu.ew1lAFDeLKvICx0Y"
+    }
+  ]
+}

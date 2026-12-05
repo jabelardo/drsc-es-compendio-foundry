@@ -1,0 +1,169 @@
+{
+  "name": "Omworwar",
+  "type": "npc",
+  "img": "modules/drsc-es-compendio-foundry/img/tokens/magical-beast.webp",
+  "system": {
+    "version": 4,
+    "basic": {
+      "level": 10
+    },
+    "pools": {
+      "health": {
+        "value": 42,
+        "max": 42
+      }
+    },
+    "combat": {
+      "damage": 12,
+      "armor": 10
+    },
+    "description": "",
+    "notes": "<p>Entre las muchas historias transmitidas por las rutas espaciales, algunas destacan por su grandiosidad. Por ejemplo, las historias de avistamientos de omworwar en los vacíos entre estrellas o, lo que es aún más inesperado, destellos en el espacio anómalo durante un viaje superlumínico. Los científicos especulan con la posibilidad de que estas criaturas, de ser reales, podrían muy bien ser casos existentes de antiguos ultras, no extintos como todo el mundo cree, o al menos no del todo. En casi todos los casos registrados hasta ahora, los omworwars muestran poco interés por las naves espaciales humanas. (Se les llama omworwar por el sonido que emiten en su presencia los dispositivos de comunicación interrumpidos). Cada uno de ellos mide varios kilómetros de largo, con un núcleo interior oscuro en forma de babosa rodeado de capas de tejido translúcido, brillante y nebuloso. La superficie dorsal está coronada por ojos en forma de ballena, cada uno de los cuales parece contener una galaxia diminuta.</p><p>Se han visto interceptores wharn acompañando a omworwars individuales, lo que indica una asociación, y es la razón por la que algunas personas se refieren a estos seres como cogitadores wharn.</p><p><strong>Motivación:</strong> Impredecible</p><p><strong>Entorno:</strong> Casi en cualquier parte del espacio, solo o acompañado de uno o dos interceptores wharn</p><p><strong>Salud:</strong> 42</p><p><strong>Daño que inflige:</strong> 12 puntos</p><p><strong>Armadura:</strong> 10</p><p><strong>Movimiento:</strong> Vuela una muy larga distancia cada ronda; puede maniobrar como una nave espacial autónoma de nivel 7 si se usan las reglas de combate vehicular ampliado. Capaz de velocidad superlumínica.</p><p><strong>Ajustes</strong>: Defensa por Velocidad de nivel 7 debido a su tamaño.</p><p><strong>Combate:</strong> Un omworwar puede manipular y plegar la gravedad (y el espacio-tiempo), lo que le permite realizar tareas casi milagrosas, como comunicarse, crear o destruir materia y propulsarse \"cayendo\" por el universo a velocidades superlumínicas desde la perspectiva de un observador externo. Lo que significa que uno de ellos puede romper una nave espacial, enviar una nave espacial girando a través de la galaxia, o crear trozos de materia espacial del tamaño de asteroides para cualquier número de propósitos si pasa varias rondas en profunda concentración.</p><p><strong>Interacción:</strong> Los omworwar no tienen en cuenta a la mayoría de las demás criaturas, ya que, desde su perspectiva, son como moscas de mayo, que están aquí y vuelven a desaparecer en un abrir y cerrar de ojos de su existencia. Sin embargo, uno puede dedicar un momento a alguien que ha descubierto un ultra secreto antiguo o artefacto, transmitir información que de otro modo nunca se conocería, o incluso proporcionar un Cypher manifiesto útil.</p><p><strong>Uso:</strong> Un objeto reflectante compuesto de un material desconocido fue encontrado en el núcleo de una estación espacial destruida inesperadamente. Los que consiguieron huir en los botes salvavidas afirman haber visto lo que podría haber sido un omworwar, sangrando energía y con los ojos oscureciéndose, colisionando con la estación. El bulto resultante podría ser sólo su cadáver, o tal vez su crisálida protectora.</p><p><strong>Botín:</strong> Cuatro Cyphers manifiestos de nivel 10.</p><blockquote><p><strong>Intromisión del DJ:</strong> El personaje descubre que uno de sus Cyphers manifiestos ha formado un ojo diminuto, pero un ojo que parece contener una galaxia. (El Cyphers se vuelve inútil para su función original, pero podría usarse para invocar o interactuar con un omworwar).</p></blockquote>",
+    "settings": {
+      "general": {
+        "initiativeBonus": 0,
+        "hideArchive": false
+      },
+      "equipment": {
+        "ammo": {
+          "active": false
+        },
+        "attacks": {
+          "active": false
+        },
+        "armor": {
+          "active": false
+        },
+        "cyphers": {
+          "active": false,
+          "label": ""
+        },
+        "artifacts": {
+          "active": false,
+          "label": ""
+        },
+        "oddities": {
+          "active": false,
+          "label": ""
+        },
+        "materials": {
+          "active": false,
+          "label": ""
+        }
+      }
+    }
+  },
+  "prototypeToken": {
+    "name": "Omworwar",
+    "displayName": 50,
+    "actorLink": false,
+    "texture": {
+      "src": "modules/drsc-es-compendio-foundry/img/tokens/magical-beast.webp",
+      "scaleX": 1,
+      "scaleY": 1,
+      "offsetX": 0,
+      "offsetY": 0,
+      "rotation": 0,
+      "tint": "#ffffff",
+      "anchorX": 0.5,
+      "anchorY": 0.5,
+      "fit": "contain",
+      "alphaThreshold": 0.75
+    },
+    "width": 1,
+    "height": 1,
+    "lockRotation": false,
+    "rotation": 0,
+    "alpha": 1,
+    "disposition": -1,
+    "displayBars": 20,
+    "bar1": {
+      "attribute": "pools.health"
+    },
+    "bar2": {
+      "attribute": "basic.level"
+    },
+    "light": {
+      "alpha": 0.5,
+      "angle": 360,
+      "bright": 0,
+      "color": null,
+      "coloration": 1,
+      "dim": 0,
+      "attenuation": 0.5,
+      "luminosity": 0.5,
+      "saturation": 0,
+      "contrast": 0,
+      "shadows": 0,
+      "animation": {
+        "type": null,
+        "speed": 5,
+        "intensity": 5,
+        "reverse": false
+      },
+      "darkness": {
+        "min": 0,
+        "max": 1
+      },
+      "negative": false,
+      "priority": 0
+    },
+    "sight": {
+      "enabled": false,
+      "range": 0,
+      "angle": 360,
+      "visionMode": "basic",
+      "color": null,
+      "attenuation": 0.1,
+      "brightness": 0,
+      "saturation": 0,
+      "contrast": 0
+    },
+    "detectionModes": [],
+    "flags": {},
+    "randomImg": false,
+    "appendNumber": false,
+    "prependAdjective": false,
+    "hexagonalShape": 0,
+    "occludable": {
+      "radius": 0
+    },
+    "ring": {
+      "enabled": false,
+      "colors": {
+        "ring": null,
+        "background": null
+      },
+      "effects": 1,
+      "subject": {
+        "scale": 1,
+        "texture": null
+      }
+    }
+  },
+  "items": [],
+  "effects": [],
+  "ownership": {
+    "default": 0,
+    "yThCrv1jSfPXOC2U": 3
+  },
+  "flags": {
+    "core": {
+      "sourceId": "Actor.p0T4BPI9R2KaQgm3"
+    }
+  },
+  "_stats": {
+    "systemId": "cyphersystem",
+    "systemVersion": "2.11.1",
+    "coreVersion": "12.331",
+    "createdTime": 1676453128626,
+    "modifiedTime": 1744893235473,
+    "lastModifiedBy": "8a7UeBuE2Te4Qbf0",
+    "compendiumSource": "Actor.p0T4BPI9R2KaQgm3",
+    "duplicateSource": null
+  },
+  "folder": null,
+  "sort": 12400000,
+  "_id": "dSYG26pbq1Rtsomz",
+  "_key": "!actors!dSYG26pbq1Rtsomz"
+}

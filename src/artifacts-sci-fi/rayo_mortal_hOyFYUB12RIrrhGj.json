@@ -1,0 +1,45 @@
+{
+  "name": "Rayo mortal",
+  "type": "artifact",
+  "img": "systems/cyphersystem/icons/items/artifact.svg",
+  "system": {
+    "version": 2,
+    "description": "<p><strong>Nivel:</strong> 1d6 + 3</p><p><strong>Aspecto:</strong> Dispositivo en forma de pistola de material desconocido</p><p><strong>Efecto:</strong> Este artefacto dispara un rayo que transmuta la materia de los objetivos a corto alcance en ceniza pulverulenta, infligiendo un daño igual al nivel del artefacto que ignora la Armadura de campos de fuerza y escamas naturales, cuero y otras fuentes orgánicas.</p><p><strong>Agotamiento:</strong> 1 en 1d20</p>",
+    "archived": false,
+    "favorite": false,
+    "basic": {
+      "level": "1d6+2",
+      "depletion": "1 en [[/r d20]]",
+      "identified": true
+    },
+    "settings": {
+      "general": {
+        "nameUnidentified": ""
+      }
+    }
+  },
+  "effects": [],
+  "flags": {
+    "core": {
+      "sourceId": "Item.hOyFYUB12RIrrhGj"
+    }
+  },
+  "_stats": {
+    "systemId": "cyphersystem",
+    "systemVersion": "2.3.0",
+    "coreVersion": "12.328",
+    "createdTime": 1676817955486,
+    "modifiedTime": 1676818571517,
+    "lastModifiedBy": "yThCrv1jSfPXOC2U",
+    "compendiumSource": "Item.hOyFYUB12RIrrhGj",
+    "duplicateSource": null
+  },
+  "_id": "hOyFYUB12RIrrhGj",
+  "folder": null,
+  "sort": 0,
+  "ownership": {
+    "default": 0,
+    "yThCrv1jSfPXOC2U": 3
+  },
+  "_key": "!items!hOyFYUB12RIrrhGj"
+}

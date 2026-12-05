@@ -1,0 +1,41 @@
+{
+  "name": "Destroza los muros del mundo",
+  "_id": "DyPHSylJHmLaliXI",
+  "folder": null,
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {},
+  "categories": [],
+  "_key": "!journal!DyPHSylJHmLaliXI",
+  "pages": [
+    {
+      "name": "Destroza los muros del mundo",
+      "type": "text",
+      "_id": "xV2Kmk31p2Bvo6AW",
+      "sort": 0,
+      "title": {
+        "show": true,
+        "level": 1
+      },
+      "image": {},
+      "text": {
+        "format": 1,
+        "content": "<p>@focus</p><p>@UUID[Compendium.drsc-es-compendio-foundry.cypher-journals.JournalEntry.HU5p27cbP2MeMvJY.JournalEntryPage.zh7JWjoDfbMGmHbR]{Destroza los muros del mundo}</p><p>La velocidad más el cambio de fase le dan una capacidad única para evadir el peligro y, al mismo tiempo, infligir daño.</p><p>@ability @Compendium[drsc-es-compendio-foundry.abilities.3t1QshyGYnCSo12z] @tier 1</p><p>@ability @Compendium[drsc-es-compendio-foundry.abilities.7f6ulMjWFw2BOK76] @tier 1</p><p>@ability @Compendium[drsc-es-compendio-foundry.abilities.n81xGnZHydeXmIRc] @tier 2</p><p>Elige uno de:</p><p>@ability @Compendium[drsc-es-compendio-foundry.abilities.nEN2HYzlJWhonfmE] @tier 3</p><p>@ability @Compendium[drsc-es-compendio-foundry.abilities.g0SqMvb020tiTQ48] @tier 3</p><p>@ability @Compendium[drsc-es-compendio-foundry.abilities.rXUUDUJFKis8TpnL] @tier 4</p><p>@ability @Compendium[drsc-es-compendio-foundry.abilities.8yGwY0PvtF2ivdSn] @tier 5</p><p>Elige uno de:</p><p>@ability @Compendium[drsc-es-compendio-foundry.abilities.P9HlASUtyiOXghBZ] @tier 6</p><p>@ability @Compendium[drsc-es-compendio-foundry.abilities.INdq5iQf5ECzRiNp] @tier 6</p>",
+        "markdown": ""
+      },
+      "video": {
+        "controls": true,
+        "volume": 0.5
+      },
+      "src": null,
+      "system": {},
+      "ownership": {
+        "default": -1
+      },
+      "flags": {},
+      "_key": "!journal.pages!DyPHSylJHmLaliXI.xV2Kmk31p2Bvo6AW"
+    }
+  ]
+}

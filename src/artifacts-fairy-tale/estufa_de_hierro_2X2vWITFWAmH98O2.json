@@ -1,0 +1,41 @@
+{
+  "name": "Estufa de hierro",
+  "type": "artifact",
+  "img": "systems/cyphersystem/icons/items/artifact.svg",
+  "system": {
+    "version": 2,
+    "description": "<p><strong>Nivel:</strong> 1d6 + 3</p><p><strong>Aspecto:</strong> Estufa de hierro que camina y habla</p><p><strong>Efecto:</strong> Una vez al día, la estufa puede hornear una galleta de jengibre viviente. El pastelero elige la forma, pero debe ser una forma simple y unidimensional (como un humano, un perro o un árbol). La galleta es una criatura de nivel 3 que puede moverse, hablar y realizar las tareas sencillas que le pida el pastelero. Al cabo de un día, la galleta se deshace.</p><p>Además, la estufa de hierro se puede utilizar como una estufa normal para calentar agua, cocinar comidas, etc.</p><p><strong>Agotamiento:</strong> 1 en 1d100. Una vez agotada, sigue siendo una estufa normal, pero ya no camina ni habla.</p><blockquote><p>Los seres de pan de jengibre no son inmunes a los peligros. Es probable que grandes cantidades de líquidos hagan que se disuelvan, mientras que se sabe que pájaros y otros carroñeros han intentado quitarles un ojo o una pierna.</p></blockquote>",
+    "archived": false,
+    "favorite": false,
+    "basic": {
+      "level": "1d6+3",
+      "depletion": "1 en [[/r d100]]",
+      "identified": true
+    },
+    "settings": {
+      "general": {
+        "nameUnidentified": ""
+      }
+    }
+  },
+  "effects": [],
+  "flags": {},
+  "_stats": {
+    "systemId": "cyphersystem",
+    "systemVersion": "2.6.0",
+    "coreVersion": "12.328",
+    "createdTime": 1685300172120,
+    "modifiedTime": 1685302332334,
+    "lastModifiedBy": "yThCrv1jSfPXOC2U",
+    "compendiumSource": null,
+    "duplicateSource": null
+  },
+  "_id": "2X2vWITFWAmH98O2",
+  "folder": null,
+  "sort": 0,
+  "ownership": {
+    "default": 0,
+    "yThCrv1jSfPXOC2U": 3
+  },
+  "_key": "!items!2X2vWITFWAmH98O2"
+}

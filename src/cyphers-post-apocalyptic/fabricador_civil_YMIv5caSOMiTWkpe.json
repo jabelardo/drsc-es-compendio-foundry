@@ -1,0 +1,44 @@
+{
+  "folder": "4rw4pMmZFp5elvM5",
+  "name": "Fabricador civil",
+  "type": "cypher",
+  "img": "systems/cyphersystem/icons/items/cypher.svg",
+  "system": {
+    "version": 2,
+    "description": "<p><strong>Nivel:</strong> 1d6 + 1</p><p><strong>Efecto:</strong> Ensambla un objeto especificado cuyo nivel es igual al nivel del Cypher. Una vez creado, el objeto es permanente hasta que se destruya. Un fabricador civil puede construir un objeto de la tabla de @UUID[Compendium.drsc-es-compendio-foundry.cypher-journals.JournalEntry.KA91wsmAhFpK0XmD.JournalEntryPage.OQ4AL9RpwzxLmmBV#equipo-post-apocaliptico]{equipo post-apocalíptico adicional} (o de otra tabla de equipo del reglamento básico del Sistema Cypher) que pertenezca a la categoría de \"otros artículos\": ni armas ni armaduras. El usuario elige qué objeto fabricar diciendo en voz alta el nombre del objeto que quiere al activar el Cypher. Cuanto mayor sea el nivel del Cypher, más caro es el objeto que puede crear el fabricador, como sigue: los Cyphers de nivel 2 pueden fabricar objetos baratos, los de nivel 3 o superior pueden fabricar objetos baratos y de precio moderado, los de nivel 6 o superior pueden fabricar objetos de hasta precio caro y los de nivel 7 pueden fabricar objetos de hasta precio muy caro.</p><p>Un fabricador civil puede crear alimentos del precio apropiado. Sin embargo, no puede fabricar criaturas vivas.</p><blockquote><p><strong>Nota del editor:</strong> Esta edición corrige una probable errata del CSRD, en el que los efectos según el nivel del Cypher del fabricador civil decían \"o inferior\" en lugar de \"o superior\".</p></blockquote>",
+    "archived": false,
+    "favorite": false,
+    "basic": {
+      "level": "1d6 + 1",
+      "type": [
+        2,
+        0
+      ],
+      "identified": true
+    },
+    "settings": {
+      "general": {
+        "nameUnidentified": ""
+      }
+    }
+  },
+  "effects": [],
+  "ownership": {
+    "default": 0,
+    "8a7UeBuE2Te4Qbf0": 3
+  },
+  "flags": {},
+  "_stats": {
+    "compendiumSource": null,
+    "duplicateSource": null,
+    "coreVersion": "12.331",
+    "systemId": "cyphersystem",
+    "systemVersion": "3.0.0",
+    "createdTime": 1725173992821,
+    "modifiedTime": 1725173994411,
+    "lastModifiedBy": "8a7UeBuE2Te4Qbf0"
+  },
+  "_id": "YMIv5caSOMiTWkpe",
+  "sort": 500000,
+  "_key": "!items!YMIv5caSOMiTWkpe"
+}

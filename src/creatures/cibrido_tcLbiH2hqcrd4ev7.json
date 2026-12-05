@@ -1,0 +1,169 @@
+{
+  "name": "Cíbrido",
+  "type": "npc",
+  "img": "modules/drsc-es-compendio-foundry/img/tokens/construct_technological.webp",
+  "system": {
+    "version": 4,
+    "basic": {
+      "level": 8
+    },
+    "pools": {
+      "health": {
+        "value": 60,
+        "max": 60
+      }
+    },
+    "combat": {
+      "damage": 10,
+      "armor": 3
+    },
+    "description": "",
+    "notes": "<p>El origen de los cíbridos puede ser el resultado de un hallazgo de un antiguo alijo de ultratecnología, o fabricado por una IA postsingular con algún propósito insondable, o incluso el resultado de la investigación de armas prohibidas por parte de una nación-estado o un conglomerado. Los restos humanos que quedan en cada cíbrido de fibra de carbono y corazas anidadas de nanotecnología viven en una neblina roja de dolor; los neurohumectantes y los productos químicos que bañan los tejidos vivos que les quedan mantienen el dolor parcialmente a raya.</p><p>Desde el exterior, no queda mucho del humano original, excepto quizás el eco de una forma humanoide. Cada uno tiene una conformación única, pero todos están diseñados para infundir miedo a cualquiera que los vea, tanto aliados como enemigos.</p><p><strong>Motivación</strong>: Acabar con el dolor</p><p><strong>Entorno:</strong> Normalmente se utilizan para vigilar zonas, criaturas u objetos importantes, o se despliegan en la guerra.</p><p><strong>Salud:</strong> 60</p><p><strong>Daño que inflige:</strong> 10</p><p><strong>Armadura:</strong> 3</p><p><strong>Movimiento</strong>: Corto; vuela una muy larga distancia cada ronda; puede maniobrar como una nave espacial autónoma de nivel 5 si se usan las reglas de combate vehicular ampliado.</p><p><strong>Combate:</strong> Los cíbridos pueden atacar a un máximo de tres enemigos que puedan ver hasta unos 300 m [1.000 pies] de distancia como una sola acción con rayos graser (láser de rayos gamma), infligiendo 10 puntos de daño a cada objetivo y a todo lo que se encuentre en su alcance inmediato. Aquellos atrapados por el rayo que tengan éxito en una tirada de Defensa por Velocidad siguen sufriendo 2 puntos de daño. Si el cíbrido se centra en un único objetivo, trata el ataque como un ataque de nivel 10 que inflige 14 puntos de daño, o 6 puntos incluso con una tirada de Defensa por Velocidad exitosa.</p><p>Los mecanismos de autorreparación permiten a la criatura recuperar 2 puntos de salud por ronda.</p><p><strong>Interacción:</strong> Si se puede abrir la comunicación a través de la neblina de dolor de un cíbrido, podría ser posible despertar temporalmente la conciencia del remanente humano en su interior. Sin embargo, esa conciencia remanente podría no estar contenta de descubrir en qué se ha convertido.</p><p><strong>Uso:</strong> Un cíbrido ha aparecido en órbita alrededor de la estación, nave o luna con un sistema de soporte vital comprometido o una cúpula frágil. Si entra en combate, el número de muertos será asombroso.</p><p><strong>Botín:</strong> Los PJs que investiguen los restos inertes de la criatura descubren varios Cyphers manifiestos</p><blockquote><p><strong>Intromisión del DJ:</strong> El personaje alcanzado por el rayo envenenador desarrolla envenenamiento por radiación, en este caso una enfermedad de nivel 8 que hace descender al personaje un grado en el registro de daño cada día que pasa sin tratamiento…</p></blockquote>",
+    "settings": {
+      "general": {
+        "initiativeBonus": 0,
+        "hideArchive": false
+      },
+      "equipment": {
+        "ammo": {
+          "active": false
+        },
+        "attacks": {
+          "active": false
+        },
+        "armor": {
+          "active": false
+        },
+        "cyphers": {
+          "active": false,
+          "label": ""
+        },
+        "artifacts": {
+          "active": false,
+          "label": ""
+        },
+        "oddities": {
+          "active": false,
+          "label": ""
+        },
+        "materials": {
+          "active": false,
+          "label": ""
+        }
+      }
+    }
+  },
+  "prototypeToken": {
+    "name": "Cíbrido",
+    "displayName": 50,
+    "actorLink": false,
+    "texture": {
+      "src": "modules/drsc-es-compendio-foundry/img/tokens/construct_technological.webp",
+      "scaleX": 1,
+      "scaleY": 1,
+      "offsetX": 0,
+      "offsetY": 0,
+      "rotation": 0,
+      "tint": "#ffffff",
+      "anchorX": 0.5,
+      "anchorY": 0.5,
+      "fit": "contain",
+      "alphaThreshold": 0.75
+    },
+    "width": 1,
+    "height": 1,
+    "lockRotation": false,
+    "rotation": 0,
+    "alpha": 1,
+    "disposition": -1,
+    "displayBars": 20,
+    "bar1": {
+      "attribute": "pools.health"
+    },
+    "bar2": {
+      "attribute": "basic.level"
+    },
+    "light": {
+      "alpha": 0.5,
+      "angle": 360,
+      "bright": 0,
+      "color": null,
+      "coloration": 1,
+      "dim": 0,
+      "attenuation": 0.5,
+      "luminosity": 0.5,
+      "saturation": 0,
+      "contrast": 0,
+      "shadows": 0,
+      "animation": {
+        "type": null,
+        "speed": 5,
+        "intensity": 5,
+        "reverse": false
+      },
+      "darkness": {
+        "min": 0,
+        "max": 1
+      },
+      "negative": false,
+      "priority": 0
+    },
+    "sight": {
+      "enabled": false,
+      "range": 0,
+      "angle": 360,
+      "visionMode": "basic",
+      "color": null,
+      "attenuation": 0.1,
+      "brightness": 0,
+      "saturation": 0,
+      "contrast": 0
+    },
+    "detectionModes": [],
+    "flags": {},
+    "randomImg": false,
+    "appendNumber": false,
+    "prependAdjective": false,
+    "hexagonalShape": 0,
+    "occludable": {
+      "radius": 0
+    },
+    "ring": {
+      "enabled": false,
+      "colors": {
+        "ring": null,
+        "background": null
+      },
+      "effects": 1,
+      "subject": {
+        "scale": 1,
+        "texture": null
+      }
+    }
+  },
+  "items": [],
+  "effects": [],
+  "ownership": {
+    "default": 0,
+    "yThCrv1jSfPXOC2U": 3
+  },
+  "flags": {
+    "core": {
+      "sourceId": "Actor.awYdtfiFLXWhOTOF"
+    }
+  },
+  "_stats": {
+    "systemId": "cyphersystem",
+    "systemVersion": "2.11.1",
+    "coreVersion": "12.331",
+    "createdTime": 1676393258113,
+    "modifiedTime": 1744886755034,
+    "lastModifiedBy": "8a7UeBuE2Te4Qbf0",
+    "compendiumSource": "Actor.awYdtfiFLXWhOTOF",
+    "duplicateSource": null
+  },
+  "folder": null,
+  "sort": 16300000,
+  "_id": "tcLbiH2hqcrd4ev7",
+  "_key": "!actors!tcLbiH2hqcrd4ev7"
+}

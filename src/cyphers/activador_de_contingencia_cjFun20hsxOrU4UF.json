@@ -1,0 +1,59 @@
+{
+  "name": "Activador de contingencia",
+  "type": "cypher",
+  "img": "systems/cyphersystem/icons/items/cypher.svg",
+  "effects": [],
+  "folder": null,
+  "sort": 0,
+  "flags": {},
+  "_id": "cjFun20hsxOrU4UF",
+  "system": {
+    "version": 2,
+    "description": "<p><strong>Nivel:</strong> 1d6 + 2</p><p><strong>Efecto:</strong> Si el dispositivo se activa en conjunto con otro Cypher, el usuario puede especificar una condición bajo la cual el Cypher vinculado se activará. El Cypher vinculado conserva el comando contingente hasta que se utilice (ya sea de forma normal o contingente). Por ejemplo, cuando este Cypher está vinculada a un Cypher que proporciona una forma de curación o protección, el usuario podría especificar que el Cypher vinculado se activará si se daña en cierto grado o está sujeto a una circunstancia peligrosa particular. Hasta que el Cypher vinculado sea utilizado, este Cypher sigue contando para el número máximo de Cyphers que un PJ puede llevar.</p>",
+    "archived": false,
+    "favorite": false,
+    "basic": {
+      "level": "1d6 + 2",
+      "type": [
+        1,
+        0
+      ],
+      "identified": true
+    },
+    "settings": {
+      "general": {
+        "nameUnidentified": ""
+      }
+    },
+    "rollButton": {
+      "pool": "Pool",
+      "skill": "Practiced",
+      "assets": 0,
+      "effort1": 0,
+      "effort2": 0,
+      "effort3": 0,
+      "stepModifier": "eased",
+      "additionalSteps": 0,
+      "additionalCost": 0,
+      "damage": 0,
+      "damagePerLOE": 3,
+      "teen": "",
+      "bonus": 0
+    }
+  },
+  "ownership": {
+    "default": 0,
+    "k2TkElLx959B0lm5": 3
+  },
+  "_stats": {
+    "systemId": "cyphersystem",
+    "systemVersion": "3.0.0",
+    "coreVersion": "12.330",
+    "createdTime": null,
+    "modifiedTime": 1723461478898,
+    "lastModifiedBy": "8a7UeBuE2Te4Qbf0",
+    "compendiumSource": null,
+    "duplicateSource": null
+  },
+  "_key": "!items!cjFun20hsxOrU4UF"
+}

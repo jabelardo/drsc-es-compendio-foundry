@@ -1,0 +1,165 @@
+{
+  "folder": null,
+  "name": "Oso radiactivo",
+  "type": "npc",
+  "img": "modules/drsc-es-compendio-foundry/img/tokens/aberration.webp",
+  "system": {
+    "version": 3,
+    "basic": {
+      "level": 7
+    },
+    "pools": {
+      "health": {
+        "value": 3,
+        "max": 35
+      }
+    },
+    "combat": {
+      "damage": 7,
+      "armor": 1
+    },
+    "description": "",
+    "notes": "<p>La exposición a la radiación y a otros mutágenos (o quizá el diseño malévolo de algún laboratorio militar de los tiempos de antes o de una inescrutable instancia de IA) transformó a un oso, ya de por sí grande y agresivo, en algo verdaderamente horrible. Con mucho más de 6 m [20 pies] de altura, los osos radiactivos se sienten atraídos por las zonas radiactivas, que los fortalecen y los sustentan, aunque no del todo. Por eso a veces se adentran en zonas no contaminadas para cazar presas grandes. Prefieren especialmente a las personas.</p><p><strong>Motivación:</strong> Ansia de carne y de radiación</p><p><strong>Entorno:</strong> En cualquier lugar radiactivo</p><p><strong>Salud:</strong> 35</p><p><strong>Daño que inflige:</strong> 7 puntos</p><p><strong>Armadura:</strong> 1 (inmune a la radiación)</p><p><strong>Movimiento:</strong> Corto</p><p><strong>Ajustes:</strong> Nivel 4 para Defensa por Velocidad debido a su tamaño; nivel 8 para percepción</p><p><strong>Combate:</strong> Las criaturas a alcance inmediato de un oso radiactivo quedan irradiadas si fallan una tarea de Defensa por Vigor, lo que obstaculiza sus tareas en su siguiente turno.</p><p>El oso ataca dos veces cada ronda con sus garras, o muerde una vez. Si su ataque de mordisco tiene éxito contra un objetivo que sufre la enfermedad por radiación, el oso recupera 5 puntos de salud.</p><p>Si el objetivo falla una tirada de Defensa por Vigor, el oso lo sujeta entre sus fauces, lo que obstaculiza sus tareas hasta que consiga escapar. Si el oso empieza su turno con un objetivo sujeto entre sus fauces, le inflige automáticamente el daño del mordisco como acción.</p><p>Como acción, el oso puede toser una nube radiactiva una vez cada pocas horas (y de nuevo si muere), que afecta a todo lo que esté a alcance inmediato. Los objetivos que fallen una tirada de Defensa por Vigor sufren daño por la radiación.</p><p>Si el oso radiactivo es fruto de un diseño militar o de una IA en lugar de una mutación natural, también puede tener un mecanismo capaz de disparar un láser de largo alcance contra objetivos lejanos, desplegado desde un arnés fusionado con la carne de la criatura.</p><p>En zonas de radiación peligrosa, el oso radiactivo recupera 2 puntos de salud cada ronda.</p><p><strong>Interacción:</strong> Los osos radiactivos son depredadores astutos, taimados si hace falta. Si no tiene demasiada hambre, un oso radiactivo podría dejar pasar a posibles presas, siempre que no lo provoquen.</p><p><strong>Uso:</strong> Mientras conducen su vehículo por el paisaje, los personajes miran atrás y ven un oso enorme que, al parecer, los persigue.</p>",
+    "settings": {
+      "general": {
+        "initiativeBonus": 0,
+        "hideArchive": false
+      },
+      "equipment": {
+        "ammo": {
+          "active": false
+        },
+        "attacks": {
+          "active": false
+        },
+        "armor": {
+          "active": false
+        },
+        "cyphers": {
+          "active": false,
+          "label": ""
+        },
+        "artifacts": {
+          "active": false,
+          "label": ""
+        },
+        "oddities": {
+          "active": false,
+          "label": ""
+        },
+        "materials": {
+          "active": false,
+          "label": ""
+        }
+      }
+    }
+  },
+  "prototypeToken": {
+    "name": "Oso radiactivo",
+    "displayName": 0,
+    "actorLink": false,
+    "appendNumber": false,
+    "prependAdjective": false,
+    "width": 1,
+    "height": 1,
+    "texture": {
+      "src": "modules/drsc-es-compendio-foundry/img/tokens/aberration.webp",
+      "anchorX": 0.5,
+      "anchorY": 0.5,
+      "offsetX": 0,
+      "offsetY": 0,
+      "fit": "contain",
+      "scaleX": 1,
+      "scaleY": 1,
+      "rotation": 0,
+      "tint": "#ffffff",
+      "alphaThreshold": 0.75
+    },
+    "hexagonalShape": 0,
+    "lockRotation": false,
+    "rotation": 0,
+    "alpha": 1,
+    "disposition": -1,
+    "displayBars": 0,
+    "bar1": {
+      "attribute": "pools.health"
+    },
+    "bar2": {
+      "attribute": "basic.level"
+    },
+    "light": {
+      "negative": false,
+      "priority": 0,
+      "alpha": 0.5,
+      "angle": 360,
+      "bright": 0,
+      "color": null,
+      "coloration": 1,
+      "dim": 0,
+      "attenuation": 0.5,
+      "luminosity": 0.5,
+      "saturation": 0,
+      "contrast": 0,
+      "shadows": 0,
+      "animation": {
+        "type": null,
+        "speed": 5,
+        "intensity": 5,
+        "reverse": false
+      },
+      "darkness": {
+        "min": 0,
+        "max": 1
+      }
+    },
+    "sight": {
+      "enabled": false,
+      "range": 0,
+      "angle": 360,
+      "visionMode": "basic",
+      "color": null,
+      "attenuation": 0.1,
+      "brightness": 0,
+      "saturation": 0,
+      "contrast": 0
+    },
+    "detectionModes": [],
+    "occludable": {
+      "radius": 0
+    },
+    "ring": {
+      "enabled": false,
+      "colors": {
+        "ring": null,
+        "background": null
+      },
+      "effects": 1,
+      "subject": {
+        "scale": 1,
+        "texture": null
+      }
+    },
+    "flags": {},
+    "randomImg": false
+  },
+  "items": [],
+  "effects": [],
+  "ownership": {
+    "default": 0,
+    "8a7UeBuE2Te4Qbf0": 3
+  },
+  "flags": {},
+  "_stats": {
+    "compendiumSource": null,
+    "duplicateSource": null,
+    "coreVersion": "12.331",
+    "systemId": "cyphersystem",
+    "systemVersion": "3.0.0",
+    "createdTime": 1725195022487,
+    "modifiedTime": 1744893442652,
+    "lastModifiedBy": "8a7UeBuE2Te4Qbf0"
+  },
+  "_id": "dHksGP0x2dqLVyvV",
+  "sort": 800000,
+  "_key": "!actors!dHksGP0x2dqLVyvV"
+}

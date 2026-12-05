@@ -1,0 +1,44 @@
+{
+  "name": "Sangre de dragón",
+  "type": "cypher",
+  "img": "systems/cyphersystem/icons/items/cypher.svg",
+  "system": {
+    "version": 2,
+    "description": "<p><strong>Nivel:</strong> 1d6</p><p><strong>Aspecto:</strong> Sangre de dragón en polvo</p><p><strong>Efecto:</strong> Cuando se mezcla con líquido y se pinta sobre un ser vivo, otorga uno de los siguientes efectos por un día.</p><table><thead><tr><th>d6</th><th>Efecto</th></tr></thead><tbody><tr><td>1-2</td><td>+2 a Armadura</td></tr><tr><td>3-4</td><td>Recurso para todas las tareas que impliquen magia</td></tr><tr><td>5-6</td><td>Recurso para todas las tareas relacionadas con el romance, el sexo y la fertilidad</td></tr></tbody></table>",
+    "archived": false,
+    "favorite": false,
+    "basic": {
+      "level": "1d6",
+      "type": [
+        2,
+        1
+      ],
+      "identified": true
+    },
+    "settings": {
+      "general": {
+        "nameUnidentified": ""
+      }
+    }
+  },
+  "effects": [],
+  "flags": {},
+  "_stats": {
+    "systemId": "cyphersystem",
+    "systemVersion": "3.0.0",
+    "coreVersion": "12.330",
+    "createdTime": 1685276935391,
+    "modifiedTime": 1723474460221,
+    "lastModifiedBy": "8a7UeBuE2Te4Qbf0",
+    "compendiumSource": null,
+    "duplicateSource": null
+  },
+  "_id": "oBq6YAg3KPsWjUMG",
+  "folder": null,
+  "sort": 0,
+  "ownership": {
+    "default": 0,
+    "yThCrv1jSfPXOC2U": 3
+  },
+  "_key": "!items!oBq6YAg3KPsWjUMG"
+}

@@ -1,0 +1,44 @@
+{
+  "name": "Concha dorada",
+  "type": "cypher",
+  "img": "systems/cyphersystem/icons/items/cypher.svg",
+  "system": {
+    "version": 2,
+    "description": "<p><strong>Nivel:</strong> 1d6</p><p><strong>Aspecto:</strong> Concha de caracol dorada</p><p><strong>Efecto:</strong> Cuando se sopla suavemente, la concha se expande en una estructura simple con una puerta principal y paredes que dejan entrar una luz suave. Desde dentro de la estructura, mide unos 3 m por 3 m por 6 m [10 pies por 10 pies por 20 pies]. Desde el exterior, la concha sigue teniendo el mismo aspecto que antes, tanto en tamaño como en forma, por lo que es difícil que los demás se den cuenta. Una vez expandida, la estructura es permanente e inmóvil.</p>",
+    "archived": false,
+    "favorite": false,
+    "basic": {
+      "level": "1d6",
+      "type": [
+        2,
+        1
+      ],
+      "identified": true
+    },
+    "settings": {
+      "general": {
+        "nameUnidentified": ""
+      }
+    }
+  },
+  "effects": [],
+  "flags": {},
+  "_stats": {
+    "systemId": "cyphersystem",
+    "systemVersion": "3.0.0",
+    "coreVersion": "12.330",
+    "createdTime": 1685277758674,
+    "modifiedTime": 1723474151899,
+    "lastModifiedBy": "8a7UeBuE2Te4Qbf0",
+    "compendiumSource": null,
+    "duplicateSource": null
+  },
+  "_id": "foeQv80sZ1EuKx7b",
+  "folder": null,
+  "sort": 0,
+  "ownership": {
+    "default": 0,
+    "yThCrv1jSfPXOC2U": 3
+  },
+  "_key": "!items!foeQv80sZ1EuKx7b"
+}

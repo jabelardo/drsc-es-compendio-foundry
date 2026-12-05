@@ -1,0 +1,44 @@
+{
+  "name": "Medallón de Gato Sidhe",
+  "type": "cypher",
+  "img": "systems/cyphersystem/icons/items/cypher.svg",
+  "system": {
+    "version": 2,
+    "description": "<p><strong>Nivel:</strong> 1d6 + 2</p><p><strong>Aspecto:</strong> Medallón con la forma del símbolo blanco del pecho de un Gato Sidhe.</p><p><strong>Efecto:</strong> Cuando se activa, el medallón protege al portador de la siguiente maldición (del nivel Cypher o inferior) que se lance sobre él. La maldición entra en el medallón, que se rompe en miles de pedacitos.</p>",
+    "archived": false,
+    "favorite": false,
+    "basic": {
+      "level": "1d6+2",
+      "type": [
+        2,
+        1
+      ],
+      "identified": true
+    },
+    "settings": {
+      "general": {
+        "nameUnidentified": ""
+      }
+    }
+  },
+  "effects": [],
+  "flags": {},
+  "_stats": {
+    "systemId": "cyphersystem",
+    "systemVersion": "3.0.0",
+    "coreVersion": "12.330",
+    "createdTime": 1685276415119,
+    "modifiedTime": 1723474150894,
+    "lastModifiedBy": "8a7UeBuE2Te4Qbf0",
+    "compendiumSource": null,
+    "duplicateSource": null
+  },
+  "_id": "LXuCUs95yungAj4q",
+  "folder": null,
+  "sort": 0,
+  "ownership": {
+    "default": 0,
+    "yThCrv1jSfPXOC2U": 3
+  },
+  "_key": "!items!LXuCUs95yungAj4q"
+}

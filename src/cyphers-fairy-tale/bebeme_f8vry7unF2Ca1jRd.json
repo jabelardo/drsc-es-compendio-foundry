@@ -1,0 +1,44 @@
+{
+  "name": "Bébeme",
+  "type": "cypher",
+  "img": "systems/cyphersystem/icons/items/cypher.svg",
+  "system": {
+    "version": 2,
+    "description": "<p><strong>Nivel:</strong> 1d6</p><p><strong>Aspecto:</strong> Líquido dentro de una botella de cristal con una etiqueta de papel que dice \" BéBEME\"</p><p><strong>Efecto:</strong> Hace que quien la beba se encoja hasta la mitad de su tamaño. El efecto dura una hora o hasta que el usuario encuentre otra forma de cambiar su tamaño (como con un Cómeme).</p>",
+    "archived": false,
+    "favorite": false,
+    "basic": {
+      "level": "1d6",
+      "type": [
+        2,
+        1
+      ],
+      "identified": true
+    },
+    "settings": {
+      "general": {
+        "nameUnidentified": ""
+      }
+    }
+  },
+  "effects": [],
+  "flags": {},
+  "_stats": {
+    "systemId": "cyphersystem",
+    "systemVersion": "3.0.0",
+    "coreVersion": "12.330",
+    "createdTime": 1685277249140,
+    "modifiedTime": 1723474151878,
+    "lastModifiedBy": "8a7UeBuE2Te4Qbf0",
+    "compendiumSource": null,
+    "duplicateSource": null
+  },
+  "_id": "f8vry7unF2Ca1jRd",
+  "folder": null,
+  "sort": 0,
+  "ownership": {
+    "default": 0,
+    "yThCrv1jSfPXOC2U": 3
+  },
+  "_key": "!items!f8vry7unF2Ca1jRd"
+}

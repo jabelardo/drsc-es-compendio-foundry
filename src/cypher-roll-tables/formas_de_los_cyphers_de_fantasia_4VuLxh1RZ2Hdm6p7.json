@@ -1,0 +1,561 @@
+{
+  "name": "Formas de los Cyphers de fantasía",
+  "img": "icons/svg/d20-grey.svg",
+  "description": "Para determinar aleatoriamente la forma de un Cypher manifiesto, tira en la siguiente tabla.",
+  "results": [
+    {
+      "type": "text",
+      "weight": 2,
+      "range": [
+        1,
+        2
+      ],
+      "drawn": false,
+      "documentCollection": "",
+      "_id": "3wXA6PZtOKyNRGSS",
+      "text": "Placa rúnica de hueso",
+      "img": "icons/svg/d20-black.svg",
+      "documentId": null,
+      "flags": {},
+      "_key": "!tables.results!4VuLxh1RZ2Hdm6p7.3wXA6PZtOKyNRGSS"
+    },
+    {
+      "type": "text",
+      "weight": 2,
+      "range": [
+        3,
+        4
+      ],
+      "drawn": false,
+      "documentCollection": "",
+      "_id": "bcjEA184GvZ8IR4d",
+      "text": "Página de libro",
+      "img": "icons/svg/d20-black.svg",
+      "documentId": null,
+      "flags": {},
+      "_key": "!tables.results!4VuLxh1RZ2Hdm6p7.bcjEA184GvZ8IR4d"
+    },
+    {
+      "type": "text",
+      "weight": 3,
+      "range": [
+        5,
+        7
+      ],
+      "drawn": false,
+      "documentCollection": "",
+      "_id": "Ielx1SYLslLd8OCw",
+      "text": "Botella de polvos",
+      "img": "icons/svg/d20-black.svg",
+      "documentId": null,
+      "flags": {},
+      "_key": "!tables.results!4VuLxh1RZ2Hdm6p7.Ielx1SYLslLd8OCw"
+    },
+    {
+      "type": "text",
+      "weight": 2,
+      "range": [
+        8,
+        9
+      ],
+      "drawn": false,
+      "documentCollection": "",
+      "_id": "lAQ5MhG7Hy6muxLR",
+      "text": "Marca",
+      "img": "icons/svg/d20-black.svg",
+      "documentId": null,
+      "flags": {},
+      "_key": "!tables.results!4VuLxh1RZ2Hdm6p7.lAQ5MhG7Hy6muxLR"
+    },
+    {
+      "type": "text",
+      "weight": 3,
+      "range": [
+        10,
+        12
+      ],
+      "drawn": false,
+      "documentCollection": "",
+      "_id": "Bhtny6xNQZpVzt0C",
+      "text": "Ladrillo",
+      "img": "icons/svg/d20-black.svg",
+      "documentId": null,
+      "flags": {},
+      "_key": "!tables.results!4VuLxh1RZ2Hdm6p7.Bhtny6xNQZpVzt0C"
+    },
+    {
+      "type": "text",
+      "weight": 3,
+      "range": [
+        13,
+        15
+      ],
+      "drawn": false,
+      "documentCollection": "",
+      "_id": "SQDVVC7Ul8RqGQoY",
+      "text": "Hueso tallado",
+      "img": "icons/svg/d20-black.svg",
+      "documentId": null,
+      "flags": {},
+      "_key": "!tables.results!4VuLxh1RZ2Hdm6p7.SQDVVC7Ul8RqGQoY"
+    },
+    {
+      "type": "text",
+      "weight": 3,
+      "range": [
+        16,
+        18
+      ],
+      "drawn": false,
+      "documentCollection": "",
+      "_id": "gBlp9Jck1mP55vex",
+      "text": "Palo tallado",
+      "img": "icons/svg/d20-black.svg",
+      "documentId": null,
+      "flags": {},
+      "_key": "!tables.results!4VuLxh1RZ2Hdm6p7.gBlp9Jck1mP55vex"
+    },
+    {
+      "type": "text",
+      "weight": 2,
+      "range": [
+        19,
+        20
+      ],
+      "drawn": false,
+      "documentCollection": "",
+      "_id": "sPgmFD4lKHIxnqHx",
+      "text": "Diente tallado",
+      "img": "icons/svg/d20-black.svg",
+      "documentId": null,
+      "flags": {},
+      "_key": "!tables.results!4VuLxh1RZ2Hdm6p7.sPgmFD4lKHIxnqHx"
+    },
+    {
+      "type": "text",
+      "weight": 3,
+      "range": [
+        21,
+        23
+      ],
+      "drawn": false,
+      "documentCollection": "",
+      "_id": "Xd0yMJnbh8XBysnh",
+      "text": "Poción calcárea",
+      "img": "icons/svg/d20-black.svg",
+      "documentId": null,
+      "flags": {},
+      "_key": "!tables.results!4VuLxh1RZ2Hdm6p7.Xd0yMJnbh8XBysnh"
+    },
+    {
+      "type": "text",
+      "weight": 3,
+      "range": [
+        24,
+        26
+      ],
+      "drawn": false,
+      "documentCollection": "",
+      "_id": "BbUGvHmY4D7nOb5v",
+      "text": "Talismán",
+      "img": "icons/svg/d20-black.svg",
+      "documentId": null,
+      "flags": {},
+      "_key": "!tables.results!4VuLxh1RZ2Hdm6p7.BbUGvHmY4D7nOb5v"
+    },
+    {
+      "type": "text",
+      "weight": 3,
+      "range": [
+        27,
+        29
+      ],
+      "drawn": false,
+      "documentCollection": "",
+      "_id": "t2C6YVRHRMBrCatV",
+      "text": "Poción con grumos",
+      "img": "icons/svg/d20-black.svg",
+      "documentId": null,
+      "flags": {},
+      "_key": "!tables.results!4VuLxh1RZ2Hdm6p7.t2C6YVRHRMBrCatV"
+    },
+    {
+      "type": "text",
+      "weight": 4,
+      "range": [
+        30,
+        33
+      ],
+      "drawn": false,
+      "documentCollection": "",
+      "_id": "73d3d6pCd0bsUNZh",
+      "text": "Placa rúnica de arcilla",
+      "img": "icons/svg/d20-black.svg",
+      "documentId": null,
+      "flags": {},
+      "_key": "!tables.results!4VuLxh1RZ2Hdm6p7.73d3d6pCd0bsUNZh"
+    },
+    {
+      "type": "text",
+      "weight": 4,
+      "range": [
+        34,
+        37
+      ],
+      "drawn": false,
+      "documentCollection": "",
+      "_id": "BrMGaIG5otN5IkDT",
+      "text": "Cristal",
+      "img": "icons/svg/d20-black.svg",
+      "documentId": null,
+      "flags": {},
+      "_key": "!tables.results!4VuLxh1RZ2Hdm6p7.BrMGaIG5otN5IkDT"
+    },
+    {
+      "type": "text",
+      "weight": 2,
+      "range": [
+        38,
+        39
+      ],
+      "drawn": false,
+      "documentCollection": "",
+      "_id": "3JNn72eNlBi1QZj5",
+      "text": "Cicatriz elaborada",
+      "img": "icons/svg/d20-black.svg",
+      "documentId": null,
+      "flags": {},
+      "_key": "!tables.results!4VuLxh1RZ2Hdm6p7.3JNn72eNlBi1QZj5"
+    },
+    {
+      "type": "text",
+      "weight": 3,
+      "range": [
+        40,
+        42
+      ],
+      "drawn": false,
+      "documentCollection": "",
+      "_id": "BVQ4cbzPQtWbWwDB",
+      "text": "Sobre de polvos",
+      "img": "icons/svg/d20-black.svg",
+      "documentId": null,
+      "flags": {},
+      "_key": "!tables.results!4VuLxh1RZ2Hdm6p7.BVQ4cbzPQtWbWwDB"
+    },
+    {
+      "type": "text",
+      "weight": 2,
+      "range": [
+        43,
+        44
+      ],
+      "drawn": false,
+      "documentCollection": "",
+      "_id": "IcDbd3UNwWrwFrv7",
+      "text": "Poción humeante",
+      "img": "icons/svg/d20-black.svg",
+      "documentId": null,
+      "flags": {},
+      "_key": "!tables.results!4VuLxh1RZ2Hdm6p7.IcDbd3UNwWrwFrv7"
+    },
+    {
+      "type": "text",
+      "weight": 3,
+      "range": [
+        45,
+        47
+      ],
+      "drawn": false,
+      "documentCollection": "",
+      "_id": "ViSHt5wr9jDHdP8v",
+      "text": "Vidrio",
+      "img": "icons/svg/d20-black.svg",
+      "documentId": null,
+      "flags": {},
+      "_key": "!tables.results!4VuLxh1RZ2Hdm6p7.ViSHt5wr9jDHdP8v"
+    },
+    {
+      "type": "text",
+      "weight": 3,
+      "range": [
+        48,
+        50
+      ],
+      "drawn": false,
+      "documentCollection": "",
+      "_id": "BY2yXiSrRo1NZKfn",
+      "text": "Hoja de planta",
+      "img": "icons/svg/d20-black.svg",
+      "documentId": null,
+      "flags": {},
+      "_key": "!tables.results!4VuLxh1RZ2Hdm6p7.BY2yXiSrRo1NZKfn"
+    },
+    {
+      "type": "text",
+      "weight": 4,
+      "range": [
+        51,
+        54
+      ],
+      "drawn": false,
+      "documentCollection": "",
+      "_id": "txY9NcVwt3mCoeW6",
+      "text": "Pergamino de cuero",
+      "img": "icons/svg/d20-black.svg",
+      "documentId": null,
+      "flags": {},
+      "_key": "!tables.results!4VuLxh1RZ2Hdm6p7.txY9NcVwt3mCoeW6"
+    },
+    {
+      "type": "text",
+      "weight": 3,
+      "range": [
+        55,
+        57
+      ],
+      "drawn": false,
+      "documentCollection": "",
+      "_id": "j8j0ERbqQW8LoZnz",
+      "text": "Placa rúnica de metal",
+      "img": "icons/svg/d20-black.svg",
+      "documentId": null,
+      "flags": {},
+      "_key": "!tables.results!4VuLxh1RZ2Hdm6p7.j8j0ERbqQW8LoZnz"
+    },
+    {
+      "type": "text",
+      "weight": 3,
+      "range": [
+        58,
+        60
+      ],
+      "drawn": false,
+      "documentCollection": "",
+      "_id": "cbH0tLhck8TzcNKd",
+      "text": "Poción aceitosa",
+      "img": "icons/svg/d20-black.svg",
+      "documentId": null,
+      "flags": {},
+      "_key": "!tables.results!4VuLxh1RZ2Hdm6p7.cbH0tLhck8TzcNKd"
+    },
+    {
+      "type": "text",
+      "weight": 2,
+      "range": [
+        61,
+        62
+      ],
+      "drawn": false,
+      "documentCollection": "",
+      "_id": "wbDszPTqNnRPpb48",
+      "text": "Pergamino de papel",
+      "img": "icons/svg/d20-black.svg",
+      "documentId": null,
+      "flags": {},
+      "_key": "!tables.results!4VuLxh1RZ2Hdm6p7.wbDszPTqNnRPpb48"
+    },
+    {
+      "type": "text",
+      "weight": 4,
+      "range": [
+        63,
+        66
+      ],
+      "drawn": false,
+      "documentCollection": "",
+      "_id": "oBO7XWLnvbJMibTl",
+      "text": "Pergamino de papiro",
+      "img": "icons/svg/d20-black.svg",
+      "documentId": null,
+      "flags": {},
+      "_key": "!tables.results!4VuLxh1RZ2Hdm6p7.oBO7XWLnvbJMibTl"
+    },
+    {
+      "type": "text",
+      "weight": 5,
+      "range": [
+        67,
+        71
+      ],
+      "drawn": false,
+      "documentCollection": "",
+      "_id": "8eGbGl3ZL2ZMVNGi",
+      "text": "Pergamino de piel",
+      "img": "icons/svg/d20-black.svg",
+      "documentId": null,
+      "flags": {},
+      "_key": "!tables.results!4VuLxh1RZ2Hdm6p7.8eGbGl3ZL2ZMVNGi"
+    },
+    {
+      "type": "text",
+      "weight": 3,
+      "range": [
+        72,
+        74
+      ],
+      "drawn": false,
+      "documentCollection": "",
+      "_id": "oA3iYAMkbYnmamOz",
+      "text": "Bolsa de polvos",
+      "img": "icons/svg/d20-black.svg",
+      "documentId": null,
+      "flags": {},
+      "_key": "!tables.results!4VuLxh1RZ2Hdm6p7.oA3iYAMkbYnmamOz"
+    },
+    {
+      "type": "text",
+      "weight": 2,
+      "range": [
+        75,
+        76
+      ],
+      "drawn": false,
+      "documentCollection": "",
+      "_id": "RkLtFLQYTfsPAluW",
+      "text": "Dibujo de piel",
+      "img": "icons/svg/d20-black.svg",
+      "documentId": null,
+      "flags": {},
+      "_key": "!tables.results!4VuLxh1RZ2Hdm6p7.RkLtFLQYTfsPAluW"
+    },
+    {
+      "type": "text",
+      "weight": 4,
+      "range": [
+        77,
+        80
+      ],
+      "drawn": false,
+      "documentCollection": "",
+      "_id": "X6GDQMUM925TVZaL",
+      "text": "Piedra",
+      "img": "icons/svg/d20-black.svg",
+      "documentId": null,
+      "flags": {},
+      "_key": "!tables.results!4VuLxh1RZ2Hdm6p7.X6GDQMUM925TVZaL"
+    },
+    {
+      "type": "text",
+      "weight": 2,
+      "range": [
+        81,
+        82
+      ],
+      "drawn": false,
+      "documentCollection": "",
+      "_id": "hsm8vFNdvmJkYxTG",
+      "text": "Tatuaje",
+      "img": "icons/svg/d20-black.svg",
+      "documentId": null,
+      "flags": {},
+      "_key": "!tables.results!4VuLxh1RZ2Hdm6p7.hsm8vFNdvmJkYxTG"
+    },
+    {
+      "type": "text",
+      "weight": 3,
+      "range": [
+        83,
+        85
+      ],
+      "drawn": false,
+      "documentCollection": "",
+      "_id": "2R1q14pC8KSq00r4",
+      "text": "Poción espesa",
+      "img": "icons/svg/d20-black.svg",
+      "documentId": null,
+      "flags": {},
+      "_key": "!tables.results!4VuLxh1RZ2Hdm6p7.2R1q14pC8KSq00r4"
+    },
+    {
+      "type": "text",
+      "weight": 3,
+      "range": [
+        86,
+        88
+      ],
+      "drawn": false,
+      "documentCollection": "",
+      "_id": "PH8ohCpMhSLeJaCu",
+      "text": "Tubo de polvos",
+      "img": "icons/svg/d20-black.svg",
+      "documentId": null,
+      "flags": {},
+      "_key": "!tables.results!4VuLxh1RZ2Hdm6p7.PH8ohCpMhSLeJaCu"
+    },
+    {
+      "type": "text",
+      "weight": 4,
+      "range": [
+        89,
+        92
+      ],
+      "drawn": false,
+      "documentCollection": "",
+      "_id": "H1nxwh6xOCLli1zs",
+      "text": "Pergamino de vitela",
+      "img": "icons/svg/d20-black.svg",
+      "documentId": null,
+      "flags": {},
+      "_key": "!tables.results!4VuLxh1RZ2Hdm6p7.H1nxwh6xOCLli1zs"
+    },
+    {
+      "type": "text",
+      "weight": 4,
+      "range": [
+        93,
+        96
+      ],
+      "drawn": false,
+      "documentCollection": "",
+      "_id": "Y5QNODkwwR3xG5ZL",
+      "text": "Poción acuosa",
+      "img": "icons/svg/d20-black.svg",
+      "documentId": null,
+      "flags": {},
+      "_key": "!tables.results!4VuLxh1RZ2Hdm6p7.Y5QNODkwwR3xG5ZL"
+    },
+    {
+      "type": "text",
+      "weight": 4,
+      "range": [
+        97,
+        100
+      ],
+      "drawn": false,
+      "documentCollection": "",
+      "_id": "yFcPXtgtResl3d2b",
+      "text": "Placa rúnica de madera",
+      "img": "icons/svg/d20-black.svg",
+      "documentId": null,
+      "flags": {},
+      "_key": "!tables.results!4VuLxh1RZ2Hdm6p7.yFcPXtgtResl3d2b"
+    }
+  ],
+  "formula": "1d100",
+  "replacement": true,
+  "displayRoll": true,
+  "ownership": {
+    "default": 0,
+    "yThCrv1jSfPXOC2U": 3
+  },
+  "flags": {
+    "core": {
+      "sourceId": "RollTable.am0MH7cAiUbIOWLa"
+    }
+  },
+  "_stats": {
+    "systemId": "cyphersystem",
+    "systemVersion": "2.6.2",
+    "coreVersion": "12.328",
+    "createdTime": 1676304581913,
+    "modifiedTime": 1685560318154,
+    "lastModifiedBy": "7luxagQiisUFvSQn",
+    "compendiumSource": "RollTable.am0MH7cAiUbIOWLa",
+    "duplicateSource": null
+  },
+  "folder": "JweOQy0aXtGJREvQ",
+  "sort": 100000,
+  "_id": "4VuLxh1RZ2Hdm6p7",
+  "_key": "!tables!4VuLxh1RZ2Hdm6p7"
+}

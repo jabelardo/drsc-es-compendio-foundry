@@ -1,0 +1,41 @@
+{
+  "name": "Ludita",
+  "_id": "8TZCJNXPx2UqqHI8",
+  "folder": null,
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {},
+  "categories": [],
+  "_key": "!journal!8TZCJNXPx2UqqHI8",
+  "pages": [
+    {
+      "name": "Ludita",
+      "type": "text",
+      "_id": "TfT09M1BOMEMGLu1",
+      "sort": 0,
+      "title": {
+        "show": true,
+        "level": 1
+      },
+      "image": {},
+      "text": {
+        "format": 1,
+        "content": "<p>@descriptor</p><p>@UUID[Compendium.drsc-es-compendio-foundry.cypher-journals.JournalEntry.kzzte418ZOyhcw9z.JournalEntryPage.abdTSNiBmMN2NbzJ#ludita-[luddite]]{Ludita}</p><p>Has llegado hasta aquí sin ningún implante cibernético, algo extremadamente raro en un mundo en el que son tan comunes como las gafas. Deberías decidir por qué no tienes ninguno: objeción religiosa, alergia a los materiales sintéticos, pobreza o, simplemente, la suerte (o el talento) de no haberlos necesitado nunca. Puede que lo lleves abiertamente o que intentes mantenerlo en secreto (quizá con cicatrices o tatuajes que hagan parecer que no eres ludita).</p><p>Obtienes las siguientes características:</p><p><strong>Forma física natural:</strong> Has tenido que depender de tus capacidades orgánicas naturales en lugar de implantes tecnológicos. Obtienes 4 puntos adicionales para repartir entre tus Reservas de Vigor y Velocidad.</p><p><strong>Recursos propios:</strong> Toda una vida explorando opciones no cibernéticas te ha permitido adquirir habilidades en muchos campos. Eres competente en dos campos de conocimiento (como informática, geografía o historia) y en dos habilidades físicas (como escalar, saltar o nadar).</p><p><strong>Incapacidad:</strong> En el mejor de los casos, tu aversión a los @UUID[Compendium.drsc-es-compendio-foundry.cypher-journals.JournalEntry.kzzte418ZOyhcw9z.JournalEntryPage.u3hR5vYpOipKBa76]{ciberimplantes} hace que a la gente le cueste tomarte en serio; en el peor, creen que eres débil o tonto. Las tareas de interacción social para influir en personas con muchos @UUID[Compendium.drsc-es-compendio-foundry.cypher-journals.JournalEntry.kzzte418ZOyhcw9z.JournalEntryPage.u3hR5vYpOipKBa76]{ciberimplantes} (a criterio del DJ, pero normalmente tres o más implantes) se obstaculizan.</p><p><strong>Sin cromo:</strong> No tienes @UUID[Compendium.drsc-es-compendio-foundry.cypher-journals.JournalEntry.kzzte418ZOyhcw9z.JournalEntryPage.u3hR5vYpOipKBa76]{ciberimplantes}. Si alguna vez obtienes @UUID[Compendium.drsc-es-compendio-foundry.cypher-journals.JournalEntry.kzzte418ZOyhcw9z.JournalEntryPage.u3hR5vYpOipKBa76]{ciberimplantes} (aunque sea en contra de tu voluntad), pierdes este descriptor y todas sus características. Puedes recuperar este descriptor si te quitan todos los @UUID[Compendium.drsc-es-compendio-foundry.cypher-journals.JournalEntry.kzzte418ZOyhcw9z.JournalEntryPage.u3hR5vYpOipKBa76]{ciberimplantes} (y, a criterio del DJ, completas un arco de personaje de @UUID[Compendium.drsc-es-compendio-foundry.cypher-journals.JournalEntry.guwvftrVMakrOS1v.JournalEntryPage.tCMKN1CFZtQVBsgH#purificacion]{Purificación}, @UUID[Compendium.drsc-es-compendio-foundry.cypher-journals.JournalEntry.guwvftrVMakrOS1v.JournalEntryPage.tCMKN1CFZtQVBsgH#recuperarse-de-una-herida-(o-trauma)]{Recuperarse de una herida (o trauma)} o @UUID[Compendium.drsc-es-compendio-foundry.cypher-journals.JournalEntry.guwvftrVMakrOS1v.JournalEntryPage.tCMKN1CFZtQVBsgH#restauracion]{Restauración}); si no, no tienes descriptor hasta que completes un arco de personaje (quizá @UUID[Compendium.drsc-es-compendio-foundry.cypher-journals.JournalEntry.guwvftrVMakrOS1v.JournalEntryPage.tCMKN1CFZtQVBsgH#explorar]{Explorar}, @UUID[Compendium.drsc-es-compendio-foundry.cypher-journals.JournalEntry.guwvftrVMakrOS1v.JournalEntryPage.tCMKN1CFZtQVBsgH#crecimiento]{Crecimiento} o @UUID[Compendium.drsc-es-compendio-foundry.cypher-journals.JournalEntry.guwvftrVMakrOS1v.JournalEntryPage.tCMKN1CFZtQVBsgH#transformacion]{Transformación}) para obtener uno nuevo.</p><p><strong>Equipo adicional:</strong> Tienes un @UUID[Compendium.drsc-es-compendio-foundry.cypher-journals.JournalEntry.Y1n71AWv5BBg8T2n.JournalEntryPage.ZvWrTxI3bKHOeGS4#smartphone]{smartphone}. Si algún otro aspecto inicial de tu personaje (como tu tipo o tu rasgo) te da ciberimplantes (como un @UUID[Compendium.drsc-es-compendio-foundry.cypher-journals.JournalEntry.kzzte418ZOyhcw9z.JournalEntryPage.u3hR5vYpOipKBa76#implante-comunicador-[communicator-implant]]{implante comunicador}), en su lugar obtienes dinero igual al valor de ese implante.</p><p><strong>Vínculo con la aventura inicial:</strong> De la siguiente lista, elige cómo te involucraste en la primera aventura.</p><p>1. Otro PJ se compadeció de ti cuando se dio cuenta de que no tienes ciberimplantes. (Probablemente supuso que eras pobre o tonto, aunque ahora no piense así.)</p><p>2. Uno de los PJs te invitó, y no sabes por qué, pero has decidido que no quieres decepcionarlo.</p><p>3. Otro PJ te reclutó antes de darse cuenta de que no tienes ni siquiera el cromo más básico.</p><p>4. Un PJ con cromo te ayudó a salir de una mala situación; ahora intentas compensárselo.</p>",
+        "markdown": ""
+      },
+      "video": {
+        "controls": true,
+        "volume": 0.5
+      },
+      "src": null,
+      "system": {},
+      "ownership": {
+        "default": -1
+      },
+      "flags": {},
+      "_key": "!journal.pages!8TZCJNXPx2UqqHI8.TfT09M1BOMEMGLu1"
+    }
+  ]
+}

@@ -1,0 +1,41 @@
+{
+  "name": "Engrama",
+  "_id": "2SvAxrIb0decz9iV",
+  "folder": null,
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {},
+  "categories": [],
+  "_key": "!journal!2SvAxrIb0decz9iV",
+  "pages": [
+    {
+      "name": "Engrama",
+      "type": "text",
+      "_id": "1RIJChx4Rxr8qHzj",
+      "sort": 0,
+      "title": {
+        "show": true,
+        "level": 1
+      },
+      "image": {},
+      "text": {
+        "format": 1,
+        "content": "<p>@descriptor</p><p>@UUID[Compendium.drsc-es-compendio-foundry.cypher-journals.JournalEntry.kzzte418ZOyhcw9z.JournalEntryPage.abdTSNiBmMN2NbzJ#engrama-[engram]]{Engrama}</p><p><em>\"¡Pero si creía que era humano todo este tiempo!\"</em></p><p>Una queja habitual en este grupo tan poco habitual. Tienes algo de cromo (¿quién no?), pero creías que en el fondo eras humano. Resulta que no eres un cuerpo de mamífero con aumentos mecánicos. Eres una inteligencia de máquina alojada en un cuerpo construido con componentes biológicos. Eres un @UUID[Compendium.drsc-es-compendio-foundry.cypher-journals.JournalEntry.kzzte418ZOyhcw9z.JournalEntryPage.52YiMCsCyGeVyuZs#engramas]{engrama}: una personalidad de @UUID[Compendium.drsc-es-compendio-foundry.cypher-journals.JournalEntry.kzzte418ZOyhcw9z.JournalEntryPage.52YiMCsCyGeVyuZs#inteligencia-artificial]{IA} basada en la conciencia de otra persona.</p><p>Salvo por una radiografía, una intervención médica invasiva o una lesión catastrófica, pareces bastante normal. Puede que hayas descubierto hace poco que eres un @UUID[Compendium.drsc-es-compendio-foundry.cypher-journals.JournalEntry.kzzte418ZOyhcw9z.JournalEntryPage.52YiMCsCyGeVyuZs#engramas]{engrama}, que sospeches que algo no va del todo bien o que empieces la aventura sin saber nada de tu naturaleza de androide.</p><p>Obtienes las siguientes características:</p><p><strong>Conciencia refinada:</strong> +4 a tu Reserva de Intelecto.</p><p><strong>Reflejos de máquina:</strong> Eres competente en Defensa por Velocidad.</p><p><strong>Componentes inorgánicos:</strong> Los ataques basados en venenos, enfermedades o infecciones no te afectan. En cambio, los ataques que normalmente alteran las máquinas (como un pulso electromagnético) sí pueden afectarte.</p><p><strong>Memoria informática:</strong> Eres observador y se te da bien sacar conclusiones de lo que te rodea. Eres competente en las tareas de averiguar cómo resolver problemas con varias soluciones (como la mejor forma de cargar un camión o la ruta más rápida para cruzar la ciudad). Capacitador.</p><p><strong>Incapacidad:</strong> Al copiar y transferir tu conciencia, algunas cosas se mezclaron, entre ellas tus habilidades sociales. Todas las tareas relacionadas con las interacciones sociales agradables se obstaculizan.</p><p><strong>Vínculo con la aventura inicial:</strong> De la siguiente lista, elige cómo te involucraste en la primera aventura.</p><p>1. Buscas a otros como tú; crees (quizá por error) que otro PJ también es un engrama.</p><p>2. Otro PJ estaba presente cuando descubriste que eres un engrama; puede que incluso se diera cuenta antes que tú.</p><p>3. Buscas a quien te creó; puede que quieras venganza, pasar página o expresarle tu gratitud.</p><p>4. Oíste a los PJs hablar de algo interesante y les avisaste de un posible fallo en su plan.</p><p>@intellect +4</p>",
+        "markdown": ""
+      },
+      "video": {
+        "controls": true,
+        "volume": 0.5
+      },
+      "src": null,
+      "system": {},
+      "ownership": {
+        "default": -1
+      },
+      "flags": {},
+      "_key": "!journal.pages!2SvAxrIb0decz9iV.1RIJChx4Rxr8qHzj"
+    }
+  ]
+}

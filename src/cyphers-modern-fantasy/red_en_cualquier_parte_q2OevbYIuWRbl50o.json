@@ -1,0 +1,45 @@
+{
+  "type": "cypher",
+  "name": "Red en cualquier parte",
+  "img": "systems/cyphersystem/icons/items/cypher.svg",
+  "system": {
+    "version": 2,
+    "description": "<p><strong>Nivel:</strong> 1d6 + 2</p><p><strong>Aspecto:</strong> Telaraña, llavero, llave</p><p><strong>Efecto:</strong> Te permite acceder a internet e interactuar con él desde cualquier lugar, sin necesidad de ningún dispositivo físico, como un teléfono, un teclado o una pantalla. Ves internet como si tuvieras una pantalla delante, escribes como si hubiera un teclado, oyes como si hubiera altavoces y hablas como si lo hicieras a un micrófono. Las personas que elijas dentro del alcance inmediato también pueden ver y oír lo que tú ves y oyes (pero no pueden interactuar con ello). Funciona incluso en lugares sin conexión a internet y dura diez minutos por nivel del Cypher.</p>",
+    "archived": false,
+    "favorite": false,
+    "basic": {
+      "level": "1d6 + 2",
+      "type": [
+        2,
+        1
+      ],
+      "identified": true
+    },
+    "settings": {
+      "general": {
+        "nameUnidentified": ""
+      }
+    }
+  },
+  "effects": [],
+  "folder": null,
+  "flags": {},
+  "_stats": {
+    "compendiumSource": null,
+    "duplicateSource": null,
+    "coreVersion": "12.331",
+    "systemId": "cyphersystem",
+    "systemVersion": "3.1.1",
+    "createdTime": 1728664733345,
+    "modifiedTime": 1728665314432,
+    "lastModifiedBy": "8a7UeBuE2Te4Qbf0"
+  },
+  "_id": "q2OevbYIuWRbl50o",
+  "sort": 6100000,
+  "ownership": {
+    "default": 0,
+    "Y5l4os2gH4UB8COB": 3,
+    "8a7UeBuE2Te4Qbf0": 3
+  },
+  "_key": "!items!q2OevbYIuWRbl50o"
+}

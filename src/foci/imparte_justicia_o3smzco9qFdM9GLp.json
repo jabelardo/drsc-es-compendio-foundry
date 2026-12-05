@@ -1,0 +1,41 @@
+{
+  "name": "Imparte justicia",
+  "_id": "o3smzco9qFdM9GLp",
+  "folder": null,
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {},
+  "categories": [],
+  "_key": "!journal!o3smzco9qFdM9GLp",
+  "pages": [
+    {
+      "name": "Imparte justicia",
+      "type": "text",
+      "_id": "Ech3YW1fXN4pRNdg",
+      "sort": 0,
+      "title": {
+        "show": true,
+        "level": 1
+      },
+      "image": {},
+      "text": {
+        "format": 1,
+        "content": "<p>@focus</p><p>@UUID[Compendium.drsc-es-compendio-foundry.cypher-journals.JournalEntry.HU5p27cbP2MeMvJY.JournalEntryPage.vLx0QVlrvZjJjssB]{Imparte justicia}</p><p>Corrige los errores, protege a los inocentes y castiga a los culpables.</p><p>@ability @Compendium[drsc-es-compendio-foundry.abilities.Zu06akqnHdCvoR0W] @tier 1</p><p>@ability @Compendium[drsc-es-compendio-foundry.abilities.tjxKTFdA8gqZDP90] @tier 1</p><p>@ability @Compendium[drsc-es-compendio-foundry.abilities.5jGN9GicKYIAneKQ] @tier 2</p><p>@ability @Compendium[drsc-es-compendio-foundry.abilities.3fMzqFFQ1rLtbVrd] @tier 2</p><p>Elige uno de:</p><p>@ability @Compendium[drsc-es-compendio-foundry.abilities.bz04IOSkdP3zcRMD] @tier 3</p><p>@ability @Compendium[drsc-es-compendio-foundry.abilities.iGRECL13bqrSSF7P] @tier 3</p><p>@ability @Compendium[drsc-es-compendio-foundry.abilities.RESKINMA0INj60Rc] @tier 4</p><p>@ability @Compendium[drsc-es-compendio-foundry.abilities.QgnoEdKZ50u4JZoL] @tier 4</p><p>@ability @Compendium[drsc-es-compendio-foundry.abilities.KVOFCKWKmUrqAe7v] @tier 5</p><p>Elige uno de:</p><p>@ability @Compendium[drsc-es-compendio-foundry.abilities.JH40M99RAN6IZWze] @tier 6</p><p>@ability @Compendium[drsc-es-compendio-foundry.abilities.Kf09KYdZqG6dNTFC] @tier 6</p>",
+        "markdown": ""
+      },
+      "video": {
+        "controls": true,
+        "volume": 0.5
+      },
+      "src": null,
+      "system": {},
+      "ownership": {
+        "default": -1
+      },
+      "flags": {},
+      "_key": "!journal.pages!o3smzco9qFdM9GLp.Ech3YW1fXN4pRNdg"
+    }
+  ]
+}

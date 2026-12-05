@@ -1,0 +1,41 @@
+{
+  "name": "Aprende rápidamente",
+  "_id": "X5PBFLpoEQlGzBHM",
+  "folder": null,
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {},
+  "categories": [],
+  "_key": "!journal!X5PBFLpoEQlGzBHM",
+  "pages": [
+    {
+      "name": "Aprende rápidamente",
+      "type": "text",
+      "_id": "GL5BLYE5Ljpp0H0Q",
+      "sort": 0,
+      "title": {
+        "show": true,
+        "level": 1
+      },
+      "image": {},
+      "text": {
+        "format": 1,
+        "content": "<p>@focus</p><p>@UUID[Compendium.drsc-es-compendio-foundry.cypher-journals.JournalEntry.HU5p27cbP2MeMvJY.JournalEntryPage.d0CKHH2oOZ2GZFTT]{Aprende rápidamente}</p><p>Se enfrenta a las malas situaciones a medida que surgen, aprendiendo nuevas lecciones cada vez.</p><p>@ability @Compendium[drsc-es-compendio-foundry.abilities.7GsuhcRTpDX0d1em] @tier 1</p><p>@ability @Compendium[drsc-es-compendio-foundry.abilities.0xVoKhKKvzxIbtJD] @tier 1</p><p>@ability @Compendium[drsc-es-compendio-foundry.abilities.YCwy44WnpusEYN7g] @tier 2</p><p>@ability @Compendium[drsc-es-compendio-foundry.abilities.qgholblGXKQri99M] @tier 3</p><p>Elige uno de:</p><p>@ability @Compendium[drsc-es-compendio-foundry.abilities.FQPA8oY3xiZIL6aG] @tier 3</p><p>@ability @Compendium[drsc-es-compendio-foundry.abilities.dVh39nh5ARUxreUc] @tier 3</p><p>@ability @Compendium[drsc-es-compendio-foundry.abilities.dIK67k9aoBbFBnkf] @tier 4</p><p>@ability @Compendium[drsc-es-compendio-foundry.abilities.7GsuhcRTpDX0d1em] @tier 5</p><p>@ability @Compendium[drsc-es-compendio-foundry.abilities.2LaX22wvw35lDger] @tier 5</p><p>Elige uno de:</p><p>@ability @Compendium[drsc-es-compendio-foundry.abilities.EE1xCQ3OvCrdrG6z] @tier 6</p><p>@ability @Compendium[drsc-es-compendio-foundry.abilities.CtRvLxfUlCynJv1B] @tier 6</p>",
+        "markdown": ""
+      },
+      "video": {
+        "controls": true,
+        "volume": 0.5
+      },
+      "src": null,
+      "system": {},
+      "ownership": {
+        "default": -1
+      },
+      "flags": {},
+      "_key": "!journal.pages!X5PBFLpoEQlGzBHM.GL5BLYE5Ljpp0H0Q"
+    }
+  ]
+}

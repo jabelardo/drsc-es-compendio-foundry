@@ -1,0 +1,63 @@
+{
+  "_id": "yz1w8JR23mtlDX49",
+  "name": "Protección contra energía",
+  "type": "ability",
+  "img": "systems/cyphersystem/icons/items/ability.svg",
+  "effects": [],
+  "folder": null,
+  "sort": 0,
+  "flags": {
+    "core": {
+      "sourceId": "Compendium.drsc-es-compendio-foundry.abilities.yz1w8JR23mtlDX49"
+    }
+  },
+  "system": {
+    "version": 2,
+    "description": "<p>Elige un tipo discreto de energía con el que tengas experiencia (como calor, sonido, electricidad, etc). Obtienes +10 a la Armadura contra el daño de ese tipo de energía durante diez minutos. Alternativamente, obtienes +1 a la Armadura contra el daño de esa energía durante 24 horas. Debes estar familiarizado con el tipo de energía; por ejemplo, si no tienes experiencia con cierto tipo de energía extradimensional, no puedes protegerte contra ella. Además de las opciones normales para usar Esfuerzo, puedes elegir usar Esfuerzo para proteger a más objetivos; cada nivel de Esfuerzo usado de esta manera afecta hasta a dos objetivos adicionales. Debes tocar los objetivos adicionales para protegerlos. Acción para iniciar.</p>",
+    "archived": false,
+    "favorite": false,
+    "settings": {
+      "rollButton": {
+        "pool": "Pool",
+        "skill": "Practiced",
+        "assets": 0,
+        "effort1": 0,
+        "effort2": 0,
+        "effort3": 0,
+        "stepModifier": "eased",
+        "additionalSteps": 0,
+        "additionalCost": 0,
+        "damage": 0,
+        "damagePerLOE": 3,
+        "teen": "",
+        "bonus": 0,
+        "macroUuid": "",
+        "macroExecuteAsGM": false
+      },
+      "general": {
+        "sorting": "Ability",
+        "spellTier": "low",
+        "unmaskedForm": "Mask"
+      }
+    },
+    "basic": {
+      "cost": "3+",
+      "pool": "Intellect"
+    }
+  },
+  "ownership": {
+    "default": 0,
+    "k2TkElLx959B0lm5": 3
+  },
+  "_stats": {
+    "systemId": "cyphersystem",
+    "systemVersion": "2.0.0-a1",
+    "coreVersion": "12.328",
+    "createdTime": null,
+    "modifiedTime": 1664959717150,
+    "lastModifiedBy": "rLeavHPrdkq6xjNt",
+    "compendiumSource": "Compendium.drsc-es-compendio-foundry.abilities.yz1w8JR23mtlDX49",
+    "duplicateSource": null
+  },
+  "_key": "!items!yz1w8JR23mtlDX49"
+}

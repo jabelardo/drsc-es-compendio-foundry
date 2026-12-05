@@ -1,0 +1,44 @@
+{
+  "name": "Reanimador",
+  "type": "cypher",
+  "img": "systems/cyphersystem/icons/items/cypher.svg",
+  "system": {
+    "version": 2,
+    "description": "<p><strong>Nivel:</strong> 1d6 + 2</p><p><strong>Aspecto:</strong> Amuleto o inyección</p><p><strong>Efecto:</strong> Cuando se usa sobre el cadáver de una criatura no más grande que un humano, se reanima como un violento zombi que no está bajo el control del usuario. Este proceso de reanimación dura unos cuantos minutos ( unas cuantas rondas si el Cypher es de nivel 4 o superior, o una ronda si es de nivel 6 o superior).</p>",
+    "archived": false,
+    "favorite": false,
+    "basic": {
+      "level": "1d6+2",
+      "type": [
+        2,
+        1
+      ],
+      "identified": true
+    },
+    "settings": {
+      "general": {
+        "nameUnidentified": ""
+      }
+    }
+  },
+  "effects": [],
+  "flags": {},
+  "_stats": {
+    "systemId": "cyphersystem",
+    "systemVersion": "3.0.0",
+    "coreVersion": "12.330",
+    "createdTime": 1683654625296,
+    "modifiedTime": 1723472908919,
+    "lastModifiedBy": "8a7UeBuE2Te4Qbf0",
+    "compendiumSource": null,
+    "duplicateSource": null
+  },
+  "_id": "4cJZ5BwpbnA2t6Pc",
+  "folder": null,
+  "sort": 0,
+  "ownership": {
+    "default": 0,
+    "yThCrv1jSfPXOC2U": 3
+  },
+  "_key": "!items!4cJZ5BwpbnA2t6Pc"
+}

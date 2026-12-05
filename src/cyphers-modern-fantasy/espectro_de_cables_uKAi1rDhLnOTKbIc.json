@@ -1,0 +1,45 @@
+{
+  "type": "cypher",
+  "name": "Espectro de cables",
+  "img": "systems/cyphersystem/icons/items/cypher.svg",
+  "system": {
+    "version": 2,
+    "description": "<p><strong>Nivel:</strong> 1d6</p><p><strong>Aspecto:</strong> Cable, aparatos electrónicos rotos, cargador de teléfono</p><p><strong>Efecto:</strong> Al activar el Cypher se crea un gran ser parecido a un espectro que parece hecho de cable. El espectro es un constructo incorpóreo de nivel 4 que, cuando se le ordena, inflige con su toque 4 puntos de daño eléctrico (ignora la Armadura). Mientras el constructo persiste, el usuario puede usarlo para colarse por espacios pequeños, transportar una corriente eléctrica o atacar a los enemigos. Dura un número de rondas igual al nivel del Cypher.</p>",
+    "archived": false,
+    "favorite": false,
+    "basic": {
+      "level": "1d6",
+      "type": [
+        2,
+        1
+      ],
+      "identified": true
+    },
+    "settings": {
+      "general": {
+        "nameUnidentified": ""
+      }
+    }
+  },
+  "effects": [],
+  "folder": null,
+  "flags": {},
+  "_stats": {
+    "compendiumSource": null,
+    "duplicateSource": null,
+    "coreVersion": "12.331",
+    "systemId": "cyphersystem",
+    "systemVersion": "3.1.1",
+    "createdTime": 1728664733345,
+    "modifiedTime": 1728665634872,
+    "lastModifiedBy": "8a7UeBuE2Te4Qbf0"
+  },
+  "_id": "uKAi1rDhLnOTKbIc",
+  "sort": 0,
+  "ownership": {
+    "default": 0,
+    "Y5l4os2gH4UB8COB": 3,
+    "8a7UeBuE2Te4Qbf0": 3
+  },
+  "_key": "!items!uKAi1rDhLnOTKbIc"
+}

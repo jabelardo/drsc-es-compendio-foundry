@@ -1,0 +1,172 @@
+{
+  "_id": "p5ugVxzZFUe8r2To",
+  "name": "Ángel caído",
+  "type": "npc",
+  "img": "modules/drsc-es-compendio-foundry/img/tokens/outsider_celestial.webp",
+  "items": [],
+  "effects": [],
+  "folder": null,
+  "sort": 15000000,
+  "flags": {},
+  "system": {
+    "version": 4,
+    "basic": {
+      "level": 5
+    },
+    "pools": {
+      "health": {
+        "value": 25,
+        "max": 25
+      }
+    },
+    "combat": {
+      "damage": 6,
+      "armor": 2
+    },
+    "description": "",
+    "notes": "<p>Los ángeles se asocian con la virtud y el servicio a seres morales superiores. Pero, al igual que las personas, a veces son tentados a cometer actos impuros. Los que se desvían demasiado pueden caer de los reinos superiores y son obligados a caminar por la Tierra en penitencia. Esta experiencia enloquece a la mayoría de los ángeles caídos.</p><p>Las habilidades de los ángeles caídos aumentan y disminuyen según el sol. Durante el día, un ángel caído parece casi cuerdo (y es menos peligroso), pero por la noche, es volátil y amenazante para todos.</p><p><strong>Motivación:</strong> Venganza (pero sobre quién y por qué no está claro, incluso para el ángel caído)</p><p><strong>Entorno:</strong> En cualquier lugar, a veces viviendo solo en la naturaleza, otras veces recorriendo las duras calles de las grandes ciudades</p><p><strong>Salud:</strong> 25</p><p><strong>Daño que inflige:</strong> 6 puntos de día, 8 puntos de noche</p><p><strong>Armadura:</strong> 2</p><p><strong>Movimiento:</strong> Corto; largo cuando vuela</p><p><strong>Ajustes:</strong> De noche, nivel 7 para percepciones y ataques</p><p><strong>Combate:</strong> Por la noche, un ángel caído puede atacar a otras criaturas proyectando un rayo de luz ardiente de largo alcance. Contra los enemigos dentro del alcance inmediato, el ángel caído manifiesta alas ardientes. Un ángel caído puede elegir hacer que sus ataques ignoren la Armadura, pero por cada ataque así modificado, pierde 4 puntos de salud.</p><p>En las raras ocasiones en las que un ángel caído está al alcance inmediato de otro de su especie, ambos recuperan 1 punto de salud por ronda.</p><p>De día, un ángel caído no puede proyectar ataques a distancia y no tiene alas visibles con las que realizar ataques melé, aunque puede llevar un arma melé.</p><p><strong>Interacción:</strong> De día, los ángeles caídos no son automáticamente hostiles, y se puede negociar y razonar con ellos. Pueden parecer verdaderamente angelicales, aunque a menudo están confundidos y olvidan su origen. Pero cuando desciende la noche, los ángeles caídos pierden el control de sus facultades mientras se hinchan de rabia y poder. A menos que un personaje dirija a un ángel caído hacia otra criatura en la que pueda descargar su ira, el personaje se convierte en el objeto de la furia.</p><p><strong>Uso:</strong> Una estrella se desliza desde el cielo y se posa en el campo. Al día siguiente, los viajeros llegan a una granja de la zona y encuentran a todos muertos y quemados. Un rastro de tierra quemada se adentra en las colinas.</p><p><strong>Botín:</strong> Los ángeles caídos coleccionan Cyphers y suelen tener unos cuantos.</p><blockquote><p><strong>Intromisión del DJ:</strong> Un ataque exitoso de un ángel caído hace que el Cypher del personaje detone (si es una granada) o se active de alguna otra forma poco ideal.</p></blockquote>",
+    "settings": {
+      "general": {
+        "initiativeBonus": 0,
+        "hideArchive": false
+      },
+      "equipment": {
+        "ammo": {
+          "active": false
+        },
+        "attacks": {
+          "active": false
+        },
+        "armor": {
+          "active": false
+        },
+        "cyphers": {
+          "active": false,
+          "label": ""
+        },
+        "artifacts": {
+          "active": false,
+          "label": ""
+        },
+        "oddities": {
+          "active": false,
+          "label": ""
+        },
+        "materials": {
+          "active": false,
+          "label": ""
+        }
+      },
+      "skills": {},
+      "abilities": {}
+    },
+    "teen": {
+      "pools": {},
+      "basic": {},
+      "settings": {}
+    }
+  },
+  "ownership": {
+    "default": 0,
+    "N1n5f3sdQOJFmoJe": 3
+  },
+  "prototypeToken": {
+    "name": "Ángel caído",
+    "displayName": 50,
+    "actorLink": false,
+    "width": 1,
+    "height": 1,
+    "lockRotation": false,
+    "rotation": 0,
+    "alpha": 1,
+    "light": {
+      "alpha": 0.5,
+      "angle": 360,
+      "bright": 0,
+      "coloration": 1,
+      "dim": 0,
+      "luminosity": 0.5,
+      "saturation": 0,
+      "contrast": 0,
+      "shadows": 0,
+      "animation": {
+        "speed": 5,
+        "intensity": 5,
+        "reverse": false,
+        "type": null
+      },
+      "darkness": {
+        "min": 0,
+        "max": 1
+      },
+      "attenuation": 0.5,
+      "color": null,
+      "negative": false,
+      "priority": 0
+    },
+    "disposition": -1,
+    "displayBars": 20,
+    "bar1": {
+      "attribute": "pools.health"
+    },
+    "bar2": {
+      "attribute": "basic.level"
+    },
+    "flags": {},
+    "randomImg": false,
+    "texture": {
+      "src": "modules/drsc-es-compendio-foundry/img/tokens/outsider_celestial.webp",
+      "scaleX": 1,
+      "scaleY": 1,
+      "offsetX": 0,
+      "offsetY": 0,
+      "rotation": 0,
+      "tint": "#ffffff",
+      "anchorX": 0.5,
+      "anchorY": 0.5,
+      "fit": "contain",
+      "alphaThreshold": 0.75
+    },
+    "sight": {
+      "angle": 360,
+      "enabled": false,
+      "range": 0,
+      "brightness": 1,
+      "visionMode": "basic",
+      "color": null,
+      "attenuation": 0.1,
+      "saturation": 0,
+      "contrast": 0
+    },
+    "detectionModes": [],
+    "appendNumber": false,
+    "prependAdjective": false,
+    "hexagonalShape": 0,
+    "occludable": {
+      "radius": 0
+    },
+    "ring": {
+      "enabled": false,
+      "colors": {
+        "ring": null,
+        "background": null
+      },
+      "effects": 1,
+      "subject": {
+        "scale": 1,
+        "texture": null
+      }
+    }
+  },
+  "_stats": {
+    "systemId": "cyphersystem",
+    "systemVersion": "2.11.1",
+    "coreVersion": "12.331",
+    "createdTime": null,
+    "modifiedTime": 1744887343829,
+    "lastModifiedBy": "8a7UeBuE2Te4Qbf0",
+    "compendiumSource": null,
+    "duplicateSource": null
+  },
+  "_key": "!actors!p5ugVxzZFUe8r2To"
+}

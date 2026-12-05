@@ -1,0 +1,45 @@
+{
+  "type": "cypher",
+  "name": "Contenedor en llamas",
+  "img": "systems/cyphersystem/icons/items/cypher.svg",
+  "system": {
+    "version": 2,
+    "description": "<p><strong>Nivel:</strong> 1d6 + 3</p><p><strong>Aspecto:</strong> Caja de cerillas, posavasos, cuerda</p><p><strong>Efecto:</strong> Se transforma al instante en un gran fuego contenido que provoca un profundo sentimiento de tristeza y desesperación en todas las criaturas que elija el usuario a largo alcance de él y que fallen una tirada de Defensa por Intelecto. Cualquier acción negativa que el usuario realice contra esas criaturas (incluido el combate) se alivia en un grado, y cualquier acción positiva que realice por ellas (como intentar animarlas) se obstaculiza en un grado.</p>",
+    "archived": false,
+    "favorite": false,
+    "basic": {
+      "level": "1d6 + 3",
+      "type": [
+        2,
+        1
+      ],
+      "identified": true
+    },
+    "settings": {
+      "general": {
+        "nameUnidentified": ""
+      }
+    }
+  },
+  "effects": [],
+  "folder": null,
+  "flags": {},
+  "_stats": {
+    "compendiumSource": null,
+    "duplicateSource": null,
+    "coreVersion": "12.331",
+    "systemId": "cyphersystem",
+    "systemVersion": "3.1.1",
+    "createdTime": 1728664733345,
+    "modifiedTime": 1728665413173,
+    "lastModifiedBy": "8a7UeBuE2Te4Qbf0"
+  },
+  "_id": "73AEM6MNl0Y8ol3q",
+  "sort": 4000000,
+  "ownership": {
+    "default": 0,
+    "Y5l4os2gH4UB8COB": 3,
+    "8a7UeBuE2Te4Qbf0": 3
+  },
+  "_key": "!items!73AEM6MNl0Y8ol3q"
+}

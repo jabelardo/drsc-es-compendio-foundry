@@ -1,0 +1,41 @@
+{
+  "name": "Lámpara de genio",
+  "type": "artifact",
+  "img": "systems/cyphersystem/icons/items/artifact.svg",
+  "system": {
+    "version": 2,
+    "description": "<p><strong>Nivel:</strong> 1d6 + 2</p><p><strong>Aspecto:</strong> Lámpara de aceite de bronce</p><p><strong>Efecto:</strong> Al frotar la lámpara aparece un genio que concede un deseo al usuario. El DJ asigna un nivel al deseo, de modo que cuanto mayor y más difícil sea el deseo, más difícil será que se conceda. Generalmente, un deseo como ganar un recurso o un objeto barato es de nivel 1, y un deseo de un objeto caro o de que un enemigo desaparezca es de nivel 7. El genio no puede conceder un deseo por encima de su nivel. El genio sólo puede conceder un deseo al día.</p><p><strong>Agotamiento:</strong> 1 en 1d6</p><blockquote><p>Los genios, también llamados djinn o jinn, vienen en muchas formas, y no todos ellos son contenidos o controlados por algo tan simple como una lámpara.</p></blockquote>",
+    "archived": false,
+    "favorite": false,
+    "basic": {
+      "level": "1d6+2",
+      "depletion": "1 en [[/r d6]]",
+      "identified": true
+    },
+    "settings": {
+      "general": {
+        "nameUnidentified": ""
+      }
+    }
+  },
+  "effects": [],
+  "flags": {},
+  "_stats": {
+    "systemId": "cyphersystem",
+    "systemVersion": "2.6.0",
+    "coreVersion": "12.328",
+    "createdTime": 1685299435492,
+    "modifiedTime": 1685302332334,
+    "lastModifiedBy": "yThCrv1jSfPXOC2U",
+    "compendiumSource": null,
+    "duplicateSource": null
+  },
+  "_id": "JE8jcs7VB0TJNPab",
+  "folder": null,
+  "sort": 0,
+  "ownership": {
+    "default": 0,
+    "yThCrv1jSfPXOC2U": 3
+  },
+  "_key": "!items!JE8jcs7VB0TJNPab"
+}

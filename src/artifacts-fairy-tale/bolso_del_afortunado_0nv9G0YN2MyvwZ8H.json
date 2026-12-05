@@ -1,0 +1,41 @@
+{
+  "name": "Bolso del afortunado",
+  "type": "artifact",
+  "img": "systems/cyphersystem/icons/items/artifact.svg",
+  "system": {
+    "version": 2,
+    "description": "<p><strong>Nivel:</strong> 1d6</p><p><strong>Aspecto:</strong> Elegante mochila que cambia de color para ocultarse a plena vista</p><p><strong>Efecto:</strong> Cualquier objeto introducido en el interior del saco no puede ser detectado por los sentidos físicos ni por la magia. El saco puede contener un solo objeto, de cualquier tamaño y forma, a la vez. Cyphers en el bolso del afortunado no cuentan contra el límite de Cypher del usuario.</p><p><strong>Agotamiento:</strong> 1 en 1d20 (comprobar cada vez que se añade un objeto a la mochila).</p><blockquote><p>Las bolsas mágicas tienen muchas formas, como monederos, sacos, mochilas y bolsillos. Algunas pueden usarse para ocultar a alguien de forma segura fuera de la vista, proporcionar un suministro interminable de oro o riquezas, o conceder deseos. La mayoría de las veces se entregan como recompensa por hacer grandes bondades o completar una tarea difícil.</p></blockquote>",
+    "archived": false,
+    "favorite": false,
+    "basic": {
+      "level": "1d6",
+      "depletion": "1 en [[/r d20]]",
+      "identified": true
+    },
+    "settings": {
+      "general": {
+        "nameUnidentified": ""
+      }
+    }
+  },
+  "effects": [],
+  "flags": {},
+  "_stats": {
+    "systemId": "cyphersystem",
+    "systemVersion": "2.6.0",
+    "coreVersion": "12.328",
+    "createdTime": 1685299313651,
+    "modifiedTime": 1685302332334,
+    "lastModifiedBy": "yThCrv1jSfPXOC2U",
+    "compendiumSource": null,
+    "duplicateSource": null
+  },
+  "_id": "0nv9G0YN2MyvwZ8H",
+  "folder": null,
+  "sort": 0,
+  "ownership": {
+    "default": 0,
+    "yThCrv1jSfPXOC2U": 3
+  },
+  "_key": "!items!0nv9G0YN2MyvwZ8H"
+}

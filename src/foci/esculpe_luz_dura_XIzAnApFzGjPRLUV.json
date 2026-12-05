@@ -1,0 +1,41 @@
+{
+  "name": "Esculpe luz dura",
+  "_id": "XIzAnApFzGjPRLUV",
+  "folder": null,
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {},
+  "categories": [],
+  "_key": "!journal!XIzAnApFzGjPRLUV",
+  "pages": [
+    {
+      "name": "Esculpe luz dura",
+      "type": "text",
+      "_id": "jZVg0E5P5HUXZeDn",
+      "sort": 0,
+      "title": {
+        "show": true,
+        "level": 1
+      },
+      "image": {},
+      "text": {
+        "format": 1,
+        "content": "<p>@focus</p><p>@UUID[Compendium.drsc-es-compendio-foundry.cypher-journals.JournalEntry.HU5p27cbP2MeMvJY.JournalEntryPage.NcQF3zIT2ZAVSCa1]{Esculpe luz dura}</p><p>Creas objetos físicos a partir de luz dura que puedes usar para atacar y defenderte.</p><p>@ability @Compendium[drsc-es-compendio-foundry.abilities.H8Rpx5BazM0vrmUF] @tier 1</p><p>@ability @Compendium[drsc-es-compendio-foundry.abilities.1V7xkskYNgdIeijp] @tier 1</p><p>@ability @Compendium[drsc-es-compendio-foundry.abilities.bM2Y62eaUKYKdcwq] @tier 2</p><p>Elige uno de:</p><p>@ability @Compendium[drsc-es-compendio-foundry.abilities.rHMQ78E2AmJXaWvf] @tier 3</p><p>@ability @Compendium[drsc-es-compendio-foundry.abilities.3DJXuR680OxwP5NT] @tier 3</p><p>@ability @Compendium[drsc-es-compendio-foundry.abilities.34Ycb9VK8JwHgSl4] @tier 4</p><p>@ability @Compendium[drsc-es-compendio-foundry.abilities.6e4KunpYFObSRszo] @tier 5</p><p>Elige uno de:</p><p>@ability @Compendium[drsc-es-compendio-foundry.abilities.FjXL6iSD1CJKbuGT] @tier 6</p><p>@ability @Compendium[drsc-es-compendio-foundry.abilities.abdAcwYE8L00VakL] @tier 6</p>",
+        "markdown": ""
+      },
+      "video": {
+        "controls": true,
+        "volume": 0.5
+      },
+      "src": null,
+      "system": {},
+      "ownership": {
+        "default": -1
+      },
+      "flags": {},
+      "_key": "!journal.pages!XIzAnApFzGjPRLUV.jZVg0E5P5HUXZeDn"
+    }
+  ]
+}

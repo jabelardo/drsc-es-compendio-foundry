@@ -1,0 +1,41 @@
+{
+  "name": "Existe parcialmente fuera de fase",
+  "_id": "Fn3KawoUW3ft2hgw",
+  "folder": null,
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {},
+  "categories": [],
+  "_key": "!journal!Fn3KawoUW3ft2hgw",
+  "pages": [
+    {
+      "name": "Existe parcialmente fuera de fase",
+      "type": "text",
+      "_id": "nxdzWfsS4Rh6BfHb",
+      "sort": 0,
+      "title": {
+        "show": true,
+        "level": 1
+      },
+      "image": {},
+      "text": {
+        "format": 1,
+        "content": "<p>@focus</p><p>@UUID[Compendium.drsc-es-compendio-foundry.cypher-journals.JournalEntry.HU5p27cbP2MeMvJY.JournalEntryPage.t4yiYa6oBMhdAuQ3]{Existe parcialmente fuera de fase}</p><p>Un poco translúcido, estás ligeramente desfasado y puedes moverte a través de objetos sólidos.</p><p>@ability @Compendium[drsc-es-compendio-foundry.abilities.g0SqMvb020tiTQ48] @tier 1</p><p>@ability @Compendium[drsc-es-compendio-foundry.abilities.2j6Hqr2Y8Xbz97c4] @tier 2</p><p>Elige uno de:</p><p>@ability @Compendium[drsc-es-compendio-foundry.abilities.cJB7wj5okdPZuRNb] @tier 3</p><p>@ability @Compendium[drsc-es-compendio-foundry.abilities.MFBq4Fc432FS6nkX] @tier 3</p><p>@ability @Compendium[drsc-es-compendio-foundry.abilities.Kk9lHkiaqsr3pUmk] @tier 4</p><p>@ability @Compendium[drsc-es-compendio-foundry.abilities.QLRztjFH4YetYM6l] @tier 5</p><p>Elige uno de:</p><p>@ability @Compendium[drsc-es-compendio-foundry.abilities.xHLPf1FETmn06aA8] @tier 6</p><p>@ability @Compendium[drsc-es-compendio-foundry.abilities.ptH3O4GES71CClGO] @tier 6</p>",
+        "markdown": ""
+      },
+      "video": {
+        "controls": true,
+        "volume": 0.5
+      },
+      "src": null,
+      "system": {},
+      "ownership": {
+        "default": -1
+      },
+      "flags": {},
+      "_key": "!journal.pages!Fn3KawoUW3ft2hgw.nxdzWfsS4Rh6BfHb"
+    }
+  ]
+}

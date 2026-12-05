@@ -1,0 +1,165 @@
+{
+  "folder": null,
+  "name": "Bestia",
+  "type": "npc",
+  "img": "modules/drsc-es-compendio-foundry/img/tokens/outsider_fiend.webp",
+  "system": {
+    "version": 3,
+    "basic": {
+      "level": 6
+    },
+    "pools": {
+      "health": {
+        "value": 24,
+        "max": 24
+      }
+    },
+    "combat": {
+      "damage": 6,
+      "armor": 1
+    },
+    "description": "",
+    "notes": "<p>Bestia (también llamado \"Conquista\") está presente en los tiroteos masivos y los actos de genocidio. Es hábil difundiendo desinformación y, antes del apocalipsis, se le veía a menudo en diversos programas de \"infoentretenimiento\" y en webs de teorías de la conspiración, difundiendo mentiras con un alias. Entonces y ahora, aparece con un traje blanco, complementado con gafas de sol y guantes blancos. Su pelo también es blanco.</p><p><strong>Motivación:</strong> Difundir mentiras; incitar a otros a cometer actos de crueldad rabiosa</p><p><strong>Entorno:</strong> Casi en cualquier parte, con algún incauto al que le ha hecho luz de gas o con uno o más de los Cuatro</p><p><strong>Salud:</strong> 24</p><p><strong>Daño que inflige:</strong> 6 puntos</p><p><strong>Armadura:</strong> 1</p><p><strong>Movimiento:</strong> Corto; largo cuando va montado o en vehículo</p><p><strong>Ajustes:</strong> Nivel 8 para engañar</p><p><strong>Combate:</strong> Bestia prefiere que otros luchen en su lugar. Quienes se creen sus mentiras alivian sus ataques y sus defensas, e infligen 2 puntos de daño adicionales cuando aciertan un ataque. Si se ve obligado a combatir, Bestia saca una pistola y hace dos ataques a largo alcance como acción. La primera vez que Bestia alcanza a un objetivo en combate, el objetivo sufre el daño y debe tener éxito en una tirada de Defensa por Intelecto. Si falla, cree erróneamente que uno de sus aliados lo ha atacado en lugar de Bestia. El objetivo puede hacer una nueva tirada de Defensa por Intelecto cada ronda para darse cuenta de su error.</p><p>Como uno de los Cuatro, Bestia puede ver en la oscuridad, recupera 1 punto de salud cada ronda y, si muere, reaparece en 1d10 días en el lugar más cercano que haya sufrido un tiroteo masivo o un acto genocida.</p><p><strong>Interacción:</strong> Bestia parece un amable portador de la verdad, alguien que \"sólo hace preguntas\", pero las personas perspicaces no tardan en darse cuenta de que es un maestro consumado e incansable de la luz de gas, que siempre trabaja para manipular a los demás.</p><p><strong>Uso:</strong> Un francotirador apostado en la cresta intenta abatir a los PJs uno a uno mientras cruzan un puente. Detrás del francotirador hay un hombre vestido de blanco.</p>",
+    "settings": {
+      "general": {
+        "initiativeBonus": 0,
+        "hideArchive": false
+      },
+      "equipment": {
+        "ammo": {
+          "active": false
+        },
+        "attacks": {
+          "active": false
+        },
+        "armor": {
+          "active": false
+        },
+        "cyphers": {
+          "active": false,
+          "label": ""
+        },
+        "artifacts": {
+          "active": false,
+          "label": ""
+        },
+        "oddities": {
+          "active": false,
+          "label": ""
+        },
+        "materials": {
+          "active": false,
+          "label": ""
+        }
+      }
+    }
+  },
+  "prototypeToken": {
+    "name": "Bestia",
+    "displayName": 0,
+    "actorLink": false,
+    "appendNumber": false,
+    "prependAdjective": false,
+    "width": 1,
+    "height": 1,
+    "texture": {
+      "src": "modules/drsc-es-compendio-foundry/img/tokens/outsider_fiend.webp",
+      "anchorX": 0.5,
+      "anchorY": 0.5,
+      "offsetX": 0,
+      "offsetY": 0,
+      "fit": "contain",
+      "scaleX": 1,
+      "scaleY": 1,
+      "rotation": 0,
+      "tint": "#ffffff",
+      "alphaThreshold": 0.75
+    },
+    "hexagonalShape": 0,
+    "lockRotation": false,
+    "rotation": 0,
+    "alpha": 1,
+    "disposition": -1,
+    "displayBars": 0,
+    "bar1": {
+      "attribute": "pools.health"
+    },
+    "bar2": {
+      "attribute": "basic.level"
+    },
+    "light": {
+      "negative": false,
+      "priority": 0,
+      "alpha": 0.5,
+      "angle": 360,
+      "bright": 0,
+      "color": null,
+      "coloration": 1,
+      "dim": 0,
+      "attenuation": 0.5,
+      "luminosity": 0.5,
+      "saturation": 0,
+      "contrast": 0,
+      "shadows": 0,
+      "animation": {
+        "type": null,
+        "speed": 5,
+        "intensity": 5,
+        "reverse": false
+      },
+      "darkness": {
+        "min": 0,
+        "max": 1
+      }
+    },
+    "sight": {
+      "enabled": false,
+      "range": 0,
+      "angle": 360,
+      "visionMode": "basic",
+      "color": null,
+      "attenuation": 0.1,
+      "brightness": 0,
+      "saturation": 0,
+      "contrast": 0
+    },
+    "detectionModes": [],
+    "occludable": {
+      "radius": 0
+    },
+    "ring": {
+      "enabled": false,
+      "colors": {
+        "ring": null,
+        "background": null
+      },
+      "effects": 1,
+      "subject": {
+        "scale": 1,
+        "texture": null
+      }
+    },
+    "flags": {},
+    "randomImg": false
+  },
+  "items": [],
+  "effects": [],
+  "ownership": {
+    "default": 0,
+    "8a7UeBuE2Te4Qbf0": 3
+  },
+  "flags": {},
+  "_stats": {
+    "compendiumSource": null,
+    "duplicateSource": null,
+    "coreVersion": "12.331",
+    "systemId": "cyphersystem",
+    "systemVersion": "3.0.0",
+    "createdTime": 1725191267178,
+    "modifiedTime": 1744886460868,
+    "lastModifiedBy": "8a7UeBuE2Te4Qbf0"
+  },
+  "_id": "6g7dcILcRatYQSh4",
+  "sort": 1200000,
+  "_key": "!actors!6g7dcILcRatYQSh4"
+}

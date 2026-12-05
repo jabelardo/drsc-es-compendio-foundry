@@ -1,0 +1,68 @@
+{
+  "name": "Siempre trasteando",
+  "type": "ability",
+  "img": "systems/cyphersystem/icons/items/ability.svg",
+  "system": {
+    "version": 2,
+    "description": "<p>Si tienes alguna herramienta o material, y llevas menos Cyphers que tu límite, puedes crear un Cypher manifiesto si tienes una hora de tiempo para ello. El nuevo Cypher es aleatorio y siempre 2 niveles más bajo de lo normal (mínimo 1). También es temperamental y frágil. Se llaman Cyphers temperamentales. Si se lo das a otra persona para que lo use, se estropea inmediatamente, quedando inservible. Acción para iniciar; una hora para completar.</p>",
+    "archived": false,
+    "favorite": false,
+    "settings": {
+      "rollButton": {
+        "pool": "Pool",
+        "skill": "Practiced",
+        "assets": "0",
+        "effort1": "0",
+        "effort2": "0",
+        "effort3": "0",
+        "stepModifier": "eased",
+        "additionalSteps": 0,
+        "additionalCost": 0,
+        "damage": 0,
+        "damagePerLOE": 3,
+        "teen": "",
+        "bonus": 0,
+        "macroUuid": "",
+        "macroExecuteAsGM": false
+      },
+      "general": {
+        "sorting": "Ability",
+        "spellTier": "low",
+        "unmaskedForm": "Mask"
+      },
+      "linkedItems": {
+        "ability": "",
+        "attack": "",
+        "skill": ""
+      }
+    },
+    "basic": {
+      "cost": "0",
+      "pool": "Pool"
+    }
+  },
+  "effects": [],
+  "ownership": {
+    "default": 0,
+    "yThCrv1jSfPXOC2U": 3
+  },
+  "flags": {
+    "core": {
+      "sourceId": "Item.iTCrkg4lGWKtQ3AQ"
+    }
+  },
+  "_stats": {
+    "systemId": "cyphersystem",
+    "systemVersion": "2.5.0",
+    "coreVersion": "12.328",
+    "createdTime": 1681929602288,
+    "modifiedTime": 1681934353083,
+    "lastModifiedBy": "yThCrv1jSfPXOC2U",
+    "compendiumSource": "Item.iTCrkg4lGWKtQ3AQ",
+    "duplicateSource": null
+  },
+  "folder": null,
+  "sort": 0,
+  "_id": "IFScf9sus35OaDlO",
+  "_key": "!items!IFScf9sus35OaDlO"
+}

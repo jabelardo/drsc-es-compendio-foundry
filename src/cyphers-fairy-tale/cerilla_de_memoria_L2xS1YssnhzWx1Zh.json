@@ -1,0 +1,44 @@
+{
+  "name": "Cerilla de memoria",
+  "type": "cypher",
+  "img": "systems/cyphersystem/icons/items/cypher.svg",
+  "system": {
+    "version": 2,
+    "description": "<p><strong>Nivel:</strong> 1d6</p><p><strong>Aspecto:</strong> Caja de cerillas con una cerilla dentro</p><p><strong>Efecto:</strong> Encender la cerilla hace que todos los que estén cerca vean una visión que les reconforta. Los que observan la visión en la llama durante una ronda se sienten rejuvenecidos y reconfortados. Cualquiera que haga una tirada de recuperación en los diez minutos siguientes gana +3 a la tirada. Después de eso, cualquiera que haya visto la visión pero no haya hecho una tirada de recuperación recibe 3 puntos de daño de Intelecto (ignora Armadura).</p>",
+    "archived": false,
+    "favorite": false,
+    "basic": {
+      "level": "1d6",
+      "type": [
+        2,
+        1
+      ],
+      "identified": true
+    },
+    "settings": {
+      "general": {
+        "nameUnidentified": ""
+      }
+    }
+  },
+  "effects": [],
+  "flags": {},
+  "_stats": {
+    "systemId": "cyphersystem",
+    "systemVersion": "3.0.0",
+    "coreVersion": "12.330",
+    "createdTime": 1685278673710,
+    "modifiedTime": 1723474150866,
+    "lastModifiedBy": "8a7UeBuE2Te4Qbf0",
+    "compendiumSource": null,
+    "duplicateSource": null
+  },
+  "_id": "L2xS1YssnhzWx1Zh",
+  "folder": null,
+  "sort": 0,
+  "ownership": {
+    "default": 0,
+    "yThCrv1jSfPXOC2U": 3
+  },
+  "_key": "!items!L2xS1YssnhzWx1Zh"
+}

@@ -1,0 +1,169 @@
+{
+  "name": "Caballero hueco",
+  "type": "npc",
+  "img": "modules/drsc-es-compendio-foundry/img/tokens/construct_magical.webp",
+  "system": {
+    "version": 4,
+    "basic": {
+      "level": 4
+    },
+    "pools": {
+      "health": {
+        "value": 12,
+        "max": 12
+      }
+    },
+    "combat": {
+      "damage": 5,
+      "armor": 3
+    },
+    "description": "",
+    "notes": "<p>En los castillos encantados y entre los ejércitos reunidos por quienes tienen poder sobre la vida y la muerte, a veces caminan caballeros huecos. Estos trajes de armadura animados se mueven como personas vivas, y muchos de los que se encuentran con estos temibles aparecidos los confunden con enemigos vivos sólo para darse cuenta horrorizados de que no hay nada en su interior, excepto el recuerdo del guerrero que una vez vistió el traje. Nacidos de la unión del espíritu de un guerrero muerto a su panoplia, los caballeros huecos se comportan de forma muy similar a como lo hicieron en vida: disciplinados, leales y preparados para la batalla. Vestidos de pies a cabeza con armadura de placas, con escudos abollados atados a sus brazos y espadas oxidadas sujetas a manoplas, los caballeros están listos para enfrentarse a cualquier enemigo, sin importarles el peligro, impulsados a servir al nigromante que los creó. Los caballeros huecos pueden cabalgar a lomos de corceles esqueléticos y blandir lanzas.</p><p><strong>Motivación:</strong> Obediencia a su amo</p><p><strong>Entorno:</strong> Cualquier lugar</p><p><strong>Salud:</strong> 12</p><p><strong>Daño que inflige:</strong> 5 puntos</p><p><strong>Armadura:</strong> 3</p><p><strong>Movimiento:</strong> Corto; largo montado en un corcel esquelético</p><blockquote><p><strong>Corcel esquelético:</strong> nivel 4</p></blockquote><p><strong>Ajustes:</strong> Nivel 10 para resistir miedo e intimidación</p><p><strong>Combate:</strong> Un caballero hueco suele luchar con una espada o una maza.</p><p>Cuando está montado en un corcel, un caballero hueco carga contra sus enemigos siempre que puede. Como acción, su corcel se mueve una corta distancia, y el caballero hueco puede realizar un único ataque en cualquier momento durante este movimiento. Al atacar de este modo, el caballero inflige 7 puntos de daño.</p><p>Un caballero hueco no tiene miedo y lucha hasta que es destruido o se le ordena retirarse. La magia que anima su armadura tarda en desvanecerse, por lo que los componentes de la armadura pueden seguir moviéndose y sacudiéndose incluso después de que el caballero haya caído. Normalmente, cuando es derrotado, la armadura se deshace y de sus restos salen volutas de humo gris.</p><p><strong>Interacción:</strong> Los caballeros huecos no pueden hablar. Obedecen las órdenes que les dan sus creadores.</p><p><strong>Uso:</strong> El nigromante u otro mago que ata el espíritu a la armadura también imbuye a la armadura con órdenes específicas, tareas que el caballero debe llevar a cabo hasta que sea destruido. Algunos caballeros montan guardia en ciudadelas o mansiones, vigilando hasta que su armadura finalmente se deshace. Otros son más activos y pueden funcionar como el núcleo del ejército de un mago oscuro.</p><blockquote><p><strong>Intromisión del DJ:</strong> Cuando un caballero hueco es destruido, una manopla vuela hacia arriba, agarra a un personaje y no lo suelta. Se requiere una tarea de Vigor de dificultad 7 para soltarlo.</p></blockquote>",
+    "settings": {
+      "general": {
+        "initiativeBonus": 0,
+        "hideArchive": false
+      },
+      "equipment": {
+        "ammo": {
+          "active": false
+        },
+        "attacks": {
+          "active": false
+        },
+        "armor": {
+          "active": false
+        },
+        "cyphers": {
+          "active": false,
+          "label": ""
+        },
+        "artifacts": {
+          "active": false,
+          "label": ""
+        },
+        "oddities": {
+          "active": false,
+          "label": ""
+        },
+        "materials": {
+          "active": false,
+          "label": ""
+        }
+      }
+    }
+  },
+  "prototypeToken": {
+    "name": "Caballero hueco",
+    "displayName": 50,
+    "actorLink": false,
+    "texture": {
+      "src": "modules/drsc-es-compendio-foundry/img/tokens/construct_magical.webp",
+      "scaleX": 1,
+      "scaleY": 1,
+      "offsetX": 0,
+      "offsetY": 0,
+      "rotation": 0,
+      "tint": "#ffffff",
+      "anchorX": 0.5,
+      "anchorY": 0.5,
+      "fit": "contain",
+      "alphaThreshold": 0.75
+    },
+    "width": 1,
+    "height": 1,
+    "lockRotation": false,
+    "rotation": 0,
+    "alpha": 1,
+    "disposition": -1,
+    "displayBars": 20,
+    "bar1": {
+      "attribute": "pools.health"
+    },
+    "bar2": {
+      "attribute": "basic.level"
+    },
+    "light": {
+      "alpha": 0.5,
+      "angle": 360,
+      "bright": 0,
+      "color": null,
+      "coloration": 1,
+      "dim": 0,
+      "attenuation": 0.5,
+      "luminosity": 0.5,
+      "saturation": 0,
+      "contrast": 0,
+      "shadows": 0,
+      "animation": {
+        "type": null,
+        "speed": 5,
+        "intensity": 5,
+        "reverse": false
+      },
+      "darkness": {
+        "min": 0,
+        "max": 1
+      },
+      "negative": false,
+      "priority": 0
+    },
+    "sight": {
+      "enabled": false,
+      "range": 0,
+      "angle": 360,
+      "visionMode": "basic",
+      "color": null,
+      "attenuation": 0.1,
+      "brightness": 0,
+      "saturation": 0,
+      "contrast": 0
+    },
+    "detectionModes": [],
+    "flags": {},
+    "randomImg": false,
+    "appendNumber": false,
+    "prependAdjective": false,
+    "hexagonalShape": 0,
+    "occludable": {
+      "radius": 0
+    },
+    "ring": {
+      "enabled": false,
+      "colors": {
+        "ring": null,
+        "background": null
+      },
+      "effects": 1,
+      "subject": {
+        "scale": 1,
+        "texture": null
+      }
+    }
+  },
+  "items": [],
+  "effects": [],
+  "ownership": {
+    "default": 0,
+    "yThCrv1jSfPXOC2U": 3
+  },
+  "flags": {
+    "core": {
+      "sourceId": "Actor.C2gU0nPdsUUPfjkf"
+    }
+  },
+  "_stats": {
+    "systemId": "cyphersystem",
+    "systemVersion": "2.11.1",
+    "coreVersion": "12.331",
+    "createdTime": 1676279784036,
+    "modifiedTime": 1744887644572,
+    "lastModifiedBy": "8a7UeBuE2Te4Qbf0",
+    "compendiumSource": "Actor.C2gU0nPdsUUPfjkf",
+    "duplicateSource": null
+  },
+  "folder": null,
+  "sort": 4000000,
+  "_id": "5mcFf43wou6sSsLx",
+  "_key": "!actors!5mcFf43wou6sSsLx"
+}

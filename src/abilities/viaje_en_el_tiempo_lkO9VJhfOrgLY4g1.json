@@ -1,0 +1,63 @@
+{
+  "_id": "lkO9VJhfOrgLY4g1",
+  "name": "Viaje en el tiempo",
+  "type": "ability",
+  "img": "systems/cyphersystem/icons/items/ability.svg",
+  "effects": [],
+  "folder": null,
+  "sort": 0,
+  "flags": {
+    "core": {
+      "sourceId": "Compendium.drsc-es-compendio-foundry.abilities.lkO9VJhfOrgLY4g1"
+    }
+  },
+  "system": {
+    "version": 2,
+    "description": "<p>Tú y hasta tres personajes voluntarios que elijas dentro del alcance inmediato viajan a un punto en el tiempo que especifiques cuando uses esta capacidad. El punto en el tiempo debe estar a menos de diez años del presente. Por cada nivel de Esfuerzo aplicado, puedes viajar diez años más o llevar tres criaturas más contigo. Cuando aparezcas en el nuevo momento temporal, lo harás en la misma posición en la que estabas cuando usaste esta capacidad. Al llegar a tu destino temporal, tú y los demás viajeros del tiempo quedan aturdidos durante un minuto. Para volver a tu momento original, debes usar esta capacidad de nuevo. Acción.</p>",
+    "archived": false,
+    "favorite": false,
+    "settings": {
+      "rollButton": {
+        "pool": "Pool",
+        "skill": "Practiced",
+        "assets": 0,
+        "effort1": 0,
+        "effort2": 0,
+        "effort3": 0,
+        "stepModifier": "eased",
+        "additionalSteps": 0,
+        "additionalCost": 0,
+        "damage": 0,
+        "damagePerLOE": 3,
+        "teen": "",
+        "bonus": 0,
+        "macroUuid": "",
+        "macroExecuteAsGM": false
+      },
+      "general": {
+        "sorting": "Ability",
+        "spellTier": "low",
+        "unmaskedForm": "Mask"
+      }
+    },
+    "basic": {
+      "cost": "10+",
+      "pool": "Intellect"
+    }
+  },
+  "ownership": {
+    "default": 0,
+    "k2TkElLx959B0lm5": 3
+  },
+  "_stats": {
+    "systemId": "cyphersystem",
+    "systemVersion": "2.0.0-a1",
+    "coreVersion": "12.328",
+    "createdTime": null,
+    "modifiedTime": 1664959725432,
+    "lastModifiedBy": "rLeavHPrdkq6xjNt",
+    "compendiumSource": "Compendium.drsc-es-compendio-foundry.abilities.lkO9VJhfOrgLY4g1",
+    "duplicateSource": null
+  },
+  "_key": "!items!lkO9VJhfOrgLY4g1"
+}

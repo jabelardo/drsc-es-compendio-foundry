@@ -1,0 +1,44 @@
+{
+  "name": "Rosa de rojo",
+  "type": "cypher",
+  "img": "systems/cyphersystem/icons/items/cypher.svg",
+  "system": {
+    "version": 2,
+    "description": "<p><strong>Nivel:</strong> 1d6 + 1</p><p><strong>Aspecto:</strong> Gran y hermosa rosa carmesí en plena floración.</p><p><strong>Efecto:</strong> Al pinchar un dedo en las espinas de la rosa, el usuario sangra una única gota de sangre. Al lanzarla al aire, la sangre se convierte en un gran pájaro rojo que vuela hacia un objetivo elegido hasta una gran distancia. Cuando llega, estalla en un radio inmediato, infligiendo un daño de Intelecto igual al nivel del Cypher. El estallido engendra 1d6 pájaros adicionales; en la siguiente ronda, cada uno vuela a un punto aleatorio a corto alcance y explota en un radio inmediato, infligiendo un daño igual al nivel del Cypher.</p>",
+    "archived": false,
+    "favorite": false,
+    "basic": {
+      "level": "1d6+1",
+      "type": [
+        2,
+        1
+      ],
+      "identified": true
+    },
+    "settings": {
+      "general": {
+        "nameUnidentified": ""
+      }
+    }
+  },
+  "effects": [],
+  "flags": {},
+  "_stats": {
+    "systemId": "cyphersystem",
+    "systemVersion": "3.0.0",
+    "coreVersion": "12.330",
+    "createdTime": 1685280127472,
+    "modifiedTime": 1723474151091,
+    "lastModifiedBy": "8a7UeBuE2Te4Qbf0",
+    "compendiumSource": null,
+    "duplicateSource": null
+  },
+  "_id": "PUnED0AHZWQDisux",
+  "folder": null,
+  "sort": 0,
+  "ownership": {
+    "default": 0,
+    "yThCrv1jSfPXOC2U": 3
+  },
+  "_key": "!items!PUnED0AHZWQDisux"
+}

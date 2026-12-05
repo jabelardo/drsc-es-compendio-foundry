@@ -1,0 +1,172 @@
+{
+  "_id": "17FhJIqwNpdkCE3Q",
+  "name": "Detective",
+  "type": "npc",
+  "img": "modules/drsc-es-compendio-foundry/img/tokens/humanoid_mundane.webp",
+  "items": [],
+  "effects": [],
+  "folder": null,
+  "sort": 100000,
+  "flags": {},
+  "system": {
+    "version": 4,
+    "basic": {
+      "level": 3
+    },
+    "pools": {
+      "health": {
+        "value": 12,
+        "max": 12
+      }
+    },
+    "combat": {
+      "damage": 4,
+      "armor": 0
+    },
+    "description": "",
+    "notes": "<p>Los detectives suelen ser veteranos de su organización (como la policía, la guardia urbana, los alguaciles, el comando espacial, etc.) con una amplia experiencia. Algunos detectives son detectives autónomos cuya asombrosa habilidad para ver la verdad proviene de un entrenamiento personal combinado con un talento subyacente para notar pistas que otros pasan por alto.</p><p><strong>Motivación:</strong> Resolver el crimen</p><p><strong>Salud:</strong> 12</p><p><strong>Daño que inflige:</strong> 4 puntos</p><p><strong>Movimiento:</strong> Corto</p><p><strong>Ajustes:</strong> Nivel 6 para tareas relacionadas con percepción, intuición, iniciativa y detectar falsedades</p><p><strong>Combate:</strong> Los detectives prefieren burlar a sus enemigos en lugar de enfrentarse directamente a ellos. Incluso así, la mayoría de los conflictos ocurren en un lugar y momento a elección del detective, preferiblemente en presencia de sus aliados. Un detective puede deducir las debilidades de sus enemigos (si las hay) y explotarlas en el combate.</p><p><strong>Interacción:</strong> Algunos detectives son unos insufribles sabelotodo. Otros han aprendido que la humildad es también una herramienta útil para obtener respuestas de la gente.</p><p><strong>Uso:</strong> Para los PJs, los detectives pueden ser obstáculos (un detective les sigue la pista), aliados (un detective les ayuda a reunir pistas), o ambas cosas, pero los detectives rara vez son una forma de que los personajes se desprendan de la responsabilidad de realizar una tarea difícil.</p><p><strong>Botín:</strong> Aparte de sus armas, la mayoría de los detectives tienen moneda equivalente a un objeto muy caro y un Cypher.</p><blockquote><p><strong>Intromisión del DJ:</strong> El detective intuye el próximo ataque del personaje y se mueve perfectamente para que un aliado del personaje reciba el ataque en su lugar.</p></blockquote>",
+    "settings": {
+      "general": {
+        "initiativeBonus": 0,
+        "hideArchive": false
+      },
+      "equipment": {
+        "ammo": {
+          "active": false
+        },
+        "attacks": {
+          "active": false
+        },
+        "armor": {
+          "active": false
+        },
+        "cyphers": {
+          "active": false,
+          "label": ""
+        },
+        "artifacts": {
+          "active": false,
+          "label": ""
+        },
+        "oddities": {
+          "active": false,
+          "label": ""
+        },
+        "materials": {
+          "active": false,
+          "label": ""
+        }
+      },
+      "skills": {},
+      "abilities": {}
+    },
+    "teen": {
+      "pools": {},
+      "basic": {},
+      "settings": {}
+    }
+  },
+  "ownership": {
+    "default": 0,
+    "N1n5f3sdQOJFmoJe": 3
+  },
+  "prototypeToken": {
+    "name": "Detective",
+    "displayName": 50,
+    "actorLink": false,
+    "width": 1,
+    "height": 1,
+    "lockRotation": false,
+    "rotation": 0,
+    "alpha": 1,
+    "light": {
+      "alpha": 0.5,
+      "angle": 360,
+      "bright": 0,
+      "coloration": 1,
+      "dim": 0,
+      "luminosity": 0.5,
+      "saturation": 0,
+      "contrast": 0,
+      "shadows": 0,
+      "animation": {
+        "speed": 5,
+        "intensity": 5,
+        "reverse": false,
+        "type": null
+      },
+      "darkness": {
+        "min": 0,
+        "max": 1
+      },
+      "attenuation": 0.5,
+      "color": null,
+      "negative": false,
+      "priority": 0
+    },
+    "disposition": -1,
+    "displayBars": 40,
+    "bar1": {
+      "attribute": "pools.health"
+    },
+    "bar2": {
+      "attribute": "basic.level"
+    },
+    "flags": {},
+    "randomImg": false,
+    "texture": {
+      "src": "modules/drsc-es-compendio-foundry/img/tokens/humanoid_mundane.webp",
+      "scaleX": 1,
+      "scaleY": 1,
+      "offsetX": 0,
+      "offsetY": 0,
+      "rotation": 0,
+      "tint": "#ffffff",
+      "anchorX": 0.5,
+      "anchorY": 0.5,
+      "fit": "contain",
+      "alphaThreshold": 0.75
+    },
+    "sight": {
+      "angle": 360,
+      "enabled": false,
+      "range": 0,
+      "brightness": 1,
+      "visionMode": "basic",
+      "color": null,
+      "attenuation": 0.1,
+      "saturation": 0,
+      "contrast": 0
+    },
+    "detectionModes": [],
+    "appendNumber": false,
+    "prependAdjective": false,
+    "hexagonalShape": 0,
+    "occludable": {
+      "radius": 0
+    },
+    "ring": {
+      "enabled": false,
+      "colors": {
+        "ring": null,
+        "background": null
+      },
+      "effects": 1,
+      "subject": {
+        "scale": 1,
+        "texture": null
+      }
+    }
+  },
+  "_stats": {
+    "systemId": "cyphersystem",
+    "systemVersion": "2.11.1",
+    "coreVersion": "12.331",
+    "createdTime": null,
+    "modifiedTime": 1744894565020,
+    "lastModifiedBy": "8a7UeBuE2Te4Qbf0",
+    "compendiumSource": null,
+    "duplicateSource": null
+  },
+  "_key": "!actors!17FhJIqwNpdkCE3Q"
+}

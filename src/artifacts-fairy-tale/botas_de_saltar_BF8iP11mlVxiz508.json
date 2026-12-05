@@ -1,0 +1,41 @@
+{
+  "name": "Botas de saltar",
+  "type": "artifact",
+  "img": "systems/cyphersystem/icons/items/artifact.svg",
+  "system": {
+    "version": 2,
+    "description": "<p><strong>Nivel:</strong> 1d6 + 1</p><p><strong>Aspecto</strong>: Botas de cuero y oro bellamente confeccionadas que se ajustan a la perfección al portador</p><p><strong>Efecto:</strong> Las botas son un recurso para saltar y correr (facilitan una de estas habilidades en dos grados si el artefacto es de nivel 6 o superior).</p><p><strong>Agotamiento:</strong> -</p>",
+    "archived": false,
+    "favorite": false,
+    "basic": {
+      "level": "1d6+1",
+      "depletion": "—",
+      "identified": true
+    },
+    "settings": {
+      "general": {
+        "nameUnidentified": ""
+      }
+    }
+  },
+  "effects": [],
+  "flags": {},
+  "_stats": {
+    "systemId": "cyphersystem",
+    "systemVersion": "2.6.0",
+    "coreVersion": "12.328",
+    "createdTime": 1685298488593,
+    "modifiedTime": 1685302332333,
+    "lastModifiedBy": "yThCrv1jSfPXOC2U",
+    "compendiumSource": null,
+    "duplicateSource": null
+  },
+  "_id": "BF8iP11mlVxiz508",
+  "folder": null,
+  "sort": 0,
+  "ownership": {
+    "default": 0,
+    "yThCrv1jSfPXOC2U": 3
+  },
+  "_key": "!items!BF8iP11mlVxiz508"
+}

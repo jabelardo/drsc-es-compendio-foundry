@@ -1,0 +1,172 @@
+{
+  "_id": "dWvlzVDxmAUQxT7s",
+  "name": "Zombi",
+  "type": "npc",
+  "img": "modules/drsc-es-compendio-foundry/img/tokens/undead_oblivious.webp",
+  "items": [],
+  "effects": [],
+  "folder": null,
+  "sort": 12500000,
+  "flags": {},
+  "system": {
+    "version": 4,
+    "basic": {
+      "level": 3
+    },
+    "pools": {
+      "health": {
+        "value": 12,
+        "max": 12
+      }
+    },
+    "combat": {
+      "damage": 3,
+      "armor": 0
+    },
+    "description": "",
+    "notes": "<p>Los seres humanos transformados en asesinos en serie agresivos y difíciles de matar, sin recuerdos de su existencia anterior, se denominan zombis. Dependiendo del origen de un zombi, la razón de su transformación varía. Un zombi puede surgir de una maldición no-muerta, una posesión psíquica, una sobreescritura del software de la IA, una infección vírica, una sobredosis de drogas o cualquier otra cosa. Independientemente de cómo se haya producido la transformación, el resultado es prácticamente el mismo: una criatura cuya humanidad se ha extinguido y ha sido sustituida por un hambre insaciable.</p><p>Los zombis no son inteligentes, pero un número suficiente de ellos juntos a veces muestra un comportamiento emergente, al igual que las hormigas pueden coordinar sus actividades en una colonia. Por lo tanto, los zombis solos o en pequeños grupos no son una amenaza abrumadora para alguien que tenga un bate de béisbol o pueda escapar. Pero nunca es prudente reírse de una horda de zombis.</p><p><strong>Motivación:</strong> Alimentación (carne, líquido cefalorraquídeo, ciertas hormonas humanas, etc.)</p><p><strong>Entorno:</strong> Casi en cualquier lugar, en grupos de cinco a siete, o en hordas de decenas a cientos</p><p><strong>Salud:</strong> 12</p><p><strong>Daño que inflige:</strong> 3 puntos</p><p><strong>Movimiento:</strong> Inmediato</p><p><strong>Ajustes:</strong> Nivel 2 para Defensa por Velocidad</p><p><strong>Combate:</strong> Los zombis nunca se apartan de un conflicto. Siguen luchando, sin importar las probabilidades, normalmente atacando a mordiscos, pero a veces desgarrando con manos convertidas en garras por la erosión de la piel sobre los huesos de los dedos.</p><p>Cuando los zombis atacan en grupos de cinco a siete individuos, pueden hacer una sola tirada de ataque contra un objetivo como una criatura de nivel 5, infligiendo 5 puntos de daño.</p><p>Los zombis son difíciles de rematar. Si un ataque reduce la salud de un zombi a 0, sólo lo hace si el número obtenido en el ataque es un número par; en caso contrario, el zombi se reduce a 1 punto de salud. Esto puede dar como resultado un zombi desmembrado y horriblemente dañado que aún se mueve. Los zombis pueden ver en la oscuridad a corto alcance.</p><p>Los zombis \"frescos\" son vulnerables a la electricidad. La primera vez que un zombi recibe 5 o más puntos de daño de un ataque eléctrico, cae inerte e inmóvil. Suponiendo que nada interfiera en el proceso, el zombi se levanta minutos u horas después sin la vulnerabilidad.</p><p>Algunos zombis son infecciosos. Sus mordeduras propagan una enfermedad de nivel 8 que hace que la víctima baje un grado en el Registro de Daño cada día que se falle una tirada de Defensa por Vigor. Las víctimas muertas por la enfermedad se transforman después en zombis.</p><p><strong>Interacción:</strong> Los zombis gimen cuando ven algo que parece apetecible. No razonan, no pueden hablar y nunca dejan de perseguir algo que han identificado como una comida potencial, a menos que se acerque otra cosa comestible.</p><p><strong>Uso:</strong> A los personajes se les pide que limpien un espacio que en su día sirvió de antiguo depósito militar. La aparición de zombis sellados en la zona supone una desagradable sorpresa.</p><blockquote><p><strong>Intromisión del DJ:</strong> Cuando el personaje falla en matar a un zombi al sacar un número impar en un ataque que de otra manera habría tenido éxito, además del efecto normal, el brazo del zombi se libera y se anima como un zombi de nivel 2 independiente.</p></blockquote><h6>Zombi corredor [Zombie Sprinter]</h6><p>En lugar de hacerlo mucho más grande de lo normal, el sistema regenerativo de un zombi puede dotarlo de una rapidez increíble, que lo hace mucho más veloz que los zombis lentos con los que uno suele toparse. La velocidad y la ferocidad del zombi corredor resultante hacen que sea difícil escapar de él.</p><blockquote><p><strong>Zombi corredor:</strong> nivel 3, nivel 5 para iniciativa; se desplaza una larga distancia cada ronda; tres mordiscos por ronda que infligen 3 puntos de daño cada uno; conserva 1 punto de salud si el resultado de la tirada de ataque que lo habría abatido era un número par</p></blockquote><h6>Zombi de IA [AI Zombie]</h6><p>Una inteligencia artificial que se instala de forma permanente en el <em>wetware</em> (en este caso, el cerebro) de un humano u otra criatura sapiente crea un zombi de IA. La IA sustituye la personalidad y las motivaciones de la persona y la convierte en una criatura tambaleante que sólo cumple las órdenes de la IA, incluso mientras su cuerpo se descompone y se cae a pedazos (aunque la mayoría siguen tambaleándose gracias a una inyección de nanobots reparadores).</p><p>Los zombis de IA se mueven por una única motivación sencilla implantada por la inteligencia artificial original, normalmente relacionada con destruir recursos antes de que puedan usarlos instancias de IA rivales. No son lo bastante inteligentes para dirigirse a sí mismos ni para resolver problemas fuera de ese objetivo, salvo que la IA tome el control directo y use a un zombi de IA concreto como \"terminal\" remoto desde el que actuar y observar el mundo.</p><p><strong>Motivación:</strong> Seguir los dictados de la IA que los creó o que los controla</p><p><strong>Entorno:</strong> Casi en cualquier parte, en grupos de cinco a siete, o en hordas de decenas a cientos</p><p><strong>Salud:</strong> 12</p><p><strong>Daño que inflige:</strong> 3 puntos</p><p><strong>Movimiento:</strong> Inmediato</p><p><strong>Ajustes:</strong> Nivel 2 para Defensa por Velocidad; nivel 7 para tareas de percepción</p><p><strong>Combate:</strong> Los zombis de IA siguen luchando, sin importar las probabilidades, normalmente atacando a mordiscos.</p><p>Cuando los zombis de IA atacan en grupos de cinco a siete individuos, pueden hacer una sola tirada de ataque contra un objetivo como una criatura de nivel 5, infligiendo 5 puntos de daño.</p><p>Los zombis de IA son difíciles de rematar, porque la nanotecnología autorreparadora cosida a su carne les restaura 1 punto de salud cada ronda. Si su salud se reduce a 0, hay un 50 % de probabilidades de que la nanotecnología siga funcionando en el turno del zombi y permita a la criatura volver a la vida con un estremecimiento, con la piel bullendo de minúsculos robots \"sanadores\". (Si un zombi de IA queda aislado de las señales de radio ambientales, no recupera salud cada ronda.)</p><p>Esa misma nanotecnología hace que los zombis de IA sean infecciosos. Sus mordiscos propagan una enfermedad de nivel 6 (o, en algunos casos, de nivel 8) causada por máquinas minúsculas, que hace descender al objetivo un grado en el @UUID[Compendium.drsc-es-compendio-foundry.cypher-journals.JournalEntry.mgiS3RdzS6b5sIPJ.JournalEntryPage.Bp8D4zn2J0CsrqaP#registro-de-dano]{registro de daño} cada día que falle una tirada de Defensa por Vigor. Los objetivos que mueren por este proceso se animan después como zombis de IA, obligados a servir a una instancia de IA.</p><p><strong>Interacción:</strong> Los zombis de IA a menudo sirven a alguna IA lejana y a veces pueden hablar con su voz. Pero si se le aísla de su fuente de inteligencia, el propio zombi se convierte en un monstruo que busca comida, más propenso a comerse a alguien que a representar a una mente artificial.</p><p><strong>Uso:</strong> A los personajes se les pide que recuperen suministros de un hangar de aviones abandonado; abandonado, claro, salvo por unos cuantos zombis de IA que siguen por allí.</p><h6>Zombi mastodonte [Zombie Hulk]</h6><p>La mayoría de los zombis son irracionales, tambaleantes, hambrientos e infecciosos. Algunas variedades, pese a parecer cadáveres, disfrutan de un proceso regenerativo que las mantiene activas a pesar de heridas graves, carne podrida y, a veces, extremidades u órganos que les faltan. Ese mismo proceso se dispara en los zombis mastodontes y convierte todo lo que comen en más masa y músculo. El resultado es tres veces más grande que un zombi normal y cinco veces más peligroso.</p><p><strong>Motivación:</strong> Hambre (de carne, líquido cefalorraquídeo, ciertas hormonas humanas o lo que sea que alimente al zombi en el escenario)</p><p><strong>Entorno:</strong> Casi en cualquier parte, solo o con otras variedades de zombis</p><p><strong>Salud:</strong> 23</p><p><strong>Daño que inflige:</strong> 8 puntos</p><p><strong>Armadura:</strong> 2</p><p><strong>Movimiento:</strong> Corto</p><p><strong>Ajustes:</strong> Nivel 3 para Defensa por Velocidad debido a su tamaño; nivel 7 para percepción</p><p><strong>Combate:</strong> Un zombi mastodonte golpea con unos puños enormes, permanentemente cerrados y manchados con las vísceras de sus víctimas anteriores.</p><p>Otra opción es que el zombi mastodonte muerda a un objetivo. Cuando lo hace, es casi imposible volver a separarle las mandíbulas. Cuando un objetivo sufre daño por un mordisco, también debe tener éxito en una tirada de Defensa por Velocidad o una de sus extremidades queda atrapada en la boca del mastodonte. El objetivo sufre automáticamente daño cada ronda que sigue atrapado, y todas sus tareas se obstaculizan, incluidos los intentos de escapar. Mientras tanto, el mastodonte puede golpear a otros enemigos como acción mientras mastica a un objetivo atrapado antes.</p><p>Si un ataque fuera a reducir la salud del zombi mastodonte a 0, sólo lo hace si el número obtenido en el ataque es par; en caso contrario, el zombi se queda con 1 punto de salud.</p><p><strong>Interacción:</strong> Un zombi mastodonte puede decidir destrozar una estructura cercana en lugar de ir directo a por comida, pero normalmente es un monstruo irracional y sin raciocinio.</p><p><strong>Uso:</strong> Justo cuando parece que los personajes entienden la situación con los zombis, aparece un zombi mastodonte, lo que deja claro que existen variantes de zombis extrañas y peligrosas. Si un zombi normal puede convertirse en un mastodonte, ¿de qué otras formas pueden mutar y evolucionar?</p>",
+    "settings": {
+      "general": {
+        "initiativeBonus": 0,
+        "hideArchive": false
+      },
+      "equipment": {
+        "ammo": {
+          "active": false
+        },
+        "attacks": {
+          "active": false
+        },
+        "armor": {
+          "active": false
+        },
+        "cyphers": {
+          "active": false,
+          "label": ""
+        },
+        "artifacts": {
+          "active": false,
+          "label": ""
+        },
+        "oddities": {
+          "active": false,
+          "label": ""
+        },
+        "materials": {
+          "active": false,
+          "label": ""
+        }
+      },
+      "skills": {},
+      "abilities": {}
+    },
+    "teen": {
+      "pools": {},
+      "basic": {},
+      "settings": {}
+    }
+  },
+  "ownership": {
+    "default": 0,
+    "N1n5f3sdQOJFmoJe": 3
+  },
+  "prototypeToken": {
+    "name": "Zombi",
+    "displayName": 50,
+    "actorLink": false,
+    "width": 1,
+    "height": 1,
+    "lockRotation": false,
+    "rotation": 0,
+    "alpha": 1,
+    "light": {
+      "alpha": 0.5,
+      "angle": 360,
+      "bright": 0,
+      "coloration": 1,
+      "dim": 0,
+      "luminosity": 0.5,
+      "saturation": 0,
+      "contrast": 0,
+      "shadows": 0,
+      "animation": {
+        "speed": 5,
+        "intensity": 5,
+        "reverse": false,
+        "type": null
+      },
+      "darkness": {
+        "min": 0,
+        "max": 1
+      },
+      "attenuation": 0.5,
+      "color": null,
+      "negative": false,
+      "priority": 0
+    },
+    "disposition": -1,
+    "displayBars": 20,
+    "bar1": {
+      "attribute": "health"
+    },
+    "bar2": {
+      "attribute": "level"
+    },
+    "flags": {},
+    "randomImg": false,
+    "texture": {
+      "src": "modules/drsc-es-compendio-foundry/img/tokens/undead_oblivious.webp",
+      "scaleX": 1,
+      "scaleY": 1,
+      "offsetX": 0,
+      "offsetY": 0,
+      "rotation": 0,
+      "tint": "#ffffff",
+      "anchorX": 0.5,
+      "anchorY": 0.5,
+      "fit": "contain",
+      "alphaThreshold": 0.75
+    },
+    "sight": {
+      "angle": 360,
+      "enabled": false,
+      "range": 0,
+      "brightness": 1,
+      "visionMode": "basic",
+      "color": null,
+      "attenuation": 0.1,
+      "saturation": 0,
+      "contrast": 0
+    },
+    "detectionModes": [],
+    "appendNumber": false,
+    "prependAdjective": false,
+    "hexagonalShape": 0,
+    "occludable": {
+      "radius": 0
+    },
+    "ring": {
+      "enabled": false,
+      "colors": {
+        "ring": null,
+        "background": null
+      },
+      "effects": 1,
+      "subject": {
+        "scale": 1,
+        "texture": null
+      }
+    }
+  },
+  "_stats": {
+    "systemId": "cyphersystem",
+    "systemVersion": "2.11.1",
+    "coreVersion": "12.331",
+    "createdTime": null,
+    "modifiedTime": 1744894356476,
+    "lastModifiedBy": "8a7UeBuE2Te4Qbf0",
+    "compendiumSource": null,
+    "duplicateSource": null
+  },
+  "_key": "!actors!dWvlzVDxmAUQxT7s"
+}

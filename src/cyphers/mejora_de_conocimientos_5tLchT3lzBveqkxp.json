@@ -1,0 +1,59 @@
+{
+  "name": "Mejora de conocimientos",
+  "type": "cypher",
+  "img": "systems/cyphersystem/icons/items/cypher.svg",
+  "effects": [],
+  "folder": null,
+  "sort": 0,
+  "flags": {},
+  "_id": "5tLchT3lzBveqkxp",
+  "system": {
+    "version": 2,
+    "description": "<p><strong>Nivel:</strong> 1d6</p><p><strong>Efecto:</strong> Durante el día siguiente, el personaje tiene competencia en una habilidad predeterminada (o dos habilidades si el Cypher es de nivel 5 o superior). La habilidad puede ser cualquier cosa (incluyendo algo específico para el funcionamiento de un dispositivo en particular), o tira un d100 para elegir una habilidad común.</p><blockquote><p>Es fácil hacerse adicto al estímulo rápido por competencia que producen los Cyphers de mejora del conocimiento. Los personajes que dependen de ellos con demasiada frecuencia pueden encontrarse en desventaja cuando el efecto se agota, lo que supone una gran oportunidad para una intromisión del DJ.</p></blockquote><table><thead></thead><tbody><tr><td>01-10</td><td>Ataques melé</td></tr><tr><td>11-20</td><td>Ataques a distancia</td></tr><tr><td>21-40</td><td>Un tipo de conocimiento académico o esotérico (biología, historia, magia, etc.)</td></tr><tr><td>41-50</td><td>Reparación (a veces específica para un dispositivo)</td></tr><tr><td>51-60</td><td>Fabricación (normalmente específica para una cosa)</td></tr><tr><td>61-70</td><td>Persuasión</td></tr><tr><td>71-75</td><td>Curación</td></tr><tr><td>76-80</td><td>Defensa por Velocidad</td></tr><tr><td>81-85</td><td>Defensa por Intelecto</td></tr><tr><td>86-90</td><td>Nadar</td></tr><tr><td>91-95</td><td>Montar</td></tr><tr><td>96-00</td><td>Escabullirse</td></tr></tbody></table>",
+    "archived": false,
+    "favorite": false,
+    "basic": {
+      "level": "1d6",
+      "type": [
+        1,
+        0
+      ],
+      "identified": true
+    },
+    "settings": {
+      "general": {
+        "nameUnidentified": ""
+      }
+    },
+    "rollButton": {
+      "pool": "Pool",
+      "skill": "Practiced",
+      "assets": 0,
+      "effort1": 0,
+      "effort2": 0,
+      "effort3": 0,
+      "stepModifier": "eased",
+      "additionalSteps": 0,
+      "additionalCost": 0,
+      "damage": 0,
+      "damagePerLOE": 3,
+      "teen": "",
+      "bonus": 0
+    }
+  },
+  "ownership": {
+    "default": 0,
+    "k2TkElLx959B0lm5": 3
+  },
+  "_stats": {
+    "systemId": "cyphersystem",
+    "systemVersion": "3.0.0",
+    "coreVersion": "12.330",
+    "createdTime": null,
+    "modifiedTime": 1723472436425,
+    "lastModifiedBy": "8a7UeBuE2Te4Qbf0",
+    "compendiumSource": null,
+    "duplicateSource": null
+  },
+  "_key": "!items!5tLchT3lzBveqkxp"
+}

@@ -1,0 +1,41 @@
+{
+  "name": "Pastorea a la comunidad",
+  "_id": "L5EjaWmCPrayMPee",
+  "folder": null,
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {},
+  "categories": [],
+  "_key": "!journal!L5EjaWmCPrayMPee",
+  "pages": [
+    {
+      "name": "Pastorea a la comunidad",
+      "type": "text",
+      "_id": "x082Qpg6LihmDAoR",
+      "sort": 0,
+      "title": {
+        "show": true,
+        "level": 1
+      },
+      "image": {},
+      "text": {
+        "format": 1,
+        "content": "<p>@focus</p><p>@UUID[Compendium.drsc-es-compendio-foundry.cypher-journals.JournalEntry.HU5p27cbP2MeMvJY.JournalEntryPage.rs5tOlxFuFooiFRT]{Pastorea a la comunidad}</p><p>Mantienes el lugar donde vives a salvo de todo peligro.</p><p>@ability @Compendium[drsc-es-compendio-foundry.abilities.op9VSx3NJT28UwTH] @tier 1</p><p>@ability @Compendium[drsc-es-compendio-foundry.abilities.ag3OU8JZuc769034] @tier 1</p><p>@ability @Compendium[drsc-es-compendio-foundry.abilities.HHQzosgWahaIYPwk] @tier 2</p><p>Elige uno de:</p><p>@ability @Compendium[drsc-es-compendio-foundry.abilities.6ZVINuyZm4jowRGt] @tier 3</p><p>@ability @Compendium[drsc-es-compendio-foundry.abilities.CtRvLxfUlCynJv1B] @tier 3</p><p>@ability @Compendium[drsc-es-compendio-foundry.abilities.4necR0YTsaij4ojD] @tier 4</p><p>@ability @Compendium[drsc-es-compendio-foundry.abilities.N0OZaNOIbHTiWDL1] @tier 5</p><p>Elige uno de:</p><p>@ability @Compendium[drsc-es-compendio-foundry.abilities.oroWEBbp3cvrYwH9] @tier 6</p><p>@ability @Compendium[drsc-es-compendio-foundry.abilities.xxavxLEaiVFug1D6] @tier 6</p>",
+        "markdown": ""
+      },
+      "video": {
+        "controls": true,
+        "volume": 0.5
+      },
+      "src": null,
+      "system": {},
+      "ownership": {
+        "default": -1
+      },
+      "flags": {},
+      "_key": "!journal.pages!L5EjaWmCPrayMPee.x082Qpg6LihmDAoR"
+    }
+  ]
+}

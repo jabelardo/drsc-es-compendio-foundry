@@ -1,0 +1,41 @@
+{
+  "name": "Se mueve como el viento",
+  "_id": "4BA3wIkPHip1YzGM",
+  "folder": null,
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {},
+  "categories": [],
+  "_key": "!journal!4BA3wIkPHip1YzGM",
+  "pages": [
+    {
+      "name": "Se mueve como el viento",
+      "type": "text",
+      "_id": "9glwLcOcj8Ulj3ZI",
+      "sort": 0,
+      "title": {
+        "show": true,
+        "level": 1
+      },
+      "image": {},
+      "text": {
+        "format": 1,
+        "content": "<p>@focus</p><p>@UUID[Compendium.drsc-es-compendio-foundry.cypher-journals.JournalEntry.HU5p27cbP2MeMvJY.JournalEntryPage.pwPnbghakXOW7jtN]{Se mueve como el viento}</p><p>Te mueves tan rápido que te ven como una mancha.</p><p>@ability @Compendium[drsc-es-compendio-foundry.abilities.Qsi6Iw5YCcY8jmNx] @tier 1</p><p>@ability @Compendium[drsc-es-compendio-foundry.abilities.Sg5WeSF04CYNEecl] @tier 1</p><p>@ability @Compendium[drsc-es-compendio-foundry.abilities.leUaFf4AxYJwwOHt] @tier 2</p><p>Elige uno de:</p><p>@ability @Compendium[drsc-es-compendio-foundry.abilities.8LHIZs9gEAd02tId] @tier 3</p><p>@ability @Compendium[drsc-es-compendio-foundry.abilities.Qsi6Iw5YCcY8jmNx] @tier 3</p><p>@ability @Compendium[drsc-es-compendio-foundry.abilities.Zps9ZUc9RD1mRDEK] @tier 4</p><p>@ability @Compendium[drsc-es-compendio-foundry.abilities.NhNvpbUWNRIFEm8b] @tier 5</p><p>Elige uno de:</p><p>@ability @Compendium[drsc-es-compendio-foundry.abilities.mSNoWynky7DMz7ln] @tier 6</p><p>@ability @Compendium[drsc-es-compendio-foundry.abilities.0wVk3CszKCJQfp0Q] @tier 6</p>",
+        "markdown": ""
+      },
+      "video": {
+        "controls": true,
+        "volume": 0.5
+      },
+      "src": null,
+      "system": {},
+      "ownership": {
+        "default": -1
+      },
+      "flags": {},
+      "_key": "!journal.pages!4BA3wIkPHip1YzGM.9glwLcOcj8Ulj3ZI"
+    }
+  ]
+}

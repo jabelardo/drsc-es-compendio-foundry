@@ -1,0 +1,63 @@
+{
+  "_id": "w3HN2nZBTo5mLJcM",
+  "name": "Tiro ingrávido",
+  "type": "ability",
+  "img": "systems/cyphersystem/icons/items/ability.svg",
+  "effects": [],
+  "folder": null,
+  "sort": 0,
+  "flags": {
+    "core": {
+      "sourceId": "Compendium.drsc-es-compendio-foundry.abilities.w3HN2nZBTo5mLJcM"
+    }
+  },
+  "system": {
+    "version": 2,
+    "description": "<p>Tienes un sexto sentido a la hora de alinear trayectorias y moverte en entornos de baja gravedad y gravedad cero, lo que también se traduce en la realización de ataques a distancia. Cuando golpeas a un objetivo con un ataque a distancia en condiciones de microgravedad, puedes elegir reducir el daño en 2 puntos, pero golpear al objetivo en un punto preciso. Algunos de los posibles efectos incluyen (pero no se limitan a) los siguientes:</p><ul><li><p>Haces un agujero en el traje del objetivo, para que empiece a filtrar aire al vacío poco a poco, o de golpe (a tu elección).</p></li><li><p>Golpeas la masa de reacción del paquete de maniobra del objetivo, lo que significa que el objetivo ya no puede cambiar su trayectoria, o que se va girando en una dirección aleatoria (a tu elección).</p></li><li><p>Puedes disparar a una nave espacial y degradar un sistema de la nave en un grado (los sistemas incluyen propulsores, armas y atmósfera).</p></li></ul><p>Capacitador.</p>",
+    "archived": false,
+    "favorite": false,
+    "settings": {
+      "rollButton": {
+        "pool": "Pool",
+        "skill": "Practiced",
+        "assets": 0,
+        "effort1": 0,
+        "effort2": 0,
+        "effort3": 0,
+        "stepModifier": "eased",
+        "additionalSteps": 0,
+        "additionalCost": 0,
+        "damage": 0,
+        "damagePerLOE": 3,
+        "teen": "",
+        "bonus": 0,
+        "macroUuid": "",
+        "macroExecuteAsGM": false
+      },
+      "general": {
+        "sorting": "Ability",
+        "spellTier": "low",
+        "unmaskedForm": "Mask"
+      }
+    },
+    "basic": {
+      "cost": "0",
+      "pool": "Pool"
+    }
+  },
+  "ownership": {
+    "default": 0,
+    "k2TkElLx959B0lm5": 3
+  },
+  "_stats": {
+    "systemId": "cyphersystem",
+    "systemVersion": "2.0.0-a1",
+    "coreVersion": "12.328",
+    "createdTime": null,
+    "modifiedTime": 1664959726366,
+    "lastModifiedBy": "rLeavHPrdkq6xjNt",
+    "compendiumSource": "Compendium.drsc-es-compendio-foundry.abilities.w3HN2nZBTo5mLJcM",
+    "duplicateSource": null
+  },
+  "_key": "!items!w3HN2nZBTo5mLJcM"
+}

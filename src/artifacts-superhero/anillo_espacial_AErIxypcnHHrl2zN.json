@@ -1,0 +1,45 @@
+{
+  "name": "Anillo Espacial",
+  "type": "artifact",
+  "img": "systems/cyphersystem/icons/items/artifact.svg",
+  "system": {
+    "version": 2,
+    "description": "<p><strong>Nivel:</strong> 1d6 + 1</p><p><strong>Aspecto:</strong> Anillo metálico con la insignia de una estrella</p><p><strong>Efecto:</strong> El portador es capaz de volar con la misma facilidad con la que camina, desplazándose hasta una corta distancia cada ronda en cualquier dirección. En el espacio, si el portador no hace nada más que moverse durante tres acciones seguidas, acelera enormemente y puede desplazarse hasta 320 km [200 millas] por hora, o unos 600 m [2.000 pies] cada ronda. El anillo también proporciona al portador aire respirable mientras está en el espacio o bajo el agua (aunque esto no proporciona protección contra gases venenosos u otros peligros en el aire). El portador puede comunicarse verbalmente con otros portadores del anillo en un radio de 1,5 km [1 milla] y solicitar verbalmente información (transmitida con voz sintetizada) de Internet o de un equivalente local.</p><p><strong>Agotamiento:</strong> 1 en 1d100 (comprobar cada día de vuelo)</p>",
+    "archived": false,
+    "favorite": false,
+    "basic": {
+      "level": "1d6+1",
+      "depletion": "1 en [[/r d100]]",
+      "identified": true
+    },
+    "settings": {
+      "general": {
+        "nameUnidentified": ""
+      }
+    }
+  },
+  "effects": [],
+  "ownership": {
+    "default": 0,
+    "yThCrv1jSfPXOC2U": 3
+  },
+  "flags": {
+    "core": {
+      "sourceId": "Item.EOcmGV7NnwyoioPw"
+    }
+  },
+  "_stats": {
+    "systemId": "cyphersystem",
+    "systemVersion": "2.5.0",
+    "coreVersion": "12.328",
+    "createdTime": 1682098915489,
+    "modifiedTime": 1682098969327,
+    "lastModifiedBy": "yThCrv1jSfPXOC2U",
+    "compendiumSource": "Item.EOcmGV7NnwyoioPw",
+    "duplicateSource": null
+  },
+  "folder": null,
+  "sort": 0,
+  "_id": "AErIxypcnHHrl2zN",
+  "_key": "!items!AErIxypcnHHrl2zN"
+}

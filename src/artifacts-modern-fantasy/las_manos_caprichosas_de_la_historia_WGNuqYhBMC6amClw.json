@@ -1,0 +1,42 @@
+{
+  "type": "artifact",
+  "name": "Las manos caprichosas de la historia",
+  "img": "systems/cyphersystem/icons/items/artifact.svg",
+  "system": {
+    "version": 2,
+    "description": "<p><strong>Nivel:</strong> 1d6</p><p><strong>Aspecto:</strong> Reloj con una bonita correa de cuero y esfera plateada cuyas agujas y números se mueven en un orden aparentemente aleatorio</p><p><strong>Efecto:</strong> El reloj funciona como un dispositivo de comunicación bidireccional con alguien del pasado cuyo nivel sea igual o inferior al nivel del artefacto. En la esfera del reloj se abre una pantalla que permite al usuario ver a esa persona e interactuar con ella. La persona no está obligada a interactuar con el usuario, y la interacción del usuario con ella no cambia nada en el presente ni en el futuro. La conexión permanece abierta diez minutos por nivel del artefacto.</p><p><strong>Agotamiento:</strong> 1 en 1d6</p>",
+    "archived": false,
+    "favorite": false,
+    "basic": {
+      "level": "1d6",
+      "depletion": "1 en [[/r 1d6 # Depletion roll]]",
+      "identified": true
+    },
+    "settings": {
+      "general": {
+        "nameUnidentified": ""
+      }
+    }
+  },
+  "effects": [],
+  "folder": null,
+  "flags": {},
+  "_stats": {
+    "compendiumSource": null,
+    "duplicateSource": null,
+    "coreVersion": "12.331",
+    "systemId": "cyphersystem",
+    "systemVersion": "3.1.1",
+    "createdTime": 1728664313328,
+    "modifiedTime": 1728664336960,
+    "lastModifiedBy": "8a7UeBuE2Te4Qbf0"
+  },
+  "_id": "WGNuqYhBMC6amClw",
+  "sort": 2000000,
+  "ownership": {
+    "default": 0,
+    "Y5l4os2gH4UB8COB": 3,
+    "8a7UeBuE2Te4Qbf0": 3
+  },
+  "_key": "!items!WGNuqYhBMC6amClw"
+}

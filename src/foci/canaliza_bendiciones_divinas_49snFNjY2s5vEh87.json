@@ -1,0 +1,41 @@
+{
+  "name": "Canaliza bendiciones divinas",
+  "_id": "49snFNjY2s5vEh87",
+  "folder": null,
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {},
+  "categories": [],
+  "_key": "!journal!49snFNjY2s5vEh87",
+  "pages": [
+    {
+      "name": "Canaliza bendiciones divinas",
+      "type": "text",
+      "_id": "cChoPbJjUr51ySJC",
+      "sort": 0,
+      "title": {
+        "show": true,
+        "level": 1
+      },
+      "image": {},
+      "text": {
+        "format": 1,
+        "content": "<p>@focus</p><p>@UUID[Compendium.drsc-es-compendio-foundry.cypher-journals.JournalEntry.HU5p27cbP2MeMvJY.JournalEntryPage.mcJgRGp5BlXC8sFI]{Canaliza bendiciones divinas}</p><p>Seguidor devoto de un ser divino, canalizas parte del poder de tu deidad para lograr maravillas.</p><p>@ability @Compendium[drsc-es-compendio-foundry.abilities.I9m3nOdBZ2HoEmbj] @tier 1</p><p>@ability @Compendium[drsc-es-compendio-foundry.abilities.7GsuhcRTpDX0d1em] @tier 2</p><p>Elige uno de:</p><p>@ability @Compendium[drsc-es-compendio-foundry.abilities.dJTgtIs80gOoI6ac] @tier 3</p><p>@ability @Compendium[drsc-es-compendio-foundry.abilities.NgHLZq3tZ3CFJvYv] @tier 3</p><p>@ability @Compendium[drsc-es-compendio-foundry.abilities.gDwPpgIAocEfQjPx] @tier 4</p><p>@ability @Compendium[drsc-es-compendio-foundry.abilities.OkKNmMvLFwHxUv2r] @tier 5</p><p>Elige uno de:</p><p>@ability @Compendium[drsc-es-compendio-foundry.abilities.tgaSXp1VQiec8Jst] @tier 6</p><p>@ability @Compendium[drsc-es-compendio-foundry.abilities.LnZkUlKUuuD7iW3P] @tier 6</p>",
+        "markdown": ""
+      },
+      "video": {
+        "controls": true,
+        "volume": 0.5
+      },
+      "src": null,
+      "system": {},
+      "ownership": {
+        "default": -1
+      },
+      "flags": {},
+      "_key": "!journal.pages!49snFNjY2s5vEh87.cChoPbJjUr51ySJC"
+    }
+  ]
+}

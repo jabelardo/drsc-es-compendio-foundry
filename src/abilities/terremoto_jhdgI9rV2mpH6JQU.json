@@ -1,0 +1,63 @@
+{
+  "_id": "jhdgI9rV2mpH6JQU",
+  "name": "Terremoto",
+  "type": "ability",
+  "img": "systems/cyphersystem/icons/items/ability.svg",
+  "effects": [],
+  "folder": null,
+  "sort": 0,
+  "flags": {
+    "core": {
+      "sourceId": "Compendium.drsc-es-compendio-foundry.abilities.jhdgI9rV2mpH6JQU"
+    }
+  },
+  "system": {
+    "version": 2,
+    "description": "<p>Diriges tu resonancia destructiva al suelo y desencadenas un terremoto centrado en un punto que puedes ver a muy largo alcance. El suelo a corto alcance de ese punto se agita y tiembla durante cinco minutos, causando daños en las estructuras y el terreno de la zona. Los edificios y elementos del terreno arrojan escombros y cascotes. Cada ronda, las criaturas en el área reciben 3 puntos de daño debido al temblor general, o 6 puntos de daño si están en o adyacentes a una estructura o elemento del terreno que arroja escombros. Acción para iniciar.</p>",
+    "archived": false,
+    "favorite": false,
+    "settings": {
+      "rollButton": {
+        "pool": "Pool",
+        "skill": "Practiced",
+        "assets": 0,
+        "effort1": 0,
+        "effort2": 0,
+        "effort3": 0,
+        "stepModifier": "eased",
+        "additionalSteps": 0,
+        "additionalCost": 0,
+        "damage": 0,
+        "damagePerLOE": 3,
+        "teen": "",
+        "bonus": 0,
+        "macroUuid": "",
+        "macroExecuteAsGM": false
+      },
+      "general": {
+        "sorting": "Ability",
+        "spellTier": "low",
+        "unmaskedForm": "Mask"
+      }
+    },
+    "basic": {
+      "cost": "7",
+      "pool": "Might"
+    }
+  },
+  "ownership": {
+    "default": 0,
+    "k2TkElLx959B0lm5": 3
+  },
+  "_stats": {
+    "systemId": "cyphersystem",
+    "systemVersion": "2.0.0-a1",
+    "coreVersion": "12.328",
+    "createdTime": null,
+    "modifiedTime": 1664959716956,
+    "lastModifiedBy": "rLeavHPrdkq6xjNt",
+    "compendiumSource": "Compendium.drsc-es-compendio-foundry.abilities.jhdgI9rV2mpH6JQU",
+    "duplicateSource": null
+  },
+  "_key": "!items!jhdgI9rV2mpH6JQU"
+}

@@ -1,0 +1,1319 @@
+{
+  "name": "Mutaciones cosméticas",
+  "formula": "1d100",
+  "results": [
+    {
+      "text": "Piel morada",
+      "range": [
+        1,
+        2
+      ],
+      "_id": "68uhNloeV91f0if7",
+      "type": "text",
+      "img": "icons/svg/d20-black.svg",
+      "documentId": null,
+      "weight": 2,
+      "drawn": false,
+      "flags": {},
+      "_key": "!tables.results!8uryllYJ3XiglMQ7.68uhNloeV91f0if7"
+    },
+    {
+      "text": "Piel verde",
+      "range": [
+        3,
+        4
+      ],
+      "_id": "xMYl9axeFBh6wQ72",
+      "type": "text",
+      "img": "icons/svg/d20-black.svg",
+      "documentId": null,
+      "weight": 2,
+      "drawn": false,
+      "flags": {},
+      "_key": "!tables.results!8uryllYJ3XiglMQ7.xMYl9axeFBh6wQ72"
+    },
+    {
+      "text": "Piel roja",
+      "range": [
+        5,
+        6
+      ],
+      "_id": "LogD4FlCJbr7Y0Od",
+      "type": "text",
+      "img": "icons/svg/d20-black.svg",
+      "documentId": null,
+      "weight": 2,
+      "drawn": false,
+      "flags": {},
+      "_key": "!tables.results!8uryllYJ3XiglMQ7.LogD4FlCJbr7Y0Od"
+    },
+    {
+      "text": "Piel amarilla",
+      "range": [
+        7,
+        8
+      ],
+      "_id": "2WbhAR7LXKHHNLw8",
+      "type": "text",
+      "img": "icons/svg/d20-black.svg",
+      "documentId": null,
+      "weight": 2,
+      "drawn": false,
+      "flags": {},
+      "_key": "!tables.results!8uryllYJ3XiglMQ7.2WbhAR7LXKHHNLw8"
+    },
+    {
+      "text": "Piel blanca",
+      "range": [
+        9,
+        10
+      ],
+      "_id": "quhl9Bjh3rfGWLyw",
+      "type": "text",
+      "img": "icons/svg/d20-black.svg",
+      "documentId": null,
+      "weight": 2,
+      "drawn": false,
+      "flags": {},
+      "_key": "!tables.results!8uryllYJ3XiglMQ7.quhl9Bjh3rfGWLyw"
+    },
+    {
+      "text": "Piel negra",
+      "range": [
+        11,
+        12
+      ],
+      "_id": "OLwhSqDstDChWH3w",
+      "type": "text",
+      "img": "icons/svg/d20-black.svg",
+      "documentId": null,
+      "weight": 2,
+      "drawn": false,
+      "flags": {},
+      "_key": "!tables.results!8uryllYJ3XiglMQ7.OLwhSqDstDChWH3w"
+    },
+    {
+      "text": "Piel azul",
+      "range": [
+        13,
+        14
+      ],
+      "_id": "bI5c5j9IlykNMESG",
+      "type": "text",
+      "img": "icons/svg/d20-black.svg",
+      "documentId": null,
+      "weight": 2,
+      "drawn": false,
+      "flags": {},
+      "_key": "!tables.results!8uryllYJ3XiglMQ7.bI5c5j9IlykNMESG"
+    },
+    {
+      "text": "Pelo morado",
+      "range": [
+        15,
+        15
+      ],
+      "_id": "WHEqcL3jRVR7wOTQ",
+      "type": "text",
+      "img": "icons/svg/d20-black.svg",
+      "documentId": null,
+      "weight": 1,
+      "drawn": false,
+      "flags": {},
+      "_key": "!tables.results!8uryllYJ3XiglMQ7.WHEqcL3jRVR7wOTQ"
+    },
+    {
+      "text": "Pelo verde",
+      "range": [
+        16,
+        16
+      ],
+      "_id": "NkTj5SYFdnJecCfU",
+      "type": "text",
+      "img": "icons/svg/d20-black.svg",
+      "documentId": null,
+      "weight": 1,
+      "drawn": false,
+      "flags": {},
+      "_key": "!tables.results!8uryllYJ3XiglMQ7.NkTj5SYFdnJecCfU"
+    },
+    {
+      "text": "Pelo rojo",
+      "range": [
+        17,
+        17
+      ],
+      "_id": "K3FhSxq94oQPfOhU",
+      "type": "text",
+      "img": "icons/svg/d20-black.svg",
+      "documentId": null,
+      "weight": 1,
+      "drawn": false,
+      "flags": {},
+      "_key": "!tables.results!8uryllYJ3XiglMQ7.K3FhSxq94oQPfOhU"
+    },
+    {
+      "text": "Pelo amarillo",
+      "range": [
+        18,
+        18
+      ],
+      "_id": "FNVZBxHxnOLLO6HC",
+      "type": "text",
+      "img": "icons/svg/d20-black.svg",
+      "documentId": null,
+      "weight": 1,
+      "drawn": false,
+      "flags": {},
+      "_key": "!tables.results!8uryllYJ3XiglMQ7.FNVZBxHxnOLLO6HC"
+    },
+    {
+      "text": "Pelo blanco",
+      "range": [
+        19,
+        19
+      ],
+      "_id": "K9Z79uMXeArtbNR5",
+      "type": "text",
+      "img": "icons/svg/d20-black.svg",
+      "documentId": null,
+      "weight": 1,
+      "drawn": false,
+      "flags": {},
+      "_key": "!tables.results!8uryllYJ3XiglMQ7.K9Z79uMXeArtbNR5"
+    },
+    {
+      "text": "Pelo azul",
+      "range": [
+        20,
+        20
+      ],
+      "_id": "nh0iN2ocf9xRHLJ0",
+      "type": "text",
+      "img": "icons/svg/d20-black.svg",
+      "documentId": null,
+      "weight": 1,
+      "drawn": false,
+      "flags": {},
+      "_key": "!tables.results!8uryllYJ3XiglMQ7.nh0iN2ocf9xRHLJ0"
+    },
+    {
+      "text": "Pelo a rayas",
+      "range": [
+        21,
+        21
+      ],
+      "_id": "htnJeLMWsTEWYGhr",
+      "type": "text",
+      "img": "icons/svg/d20-black.svg",
+      "documentId": null,
+      "weight": 1,
+      "drawn": false,
+      "flags": {},
+      "_key": "!tables.results!8uryllYJ3XiglMQ7.htnJeLMWsTEWYGhr"
+    },
+    {
+      "text": "Cuernos",
+      "range": [
+        22,
+        22
+      ],
+      "_id": "WpiZt0iiKS8XuzcO",
+      "type": "text",
+      "img": "icons/svg/d20-black.svg",
+      "documentId": null,
+      "weight": 1,
+      "drawn": false,
+      "flags": {},
+      "_key": "!tables.results!8uryllYJ3XiglMQ7.WpiZt0iiKS8XuzcO"
+    },
+    {
+      "text": "Astas",
+      "range": [
+        23,
+        23
+      ],
+      "_id": "MCyU3ocoZy44b2Bs",
+      "type": "text",
+      "img": "icons/svg/d20-black.svg",
+      "documentId": null,
+      "weight": 1,
+      "drawn": false,
+      "flags": {},
+      "_key": "!tables.results!8uryllYJ3XiglMQ7.MCyU3ocoZy44b2Bs"
+    },
+    {
+      "text": "Extremadamente velludo",
+      "range": [
+        24,
+        24
+      ],
+      "_id": "AyN6RvxmEk0dRnLT",
+      "type": "text",
+      "img": "icons/svg/d20-black.svg",
+      "documentId": null,
+      "weight": 1,
+      "drawn": false,
+      "flags": {},
+      "_key": "!tables.results!8uryllYJ3XiglMQ7.AyN6RvxmEk0dRnLT"
+    },
+    {
+      "text": "Totalmente lampiño",
+      "range": [
+        25,
+        25
+      ],
+      "_id": "34CrjLpylPwt8l8S",
+      "type": "text",
+      "img": "icons/svg/d20-black.svg",
+      "documentId": null,
+      "weight": 1,
+      "drawn": false,
+      "flags": {},
+      "_key": "!tables.results!8uryllYJ3XiglMQ7.34CrjLpylPwt8l8S"
+    },
+    {
+      "text": "Piel escamosa",
+      "range": [
+        26,
+        26
+      ],
+      "_id": "l43rIK56l3E5034G",
+      "type": "text",
+      "img": "icons/svg/d20-black.svg",
+      "documentId": null,
+      "weight": 1,
+      "drawn": false,
+      "flags": {},
+      "_key": "!tables.results!8uryllYJ3XiglMQ7.l43rIK56l3E5034G"
+    },
+    {
+      "text": "Piel correosa",
+      "range": [
+        27,
+        27
+      ],
+      "_id": "84c5TEW6rV7x7qOX",
+      "type": "text",
+      "img": "icons/svg/d20-black.svg",
+      "documentId": null,
+      "weight": 1,
+      "drawn": false,
+      "flags": {},
+      "_key": "!tables.results!8uryllYJ3XiglMQ7.84c5TEW6rV7x7qOX"
+    },
+    {
+      "text": "Piel transparente",
+      "range": [
+        28,
+        28
+      ],
+      "_id": "pSJX6ggPOEw1NhG9",
+      "type": "text",
+      "img": "icons/svg/d20-black.svg",
+      "documentId": null,
+      "weight": 1,
+      "drawn": false,
+      "flags": {},
+      "_key": "!tables.results!8uryllYJ3XiglMQ7.pSJX6ggPOEw1NhG9"
+    },
+    {
+      "text": "La piel se vuelve transparente a la luz del sol",
+      "range": [
+        29,
+        29
+      ],
+      "_id": "86U9O3t9hpmg8xtb",
+      "type": "text",
+      "img": "icons/svg/d20-black.svg",
+      "documentId": null,
+      "weight": 1,
+      "drawn": false,
+      "flags": {},
+      "_key": "!tables.results!8uryllYJ3XiglMQ7.86U9O3t9hpmg8xtb"
+    },
+    {
+      "text": "La piel cambia de color a la luz del sol",
+      "range": [
+        30,
+        30
+      ],
+      "_id": "2Ee21PaIObMRixUQ",
+      "type": "text",
+      "img": "icons/svg/d20-black.svg",
+      "documentId": null,
+      "weight": 1,
+      "drawn": false,
+      "flags": {},
+      "_key": "!tables.results!8uryllYJ3XiglMQ7.2Ee21PaIObMRixUQ"
+    },
+    {
+      "text": "Muy alto",
+      "range": [
+        31,
+        31
+      ],
+      "_id": "dro2IdqJpoevqRro",
+      "type": "text",
+      "img": "icons/svg/d20-black.svg",
+      "documentId": null,
+      "weight": 1,
+      "drawn": false,
+      "flags": {},
+      "_key": "!tables.results!8uryllYJ3XiglMQ7.dro2IdqJpoevqRro"
+    },
+    {
+      "text": "Muy corpulento",
+      "range": [
+        32,
+        32
+      ],
+      "_id": "4NO4qwYckJrWpZK7",
+      "type": "text",
+      "img": "icons/svg/d20-black.svg",
+      "documentId": null,
+      "weight": 1,
+      "drawn": false,
+      "flags": {},
+      "_key": "!tables.results!8uryllYJ3XiglMQ7.4NO4qwYckJrWpZK7"
+    },
+    {
+      "text": "Muy bajo",
+      "range": [
+        33,
+        33
+      ],
+      "_id": "13sM49sHVltTWaQn",
+      "type": "text",
+      "img": "icons/svg/d20-black.svg",
+      "documentId": null,
+      "weight": 1,
+      "drawn": false,
+      "flags": {},
+      "_key": "!tables.results!8uryllYJ3XiglMQ7.13sM49sHVltTWaQn"
+    },
+    {
+      "text": "Muy delgado",
+      "range": [
+        34,
+        34
+      ],
+      "_id": "PRMt9PJFawbzKyco",
+      "type": "text",
+      "img": "icons/svg/d20-black.svg",
+      "documentId": null,
+      "weight": 1,
+      "drawn": false,
+      "flags": {},
+      "_key": "!tables.results!8uryllYJ3XiglMQ7.PRMt9PJFawbzKyco"
+    },
+    {
+      "text": "Cuello muy largo",
+      "range": [
+        35,
+        35
+      ],
+      "_id": "ari6fX7D7y6BjUya",
+      "type": "text",
+      "img": "icons/svg/d20-black.svg",
+      "documentId": null,
+      "weight": 1,
+      "drawn": false,
+      "flags": {},
+      "_key": "!tables.results!8uryllYJ3XiglMQ7.ari6fX7D7y6BjUya"
+    },
+    {
+      "text": "Joroba",
+      "range": [
+        36,
+        36
+      ],
+      "_id": "UghSMigJvyvfwbYz",
+      "type": "text",
+      "img": "icons/svg/d20-black.svg",
+      "documentId": null,
+      "weight": 1,
+      "drawn": false,
+      "flags": {},
+      "_key": "!tables.results!8uryllYJ3XiglMQ7.UghSMigJvyvfwbYz"
+    },
+    {
+      "text": "Cola larga y fina",
+      "range": [
+        37,
+        37
+      ],
+      "_id": "IMzzIdVOF2BUN0eW",
+      "type": "text",
+      "img": "icons/svg/d20-black.svg",
+      "documentId": null,
+      "weight": 1,
+      "drawn": false,
+      "flags": {},
+      "_key": "!tables.results!8uryllYJ3XiglMQ7.IMzzIdVOF2BUN0eW"
+    },
+    {
+      "text": "Cola corta y ancha",
+      "range": [
+        38,
+        38
+      ],
+      "_id": "gLVJAGa13LWowMTp",
+      "type": "text",
+      "img": "icons/svg/d20-black.svg",
+      "documentId": null,
+      "weight": 1,
+      "drawn": false,
+      "flags": {},
+      "_key": "!tables.results!8uryllYJ3XiglMQ7.gLVJAGa13LWowMTp"
+    },
+    {
+      "text": "Brazos largos",
+      "range": [
+        39,
+        39
+      ],
+      "_id": "ThtFvqaUQ04DpFgp",
+      "type": "text",
+      "img": "icons/svg/d20-black.svg",
+      "documentId": null,
+      "weight": 1,
+      "drawn": false,
+      "flags": {},
+      "_key": "!tables.results!8uryllYJ3XiglMQ7.ThtFvqaUQ04DpFgp"
+    },
+    {
+      "text": "Brazos cortos",
+      "range": [
+        40,
+        40
+      ],
+      "_id": "pb120hMSV1uJbBcs",
+      "type": "text",
+      "img": "icons/svg/d20-black.svg",
+      "documentId": null,
+      "weight": 1,
+      "drawn": false,
+      "flags": {},
+      "_key": "!tables.results!8uryllYJ3XiglMQ7.pb120hMSV1uJbBcs"
+    },
+    {
+      "text": "Piernas largas",
+      "range": [
+        41,
+        41
+      ],
+      "_id": "WVn2i6KOC8DAFe42",
+      "type": "text",
+      "img": "icons/svg/d20-black.svg",
+      "documentId": null,
+      "weight": 1,
+      "drawn": false,
+      "flags": {},
+      "_key": "!tables.results!8uryllYJ3XiglMQ7.WVn2i6KOC8DAFe42"
+    },
+    {
+      "text": "Piernas cortas",
+      "range": [
+        42,
+        42
+      ],
+      "_id": "kMfxyq2zwCuwlCmV",
+      "type": "text",
+      "img": "icons/svg/d20-black.svg",
+      "documentId": null,
+      "weight": 1,
+      "drawn": false,
+      "flags": {},
+      "_key": "!tables.results!8uryllYJ3XiglMQ7.kMfxyq2zwCuwlCmV"
+    },
+    {
+      "text": "Cresta ósea en la cara",
+      "range": [
+        43,
+        43
+      ],
+      "_id": "o0qKtvsgW2RUcrnb",
+      "type": "text",
+      "img": "icons/svg/d20-black.svg",
+      "documentId": null,
+      "weight": 1,
+      "drawn": false,
+      "flags": {},
+      "_key": "!tables.results!8uryllYJ3XiglMQ7.o0qKtvsgW2RUcrnb"
+    },
+    {
+      "text": "Cresta ósea en la espalda",
+      "range": [
+        44,
+        44
+      ],
+      "_id": "bUtXRItyhhYopLae",
+      "type": "text",
+      "img": "icons/svg/d20-black.svg",
+      "documentId": null,
+      "weight": 1,
+      "drawn": false,
+      "flags": {},
+      "_key": "!tables.results!8uryllYJ3XiglMQ7.bUtXRItyhhYopLae"
+    },
+    {
+      "text": "Cresta ósea en los brazos",
+      "range": [
+        45,
+        45
+      ],
+      "_id": "MhfKcucuqMekMegW",
+      "type": "text",
+      "img": "icons/svg/d20-black.svg",
+      "documentId": null,
+      "weight": 1,
+      "drawn": false,
+      "flags": {},
+      "_key": "!tables.results!8uryllYJ3XiglMQ7.MhfKcucuqMekMegW"
+    },
+    {
+      "text": "Ojo u ojos morados",
+      "range": [
+        46,
+        46
+      ],
+      "_id": "FoKQqmPOShZf8ix6",
+      "type": "text",
+      "img": "icons/svg/d20-black.svg",
+      "documentId": null,
+      "weight": 1,
+      "drawn": false,
+      "flags": {},
+      "_key": "!tables.results!8uryllYJ3XiglMQ7.FoKQqmPOShZf8ix6"
+    },
+    {
+      "text": "Ojo u ojos rojos",
+      "range": [
+        47,
+        47
+      ],
+      "_id": "0QdgwNX3vw0LVIAN",
+      "type": "text",
+      "img": "icons/svg/d20-black.svg",
+      "documentId": null,
+      "weight": 1,
+      "drawn": false,
+      "flags": {},
+      "_key": "!tables.results!8uryllYJ3XiglMQ7.0QdgwNX3vw0LVIAN"
+    },
+    {
+      "text": "Ojo u ojos amarillos",
+      "range": [
+        48,
+        48
+      ],
+      "_id": "7pobehXQkKxHFCl0",
+      "type": "text",
+      "img": "icons/svg/d20-black.svg",
+      "documentId": null,
+      "weight": 1,
+      "drawn": false,
+      "flags": {},
+      "_key": "!tables.results!8uryllYJ3XiglMQ7.7pobehXQkKxHFCl0"
+    },
+    {
+      "text": "Ojo u ojos blancos",
+      "range": [
+        49,
+        49
+      ],
+      "_id": "6I344BQg5orbqNZW",
+      "type": "text",
+      "img": "icons/svg/d20-black.svg",
+      "documentId": null,
+      "weight": 1,
+      "drawn": false,
+      "flags": {},
+      "_key": "!tables.results!8uryllYJ3XiglMQ7.6I344BQg5orbqNZW"
+    },
+    {
+      "text": "Ojo u ojos negros",
+      "range": [
+        50,
+        50
+      ],
+      "_id": "XbKraVAtcNdzK8GO",
+      "type": "text",
+      "img": "icons/svg/d20-black.svg",
+      "documentId": null,
+      "weight": 1,
+      "drawn": false,
+      "flags": {},
+      "_key": "!tables.results!8uryllYJ3XiglMQ7.XbKraVAtcNdzK8GO"
+    },
+    {
+      "text": "Ojos grandes",
+      "range": [
+        51,
+        51
+      ],
+      "_id": "q0kJJBSfHBcoTopb",
+      "type": "text",
+      "img": "icons/svg/d20-black.svg",
+      "documentId": null,
+      "weight": 1,
+      "drawn": false,
+      "flags": {},
+      "_key": "!tables.results!8uryllYJ3XiglMQ7.q0kJJBSfHBcoTopb"
+    },
+    {
+      "text": "Ojos saltones",
+      "range": [
+        52,
+        52
+      ],
+      "_id": "eBhL0k9xR0iGVFIt",
+      "type": "text",
+      "img": "icons/svg/d20-black.svg",
+      "documentId": null,
+      "weight": 1,
+      "drawn": false,
+      "flags": {},
+      "_key": "!tables.results!8uryllYJ3XiglMQ7.eBhL0k9xR0iGVFIt"
+    },
+    {
+      "text": "Dos pupilas en un ojo",
+      "range": [
+        53,
+        53
+      ],
+      "_id": "itvjm9NPJfYPMXx9",
+      "type": "text",
+      "img": "icons/svg/d20-black.svg",
+      "documentId": null,
+      "weight": 1,
+      "drawn": false,
+      "flags": {},
+      "_key": "!tables.results!8uryllYJ3XiglMQ7.itvjm9NPJfYPMXx9"
+    },
+    {
+      "text": "Orejas grandes",
+      "range": [
+        54,
+        54
+      ],
+      "_id": "1kAJ8s4B1kjNeVGW",
+      "type": "text",
+      "img": "icons/svg/d20-black.svg",
+      "documentId": null,
+      "weight": 1,
+      "drawn": false,
+      "flags": {},
+      "_key": "!tables.results!8uryllYJ3XiglMQ7.1kAJ8s4B1kjNeVGW"
+    },
+    {
+      "text": "Orejas puntiagudas",
+      "range": [
+        55,
+        56
+      ],
+      "_id": "nUQjZillNSukl8Qz",
+      "type": "text",
+      "img": "icons/svg/d20-black.svg",
+      "documentId": null,
+      "weight": 2,
+      "drawn": false,
+      "flags": {},
+      "_key": "!tables.results!8uryllYJ3XiglMQ7.nUQjZillNSukl8Qz"
+    },
+    {
+      "text": "Dedos de las manos palmeados",
+      "range": [
+        57,
+        58
+      ],
+      "_id": "DZdyy5RNiXFJyblx",
+      "type": "text",
+      "img": "icons/svg/d20-black.svg",
+      "documentId": null,
+      "weight": 2,
+      "drawn": false,
+      "flags": {},
+      "_key": "!tables.results!8uryllYJ3XiglMQ7.DZdyy5RNiXFJyblx"
+    },
+    {
+      "text": "Dedos de los pies palmeados",
+      "range": [
+        59,
+        60
+      ],
+      "_id": "IxBc6gHgN51kPa8R",
+      "type": "text",
+      "img": "icons/svg/d20-black.svg",
+      "documentId": null,
+      "weight": 2,
+      "drawn": false,
+      "flags": {},
+      "_key": "!tables.results!8uryllYJ3XiglMQ7.IxBc6gHgN51kPa8R"
+    },
+    {
+      "text": "Cuatro dedos en cada mano",
+      "range": [
+        61,
+        62
+      ],
+      "_id": "EZgZMGNtQubL1cGX",
+      "type": "text",
+      "img": "icons/svg/d20-black.svg",
+      "documentId": null,
+      "weight": 2,
+      "drawn": false,
+      "flags": {},
+      "_key": "!tables.results!8uryllYJ3XiglMQ7.EZgZMGNtQubL1cGX"
+    },
+    {
+      "text": "Seis dedos en cada mano",
+      "range": [
+        63,
+        64
+      ],
+      "_id": "8163v7KioGLZIdae",
+      "type": "text",
+      "img": "icons/svg/d20-black.svg",
+      "documentId": null,
+      "weight": 2,
+      "drawn": false,
+      "flags": {},
+      "_key": "!tables.results!8uryllYJ3XiglMQ7.8163v7KioGLZIdae"
+    },
+    {
+      "text": "Dedos largos",
+      "range": [
+        65,
+        65
+      ],
+      "_id": "IfdoEVXKmrXglqQ9",
+      "type": "text",
+      "img": "icons/svg/d20-black.svg",
+      "documentId": null,
+      "weight": 1,
+      "drawn": false,
+      "flags": {},
+      "_key": "!tables.results!8uryllYJ3XiglMQ7.IfdoEVXKmrXglqQ9"
+    },
+    {
+      "text": "Uñas moradas",
+      "range": [
+        66,
+        66
+      ],
+      "_id": "NoI7LysSYwPAc87W",
+      "type": "text",
+      "img": "icons/svg/d20-black.svg",
+      "documentId": null,
+      "weight": 1,
+      "drawn": false,
+      "flags": {},
+      "_key": "!tables.results!8uryllYJ3XiglMQ7.NoI7LysSYwPAc87W"
+    },
+    {
+      "text": "Uñas verdes",
+      "range": [
+        67,
+        67
+      ],
+      "_id": "NN9m928LULtJkwvP",
+      "type": "text",
+      "img": "icons/svg/d20-black.svg",
+      "documentId": null,
+      "weight": 1,
+      "drawn": false,
+      "flags": {},
+      "_key": "!tables.results!8uryllYJ3XiglMQ7.NN9m928LULtJkwvP"
+    },
+    {
+      "text": "Uñas amarillas",
+      "range": [
+        68,
+        68
+      ],
+      "_id": "B5nQUpbwZfcmJYri",
+      "type": "text",
+      "img": "icons/svg/d20-black.svg",
+      "documentId": null,
+      "weight": 1,
+      "drawn": false,
+      "flags": {},
+      "_key": "!tables.results!8uryllYJ3XiglMQ7.B5nQUpbwZfcmJYri"
+    },
+    {
+      "text": "Uñas blancas",
+      "range": [
+        69,
+        69
+      ],
+      "_id": "F3noFfE0ajClyK1B",
+      "type": "text",
+      "img": "icons/svg/d20-black.svg",
+      "documentId": null,
+      "weight": 1,
+      "drawn": false,
+      "flags": {},
+      "_key": "!tables.results!8uryllYJ3XiglMQ7.F3noFfE0ajClyK1B"
+    },
+    {
+      "text": "Uñas negras",
+      "range": [
+        70,
+        70
+      ],
+      "_id": "s9Ak2NHSdDZLzWIi",
+      "type": "text",
+      "img": "icons/svg/d20-black.svg",
+      "documentId": null,
+      "weight": 1,
+      "drawn": false,
+      "flags": {},
+      "_key": "!tables.results!8uryllYJ3XiglMQ7.s9Ak2NHSdDZLzWIi"
+    },
+    {
+      "text": "Uñas azules",
+      "range": [
+        71,
+        71
+      ],
+      "_id": "sMUCDKL0ABidxzlt",
+      "type": "text",
+      "img": "icons/svg/d20-black.svg",
+      "documentId": null,
+      "weight": 1,
+      "drawn": false,
+      "flags": {},
+      "_key": "!tables.results!8uryllYJ3XiglMQ7.sMUCDKL0ABidxzlt"
+    },
+    {
+      "text": "Bultos extraños en la carne",
+      "range": [
+        72,
+        72
+      ],
+      "_id": "NhfIJucDbLTzeaeJ",
+      "type": "text",
+      "img": "icons/svg/d20-black.svg",
+      "documentId": null,
+      "weight": 1,
+      "drawn": false,
+      "flags": {},
+      "_key": "!tables.results!8uryllYJ3XiglMQ7.NhfIJucDbLTzeaeJ"
+    },
+    {
+      "text": "Antenas inútiles (como las de un insecto)",
+      "range": [
+        73,
+        73
+      ],
+      "_id": "wicIYwBaCa6SjkNe",
+      "type": "text",
+      "img": "icons/svg/d20-black.svg",
+      "documentId": null,
+      "weight": 1,
+      "drawn": false,
+      "flags": {},
+      "_key": "!tables.results!8uryllYJ3XiglMQ7.wicIYwBaCa6SjkNe"
+    },
+    {
+      "text": "Extremidad adicional inútil",
+      "range": [
+        74,
+        74
+      ],
+      "_id": "oPyCrP9FRdYNOc6N",
+      "type": "text",
+      "img": "icons/svg/d20-black.svg",
+      "documentId": null,
+      "weight": 1,
+      "drawn": false,
+      "flags": {},
+      "_key": "!tables.results!8uryllYJ3XiglMQ7.oPyCrP9FRdYNOc6N"
+    },
+    {
+      "text": "Ojo adicional inútil",
+      "range": [
+        75,
+        75
+      ],
+      "_id": "wuzPRi1yZop4ILhG",
+      "type": "text",
+      "img": "icons/svg/d20-black.svg",
+      "documentId": null,
+      "weight": 1,
+      "drawn": false,
+      "flags": {},
+      "_key": "!tables.results!8uryllYJ3XiglMQ7.wuzPRi1yZop4ILhG"
+    },
+    {
+      "text": "Volantes carnosos o flagelos inútiles (pequeños)",
+      "range": [
+        76,
+        76
+      ],
+      "_id": "q5Zqz4ydghN7XXPq",
+      "type": "text",
+      "img": "icons/svg/d20-black.svg",
+      "documentId": null,
+      "weight": 1,
+      "drawn": false,
+      "flags": {},
+      "_key": "!tables.results!8uryllYJ3XiglMQ7.q5Zqz4ydghN7XXPq"
+    },
+    {
+      "text": "Zarcillos inútiles (grandes)",
+      "range": [
+        77,
+        77
+      ],
+      "_id": "PFDwQDbA9Rupn2TU",
+      "type": "text",
+      "img": "icons/svg/d20-black.svg",
+      "documentId": null,
+      "weight": 1,
+      "drawn": false,
+      "flags": {},
+      "_key": "!tables.results!8uryllYJ3XiglMQ7.PFDwQDbA9Rupn2TU"
+    },
+    {
+      "text": "Mandíbulas de insecto",
+      "range": [
+        78,
+        78
+      ],
+      "_id": "54ewcszQtTAqcwBz",
+      "type": "text",
+      "img": "icons/svg/d20-black.svg",
+      "documentId": null,
+      "weight": 1,
+      "drawn": false,
+      "flags": {},
+      "_key": "!tables.results!8uryllYJ3XiglMQ7.54ewcszQtTAqcwBz"
+    },
+    {
+      "text": "Dientes puntiagudos",
+      "range": [
+        79,
+        80
+      ],
+      "_id": "9r3TYXEbUJoVLJZJ",
+      "type": "text",
+      "img": "icons/svg/d20-black.svg",
+      "documentId": null,
+      "weight": 2,
+      "drawn": false,
+      "flags": {},
+      "_key": "!tables.results!8uryllYJ3XiglMQ7.9r3TYXEbUJoVLJZJ"
+    },
+    {
+      "text": "Colmillos",
+      "range": [
+        81,
+        81
+      ],
+      "_id": "clJ8a4d9bXKCfKbd",
+      "type": "text",
+      "img": "icons/svg/d20-black.svg",
+      "documentId": null,
+      "weight": 1,
+      "drawn": false,
+      "flags": {},
+      "_key": "!tables.results!8uryllYJ3XiglMQ7.clJ8a4d9bXKCfKbd"
+    },
+    {
+      "text": "Dientes negros",
+      "range": [
+        82,
+        82
+      ],
+      "_id": "n8CbM0gPru7fyK8G",
+      "type": "text",
+      "img": "icons/svg/d20-black.svg",
+      "documentId": null,
+      "weight": 1,
+      "drawn": false,
+      "flags": {},
+      "_key": "!tables.results!8uryllYJ3XiglMQ7.n8CbM0gPru7fyK8G"
+    },
+    {
+      "text": "Dientes rojos",
+      "range": [
+        83,
+        83
+      ],
+      "_id": "uAy0Fgb9bEOUylB8",
+      "type": "text",
+      "img": "icons/svg/d20-black.svg",
+      "documentId": null,
+      "weight": 1,
+      "drawn": false,
+      "flags": {},
+      "_key": "!tables.results!8uryllYJ3XiglMQ7.uAy0Fgb9bEOUylB8"
+    },
+    {
+      "text": "Dientes morados",
+      "range": [
+        84,
+        84
+      ],
+      "_id": "uhWbtdSWuNBBQkQO",
+      "type": "text",
+      "img": "icons/svg/d20-black.svg",
+      "documentId": null,
+      "weight": 1,
+      "drawn": false,
+      "flags": {},
+      "_key": "!tables.results!8uryllYJ3XiglMQ7.uhWbtdSWuNBBQkQO"
+    },
+    {
+      "text": "Dientes verdes",
+      "range": [
+        85,
+        85
+      ],
+      "_id": "h45O84bScL1euvgQ",
+      "type": "text",
+      "img": "icons/svg/d20-black.svg",
+      "documentId": null,
+      "weight": 1,
+      "drawn": false,
+      "flags": {},
+      "_key": "!tables.results!8uryllYJ3XiglMQ7.h45O84bScL1euvgQ"
+    },
+    {
+      "text": "Labios morados",
+      "range": [
+        86,
+        86
+      ],
+      "_id": "DmgUKec3aU2jx4JV",
+      "type": "text",
+      "img": "icons/svg/d20-black.svg",
+      "documentId": null,
+      "weight": 1,
+      "drawn": false,
+      "flags": {},
+      "_key": "!tables.results!8uryllYJ3XiglMQ7.DmgUKec3aU2jx4JV"
+    },
+    {
+      "text": "Labios verdes",
+      "range": [
+        87,
+        87
+      ],
+      "_id": "VvcIEtkRiYziIztZ",
+      "type": "text",
+      "img": "icons/svg/d20-black.svg",
+      "documentId": null,
+      "weight": 1,
+      "drawn": false,
+      "flags": {},
+      "_key": "!tables.results!8uryllYJ3XiglMQ7.VvcIEtkRiYziIztZ"
+    },
+    {
+      "text": "Labios amarillos",
+      "range": [
+        88,
+        88
+      ],
+      "_id": "SnMCXnFpcd6URSoX",
+      "type": "text",
+      "img": "icons/svg/d20-black.svg",
+      "documentId": null,
+      "weight": 1,
+      "drawn": false,
+      "flags": {},
+      "_key": "!tables.results!8uryllYJ3XiglMQ7.SnMCXnFpcd6URSoX"
+    },
+    {
+      "text": "Labios blancos",
+      "range": [
+        89,
+        89
+      ],
+      "_id": "vfh5pjBaz8161J0Z",
+      "type": "text",
+      "img": "icons/svg/d20-black.svg",
+      "documentId": null,
+      "weight": 1,
+      "drawn": false,
+      "flags": {},
+      "_key": "!tables.results!8uryllYJ3XiglMQ7.vfh5pjBaz8161J0Z"
+    },
+    {
+      "text": "Labios negros",
+      "range": [
+        90,
+        90
+      ],
+      "_id": "UurjsQ0LJyv9kI3Z",
+      "type": "text",
+      "img": "icons/svg/d20-black.svg",
+      "documentId": null,
+      "weight": 1,
+      "drawn": false,
+      "flags": {},
+      "_key": "!tables.results!8uryllYJ3XiglMQ7.UurjsQ0LJyv9kI3Z"
+    },
+    {
+      "text": "Labios azules",
+      "range": [
+        91,
+        91
+      ],
+      "_id": "83WriwzLipFwYn8s",
+      "type": "text",
+      "img": "icons/svg/d20-black.svg",
+      "documentId": null,
+      "weight": 1,
+      "drawn": false,
+      "flags": {},
+      "_key": "!tables.results!8uryllYJ3XiglMQ7.83WriwzLipFwYn8s"
+    },
+    {
+      "text": "Saliva morada",
+      "range": [
+        92,
+        92
+      ],
+      "_id": "0ROXAtCBDbm8GMKV",
+      "type": "text",
+      "img": "icons/svg/d20-black.svg",
+      "documentId": null,
+      "weight": 1,
+      "drawn": false,
+      "flags": {},
+      "_key": "!tables.results!8uryllYJ3XiglMQ7.0ROXAtCBDbm8GMKV"
+    },
+    {
+      "text": "Saliva roja",
+      "range": [
+        93,
+        93
+      ],
+      "_id": "KUtGP81a7jO9sUeb",
+      "type": "text",
+      "img": "icons/svg/d20-black.svg",
+      "documentId": null,
+      "weight": 1,
+      "drawn": false,
+      "flags": {},
+      "_key": "!tables.results!8uryllYJ3XiglMQ7.KUtGP81a7jO9sUeb"
+    },
+    {
+      "text": "Saliva amarilla",
+      "range": [
+        94,
+        94
+      ],
+      "_id": "7bg73LZMrw6GGiOV",
+      "type": "text",
+      "img": "icons/svg/d20-black.svg",
+      "documentId": null,
+      "weight": 1,
+      "drawn": false,
+      "flags": {},
+      "_key": "!tables.results!8uryllYJ3XiglMQ7.7bg73LZMrw6GGiOV"
+    },
+    {
+      "text": "Saliva blanca",
+      "range": [
+        95,
+        95
+      ],
+      "_id": "UbVKqQH1Ej5HLOMZ",
+      "type": "text",
+      "img": "icons/svg/d20-black.svg",
+      "documentId": null,
+      "weight": 1,
+      "drawn": false,
+      "flags": {},
+      "_key": "!tables.results!8uryllYJ3XiglMQ7.UbVKqQH1Ej5HLOMZ"
+    },
+    {
+      "text": "Saliva negra",
+      "range": [
+        96,
+        96
+      ],
+      "_id": "oUaPgkA11JA8uxfG",
+      "type": "text",
+      "img": "icons/svg/d20-black.svg",
+      "documentId": null,
+      "weight": 1,
+      "drawn": false,
+      "flags": {},
+      "_key": "!tables.results!8uryllYJ3XiglMQ7.oUaPgkA11JA8uxfG"
+    },
+    {
+      "text": "Olor característico",
+      "range": [
+        97,
+        98
+      ],
+      "_id": "4cPypqAfl29XF070",
+      "type": "text",
+      "img": "icons/svg/d20-black.svg",
+      "documentId": null,
+      "weight": 2,
+      "drawn": false,
+      "flags": {},
+      "_key": "!tables.results!8uryllYJ3XiglMQ7.4cPypqAfl29XF070"
+    },
+    {
+      "text": "Plumas",
+      "range": [
+        99,
+        99
+      ],
+      "_id": "0g72ikyuTb0yDB7g",
+      "type": "text",
+      "img": "icons/svg/d20-black.svg",
+      "documentId": null,
+      "weight": 1,
+      "drawn": false,
+      "flags": {},
+      "_key": "!tables.results!8uryllYJ3XiglMQ7.0g72ikyuTb0yDB7g"
+    },
+    {
+      "text": "Cresta en la cabeza",
+      "range": [
+        100,
+        100
+      ],
+      "_id": "FQW5Xk4FLTryEyxS",
+      "type": "text",
+      "img": "icons/svg/d20-black.svg",
+      "documentId": null,
+      "weight": 1,
+      "drawn": false,
+      "flags": {},
+      "_key": "!tables.results!8uryllYJ3XiglMQ7.FQW5Xk4FLTryEyxS"
+    }
+  ],
+  "img": "icons/svg/d20-grey.svg",
+  "description": "<p>Las mutaciones cosméticas no afectan más que al aspecto del personaje. Ninguna es tan acusada como para hacer que un personaje sea claramente más o menos atractivo. Son simplemente alteraciones distintivas</p>",
+  "replacement": true,
+  "displayRoll": true,
+  "folder": "gdt026VFGyPB0bjs",
+  "ownership": {
+    "default": 0,
+    "8a7UeBuE2Te4Qbf0": 3
+  },
+  "flags": {},
+  "_stats": {
+    "compendiumSource": null,
+    "duplicateSource": null,
+    "coreVersion": "12.331",
+    "systemId": "cyphersystem",
+    "systemVersion": "3.0.0",
+    "createdTime": 1722183204987,
+    "modifiedTime": 1725174193035,
+    "lastModifiedBy": "8a7UeBuE2Te4Qbf0"
+  },
+  "_id": "8uryllYJ3XiglMQ7",
+  "sort": 100000,
+  "_key": "!tables!8uryllYJ3XiglMQ7"
+}

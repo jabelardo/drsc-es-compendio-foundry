@@ -1,0 +1,60 @@
+{
+  "type": "ability",
+  "name": "Truco de costura",
+  "img": "systems/cyphersystem/icons/items/ability.svg",
+  "system": {
+    "version": 2,
+    "description": "<p>Coses entre sí dos piezas de tela o de cuero fino que tocas, hasta un total de unos 1,5 m² [2 yardas cuadradas]. Las puntadas tienen la misma calidad que las de un sastre o un marroquinero razonablemente hábil cosiendo a mano. Tú eliges el recorrido de las puntadas, así que podrías confeccionar una prenda de ropa lanzando este truco varias veces. En lugar de coser dos piezas, puedes deshacer las costuras de un objeto que tocas, hasta un total de 1,5 m² [2 yardas cuadradas]. Acción.</p>",
+    "archived": false,
+    "favorite": false,
+    "settings": {
+      "rollButton": {
+        "pool": "Pool",
+        "skill": "Practiced",
+        "assets": "0",
+        "effort1": "0",
+        "effort2": "0",
+        "effort3": "0",
+        "stepModifier": "eased",
+        "additionalSteps": 0,
+        "additionalCost": 0,
+        "damage": 0,
+        "damagePerLOE": 3,
+        "teen": "",
+        "bonus": 0,
+        "macroUuid": "",
+        "macroExecuteAsGM": false
+      },
+      "general": {
+        "sorting": "Ability",
+        "spellTier": "low",
+        "unmaskedForm": "Mask"
+      }
+    },
+    "basic": {
+      "cost": "1",
+      "pool": "Intellect"
+    }
+  },
+  "effects": [],
+  "folder": null,
+  "flags": {},
+  "_stats": {
+    "compendiumSource": null,
+    "duplicateSource": null,
+    "coreVersion": "12.331",
+    "systemId": "cyphersystem",
+    "systemVersion": "3.1.1",
+    "createdTime": 1728663288902,
+    "modifiedTime": 1728663288902,
+    "lastModifiedBy": "8a7UeBuE2Te4Qbf0"
+  },
+  "_id": "arPJ55p5t74PLExH",
+  "sort": 400000,
+  "ownership": {
+    "default": 0,
+    "Y5l4os2gH4UB8COB": 3,
+    "8a7UeBuE2Te4Qbf0": 3
+  },
+  "_key": "!items!arPJ55p5t74PLExH"
+}

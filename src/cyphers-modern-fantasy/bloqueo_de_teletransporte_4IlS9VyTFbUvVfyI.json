@@ -1,0 +1,45 @@
+{
+  "type": "cypher",
+  "name": "Bloqueo de teletransporte",
+  "img": "systems/cyphersystem/icons/items/cypher.svg",
+  "system": {
+    "version": 2,
+    "description": "<p><strong>Nivel:</strong> 1d6 + 4</p><p><strong>Aspecto:</strong> Nido de pájaro, mando a distancia, pieza de construcción</p><p><strong>Efecto:</strong> Un área corta dentro del alcance inmediato del usuario queda protegida contra cualquier efecto de teletransporte u otra capacidad que permita viajar sin desplazamiento físico directo (incluidas las capacidades pensadas específicamente para sortear obstáculos, como @UUID[Compendium.drsc-es-compendio-foundry.abilities.Item.asABBkIqO5MSTxQ0]{Sortear barrera}). Ninguna criatura de nivel inferior al del Cypher puede usar estos métodos para entrar o salir. Los personajes jugadores que usen esas capacidades deben tener éxito en una tarea basada en el Intelecto con una dificultad igual al nivel del Cypher para entrar en el área o salir de ella. El bloqueo dura un día por nivel del Cypher.</p>",
+    "archived": false,
+    "favorite": false,
+    "basic": {
+      "level": "1d6 + 4",
+      "type": [
+        2,
+        1
+      ],
+      "identified": true
+    },
+    "settings": {
+      "general": {
+        "nameUnidentified": ""
+      }
+    }
+  },
+  "effects": [],
+  "folder": null,
+  "flags": {},
+  "_stats": {
+    "compendiumSource": null,
+    "duplicateSource": null,
+    "coreVersion": "12.331",
+    "systemId": "cyphersystem",
+    "systemVersion": "3.1.1",
+    "createdTime": 1728664733345,
+    "modifiedTime": 1728665612330,
+    "lastModifiedBy": "8a7UeBuE2Te4Qbf0"
+  },
+  "_id": "4IlS9VyTFbUvVfyI",
+  "sort": 500000,
+  "ownership": {
+    "default": 0,
+    "Y5l4os2gH4UB8COB": 3,
+    "8a7UeBuE2Te4Qbf0": 3
+  },
+  "_key": "!items!4IlS9VyTFbUvVfyI"
+}

@@ -1,0 +1,41 @@
+{
+  "name": "Preferiría estar leyendo",
+  "_id": "2yqe0wmxM50hiCKk",
+  "folder": null,
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {},
+  "categories": [],
+  "_key": "!journal!2yqe0wmxM50hiCKk",
+  "pages": [
+    {
+      "name": "Preferiría estar leyendo",
+      "type": "text",
+      "_id": "cx1xxp9JI9vzlobW",
+      "sort": 0,
+      "title": {
+        "show": true,
+        "level": 1
+      },
+      "image": {},
+      "text": {
+        "format": 1,
+        "content": "<p>@focus</p><p>@UUID[Compendium.drsc-es-compendio-foundry.cypher-journals.JournalEntry.HU5p27cbP2MeMvJY.JournalEntryPage.A8Dm3MfQl89ti2yr]{Preferiría estar leyendo}</p><p>Los libros son tus amigos. ¿Qué es más importante que el conocimiento? Nada.</p><p>@ability @Compendium[drsc-es-compendio-foundry.abilities.vPraXsdXkCmaoBbI] @tier 1</p><p>@ability @Compendium[drsc-es-compendio-foundry.abilities.34Ycb9VK8JwHgSl4] @tier 2</p><p>Elige uno de:</p><p>@ability @Compendium[drsc-es-compendio-foundry.abilities.wJSxVM8fWADJtTSd] @tier 3</p><p>@ability @Compendium[drsc-es-compendio-foundry.abilities.dVh39nh5ARUxreUc] @tier 3</p><p>@ability @Compendium[drsc-es-compendio-foundry.abilities.vPraXsdXkCmaoBbI] @tier 4</p><p>@ability @Compendium[drsc-es-compendio-foundry.abilities.wlkPdME0r3hx9VbE] @tier 4</p><p>@ability @Compendium[drsc-es-compendio-foundry.abilities.34Ycb9VK8JwHgSl4] @tier 5</p><p>@ability @Compendium[drsc-es-compendio-foundry.abilities.vPraXsdXkCmaoBbI] @tier 6</p><p>Elige uno de:</p><p>@ability @Compendium[drsc-es-compendio-foundry.abilities.sq2JJtnRtSthJSYL] @tier 6</p><p>@ability @Compendium[drsc-es-compendio-foundry.abilities.lbXg8UlSCG23yxO4] @tier 6</p>",
+        "markdown": ""
+      },
+      "video": {
+        "controls": true,
+        "volume": 0.5
+      },
+      "src": null,
+      "system": {},
+      "ownership": {
+        "default": -1
+      },
+      "flags": {},
+      "_key": "!journal.pages!2yqe0wmxM50hiCKk.cx1xxp9JI9vzlobW"
+    }
+  ]
+}

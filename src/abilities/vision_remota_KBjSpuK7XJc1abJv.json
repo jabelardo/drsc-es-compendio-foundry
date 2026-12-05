@@ -1,0 +1,63 @@
+{
+  "_id": "KBjSpuK7XJc1abJv",
+  "name": "Visión remota",
+  "type": "ability",
+  "img": "systems/cyphersystem/icons/items/ability.svg",
+  "effects": [],
+  "folder": null,
+  "sort": 0,
+  "flags": {
+    "core": {
+      "sourceId": "Compendium.drsc-es-compendio-foundry.abilities.KBjSpuK7XJc1abJv"
+    }
+  },
+  "system": {
+    "version": 2,
+    "description": "<p>La distancia es una ilusión, ya que todo el espacio es un solo espacio. Con gran concentración, puedes ver otro lugar. Esta capacidad se puede utilizar de dos maneras:</p><ul><li><p>Distancia y dirección. Elige un punto a una distancia y en una dirección determinadas. Puedes ver desde ese punto como si hubieras usado la capacidad @UUID[Compendium.drsc-es-compendio-foundry.abilities.Item.bzy1KzO0oPmZGu2b]{Sensor} allí, pero sólo durante un minuto.</p></li><li><p>Piensa en un lugar que hayas visto antes, ya sea de forma convencional o utilizando la otra aplicación de este poder. Puedes ver desde ese punto de vista como si hubieras utilizado la capacidad @UUID[Compendium.drsc-es-compendio-foundry.abilities.Item.bzy1KzO0oPmZGu2b]{Sensor} allí, pero sólo durante una o dos rondas.</p></li></ul><p>Cualquiera de las dos aplicaciones lleva desde una acción hasta horas de concentración, dependiendo de lo que el DJ considere apropiado debido al tiempo, la distancia u otras circunstancias atenuantes. Sin embargo, no se sabe de antemano cuánto tiempo llevará. Acción para iniciar; acción cada ronda para concentrarse.</p>",
+    "archived": false,
+    "favorite": false,
+    "settings": {
+      "rollButton": {
+        "pool": "Pool",
+        "skill": "Practiced",
+        "assets": 0,
+        "effort1": 0,
+        "effort2": 0,
+        "effort3": 0,
+        "stepModifier": "eased",
+        "additionalSteps": 0,
+        "additionalCost": 0,
+        "damage": 0,
+        "damagePerLOE": 3,
+        "teen": "",
+        "bonus": 0,
+        "macroUuid": "",
+        "macroExecuteAsGM": false
+      },
+      "general": {
+        "sorting": "Ability",
+        "spellTier": "low",
+        "unmaskedForm": "Mask"
+      }
+    },
+    "basic": {
+      "cost": "6",
+      "pool": "Intellect"
+    }
+  },
+  "ownership": {
+    "default": 0,
+    "k2TkElLx959B0lm5": 3
+  },
+  "_stats": {
+    "systemId": "cyphersystem",
+    "systemVersion": "2.0.0-a1",
+    "coreVersion": "12.328",
+    "createdTime": null,
+    "modifiedTime": 1664959723300,
+    "lastModifiedBy": "rLeavHPrdkq6xjNt",
+    "compendiumSource": "Compendium.drsc-es-compendio-foundry.abilities.KBjSpuK7XJc1abJv",
+    "duplicateSource": null
+  },
+  "_key": "!items!KBjSpuK7XJc1abJv"
+}

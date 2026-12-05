@@ -1,0 +1,169 @@
+{
+  "name": "Serpiente gigante",
+  "type": "npc",
+  "img": "modules/drsc-es-compendio-foundry/img/tokens/animal_mundane.webp",
+  "system": {
+    "version": 4,
+    "basic": {
+      "level": 4
+    },
+    "pools": {
+      "health": {
+        "value": 18,
+        "max": 18
+      }
+    },
+    "combat": {
+      "damage": 4,
+      "armor": 2
+    },
+    "description": "",
+    "notes": "<p>Los que están a punto de tropezar con la presencia de una serpiente gigante de al menos 15 m [50 pies] de largo son advertidos por la piel que desprende y por los huesos agrietados y resbaladizos de las víctimas digeridas.</p><p><strong>Motivación:</strong> Alimentación (carne)</p><p><strong>Entorno:</strong> Cualquier lugar donde pueda acechar una serpiente gigante, incluyendo selvas, alcantarillas, cuevas y tubos de acceso a naves espaciales.</p><p><strong>Salud:</strong> 18</p><p><strong>Daño que inflige:</strong> 5 puntos o más; ver Combate</p><p><strong>Armadura:</strong> 2</p><p><strong>Movimiento:</strong> Corto</p><p><strong>Ajustes:</strong> Nivel 6 para percepción y sigilo; nivel 3 para Defensa por Velocidad debido al tamaño</p><p><strong>Combate:</strong> Una serpiente gigante muerde a los enemigos, preferiblemente desde una emboscada, obstaculizando la Defensa por Velocidad del objetivo en dos grados. Si tiene éxito, el mordisco de la serpiente inflige 8 puntos de daño por ese ataque. Si se falla la tirada de Defensa por Vigor, el mordisco también inflige 3 puntos de daño de Velocidad (ignora la Armadura). Una serpiente gigante puede enroscarse alrededor de una víctima dormida, aturdida o incapacitada. Las víctimas atrapadas reciben automáticamente 5 puntos de daño por aplastamiento cada ronda hasta que se liberan.</p><p>Las serpientes gigantes pierden sus ajustes de percepción y sigilo en climas fríos y cuando son atacadas con habilidades que reducen la temperatura. Así, las criaturas se retiran del frío.</p><p><strong>Interacción:</strong> Una serpiente gigante es un depredador que considera a otras criaturas como alimento, aunque las ignora cuando está ocupada digiriendo una comida.</p><p><strong>Uso:</strong> Los personajes notan algo raro cuando ven ojos centelleantes que se asoman desde la oscuridad, mirando como si quisieran inmovilizar a las víctimas con frío terror.</p><p><strong>Botín:</strong> Los excrementos o el gaznate de una serpiente gigante pueden contener algunos Cyphers y posiblemente un artefacto que la criatura no pudo digerir.</p><blockquote><p><strong>Intromisión del DJ:</strong> El veneno de la serpiente afecta al personaje con más fuerza. En lugar de limitarse a infligir daño de Velocidad, también paraliza al personaje durante un minuto, aunque después de un par de rondas, la víctima puede hacer otra tirada de Defensa por Vigor para deshacerse de los efectos del veneno antes de tiempo.</p></blockquote>",
+    "settings": {
+      "general": {
+        "initiativeBonus": 0,
+        "hideArchive": false
+      },
+      "equipment": {
+        "ammo": {
+          "active": false
+        },
+        "attacks": {
+          "active": false
+        },
+        "armor": {
+          "active": false
+        },
+        "cyphers": {
+          "active": false,
+          "label": ""
+        },
+        "artifacts": {
+          "active": false,
+          "label": ""
+        },
+        "oddities": {
+          "active": false,
+          "label": ""
+        },
+        "materials": {
+          "active": false,
+          "label": ""
+        }
+      }
+    }
+  },
+  "prototypeToken": {
+    "name": "Serpiente gigante",
+    "displayName": 50,
+    "actorLink": false,
+    "texture": {
+      "src": "modules/drsc-es-compendio-foundry/img/tokens/animal_mundane.webp",
+      "scaleX": 1,
+      "scaleY": 1,
+      "offsetX": 0,
+      "offsetY": 0,
+      "rotation": 0,
+      "tint": "#ffffff",
+      "anchorX": 0.5,
+      "anchorY": 0.5,
+      "fit": "contain",
+      "alphaThreshold": 0.75
+    },
+    "width": 1,
+    "height": 1,
+    "lockRotation": false,
+    "rotation": 0,
+    "alpha": 1,
+    "disposition": -1,
+    "displayBars": 40,
+    "bar1": {
+      "attribute": "pools.health"
+    },
+    "bar2": {
+      "attribute": "basic.level"
+    },
+    "light": {
+      "alpha": 0.5,
+      "angle": 360,
+      "bright": 0,
+      "color": null,
+      "coloration": 1,
+      "dim": 0,
+      "attenuation": 0.5,
+      "luminosity": 0.5,
+      "saturation": 0,
+      "contrast": 0,
+      "shadows": 0,
+      "animation": {
+        "type": null,
+        "speed": 5,
+        "intensity": 5,
+        "reverse": false
+      },
+      "darkness": {
+        "min": 0,
+        "max": 1
+      },
+      "negative": false,
+      "priority": 0
+    },
+    "sight": {
+      "enabled": false,
+      "range": 0,
+      "angle": 360,
+      "visionMode": "basic",
+      "color": null,
+      "attenuation": 0.1,
+      "brightness": 0,
+      "saturation": 0,
+      "contrast": 0
+    },
+    "detectionModes": [],
+    "flags": {},
+    "randomImg": false,
+    "appendNumber": false,
+    "prependAdjective": false,
+    "hexagonalShape": 0,
+    "occludable": {
+      "radius": 0
+    },
+    "ring": {
+      "enabled": false,
+      "colors": {
+        "ring": null,
+        "background": null
+      },
+      "effects": 1,
+      "subject": {
+        "scale": 1,
+        "texture": null
+      }
+    }
+  },
+  "items": [],
+  "effects": [],
+  "ownership": {
+    "default": 0,
+    "yThCrv1jSfPXOC2U": 3
+  },
+  "flags": {
+    "core": {
+      "sourceId": "Actor.U17oAbWQRBhPMSUs"
+    }
+  },
+  "_stats": {
+    "systemId": "cyphersystem",
+    "systemVersion": "2.11.1",
+    "coreVersion": "12.331",
+    "createdTime": 1676298531112,
+    "modifiedTime": 1725196366349,
+    "lastModifiedBy": "8a7UeBuE2Te4Qbf0",
+    "compendiumSource": "Actor.U17oAbWQRBhPMSUs",
+    "duplicateSource": null
+  },
+  "folder": null,
+  "sort": 11200000,
+  "_id": "hZxZFTTFoxFHjYJH",
+  "_key": "!actors!hZxZFTTFoxFHjYJH"
+}

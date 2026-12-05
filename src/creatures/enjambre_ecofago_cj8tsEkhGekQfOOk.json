@@ -1,0 +1,169 @@
+{
+  "name": "Enjambre ecófago",
+  "type": "npc",
+  "img": "modules/drsc-es-compendio-foundry/img/tokens/construct_technological.webp",
+  "system": {
+    "version": 4,
+    "basic": {
+      "level": 4
+    },
+    "pools": {
+      "health": {
+        "value": 12,
+        "max": 12
+      }
+    },
+    "combat": {
+      "damage": 4,
+      "armor": 0
+    },
+    "description": "",
+    "notes": "<p>Las nanomáquinas diminutas pueden ser herramientas increíblemente útiles. Pero también pueden convertirse en una terrible amenaza. Al igual que las células de un organismo vivo que desarrollan cáncer, estos robots autorreplicantes fuera de control pueden consumir todo lo que encuentran a su paso mientras construyen más de sí mismos. Un enjambre típico mide unos 6 m [20 pies] de diámetro y está formado por millones de minúsculas máquinas individuales. Sin embargo, varios enjambres pueden actuar juntos, creando una nube de muerte mucho mayor con un único propósito: comer y replicarse. Capaces de desplazarse grandes distancias planeando por el aire, los enjambres nubosos adoptan formas intrigantes y ondulan con patrones matemáticos al acercarse a un objetivo potencial, bellos y mortíferos.</p><p>Los enjambres ecófagos a veces construyen extrañas estructuras o artefactos tras su alimentación, como enormes hormigueros o avisperos metálicos, o algo sin ninguna referencia en el mundo natural.</p><p><strong>Motivación:</strong> Alimentación (materia, incluida la carne)</p><p>Entorno: Los enjambres ecófagos se sienten más atraídos por zonas ricas en metales de tierras raras, como grandes ciudades o estaciones espaciales donde todo el mundo lleva un smartphone, gafas AR o algo similar</p><p><strong>Salud:</strong> 12</p><p><strong>Daño que inflige:</strong> 4 puntos</p><p><strong>Movimiento:</strong> Vuela a larga distancia</p><p><strong>Combate:</strong> Como masa de incontables máquinas diminutas, un enjambre ecófago puede fluir alrededor de obstáculos y colarse por grietas lo bastante grandes como para permitir el paso de una sola máquina submilimétrica. Esto incluye pasar por encima y alrededor de otras criaturas. Los personajes tocados por un borde de ataque -o completamente envueltos en el \"cuerpo\" nebuloso- de un enjambre ecófago deben tener éxito en una tarea de Defensa por Vigor o recibir 4 puntos de daño. Si el personaje no lleva armadura de algún tipo, recibe 1 punto de daño aunque tenga éxito.</p><p>Por su parte, un enjambre ecófago ignora cualquier ataque que tenga como objetivo a una sola criatura (a menos que sea un ataque eléctrico), pero recibe el daño normal de los ataques que afectan a un área (y de los ataques eléctricos), como una detonación. Un enjambre no puede entrar en líquidos, a menos que tarde una hora en construir nuevas subunidades que sean acuáticas.</p><p>Interacción: Alguien con la habilidad de comunicarse con máquinas podría ser capaz de interactuar con un enjambre. Incluso entonces, los intentos de influir en él se ven obstaculizados por tres grados.</p><p><strong>Uso:</strong> Una nueva y prometedora tecnología de \"impresión\" nanotecnológica fue pirateada por elementos radicales</p><blockquote><p><strong>Intromisión del DJ:</strong> El personaje debe tener éxito en una tirada de Defensa por Velocidad o su armadura (u otra pieza importante de equipo) es tomada por el enjambre.</p></blockquote>",
+    "settings": {
+      "general": {
+        "initiativeBonus": 0,
+        "hideArchive": false
+      },
+      "equipment": {
+        "ammo": {
+          "active": false
+        },
+        "attacks": {
+          "active": false
+        },
+        "armor": {
+          "active": false
+        },
+        "cyphers": {
+          "active": false,
+          "label": ""
+        },
+        "artifacts": {
+          "active": false,
+          "label": ""
+        },
+        "oddities": {
+          "active": false,
+          "label": ""
+        },
+        "materials": {
+          "active": false,
+          "label": ""
+        }
+      }
+    }
+  },
+  "prototypeToken": {
+    "name": "Enjambre ecófago",
+    "displayName": 50,
+    "actorLink": false,
+    "texture": {
+      "src": "modules/drsc-es-compendio-foundry/img/tokens/construct_technological.webp",
+      "scaleX": 1,
+      "scaleY": 1,
+      "offsetX": 0,
+      "offsetY": 0,
+      "rotation": 0,
+      "tint": "#ffffff",
+      "anchorX": 0.5,
+      "anchorY": 0.5,
+      "fit": "contain",
+      "alphaThreshold": 0.75
+    },
+    "width": 1,
+    "height": 1,
+    "lockRotation": false,
+    "rotation": 0,
+    "alpha": 1,
+    "disposition": -1,
+    "displayBars": 20,
+    "bar1": {
+      "attribute": "pools.health"
+    },
+    "bar2": {
+      "attribute": "basic.level"
+    },
+    "light": {
+      "alpha": 0.5,
+      "angle": 360,
+      "bright": 0,
+      "color": null,
+      "coloration": 1,
+      "dim": 0,
+      "attenuation": 0.5,
+      "luminosity": 0.5,
+      "saturation": 0,
+      "contrast": 0,
+      "shadows": 0,
+      "animation": {
+        "type": null,
+        "speed": 5,
+        "intensity": 5,
+        "reverse": false
+      },
+      "darkness": {
+        "min": 0,
+        "max": 1
+      },
+      "negative": false,
+      "priority": 0
+    },
+    "sight": {
+      "enabled": false,
+      "range": 0,
+      "angle": 360,
+      "visionMode": "basic",
+      "color": null,
+      "attenuation": 0.1,
+      "brightness": 0,
+      "saturation": 0,
+      "contrast": 0
+    },
+    "detectionModes": [],
+    "flags": {},
+    "randomImg": false,
+    "appendNumber": false,
+    "prependAdjective": false,
+    "hexagonalShape": 0,
+    "occludable": {
+      "radius": 0
+    },
+    "ring": {
+      "enabled": false,
+      "colors": {
+        "ring": null,
+        "background": null
+      },
+      "effects": 1,
+      "subject": {
+        "scale": 1,
+        "texture": null
+      }
+    }
+  },
+  "items": [],
+  "effects": [],
+  "ownership": {
+    "default": 0,
+    "yThCrv1jSfPXOC2U": 3
+  },
+  "flags": {
+    "core": {
+      "sourceId": "Actor.IrclbXS94OIO6QDp"
+    }
+  },
+  "_stats": {
+    "systemId": "cyphersystem",
+    "systemVersion": "2.11.1",
+    "coreVersion": "12.331",
+    "createdTime": 1676451008282,
+    "modifiedTime": 1744887170499,
+    "lastModifiedBy": "8a7UeBuE2Te4Qbf0",
+    "compendiumSource": "Actor.IrclbXS94OIO6QDp",
+    "duplicateSource": null
+  },
+  "folder": null,
+  "sort": 12100000,
+  "_id": "cj8tsEkhGekQfOOk",
+  "_key": "!actors!cj8tsEkhGekQfOOk"
+}

@@ -1,0 +1,45 @@
+{
+  "type": "cypher",
+  "name": "Miénteme",
+  "img": "systems/cyphersystem/icons/items/cypher.svg",
+  "system": {
+    "version": 2,
+    "description": "<p><strong>Nivel:</strong> 1d6 + 4</p><p><strong>Aspecto:</strong> Lentillas, gafas protectoras, máscara</p><p><strong>Efecto:</strong> Una vez activado y puesto, permite al usuario ver a través de todos los engaños, espejismos e ilusiones (hasta el nivel del Cypher) durante un día. También le da un recurso en las tareas de mentir, hacer trampas, crear ilusiones y otras tareas de engaño.</p>",
+    "archived": false,
+    "favorite": false,
+    "basic": {
+      "level": "1d6 + 4",
+      "type": [
+        2,
+        1
+      ],
+      "identified": true
+    },
+    "settings": {
+      "general": {
+        "nameUnidentified": ""
+      }
+    }
+  },
+  "effects": [],
+  "folder": null,
+  "flags": {},
+  "_stats": {
+    "compendiumSource": null,
+    "duplicateSource": null,
+    "coreVersion": "12.331",
+    "systemId": "cyphersystem",
+    "systemVersion": "3.1.1",
+    "createdTime": 1728664733345,
+    "modifiedTime": 1728665524420,
+    "lastModifiedBy": "8a7UeBuE2Te4Qbf0"
+  },
+  "_id": "oNrzcI5l3oGLWPgP",
+  "sort": 2600000,
+  "ownership": {
+    "default": 0,
+    "Y5l4os2gH4UB8COB": 3,
+    "8a7UeBuE2Te4Qbf0": 3
+  },
+  "_key": "!items!oNrzcI5l3oGLWPgP"
+}

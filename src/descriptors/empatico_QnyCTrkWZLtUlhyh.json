@@ -1,0 +1,41 @@
+{
+  "name": "Empático",
+  "_id": "QnyCTrkWZLtUlhyh",
+  "folder": null,
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {},
+  "categories": [],
+  "_key": "!journal!QnyCTrkWZLtUlhyh",
+  "pages": [
+    {
+      "name": "Empático",
+      "type": "text",
+      "_id": "MpWFYs5I3nVD0fo9",
+      "sort": 0,
+      "title": {
+        "show": true,
+        "level": 1
+      },
+      "image": {},
+      "text": {
+        "format": 1,
+        "content": "<p>@descriptor</p><p>@UUID[Compendium.drsc-es-compendio-foundry.cypher-journals.JournalEntry.6Ql7mKUBM7evgCNf.JournalEntryPage.xdgnS31Q5AzRGUKY]{Empático}</p><p>Los demás son libros abiertos para ti. Puede que tengas un don para leer los gestos de una persona, esos movimientos sutiles que transmiten el estado de ánimo y la disposición de un individuo. O puedes recibir información de forma más directa, sintiendo las emociones de una persona como si fueran cosas tangibles, sensaciones que rozan ligeramente tu mente. Tu don para la empatía te ayuda a desenvolverte en situaciones sociales y a controlarlas para evitar malentendidos y evitar que estallen conflictos inútiles.</p><p>El bombardeo constante de emociones por parte de los que te rodean probablemente te pase factura. Es posible que tiendas al estado de ánimo predominante, pasando de la felicidad vertiginosa a la tristeza amarga sin apenas avisar. O puede que te encierres en tí mismo y permanezcas inescrutable para los demás por un sentimiento de autoconservación o por un miedo inconsciente a que los demás sepan cómo te sientes realmente.</p><p>Obtienes las siguientes características:</p><ul><li><p><strong>Mente abierta:</strong> +4 a tu Reserva de Intelecto.</p></li><li><p><strong>Habilidad:</strong> Eres competente en las tareas que implican percibir emociones de otros, discernir disposiciones y tener una corazonada sobre la gente que te rodea.</p></li><li><p><strong>Habilidad:</strong> Eres competente en todas las tareas que impliquen una interacción social, agradable o no.</p></li><li><p><strong>Incapacidad:</strong> Ser tan receptivo a los pensamientos y estados de ánimo de los demás te hace vulnerable a cualquier cosa que ataque tu mente. Las tiradas de Defensa por Intelecto se ven obstaculizadas.</p></li><li><p><strong>Vínculo con la aventura inicial:</strong> De la siguiente lista, elige cómo te involucraste en la primera aventura.</p></li></ul><ol><li>Has percibido el compromiso con la tarea que tienen los otros PJs y te has sentido movido a ayudarles.</li><li>Has establecido un vínculo estrecho con otro PJ y no puedes soportar separarte de él.</li><li>Has percibido algo extraño en uno de los PJs y has decidido unirte al grupo para ver si puedes percibirlo de nuevo y descubrir la verdad.</li><li>Te uniste a los PJs para escapar de una relación desagradable o de un entorno negativo.</li></ol><p>@intellect +4</p>",
+        "markdown": ""
+      },
+      "video": {
+        "controls": true,
+        "volume": 0.5
+      },
+      "src": null,
+      "system": {},
+      "ownership": {
+        "default": -1
+      },
+      "flags": {},
+      "_key": "!journal.pages!QnyCTrkWZLtUlhyh.MpWFYs5I3nVD0fo9"
+    }
+  ]
+}

@@ -1,0 +1,41 @@
+{
+  "name": "Calcula lo incalculable",
+  "_id": "n1hUUBqHuoDF0joo",
+  "folder": null,
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {},
+  "categories": [],
+  "_key": "!journal!n1hUUBqHuoDF0joo",
+  "pages": [
+    {
+      "name": "Calcula lo incalculable",
+      "type": "text",
+      "_id": "t5LkreAWmpJhs8Ip",
+      "sort": 0,
+      "title": {
+        "show": true,
+        "level": 1
+      },
+      "image": {},
+      "text": {
+        "format": 1,
+        "content": "<p>@focus</p><p>@UUID[Compendium.drsc-es-compendio-foundry.cypher-journals.JournalEntry.HU5p27cbP2MeMvJY.JournalEntryPage.vauQ5bghXoOTuR9U]{Calcula lo incalculable}</p><p>Tu impresionante capacidad matemática le permite modelar el mundo en tiempo real, lo que le da un ventaja sobre todos.</p><p>@ability @Compendium[drsc-es-compendio-foundry.abilities.vcbIe2sSMKJmawl4] @tier 1</p><p>@ability @Compendium[drsc-es-compendio-foundry.abilities.A853pOqz5BmPfh4w] @tier 1</p><p>@ability @Compendium[drsc-es-compendio-foundry.abilities.V5oEOJ4i32t97yOG] @tier 2</p><p>Elige uno de:</p><p>@ability @Compendium[drsc-es-compendio-foundry.abilities.CNw7shehsdySzhAK] @tier 3</p><p>@ability @Compendium[drsc-es-compendio-foundry.abilities.7GsuhcRTpDX0d1em] @tier 3</p><p>@ability @Compendium[drsc-es-compendio-foundry.abilities.Z7JkIlrv7gxim4Fn] @tier 4</p><p>@ability @Compendium[drsc-es-compendio-foundry.abilities.34Ycb9VK8JwHgSl4] @tier 5</p><p>@ability @Compendium[drsc-es-compendio-foundry.abilities.GnQRIvynqXx1R2a0] @tier 5</p><p>Elige uno de:</p><p>@ability @Compendium[drsc-es-compendio-foundry.abilities.wlkPdME0r3hx9VbE] @tier 6</p><p>@ability @Compendium[drsc-es-compendio-foundry.abilities.34Ycb9VK8JwHgSl4] @tier 6</p>",
+        "markdown": ""
+      },
+      "video": {
+        "controls": true,
+        "volume": 0.5
+      },
+      "src": null,
+      "system": {},
+      "ownership": {
+        "default": -1
+      },
+      "flags": {},
+      "_key": "!journal.pages!n1hUUBqHuoDF0joo.t5LkreAWmpJhs8Ip"
+    }
+  ]
+}

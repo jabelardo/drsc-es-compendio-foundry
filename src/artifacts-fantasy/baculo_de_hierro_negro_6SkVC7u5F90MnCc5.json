@@ -1,0 +1,60 @@
+{
+  "name": "Báculo de hierro negro",
+  "type": "artifact",
+  "img": "systems/cyphersystem/icons/items/artifact.svg",
+  "effects": [],
+  "flags": {
+    "core": {
+      "sourceId": "Compendium.drsc-es-compendio-foundry.artifacts-fantasy.bw8VMGCiyQF5RFrW"
+    }
+  },
+  "system": {
+    "version": 2,
+    "description": "<p><strong>Nivel:</strong> 1d6 + 2</p><p><strong>Aspecto:</strong> Báculo de hierro negro engarzado con una diadema de cristal en forma de ojo</p><p><strong>Efecto:</strong> El portador puede usar una acción para obtener uno de los siguientes efectos.</p><p><strong>Influencia:</strong> El portador realiza un ataque mental a una criatura dentro del alcance inmediato proporcionando una sugerencia. El objetivo afectado sigue cualquier sugerencia durante su siguiente turno que no cause daño directo a sí mismo o a sus aliados.</p><p><strong>Relámpago:</strong> El portador descarga un rayo que ataca a todos los objetivos a lo largo de una línea recta hasta largo alcance, infligiendo un daño igual al nivel del artefacto.</p><p><strong>Escudo:</strong> Durante una hora, el portador obtiene el efecto protector de usar un escudo normal (un recurso en sus tiradas de Defensa por Velocidad). Este efecto es invisible y no requiere sostener un escudo; basta con tocar el báculo.</p><p>El báculo puede tener más de un efecto a la vez (como usar la capacidad de escudo y lanzar un relámpago a alguien), pero cada uno requiere una activación y una tirada de agotamiento distintas.</p><p><strong>Agotamiento:</strong> 1 en 1d100</p>",
+    "archived": false,
+    "favorite": false,
+    "basic": {
+      "level": "1d6+2",
+      "depletion": "1 en [[/r 1d100 # Depletion roll]]",
+      "identified": true
+    },
+    "settings": {
+      "general": {
+        "nameUnidentified": ""
+      }
+    },
+    "rollButton": {
+      "pool": "Pool",
+      "skill": "Practiced",
+      "assets": 0,
+      "effort1": 0,
+      "effort2": 0,
+      "effort3": 0,
+      "stepModifier": "eased",
+      "additionalSteps": 0,
+      "additionalCost": 0,
+      "damage": 0,
+      "damagePerLOE": 3,
+      "teen": "",
+      "bonus": 0
+    }
+  },
+  "_stats": {
+    "systemId": "cyphersystem",
+    "systemVersion": "2.3.0",
+    "coreVersion": "12.328",
+    "createdTime": 1676367597896,
+    "modifiedTime": 1676451419117,
+    "lastModifiedBy": "yThCrv1jSfPXOC2U",
+    "compendiumSource": "Compendium.drsc-es-compendio-foundry.artifacts-fantasy.bw8VMGCiyQF5RFrW",
+    "duplicateSource": null
+  },
+  "folder": null,
+  "sort": 0,
+  "ownership": {
+    "default": 0,
+    "yThCrv1jSfPXOC2U": 3
+  },
+  "_id": "6SkVC7u5F90MnCc5",
+  "_key": "!items!6SkVC7u5F90MnCc5"
+}

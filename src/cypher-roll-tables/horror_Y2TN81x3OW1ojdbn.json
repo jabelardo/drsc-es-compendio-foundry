@@ -1,0 +1,23 @@
+{
+  "name": "Horror",
+  "sorting": "a",
+  "folder": null,
+  "type": "RollTable",
+  "_id": "Y2TN81x3OW1ojdbn",
+  "sort": 600000,
+  "color": null,
+  "flags": {},
+  "_stats": {
+    "systemId": "cyphersystem",
+    "systemVersion": "2.6.2",
+    "coreVersion": "12.330",
+    "createdTime": null,
+    "modifiedTime": 1725028601453,
+    "lastModifiedBy": "8a7UeBuE2Te4Qbf0",
+    "compendiumSource": null,
+    "duplicateSource": null
+  },
+  "description": "",
+  "_key": "!folders!Y2TN81x3OW1ojdbn",
+  "img": null
+}

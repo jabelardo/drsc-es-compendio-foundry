@@ -1,0 +1,63 @@
+{
+  "_id": "zdkVn6jIaanDoikV",
+  "name": "Curación biomórfica",
+  "type": "ability",
+  "img": "systems/cyphersystem/icons/items/ability.svg",
+  "effects": [],
+  "folder": null,
+  "sort": 0,
+  "flags": {
+    "core": {
+      "sourceId": "Compendium.drsc-es-compendio-foundry.abilities.zdkVn6jIaanDoikV"
+    }
+  },
+  "system": {
+    "version": 2,
+    "description": "<p>Envías conscientemente un pulso de tu campo biomórfico (una extraña energía que genera tu cuerpo) y lo concentras en una criatura viva a corto alcance. El objetivo obtiene una Tirada de Recuperación gratuita e inmediata de una acción. No puedes volver a utilizar esta capacidad en esa criatura hasta después de su siguiente descanso de diez horas. Acción.</p><blockquote><p><strong>Nota del editor:</strong> No está claro a qué se refiere el @UUID[Compendium.drsc-es-compendio-foundry.cypher-journals.JournalEntry.Dm0BRkeX6cIWXlAH.JournalEntryPage.IzNYDwYxAlHWhKXi]{\"+\" del coste en puntos} de @UUID[Compendium.drsc-es-compendio-foundry.abilities.Item.zdkVn6jIaanDoikV]{Curación biomórfica}. Si el DJ está de acuerdo, un PJ puede usar un nivel de Esfuerzo para ampliar el alcance de la capacidad de corto a largo, para añadir un objetivo más o para dar al objetivo un bonificador de +1 a la @UUID[Compendium.drsc-es-compendio-foundry.cypher-journals.JournalEntry.mgiS3RdzS6b5sIPJ.JournalEntryPage.Bp8D4zn2J0CsrqaP#recuperar-puntos-de-una-reserva]{tirada de recuperación} que provoca la capacidad.</p></blockquote>",
+    "archived": false,
+    "favorite": false,
+    "settings": {
+      "rollButton": {
+        "pool": "Pool",
+        "skill": "Practiced",
+        "assets": 0,
+        "effort1": 0,
+        "effort2": 0,
+        "effort3": 0,
+        "stepModifier": "eased",
+        "additionalSteps": 0,
+        "additionalCost": 0,
+        "damage": 0,
+        "damagePerLOE": 3,
+        "teen": "",
+        "bonus": 0,
+        "macroUuid": "",
+        "macroExecuteAsGM": false
+      },
+      "general": {
+        "sorting": "Ability",
+        "spellTier": "low",
+        "unmaskedForm": "Mask"
+      }
+    },
+    "basic": {
+      "cost": "4+",
+      "pool": "Might"
+    }
+  },
+  "ownership": {
+    "default": 0,
+    "k2TkElLx959B0lm5": 3
+  },
+  "_stats": {
+    "systemId": "cyphersystem",
+    "systemVersion": "2.0.0-a1",
+    "coreVersion": "12.328",
+    "createdTime": null,
+    "modifiedTime": 1664959713953,
+    "lastModifiedBy": "rLeavHPrdkq6xjNt",
+    "compendiumSource": "Compendium.drsc-es-compendio-foundry.abilities.zdkVn6jIaanDoikV",
+    "duplicateSource": null
+  },
+  "_key": "!items!zdkVn6jIaanDoikV"
+}

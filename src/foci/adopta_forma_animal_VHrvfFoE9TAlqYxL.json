@@ -1,0 +1,41 @@
+{
+  "name": "Adopta forma animal",
+  "_id": "VHrvfFoE9TAlqYxL",
+  "folder": null,
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {},
+  "categories": [],
+  "_key": "!journal!VHrvfFoE9TAlqYxL",
+  "pages": [
+    {
+      "name": "Adopta forma animal",
+      "type": "text",
+      "_id": "3Lc6BoJp04dhsiJk",
+      "sort": 0,
+      "title": {
+        "show": true,
+        "level": 1
+      },
+      "image": {},
+      "text": {
+        "format": 1,
+        "content": "<p>@focus</p><p>@UUID[Compendium.drsc-es-compendio-foundry.cypher-journals.JournalEntry.HU5p27cbP2MeMvJY.JournalEntryPage.WBhoYKNJklS2ktpf]{Adopta forma animal}</p><p>Un cambiaformas que puede adoptar la forma de varios animales.</p><p>@ability @Compendium[drsc-es-compendio-foundry.abilities.rJ4ZXuIcz0knY41H] @tier 1</p><p>@ability @Compendium[drsc-es-compendio-foundry.abilities.OIk4usP2NFT0tDu7] @tier 2</p><p>@ability @Compendium[drsc-es-compendio-foundry.abilities.gT21nqWZ9Es576oC] @tier 2</p><p>Elige uno de:</p><p>@ability @Compendium[drsc-es-compendio-foundry.abilities.Y4V4tXQ9lO0rMNKR] @tier 3</p><p>@ability @Compendium[drsc-es-compendio-foundry.abilities.Ee8QC6fkRvD1yw6h] @tier 3</p><p>@ability @Compendium[drsc-es-compendio-foundry.abilities.rJ4ZXuIcz0knY41H] @tier 3</p><p>@ability @Compendium[drsc-es-compendio-foundry.abilities.gXiq1edSDteTcfGC] @tier 4</p><p>@ability @Compendium[drsc-es-compendio-foundry.abilities.KGzAHs3qln0fNDjt] @tier 5</p><p>Elige uno de:</p><p>@ability @Compendium[drsc-es-compendio-foundry.abilities.iX07Ltb1JYr1nMYM] @tier 6</p><p>@ability @Compendium[drsc-es-compendio-foundry.abilities.QZZXgZ6PF8Eccs74] @tier 6</p>",
+        "markdown": ""
+      },
+      "video": {
+        "controls": true,
+        "volume": 0.5
+      },
+      "src": null,
+      "system": {},
+      "ownership": {
+        "default": -1
+      },
+      "flags": {},
+      "_key": "!journal.pages!VHrvfFoE9TAlqYxL.3Lc6BoJp04dhsiJk"
+    }
+  ]
+}

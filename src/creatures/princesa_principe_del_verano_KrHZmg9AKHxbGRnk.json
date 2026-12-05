@@ -1,0 +1,232 @@
+{
+  "_id": "KrHZmg9AKHxbGRnk",
+  "name": "Princesa/Príncipe del verano",
+  "type": "npc",
+  "img": "modules/drsc-es-compendio-foundry/img/tokens/fey_humanoid.webp",
+  "items": [],
+  "effects": [],
+  "folder": null,
+  "sort": 8200000,
+  "flags": {},
+  "system": {
+    "version": 4,
+    "basic": {
+      "level": 5
+    },
+    "pools": {
+      "health": {
+        "value": 22,
+        "max": 22
+      }
+    },
+    "combat": {
+      "damage": 5,
+      "armor": 2
+    },
+    "description": "",
+    "notes": "<p>La nobleza feérica es tan numerosa como las semillas de álamo en la brisa de junio. Pero eso no significa que cada uno no sea único, con una personalidad peculiar y un papel específico que desempeñar en la misteriosa Corte del Verano. Demostrando vida, vigor, depredación, crecimiento y competencia, las princesas y príncipes del verano son, por lo general, seres de calidez y generosidad. Pero si se les coge durante el cambio de estación, pueden ser adversarios mortales con igual facilidad. Los nobles feéricos se visten con costosas prendas diáfanas y fluidas, y a menudo llevan algún signo de su noble linaje, como una corona o una diadema.</p><p><strong>Motivación:</strong> Impredecible; defender el territorio y las prerrogativas de los feéricos</p><p><strong>Entorno:</strong> Casi cualquier región salvaje en solitario o al mando de un pequeño grupo de criaturas feéricas menores</p><p><strong>Salud:</strong> 22</p><p><strong>Daño que inflige:</strong> 5 puntos</p><p><strong>Armadura:</strong> 2</p><p><strong>Movimiento:</strong> Corto; corto cuando se desliza en el viento</p><p><strong>Ajustes:</strong> Nivel 7 para tareas relacionadas con el engaño, el disfraz, los modales cortesanos y las interacciones positivas</p><p><strong>Combate:</strong> La mayoría de las princesas y príncipes feéricos van armados con una elegante espada y posiblemente un arco tallado en madera de plata. Además, cada una conoce uno o más hechizos feéricos. Los hechizos feéricos incluyen los siguientes.</p><ul><li><p><strong>Sonrisa brillante:</strong> El objetivo debe tener éxito en una tarea de Defensa por Intelecto o hacer la voluntad de la criatura feérica durante un minuto.</p></li><li><p><strong>Aguamiel de oro:</strong> Los aliados que beben del frasco del hada ganan un recurso a todas las tareas de defensa durante diez horas.</p></li><li><p><strong>Recompensa nocturna:</strong> El objetivo sufre 5 puntos de daño de Intelecto (ignora la Armadura) y debe hacer una tirada de Defensa por Intelecto o quedarse dormido hasta un minuto.</p></li><li><p><strong>Confianza en el verano:</strong> Los objetivos seleccionados a corto alcance tienen un recurso en las tareas relacionadas con la resistencia al miedo y la actuación audaz.</p></li><li><p><strong>Espinas:</strong> El objetivo sufre 5 puntos de daño de Velocidad (ignora la Armadura) y debe tener éxito en una tarea de Defensa por Vigor o perder su próximo turno enredado en vides espinosas que crecen rápidamente.</p></li></ul><p>Los príncipes y princesas del verano recuperan 2 puntos de salud por ronda mientras su salud esté por encima de 0, a menos que hayan sido dañados con un arma argentada o de hierro frío.</p><p><strong>Interacción:</strong> La mayoría de los feéricos están dispuestos a hablar, y los de la Corte de Verano están especialmente dispuestos a hacer tratos. Sin embargo, las personas que negocian con los nobles feéricos deben tener cuidado para evitar ser engañados.</p><p><strong>Uso:</strong> Los personajes encuentran a un noble feérico herido y necesitado de ayuda.</p><p><strong>Botín:</strong> Además de ropas finas, equipo fino y una suma considerable de dinero, un príncipe o princesa del verano puede llevar algunas Cyphers e incluso un artefacto de hadas.</p><blockquote><p><strong>Intromisión del DJ:</strong> El personaje queda cegado hasta un minuto por un rayo de luz solar brillante a menos que tenga éxito en una tarea de Defensa por Vigor.</p></blockquote>",
+    "settings": {
+      "general": {
+        "initiativeBonus": 0,
+        "hideArchive": false
+      },
+      "equipment": {
+        "ammo": {
+          "active": false
+        },
+        "attacks": {
+          "active": false
+        },
+        "armor": {
+          "active": false
+        },
+        "cyphers": {
+          "active": false,
+          "label": ""
+        },
+        "artifacts": {
+          "active": false,
+          "label": ""
+        },
+        "oddities": {
+          "active": false,
+          "label": ""
+        },
+        "materials": {
+          "active": false,
+          "label": ""
+        }
+      },
+      "skills": {},
+      "abilities": {}
+    },
+    "teen": {
+      "pools": {},
+      "basic": {},
+      "settings": {}
+    }
+  },
+  "ownership": {
+    "default": 0,
+    "N1n5f3sdQOJFmoJe": 3
+  },
+  "prototypeToken": {
+    "name": "Princesa/Príncipe del verano",
+    "displayName": 50,
+    "actorLink": false,
+    "width": 1,
+    "height": 1,
+    "lockRotation": false,
+    "rotation": 0,
+    "alpha": 1,
+    "light": {
+      "alpha": 0.5,
+      "angle": 360,
+      "bright": 0,
+      "coloration": 1,
+      "dim": 0,
+      "luminosity": 0.5,
+      "saturation": 0,
+      "contrast": 0,
+      "shadows": 0,
+      "animation": {
+        "speed": 5,
+        "intensity": 5,
+        "reverse": false,
+        "type": null
+      },
+      "darkness": {
+        "min": 0,
+        "max": 1
+      },
+      "attenuation": 0.5,
+      "color": null,
+      "negative": false,
+      "priority": 0
+    },
+    "disposition": -1,
+    "displayBars": 20,
+    "bar1": {
+      "attribute": "pools.health"
+    },
+    "bar2": {
+      "attribute": "basic.level"
+    },
+    "flags": {
+      "barbrawl": {
+        "resourceBars": {
+          "bar1": {
+            "order": 0,
+            "id": "bar1",
+            "attribute": "pools.health",
+            "mincolor": "#FF0000",
+            "maxcolor": "#80FF00",
+            "position": "bottom-inner",
+            "otherVisibility": 0,
+            "ownerVisibility": 50,
+            "gmVisibility": -1,
+            "hideFull": false,
+            "hideEmpty": false,
+            "hideCombat": false,
+            "hideNoCombat": false,
+            "indentLeft": null,
+            "indentRight": null,
+            "shareHeight": false,
+            "style": "user",
+            "label": "",
+            "invert": false,
+            "invertDirection": false,
+            "subdivisions": null,
+            "subdivisionsOwner": false,
+            "fgImage": "",
+            "bgImage": "",
+            "opacity": null
+          },
+          "bar2": {
+            "order": 1,
+            "id": "bar2",
+            "attribute": "basic.level",
+            "max": null,
+            "mincolor": "#000080",
+            "maxcolor": "#80B3FF",
+            "position": "top-inner",
+            "otherVisibility": 0,
+            "ownerVisibility": 50,
+            "gmVisibility": -1,
+            "hideFull": false,
+            "hideEmpty": false,
+            "hideCombat": false,
+            "hideNoCombat": false,
+            "indentLeft": null,
+            "indentRight": null,
+            "shareHeight": false,
+            "style": "user",
+            "label": "",
+            "invert": false,
+            "invertDirection": false,
+            "subdivisions": null,
+            "subdivisionsOwner": false,
+            "fgImage": "",
+            "bgImage": "",
+            "opacity": null
+          }
+        }
+      }
+    },
+    "randomImg": false,
+    "texture": {
+      "src": "modules/drsc-es-compendio-foundry/img/tokens/fey_humanoid.webp",
+      "scaleX": 1,
+      "scaleY": 1,
+      "offsetX": 0,
+      "offsetY": 0,
+      "rotation": 0,
+      "tint": "#ffffff",
+      "anchorX": 0.5,
+      "anchorY": 0.5,
+      "fit": "contain",
+      "alphaThreshold": 0.75
+    },
+    "sight": {
+      "angle": 360,
+      "enabled": false,
+      "range": 0,
+      "brightness": 1,
+      "visionMode": "basic",
+      "color": null,
+      "attenuation": 0.1,
+      "saturation": 0,
+      "contrast": 0
+    },
+    "detectionModes": [],
+    "appendNumber": false,
+    "prependAdjective": false,
+    "hexagonalShape": 0,
+    "occludable": {
+      "radius": 0
+    },
+    "ring": {
+      "enabled": false,
+      "colors": {
+        "ring": null,
+        "background": null
+      },
+      "effects": 1,
+      "subject": {
+        "scale": 1,
+        "texture": null
+      }
+    }
+  },
+  "_stats": {
+    "systemId": "cyphersystem",
+    "systemVersion": "2.11.1",
+    "coreVersion": "12.331",
+    "createdTime": null,
+    "modifiedTime": 1744893381632,
+    "lastModifiedBy": "8a7UeBuE2Te4Qbf0",
+    "compendiumSource": null,
+    "duplicateSource": null
+  },
+  "_key": "!actors!KrHZmg9AKHxbGRnk"
+}

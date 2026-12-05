@@ -1,0 +1,42 @@
+{
+  "type": "artifact",
+  "name": "Chico de carne",
+  "img": "systems/cyphersystem/icons/items/artifact.svg",
+  "system": {
+    "version": 2,
+    "description": "<p><strong>Nivel:</strong> 1d6</p><p><strong>Aspecto:</strong> Anillo con el diseño de una cara humana genérica</p><p><strong>Efecto:</strong> El anillo crea un \"chico de carne\", una simulación realista de nivel 1 de un humano, que aparece dentro del alcance inmediato. El chico de carne sólo tiene un vocabulario y una capacidad de razonamiento limitados. Hace lo que el usuario le ordena durante un minuto, y después se desploma, se derrite en un pringue rojizo y desaparece.</p><p><strong>Agotamiento:</strong> 1 en 1d20</p>",
+    "archived": false,
+    "favorite": false,
+    "basic": {
+      "level": "1d6",
+      "depletion": "1 en [[/r 1d20 # Depletion roll]]",
+      "identified": true
+    },
+    "settings": {
+      "general": {
+        "nameUnidentified": ""
+      }
+    }
+  },
+  "effects": [],
+  "folder": null,
+  "flags": {},
+  "_stats": {
+    "compendiumSource": null,
+    "duplicateSource": null,
+    "coreVersion": "12.331",
+    "systemId": "cyphersystem",
+    "systemVersion": "3.1.1",
+    "createdTime": 1728664313328,
+    "modifiedTime": 1728664313328,
+    "lastModifiedBy": "8a7UeBuE2Te4Qbf0"
+  },
+  "_id": "wYLDTi4DONTCi2JU",
+  "sort": 700000,
+  "ownership": {
+    "default": 0,
+    "Y5l4os2gH4UB8COB": 3,
+    "8a7UeBuE2Te4Qbf0": 3
+  },
+  "_key": "!items!wYLDTi4DONTCi2JU"
+}

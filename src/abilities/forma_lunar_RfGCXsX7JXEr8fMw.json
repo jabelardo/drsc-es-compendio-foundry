@@ -1,0 +1,63 @@
+{
+  "_id": "RfGCXsX7JXEr8fMw",
+  "name": "Forma lunar",
+  "type": "ability",
+  "img": "systems/cyphersystem/icons/items/ability.svg",
+  "effects": [],
+  "folder": null,
+  "sort": 0,
+  "flags": {
+    "core": {
+      "sourceId": "Compendium.drsc-es-compendio-foundry.abilities.RfGCXsX7JXEr8fMw"
+    }
+  },
+  "system": {
+    "version": 2,
+    "description": "<p>Te transformas en una bestia natural monstruosa, como un lobo, un oso u otra criatura terrestre, durante un máximo de una hora. Si intentas cambiar durante las horas de luz del día cuando no estés bajo tierra (o alejado de la luz del día), debes aplicar un nivel de Esfuerzo. En tu nueva forma, obtienes +8 a tu Reserva de Vigor, +2 a tu Ventaja de Vigor, +2 a tu Reserva de Velocidad y +2 a tu Ventaja de Velocidad. Volver a tu forma normal es una tarea de dificultad 2. Mientras estás en forma de bestia, eres propenso a ataques de ira (provocados por intromisiones del DJ), durante los cuales atacas a toda criatura viviente dentro de un corto alcance, y la única manera de poner fin a la ira es volver a tu forma normal. En todo caso, después de volver a tu forma normal, tienes una penalidad de -1 a todas las tiradas durante una hora. Si no has matado y comido al menos una criatura sustancial mientras estabas en forma de bestia, la penalidad aumenta a -2 y afecta a todas tus tiradas durante el día siguiente. Acción para cambiar; acción para revertir.</p>",
+    "archived": false,
+    "favorite": false,
+    "settings": {
+      "rollButton": {
+        "pool": "Pool",
+        "skill": "Practiced",
+        "assets": 0,
+        "effort1": 0,
+        "effort2": 0,
+        "effort3": 0,
+        "stepModifier": "eased",
+        "additionalSteps": 0,
+        "additionalCost": 0,
+        "damage": 0,
+        "damagePerLOE": 3,
+        "teen": "",
+        "bonus": 0,
+        "macroUuid": "",
+        "macroExecuteAsGM": false
+      },
+      "general": {
+        "sorting": "Ability",
+        "spellTier": "low",
+        "unmaskedForm": "Mask"
+      }
+    },
+    "basic": {
+      "cost": "4+",
+      "pool": "Intellect"
+    }
+  },
+  "ownership": {
+    "default": 0,
+    "k2TkElLx959B0lm5": 3
+  },
+  "_stats": {
+    "systemId": "cyphersystem",
+    "systemVersion": "2.0.0-a1",
+    "coreVersion": "12.328",
+    "createdTime": null,
+    "modifiedTime": 1664959721705,
+    "lastModifiedBy": "rLeavHPrdkq6xjNt",
+    "compendiumSource": "Compendium.drsc-es-compendio-foundry.abilities.RfGCXsX7JXEr8fMw",
+    "duplicateSource": null
+  },
+  "_key": "!items!RfGCXsX7JXEr8fMw"
+}

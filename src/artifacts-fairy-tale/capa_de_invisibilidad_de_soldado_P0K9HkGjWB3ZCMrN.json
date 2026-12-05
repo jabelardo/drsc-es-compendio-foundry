@@ -1,0 +1,41 @@
+{
+  "name": "Capa de Invisibilidad de soldado",
+  "type": "artifact",
+  "img": "systems/cyphersystem/icons/items/artifact.svg",
+  "system": {
+    "version": 2,
+    "description": "<p><strong>Nivel:</strong> 1d6 + 2</p><p><strong>Aspecto:</strong> Capa gris pizarra cosida de sombras y silencio</p><p><strong>Efecto:</strong> Proporciona un recurso para ocultarse, escabullirse y permanecer sin ser detectado (incluso por magia) mientras el portador no interactúe con otra criatura. Entrar en combate o interactuar con otra criatura de cualquier forma rompe el efecto.</p><p><strong>Agotamiento:</strong> 1 en 1d100</p>",
+    "archived": false,
+    "favorite": false,
+    "basic": {
+      "level": "1d6+2",
+      "depletion": "1 en [[/r d100]]",
+      "identified": true
+    },
+    "settings": {
+      "general": {
+        "nameUnidentified": ""
+      }
+    }
+  },
+  "effects": [],
+  "flags": {},
+  "_stats": {
+    "systemId": "cyphersystem",
+    "systemVersion": "2.6.0",
+    "coreVersion": "12.328",
+    "createdTime": 1685301317240,
+    "modifiedTime": 1685302867484,
+    "lastModifiedBy": "yThCrv1jSfPXOC2U",
+    "compendiumSource": null,
+    "duplicateSource": null
+  },
+  "_id": "P0K9HkGjWB3ZCMrN",
+  "folder": null,
+  "sort": 0,
+  "ownership": {
+    "default": 0,
+    "yThCrv1jSfPXOC2U": 3
+  },
+  "_key": "!items!P0K9HkGjWB3ZCMrN"
+}

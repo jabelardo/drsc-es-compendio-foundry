@@ -1,0 +1,20 @@
+{
+  "name": "Naves espaciales (avanzado)",
+  "sorting": "a",
+  "folder": null,
+  "type": "Actor",
+  "_id": "GzhhsPIwI4lGCjgj",
+  "sort": 150000,
+  "color": null,
+  "flags": {},
+  "_stats": {
+    "systemId": "cyphersystem",
+    "systemVersion": "2.6.2",
+    "coreVersion": "11.301",
+    "createdTime": null,
+    "modifiedTime": 1686393373921,
+    "lastModifiedBy": "ZyqFG5NpQtVrpwj7"
+  },
+  "_key": "!folders!GzhhsPIwI4lGCjgj",
+  "img": null
+}

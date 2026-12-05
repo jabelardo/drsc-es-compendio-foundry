@@ -1,0 +1,41 @@
+{
+  "folder": "gntQbrBVqkOzpLNt",
+  "name": "Carbonizador",
+  "type": "artifact",
+  "img": "systems/cyphersystem/icons/items/artifact.svg",
+  "system": {
+    "version": 2,
+    "description": "<p><strong>Nivel:</strong> 1d6 + 1</p><p><strong>Aspecto:</strong> Diminuto dispositivo plateado con varios cañones en forma de púas</p><p><strong>Efecto:</strong> Esta arma dispara un haz que transmuta la materia de los objetivos a corto alcance en ceniza polvorienta y les inflige un daño igual al nivel del artefacto que ignora la Armadura (incluida la Armadura que conceden los campos de fuerza). Un objetivo al que mata un carbonizador queda reducido por completo a polvo.</p><p><strong>Agotamiento:</strong> 1 en 1d20</p>",
+    "archived": false,
+    "favorite": false,
+    "basic": {
+      "level": "1d6 + 1",
+      "depletion": "1 en [[/r d20]]",
+      "identified": true
+    },
+    "settings": {
+      "general": {
+        "nameUnidentified": ""
+      }
+    }
+  },
+  "effects": [],
+  "ownership": {
+    "default": 0,
+    "8a7UeBuE2Te4Qbf0": 3
+  },
+  "flags": {},
+  "_stats": {
+    "compendiumSource": null,
+    "duplicateSource": null,
+    "coreVersion": "12.331",
+    "systemId": "cyphersystem",
+    "systemVersion": "3.0.0",
+    "createdTime": 1725177396283,
+    "modifiedTime": 1725177691463,
+    "lastModifiedBy": "8a7UeBuE2Te4Qbf0"
+  },
+  "_id": "AZFFxOJ32vYlmTSG",
+  "sort": 100000,
+  "_key": "!items!AZFFxOJ32vYlmTSG"
+}

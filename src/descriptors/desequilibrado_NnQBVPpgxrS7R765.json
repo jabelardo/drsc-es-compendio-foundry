@@ -1,0 +1,41 @@
+{
+  "name": "Desequilibrado",
+  "_id": "NnQBVPpgxrS7R765",
+  "folder": null,
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {},
+  "categories": [],
+  "_key": "!journal!NnQBVPpgxrS7R765",
+  "pages": [
+    {
+      "name": "Desequilibrado",
+      "type": "text",
+      "_id": "mM6fdrreDm5FemVX",
+      "sort": 0,
+      "title": {
+        "show": true,
+        "level": 1
+      },
+      "image": {},
+      "text": {
+        "format": 1,
+        "content": "<p>@descriptor</p><p>@UUID[Compendium.drsc-es-compendio-foundry.cypher-journals.JournalEntry.6Ql7mKUBM7evgCNf.JournalEntryPage.UuYqLsl4dMc5XZIn]{Desequilibrado}</p><p>Has profundizado demasiado en temas que la gente no debía conocer. Tienes conocimientos que van más allá del alcance de la mayoría, pero este conocimiento ha tenido un precio terrible. Es probable que tengas una forma física dudosa y que de vez en cuando tiembles con tics nerviosos. A veces murmura para sí mismo sin darse cuenta.</p><p>Obtienes las siguientes características:</p><ul><li><p><strong>Conocedor:</strong> +4 a tu Reserva de Intelecto.</p></li><li><p><strong>Ataques de perspicacia:</strong> Siempre que tal conocimiento sea apropiado, el DJ te proporciona información aunque no haya una explicación clara de cómo podrías saber tal cosa. Esto queda a discreción del DJ, pero debería ocurrir tan a menudo como una vez cada sesión.</p></li><li><p><strong>Comportamiento errático:</strong> Eres propenso a actuar de forma errática o irracional. Cuando estás en presencia de un descubrimiento importante o estás sometido a un gran estrés (como una amenaza física grave), el DJ puede introducir una intromisión del DJ en tu próxima acción sin conceder PX. Puedes pagar 1 PX para rechazar la intromisión. La influencia del DJ es la manifestación de tu locura y, por lo tanto, siempre es algo que probablemente no harías de otro modo, pero no es directa y obviamente perjudicial para ti a menos que haya circunstancias atenuantes. (Por ejemplo, si un enemigo sale de pronto de las sombras, podrías pasar la primera ronda balbuceando o gritando el nombre de tu primer amor verdadero).</p></li><li><p><strong>Habilidad:</strong> Eres competente en un área de conocimiento (probablemente algo raro o esotérico).</p></li><li><p><strong>Incapacidad:</strong> Tu mente es bastante frágil. Las tareas para resistir ataques mentales se ven obstaculizadas.</p></li><li><p><strong>Vínculo con la aventura inicial:</strong> De la siguiente lista, elige cómo te involucraste en la primera aventura.</p></li></ul><ol><li>Las voces en tu cabeza te dijeron que te fueras.</li><li>Tú instigaste todo y convenciste a los demás para que se unieran a ti.</li><li>Uno de los otros PJs obtuvo un libro de conocimiento para ti, y ahora estás devolviendo ese favor ayudándoles con la tarea en cuestión.</li><li>Te sientes obligado por una intuición inexplicable.</li></ol><p>@intellect +4</p>",
+        "markdown": ""
+      },
+      "video": {
+        "controls": true,
+        "volume": 0.5
+      },
+      "src": null,
+      "system": {},
+      "ownership": {
+        "default": -1
+      },
+      "flags": {},
+      "_key": "!journal.pages!NnQBVPpgxrS7R765.mM6fdrreDm5FemVX"
+    }
+  ]
+}

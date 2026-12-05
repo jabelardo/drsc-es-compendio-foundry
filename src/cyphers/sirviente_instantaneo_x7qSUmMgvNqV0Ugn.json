@@ -1,0 +1,59 @@
+{
+  "name": "Sirviente instantáneo",
+  "type": "cypher",
+  "img": "systems/cyphersystem/icons/items/cypher.svg",
+  "effects": [],
+  "folder": null,
+  "sort": 0,
+  "flags": {},
+  "_id": "x7qSUmMgvNqV0Ugn",
+  "system": {
+    "version": 2,
+    "description": "<p><strong>Nivel:</strong> 1d6</p><p><strong>Efecto:</strong> El pequeño dispositivo se expande en un autómata humanoide de aproximadamente 60 cm [2 pies] de altura. Su nivel es igual al nivel del Cypher, y puede entender las órdenes verbales del personaje que lo activó. Una vez que el sirviente es activado, comandarlo no es una acción. Puede realizar ataques o acciones según sus órdenes en la medida de sus posibilidades, pero no puede hablar.</p><p>El autómata tiene un movimiento de corto alcance, pero nunca se aleja más allá del largo alcance del personaje que lo activó. A discreción del DJ, el sirviente puede tener conocimientos especializados, como el manejo de un dispositivo concreto. De lo contrario, no tiene ningún conocimiento especial. El sirviente no es inteligente artificialmente o capaz de iniciar una acción. Sólo hace lo que se le ordena. El sirviente funciona durante una hora por nivel del Cypher.</p>",
+    "archived": false,
+    "favorite": false,
+    "basic": {
+      "level": "1d6",
+      "type": [
+        2,
+        1
+      ],
+      "identified": true
+    },
+    "settings": {
+      "general": {
+        "nameUnidentified": ""
+      }
+    },
+    "rollButton": {
+      "pool": "Pool",
+      "skill": "Practiced",
+      "assets": 0,
+      "effort1": 0,
+      "effort2": 0,
+      "effort3": 0,
+      "stepModifier": "eased",
+      "additionalSteps": 0,
+      "additionalCost": 0,
+      "damage": 0,
+      "damagePerLOE": 3,
+      "teen": "",
+      "bonus": 0
+    }
+  },
+  "ownership": {
+    "default": 0,
+    "k2TkElLx959B0lm5": 3
+  },
+  "_stats": {
+    "systemId": "cyphersystem",
+    "systemVersion": "3.0.0",
+    "coreVersion": "12.330",
+    "createdTime": null,
+    "modifiedTime": 1723462195238,
+    "lastModifiedBy": "8a7UeBuE2Te4Qbf0",
+    "compendiumSource": null,
+    "duplicateSource": null
+  },
+  "_key": "!items!x7qSUmMgvNqV0Ugn"
+}

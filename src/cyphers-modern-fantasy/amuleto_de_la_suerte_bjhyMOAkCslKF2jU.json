@@ -1,0 +1,45 @@
+{
+  "type": "cypher",
+  "name": "Amuleto de la suerte",
+  "img": "systems/cyphersystem/icons/items/cypher.svg",
+  "system": {
+    "version": 2,
+    "description": "<p><strong>Nivel:</strong> 1d6</p><p><strong>Aspecto:</strong> Piedra antiestrés, dados de peluche, baraja de cartas</p><p><strong>Efecto:</strong> Frotar el amuleto de la suerte le quita un poquito de suerte a otra persona y se la da al usuario, lo que hace que ocurra algo que facilita un poco su siguiente acción. Puede ser que aparezca un amigo, que una herramienta esté justo donde la necesita o que los semáforos se pongan en verde justo cuando llega. En la práctica, usar este Cypher le concede al jugador una @UUID[Compendium.drsc-es-compendio-foundry.cypher-journals.JournalEntry.8cthEQQj2Mgbw6bt.JournalEntryPage.3RVmm4Z0VkiuuGP2]{intromisión de jugador} sin tener que gastar 1 PX.</p>",
+    "archived": false,
+    "favorite": false,
+    "basic": {
+      "level": "1d6",
+      "type": [
+        2,
+        1
+      ],
+      "identified": true
+    },
+    "settings": {
+      "general": {
+        "nameUnidentified": ""
+      }
+    }
+  },
+  "effects": [],
+  "folder": null,
+  "flags": {},
+  "_stats": {
+    "compendiumSource": null,
+    "duplicateSource": null,
+    "coreVersion": "12.331",
+    "systemId": "cyphersystem",
+    "systemVersion": "3.1.1",
+    "createdTime": 1728664733345,
+    "modifiedTime": 1728665533210,
+    "lastModifiedBy": "8a7UeBuE2Te4Qbf0"
+  },
+  "_id": "bjhyMOAkCslKF2jU",
+  "sort": 2900000,
+  "ownership": {
+    "default": 0,
+    "Y5l4os2gH4UB8COB": 3,
+    "8a7UeBuE2Te4Qbf0": 3
+  },
+  "_key": "!items!bjhyMOAkCslKF2jU"
+}

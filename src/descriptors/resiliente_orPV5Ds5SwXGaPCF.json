@@ -1,0 +1,41 @@
+{
+  "name": "Resiliente",
+  "_id": "orPV5Ds5SwXGaPCF",
+  "folder": null,
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {},
+  "categories": [],
+  "_key": "!journal!orPV5Ds5SwXGaPCF",
+  "pages": [
+    {
+      "name": "Resiliente",
+      "type": "text",
+      "_id": "iL0TG1hpAJwn7cWT",
+      "sort": 0,
+      "title": {
+        "show": true,
+        "level": 1
+      },
+      "image": {},
+      "text": {
+        "format": 1,
+        "content": "<p>@descriptor</p><p>@UUID[Compendium.drsc-es-compendio-foundry.cypher-journals.JournalEntry.6Ql7mKUBM7evgCNf.JournalEntryPage.RPHP0m0F1PDVAIQd]{Resiliente}</p><p>Puedes soportar mucho castigo, tanto físico como mental, y aún así volver a por más. Se necesita mucho para acabar con él. Ni los golpes ni los daños físicos o mentales tienen un efecto duradero. Eres duro de pelar. Imperturbable. Imparable.</p><p>Obtienes las siguientes características:</p><ul><li><p><strong>Resistente:</strong> +2 a tu Reserva de Vigor y +2 a tu Reserva de Intelecto.</p></li><li><p><strong>Recuperación:</strong> Puedes hacer una tirada extra de recuperación cada día. Esta tirada es de una sola acción. Así que puedes hacer dos Tiradas de Recuperación que requieran una acción cada una, una tirada que requiera diez minutos, una cuarta tirada que requiera una hora y una quinta tirada que requiera diez horas de descanso.</p></li><li><p><strong>Habilidad:</strong> Eres competente en las tareas de Defensa por Vigor.</p></li><li><p><strong>Habilidad:</strong> Eres competente en las tareas de Defensa por Intelecto.</p></li><li><p><strong>Incapacidad:</strong> Eres resistente pero no necesariamente fuerte. Cualquier tarea que implique mover, doblar o romper cosas se ve obstaculizada.</p></li><li><p><strong>Incapacidad:</strong> Tienes mucha fuerza de voluntad y fortaleza mental, pero no eres necesariamente inteligente. Cualquier tarea que implique conocimiento o resolver problemas o rompecabezas se ve obstaculizada.</p></li><li><p><strong>Vínculo con la aventura inicial:</strong> De la siguiente lista, elige cómo te involucraste en la primera aventura.</p></li></ul><ol><li>Has visto que los PJs necesitan claramente a alguien como tú para ayudarles.</li><li>Alguien te pidió que vigilaras a uno de los PJs en particular, y aceptaste.</li><li>Estás aburrido y necesitas desesperadamente un reto.</li><li>Perdiste una apuesta -injustamente, crees- y tuviste que ocupar el lugar de alguien en la misión.</li></ol><p>@might +2</p><p>@intellect +2</p>",
+        "markdown": ""
+      },
+      "video": {
+        "controls": true,
+        "volume": 0.5
+      },
+      "src": null,
+      "system": {},
+      "ownership": {
+        "default": -1
+      },
+      "flags": {},
+      "_key": "!journal.pages!orPV5Ds5SwXGaPCF.iL0TG1hpAJwn7cWT"
+    }
+  ]
+}

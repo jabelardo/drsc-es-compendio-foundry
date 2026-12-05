@@ -1,0 +1,68 @@
+{
+  "name": "Diminuto",
+  "type": "ability",
+  "img": "systems/cyphersystem/icons/items/ability.svg",
+  "system": {
+    "version": 2,
+    "description": "<p>Cuando usas @UUID[Compendium.drsc-es-compendio-foundry.abilities.Item.okgZVdHSgDVo4BhP]{Encogerse}, puedes elegir encogerte hasta aproximadamente un 0,2 cm [un dieciseisavo de pulgada]. Al hacerlo, añades 5 puntos temporales más a tu reserva de Velocidad (más los que tengas de Más pequeño) y, como tus ataques se concentran en un área muy pequeña, infliges 2 puntos de daño adicionales. Por cada nivel de Esfuerzo que apliques para encogerte aún más, te vuelves una décima parte de alto (una centésima por dos niveles de Esfuerzo, una milésima por tres, y así sucesivamente) y añades 1 punto más a tu Reserva de Velocidad. Capacitador.</p><p>En campañas en las que los personajes pueden viajar a dimensiones paralelas, el uso de @UUID[Compendium.drsc-es-compendio-foundry.abilities.Item.sNf3IaHzdR5rdvRN]{Diminuto} para encogerse a una milésima parte de su estatura normal puede ser un medio para hacerlo.</p>",
+    "archived": false,
+    "favorite": false,
+    "settings": {
+      "rollButton": {
+        "pool": "Pool",
+        "skill": "Practiced",
+        "assets": "0",
+        "effort1": "0",
+        "effort2": "0",
+        "effort3": "0",
+        "stepModifier": "eased",
+        "additionalSteps": 0,
+        "additionalCost": 0,
+        "damage": 0,
+        "damagePerLOE": 3,
+        "teen": "",
+        "bonus": 0,
+        "macroUuid": "",
+        "macroExecuteAsGM": false
+      },
+      "general": {
+        "sorting": "Ability",
+        "spellTier": "low",
+        "unmaskedForm": "Mask"
+      },
+      "linkedItems": {
+        "ability": "",
+        "attack": "",
+        "skill": ""
+      }
+    },
+    "basic": {
+      "cost": "0",
+      "pool": "Pool"
+    }
+  },
+  "effects": [],
+  "ownership": {
+    "default": 0,
+    "yThCrv1jSfPXOC2U": 3
+  },
+  "flags": {
+    "core": {
+      "sourceId": "Item.kymCsYv7rqNwNm20"
+    }
+  },
+  "_stats": {
+    "systemId": "cyphersystem",
+    "systemVersion": "2.5.0",
+    "coreVersion": "12.328",
+    "createdTime": 1681933014971,
+    "modifiedTime": 1681933389831,
+    "lastModifiedBy": "yThCrv1jSfPXOC2U",
+    "compendiumSource": "Item.kymCsYv7rqNwNm20",
+    "duplicateSource": null
+  },
+  "folder": null,
+  "sort": 0,
+  "_id": "sNf3IaHzdR5rdvRN",
+  "_key": "!items!sNf3IaHzdR5rdvRN"
+}

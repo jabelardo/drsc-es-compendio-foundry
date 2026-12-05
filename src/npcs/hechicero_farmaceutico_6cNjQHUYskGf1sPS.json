@@ -1,0 +1,166 @@
+{
+  "name": "Hechicero farmacéutico",
+  "type": "npc",
+  "img": "modules/drsc-es-compendio-foundry/img/tokens/humanoid_magical.webp",
+  "system": {
+    "version": 3,
+    "basic": {
+      "level": 3
+    },
+    "pools": {
+      "health": {
+        "value": 9,
+        "max": 9
+      }
+    },
+    "combat": {
+      "damage": 3,
+      "armor": 0
+    },
+    "description": "",
+    "notes": "<p>Un hechicero farmacéutico es boticario, médico, dentista, sanador mágico, consejero, cirujano y nutricionista, todo en uno. Se ha consagrado al arte y la ciencia de la curación, y combina distintos métodos para obtener un éxito notable. Algunos trabajan en farmacias, otros tienen sus propios negocios especializados y otros prestan ayuda desde sus casas o en una clínica pública. Pueden llevar ropa quirúrgica o una bata blanca sobre la ropa normal.</p><blockquote><p><strong>Ayudante:</strong> nivel 2; nivel 3 para curación</p></blockquote><p><strong>Motivación:</strong> Curar y promover la buena salud</p><p><strong>Salud:</strong> 9</p><p><strong>Daño que inflige:</strong> 3 puntos</p><p><strong>Movimiento:</strong> Corto</p><p><strong>Ajustes:</strong> Nivel 5 para medicina, hierbas y curación</p><p><strong>Combate:</strong> Los hechiceros farmacéuticos prefieren evitar el combate, pero pueden atacar con hechizos no letales o drogas de corto alcance que infligen 4 puntos de daño de Vigor o de Intelecto (ignora la Armadura).</p><p>Un hechicero farmacéutico conoce varios hechizos, como curar 4 puntos de salud o de Reserva a una criatura que toque, identificar enfermedades y dolencias, eliminar o aliviar dolencias y afecciones crónicas durante un día, o hacer que un paciente se sienta relajado y seguro durante unas horas. Normalmente tiene licencia y formación para realizar procedimientos médicos menores, como administrar vacunas, aplicar medicamentos tópicos y entablillar huesos rotos.</p><p>Un hechicero farmacéutico suele tener uno o más ayudantes, protegidos o estudiantes que le ayudan con los clientes o con otros aspectos de la gestión de su consulta. Por lo general se lleva bien con médicos, terapeutas titulados, enfermeros, sacerdotes que usan la magia y otros profesionales del ámbito sanitario.</p><p><strong>Interacción:</strong> Los hechiceros farmacéuticos son compasivos, inteligentes y están bien informados. Quieren ayudar a la gente, pero a veces se ven frenados por el papeleo, las leyes y la falta de dinero.</p><p><strong>Uso:</strong> Los hechiceros farmacéuticos suelen ser personajes de apoyo que usan su magia para curar a otros y evitar daños. Sus amplios conocimientos de magia útil, hierbas medicinales y ciencias de la salud los hacen útiles para diagnosticar síntomas extraños y descartar dolencias menores hasta encontrar la verdadera causa de un problema.</p><p><strong>Botín:</strong> Además de los medicamentos habituales, el instrumental médico de mano y las hierbas y drogas, el hechicero podría tener un Cypher de curación o algún pago interesante de un paciente.</p>",
+    "settings": {
+      "general": {
+        "initiativeBonus": 0,
+        "hideArchive": false
+      },
+      "equipment": {
+        "ammo": {
+          "active": false
+        },
+        "attacks": {
+          "active": false
+        },
+        "armor": {
+          "active": false
+        },
+        "cyphers": {
+          "active": false,
+          "label": ""
+        },
+        "artifacts": {
+          "active": false,
+          "label": ""
+        },
+        "oddities": {
+          "active": false,
+          "label": ""
+        },
+        "materials": {
+          "active": false,
+          "label": ""
+        }
+      }
+    }
+  },
+  "prototypeToken": {
+    "name": "Hechicero farmacéutico",
+    "displayName": 50,
+    "actorLink": false,
+    "appendNumber": false,
+    "prependAdjective": false,
+    "width": 1,
+    "height": 1,
+    "texture": {
+      "src": "modules/drsc-es-compendio-foundry/img/tokens/humanoid_magical.webp",
+      "anchorX": 0.5,
+      "anchorY": 0.5,
+      "offsetX": 0,
+      "offsetY": 0,
+      "fit": "contain",
+      "scaleX": 1,
+      "scaleY": 1,
+      "rotation": 0,
+      "tint": "#ffffff",
+      "alphaThreshold": 0.75
+    },
+    "hexagonalShape": 0,
+    "lockRotation": false,
+    "rotation": 0,
+    "alpha": 1,
+    "disposition": -1,
+    "displayBars": 20,
+    "bar1": {
+      "attribute": "pools.health"
+    },
+    "bar2": {
+      "attribute": "basic.level"
+    },
+    "light": {
+      "negative": false,
+      "priority": 0,
+      "alpha": 0.5,
+      "angle": 360,
+      "bright": 0,
+      "color": null,
+      "coloration": 1,
+      "dim": 0,
+      "attenuation": 0.5,
+      "luminosity": 0.5,
+      "saturation": 0,
+      "contrast": 0,
+      "shadows": 0,
+      "animation": {
+        "type": null,
+        "speed": 5,
+        "intensity": 5,
+        "reverse": false
+      },
+      "darkness": {
+        "min": 0,
+        "max": 1
+      }
+    },
+    "sight": {
+      "enabled": false,
+      "range": 0,
+      "angle": 360,
+      "visionMode": "basic",
+      "color": null,
+      "attenuation": 0.1,
+      "brightness": 0,
+      "saturation": 0,
+      "contrast": 0
+    },
+    "detectionModes": [],
+    "occludable": {
+      "radius": 0
+    },
+    "ring": {
+      "enabled": false,
+      "colors": {
+        "ring": null,
+        "background": null
+      },
+      "effects": 0,
+      "subject": {
+        "scale": 1,
+        "texture": null
+      }
+    },
+    "flags": {},
+    "randomImg": false
+  },
+  "items": [],
+  "effects": [],
+  "folder": null,
+  "ownership": {
+    "default": 0,
+    "Y5l4os2gH4UB8COB": 3,
+    "8a7UeBuE2Te4Qbf0": 3
+  },
+  "flags": {},
+  "_stats": {
+    "compendiumSource": null,
+    "duplicateSource": null,
+    "coreVersion": "12.331",
+    "systemId": "cyphersystem",
+    "systemVersion": "3.1.1",
+    "createdTime": 1728666721190,
+    "modifiedTime": 1744894700148,
+    "lastModifiedBy": "8a7UeBuE2Te4Qbf0"
+  },
+  "_id": "6cNjQHUYskGf1sPS",
+  "sort": 0,
+  "_key": "!actors!6cNjQHUYskGf1sPS"
+}

@@ -1,0 +1,41 @@
+{
+  "name": "Lidera",
+  "_id": "HlJJeCnZDweMF7vr",
+  "folder": null,
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {},
+  "categories": [],
+  "_key": "!journal!HlJJeCnZDweMF7vr",
+  "pages": [
+    {
+      "name": "Lidera",
+      "type": "text",
+      "_id": "QdkVPgSsTftHuQxg",
+      "sort": 0,
+      "title": {
+        "show": true,
+        "level": 1
+      },
+      "image": {},
+      "text": {
+        "format": 1,
+        "content": "<p>@focus</p><p>@UUID[Compendium.drsc-es-compendio-foundry.cypher-journals.JournalEntry.HU5p27cbP2MeMvJY.JournalEntryPage.czI1dxAGOA9AJBVg]{Lidera}</p><p>Su capacidad natural de liderazgo le permite comandar a los demás, incluido un grupo de seguidores leales.</p><p>@ability @Compendium[drsc-es-compendio-foundry.abilities.FDUGlu7DZhdfxH2P] @tier 1</p><p>@ability @Compendium[drsc-es-compendio-foundry.abilities.DmnRMTfHYaeoYFVu] @tier 1</p><p>@ability @Compendium[drsc-es-compendio-foundry.abilities.RnK2bmvUb7RIVPSA] @tier 2</p><p>@ability @Compendium[drsc-es-compendio-foundry.abilities.4XwwFeGO5haHxvQs] @tier 2</p><p>Elige uno de:</p><p>@ability @Compendium[drsc-es-compendio-foundry.abilities.zTsjsWVgzjQzl2MW] @tier 3</p><p>@ability @Compendium[drsc-es-compendio-foundry.abilities.ETGBAqAc1ApFH5cx] @tier 3</p><p>@ability @Compendium[drsc-es-compendio-foundry.abilities.8EMTH3JCrC5Vjt63] @tier 4</p><p>@ability @Compendium[drsc-es-compendio-foundry.abilities.4necR0YTsaij4ojD] @tier 5</p><p>Elige uno de:</p><p>@ability @Compendium[drsc-es-compendio-foundry.abilities.KpbEHKNSEycVB1GU] @tier 6</p><p>@ability @Compendium[drsc-es-compendio-foundry.abilities.qbXP6HlN56bPt7cq] @tier 6</p>",
+        "markdown": ""
+      },
+      "video": {
+        "controls": true,
+        "volume": 0.5
+      },
+      "src": null,
+      "system": {},
+      "ownership": {
+        "default": -1
+      },
+      "flags": {},
+      "_key": "!journal.pages!HlJJeCnZDweMF7vr.QdkVPgSsTftHuQxg"
+    }
+  ]
+}

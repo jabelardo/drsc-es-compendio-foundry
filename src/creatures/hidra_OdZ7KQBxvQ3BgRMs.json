@@ -1,0 +1,169 @@
+{
+  "name": "Hidra",
+  "type": "npc",
+  "img": "modules/drsc-es-compendio-foundry/img/tokens/magical-beast.webp",
+  "system": {
+    "version": 4,
+    "basic": {
+      "level": 7
+    },
+    "pools": {
+      "health": {
+        "value": 24,
+        "max": 24
+      }
+    },
+    "combat": {
+      "damage": 7,
+      "armor": 1
+    },
+    "description": "",
+    "notes": "<p>Este reptil mitológico tiene cinco cabezas de serpiente retorcidas, cada una de las cuales exhala constantemente un penacho venenoso. Con más de 6 m [20 pies] de largo desde la punta de su cabeza más larga hasta su cola, la característica más desconcertante de esta bestia tóxica es su capacidad mágica para hacer brotar nuevas cabezas cuando es herida. Algunas hidras viven en tierra, otras en el agua. La mayoría parecen haber sido establecidas como guardianes de lugares importantes por poderes superiores, que es probablemente la razón por la que son tan difíciles de matar.</p><p><strong>Motivación:</strong> Alimentación (carne), defender un lugar</p><p><strong>Entorno:</strong> Pantanos, costas y bosques</p><p><strong>Salud:</strong> 24</p><p><strong>Daño que inflige:</strong> 7 puntos</p><p><strong>Armadura:</strong> 1</p><p><strong>Movimiento:</strong> Corto al caminar o nadar</p><p><strong>Ajustes:</strong> Nivel 8 para percepción debido a sus numerosas cabezas; nivel 5 para Defensa por Velocidad debido a su tamaño.</p><p><strong>Combate:</strong> Incluso acercarse a una hidra es peligroso; el aire que la rodea está envenenado por su aliento venenoso. Cada ronda que una criatura se encuentre dentro del alcance inmediato de una hidra, debe tener éxito en una tarea de Defensa por Vigor o recibir 1 punto de daño de Velocidad (ignora Armadura).</p><p>Las cinco cabezas de una hidra pueden morder simultáneamente a los enemigos que se encuentren a su alcance inmediato. Si tres o más cabezas coordinan su ataque, las cabezas realizan un ataque como una única criatura de nivel 9 que inflige 9 puntos de daño. Un objetivo mordido por la hidra venenosa también debe tener éxito en una tarea de Defensa por Vigor o recibir 2 puntos adicionales de daño de Velocidad (ignora Armadura).</p><p>Cada vez que la hidra recibe 4 o más puntos de daño de un único ataque, un pulso curativo recorre a la criatura una ronda después. El pulso devuelve la salud que se acaba de restar debido al ataque y desencadena el crecimiento inmediato de dos cabezas adicionales que brotan de la criatura. (Lo mismo ocurre si una de las cabezas serpenteantes de la criatura es decapitada). Las nuevas cabezas son tan eficaces como las originales en un combate. El fuego, la electricidad y otros ataques de energía extrema no activan el pulso curativo ni la génesis de cabezas.</p><p><strong>Interacción:</strong> Una hidra es un depredador astuto, pero no inteligente. No puede regatear ni negociar.</p><p><strong>Uso:</strong> Los PJs investigan una antigua ruina con la esperanza de encontrar artefactos de los dioses. Una hidra los ve entrar y los sigue a través de la estructura en ruinas a una distancia considerable, esperando a que descansen o se distraigan de otro modo antes de atacar.</p><p><strong>Botín:</strong> Las hidras a veces recogen Cyphers y artefactos en su guarida, o en su defecto, custodian algo de valor.</p><blockquote><p><strong>Intromisión del DJ:</strong> El personaje reacciona mal al veneno del aire o a un mordisco y sufre convulsiones irresistibles durante una ronda si falla una tarea de defensa con Vigor.</p></blockquote>",
+    "settings": {
+      "general": {
+        "initiativeBonus": 0,
+        "hideArchive": false
+      },
+      "equipment": {
+        "ammo": {
+          "active": false
+        },
+        "attacks": {
+          "active": false
+        },
+        "armor": {
+          "active": false
+        },
+        "cyphers": {
+          "active": false,
+          "label": ""
+        },
+        "artifacts": {
+          "active": false,
+          "label": ""
+        },
+        "oddities": {
+          "active": false,
+          "label": ""
+        },
+        "materials": {
+          "active": false,
+          "label": ""
+        }
+      }
+    }
+  },
+  "prototypeToken": {
+    "name": "Hidra",
+    "displayName": 50,
+    "actorLink": false,
+    "texture": {
+      "src": "modules/drsc-es-compendio-foundry/img/tokens/magical-beast.webp",
+      "scaleX": 1,
+      "scaleY": 1,
+      "offsetX": 0,
+      "offsetY": 0,
+      "rotation": 0,
+      "tint": "#ffffff",
+      "anchorX": 0.5,
+      "anchorY": 0.5,
+      "fit": "contain",
+      "alphaThreshold": 0.75
+    },
+    "width": 1,
+    "height": 1,
+    "lockRotation": false,
+    "rotation": 0,
+    "alpha": 1,
+    "disposition": -1,
+    "displayBars": 20,
+    "bar1": {
+      "attribute": "pools.health"
+    },
+    "bar2": {
+      "attribute": "basic.level"
+    },
+    "light": {
+      "alpha": 0.5,
+      "angle": 360,
+      "bright": 0,
+      "color": null,
+      "coloration": 1,
+      "dim": 0,
+      "attenuation": 0.5,
+      "luminosity": 0.5,
+      "saturation": 0,
+      "contrast": 0,
+      "shadows": 0,
+      "animation": {
+        "type": null,
+        "speed": 5,
+        "intensity": 5,
+        "reverse": false
+      },
+      "darkness": {
+        "min": 0,
+        "max": 1
+      },
+      "negative": false,
+      "priority": 0
+    },
+    "sight": {
+      "enabled": false,
+      "range": 0,
+      "angle": 360,
+      "visionMode": "basic",
+      "color": null,
+      "attenuation": 0.1,
+      "brightness": 0,
+      "saturation": 0,
+      "contrast": 0
+    },
+    "detectionModes": [],
+    "flags": {},
+    "randomImg": false,
+    "appendNumber": false,
+    "prependAdjective": false,
+    "hexagonalShape": 0,
+    "occludable": {
+      "radius": 0
+    },
+    "ring": {
+      "enabled": false,
+      "colors": {
+        "ring": null,
+        "background": null
+      },
+      "effects": 1,
+      "subject": {
+        "scale": 1,
+        "texture": null
+      }
+    }
+  },
+  "items": [],
+  "effects": [],
+  "ownership": {
+    "default": 0,
+    "yThCrv1jSfPXOC2U": 3
+  },
+  "flags": {
+    "core": {
+      "sourceId": "Actor.GVqBAzjoMJXSAUov"
+    }
+  },
+  "_stats": {
+    "systemId": "cyphersystem",
+    "systemVersion": "2.11.1",
+    "coreVersion": "12.331",
+    "createdTime": 1676280483445,
+    "modifiedTime": 1744887707113,
+    "lastModifiedBy": "8a7UeBuE2Te4Qbf0",
+    "compendiumSource": "Actor.GVqBAzjoMJXSAUov",
+    "duplicateSource": null
+  },
+  "folder": null,
+  "sort": 9100000,
+  "_id": "OdZ7KQBxvQ3BgRMs",
+  "_key": "!actors!OdZ7KQBxvQ3BgRMs"
+}

@@ -1,0 +1,45 @@
+{
+  "type": "cypher",
+  "name": "Espacio seguro",
+  "img": "systems/cyphersystem/icons/items/cypher.svg",
+  "system": {
+    "version": 2,
+    "description": "<p><strong>Nivel:</strong> 1d6 + 3</p><p><strong>Aspecto:</strong> App, bufanda de punto, carta</p><p><strong>Efecto:</strong> Permite al usuario crear a su alrededor un espacio seguro temporal con la forma que elija, como una cama, un baño, una arboleda cubierta de musgo, etc. El lugar tiene exactamente el aspecto, los sonidos y las sensaciones que imagina el usuario. Durante ese tiempo, nadie ni nada fuera del espacio puede verlo, oírlo ni interactuar con él de ninguna forma, y él tampoco puede ver, oír ni interactuar con nada fuera de su espacio seguro. Mientras está en su espacio seguro, restaura un número de puntos igual al nivel del Cypher y los reparte como quiera entre sus Reservas. Cuando vuelve, es como si nunca se hubiera ido y no hubiera pasado el tiempo. Puede permanecer en el espacio hasta una hora por nivel del Cypher.</p>",
+    "archived": false,
+    "favorite": false,
+    "basic": {
+      "level": "1d6 + 3",
+      "type": [
+        2,
+        1
+      ],
+      "identified": true
+    },
+    "settings": {
+      "general": {
+        "nameUnidentified": ""
+      }
+    }
+  },
+  "effects": [],
+  "folder": null,
+  "flags": {},
+  "_stats": {
+    "compendiumSource": null,
+    "duplicateSource": null,
+    "coreVersion": "12.331",
+    "systemId": "cyphersystem",
+    "systemVersion": "3.1.1",
+    "createdTime": 1728664733345,
+    "modifiedTime": 1728665594446,
+    "lastModifiedBy": "8a7UeBuE2Te4Qbf0"
+  },
+  "_id": "1whCoFE6W0YpH21A",
+  "sort": 1500000,
+  "ownership": {
+    "default": 0,
+    "Y5l4os2gH4UB8COB": 3,
+    "8a7UeBuE2Te4Qbf0": 3
+  },
+  "_key": "!items!1whCoFE6W0YpH21A"
+}

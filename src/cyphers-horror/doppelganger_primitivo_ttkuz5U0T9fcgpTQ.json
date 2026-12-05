@@ -1,0 +1,44 @@
+{
+  "name": "Doppelganger primitivo",
+  "type": "cypher",
+  "img": "systems/cyphersystem/icons/items/cypher.svg",
+  "system": {
+    "version": 2,
+    "description": "<p><strong>Nivel:</strong> 1d6 + 1</p><p><strong>Aspecto:</strong> Dispositivo, inyección o píldora</p><p><strong>Efecto:</strong> El cuerpo del usuario comienza a generar un duplicado físico del usuario, que se desprende inofensivamente al cabo de unas pocas rondas y existe como una criatura independiente de nivel 1 con el mismo aspecto que el usuario. El doppelganger puede comunicarse en un idioma conocido por el usuario y obedece sus instrucciones sencillas, pero por lo demás parece saber muy poco del mundo. Después de una hora por nivel del Cypher, el duplicado muere, se derrite, se quema, se deshace o deja de funcionar.</p><p>Dependiendo de la ambientación del juego, el doppelganger puede ser un robot, un clon, un duplicado temporal o algo completamente distinto. Puede o no tener cicatrices, tatuajes u otros rasgos no genéticos del original.</p>",
+    "archived": false,
+    "favorite": false,
+    "basic": {
+      "level": "1d6+1",
+      "type": [
+        2,
+        1
+      ],
+      "identified": true
+    },
+    "settings": {
+      "general": {
+        "nameUnidentified": ""
+      }
+    }
+  },
+  "effects": [],
+  "flags": {},
+  "_stats": {
+    "systemId": "cyphersystem",
+    "systemVersion": "3.0.0",
+    "coreVersion": "12.330",
+    "createdTime": 1683654574086,
+    "modifiedTime": 1723472905854,
+    "lastModifiedBy": "8a7UeBuE2Te4Qbf0",
+    "compendiumSource": null,
+    "duplicateSource": null
+  },
+  "_id": "ttkuz5U0T9fcgpTQ",
+  "folder": null,
+  "sort": 0,
+  "ownership": {
+    "default": 0,
+    "yThCrv1jSfPXOC2U": 3
+  },
+  "_key": "!items!ttkuz5U0T9fcgpTQ"
+}

@@ -1,0 +1,41 @@
+{
+  "name": "Proyector de rayos alfa",
+  "type": "artifact",
+  "img": "systems/cyphersystem/icons/items/artifact.svg",
+  "system": {
+    "version": 2,
+    "description": "<p><strong>Nivel:</strong> 1d6 + 3</p><p><strong>Aspecto:</strong> Dispositivo similar a un rifle de material desconocido</p><p><strong>Efecto:</strong> El dispositivo tiene dos configuraciones. Una dispara un rayo de energía que actúa como propulsor y lanza el artefacto lejos a menos que el usuario pueda sujetarlo como tarea basada en el Vigor de dificultad 1. Un usuario podría usar esta configuración para volar una larga distancia cada ronda, pero hacerlo requiere una tarea basada en la Velocidad de dificultad 4 cada ronda para moverse en la dirección deseada (y no estrellarse contra el suelo o el lateral de un edificio). La otra configuración dispara un rayo sin reacción que puede utilizarse como un ataque de plasma de muy largo alcance que inflige un daño igual al nivel del artefacto. El rayo ignora 1 punto de Armadura del objetivo.</p><p><strong>Agotamiento:</strong> 1 en 1d20</p>",
+    "archived": false,
+    "favorite": false,
+    "basic": {
+      "level": "1d6+3",
+      "depletion": "1 en [[/r d20]]",
+      "identified": true
+    },
+    "settings": {
+      "general": {
+        "nameUnidentified": ""
+      }
+    }
+  },
+  "effects": [],
+  "flags": {},
+  "_stats": {
+    "systemId": "cyphersystem",
+    "systemVersion": "2.3.0",
+    "coreVersion": "12.328",
+    "createdTime": 1676817955486,
+    "modifiedTime": 1676818571515,
+    "lastModifiedBy": "yThCrv1jSfPXOC2U",
+    "compendiumSource": null,
+    "duplicateSource": null
+  },
+  "_id": "KsFMABsKOzkHzjAq",
+  "folder": null,
+  "sort": 0,
+  "ownership": {
+    "default": 0,
+    "yThCrv1jSfPXOC2U": 3
+  },
+  "_key": "!items!KsFMABsKOzkHzjAq"
+}

@@ -1,0 +1,41 @@
+{
+  "folder": "1xRpWOt4At9ZPtE8",
+  "name": "Libro",
+  "type": "artifact",
+  "img": "systems/cyphersystem/icons/items/artifact.svg",
+  "system": {
+    "version": 2,
+    "description": "<p><strong>Nivel:</strong> 1d6</p><p><strong>Aspecto:</strong> Libro de texto, manual práctico u otro libro de no ficción con conocimientos sobre un tema; puede estar enmohecido o dañado de alguna otra forma</p><p><strong>Efecto:</strong> Este libro trata un tema o un área de conocimiento concretos que determina el DJ. Quien lo estudie durante una hora tiene un recurso en una tarea de Intelecto relacionada.</p><p><strong>Agotamiento:</strong> 1 en 1d100</p>",
+    "archived": false,
+    "favorite": false,
+    "basic": {
+      "level": "1d6",
+      "depletion": "1 en [[/r d100]]",
+      "identified": true
+    },
+    "settings": {
+      "general": {
+        "nameUnidentified": ""
+      }
+    }
+  },
+  "effects": [],
+  "ownership": {
+    "default": 0,
+    "8a7UeBuE2Te4Qbf0": 3
+  },
+  "flags": {},
+  "_stats": {
+    "compendiumSource": null,
+    "duplicateSource": null,
+    "coreVersion": "12.331",
+    "systemId": "cyphersystem",
+    "systemVersion": "3.0.0",
+    "createdTime": 1725174745413,
+    "modifiedTime": 1725174749331,
+    "lastModifiedBy": "8a7UeBuE2Te4Qbf0"
+  },
+  "_id": "zKx09LV9dYA2uNUv",
+  "sort": 100000,
+  "_key": "!items!zKx09LV9dYA2uNUv"
+}

@@ -1,0 +1,40 @@
+{
+  "name": "Nano tab de aceleración",
+  "type": "equipment",
+  "img": "systems/cyphersystem/icons/items/equipment.svg",
+  "system": {
+    "version": 2,
+    "description": "<p>Como la @UUID[Compendium.drsc-es-compendio-foundry.equipment-sci-fi.0jI5Ra72w3IKOSmm]{nano tab general}, pero otorga permanentemente los beneficios de una ampolla de @UUID[Compendium.drsc-es-compendio-foundry.equipment-sci-fi.7bGZMQ6uDmV4nplF]{suero de aceleración}.</p>",
+    "archived": false,
+    "favorite": false,
+    "basic": {
+      "level": 6,
+      "quantity": 1
+    },
+    "settings": {
+      "general": {
+        "sorting": "Equipment"
+      }
+    }
+  },
+  "effects": [],
+  "flags": {},
+  "_stats": {
+    "systemId": "cyphersystem",
+    "systemVersion": "2.6.2",
+    "coreVersion": "12.328",
+    "createdTime": 1676552147700,
+    "modifiedTime": 1686394202925,
+    "lastModifiedBy": "ZyqFG5NpQtVrpwj7",
+    "compendiumSource": null,
+    "duplicateSource": null
+  },
+  "_id": "fPiBrnRRjlIgG4BO",
+  "folder": "7rmYjOb7uxsMhqw2",
+  "sort": 1300000,
+  "ownership": {
+    "default": 0,
+    "yThCrv1jSfPXOC2U": 3
+  },
+  "_key": "!items!fPiBrnRRjlIgG4BO"
+}

@@ -1,0 +1,41 @@
+{
+  "name": "Ayuda a sus amigos",
+  "_id": "PVMAVTjX8b23NvNL",
+  "folder": null,
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {},
+  "categories": [],
+  "_key": "!journal!PVMAVTjX8b23NvNL",
+  "pages": [
+    {
+      "name": "Ayuda a sus amigos",
+      "type": "text",
+      "_id": "R8xUMLC9e97mAGkN",
+      "sort": 0,
+      "title": {
+        "show": true,
+        "level": 1
+      },
+      "image": {},
+      "text": {
+        "format": 1,
+        "content": "<p>@focus</p><p>@UUID[Compendium.drsc-es-compendio-foundry.cypher-journals.JournalEntry.HU5p27cbP2MeMvJY.JournalEntryPage.m1R6Vs6ZSC0Gj68t]{Ayuda a sus amigos}</p><p>Amas a tus amigos y les ayudas a salir de cualquier dificultad, pase lo que pase.</p><p><strong>Opción de intercambio de tipo:</strong> @UUID[Compendium.drsc-es-compendio-foundry.abilities.Item.WrgqojoyWuTWpyQq]{Consejos de un amigo}</p><p>@ability @Compendium[drsc-es-compendio-foundry.abilities.lZCAKgP966BuU4uF] @tier 1</p><p>@ability @Compendium[drsc-es-compendio-foundry.abilities.YvPBxDxLz16Usm7m] @tier 1</p><p>@ability @Compendium[drsc-es-compendio-foundry.abilities.QGSHCRW46vn5Xdwu] @tier 2</p><p>Elige uno de:</p><p>@ability @Compendium[drsc-es-compendio-foundry.abilities.knh2MWMhCgqOjWYD] @tier 3</p><p>@ability @Compendium[drsc-es-compendio-foundry.abilities.HHQzosgWahaIYPwk] @tier 3</p><p>@ability @Compendium[drsc-es-compendio-foundry.abilities.RgosWDt0hkosbVQr] @tier 4</p><p>@ability @Compendium[drsc-es-compendio-foundry.abilities.MwVDTy2Rx1V7Tyly] @tier 4</p><p>@ability @Compendium[drsc-es-compendio-foundry.abilities.FiSwskgQGBjp4IhZ] @tier 5</p><p>Elige uno de:</p><p>@ability @Compendium[drsc-es-compendio-foundry.abilities.1tkQKo32UKxTUUPn] @tier 6</p><p>@ability @Compendium[drsc-es-compendio-foundry.abilities.CtRvLxfUlCynJv1B] @tier 6</p>",
+        "markdown": ""
+      },
+      "video": {
+        "controls": true,
+        "volume": 0.5
+      },
+      "src": null,
+      "system": {},
+      "ownership": {
+        "default": -1
+      },
+      "flags": {},
+      "_key": "!journal.pages!PVMAVTjX8b23NvNL.R8xUMLC9e97mAGkN"
+    }
+  ]
+}

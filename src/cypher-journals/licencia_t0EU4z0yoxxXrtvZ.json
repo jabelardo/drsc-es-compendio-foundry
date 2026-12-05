@@ -1,0 +1,41 @@
+{
+  "folder": "WWiPWReQfqLo6qSW",
+  "name": "Licencia",
+  "_id": "t0EU4z0yoxxXrtvZ",
+  "sort": 200000,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {},
+  "pages": [
+    {
+      "sort": 100000,
+      "name": "Licencia",
+      "type": "text",
+      "_id": "9ZDlIEtwXjxzyyrZ",
+      "title": {
+        "show": true,
+        "level": 1
+      },
+      "image": {},
+      "text": {
+        "format": 1,
+        "content": "<p>Este producto es una producción independiente y no está afiliado a Monte Cook Games, LLC. Se publica bajo la Licencia Abierta del Sistema Cypher (Cypher System Open License), que se encuentra en <a href=\"http://csol.montecookgames.com/\">http://csol.montecookgames.com</a>.</p><p>El Sistema Cypher (CYPHER SYSTEM) y su logotipo son marcas registradas de Monte Cook Games, LLC en EE.UU. y otros países. Todos los personajes y nombres de personajes de Monte Cook Games, así como sus aspectos distintivos, son marcas registradas de Monte Cook Games, LLC.</p>",
+        "markdown": ""
+      },
+      "video": {
+        "controls": true,
+        "volume": 0.5
+      },
+      "src": null,
+      "system": {},
+      "ownership": {
+        "default": -1
+      },
+      "flags": {},
+      "_key": "!journal.pages!t0EU4z0yoxxXrtvZ.9ZDlIEtwXjxzyyrZ"
+    }
+  ],
+  "categories": [],
+  "_key": "!journal!t0EU4z0yoxxXrtvZ"
+}

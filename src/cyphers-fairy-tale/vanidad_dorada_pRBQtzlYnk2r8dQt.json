@@ -1,0 +1,44 @@
+{
+  "name": "Vanidad dorada",
+  "type": "cypher",
+  "img": "systems/cyphersystem/icons/items/cypher.svg",
+  "system": {
+    "version": 2,
+    "description": "<p><strong>Nivel:</strong> 1d6</p><p><strong>Aspecto:</strong> Set de tocador dorado en una caja pequeña y resistente que incluye un cepillo, un peine y un espejo.</p><p><strong>Efecto:</strong> Cada objeto puede usarse una vez y tiene un efecto diferente:</p><p><strong>Cepillo dorado:</strong> Crea terreno escabroso en un área inmediata, que cuenta como terreno difícil.</p><p><strong>Peine dorado:</strong> Crea rocas dentadas en un área inmediata, lo que hace que sea extremadamente doloroso atravesarla. Los personajes que se encuentren en la zona sufren 1 punto de daño cada ronda a causa de las rocas.</p><p><strong>Espejo dorado:</strong> Se convierte en una alta montaña de cristal de 9 m por 90 m [30 pies de alto por 300 pies de ancho]. Todas las tareas de escalada se ven obstaculizadas, y una caída desde cualquier altura causa 3 puntos de daño ambiental (ignora Armadura).</p><p>Los efectos del paisaje son permanentes. La vanidad dorada cuenta como un solo Cypher contra el límite de Cyphers del personaje. Cuando se han utilizado los tres objetos, sigue siendo un conjunto de vanidad funcional, pero ya no contiene magia.</p>",
+    "archived": false,
+    "favorite": false,
+    "basic": {
+      "level": "1d6",
+      "type": [
+        2,
+        1
+      ],
+      "identified": true
+    },
+    "settings": {
+      "general": {
+        "nameUnidentified": ""
+      }
+    }
+  },
+  "effects": [],
+  "flags": {},
+  "_stats": {
+    "systemId": "cyphersystem",
+    "systemVersion": "3.0.0",
+    "coreVersion": "12.330",
+    "createdTime": 1685277879683,
+    "modifiedTime": 1723474152119,
+    "lastModifiedBy": "8a7UeBuE2Te4Qbf0",
+    "compendiumSource": null,
+    "duplicateSource": null
+  },
+  "_id": "pRBQtzlYnk2r8dQt",
+  "folder": null,
+  "sort": 0,
+  "ownership": {
+    "default": 0,
+    "yThCrv1jSfPXOC2U": 3
+  },
+  "_key": "!items!pRBQtzlYnk2r8dQt"
+}

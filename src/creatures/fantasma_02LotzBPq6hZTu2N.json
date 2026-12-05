@@ -1,0 +1,172 @@
+{
+  "_id": "02LotzBPq6hZTu2N",
+  "name": "Fantasma",
+  "type": "npc",
+  "img": "modules/drsc-es-compendio-foundry/img/tokens/undead_ghost.webp",
+  "items": [],
+  "effects": [],
+  "folder": null,
+  "sort": 1800000,
+  "flags": {},
+  "system": {
+    "version": 4,
+    "basic": {
+      "level": 4
+    },
+    "pools": {
+      "health": {
+        "value": 12,
+        "max": 12
+      }
+    },
+    "combat": {
+      "damage": 5,
+      "armor": 0
+    },
+    "description": "",
+    "notes": "<p>Los sonidos sin origen aparente, como el repiqueteo de los pasos en la escalera, los golpes detrás de las paredes, el llanto de las habitaciones vacías y la música inquietante, pueden ser señales de un fantasma. Si el sonido va acompañado de un repentino descenso de la temperatura y el aliento de los seres vivos comienza a desprenderse, es una certeza.</p><p>Los fantasmas son los restos espectrales de los humanos, que persisten como fragmentos de memoria o como espíritus completos. Aunque su aspecto varía según los individuos, muchos parecen algo translúcidos, desvaídos o deformados físicamente por el tiempo que han pasado como fantasmas.</p><p><strong>Motivación:</strong> Imposible de predecir (pero a menudo busca completar asuntos pendientes)</p><p><strong>Entorno:</strong> Prácticamente en cualquier lugar</p><p><strong>Salud:</strong> 12</p><p><strong>Daño que inflige:</strong> 5 puntos</p><p><strong>Movimiento:</strong> Corto</p><p><strong>Ajustes:</strong> Nivel 7 para sigilo; nivel 6 para tareas relacionadas con asustar a otros</p><p><strong>Combate:</strong> Un fantasma no recibe daño de fuentes físicas mundanas, pero recibe la mitad de daño de hechizos y ataques que dirigen energía, y el daño completo de armas diseñadas para afectar a los espíritus, ataques psíquicos y ataques similares.</p><p>El toque de un fantasma inflige daño por congelación. Algunos fantasmas pueden matar a sus víctimas con el miedo. Un fantasma con esta habilidad puede atacar a todas las criaturas dentro de un corto alcance con un despliegue psíquico tan horrible que los objetivos que fallan una tirada de Defensa por Intelecto reciben 4 puntos de daño de Intelecto (ignora la Armadura) y se aterrorizan, congelándose en el lugar. En cada ronda posterior, la víctima aterrorizada puede intentar una tarea basada en Intelecto para alejar el miedo. Cada intento fallido hace descender a la víctima un grado en el Registro de Daño. No intentar liberar la mente del miedo cuenta como un intento fallido. Los muertos por el miedo quedan marcados con expresiones de horror y el pelo se ha vuelto blanco.</p><p>Un fantasma puede moverse a través de objetos sólidos de hasta nivel 7 a voluntad, aunque puede optar por agarrar y manipular objetos si se concentra. También pueden entrar en un estado de aparente inexistencia durante horas o días.</p><p><strong>Interacción:</strong> Algunos fantasmas son habladores, otros no saben que están muertos, otros quieren ayuda para una tarea que no lograron realizar en vida, y otros sólo se ensañan con los vivos y quieren llevar a los que aún respiran a la misma existencia incolora que ellos soportan.</p><p><strong>Uso:</strong> Un fantasma (que al principio parece totalmente humano) quiere ayuda para erradicar a un gremio de cazadores de fantasmas que se ha fijado en él y en otros pocos que rondan una estructura abandonada. El fantasma promete contar los secretos del más allá a quien acepte su extraña oferta.</p><p><strong>Botín:</strong> No suele llevar objetos, aunque algunos pueden tener un recuerdo (como un amuleto con el rostro de un ser querido) o un artefacto.</p><blockquote><p><strong>Intromisión del DJ:</strong> El personaje debe tener éxito en una tirada de Defensa por Intelecto o ser poseído por el fantasma hasta que tenga éxito en una tarea basada en Intelecto para expulsarlo. Mientras está poseído, el personaje actúa igual que el fantasma cuando estaba vivo.</p></blockquote>",
+    "settings": {
+      "general": {
+        "initiativeBonus": 0,
+        "hideArchive": false
+      },
+      "equipment": {
+        "ammo": {
+          "active": false
+        },
+        "attacks": {
+          "active": false
+        },
+        "armor": {
+          "active": false
+        },
+        "cyphers": {
+          "active": false,
+          "label": ""
+        },
+        "artifacts": {
+          "active": false,
+          "label": ""
+        },
+        "oddities": {
+          "active": false,
+          "label": ""
+        },
+        "materials": {
+          "active": false,
+          "label": ""
+        }
+      },
+      "skills": {},
+      "abilities": {}
+    },
+    "teen": {
+      "pools": {},
+      "basic": {},
+      "settings": {}
+    }
+  },
+  "ownership": {
+    "default": 0,
+    "N1n5f3sdQOJFmoJe": 3
+  },
+  "prototypeToken": {
+    "name": "Fantasma",
+    "displayName": 50,
+    "actorLink": false,
+    "width": 1,
+    "height": 1,
+    "lockRotation": false,
+    "rotation": 0,
+    "alpha": 1,
+    "light": {
+      "alpha": 0.5,
+      "angle": 360,
+      "bright": 0,
+      "coloration": 1,
+      "dim": 0,
+      "luminosity": 0.5,
+      "saturation": 0,
+      "contrast": 0,
+      "shadows": 0,
+      "animation": {
+        "speed": 5,
+        "intensity": 5,
+        "reverse": false,
+        "type": null
+      },
+      "darkness": {
+        "min": 0,
+        "max": 1
+      },
+      "attenuation": 0.5,
+      "color": null,
+      "negative": false,
+      "priority": 0
+    },
+    "disposition": -1,
+    "displayBars": 20,
+    "bar1": {
+      "attribute": "pools.health"
+    },
+    "bar2": {
+      "attribute": "basic.level"
+    },
+    "flags": {},
+    "randomImg": false,
+    "texture": {
+      "src": "modules/drsc-es-compendio-foundry/img/tokens/undead_ghost.webp",
+      "scaleX": 1,
+      "scaleY": 1,
+      "offsetX": 0,
+      "offsetY": 0,
+      "rotation": 0,
+      "tint": "#ffffff",
+      "anchorX": 0.5,
+      "anchorY": 0.5,
+      "fit": "contain",
+      "alphaThreshold": 0.75
+    },
+    "sight": {
+      "angle": 360,
+      "enabled": false,
+      "range": 0,
+      "brightness": 1,
+      "visionMode": "basic",
+      "color": null,
+      "attenuation": 0.1,
+      "saturation": 0,
+      "contrast": 0
+    },
+    "detectionModes": [],
+    "appendNumber": false,
+    "prependAdjective": false,
+    "hexagonalShape": 0,
+    "occludable": {
+      "radius": 0
+    },
+    "ring": {
+      "enabled": false,
+      "colors": {
+        "ring": null,
+        "background": null
+      },
+      "effects": 1,
+      "subject": {
+        "scale": 1,
+        "texture": null
+      }
+    }
+  },
+  "_stats": {
+    "systemId": "cyphersystem",
+    "systemVersion": "2.11.1",
+    "coreVersion": "12.331",
+    "createdTime": null,
+    "modifiedTime": 1744887432435,
+    "lastModifiedBy": "8a7UeBuE2Te4Qbf0",
+    "compendiumSource": null,
+    "duplicateSource": null
+  },
+  "_key": "!actors!02LotzBPq6hZTu2N"
+}

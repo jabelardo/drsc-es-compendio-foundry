@@ -1,0 +1,166 @@
+{
+  "name": "Hell Mary",
+  "type": "npc",
+  "img": "modules/drsc-es-compendio-foundry/img/tokens/undead_ghost.webp",
+  "system": {
+    "version": 3,
+    "basic": {
+      "level": 5
+    },
+    "pools": {
+      "health": {
+        "value": 15,
+        "max": 15
+      }
+    },
+    "combat": {
+      "damage": 5,
+      "armor": 0
+    },
+    "description": "",
+    "notes": "<p>Di su nombre trece veces, pero sólo si te atreves. A lo largo de los siglos, se ha rumoreado que Hell Mary era un fantasma, una bruja, un demonio y un engaño, y quizá haya sido todas esas cosas con el tiempo. Pero ahora no es ninguna de ellas, y es más: tras años de culto, asombro y susurros, se ha transformado en algo mucho mayor que la suma de sus partes.</p><p>Ahora es un demonio, hecho de sangre y hueso y sostenido únicamente por la venganza.</p><p>Quienes desean llamarla sólo tienen que decir su nombre trece veces mientras se miran en un espejo (o sólo tres veces si el espejo tiene algún tipo de magia). Quienes buscan venganza pueden pedirle ayuda, pero sólo si ella considera que su necesidad lo merece. Quienes la llaman por capricho o por una apuesta no tardarán en verse en un grave aprieto.</p><p>En el espejo, al principio parece un destello de luz, luego un esqueleto o un cadáver, y después una mujer con un rostro de pesadilla: cuencas vacías y un único ojo inyectado en sangre en la frente. Tiene la boca llena de dientes afilados, y las garras de sus manos están curvadas y tienen puntas de plata. Su piel y su vestido están tan cubiertos de sangre que es imposible saber dónde terminan ellos y dónde empieza ella. Cuando empieza a salir a rastras del espejo, se mueve cada vez más deprisa hasta que se libera por completo como ser corpóreo. Por lo general, Hell Mary no ataca a las criaturas que considera inocentes o que no merecen venganza, a menos que la provoquen de algún modo.</p><p><strong>Motivación:</strong> Venganza</p><p><strong>Entorno:</strong> Cualquier lugar con un espejo</p><p><strong>Salud:</strong> 15</p><p><strong>Daño que inflige:</strong> 5 puntos</p><p><strong>Movimiento:</strong> Corto</p><p><strong>Ajustes:</strong> Nivel 7 para intimidación</p><p><strong>Combate:</strong> A Hell Mary le basta con gritar, estrangular o arañar a un enemigo dentro del alcance inmediato para infligirle 5 puntos de daño de Intelecto (ignora la Armadura).</p><p>Puede maldecir a una criatura a corto alcance para que sienta un miedo intenso, lo que la aturde durante un minuto o hasta que tenga éxito en una tirada de Defensa por Intelecto para liberarse.</p><p>Puede poseer durante unas rondas a un invocador dispuesto para llevar a cabo la venganza en su nombre. Durante ese tiempo, el invocador sólo puede mirar, sentir y escuchar mientras Hell Mary le consigue su desquite.</p><p><strong>Interacción:</strong> A Hell Mary sólo le importa una cosa: la venganza. Cualquier otro tema probablemente caiga en saco roto.</p><p><strong>Uso:</strong> Un personaje ha sido atacado y pide ayuda a Hell Mary para vengarse. Alguien está usando a Hell Mary para vengarse (con razón o sin ella) de un personaje.</p>",
+    "settings": {
+      "general": {
+        "initiativeBonus": 0,
+        "hideArchive": false
+      },
+      "equipment": {
+        "ammo": {
+          "active": false
+        },
+        "attacks": {
+          "active": false
+        },
+        "armor": {
+          "active": false
+        },
+        "cyphers": {
+          "active": false,
+          "label": ""
+        },
+        "artifacts": {
+          "active": false,
+          "label": ""
+        },
+        "oddities": {
+          "active": false,
+          "label": ""
+        },
+        "materials": {
+          "active": false,
+          "label": ""
+        }
+      }
+    }
+  },
+  "prototypeToken": {
+    "name": "Hell Mary",
+    "displayName": 50,
+    "actorLink": false,
+    "appendNumber": false,
+    "prependAdjective": false,
+    "width": 1,
+    "height": 1,
+    "texture": {
+      "src": "modules/drsc-es-compendio-foundry/img/tokens/undead_ghost.webp",
+      "anchorX": 0.5,
+      "anchorY": 0.5,
+      "offsetX": 0,
+      "offsetY": 0,
+      "fit": "contain",
+      "scaleX": 1,
+      "scaleY": 1,
+      "rotation": 0,
+      "tint": "#ffffff",
+      "alphaThreshold": 0.75
+    },
+    "hexagonalShape": 0,
+    "lockRotation": false,
+    "rotation": 0,
+    "alpha": 1,
+    "disposition": -1,
+    "displayBars": 20,
+    "bar1": {
+      "attribute": "pools.health"
+    },
+    "bar2": {
+      "attribute": "basic.level"
+    },
+    "light": {
+      "negative": false,
+      "priority": 0,
+      "alpha": 0.5,
+      "angle": 360,
+      "bright": 0,
+      "color": null,
+      "coloration": 1,
+      "dim": 0,
+      "attenuation": 0.5,
+      "luminosity": 0.5,
+      "saturation": 0,
+      "contrast": 0,
+      "shadows": 0,
+      "animation": {
+        "type": null,
+        "speed": 5,
+        "intensity": 5,
+        "reverse": false
+      },
+      "darkness": {
+        "min": 0,
+        "max": 1
+      }
+    },
+    "sight": {
+      "enabled": false,
+      "range": 0,
+      "angle": 360,
+      "visionMode": "basic",
+      "color": null,
+      "attenuation": 0.1,
+      "brightness": 0,
+      "saturation": 0,
+      "contrast": 0
+    },
+    "detectionModes": [],
+    "occludable": {
+      "radius": 0
+    },
+    "ring": {
+      "enabled": false,
+      "colors": {
+        "ring": null,
+        "background": null
+      },
+      "effects": 0,
+      "subject": {
+        "scale": 1,
+        "texture": null
+      }
+    },
+    "flags": {},
+    "randomImg": false
+  },
+  "items": [],
+  "effects": [],
+  "folder": null,
+  "ownership": {
+    "default": 0,
+    "Y5l4os2gH4UB8COB": 3,
+    "8a7UeBuE2Te4Qbf0": 3
+  },
+  "flags": {},
+  "_stats": {
+    "compendiumSource": null,
+    "duplicateSource": null,
+    "coreVersion": "12.331",
+    "systemId": "cyphersystem",
+    "systemVersion": "3.1.1",
+    "createdTime": 1728666595437,
+    "modifiedTime": 1744887630084,
+    "lastModifiedBy": "8a7UeBuE2Te4Qbf0"
+  },
+  "_id": "8l1byl7SbJ64cQ1Z",
+  "sort": 0,
+  "_key": "!actors!8l1byl7SbJ64cQ1Z"
+}

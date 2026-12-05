@@ -1,0 +1,461 @@
+{
+  "name": "Mutaciones poderosas",
+  "description": "<p>Las siguientes mutaciones no requieren ningún cambio visible en el personaje hasta que se usan. A quienes tienen estas mutaciones no se les reconoce a simple vista como mutantes si no usan sus poderes. Usar algunas de estas mutaciones cuesta puntos de Reserva. Algunas son acciones.</p>",
+  "results": [
+    {
+      "text": "Piel de camaleón",
+      "type": "pack",
+      "documentCollection": "drsc-es-compendio-foundry.mutations",
+      "documentId": "rgoGSg28hEHc8qUb",
+      "img": "systems/cyphersystem/icons/items/ability.svg",
+      "weight": 5,
+      "range": [
+        1,
+        5
+      ],
+      "drawn": false,
+      "_id": "MdDxbDhhXpr7dNrn",
+      "flags": {},
+      "_key": "!tables.results!uNAEHJOEau40N1FL.MdDxbDhhXpr7dNrn"
+    },
+    {
+      "text": "Visión en la oscuridad",
+      "type": "pack",
+      "documentCollection": "drsc-es-compendio-foundry.mutations",
+      "documentId": "7UGOn02IfF6cnoBi",
+      "img": "systems/cyphersystem/icons/items/ability.svg",
+      "weight": 5,
+      "range": [
+        6,
+        10
+      ],
+      "drawn": false,
+      "_id": "RJkEmY9hHDWSwDxv",
+      "flags": {},
+      "_key": "!tables.results!uNAEHJOEau40N1FL.RJkEmY9hHDWSwDxv"
+    },
+    {
+      "text": "Pegotes pegajosos",
+      "type": "pack",
+      "documentCollection": "drsc-es-compendio-foundry.mutations",
+      "documentId": "Fod7K5RXMvNPI2RE",
+      "img": "systems/cyphersystem/icons/items/ability.svg",
+      "weight": 2,
+      "range": [
+        11,
+        12
+      ],
+      "drawn": false,
+      "_id": "cTxSsvfNMbANTU3V",
+      "flags": {},
+      "_key": "!tables.results!uNAEHJOEau40N1FL.cTxSsvfNMbANTU3V"
+    },
+    {
+      "text": "Sin respiración",
+      "type": "pack",
+      "documentCollection": "drsc-es-compendio-foundry.mutations",
+      "documentId": "y8qddp0NWJVE5iqJ",
+      "img": "systems/cyphersystem/icons/items/ability.svg",
+      "weight": 5,
+      "range": [
+        13,
+        17
+      ],
+      "drawn": false,
+      "_id": "vxcBjKBAveSWYl9w",
+      "flags": {},
+      "_key": "!tables.results!uNAEHJOEau40N1FL.vxcBjKBAveSWYl9w"
+    },
+    {
+      "text": "Sin agua",
+      "type": "pack",
+      "documentCollection": "drsc-es-compendio-foundry.mutations",
+      "documentId": "VWsaAVd7wXVArepq",
+      "img": "systems/cyphersystem/icons/items/ability.svg",
+      "weight": 5,
+      "range": [
+        18,
+        22
+      ],
+      "drawn": false,
+      "_id": "EAILzjRv7hJX465m",
+      "flags": {},
+      "_key": "!tables.results!uNAEHJOEau40N1FL.EAILzjRv7hJX465m"
+    },
+    {
+      "text": "Mordisco salvaje",
+      "type": "pack",
+      "documentCollection": "drsc-es-compendio-foundry.mutations",
+      "documentId": "DaWcmrH9YGMcbl5k",
+      "img": "systems/cyphersystem/icons/items/ability.svg",
+      "weight": 4,
+      "range": [
+        23,
+        26
+      ],
+      "drawn": false,
+      "_id": "fzmbrEX1Ya5kHNFl",
+      "flags": {},
+      "_key": "!tables.results!uNAEHJOEau40N1FL.fzmbrEX1Ya5kHNFl"
+    },
+    {
+      "text": "Cara cambiante",
+      "type": "pack",
+      "documentCollection": "drsc-es-compendio-foundry.mutations",
+      "documentId": "6aMIKbBvG345WKvD",
+      "img": "systems/cyphersystem/icons/items/ability.svg",
+      "weight": 4,
+      "range": [
+        27,
+        30
+      ],
+      "drawn": false,
+      "_id": "sOio8EHPte6QS8ZQ",
+      "flags": {},
+      "_key": "!tables.results!uNAEHJOEau40N1FL.sOio8EHPte6QS8ZQ"
+    },
+    {
+      "text": "Percibir rarezas",
+      "type": "pack",
+      "documentCollection": "drsc-es-compendio-foundry.mutations",
+      "documentId": "XK6sTql3u2nXCdqP",
+      "img": "systems/cyphersystem/icons/items/ability.svg",
+      "weight": 5,
+      "range": [
+        31,
+        35
+      ],
+      "drawn": false,
+      "_id": "Tq7wkTVUgaaYxm4d",
+      "flags": {},
+      "_key": "!tables.results!uNAEHJOEau40N1FL.Tq7wkTVUgaaYxm4d"
+    },
+    {
+      "text": "Aguijón en el dedo",
+      "type": "pack",
+      "documentCollection": "drsc-es-compendio-foundry.mutations",
+      "documentId": "5nQWLNZqqHNzBdwi",
+      "img": "systems/cyphersystem/icons/items/ability.svg",
+      "weight": 5,
+      "range": [
+        36,
+        40
+      ],
+      "drawn": false,
+      "_id": "LYACXIuY19pijTcn",
+      "flags": {},
+      "_key": "!tables.results!uNAEHJOEau40N1FL.LYACXIuY19pijTcn"
+    },
+    {
+      "text": "Aguijón en el codo",
+      "type": "pack",
+      "documentCollection": "drsc-es-compendio-foundry.mutations",
+      "documentId": "GfQLepGT2ppW2MNC",
+      "img": "systems/cyphersystem/icons/items/ability.svg",
+      "weight": 4,
+      "range": [
+        41,
+        44
+      ],
+      "drawn": false,
+      "_id": "X5CnV33CDq7r9yqX",
+      "flags": {},
+      "_key": "!tables.results!uNAEHJOEau40N1FL.X5CnV33CDq7r9yqX"
+    },
+    {
+      "text": "Escupir agujas",
+      "type": "pack",
+      "documentCollection": "drsc-es-compendio-foundry.mutations",
+      "documentId": "C6aHGdGvwPOyQYbH",
+      "img": "systems/cyphersystem/icons/items/ability.svg",
+      "weight": 3,
+      "range": [
+        45,
+        47
+      ],
+      "drawn": false,
+      "_id": "tyBGOyFyDVFbuqfU",
+      "flags": {},
+      "_key": "!tables.results!uNAEHJOEau40N1FL.tyBGOyFyDVFbuqfU"
+    },
+    {
+      "text": "Escupir ácido",
+      "type": "pack",
+      "documentCollection": "drsc-es-compendio-foundry.mutations",
+      "documentId": "3Tg62Y64txGTHjeg",
+      "img": "systems/cyphersystem/icons/items/ability.svg",
+      "weight": 3,
+      "range": [
+        48,
+        50
+      ],
+      "drawn": false,
+      "_id": "6DeKEHvYB0pn8b5D",
+      "flags": {},
+      "_key": "!tables.results!uNAEHJOEau40N1FL.6DeKEHvYB0pn8b5D"
+    },
+    {
+      "text": "Escupir telarañas",
+      "type": "pack",
+      "documentCollection": "drsc-es-compendio-foundry.mutations",
+      "documentId": "B8cdMx2CdbgaOuer",
+      "img": "systems/cyphersystem/icons/items/ability.svg",
+      "weight": 3,
+      "range": [
+        51,
+        53
+      ],
+      "drawn": false,
+      "_id": "NCPOT2IfKpLzxdma",
+      "flags": {},
+      "_key": "!tables.results!uNAEHJOEau40N1FL.NCPOT2IfKpLzxdma"
+    },
+    {
+      "text": "Pulmones filtrantes",
+      "type": "pack",
+      "documentCollection": "drsc-es-compendio-foundry.mutations",
+      "documentId": "QaCPeGX83ZnCVHDG",
+      "img": "systems/cyphersystem/icons/items/ability.svg",
+      "weight": 6,
+      "range": [
+        54,
+        59
+      ],
+      "drawn": false,
+      "_id": "0euuquN9jaiFxC1U",
+      "flags": {},
+      "_key": "!tables.results!uNAEHJOEau40N1FL.0euuquN9jaiFxC1U"
+    },
+    {
+      "text": "Campo disruptivo (electrónica)",
+      "type": "pack",
+      "documentCollection": "drsc-es-compendio-foundry.mutations",
+      "documentId": "XxPPMifKzbWXxYsC",
+      "img": "systems/cyphersystem/icons/items/ability.svg",
+      "weight": 3,
+      "range": [
+        60,
+        62
+      ],
+      "drawn": false,
+      "_id": "J9rv9i83S1tfKr5T",
+      "flags": {},
+      "_key": "!tables.results!uNAEHJOEau40N1FL.J9rv9i83S1tfKr5T"
+    },
+    {
+      "text": "Campo disruptivo (carne)",
+      "type": "pack",
+      "documentCollection": "drsc-es-compendio-foundry.mutations",
+      "documentId": "sTPqH4qczbaMX4b3",
+      "img": "systems/cyphersystem/icons/items/ability.svg",
+      "weight": 3,
+      "range": [
+        63,
+        65
+      ],
+      "drawn": false,
+      "_id": "Nh0b1mhhyYthF4mU",
+      "flags": {},
+      "_key": "!tables.results!uNAEHJOEau40N1FL.Nh0b1mhhyYthF4mU"
+    },
+    {
+      "text": "Campo disruptivo (pensamientos)",
+      "type": "pack",
+      "documentCollection": "drsc-es-compendio-foundry.mutations",
+      "documentId": "u1cEd7leIPopF9Jk",
+      "img": "systems/cyphersystem/icons/items/ability.svg",
+      "weight": 3,
+      "range": [
+        66,
+        68
+      ],
+      "drawn": false,
+      "_id": "RZRBWPL8pl87opuh",
+      "flags": {},
+      "_key": "!tables.results!uNAEHJOEau40N1FL.RZRBWPL8pl87opuh"
+    },
+    {
+      "text": "Carne magnética",
+      "type": "pack",
+      "documentCollection": "drsc-es-compendio-foundry.mutations",
+      "documentId": "AoZF1QncQh1CoovF",
+      "img": "systems/cyphersystem/icons/items/ability.svg",
+      "weight": 2,
+      "range": [
+        69,
+        70
+      ],
+      "drawn": false,
+      "_id": "cHodpZSK1zWMFYSt",
+      "flags": {},
+      "_key": "!tables.results!uNAEHJOEau40N1FL.cHodpZSK1zWMFYSt"
+    },
+    {
+      "text": "Anulación de la gravedad",
+      "type": "pack",
+      "documentCollection": "drsc-es-compendio-foundry.mutations",
+      "documentId": "3gGH5ahPTexOLGKr",
+      "img": "systems/cyphersystem/icons/items/ability.svg",
+      "weight": 3,
+      "range": [
+        71,
+        73
+      ],
+      "drawn": false,
+      "_id": "KNGa0etPIxaYcJWL",
+      "flags": {},
+      "_key": "!tables.results!uNAEHJOEau40N1FL.KNGa0etPIxaYcJWL"
+    },
+    {
+      "text": "Telepatía (mutación)",
+      "type": "pack",
+      "documentCollection": "drsc-es-compendio-foundry.mutations",
+      "documentId": "4nX7NWNlBnblzc9I",
+      "img": "systems/cyphersystem/icons/items/ability.svg",
+      "weight": 7,
+      "range": [
+        74,
+        80
+      ],
+      "drawn": false,
+      "_id": "Lj2ZwjT8tIQkvZbk",
+      "flags": {},
+      "_key": "!tables.results!uNAEHJOEau40N1FL.Lj2ZwjT8tIQkvZbk"
+    },
+    {
+      "text": "Piroquinesis",
+      "type": "pack",
+      "documentCollection": "drsc-es-compendio-foundry.mutations",
+      "documentId": "6fh97ajuhHdok2Td",
+      "img": "systems/cyphersystem/icons/items/ability.svg",
+      "weight": 5,
+      "range": [
+        81,
+        85
+      ],
+      "drawn": false,
+      "_id": "eDcUTtjrhUa7s1wp",
+      "flags": {},
+      "_key": "!tables.results!uNAEHJOEau40N1FL.eDcUTtjrhUa7s1wp"
+    },
+    {
+      "text": "Telequinesis",
+      "type": "pack",
+      "documentCollection": "drsc-es-compendio-foundry.mutations",
+      "documentId": "Zsfk9flW82SBsDXd",
+      "img": "systems/cyphersystem/icons/items/ability.svg",
+      "weight": 5,
+      "range": [
+        86,
+        90
+      ],
+      "drawn": false,
+      "_id": "Ob5B1Im7ltQhSVvY",
+      "flags": {},
+      "_key": "!tables.results!uNAEHJOEau40N1FL.Ob5B1Im7ltQhSVvY"
+    },
+    {
+      "text": "Desfase",
+      "type": "pack",
+      "documentCollection": "drsc-es-compendio-foundry.mutations",
+      "documentId": "6E4MgwNKdTxdSmlA",
+      "img": "systems/cyphersystem/icons/items/ability.svg",
+      "weight": 2,
+      "range": [
+        91,
+        92
+      ],
+      "drawn": false,
+      "_id": "haPdF48nfmIFRqAn",
+      "flags": {},
+      "_key": "!tables.results!uNAEHJOEau40N1FL.haPdF48nfmIFRqAn"
+    },
+    {
+      "text": "Activar dispositivo",
+      "type": "pack",
+      "documentCollection": "drsc-es-compendio-foundry.mutations",
+      "documentId": "tBO8BNATFfiTgbRx",
+      "img": "systems/cyphersystem/icons/items/ability.svg",
+      "weight": 2,
+      "range": [
+        93,
+        94
+      ],
+      "drawn": false,
+      "_id": "ar5ngXwfs5YwGg5K",
+      "flags": {},
+      "_key": "!tables.results!uNAEHJOEau40N1FL.ar5ngXwfs5YwGg5K"
+    },
+    {
+      "text": "Drenar energía",
+      "type": "pack",
+      "documentCollection": "drsc-es-compendio-foundry.mutations",
+      "documentId": "RmjQ8dM3tHXmEHel",
+      "img": "systems/cyphersystem/icons/items/ability.svg",
+      "weight": 2,
+      "range": [
+        95,
+        96
+      ],
+      "drawn": false,
+      "_id": "bepKtq5DcXOMWIWp",
+      "flags": {},
+      "_key": "!tables.results!uNAEHJOEau40N1FL.bepKtq5DcXOMWIWp"
+    },
+    {
+      "text": "Regeneración",
+      "type": "pack",
+      "documentCollection": "drsc-es-compendio-foundry.mutations",
+      "documentId": "huBLqjKKvU2Vlzp8",
+      "img": "systems/cyphersystem/icons/items/ability.svg",
+      "weight": 3,
+      "range": [
+        97,
+        99
+      ],
+      "drawn": false,
+      "_id": "oFMoQHG129igyZLb",
+      "flags": {},
+      "_key": "!tables.results!uNAEHJOEau40N1FL.oFMoQHG129igyZLb"
+    },
+    {
+      "text": "Alimentarse del dolor",
+      "type": "pack",
+      "documentCollection": "drsc-es-compendio-foundry.mutations",
+      "documentId": "gf30wy1sTr7ybNT4",
+      "img": "systems/cyphersystem/icons/items/ability.svg",
+      "weight": 1,
+      "range": [
+        100,
+        100
+      ],
+      "drawn": false,
+      "_id": "VvhRhlBtet28DQai",
+      "flags": {},
+      "_key": "!tables.results!uNAEHJOEau40N1FL.VvhRhlBtet28DQai"
+    }
+  ],
+  "formula": "1d100",
+  "img": "icons/svg/d20-grey.svg",
+  "replacement": true,
+  "displayRoll": true,
+  "folder": "gdt026VFGyPB0bjs",
+  "ownership": {
+    "default": 0,
+    "8a7UeBuE2Te4Qbf0": 3
+  },
+  "flags": {},
+  "_stats": {
+    "compendiumSource": null,
+    "duplicateSource": null,
+    "coreVersion": "12.331",
+    "systemId": "cyphersystem",
+    "systemVersion": "3.0.0",
+    "createdTime": 1722182263913,
+    "modifiedTime": 1725174193035,
+    "lastModifiedBy": "8a7UeBuE2Te4Qbf0"
+  },
+  "_id": "uNAEHJOEau40N1FL",
+  "sort": 300000,
+  "_key": "!tables!uNAEHJOEau40N1FL"
+}

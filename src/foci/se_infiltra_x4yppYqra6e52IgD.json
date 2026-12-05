@@ -1,0 +1,41 @@
+{
+  "name": "Se infiltra",
+  "_id": "x4yppYqra6e52IgD",
+  "folder": null,
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {},
+  "categories": [],
+  "_key": "!journal!x4yppYqra6e52IgD",
+  "pages": [
+    {
+      "name": "Se infiltra",
+      "type": "text",
+      "_id": "QvBz2Un9SIancuGe",
+      "sort": 0,
+      "title": {
+        "show": true,
+        "level": 1
+      },
+      "image": {},
+      "text": {
+        "format": 1,
+        "content": "<p>@focus</p><p>@UUID[Compendium.drsc-es-compendio-foundry.cypher-journals.JournalEntry.HU5p27cbP2MeMvJY.JournalEntryPage.jnBNwkRf9qS9sxBf]{Se infiltra}</p><p>La sutileza, la astucia y el sigilo te permiten entrar donde otros no pueden.</p><p>@ability @Compendium[drsc-es-compendio-foundry.abilities.QAdh0yZBjJsHdJjD] @tier 1</p><p>@ability @Compendium[drsc-es-compendio-foundry.abilities.WUY75HFAqAu1i9ku] @tier 1</p><p>@ability @Compendium[drsc-es-compendio-foundry.abilities.vFc52xBtBp69WglW] @tier 2</p><p>@ability @Compendium[drsc-es-compendio-foundry.abilities.LFiTEQpWhXBgIZWb] @tier 2</p><p>Elige uno de:</p><p>@ability @Compendium[drsc-es-compendio-foundry.abilities.ZB80ZclRSzEcr4o1] @tier 3</p><p>@ability @Compendium[drsc-es-compendio-foundry.abilities.HHQzosgWahaIYPwk] @tier 3</p><p>@ability @Compendium[drsc-es-compendio-foundry.abilities.wvlSlYCJyrJuFqtn] @tier 4</p><p>@ability @Compendium[drsc-es-compendio-foundry.abilities.N0OZaNOIbHTiWDL1] @tier 5</p><p>Elige uno de:</p><p>@ability @Compendium[drsc-es-compendio-foundry.abilities.3SiJ5Drao8XtmgzV] @tier 6</p><p>@ability @Compendium[drsc-es-compendio-foundry.abilities.jrTEtAhE6GfLW7R4] @tier 6</p>",
+        "markdown": ""
+      },
+      "video": {
+        "controls": true,
+        "volume": 0.5
+      },
+      "src": null,
+      "system": {},
+      "ownership": {
+        "default": -1
+      },
+      "flags": {},
+      "_key": "!journal.pages!x4yppYqra6e52IgD.QvBz2Un9SIancuGe"
+    }
+  ]
+}

@@ -1,0 +1,20 @@
+{
+  "name": "Naves estelares básicas",
+  "sorting": "a",
+  "folder": null,
+  "type": "Actor",
+  "_id": "yPaiVYkv8CLgd86q",
+  "sort": 0,
+  "color": null,
+  "flags": {},
+  "_stats": {
+    "systemId": "cyphersystem",
+    "systemVersion": "2.6.2",
+    "coreVersion": "11.301",
+    "createdTime": null,
+    "modifiedTime": 1686393382656,
+    "lastModifiedBy": "ZyqFG5NpQtVrpwj7"
+  },
+  "_key": "!folders!yPaiVYkv8CLgd86q",
+  "img": null
+}

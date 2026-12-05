@@ -1,0 +1,165 @@
+{
+  "folder": null,
+  "name": "Jinete despiadado (saqueador)",
+  "type": "npc",
+  "img": "modules/drsc-es-compendio-foundry/img/tokens/humanoid_mundane.webp",
+  "system": {
+    "version": 3,
+    "basic": {
+      "level": 3
+    },
+    "pools": {
+      "health": {
+        "value": 12,
+        "max": 12
+      }
+    },
+    "combat": {
+      "damage": 4,
+      "armor": 1
+    },
+    "description": "",
+    "notes": "<p>Los saqueadores que van en moto mantienen vivas sus \"ruedas de motor\" con constantes ajustes y reparaciones. Las máquinas de dos ruedas están modificadas con lanzas, pinchos, lanzas de caballería y, a veces, armas de fuego y lanzallamas. Los jinetes despiadados llevan gruesas prendas protectoras hechas de pieles, ropa recuperada y cuero de víctimas anteriores. Unas gafas les protegen los ojos, y llevan huesos cosidos en su pelo salvaje y grasiento como adorno.</p><p><strong>Salud:</strong> 12</p><p><strong>Daño que inflige:</strong> 4 puntos</p><p><strong>Armadura:</strong> 1</p><p><strong>Movimiento:</strong> Corto; largo cuando va en moto</p><p><strong>Ajustes:</strong> Nivel 5 para reparar y modificar motos; nivel 0 para tareas de sigilo debido al rugido de los motores</p><p><strong>Combate:</strong> Con picas, lanzas o lanzas de caballería soldadas a la parte delantera de su moto, un jinete despiadado suele hacer ataques al pasar contra sus enemigos desde justo fuera del corto alcance. Un jinete despiadado es uno con su moto, siempre en movimiento para entrar en combate y retirarse. Si lo derriban de la moto (posiblemente con un efecto menor), los ataques y las defensas por Velocidad del jinete se obstaculizan hasta que recupere el asiento como acción. Algunos jinetes usan vehículos más grandes de cuatro ruedas con capota abierta en lugar de motos. Estos jinetes despiadados tienen 2 de Armadura y pueden intentar un ataque de atropello contra hasta tres objetivos que estén uno al lado del otro y no estén en un vehículo, infligiendo 8 puntos de daño. Los objetivos alcanzados que fallen una tirada de Defensa por Vigor descienden un grado en el @UUID[Compendium.drsc-es-compendio-foundry.cypher-journals.JournalEntry.mgiS3RdzS6b5sIPJ.JournalEntryPage.Bp8D4zn2J0CsrqaP#registro-de-dano]{registro de daño}.</p><p><strong>Botín:</strong> La moto de un jinete despiadado, una vez reparada, es un vehículo útil con gasolina suficiente para muchos kilómetros.</p>",
+    "settings": {
+      "general": {
+        "initiativeBonus": 0,
+        "hideArchive": false
+      },
+      "equipment": {
+        "ammo": {
+          "active": false
+        },
+        "attacks": {
+          "active": false
+        },
+        "armor": {
+          "active": false
+        },
+        "cyphers": {
+          "active": false,
+          "label": ""
+        },
+        "artifacts": {
+          "active": false,
+          "label": ""
+        },
+        "oddities": {
+          "active": false,
+          "label": ""
+        },
+        "materials": {
+          "active": false,
+          "label": ""
+        }
+      }
+    }
+  },
+  "prototypeToken": {
+    "name": "Jinete despiadado (saqueador)",
+    "displayName": 0,
+    "actorLink": false,
+    "appendNumber": false,
+    "prependAdjective": false,
+    "width": 1,
+    "height": 1,
+    "texture": {
+      "src": "modules/drsc-es-compendio-foundry/img/tokens/humanoid_mundane.webp",
+      "anchorX": 0.5,
+      "anchorY": 0.5,
+      "offsetX": 0,
+      "offsetY": 0,
+      "fit": "contain",
+      "scaleX": 1,
+      "scaleY": 1,
+      "rotation": 0,
+      "tint": "#ffffff",
+      "alphaThreshold": 0.75
+    },
+    "hexagonalShape": 0,
+    "lockRotation": false,
+    "rotation": 0,
+    "alpha": 1,
+    "disposition": -1,
+    "displayBars": 0,
+    "bar1": {
+      "attribute": "pools.health"
+    },
+    "bar2": {
+      "attribute": "basic.level"
+    },
+    "light": {
+      "negative": false,
+      "priority": 0,
+      "alpha": 0.5,
+      "angle": 360,
+      "bright": 0,
+      "color": null,
+      "coloration": 1,
+      "dim": 0,
+      "attenuation": 0.5,
+      "luminosity": 0.5,
+      "saturation": 0,
+      "contrast": 0,
+      "shadows": 0,
+      "animation": {
+        "type": null,
+        "speed": 5,
+        "intensity": 5,
+        "reverse": false
+      },
+      "darkness": {
+        "min": 0,
+        "max": 1
+      }
+    },
+    "sight": {
+      "enabled": false,
+      "range": 0,
+      "angle": 360,
+      "visionMode": "basic",
+      "color": null,
+      "attenuation": 0.1,
+      "brightness": 0,
+      "saturation": 0,
+      "contrast": 0
+    },
+    "detectionModes": [],
+    "occludable": {
+      "radius": 0
+    },
+    "ring": {
+      "enabled": false,
+      "colors": {
+        "ring": null,
+        "background": null
+      },
+      "effects": 1,
+      "subject": {
+        "scale": 1,
+        "texture": null
+      }
+    },
+    "flags": {},
+    "randomImg": false
+  },
+  "items": [],
+  "effects": [],
+  "ownership": {
+    "default": 0,
+    "8a7UeBuE2Te4Qbf0": 3
+  },
+  "flags": {},
+  "_stats": {
+    "compendiumSource": null,
+    "duplicateSource": null,
+    "coreVersion": "12.331",
+    "systemId": "cyphersystem",
+    "systemVersion": "3.0.0",
+    "createdTime": 1725195349933,
+    "modifiedTime": 1744887359330,
+    "lastModifiedBy": "8a7UeBuE2Te4Qbf0"
+  },
+  "_id": "OfNv3Ypg6kEj9HGN",
+  "sort": 500000,
+  "_key": "!actors!OfNv3Ypg6kEj9HGN"
+}

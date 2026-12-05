@@ -1,0 +1,41 @@
+{
+  "name": "Saquea",
+  "_id": "KK3yRCtdGMc1Lb6K",
+  "folder": null,
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {},
+  "categories": [],
+  "_key": "!journal!KK3yRCtdGMc1Lb6K",
+  "pages": [
+    {
+      "name": "Saquea",
+      "type": "text",
+      "_id": "A7w0qzl2apTcb8Ko",
+      "sort": 0,
+      "title": {
+        "show": true,
+        "level": 1
+      },
+      "image": {},
+      "text": {
+        "format": 1,
+        "content": "<p>@focus</p><p>@UUID[Compendium.drsc-es-compendio-foundry.cypher-journals.JournalEntry.HU5p27cbP2MeMvJY.JournalEntryPage.ieaBcqNkwxZIhpkK]{Saquea}</p><p>Cuando cayó la civilización, hiciste lo que tenías que hacer para seguir con vida. ¿Mataste a gente inocente? Probablemente, en la medida en que alguien que sobrevivió al fin pueda considerarse de verdad \"inocente\". Te imaginabas que ellos te habrían hecho lo mismo. Pero lo merecieran o no, tú y los otros saqueadores con los que ibas sobrevivieron, y sus objetivos no.</p><p>Entonces te pasó algo que te cambió la vida y la perspectiva; decides tú qué fue. En cualquier caso, has pasado página. Ya no matas indiscriminadamente, aunque sobrevivir sigue siendo un objetivo. Pero te has unido a otras personas a las que quieres proteger tanto como tu propia vida, o incluso más. Has terminado con los saqueos. Pero ¿han terminado los saqueos (y quienes podrían reconocerte como saqueador) contigo?</p><p><strong>Equipo adicional:</strong> Tienes un tatuaje de tus tiempos de saqueador que probablemente mantienes oculto, porque te identificaría como saqueador ante quienes conozcan la marca.</p><p><strong>Conexión:</strong> Elige una de las siguientes, o una de las @UUID[Compendium.drsc-es-compendio-foundry.cypher-journals.JournalEntry.HU5p27cbP2MeMvJY.JournalEntryPage.j3jT3E4N9w3FCeaw]{conexiones del rasgo}.</p><p>1. Elige a otro PJ. Ese personaje sabe que fuiste saqueador, aunque es un secreto que hasta ahora has guardado al resto de los PJs.</p><p>2. Elige a otro PJ. También fue saqueador contigo, aunque fuera por poco tiempo (si acepta esta conexión).</p><p>3. Elige a otro PJ. Te sientes muy protector con este personaje y no quieres que le pase nada.</p><p>4. Elige a otro PJ. Sabes que eres responsable de la muerte de alguien a quien ese personaje conocía, de tus tiempos de saqueador; él no lo sabe, pero la culpa te despierta a mitad de la noche.</p><p>@ability @Compendium[drsc-es-compendio-foundry.abilities.JuOmZXMt1T3tQUZ8] @tier 1</p><p>@ability @Compendium[drsc-es-compendio-foundry.abilities.KqV5RSzOU3S3NK51] @tier 1</p><p>@ability @Compendium[drsc-es-compendio-foundry.abilities.oRG1MeL1sme9ySoC] @tier 2</p><p>@ability @Compendium[drsc-es-compendio-foundry.abilities.1POQ4sFW5DLrmXhn] @tier 2</p><p>Elige uno de:</p><p>@ability @Compendium[drsc-es-compendio-foundry.abilities.T0J7DXdlHZopaQTV] @tier 3</p><p>@ability @Compendium[drsc-es-compendio-foundry.abilities.sqiDNk5qXh9j3zwh] @tier 3</p><p>@ability @Compendium[drsc-es-compendio-foundry.abilities.hAVC1FOl7hwnuBpC] @tier 4</p><p>@ability @Compendium[drsc-es-compendio-foundry.abilities.vhGEeFVgyqX1gzRr] @tier 5</p><p>Elige uno de:</p><p>@ability @Compendium[drsc-es-compendio-foundry.abilities.1tkQKo32UKxTUUPn] @tier 6</p><p>@ability @Compendium[drsc-es-compendio-foundry.abilities.Z4QcjOxgltEJPm96] @tier 6</p>",
+        "markdown": ""
+      },
+      "video": {
+        "controls": true,
+        "volume": 0.5
+      },
+      "src": null,
+      "system": {},
+      "ownership": {
+        "default": -1
+      },
+      "flags": {},
+      "_key": "!journal.pages!KK3yRCtdGMc1Lb6K.A7w0qzl2apTcb8Ko"
+    }
+  ]
+}

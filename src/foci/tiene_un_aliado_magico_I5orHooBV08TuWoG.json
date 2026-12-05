@@ -1,0 +1,41 @@
+{
+  "name": "Tiene un aliado mágico",
+  "_id": "I5orHooBV08TuWoG",
+  "folder": null,
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {},
+  "categories": [],
+  "_key": "!journal!I5orHooBV08TuWoG",
+  "pages": [
+    {
+      "name": "Tiene un aliado mágico",
+      "type": "text",
+      "_id": "6dgoKC9wP9TWzIar",
+      "sort": 0,
+      "title": {
+        "show": true,
+        "level": 1
+      },
+      "image": {},
+      "text": {
+        "format": 1,
+        "content": "<p>@focus</p><p>@UUID[Compendium.drsc-es-compendio-foundry.cypher-journals.JournalEntry.HU5p27cbP2MeMvJY.JournalEntryPage.SKQ4qj9vDSXnalpD]{Tiene un aliado mágico}</p><p>Una criatura mágica aliada ligada a un objeto (como un djinn menor en una lámpara, o un fantasma en una pipa) es tu amigo, protector y arma.</p><p>@ability @Compendium[drsc-es-compendio-foundry.abilities.9Kag2UMn6Wdxq4Zo] @tier 1</p><p>@ability @Compendium[drsc-es-compendio-foundry.abilities.PCTUkuALVb0GdTCe] @tier 2</p><p>@ability @Compendium[drsc-es-compendio-foundry.abilities.1KjY8D1dvLc3NuUv] @tier 2</p><p>Elige uno de:</p><p>@ability @Compendium[drsc-es-compendio-foundry.abilities.l0OFjk5XVGV5LzP1] @tier 3</p><p>@ability @Compendium[drsc-es-compendio-foundry.abilities.cGcblQ2qvyHM02kY] @tier 3</p><p>@ability @Compendium[drsc-es-compendio-foundry.abilities.QxOsAHpd8ZkEXI5u] @tier 4</p><p>@ability @Compendium[drsc-es-compendio-foundry.abilities.m2j3n3xiExLcXAAn] @tier 5</p><p>Elige uno de:</p><p>@ability @Compendium[drsc-es-compendio-foundry.abilities.Aprz5cRtdgiAIYUM] @tier 6</p><p>@ability @Compendium[drsc-es-compendio-foundry.abilities.V7npSeuqG3JI4Dvv] @tier 6</p>",
+        "markdown": ""
+      },
+      "video": {
+        "controls": true,
+        "volume": 0.5
+      },
+      "src": null,
+      "system": {},
+      "ownership": {
+        "default": -1
+      },
+      "flags": {},
+      "_key": "!journal.pages!I5orHooBV08TuWoG.6dgoKC9wP9TWzIar"
+    }
+  ]
+}

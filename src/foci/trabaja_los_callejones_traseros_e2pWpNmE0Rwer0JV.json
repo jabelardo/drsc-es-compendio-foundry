@@ -1,0 +1,41 @@
+{
+  "name": "Trabaja los callejones traseros",
+  "_id": "e2pWpNmE0Rwer0JV",
+  "folder": null,
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {},
+  "categories": [],
+  "_key": "!journal!e2pWpNmE0Rwer0JV",
+  "pages": [
+    {
+      "name": "Trabaja los callejones traseros",
+      "type": "text",
+      "_id": "KMPr8wR77jSbCknr",
+      "sort": 0,
+      "title": {
+        "show": true,
+        "level": 1
+      },
+      "image": {},
+      "text": {
+        "format": 1,
+        "content": "<p>@focus</p><p>@UUID[Compendium.drsc-es-compendio-foundry.cypher-journals.JournalEntry.HU5p27cbP2MeMvJY.JournalEntryPage.LFokY0lEceiBsoPF]{Trabaja los callejones traseros}</p><p>Te abres paso sin ser visto, robando a los ricos para conseguir tus fines.</p><p>@ability @Compendium[drsc-es-compendio-foundry.abilities.QAdh0yZBjJsHdJjD] @tier 1</p><p>@ability @Compendium[drsc-es-compendio-foundry.abilities.OFWQd2W52VAODeas] @tier 2</p><p>Elige uno de:</p><p>@ability @Compendium[drsc-es-compendio-foundry.abilities.MzKqElUHuTtHkV7D] @tier 3</p><p>@ability @Compendium[drsc-es-compendio-foundry.abilities.OtbS1NoVXK7mQLEe] @tier 3</p><p>@ability @Compendium[drsc-es-compendio-foundry.abilities.KM9qqjzJBJusQNkT] @tier 4</p><p>@ability @Compendium[drsc-es-compendio-foundry.abilities.xR2DkSqvAoR8Vtfn] @tier 5</p><p>Elige uno de:</p><p>@ability @Compendium[drsc-es-compendio-foundry.abilities.QtpmHxblBqoQozbg] @tier 6</p><p>@ability @Compendium[drsc-es-compendio-foundry.abilities.eepc8U2e178RDqBs] @tier 6</p>",
+        "markdown": ""
+      },
+      "video": {
+        "controls": true,
+        "volume": 0.5
+      },
+      "src": null,
+      "system": {},
+      "ownership": {
+        "default": -1
+      },
+      "flags": {},
+      "_key": "!journal.pages!e2pWpNmE0Rwer0JV.KMPr8wR77jSbCknr"
+    }
+  ]
+}

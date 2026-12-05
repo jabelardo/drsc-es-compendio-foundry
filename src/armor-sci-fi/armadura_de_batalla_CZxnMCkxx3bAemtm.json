@@ -1,0 +1,47 @@
+{
+  "name": "Armadura de batalla",
+  "type": "armor",
+  "img": "systems/cyphersystem/icons/items/armor.svg",
+  "system": {
+    "version": 2,
+    "description": "<p>Como el @UUID[Compendium.drsc-es-compendio-foundry.armor-sci-fi.Bujb0Cz7cVN6K9H3]{traje de combate}, pero otorga un +3 adicional a la Armadura además del 3 de Armadura, y estorba como armadura ligera. Además, el portador obtiene +1 a su Ventaja de Vigor y +5 a su Reserva de Vigor.</p>",
+    "archived": false,
+    "favorite": false,
+    "basic": {
+      "type": "heavy armor",
+      "rating": 6,
+      "cost": 1,
+      "notes": "estorba como armadura ligera"
+    },
+    "settings": {
+      "general": {
+        "unmaskedForm": "Mask"
+      }
+    },
+    "active": true
+  },
+  "effects": [],
+  "ownership": {
+    "default": 0,
+    "yThCrv1jSfPXOC2U": 3
+  },
+  "flags": {
+    "core": {
+      "sourceId": "Item.w76neS60F8TzNNgT"
+    }
+  },
+  "_stats": {
+    "systemId": "cyphersystem",
+    "systemVersion": "2.6.2",
+    "coreVersion": "12.328",
+    "createdTime": 1676628722920,
+    "modifiedTime": 1685560942707,
+    "lastModifiedBy": "7luxagQiisUFvSQn",
+    "compendiumSource": "Item.w76neS60F8TzNNgT",
+    "duplicateSource": null
+  },
+  "folder": "EY56XoIdAFu930Uv",
+  "sort": 100000,
+  "_id": "CZxnMCkxx3bAemtm",
+  "_key": "!items!CZxnMCkxx3bAemtm"
+}

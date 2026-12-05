@@ -1,0 +1,169 @@
+{
+  "name": "Posthumano",
+  "type": "npc",
+  "img": "modules/drsc-es-compendio-foundry/img/tokens/humanoid_mundane.webp",
+  "system": {
+    "version": 4,
+    "basic": {
+      "level": 7
+    },
+    "pools": {
+      "health": {
+        "value": 50,
+        "max": 50
+      }
+    },
+    "combat": {
+      "damage": 9,
+      "armor": 4
+    },
+    "description": "",
+    "notes": "<p>En lugar de evolucionar de forma natural, los posthumanos avanzan mediante un salto dirigido, diseñado con herramientas inteligentes y cirujanos de IA. Con todos los avances que la fantástica tecnología aporta a su actualización genética, los posthumanos son seres cuyas capacidades básicas superan radicalmente a las personas normales. En realidad, ya no se les puede considerar humanos; han trascendido la humanidad, por lo que a veces también se les llama transhumanos. A menudo participan en proyectos a gran escala, como la creación de hábitats o naves espaciales más grandes que el mundo, o incluso investigan cómo ascender a un reino de conciencia o ser aún más elevado.</p><p><strong>Motivación:</strong> Variable</p><p><strong>Entorno:</strong> Solos o en pequeños grupos o comunidades en colonias orbitales u otros lugares diseñados.</p><p><strong>Salud:</strong> 50</p><p><strong>Daño que inflige:</strong> 9 puntos</p><p><strong>Armadura:</strong> 4</p><p><strong>Movimiento:</strong> Corto; vuela a larga distancia</p><p><strong>Ajustes</strong>: Nivel 9 para tareas de conocimiento</p><p><strong>Combate:</strong> Los posthumanos pueden atacar selectivamente a sus enemigos a muy larga distancia con rayos de plasma dirigidos que infligen 9 puntos de daño. Un posthumano puede aumentar el nivel de destrucción si lo desea, de modo que en lugar de afectar sólo a un objetivo, un rayo inflige 7 puntos de daño a todos los objetivos a corto alcance del objetivo principal, y 1 punto incluso si los objetivos atrapados en la conflagración tienen éxito en una tirada de Defensa por Velocidad.</p><p>Los posthumanos también pueden recurrir a una variedad de otras capacidad, ya sea mediante pequeñas manipulaciones del campo cuántico o desplegando nanotecnología. Esencialmente, un posthumano puede imitar la capacidad de cualquier Cypher sutil de nivel 5 o inferior como acción.</p><p>Los posthumanos recuperan automáticamente 2 puntos de Salud por ronda mientras su salud esté por encima de 0.</p><p><strong>Interacción:</strong> Los posthumanos son tan poderosos física y mentalmente que resultan casi divinos para las personas no modificadas, a las que ignoran, cuidan o compadecen. Es difícil saber qué quiere realmente un posthumano porque sus motivaciones son complejas y tienen muchas capas.</p><p><strong>Uso:</strong> Un posthumano renegado está investigando un método por el que podría entrar en el reino \"cuántico\" de la energía oscura que subyace al universo conocido de la materia normal. A pesar del riesgo revelado de que las IAs antagonistas de la postsingularidad que vagan por ese reino escapen, el posthumano continúa su trabajo.</p><p><strong>Botín:</strong> El cuerpo de un posthumano está plagado de tecnologías irreconocibles fusionadas a la perfección con material orgánico residual, o al menos material que crece como solía hacerlo el material orgánico. En medio de todo esto, puede que sea posible rescatar algunos Cyphers manifiestos y un artefacto.</p><blockquote><p><strong>Intromisión del DJ:</strong> El posthumano permite actuar fuera de turno, o toma el control de un artefacto que el personaje está a punto de usar contra el posthumano.</p></blockquote>",
+    "settings": {
+      "general": {
+        "initiativeBonus": 0,
+        "hideArchive": false
+      },
+      "equipment": {
+        "ammo": {
+          "active": false
+        },
+        "attacks": {
+          "active": false
+        },
+        "armor": {
+          "active": false
+        },
+        "cyphers": {
+          "active": false,
+          "label": ""
+        },
+        "artifacts": {
+          "active": false,
+          "label": ""
+        },
+        "oddities": {
+          "active": false,
+          "label": ""
+        },
+        "materials": {
+          "active": false,
+          "label": ""
+        }
+      }
+    }
+  },
+  "prototypeToken": {
+    "name": "Posthumano",
+    "displayName": 50,
+    "actorLink": false,
+    "texture": {
+      "src": "modules/drsc-es-compendio-foundry/img/tokens/humanoid_mundane.webp",
+      "scaleX": 1,
+      "scaleY": 1,
+      "offsetX": 0,
+      "offsetY": 0,
+      "rotation": 0,
+      "tint": "#ffffff",
+      "anchorX": 0.5,
+      "anchorY": 0.5,
+      "fit": "contain",
+      "alphaThreshold": 0.75
+    },
+    "width": 1,
+    "height": 1,
+    "lockRotation": false,
+    "rotation": 0,
+    "alpha": 1,
+    "disposition": -1,
+    "displayBars": 20,
+    "bar1": {
+      "attribute": "pools.health"
+    },
+    "bar2": {
+      "attribute": "basic.level"
+    },
+    "light": {
+      "alpha": 0.5,
+      "angle": 360,
+      "bright": 0,
+      "color": null,
+      "coloration": 1,
+      "dim": 0,
+      "attenuation": 0.5,
+      "luminosity": 0.5,
+      "saturation": 0,
+      "contrast": 0,
+      "shadows": 0,
+      "animation": {
+        "type": null,
+        "speed": 5,
+        "intensity": 5,
+        "reverse": false
+      },
+      "darkness": {
+        "min": 0,
+        "max": 1
+      },
+      "negative": false,
+      "priority": 0
+    },
+    "sight": {
+      "enabled": false,
+      "range": 0,
+      "angle": 360,
+      "visionMode": "basic",
+      "color": null,
+      "attenuation": 0.1,
+      "brightness": 0,
+      "saturation": 0,
+      "contrast": 0
+    },
+    "detectionModes": [],
+    "flags": {},
+    "randomImg": false,
+    "appendNumber": false,
+    "prependAdjective": false,
+    "hexagonalShape": 0,
+    "occludable": {
+      "radius": 0
+    },
+    "ring": {
+      "enabled": false,
+      "colors": {
+        "ring": null,
+        "background": null
+      },
+      "effects": 1,
+      "subject": {
+        "scale": 1,
+        "texture": null
+      }
+    }
+  },
+  "items": [],
+  "effects": [],
+  "ownership": {
+    "default": 0,
+    "yThCrv1jSfPXOC2U": 3
+  },
+  "flags": {
+    "core": {
+      "sourceId": "Actor.rL41dGtNnNLMsevY"
+    }
+  },
+  "_stats": {
+    "systemId": "cyphersystem",
+    "systemVersion": "2.11.1",
+    "coreVersion": "12.331",
+    "createdTime": 1676458675199,
+    "modifiedTime": 1744893348348,
+    "lastModifiedBy": "8a7UeBuE2Te4Qbf0",
+    "compendiumSource": "Actor.rL41dGtNnNLMsevY",
+    "duplicateSource": null
+  },
+  "folder": null,
+  "sort": 5000000,
+  "_id": "9L2tmATomO22MAQT",
+  "_key": "!actors!9L2tmATomO22MAQT"
+}

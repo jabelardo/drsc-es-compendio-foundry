@@ -1,0 +1,41 @@
+{
+  "name": "Despierta los sueños",
+  "_id": "Hg6y1RpjtDZhyVnm",
+  "folder": null,
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {},
+  "categories": [],
+  "_key": "!journal!Hg6y1RpjtDZhyVnm",
+  "pages": [
+    {
+      "name": "Despierta los sueños",
+      "type": "text",
+      "_id": "EZkRF7YMhghBl4i2",
+      "sort": 0,
+      "title": {
+        "show": true,
+        "level": 1
+      },
+      "image": {},
+      "text": {
+        "format": 1,
+        "content": "<p>@focus</p><p>@UUID[Compendium.drsc-es-compendio-foundry.cypher-journals.JournalEntry.HU5p27cbP2MeMvJY.JournalEntryPage.veMCQ4YtEZmxKHml]{Despierta los sueños}</p><p>Puedes extraer imágenes de los sueños y darles vida en el mundo de la vigilia.</p><p>@ability @Compendium[drsc-es-compendio-foundry.abilities.y08bfWS5eyeUJB3J] @tier 1</p><p>@ability @Compendium[drsc-es-compendio-foundry.abilities.bcEupdsF6FduFPwe] @tier 1</p><p>@ability @Compendium[drsc-es-compendio-foundry.abilities.bH57y3PYsMceluGy] @tier 2</p><p>Elige uno de:</p><p>@ability @Compendium[drsc-es-compendio-foundry.abilities.FBCpBF9PXlEtIX4m] @tier 3</p><p>@ability @Compendium[drsc-es-compendio-foundry.abilities.7GsuhcRTpDX0d1em] @tier 3</p><p>@ability @Compendium[drsc-es-compendio-foundry.abilities.FIU24o7T66ViVgyg] @tier 4</p><p>@ability @Compendium[drsc-es-compendio-foundry.abilities.pUbqCBV3dBOWFgmv] @tier 5</p><p>Elige uno de:</p><p>@ability @Compendium[drsc-es-compendio-foundry.abilities.2iAHsn5ie8sYRiyb] @tier 6</p><p>@ability @Compendium[drsc-es-compendio-foundry.abilities.cbXNxvPdWEbKF6nA] @tier 6</p>",
+        "markdown": ""
+      },
+      "video": {
+        "controls": true,
+        "volume": 0.5
+      },
+      "src": null,
+      "system": {},
+      "ownership": {
+        "default": -1
+      },
+      "flags": {},
+      "_key": "!journal.pages!Hg6y1RpjtDZhyVnm.EZkRF7YMhghBl4i2"
+    }
+  ]
+}

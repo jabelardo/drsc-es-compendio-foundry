@@ -1,0 +1,189 @@
+{
+  "name": "Cyphers de no muertos",
+  "img": "icons/svg/d20-grey.svg",
+  "description": "",
+  "results": [
+    {
+      "type": "pack",
+      "weight": 3,
+      "range": [
+        1,
+        3
+      ],
+      "drawn": false,
+      "text": "Sirena anatema (fantasmas)",
+      "img": "systems/cyphersystem/icons/items/cypher.svg",
+      "documentCollection": "drsc-es-compendio-foundry.cyphers-horror",
+      "documentId": "tclXQb5Wr5bXOoAw",
+      "_id": "lHfXQsKHCnWPU4Po",
+      "flags": {},
+      "_key": "!tables.results!WFPeN7inYvmGBw8O.lHfXQsKHCnWPU4Po"
+    },
+    {
+      "type": "pack",
+      "weight": 3,
+      "range": [
+        4,
+        6
+      ],
+      "drawn": false,
+      "text": "Sirena anatema (vampiros)",
+      "img": "systems/cyphersystem/icons/items/cypher.svg",
+      "documentCollection": "drsc-es-compendio-foundry.cyphers-horror",
+      "documentId": "rbyrTS2eYk1x90iu",
+      "_id": "wUd3dSW8Xn8CEhAs",
+      "flags": {},
+      "_key": "!tables.results!WFPeN7inYvmGBw8O.wUd3dSW8Xn8CEhAs"
+    },
+    {
+      "type": "pack",
+      "weight": 3,
+      "range": [
+        7,
+        9
+      ],
+      "drawn": false,
+      "text": "Sirena anatema (no muertos)",
+      "img": "systems/cyphersystem/icons/items/cypher.svg",
+      "documentCollection": "drsc-es-compendio-foundry.cyphers-horror",
+      "documentId": "Dy9Wwb2GIMgtreTS",
+      "_id": "NzouNsddyNadZyGR",
+      "flags": {},
+      "_key": "!tables.results!WFPeN7inYvmGBw8O.NzouNsddyNadZyGR"
+    },
+    {
+      "type": "pack",
+      "weight": 1,
+      "range": [
+        10,
+        10
+      ],
+      "drawn": false,
+      "text": "Longevidad decapitativa",
+      "img": "systems/cyphersystem/icons/items/cypher.svg",
+      "documentCollection": "drsc-es-compendio-foundry.cyphers-horror",
+      "documentId": "IyXc8FqOHE3robtW",
+      "_id": "yo6kxyxvplK0SN3j",
+      "flags": {},
+      "_key": "!tables.results!WFPeN7inYvmGBw8O.yo6kxyxvplK0SN3j"
+    },
+    {
+      "type": "pack",
+      "weight": 2,
+      "range": [
+        11,
+        12
+      ],
+      "drawn": false,
+      "text": "Detector de fantasmas",
+      "img": "systems/cyphersystem/icons/items/cypher.svg",
+      "documentCollection": "drsc-es-compendio-foundry.cyphers-horror",
+      "documentId": "m1T7xBh4fvJFnxUk",
+      "_id": "Yu8XnRCwne9kZJZ4",
+      "flags": {},
+      "_key": "!tables.results!WFPeN7inYvmGBw8O.Yu8XnRCwne9kZJZ4"
+    },
+    {
+      "type": "pack",
+      "weight": 1,
+      "range": [
+        13,
+        13
+      ],
+      "drawn": false,
+      "text": "Trampa de fantasmas",
+      "img": "systems/cyphersystem/icons/items/cypher.svg",
+      "documentCollection": "drsc-es-compendio-foundry.cyphers-horror",
+      "documentId": "28ZTtZWI3TexCvnj",
+      "_id": "B1c4QM3HmAj381tp",
+      "flags": {},
+      "_key": "!tables.results!WFPeN7inYvmGBw8O.B1c4QM3HmAj381tp"
+    },
+    {
+      "type": "pack",
+      "weight": 1,
+      "range": [
+        14,
+        14
+      ],
+      "drawn": false,
+      "text": "Reanimador",
+      "img": "systems/cyphersystem/icons/items/cypher.svg",
+      "documentCollection": "drsc-es-compendio-foundry.cyphers-horror",
+      "documentId": "4cJZ5BwpbnA2t6Pc",
+      "_id": "cz3Bx9cskvmTYNAU",
+      "flags": {},
+      "_key": "!tables.results!WFPeN7inYvmGBw8O.cz3Bx9cskvmTYNAU"
+    },
+    {
+      "type": "pack",
+      "weight": 1,
+      "range": [
+        15,
+        15
+      ],
+      "drawn": false,
+      "text": "Suero de retornado",
+      "img": "systems/cyphersystem/icons/items/cypher.svg",
+      "documentCollection": "drsc-es-compendio-foundry.cyphers-horror",
+      "documentId": "gzzJlqAN8mgrMFk5",
+      "_id": "vGmgXdey57EeQP2J",
+      "flags": {},
+      "_key": "!tables.results!WFPeN7inYvmGBw8O.vGmgXdey57EeQP2J"
+    },
+    {
+      "type": "pack",
+      "weight": 3,
+      "range": [
+        16,
+        18
+      ],
+      "drawn": false,
+      "text": "Infusión de plajobe",
+      "img": "systems/cyphersystem/icons/items/cypher.svg",
+      "documentCollection": "drsc-es-compendio-foundry.cyphers-horror",
+      "documentId": "DRkZcUXoNn7GX9fb",
+      "_id": "edz84yp42YIXbDLg",
+      "flags": {},
+      "_key": "!tables.results!WFPeN7inYvmGBw8O.edz84yp42YIXbDLg"
+    },
+    {
+      "type": "pack",
+      "weight": 2,
+      "range": [
+        19,
+        20
+      ],
+      "drawn": false,
+      "text": "Poción de acónito",
+      "img": "systems/cyphersystem/icons/items/cypher.svg",
+      "documentCollection": "drsc-es-compendio-foundry.cyphers-horror",
+      "documentId": "wmiEyaKwbCXR2v5m",
+      "_id": "IaAS79IkfJbDTx7a",
+      "flags": {},
+      "_key": "!tables.results!WFPeN7inYvmGBw8O.IaAS79IkfJbDTx7a"
+    }
+  ],
+  "formula": "1d20",
+  "replacement": true,
+  "displayRoll": true,
+  "flags": {},
+  "_stats": {
+    "systemId": "cyphersystem",
+    "systemVersion": "2.6.2",
+    "coreVersion": "12.328",
+    "createdTime": 1683656802572,
+    "modifiedTime": 1685560246014,
+    "lastModifiedBy": "7luxagQiisUFvSQn",
+    "compendiumSource": null,
+    "duplicateSource": null
+  },
+  "_id": "WFPeN7inYvmGBw8O",
+  "folder": "Y2TN81x3OW1ojdbn",
+  "sort": 121875,
+  "ownership": {
+    "default": 0,
+    "yThCrv1jSfPXOC2U": 3
+  },
+  "_key": "!tables!WFPeN7inYvmGBw8O"
+}

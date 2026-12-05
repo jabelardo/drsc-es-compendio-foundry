@@ -1,0 +1,63 @@
+{
+  "_id": "10EqPrn9aONinEfm",
+  "name": "A la defensiva",
+  "type": "ability",
+  "img": "systems/cyphersystem/icons/items/ability.svg",
+  "effects": [],
+  "folder": null,
+  "sort": 0,
+  "flags": {
+    "core": {
+      "sourceId": "Compendium.drsc-es-compendio-foundry.abilities.10EqPrn9aONinEfm"
+    }
+  },
+  "system": {
+    "version": 2,
+    "description": "<p>Cuando lo desees, mientras estés en combate, puedes entrar en un estado de mayor conciencia de las amenazas. Mientras estés en este estado, no puedes usar puntos de tu Reserva de Intelecto, pero ganas +1 a tu Ventaja de Velocidad y ganas dos recursos a las tareas de Defensa por Velocidad. Este efecto dura todo el tiempo que desees o hasta que ataques a un enemigo o no haya ningún combate al alcance de tus sentidos. Una vez que el efecto de esta capacidad termina, no puedes volver a entrar en ella durante un minuto. Capacitador.</p>",
+    "archived": false,
+    "favorite": false,
+    "settings": {
+      "rollButton": {
+        "pool": "Pool",
+        "skill": "Practiced",
+        "assets": 0,
+        "effort1": 0,
+        "effort2": 0,
+        "effort3": 0,
+        "stepModifier": "eased",
+        "additionalSteps": 0,
+        "additionalCost": 0,
+        "damage": 0,
+        "damagePerLOE": 3,
+        "teen": "",
+        "bonus": 0,
+        "macroUuid": "",
+        "macroExecuteAsGM": false
+      },
+      "general": {
+        "sorting": "Ability",
+        "spellTier": "low",
+        "unmaskedForm": "Mask"
+      }
+    },
+    "basic": {
+      "cost": "1",
+      "pool": "Intellect"
+    }
+  },
+  "ownership": {
+    "default": 0,
+    "k2TkElLx959B0lm5": 3
+  },
+  "_stats": {
+    "systemId": "cyphersystem",
+    "systemVersion": "2.0.0-a1",
+    "coreVersion": "12.328",
+    "createdTime": null,
+    "modifiedTime": 1664959718938,
+    "lastModifiedBy": "rLeavHPrdkq6xjNt",
+    "compendiumSource": "Compendium.drsc-es-compendio-foundry.abilities.10EqPrn9aONinEfm",
+    "duplicateSource": null
+  },
+  "_key": "!items!10EqPrn9aONinEfm"
+}

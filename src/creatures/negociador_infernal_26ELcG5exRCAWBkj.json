@@ -1,0 +1,166 @@
+{
+  "folder": null,
+  "name": "Negociador infernal",
+  "type": "npc",
+  "img": "modules/drsc-es-compendio-foundry/img/tokens/outsider_fiend.webp",
+  "system": {
+    "version": 3,
+    "basic": {
+      "level": 3
+    },
+    "pools": {
+      "health": {
+        "value": 9,
+        "max": 9
+      }
+    },
+    "combat": {
+      "damage": 4,
+      "armor": 2
+    },
+    "description": "",
+    "notes": "<p>Los negociadores infernales son nativos de las \"dimensiones infernales\" cuyo trabajo consiste en venir al mundo mortal y convencer a la gente de que trueque o venda su alma. Su forma natural suele ser la de un humanoide larguirucho con cuernos, garras, alas de murciélago atrofiadas y cola bífida, con un leve olor a azufre, pero pueden disfrazarse parcial o totalmente de humanos para tentar y aconsejar a los mortales.</p><p>Los @UUID[Compendium.drsc-es-compendio-foundry.creatures.Actor.Z4Y7VaCkpXbCZ2yy]{diablos} típicos son guerreros y torturadores, y los @UUID[Compendium.drsc-es-compendio-foundry.creatures.Actor.C2tRCVUtCl1OEb7M]{demonios} son almas mortales reforjadas como entidades de puro rencor y odio, mientras que los negociadores infernales se ven a sí mismos como seres con más clase y objetivos más elevados. Sin embargo, los negociadores saben que son más débiles que sus homólogos, y se aseguran de no luchar en primera línea si pueden evitarlo.</p><p><strong>Motivación:</strong> Negociar por almas</p><p><strong>Entorno:</strong> Cualquier lugar donde haya humanos</p><p><strong>Salud:</strong> 9</p><p><strong>Daño que inflige:</strong> 4 puntos</p><p><strong>Armadura:</strong> 2</p><p><strong>Movimiento:</strong> Corto</p><p><strong>Ajustes:</strong> Nivel 5 para engaño</p><p><strong>Combate:</strong> Un negociador infernal ataca con un puñetazo o con un arma de fuego. Si no intenta ocultar su naturaleza inhumana, lanza a corto alcance descargas de dolorosas llamas infernales que infligen 4 puntos de daño y aturden al objetivo durante una ronda.</p><p>El núcleo del poder de un negociador infernal es su capacidad para conseguir recompensas a un cliente mortal a cambio de su alma. Las recompensas típicas son la competencia en una habilidad, aprender una nueva capacidad de tipo o de rasgo, una riqueza equivalente a un objeto exorbitante, un artefacto o cualquier otra cosa que pueda obtenerse gastando 4 PX. El precio es siempre el alma mortal del cliente, normalmente tras un periodo de tiempo concreto. Si el cliente exige más, el negociador necesita la aprobación de sus superiores y el precio es mayor, aunque normalmente sigue siendo asumible.</p><p>Un negociador infernal puede usar una acción para transformarse en una forma humana o casi humana (como un humano con cuernos de diablo) o para volver a su forma natural. Sólo puede adoptar el aspecto de un humano concreto (como alguien a quien conozca su cliente) si ese humano está muerto o tiene un acuerdo con un negociador infernal.</p><p><strong>Interacción:</strong> Los negociadores infernales están al servicio de sus amos infernales, y saben que si fracasan alguna vez lo pagarán con la vida. Esto condiciona sus interacciones con los clientes: dirán cualquier cosa para cumplir su misión, y su única lealtad verdadera es hacia el ser infernal que los creó y los controla.</p><p><strong>Uso:</strong> Un orador motivacional se ofrece a enseñar confianza y encanto a sus clientes, con grandes resultados. Un viejo hechicero conoce una magia poco común para quienes estén dispuestos a pagar un alto precio. Se ha visto a una persona misteriosa visitar a gente en las salas de enfermos terminales de varios hospitales.</p><p><strong>Botín:</strong> Un negociador infernal puede tener un Cypher relacionado con sus funciones o como regalo o pago para un cliente, pero la mayoría de sus riquezas materiales están forjadas en el infierno y no es seguro llevarlas encima mucho tiempo.</p>",
+    "settings": {
+      "general": {
+        "initiativeBonus": 0,
+        "hideArchive": false
+      },
+      "equipment": {
+        "ammo": {
+          "active": false
+        },
+        "attacks": {
+          "active": false
+        },
+        "armor": {
+          "active": false
+        },
+        "cyphers": {
+          "active": false,
+          "label": ""
+        },
+        "artifacts": {
+          "active": false,
+          "label": ""
+        },
+        "oddities": {
+          "active": false,
+          "label": ""
+        },
+        "materials": {
+          "active": false,
+          "label": ""
+        }
+      }
+    }
+  },
+  "prototypeToken": {
+    "name": "Negociador infernal",
+    "displayName": 50,
+    "actorLink": false,
+    "appendNumber": false,
+    "prependAdjective": false,
+    "width": 1,
+    "height": 1,
+    "texture": {
+      "src": "modules/drsc-es-compendio-foundry/img/tokens/outsider_fiend.webp",
+      "anchorX": 0.5,
+      "anchorY": 0.5,
+      "offsetX": 0,
+      "offsetY": 0,
+      "fit": "contain",
+      "scaleX": 1,
+      "scaleY": 1,
+      "rotation": 0,
+      "tint": "#ffffff",
+      "alphaThreshold": 0.75
+    },
+    "hexagonalShape": 0,
+    "lockRotation": false,
+    "rotation": 0,
+    "alpha": 1,
+    "disposition": -1,
+    "displayBars": 20,
+    "bar1": {
+      "attribute": "pools.health"
+    },
+    "bar2": {
+      "attribute": "basic.level"
+    },
+    "light": {
+      "negative": false,
+      "priority": 0,
+      "alpha": 0.5,
+      "angle": 360,
+      "bright": 0,
+      "color": null,
+      "coloration": 1,
+      "dim": 0,
+      "attenuation": 0.5,
+      "luminosity": 0.5,
+      "saturation": 0,
+      "contrast": 0,
+      "shadows": 0,
+      "animation": {
+        "type": null,
+        "speed": 5,
+        "intensity": 5,
+        "reverse": false
+      },
+      "darkness": {
+        "min": 0,
+        "max": 1
+      }
+    },
+    "sight": {
+      "enabled": false,
+      "range": 0,
+      "angle": 360,
+      "visionMode": "basic",
+      "color": null,
+      "attenuation": 0.1,
+      "brightness": 0,
+      "saturation": 0,
+      "contrast": 0
+    },
+    "detectionModes": [],
+    "occludable": {
+      "radius": 0
+    },
+    "ring": {
+      "enabled": false,
+      "colors": {
+        "ring": null,
+        "background": null
+      },
+      "effects": 0,
+      "subject": {
+        "scale": 1,
+        "texture": null
+      }
+    },
+    "flags": {},
+    "randomImg": false
+  },
+  "items": [],
+  "effects": [],
+  "flags": {},
+  "_stats": {
+    "compendiumSource": null,
+    "duplicateSource": null,
+    "coreVersion": "12.331",
+    "systemId": "cyphersystem",
+    "systemVersion": "3.1.1",
+    "createdTime": 1728666522301,
+    "modifiedTime": 1744886433154,
+    "lastModifiedBy": "8a7UeBuE2Te4Qbf0"
+  },
+  "ownership": {
+    "default": 0,
+    "Y5l4os2gH4UB8COB": 3,
+    "8a7UeBuE2Te4Qbf0": 3
+  },
+  "_id": "26ELcG5exRCAWBkj",
+  "sort": 700000,
+  "_key": "!actors!26ELcG5exRCAWBkj"
+}

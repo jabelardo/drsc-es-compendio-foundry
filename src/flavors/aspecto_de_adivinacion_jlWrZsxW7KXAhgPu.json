@@ -1,0 +1,41 @@
+{
+  "name": "Aspecto de Adivinación",
+  "_id": "jlWrZsxW7KXAhgPu",
+  "folder": null,
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {},
+  "categories": [],
+  "_key": "!journal!jlWrZsxW7KXAhgPu",
+  "pages": [
+    {
+      "name": "Aspecto de Adivinación",
+      "type": "text",
+      "_id": "faqmWc6y0WXRAb1t",
+      "sort": 0,
+      "title": {
+        "show": true,
+        "level": 1
+      },
+      "image": {},
+      "text": {
+        "format": 1,
+        "content": "<p>@additional</p><p>@UUID[Compendium.drsc-es-compendio-foundry.cypher-journals.JournalEntry.nljou9QFHTRpm5EJ.JournalEntryPage.8EgDGOd4jd1fn8Fd]{Aspecto de Adivinación}</p><p>¡El conocimiento es poder! Los personajes con el aspecto de adivinación están familiarizados con el uso de la magia para obtener información, ver lugares ocultos y descubrir secretos.</p><h2>Capacidades de adivinación de primer rango</h2><p>@ability @Compendium[drsc-es-compendio-foundry.abilities.r7uNiD9CGy4G3Hoq] @tier 1</p><p>@ability @Compendium[drsc-es-compendio-foundry.abilities.OPvXaxuRIVXLmkWl] @tier 1</p><p>@ability @Compendium[drsc-es-compendio-foundry.abilities.WgjatSOUT6pT02A7] @tier 1</p><h2>Capacidades de adivinación de segundo rango</h2><p>@ability @Compendium[drsc-es-compendio-foundry.abilities.XzeD8vxW4L0e443o] @tier 2</p><p>@ability @Compendium[drsc-es-compendio-foundry.abilities.W5Zt9qDKCtNr49BC] @tier 2</p><p>@ability @Compendium[drsc-es-compendio-foundry.abilities.oTDJtTDkwxr5uSfU] @tier 2</p><p>@ability @Compendium[drsc-es-compendio-foundry.abilities.ZsI6553CPbGi0wtx] @tier 2</p><p>@ability @Compendium[drsc-es-compendio-foundry.abilities.83y32UMQWshRvbDG] @tier 2</p><h2>Capacidades de adivinación de tercer rango</h2><p>@ability @Compendium[drsc-es-compendio-foundry.abilities.YlzkyK6WEkk0cfhh] @tier 3</p><p>@ability @Compendium[drsc-es-compendio-foundry.abilities.ssfubNrUQC38zCkJ] @tier 3</p><p>@ability @Compendium[drsc-es-compendio-foundry.abilities.E4PlTFpg3UtYQUjn] @tier 3</p><p>@ability @Compendium[drsc-es-compendio-foundry.abilities.fzx429jdEdbd0tHy] @tier 3</p><h2>Capacidades de adivinación de cuarto rango</h2><p>@ability @Compendium[drsc-es-compendio-foundry.abilities.uPvNopNWTgHGIPyR] @tier 4</p><p>@ability @Compendium[drsc-es-compendio-foundry.abilities.KBjSpuK7XJc1abJv] @tier 4</p><p>@ability @Compendium[drsc-es-compendio-foundry.abilities.bzy1KzO0oPmZGu2b] @tier 4</p><h2>Capacidades de adivinación de quinto rango</h2><p>@ability @Compendium[drsc-es-compendio-foundry.abilities.wlkPdME0r3hx9VbE] @tier 5</p><p>@ability @Compendium[drsc-es-compendio-foundry.abilities.lbXg8UlSCG23yxO4] @tier 5</p><p>@ability @Compendium[drsc-es-compendio-foundry.abilities.MGzAkRaGd4LgfQti] @tier 5</p><h2>Capacidades de adivinación de sexto rango</h2><p>@ability @Compendium[drsc-es-compendio-foundry.abilities.PazO9rJ2YoE8VEUw] @tier 6</p>",
+        "markdown": ""
+      },
+      "video": {
+        "controls": true,
+        "volume": 0.5
+      },
+      "src": null,
+      "system": {},
+      "ownership": {
+        "default": -1
+      },
+      "flags": {},
+      "_key": "!journal.pages!jlWrZsxW7KXAhgPu.faqmWc6y0WXRAb1t"
+    }
+  ]
+}

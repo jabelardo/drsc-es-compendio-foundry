@@ -1,0 +1,41 @@
+{
+  "name": "Practica la magia lunar",
+  "_id": "vQGInqSUzdhB1HGA",
+  "folder": null,
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {},
+  "categories": [],
+  "_key": "!journal!vQGInqSUzdhB1HGA",
+  "pages": [
+    {
+      "name": "Practica la magia lunar",
+      "type": "text",
+      "_id": "UH6Lgzz4iSVWgUeM",
+      "sort": 0,
+      "title": {
+        "show": true,
+        "level": 1
+      },
+      "image": {},
+      "text": {
+        "format": 1,
+        "content": "<p>@focus</p><p>@UUID[Compendium.drsc-es-compendio-foundry.cypher-journals.JournalEntry.HU5p27cbP2MeMvJY.JournalEntryPage.VgV66zEekLJXmf3t]{Practica la magia lunar}</p><p>La luna es una fuerza poderosa en el mundo, tanto para la ciencia como para la magia. Cuelga en lo alto como un ojo vigilante, hace que las criaturas se comporten de forma extraña, representa los ciclos del tiempo y provoca el flujo y reflujo de las mareas. Para ti es una amiga, una inspiración y un recordatorio constante de que alguien vela por ti. Manejas su magia para crear rayos de luz peligrosa, influir en los demás, viajar y percibir la verdad y la realidad profundas de las cosas. El día no es tu enemigo (al fin y al cabo, la luna se ve a menudo durante el día), pero prefieres la noche, cuando la luna puede ser la luz más brillante del cielo. Puede que te llames a ti mismo hijo de la luna o bruja lunar. Probablemente prefieres la ropa negra, blanca o gris, con partes amplias y vaporosas, como mangas largas, una capa o un abrigo largo. Puede que tengas uno o más tatuajes o amuletos que representen la luna, ya sea llena, creciente o en varias fases. Tus joyas y adornos favoritos (como los botones) suelen llevar piedras de luna.</p><p><strong>Conexión:</strong> Elige una de las siguientes, o una de las @UUID[Compendium.drsc-es-compendio-foundry.cypher-journals.JournalEntry.HU5p27cbP2MeMvJY.JournalEntryPage.j3jT3E4N9w3FCeaw]{conexiones del rasgo}.</p><p>1. Elige a otro PJ. Puedes hacer rebotar sin peligro tus hechizos lunares en él, lo que aumenta tu alcance una corta distancia e incluso te permite disparar doblando esquinas.</p><p>2. Elige a otro PJ. Sabes que considera tu obsesión por la luna extraña, inútil o supersticiosa, y sientes la necesidad de demostrarle que se equivoca.</p><p>3. Elige a otro PJ. A veces no puedes detectarlo con ninguno de tus sentidos ni afectarlo con tu magia, aunque lo tengas justo delante.</p><p>4. Elige a otro PJ. Tu poder y el suyo tienen una conexión inusual: en lugar de usar en ti tu tirada de recuperación de una acción, puedes usarla en él (y viceversa).</p><p>@ability @Compendium[drsc-es-compendio-foundry.abilities.67H4y2dDJ3ZwAv2H] @tier 1</p><p>@ability @Compendium[drsc-es-compendio-foundry.abilities.xskKzxBoGvSrje4e] @tier 2</p><p>@ability @Compendium[drsc-es-compendio-foundry.abilities.wWCehMidmvLypdxj] @tier 2</p><p>@ability @Compendium[drsc-es-compendio-foundry.abilities.Pq8THdshZUw65suO] @tier 3</p><p>Elige uno de:</p><p>@ability @Compendium[drsc-es-compendio-foundry.abilities.LdHCwZcifnRRuPrp] @tier 3</p><p>@ability @Compendium[drsc-es-compendio-foundry.abilities.QFZyfDWOSEpZeQmM] @tier 3</p><p>@ability @Compendium[drsc-es-compendio-foundry.abilities.KXY6rk9M1UfTvKkI] @tier 4</p><p>@ability @Compendium[drsc-es-compendio-foundry.abilities.FCDRPjiwh8K2LJpK] @tier 5</p><p>Elige uno de:</p><p>@ability @Compendium[drsc-es-compendio-foundry.abilities.N0wzhZ676UrCR8M4] @tier 6</p><p>@ability @Compendium[drsc-es-compendio-foundry.abilities.MGzAkRaGd4LgfQti] @tier 6</p>",
+        "markdown": ""
+      },
+      "video": {
+        "controls": true,
+        "volume": 0.5
+      },
+      "src": null,
+      "system": {},
+      "ownership": {
+        "default": -1
+      },
+      "flags": {},
+      "_key": "!journal.pages!vQGInqSUzdhB1HGA.UH6Lgzz4iSVWgUeM"
+    }
+  ]
+}

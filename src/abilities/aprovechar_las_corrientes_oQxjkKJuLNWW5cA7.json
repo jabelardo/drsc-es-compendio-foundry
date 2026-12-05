@@ -1,0 +1,60 @@
+{
+  "type": "ability",
+  "name": "Aprovechar las corrientes",
+  "img": "systems/cyphersystem/icons/items/ability.svg",
+  "system": {
+    "version": 2,
+    "description": "<p>Puedes extraer energía de la propia tierra hacia tu cuerpo. Si te concentras y no te mueves del sitio durante un minuto, recuperas 3 puntos de tu Reserva de Vigor o de Velocidad. Una vez usada esta capacidad, no puedes volver a usarla hasta que hayas hecho una tirada de recuperación de diez horas.</p><p>Si tienes la capacidad @UUID[Compendium.drsc-es-compendio-foundry.abilities.Item.gn1jtMLhp6qPNXUL]{Almacenar energía}, puedes usar Aprovechar las corrientes para añadir 3 puntos a tu Reserva de Energía en su lugar. (Este uso de la capacidad no está limitado a una vez por cada tirada de recuperación de diez horas.)</p><p>Acción para iniciar.</p>",
+    "archived": false,
+    "favorite": false,
+    "settings": {
+      "rollButton": {
+        "pool": "Pool",
+        "skill": "Practiced",
+        "assets": "0",
+        "effort1": "0",
+        "effort2": "0",
+        "effort3": "0",
+        "stepModifier": "eased",
+        "additionalSteps": 0,
+        "additionalCost": 0,
+        "damage": 0,
+        "damagePerLOE": 3,
+        "teen": "",
+        "bonus": 0,
+        "macroUuid": "",
+        "macroExecuteAsGM": false
+      },
+      "general": {
+        "sorting": "Ability",
+        "spellTier": "low",
+        "unmaskedForm": "Mask"
+      }
+    },
+    "basic": {
+      "cost": "0",
+      "pool": "Pool"
+    }
+  },
+  "effects": [],
+  "folder": null,
+  "flags": {},
+  "_stats": {
+    "compendiumSource": null,
+    "duplicateSource": null,
+    "coreVersion": "12.331",
+    "systemId": "cyphersystem",
+    "systemVersion": "3.1.1",
+    "createdTime": 1728663366998,
+    "modifiedTime": 1728664249548,
+    "lastModifiedBy": "8a7UeBuE2Te4Qbf0"
+  },
+  "_id": "oQxjkKJuLNWW5cA7",
+  "sort": 1600000,
+  "ownership": {
+    "default": 0,
+    "Y5l4os2gH4UB8COB": 3,
+    "8a7UeBuE2Te4Qbf0": 3
+  },
+  "_key": "!items!oQxjkKJuLNWW5cA7"
+}

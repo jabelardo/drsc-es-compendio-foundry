@@ -1,0 +1,44 @@
+{
+  "name": "Itsy Bitsy Araña",
+  "type": "cypher",
+  "img": "systems/cyphersystem/icons/items/cypher.svg",
+  "system": {
+    "version": 2,
+    "description": "<p><strong>Nivel:</strong> 1d6</p><p><strong>Aspecto:</strong> Araña diminuta dentro de un tarro, caja o dedal.</p><p><strong>Efecto:</strong> Cuando se libera, la araña crea una telaraña en un rincón cercano. Durante los siguientes diez minutos, la telaraña recoge pensamientos, secretos e información sobre el área en general (hasta una milla cuadrada), incluyendo cualquier criatura, gente, clima o sucesos. Al final de ese tiempo, el usuario puede leer la red y obtener respuestas a un número de preguntas igual al nivel del Cypher. Las preguntas deben estar relacionadas con la zona y deben ser lo suficientemente sencillas como para que la araña pueda responderlas en tres palabras o menos.</p>",
+    "archived": false,
+    "favorite": false,
+    "basic": {
+      "level": "1d6",
+      "type": [
+        2,
+        1
+      ],
+      "identified": true
+    },
+    "settings": {
+      "general": {
+        "nameUnidentified": ""
+      }
+    }
+  },
+  "effects": [],
+  "flags": {},
+  "_stats": {
+    "systemId": "cyphersystem",
+    "systemVersion": "3.0.0",
+    "coreVersion": "12.330",
+    "createdTime": 1685278154393,
+    "modifiedTime": 1723474152108,
+    "lastModifiedBy": "8a7UeBuE2Te4Qbf0",
+    "compendiumSource": null,
+    "duplicateSource": null
+  },
+  "_id": "pISB3d7eMl7Xmlwq",
+  "folder": null,
+  "sort": 0,
+  "ownership": {
+    "default": 0,
+    "yThCrv1jSfPXOC2U": 3
+  },
+  "_key": "!items!pISB3d7eMl7Xmlwq"
+}

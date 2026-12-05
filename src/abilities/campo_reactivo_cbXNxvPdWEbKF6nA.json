@@ -1,0 +1,63 @@
+{
+  "_id": "cbXNxvPdWEbKF6nA",
+  "name": "Campo reactivo",
+  "type": "ability",
+  "img": "systems/cyphersystem/icons/items/ability.svg",
+  "effects": [],
+  "folder": null,
+  "sort": 0,
+  "flags": {
+    "core": {
+      "sourceId": "Compendium.drsc-es-compendio-foundry.abilities.cbXNxvPdWEbKF6nA"
+    }
+  },
+  "system": {
+    "version": 2,
+    "description": "<p>Gracias a una notable mejora de la ciencia, la magia, la psiónica o algo aún más extraño, ahora tienes un campo de fuerza que irradia 2,5 cm [1 pulgada] desde tu cuerpo y te proporciona +2 a la Armadura. Además, si eres golpeado por un ataque melé, el campo crea un contragolpe que inflige 4 puntos de daño por electricidad al atacante. Capacitador.</p>",
+    "archived": false,
+    "favorite": false,
+    "settings": {
+      "rollButton": {
+        "pool": "Pool",
+        "skill": "Practiced",
+        "assets": 0,
+        "effort1": 0,
+        "effort2": 0,
+        "effort3": 0,
+        "stepModifier": "eased",
+        "additionalSteps": 0,
+        "additionalCost": 0,
+        "damage": 0,
+        "damagePerLOE": 3,
+        "teen": "",
+        "bonus": 0,
+        "macroUuid": "",
+        "macroExecuteAsGM": false
+      },
+      "general": {
+        "sorting": "Ability",
+        "spellTier": "low",
+        "unmaskedForm": "Mask"
+      }
+    },
+    "basic": {
+      "cost": "0",
+      "pool": "Pool"
+    }
+  },
+  "ownership": {
+    "default": 0,
+    "k2TkElLx959B0lm5": 3
+  },
+  "_stats": {
+    "systemId": "cyphersystem",
+    "systemVersion": "2.0.0-a1",
+    "coreVersion": "12.328",
+    "createdTime": null,
+    "modifiedTime": 1664959723161,
+    "lastModifiedBy": "rLeavHPrdkq6xjNt",
+    "compendiumSource": "Compendium.drsc-es-compendio-foundry.abilities.cbXNxvPdWEbKF6nA",
+    "duplicateSource": null
+  },
+  "_key": "!items!cbXNxvPdWEbKF6nA"
+}

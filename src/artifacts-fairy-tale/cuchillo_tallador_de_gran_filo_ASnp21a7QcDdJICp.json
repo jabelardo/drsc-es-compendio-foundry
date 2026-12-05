@@ -1,0 +1,41 @@
+{
+  "name": "Cuchillo tallador de gran filo",
+  "type": "artifact",
+  "img": "systems/cyphersystem/icons/items/artifact.svg",
+  "system": {
+    "version": 2,
+    "description": "<p><strong>Nivel:</strong> 1d6 + 1</p><p><strong>Aspecto:</strong> Cuchillo (arma ligera)</p><p><strong>Efecto:</strong> Esta arma funciona como un cuchillo normal de su clase. Cuando su portador obtiene un efecto especial mayor al atacar, puede elegir cortar uno de los miembros del objetivo.</p><p><strong>Agotamiento:</strong> 1 en 1d10 (tirada en cada efecto mayor)</p><blockquote><p>El DJ determina el efecto de la pérdida de un miembro; sin embargo, muchos seres mágicos pueden soportar la pérdida de miembros con mucho más aplomo del que mostraría una criatura mortal en una situación similar.</p></blockquote>",
+    "archived": false,
+    "favorite": false,
+    "basic": {
+      "level": "1d6+1",
+      "depletion": "1 en [[/r d10]]",
+      "identified": true
+    },
+    "settings": {
+      "general": {
+        "nameUnidentified": ""
+      }
+    }
+  },
+  "effects": [],
+  "flags": {},
+  "_stats": {
+    "systemId": "cyphersystem",
+    "systemVersion": "2.6.0",
+    "coreVersion": "12.328",
+    "createdTime": 1685299002250,
+    "modifiedTime": 1685302332333,
+    "lastModifiedBy": "yThCrv1jSfPXOC2U",
+    "compendiumSource": null,
+    "duplicateSource": null
+  },
+  "_id": "ASnp21a7QcDdJICp",
+  "folder": null,
+  "sort": 0,
+  "ownership": {
+    "default": 0,
+    "yThCrv1jSfPXOC2U": 3
+  },
+  "_key": "!items!ASnp21a7QcDdJICp"
+}

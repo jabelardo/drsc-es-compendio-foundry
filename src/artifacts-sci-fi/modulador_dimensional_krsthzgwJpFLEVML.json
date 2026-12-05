@@ -1,0 +1,41 @@
+{
+  "name": "Modulador dimensional",
+  "type": "artifact",
+  "img": "systems/cyphersystem/icons/items/artifact.svg",
+  "system": {
+    "version": 2,
+    "description": "<p>Nivel: 1d6 + 3</p><p><strong>Aspecto:</strong> Forma entrecruzada del tamaño de una canica de material desconocido</p><p><strong>Efecto:</strong> Un objetivo dentro del alcance inmediato pierde su dimensión de anchura (que se pliega en una dimensión superior), dejándolo tan plano como el papel. El objetivo se adhiere a cualquier superficie a la que estuviera fijado a, colocado sobre o parado en, y asemeja un arte particularmente realista. La criatura afectada entra en estasis. Mientras está en estasis, no puede realizar acciones, no envejece y es inmune a daños y efectos. Permanece en estasis durante aproximadamente un día, hasta que el usuario devuelve la dimensión perdida o el artefacto se agota.</p><p><strong>Agotamiento:</strong> 1 en 1d10</p>",
+    "archived": false,
+    "favorite": false,
+    "basic": {
+      "level": "1d6+3",
+      "depletion": "1 en [[/r d10]]",
+      "identified": true
+    },
+    "settings": {
+      "general": {
+        "nameUnidentified": ""
+      }
+    }
+  },
+  "effects": [],
+  "flags": {},
+  "_stats": {
+    "systemId": "cyphersystem",
+    "systemVersion": "2.3.0",
+    "coreVersion": "12.328",
+    "createdTime": 1676817955486,
+    "modifiedTime": 1676818571515,
+    "lastModifiedBy": "yThCrv1jSfPXOC2U",
+    "compendiumSource": null,
+    "duplicateSource": null
+  },
+  "_id": "krsthzgwJpFLEVML",
+  "folder": null,
+  "sort": 0,
+  "ownership": {
+    "default": 0,
+    "yThCrv1jSfPXOC2U": 3
+  },
+  "_key": "!items!krsthzgwJpFLEVML"
+}

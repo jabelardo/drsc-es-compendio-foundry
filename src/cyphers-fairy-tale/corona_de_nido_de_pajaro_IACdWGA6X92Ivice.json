@@ -1,0 +1,44 @@
+{
+  "name": "Corona de nido de pájaro",
+  "type": "cypher",
+  "img": "systems/cyphersystem/icons/items/cypher.svg",
+  "system": {
+    "version": 2,
+    "description": "<p><strong>Nivel</strong>: 1d6 + 3</p><p><strong>Aspecto:</strong> Nido de pájaro bellamente tejido</p><p><strong>Efecto:</strong> Cuando se lleva como una corona, el nido de pájaro crea una ilusión sobre el portador, haciéndole parecer de la realeza. Es más probable que los demás sigan sus sugerencias, respeten sus deseos y le traten bien. Todas las interacciones sociales se alivian dos grados durante un día. Ver a través del disfraz es una tarea de Intelecto igual al nivel del Cypher.</p>",
+    "archived": false,
+    "favorite": false,
+    "basic": {
+      "level": "1d6+3",
+      "type": [
+        2,
+        1
+      ],
+      "identified": true
+    },
+    "settings": {
+      "general": {
+        "nameUnidentified": ""
+      }
+    }
+  },
+  "effects": [],
+  "flags": {},
+  "_stats": {
+    "systemId": "cyphersystem",
+    "systemVersion": "3.0.0",
+    "coreVersion": "12.330",
+    "createdTime": 1685276165192,
+    "modifiedTime": 1723474150704,
+    "lastModifiedBy": "8a7UeBuE2Te4Qbf0",
+    "compendiumSource": null,
+    "duplicateSource": null
+  },
+  "_id": "IACdWGA6X92Ivice",
+  "folder": null,
+  "sort": 0,
+  "ownership": {
+    "default": 0,
+    "yThCrv1jSfPXOC2U": 3
+  },
+  "_key": "!items!IACdWGA6X92Ivice"
+}

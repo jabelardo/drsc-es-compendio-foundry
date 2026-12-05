@@ -1,0 +1,45 @@
+{
+  "type": "cypher",
+  "name": "Familiar prestado",
+  "img": "systems/cyphersystem/icons/items/cypher.svg",
+  "system": {
+    "version": 2,
+    "description": "<p><strong>Nivel:</strong> 1d6</p><p><strong>Aspecto:</strong> Pluma, bigote de gato, figurilla de un perro</p><p><strong>Efecto:</strong> Al activar el Cypher se crea una versión viva de la criatura que representaba. Esta criatura es en realidad el clon del familiar de otro usuario de magia que estaba guardado en el objeto. Durante el día siguiente por cada nivel del Cypher, la criatura se convierte en el familiar temporal del usuario y le da un recurso en todas las acciones relacionadas con la magia (incluidas las acciones de defensa). La criatura no puede sufrir daño, pero al final de su tiempo se desvanece.</p>",
+    "archived": false,
+    "favorite": false,
+    "basic": {
+      "level": "1d6",
+      "type": [
+        2,
+        1
+      ],
+      "identified": true
+    },
+    "settings": {
+      "general": {
+        "nameUnidentified": ""
+      }
+    }
+  },
+  "effects": [],
+  "folder": null,
+  "flags": {},
+  "_stats": {
+    "compendiumSource": null,
+    "duplicateSource": null,
+    "coreVersion": "12.331",
+    "systemId": "cyphersystem",
+    "systemVersion": "3.1.1",
+    "createdTime": 1728664733345,
+    "modifiedTime": 1728665392529,
+    "lastModifiedBy": "8a7UeBuE2Te4Qbf0"
+  },
+  "_id": "ILOsfm5YN0ypX3N0",
+  "sort": 5500000,
+  "ownership": {
+    "default": 0,
+    "Y5l4os2gH4UB8COB": 3,
+    "8a7UeBuE2Te4Qbf0": 3
+  },
+  "_key": "!items!ILOsfm5YN0ypX3N0"
+}

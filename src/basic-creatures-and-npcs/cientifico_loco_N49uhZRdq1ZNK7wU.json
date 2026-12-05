@@ -1,0 +1,176 @@
+{
+  "name": "Científico loco",
+  "type": "npc",
+  "img": "modules/drsc-es-compendio-foundry/img/tokens/humanoid_magical.webp",
+  "items": [],
+  "effects": [],
+  "flags": {
+    "core": {
+      "sourceId": "Compendium.drsc-es-compendio-foundry.npcs.20Jc0egCVxFLGAZ2"
+    }
+  },
+  "system": {
+    "version": 4,
+    "basic": {
+      "level": 4
+    },
+    "pools": {
+      "health": {
+        "value": 12,
+        "max": 12
+      }
+    },
+    "combat": {
+      "damage": 4,
+      "armor": 0
+    },
+    "description": "",
+    "notes": "<p>Un científico loco es alguien que se adentra en áreas de la ciencia que es mejor dejar inexploradas, abandonando la ética y buscando lo que puede ser creado sin preguntarse si debería serlo.</p><p><strong>Motivación:</strong> Comprender y explotar la realidad</p><p><strong>Entorno:</strong> Normalmente en un laboratorio</p><p><strong>Salud:</strong> 15</p><p><strong>Daño que inflige:</strong> 7 puntos</p><p><strong>Movimiento:</strong> Corto</p><p><strong>Ajustes:</strong> Nivel 6 para Defenza gracias a un artilugio (o Cypher); nivel 7 para conocimiento de ciencia avanzada</p><p><strong>Combate:</strong> Los científicos locos suelen ir acompañados de guardias de seguridad, robots, zombis o alguna otra criatura apropiada. Un científico loco puede intentar tomar el control de un dispositivo tecnológico enemigo (una armadura, un arma, un Cypher, un robot, etc.) a corto alcance durante un máximo de un minuto utilizando un dispositivo portátil.</p><p>Los científicos locos suelen tener acceso a un arma de energía de largo alcance o de alta velocidad que inflige 7 puntos de daño. Suelen llevar Cyphers manifiestos que aumentan la Armadura, confunden los sentidos de los oponentes o se transforman en una forma que alivia todas sus acciones en dos grados.</p><p><strong>Interacción:</strong> Los científicos locos son narcisistas y les encanta hacer monólogos sobre su trabajo. Negocian, pero suelen ser sociópatas y no se preocupan por los demás. Algunos están llenos de odio hacia sí mismos, pero demasiado trastornados para sentir que pueden cambiar.</p><p><strong>Uso:</strong> Apagones y ruidos extraños han sido rastreados a un lugar donde se ha encontrado un laboratorio secreto en el que un científico está creando algo asombroso y monstruoso.</p><p><strong>Botín:</strong> Los científicos locos tienen unos cuantos Cyphers manifiestos y posiblemente un artefacto.</p><blockquote><p><strong>Intromisión del DJ:</strong> El científico loco produce un artefacto o Cypher que resulta ser la respuesta perfecta a un dilema que se le presenta.</p></blockquote>",
+    "settings": {
+      "general": {
+        "initiativeBonus": 0,
+        "hideArchive": false
+      },
+      "equipment": {
+        "ammo": {
+          "active": false
+        },
+        "attacks": {
+          "active": false
+        },
+        "armor": {
+          "active": false
+        },
+        "cyphers": {
+          "active": false,
+          "label": ""
+        },
+        "artifacts": {
+          "active": false,
+          "label": ""
+        },
+        "oddities": {
+          "active": false,
+          "label": ""
+        },
+        "materials": {
+          "active": false,
+          "label": ""
+        }
+      },
+      "skills": {},
+      "abilities": {}
+    },
+    "teen": {
+      "pools": {},
+      "basic": {},
+      "settings": {}
+    }
+  },
+  "prototypeToken": {
+    "name": "Científico loco",
+    "displayName": 50,
+    "actorLink": false,
+    "width": 1,
+    "height": 1,
+    "lockRotation": false,
+    "rotation": 0,
+    "alpha": 1,
+    "light": {
+      "alpha": 0.5,
+      "angle": 360,
+      "bright": 0,
+      "coloration": 1,
+      "dim": 0,
+      "luminosity": 0.5,
+      "saturation": 0,
+      "contrast": 0,
+      "shadows": 0,
+      "animation": {
+        "speed": 5,
+        "intensity": 5,
+        "reverse": false,
+        "type": null
+      },
+      "darkness": {
+        "min": 0,
+        "max": 1
+      },
+      "attenuation": 0.5,
+      "color": null,
+      "negative": false,
+      "priority": 0
+    },
+    "disposition": -1,
+    "displayBars": 40,
+    "bar1": {
+      "attribute": "pools.health"
+    },
+    "bar2": {
+      "attribute": "basic.level"
+    },
+    "flags": {},
+    "randomImg": false,
+    "texture": {
+      "src": "modules/drsc-es-compendio-foundry/img/tokens/humanoid_magical.webp",
+      "scaleX": 1,
+      "scaleY": 1,
+      "offsetX": 0,
+      "offsetY": 0,
+      "rotation": 0,
+      "tint": "#ffffff",
+      "anchorX": 0.5,
+      "anchorY": 0.5,
+      "fit": "contain",
+      "alphaThreshold": 0.75
+    },
+    "sight": {
+      "angle": 360,
+      "enabled": false,
+      "range": 0,
+      "brightness": 1,
+      "visionMode": "basic",
+      "color": null,
+      "attenuation": 0.1,
+      "saturation": 0,
+      "contrast": 0
+    },
+    "detectionModes": [],
+    "appendNumber": false,
+    "prependAdjective": false,
+    "hexagonalShape": 0,
+    "occludable": {
+      "radius": 0
+    },
+    "ring": {
+      "enabled": false,
+      "colors": {
+        "ring": null,
+        "background": null
+      },
+      "effects": 1,
+      "subject": {
+        "scale": 1,
+        "texture": null
+      }
+    }
+  },
+  "_stats": {
+    "systemId": "cyphersystem",
+    "systemVersion": "2.11.1",
+    "coreVersion": "12.331",
+    "createdTime": 1666975140969,
+    "modifiedTime": 1725196366349,
+    "lastModifiedBy": "8a7UeBuE2Te4Qbf0",
+    "compendiumSource": "Compendium.drsc-es-compendio-foundry.npcs.20Jc0egCVxFLGAZ2",
+    "duplicateSource": null
+  },
+  "folder": null,
+  "sort": 5100000,
+  "ownership": {
+    "default": 0,
+    "rLeavHPrdkq6xjNt": 3
+  },
+  "_id": "N49uhZRdq1ZNK7wU",
+  "_key": "!actors!N49uhZRdq1ZNK7wU"
+}

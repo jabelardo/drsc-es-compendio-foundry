@@ -1,0 +1,63 @@
+{
+  "_id": "4v5pXMwFeB7xQzME",
+  "name": "Flecha guía",
+  "type": "ability",
+  "img": "systems/cyphersystem/icons/items/ability.svg",
+  "effects": [],
+  "folder": null,
+  "sort": 0,
+  "flags": {
+    "core": {
+      "sourceId": "Compendium.drsc-es-compendio-foundry.abilities.4v5pXMwFeB7xQzME"
+    }
+  },
+  "system": {
+    "version": 2,
+    "description": "<p>Cuando realizas un ataque con una saeta o flecha con punta metálica sobre un objetivo a corto alcance, puedes mejorar la puntería y la velocidad del ataque, lo que otorga un recurso al ataque e inflige 2 puntos de daño adicional. Si aplicas un nivel de Esfuerzo, concedes los mismos beneficios a un ataque a distancia realizado por un aliado dentro del alcance inmediato. En cualquier caso, sólo puedes utilizar esta capacidad una vez por ronda. Capacitador.</p>",
+    "archived": false,
+    "favorite": false,
+    "settings": {
+      "rollButton": {
+        "pool": "Pool",
+        "skill": "Practiced",
+        "assets": 0,
+        "effort1": 0,
+        "effort2": 0,
+        "effort3": 0,
+        "stepModifier": "eased",
+        "additionalSteps": 0,
+        "additionalCost": 0,
+        "damage": 0,
+        "damagePerLOE": 3,
+        "teen": "",
+        "bonus": 0,
+        "macroUuid": "",
+        "macroExecuteAsGM": false
+      },
+      "general": {
+        "sorting": "Ability",
+        "spellTier": "low",
+        "unmaskedForm": "Mask"
+      }
+    },
+    "basic": {
+      "cost": "4+",
+      "pool": "Intellect"
+    }
+  },
+  "ownership": {
+    "default": 0,
+    "k2TkElLx959B0lm5": 3
+  },
+  "_stats": {
+    "systemId": "cyphersystem",
+    "systemVersion": "2.0.0-a1",
+    "coreVersion": "12.328",
+    "createdTime": null,
+    "modifiedTime": 1664959719261,
+    "lastModifiedBy": "rLeavHPrdkq6xjNt",
+    "compendiumSource": "Compendium.drsc-es-compendio-foundry.abilities.4v5pXMwFeB7xQzME",
+    "duplicateSource": null
+  },
+  "_key": "!items!4v5pXMwFeB7xQzME"
+}

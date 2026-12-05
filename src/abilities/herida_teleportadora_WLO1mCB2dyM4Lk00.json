@@ -1,0 +1,68 @@
+{
+  "name": "Herida teleportadora",
+  "type": "ability",
+  "img": "systems/cyphersystem/icons/items/ability.svg",
+  "system": {
+    "version": 2,
+    "description": "<p>Tocas a una criatura y, si tu ataque tiene éxito, te teletransportas (hasta tu distancia máxima normal de teletransporte) con una parte significativa de su cuerpo. Si el objetivo es de nivel 2 o inferior, muere. Si el objetivo es de nivel 3 o superior, recibe 6 puntos de daño y queda aturdido en su siguiente acción. Si el objetivo es un PJ de cualquier rango, desciende un grado en el registro de daño. Además de las opciones normales para usar Esfuerzo, puedes elegir usar Esfuerzo para afectar a un objetivo más poderoso (un nivel de Esfuerzo significa que un objetivo de hasta nivel 3 muere o que un objetivo de nivel 4 o superior recibe daño y queda aturdido, y así sucesivamente). Acción.</p>",
+    "archived": false,
+    "favorite": false,
+    "settings": {
+      "rollButton": {
+        "pool": "Pool",
+        "skill": "Practiced",
+        "assets": "0",
+        "effort1": "0",
+        "effort2": "0",
+        "effort3": "0",
+        "stepModifier": "eased",
+        "additionalSteps": 0,
+        "additionalCost": 0,
+        "damage": 0,
+        "damagePerLOE": 3,
+        "teen": "",
+        "bonus": 0,
+        "macroUuid": "",
+        "macroExecuteAsGM": false
+      },
+      "general": {
+        "sorting": "Ability",
+        "spellTier": "low",
+        "unmaskedForm": "Mask"
+      },
+      "linkedItems": {
+        "ability": "",
+        "attack": "",
+        "skill": ""
+      }
+    },
+    "basic": {
+      "cost": "7+",
+      "pool": "Intellect"
+    }
+  },
+  "effects": [],
+  "ownership": {
+    "default": 0,
+    "yThCrv1jSfPXOC2U": 3
+  },
+  "flags": {
+    "core": {
+      "sourceId": "Item.tUbOc6FaxJJpuhtw"
+    }
+  },
+  "_stats": {
+    "systemId": "cyphersystem",
+    "systemVersion": "2.5.0",
+    "coreVersion": "12.328",
+    "createdTime": 1681932956649,
+    "modifiedTime": 1681934029276,
+    "lastModifiedBy": "yThCrv1jSfPXOC2U",
+    "compendiumSource": "Item.tUbOc6FaxJJpuhtw",
+    "duplicateSource": null
+  },
+  "folder": null,
+  "sort": 0,
+  "_id": "WLO1mCB2dyM4Lk00",
+  "_key": "!items!WLO1mCB2dyM4Lk00"
+}

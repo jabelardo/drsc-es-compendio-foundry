@@ -1,0 +1,41 @@
+{
+  "name": "Aspecto de Tecnología",
+  "_id": "dVwQTEl8SX16wxoP",
+  "folder": null,
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {},
+  "categories": [],
+  "_key": "!journal!dVwQTEl8SX16wxoP",
+  "pages": [
+    {
+      "name": "Aspecto de Tecnología",
+      "type": "text",
+      "_id": "3Bn024w64fHhwmTH",
+      "sort": 0,
+      "title": {
+        "show": true,
+        "level": 1
+      },
+      "image": {},
+      "text": {
+        "format": 1,
+        "content": "<p>@additional</p><p>@UUID[Compendium.drsc-es-compendio-foundry.cypher-journals.JournalEntry.nljou9QFHTRpm5EJ.JournalEntryPage.nFk6xGO1JNKCrXbb]{Aspecto de Tecnología}</p><p>Los personajes con aspecto de tecnología suelen ser de ciencia ficción o, al menos, de escenarios modernos (aunque todo es posible). Destacan en el uso, manejo y construcción de máquinas. Un Explorador con aspecto de tecnología podría ser un piloto de naves estelares, y un Orador con aspecto de tecnología podría ser un tecno-sacerdote. Algunas de las capacidades menos orientadas a la informática podrían ser apropiadas para un personaje steampunk, mientras que un personaje moderno podría utilizar algunas de las capacidades que no tienen que ver con naves estelares o ultra-tecnología.</p><h2>Capacidades de tecnología de primer rango</h2><p>@ability @Compendium[drsc-es-compendio-foundry.abilities.AFfburUYwZlBFq7N] @tier 1</p><p>@ability @Compendium[drsc-es-compendio-foundry.abilities.kkCW4KkWA751AeBl] @tier 1</p><p>@ability @Compendium[drsc-es-compendio-foundry.abilities.Q3DGDFwNIOjz866X] @tier 1</p><p>@ability @Compendium[drsc-es-compendio-foundry.abilities.pYsmdnNte7o5Flca] @tier 1</p><p>@ability @Compendium[drsc-es-compendio-foundry.abilities.z23towmNKeKJasHV] @tier 1</p><p>@ability @Compendium[drsc-es-compendio-foundry.abilities.rhaZSmU6dJpzMO64] @tier 1</p><h2>Capacidades de tecnología de segundo rango</h2><p>@ability @Compendium[drsc-es-compendio-foundry.abilities.JK2hN1poqMLqfa1N] @tier 2</p><p>@ability @Compendium[drsc-es-compendio-foundry.abilities.7nUj7rxq4Qwg4FUM] @tier 2</p><p>@ability @Compendium[drsc-es-compendio-foundry.abilities.k4LeTZ1lqN9L3hPS] @tier 2</p><p>@ability @Compendium[drsc-es-compendio-foundry.abilities.v1lZkKjSCS1pjnET] @tier 2</p><p>@ability @Compendium[drsc-es-compendio-foundry.abilities.XzomXctsS8NL9M7Q] @tier 2</p><p>@ability @Compendium[drsc-es-compendio-foundry.abilities.x8cGd4MC9YEW9isa] @tier 2</p><p>@ability @Compendium[drsc-es-compendio-foundry.abilities.FDG7hgrRNt4aHpP1] @tier 2</p><h2>Capacidades de tecnología de tercer rango</h2><p>@ability @Compendium[drsc-es-compendio-foundry.abilities.Nyt7Z1xWqmnuu265] @tier 3</p><p>@ability @Compendium[drsc-es-compendio-foundry.abilities.hIy0GMeL8WALvhEb] @tier 3</p><p>@ability @Compendium[drsc-es-compendio-foundry.abilities.YIzrA5i8eBSPMFzj] @tier 3</p><p>@ability @Compendium[drsc-es-compendio-foundry.abilities.9r6iNU2GH4oEH6vz] @tier 3</p><p>@ability @Compendium[drsc-es-compendio-foundry.abilities.7VYzHQvF1cz4cfUp] @tier 3</p><h2>Capacidades de tecnología de cuarto rango</h2><p>@ability @Compendium[drsc-es-compendio-foundry.abilities.NoKdHv0FSytZR4iF] @tier 4</p><p>@ability @Compendium[drsc-es-compendio-foundry.abilities.NcItnMHjeG9fgE1K] @tier 4</p><p>@ability @Compendium[drsc-es-compendio-foundry.abilities.9YuQrJXAQO0qIFPj] @tier 4</p><p>@ability @Compendium[drsc-es-compendio-foundry.abilities.lPqCQOQJF0JfoFRn] @tier 4</p><p>@ability @Compendium[drsc-es-compendio-foundry.abilities.2l9FIUVKimPzIXzU] @tier 4</p><h2>Capacidades de tecnología de quinto rango</h2><p>@ability @Compendium[drsc-es-compendio-foundry.abilities.XkFsMa9e9IY2FRcN] @tier 5</p><p>@ability @Compendium[drsc-es-compendio-foundry.abilities.FxohCBSksJIu1BSA] @tier 5</p><p>@ability @Compendium[drsc-es-compendio-foundry.abilities.KQDFvUEnIWed1ebo] @tier 5</p><h2>Capacidades de tecnología de sexto rango</h2><p>@ability @Compendium[drsc-es-compendio-foundry.abilities.PLyxuOlieOGsJx4h] @tier 6</p><p>@ability @Compendium[drsc-es-compendio-foundry.abilities.7QTTrXnxDHskYYhj] @tier 6</p>",
+        "markdown": ""
+      },
+      "video": {
+        "controls": true,
+        "volume": 0.5
+      },
+      "src": null,
+      "system": {},
+      "ownership": {
+        "default": -1
+      },
+      "flags": {},
+      "_key": "!journal.pages!dVwQTEl8SX16wxoP.3Bn024w64fHhwmTH"
+    }
+  ]
+}

@@ -1,0 +1,63 @@
+{
+  "name": "Cargar arma",
+  "type": "ability",
+  "img": "systems/cyphersystem/icons/items/ability.svg",
+  "system": {
+    "version": 2,
+    "description": "<p>Como parte de un ataque con tu arma encantada, la cargas con poder mágico, infligiendo 2 puntos adicionales de daño por energía. Si realizas más de un ataque en tu turno, tú eliges si gastar el coste de esta capacidad antes de realizar cada uno de los ataques. Capacitador.</p>",
+    "archived": false,
+    "favorite": false,
+    "settings": {
+      "rollButton": {
+        "pool": "Pool",
+        "skill": "Practiced",
+        "assets": "0",
+        "effort1": "0",
+        "effort2": "0",
+        "effort3": "0",
+        "stepModifier": "eased",
+        "additionalSteps": 0,
+        "additionalCost": 0,
+        "damage": 0,
+        "damagePerLOE": 3,
+        "teen": "",
+        "bonus": 0,
+        "macroUuid": "",
+        "macroExecuteAsGM": false
+      },
+      "general": {
+        "sorting": "Ability",
+        "spellTier": "low",
+        "unmaskedForm": "Mask"
+      }
+    },
+    "basic": {
+      "cost": "2+",
+      "pool": "Intellect"
+    }
+  },
+  "effects": [],
+  "ownership": {
+    "default": 0,
+    "yThCrv1jSfPXOC2U": 3
+  },
+  "flags": {
+    "core": {
+      "sourceId": "Item.GaAvxI5cfs5FNlfm"
+    }
+  },
+  "_stats": {
+    "systemId": "cyphersystem",
+    "systemVersion": "2.3.0",
+    "coreVersion": "12.328",
+    "createdTime": 1676105844539,
+    "modifiedTime": 1676105865041,
+    "lastModifiedBy": "yThCrv1jSfPXOC2U",
+    "compendiumSource": "Item.GaAvxI5cfs5FNlfm",
+    "duplicateSource": null
+  },
+  "folder": null,
+  "sort": 0,
+  "_id": "HVuhBuZVJkfYuGwp",
+  "_key": "!items!HVuhBuZVJkfYuGwp"
+}

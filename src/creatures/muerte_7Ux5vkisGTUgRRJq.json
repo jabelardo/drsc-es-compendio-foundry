@@ -1,0 +1,169 @@
+{
+  "name": "Muerte",
+  "type": "npc",
+  "img": "modules/drsc-es-compendio-foundry/img/tokens/aberration.webp",
+  "system": {
+    "version": 4,
+    "basic": {
+      "level": 10
+    },
+    "pools": {
+      "health": {
+        "value": 0,
+        "max": 0
+      }
+    },
+    "combat": {
+      "damage": 0,
+      "armor": 0
+    },
+    "description": "",
+    "notes": "<p>La Muerte tiene muchos nombres, adopta muchas formas y sólo tiene un propósito: hacer que todos seamos iguales al final. La Muerte es a menudo un visitante no deseado -que se lleva la vida de alguien que no está preparado para partir-, pero con la misma frecuencia viene a aquellos que están preparados. Para ellos, la Muerte es un huésped muy bienvenido, el más bienvenido de todos.</p><p>Aunque algunos ven a la Muerte como el mal, no lo es intrínsecamente, no más que el puma que caza a la liebre para cenar. De hecho, es la gran igualadora, que eleva a los pobres a reyes y a los reyes a gente común.</p><p>La Muerte es antigua, pero no vieja. Sabia, pero no omnisciente. Brillante, pero no perfecta. La Muerte también se encuentra, muy a menudo, aburrida. Lo ha visto todo, lo ha oído todo y ha hecho todo lo que un ser inmortal puede hacer, y algunos días está segura de que nunca volverá a experimentar nada nuevo o interesante. Pero aun así, lo intenta, adoptando nuevas apariencias, escondiéndose, incluso viajando a estrellas y lunas lejanas antes de que sus deberes y obligaciones les obliguen de nuevo a regresar.</p><p>Si la Muerte aparece a los pies de la cama de una persona, ésta puede recuperarse si se toman los medidas adecuadas. Si la Muerte está en la cabecera de la cama, no se puede hacer casi nada para salvar a la víctima, más allá de una negociación imposible.</p><p><strong>Motivación:</strong> Cumplir con su deber y hacer que todos sean iguales</p><p><strong>Entorno:</strong> En todas partes y en cualquier lugar</p><p><strong>Salud:</strong> ∞</p><p><strong>Daño que inflige:</strong> Muerte</p><p><strong>Armadura:</strong> Inmune a todo daño</p><p><strong>Movimiento:</strong> Variable dependiendo de su forma, pero la Muerte puede moverse instantáneamente casi a cualquier lugar que desee</p><p><strong>Ajustes:</strong> Nivel 8 para ver a través de artimañas, engañar o regatear</p><p><strong>Combate:</strong> La Muerte mata. Mata de muchas maneras, dependiendo de su estado de ánimo, de lo que tenga a mano y de cómo crea que la persona debe dejar su vida. Por suerte, la Muerte sólo llega a alguien cuando a este se le ha acabado el tiempo.</p><p>Aún así, no se considera prudente provocar o desafiar a la Muerte a un combate físico, ya que sólo hay un resultado: un único ataque de la Muerte mata a la víctima (excepto en el raro caso de que la víctima tenga protección contra la muerte, como con una de las velas de la Muerte).</p><p><strong>Interacción:</strong> No se puede herir ni matar a la Muerte, pero se puede negociar con ella, apostar en su contra y, a veces, engañarla. En raras ocasiones, incluso se sabe que ha perdido un trato o ha sido capturada durante un breve periodo de tiempo.</p><p><strong>Uso:</strong> Negociar con la Muerte es una forma potencial de lograr una tarea imposible o conseguir un objeto muy raro, pero por supuesto siempre tiene un precio (normalmente una muerte temprana para el negociador o para otra persona). La Muerte siempre está buscando algo interesante, y puede aparecer sólo para pasar un rato con los personajes si están realizando una actividad intrigante.</p><blockquote><p><strong>Intromisión del DJ:</strong> La Muerte confunde a un personaje con otro.</p></blockquote>",
+    "settings": {
+      "general": {
+        "initiativeBonus": 0,
+        "hideArchive": false
+      },
+      "equipment": {
+        "ammo": {
+          "active": false
+        },
+        "attacks": {
+          "active": false
+        },
+        "armor": {
+          "active": false
+        },
+        "cyphers": {
+          "active": false,
+          "label": ""
+        },
+        "artifacts": {
+          "active": false,
+          "label": ""
+        },
+        "oddities": {
+          "active": false,
+          "label": ""
+        },
+        "materials": {
+          "active": false,
+          "label": ""
+        }
+      }
+    }
+  },
+  "prototypeToken": {
+    "name": "Muerte",
+    "displayName": 50,
+    "actorLink": false,
+    "texture": {
+      "src": "modules/drsc-es-compendio-foundry/img/tokens/aberration.webp",
+      "scaleX": 1,
+      "scaleY": 1,
+      "offsetX": 0,
+      "offsetY": 0,
+      "rotation": 0,
+      "tint": "#ffffff",
+      "anchorX": 0.5,
+      "anchorY": 0.5,
+      "fit": "contain",
+      "alphaThreshold": 0.75
+    },
+    "width": 1,
+    "height": 1,
+    "lockRotation": false,
+    "rotation": 0,
+    "alpha": 1,
+    "disposition": -1,
+    "displayBars": 20,
+    "bar1": {
+      "attribute": "pools.health"
+    },
+    "bar2": {
+      "attribute": "basic.level"
+    },
+    "light": {
+      "alpha": 0.5,
+      "angle": 360,
+      "bright": 0,
+      "color": null,
+      "coloration": 1,
+      "dim": 0,
+      "attenuation": 0.5,
+      "luminosity": 0.5,
+      "saturation": 0,
+      "contrast": 0,
+      "shadows": 0,
+      "animation": {
+        "type": null,
+        "speed": 5,
+        "intensity": 5,
+        "reverse": false
+      },
+      "darkness": {
+        "min": 0,
+        "max": 1
+      },
+      "negative": false,
+      "priority": 0
+    },
+    "sight": {
+      "enabled": false,
+      "range": 0,
+      "angle": 360,
+      "visionMode": "basic",
+      "color": null,
+      "attenuation": 0.1,
+      "brightness": 0,
+      "saturation": 0,
+      "contrast": 0
+    },
+    "detectionModes": [],
+    "flags": {
+      "barbrawl": {
+        "resourceBars": {}
+      }
+    },
+    "randomImg": false,
+    "appendNumber": false,
+    "prependAdjective": false,
+    "hexagonalShape": 0,
+    "occludable": {
+      "radius": 0
+    },
+    "ring": {
+      "enabled": false,
+      "colors": {
+        "ring": null,
+        "background": null
+      },
+      "effects": 1,
+      "subject": {
+        "scale": 1,
+        "texture": null
+      }
+    }
+  },
+  "items": [],
+  "effects": [],
+  "flags": {},
+  "_stats": {
+    "systemId": "cyphersystem",
+    "systemVersion": "2.11.1",
+    "coreVersion": "12.331",
+    "createdTime": 1685354623018,
+    "modifiedTime": 1744887027841,
+    "lastModifiedBy": "8a7UeBuE2Te4Qbf0",
+    "compendiumSource": null,
+    "duplicateSource": null
+  },
+  "_id": "7Ux5vkisGTUgRRJq",
+  "folder": null,
+  "sort": 4400000,
+  "ownership": {
+    "default": 0,
+    "yThCrv1jSfPXOC2U": 3
+  },
+  "_key": "!actors!7Ux5vkisGTUgRRJq"
+}

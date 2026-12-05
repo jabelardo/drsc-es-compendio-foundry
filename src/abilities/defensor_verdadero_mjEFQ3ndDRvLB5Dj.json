@@ -1,0 +1,63 @@
+{
+  "_id": "mjEFQ3ndDRvLB5Dj",
+  "name": "Defensor verdadero",
+  "type": "ability",
+  "img": "systems/cyphersystem/icons/items/ability.svg",
+  "effects": [],
+  "folder": null,
+  "sort": 0,
+  "flags": {
+    "core": {
+      "sourceId": "Compendium.drsc-es-compendio-foundry.abilities.mjEFQ3ndDRvLB5Dj"
+    }
+  },
+  "system": {
+    "version": 2,
+    "description": "<p>Esta capacidad funciona como la capacidad @UUID[Compendium.drsc-es-compendio-foundry.abilities.Item.9p2RJYFo6s55F5Ha]{Defensor devoto}, excepto que el beneficio se aplica hasta a tres personajes que elijas. Si eliges sólo un personaje, te haces especialista en las tareas descritas en la capacidad @UUID[Compendium.drsc-es-compendio-foundry.abilities.Item.9p2RJYFo6s55F5Ha]{Defensor devoto}. Acción para iniciar.</p>",
+    "archived": false,
+    "favorite": false,
+    "settings": {
+      "rollButton": {
+        "pool": "Pool",
+        "skill": "Practiced",
+        "assets": 0,
+        "effort1": 0,
+        "effort2": 0,
+        "effort3": 0,
+        "stepModifier": "eased",
+        "additionalSteps": 0,
+        "additionalCost": 0,
+        "damage": 0,
+        "damagePerLOE": 3,
+        "teen": "",
+        "bonus": 0,
+        "macroUuid": "",
+        "macroExecuteAsGM": false
+      },
+      "general": {
+        "sorting": "Ability",
+        "spellTier": "low",
+        "unmaskedForm": "Mask"
+      }
+    },
+    "basic": {
+      "cost": "6*",
+      "pool": "Might"
+    }
+  },
+  "ownership": {
+    "default": 0,
+    "k2TkElLx959B0lm5": 3
+  },
+  "_stats": {
+    "systemId": "cyphersystem",
+    "systemVersion": "2.0.0-a1",
+    "coreVersion": "12.328",
+    "createdTime": null,
+    "modifiedTime": 1664959725663,
+    "lastModifiedBy": "rLeavHPrdkq6xjNt",
+    "compendiumSource": "Compendium.drsc-es-compendio-foundry.abilities.mjEFQ3ndDRvLB5Dj",
+    "duplicateSource": null
+  },
+  "_key": "!items!mjEFQ3ndDRvLB5Dj"
+}

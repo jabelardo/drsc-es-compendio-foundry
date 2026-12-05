@@ -1,0 +1,169 @@
+{
+  "name": "Inquisidor",
+  "type": "npc",
+  "img": "modules/drsc-es-compendio-foundry/img/tokens/aberration.webp",
+  "system": {
+    "version": 4,
+    "basic": {
+      "level": 4
+    },
+    "pools": {
+      "health": {
+        "value": 18,
+        "max": 18
+      }
+    },
+    "combat": {
+      "damage": 6,
+      "armor": 0
+    },
+    "description": "",
+    "notes": "<p>Los inquisidores son alienígenas que se autodenominan \"inquisidores\" cuando entran en contacto con nuevas especies. Su método preferido de interacción consiste en estudiar la flora y fauna de una zona determinada e intentar recoger una muestra representativa de cualquier especie inteligente que encuentren (como los humanos). Los sujetos recolectados pueden desaparecer para siempre, pero otras veces se despiertan sin recordar casi nada de la experiencia, salvo magulladuras, dedos o dientes perdidos, heridas circulares en la cabeza con costras y un vacío de tres o más días en su memoria. En lugar de brazos, a los inquisidores les salen tres grupos de tres tentáculos como los de un calamar, cada uno de los cuales se ramifica en un conjunto más pequeño y fino de zarcillos manipuladores. Pueden manipular máquinas complejas de una forma que un humano normal jamás podría esperar. En la mayoría de los escenarios, los inquisidores poseen un nivel de tecnología y avance muy superior al que disfrutan los humanos.</p><p><strong>Motivación:</strong> Conocimiento</p><p><strong>Entorno:</strong> En grupos de tres a doce</p><p><strong>Salud:</strong> 18</p><p><strong>Daño que inflige:</strong> 6 puntos</p><p><strong>Movimiento:</strong> Corto; corto al trepar</p><p><strong>Ajustes</strong>: Nivel 8 para tareas relacionadas con el conocimiento</p><p><strong>Combate:</strong> Los inquisidores pueden golpear y estrujar a los enemigos con sus tentáculos, pero prefieren utilizar objetos avanzados que siempre llevan consigo, incluidas armas de energía de largo alcance que pueden infligir daño o, con una configuración activada, inducir un sueño profundo durante una hora o más si la víctima falla una tarea de Defensa por Vigor. Normalmente, los inquisidores intentan causar el menor daño posible a los posibles súbditos, por lo que la configuración de sueño es la más utilizada. También llevan objetos defensivos, incluyendo Cyphers manifiestos que pueden otorgar +4 a Armadura durante unos minutos o lanzar una barrera de campo de fuerza de nivel 8. En caso de que una misión de recogida de especímenes salga mal, al menos un inquisidor lleva consigo un Cypher manifiesto que crea un portal de teletransporte de corta duración para el transporte instantáneo a una base distante y oculta (que puede ser una nave espacial o un reducto transdimensional).</p><p><strong>Interacción:</strong> Los inquisidores siempre están deseosos de \"hablar\", aunque normalmente acaban queriendo saber mucho más de lo que los personajes están dispuestos a divulgar.</p><p><strong>Uso:</strong> Desaparece una propiedad entera en Marte. Las pistas dejadas apuntan a los inquisidores.</p><p><strong>Botín:</strong> La mayoría de los inquisidores llevan un par de Cyphers manifiestos que tienen capacidades ofensivas y defensivas.</p><blockquote><p><strong>Intromisión del DJ:</strong> El personaje (o personajes) se despiertan tras un largo descanso, sólo para darse cuenta de que han pasado más de diez horas. Todos tienen extrañas marcas y heridas, pero nadie recuerda por qué. Uno de los personajes -un PNJ o seguidor- podría incluso haber desaparecido.</p></blockquote>",
+    "settings": {
+      "general": {
+        "initiativeBonus": 0,
+        "hideArchive": false
+      },
+      "equipment": {
+        "ammo": {
+          "active": false
+        },
+        "attacks": {
+          "active": false
+        },
+        "armor": {
+          "active": false
+        },
+        "cyphers": {
+          "active": false,
+          "label": ""
+        },
+        "artifacts": {
+          "active": false,
+          "label": ""
+        },
+        "oddities": {
+          "active": false,
+          "label": ""
+        },
+        "materials": {
+          "active": false,
+          "label": ""
+        }
+      }
+    }
+  },
+  "prototypeToken": {
+    "name": "Inquisidor",
+    "displayName": 50,
+    "actorLink": false,
+    "texture": {
+      "src": "modules/drsc-es-compendio-foundry/img/tokens/aberration.webp",
+      "scaleX": 1,
+      "scaleY": 1,
+      "offsetX": 0,
+      "offsetY": 0,
+      "rotation": 0,
+      "tint": "#ffffff",
+      "anchorX": 0.5,
+      "anchorY": 0.5,
+      "fit": "contain",
+      "alphaThreshold": 0.75
+    },
+    "width": 1,
+    "height": 1,
+    "lockRotation": false,
+    "rotation": 0,
+    "alpha": 1,
+    "disposition": -1,
+    "displayBars": 20,
+    "bar1": {
+      "attribute": "pools.health"
+    },
+    "bar2": {
+      "attribute": "basic.level"
+    },
+    "light": {
+      "alpha": 0.5,
+      "angle": 360,
+      "bright": 0,
+      "color": null,
+      "coloration": 1,
+      "dim": 0,
+      "attenuation": 0.5,
+      "luminosity": 0.5,
+      "saturation": 0,
+      "contrast": 0,
+      "shadows": 0,
+      "animation": {
+        "type": null,
+        "speed": 5,
+        "intensity": 5,
+        "reverse": false
+      },
+      "darkness": {
+        "min": 0,
+        "max": 1
+      },
+      "negative": false,
+      "priority": 0
+    },
+    "sight": {
+      "enabled": false,
+      "range": 0,
+      "angle": 360,
+      "visionMode": "basic",
+      "color": null,
+      "attenuation": 0.1,
+      "brightness": 0,
+      "saturation": 0,
+      "contrast": 0
+    },
+    "detectionModes": [],
+    "flags": {},
+    "randomImg": false,
+    "appendNumber": false,
+    "prependAdjective": false,
+    "hexagonalShape": 0,
+    "occludable": {
+      "radius": 0
+    },
+    "ring": {
+      "enabled": false,
+      "colors": {
+        "ring": null,
+        "background": null
+      },
+      "effects": 1,
+      "subject": {
+        "scale": 1,
+        "texture": null
+      }
+    }
+  },
+  "items": [],
+  "effects": [],
+  "ownership": {
+    "default": 0,
+    "yThCrv1jSfPXOC2U": 3
+  },
+  "flags": {
+    "core": {
+      "sourceId": "Actor.QBFNTisX1fbQzVPU"
+    }
+  },
+  "_stats": {
+    "systemId": "cyphersystem",
+    "systemVersion": "2.11.1",
+    "coreVersion": "12.331",
+    "createdTime": 1676452401814,
+    "modifiedTime": 1744887753219,
+    "lastModifiedBy": "8a7UeBuE2Te4Qbf0",
+    "compendiumSource": "Actor.QBFNTisX1fbQzVPU",
+    "duplicateSource": null
+  },
+  "folder": null,
+  "sort": 6900000,
+  "_id": "Fc2jXFr6x1rPX9O5",
+  "_key": "!actors!Fc2jXFr6x1rPX9O5"
+}

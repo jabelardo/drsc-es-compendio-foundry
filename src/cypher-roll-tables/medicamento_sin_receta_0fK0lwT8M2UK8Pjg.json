@@ -1,0 +1,173 @@
+{
+  "name": "Medicamento sin receta",
+  "img": "icons/svg/d20-grey.svg",
+  "description": "<p>Proporciona un recurso en una tarea de curación relacionada.</p>",
+  "results": [
+    {
+      "type": "pack",
+      "documentCollection": "drsc-es-compendio-foundry.equipment-post-apocalyptic",
+      "weight": 1,
+      "range": [
+        1,
+        1
+      ],
+      "drawn": false,
+      "text": "Pastilla para el dolor (aspirina, ibuprofeno, paracetamol o naproxeno)",
+      "documentId": "nQOhUxCQLlQSGCeq",
+      "img": "systems/cyphersystem/icons/items/equipment.svg",
+      "_id": "5yqexwI3b1PaLLyS",
+      "flags": {},
+      "_key": "!tables.results!0fK0lwT8M2UK8Pjg.5yqexwI3b1PaLLyS"
+    },
+    {
+      "type": "pack",
+      "documentCollection": "drsc-es-compendio-foundry.equipment-post-apocalyptic",
+      "weight": 1,
+      "range": [
+        2,
+        2
+      ],
+      "drawn": false,
+      "text": "Antihistamínicos, en pastillas o en pomada",
+      "documentId": "rHO9qciIm6Hs2rBf",
+      "img": "systems/cyphersystem/icons/items/equipment.svg",
+      "_id": "JETP14ujXEWg10Uh",
+      "flags": {},
+      "_key": "!tables.results!0fK0lwT8M2UK8Pjg.JETP14ujXEWg10Uh"
+    },
+    {
+      "type": "pack",
+      "documentCollection": "drsc-es-compendio-foundry.equipment-post-apocalyptic",
+      "weight": 1,
+      "range": [
+        3,
+        3
+      ],
+      "drawn": false,
+      "text": "Antiácidos, en pastillas o masticables",
+      "documentId": "Ctz1eutVtvaszoUT",
+      "img": "systems/cyphersystem/icons/items/equipment.svg",
+      "_id": "nRVrFspR93eWk9Rh",
+      "flags": {},
+      "_key": "!tables.results!0fK0lwT8M2UK8Pjg.nRVrFspR93eWk9Rh"
+    },
+    {
+      "type": "pack",
+      "documentCollection": "drsc-es-compendio-foundry.equipment-post-apocalyptic",
+      "weight": 1,
+      "range": [
+        4,
+        4
+      ],
+      "drawn": false,
+      "text": "Protector solar, en aceite o en espray",
+      "documentId": "c9YzzLztHEsXQFMa",
+      "img": "systems/cyphersystem/icons/items/equipment.svg",
+      "_id": "7qOOrLA3FQYPxsMM",
+      "flags": {},
+      "_key": "!tables.results!0fK0lwT8M2UK8Pjg.7qOOrLA3FQYPxsMM"
+    },
+    {
+      "type": "pack",
+      "documentCollection": "drsc-es-compendio-foundry.equipment-post-apocalyptic",
+      "weight": 1,
+      "range": [
+        5,
+        5
+      ],
+      "drawn": false,
+      "text": "Tratamiento para el resfriado o la gripe, en pastillas o líquido",
+      "documentId": "pNCiO6vu3zIVDKOs",
+      "img": "systems/cyphersystem/icons/items/equipment.svg",
+      "_id": "NAckidC0l4PiNnwX",
+      "flags": {},
+      "_key": "!tables.results!0fK0lwT8M2UK8Pjg.NAckidC0l4PiNnwX"
+    },
+    {
+      "type": "pack",
+      "documentCollection": "drsc-es-compendio-foundry.equipment-post-apocalyptic",
+      "weight": 1,
+      "range": [
+        6,
+        6
+      ],
+      "drawn": false,
+      "text": "Antibiótico, en espray o en gel",
+      "documentId": "Ar4AhJZVkZvthII9",
+      "img": "systems/cyphersystem/icons/items/equipment.svg",
+      "_id": "7KcD4wb78pWVQk2U",
+      "flags": {},
+      "_key": "!tables.results!0fK0lwT8M2UK8Pjg.7KcD4wb78pWVQk2U"
+    },
+    {
+      "type": "pack",
+      "documentCollection": "drsc-es-compendio-foundry.equipment-post-apocalyptic",
+      "weight": 1,
+      "range": [
+        7,
+        7
+      ],
+      "drawn": false,
+      "text": "Apósito líquido, en espray o líquido",
+      "documentId": "wZyt1sxoBcfl8X2Y",
+      "img": "systems/cyphersystem/icons/items/equipment.svg",
+      "_id": "1ySKMW1kDAvvoYWu",
+      "flags": {},
+      "_key": "!tables.results!0fK0lwT8M2UK8Pjg.1ySKMW1kDAvvoYWu"
+    },
+    {
+      "type": "pack",
+      "documentCollection": "drsc-es-compendio-foundry.equipment-post-apocalyptic",
+      "weight": 2,
+      "range": [
+        8,
+        9
+      ],
+      "drawn": false,
+      "text": "Alivio del dolor y las molestias premenstruales (combinación de ingredientes)",
+      "documentId": "8nJ0e4PC1wiF4uVP",
+      "img": "systems/cyphersystem/icons/items/equipment.svg",
+      "_id": "Rzqeg2KrHR5fuPEi",
+      "flags": {},
+      "_key": "!tables.results!0fK0lwT8M2UK8Pjg.Rzqeg2KrHR5fuPEi"
+    },
+    {
+      "type": "pack",
+      "documentCollection": "drsc-es-compendio-foundry.equipment-post-apocalyptic",
+      "weight": 1,
+      "range": [
+        10,
+        10
+      ],
+      "drawn": false,
+      "text": "Antináuseas, en pastillas o líquido",
+      "documentId": "kyukJglerngxYyf9",
+      "img": "systems/cyphersystem/icons/items/equipment.svg",
+      "_id": "yHcPZRbxuGmOOFEa",
+      "flags": {},
+      "_key": "!tables.results!0fK0lwT8M2UK8Pjg.yHcPZRbxuGmOOFEa"
+    }
+  ],
+  "replacement": true,
+  "displayRoll": true,
+  "folder": "the69YD0njIOc7cm",
+  "ownership": {
+    "default": 0,
+    "8a7UeBuE2Te4Qbf0": 3
+  },
+  "flags": {},
+  "_stats": {
+    "compendiumSource": null,
+    "duplicateSource": null,
+    "coreVersion": "12.330",
+    "systemId": "cyphersystem",
+    "systemVersion": "3.0.0",
+    "createdTime": 1723562853970,
+    "modifiedTime": 1723565249268,
+    "lastModifiedBy": "8a7UeBuE2Te4Qbf0"
+  },
+  "formula": "1d10",
+  "_id": "0fK0lwT8M2UK8Pjg",
+  "sort": 800000,
+  "_key": "!tables!0fK0lwT8M2UK8Pjg"
+}

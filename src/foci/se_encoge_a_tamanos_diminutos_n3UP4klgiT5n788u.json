@@ -1,0 +1,41 @@
+{
+  "name": "Se encoge a tamaños diminutos",
+  "_id": "n3UP4klgiT5n788u",
+  "folder": null,
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {},
+  "categories": [],
+  "_key": "!journal!n3UP4klgiT5n788u",
+  "pages": [
+    {
+      "name": "Se encoge a tamaños diminutos",
+      "type": "text",
+      "_id": "NNdage5UGaSzmPwe",
+      "sort": 0,
+      "title": {
+        "show": true,
+        "level": 1
+      },
+      "image": {},
+      "text": {
+        "format": 1,
+        "content": "<p>@focus</p><p>@UUID[Compendium.drsc-es-compendio-foundry.cypher-journals.JournalEntry.HU5p27cbP2MeMvJY.JournalEntryPage.5IKFUe1LQ2RaoRZm]{Se encoge a tamaños diminutos}</p><p>Puedes encoger hasta el tamaño de un insecto y, con suficiente experiencia, incluso más pequeño.</p><p>@ability @Compendium[drsc-es-compendio-foundry.abilities.okgZVdHSgDVo4BhP] @tier 1</p><p>@ability @Compendium[drsc-es-compendio-foundry.abilities.6RsxOLIuzOupSzpi] @tier 1</p><p>@ability @Compendium[drsc-es-compendio-foundry.abilities.KnUEjMZ1TBL01G3C] @tier 2</p><p>@ability @Compendium[drsc-es-compendio-foundry.abilities.eFqvZSUlwmYTSBFA] @tier 2</p><p>Elige uno de:</p><p>@ability @Compendium[drsc-es-compendio-foundry.abilities.HDYOv1V10xpFbFI7] @tier 3</p><p>@ability @Compendium[drsc-es-compendio-foundry.abilities.5cjLDdElBzUEe6ih] @tier 3</p><p>@ability @Compendium[drsc-es-compendio-foundry.abilities.R1NS3SnO7AcwRZET] @tier 4</p><p>@ability @Compendium[drsc-es-compendio-foundry.abilities.TqEKXu3fU2WGCJJx] @tier 5</p><p>Elige uno de:</p><p>@ability @Compendium[drsc-es-compendio-foundry.abilities.GmMePJHTRl6PshR6] @tier 6</p><p>@ability @Compendium[drsc-es-compendio-foundry.abilities.sNf3IaHzdR5rdvRN] @tier 6</p>",
+        "markdown": ""
+      },
+      "video": {
+        "controls": true,
+        "volume": 0.5
+      },
+      "src": null,
+      "system": {},
+      "ownership": {
+        "default": -1
+      },
+      "flags": {},
+      "_key": "!journal.pages!n3UP4klgiT5n788u.NNdage5UGaSzmPwe"
+    }
+  ]
+}

@@ -1,0 +1,63 @@
+{
+  "_id": "Q22uje0KevLfL2qb",
+  "name": "Controlar espíritu mejorado",
+  "type": "ability",
+  "img": "systems/cyphersystem/icons/items/ability.svg",
+  "effects": [],
+  "folder": null,
+  "sort": 0,
+  "flags": {
+    "core": {
+      "sourceId": "Compendium.drsc-es-compendio-foundry.abilities.Q22uje0KevLfL2qb"
+    }
+  },
+  "system": {
+    "version": 2,
+    "description": "<p>Cuando usas tu capacidad de @UUID[Compendium.drsc-es-compendio-foundry.abilities.Item.dCQdSi11hJDyOSdD]{Controlar espíritu}, puedes comandar a un espíritu o criatura no muerta animada de hasta nivel 7. Capacitador.</p>",
+    "archived": false,
+    "favorite": false,
+    "settings": {
+      "rollButton": {
+        "pool": "Pool",
+        "skill": "Practiced",
+        "assets": "0",
+        "effort1": "0",
+        "effort2": "0",
+        "effort3": "0",
+        "stepModifier": "eased",
+        "additionalSteps": 0,
+        "additionalCost": 0,
+        "damage": 0,
+        "damagePerLOE": 3,
+        "teen": "",
+        "bonus": 0,
+        "macroUuid": "",
+        "macroExecuteAsGM": false
+      },
+      "general": {
+        "sorting": "Ability",
+        "spellTier": "low",
+        "unmaskedForm": "Mask"
+      }
+    },
+    "basic": {
+      "cost": "0",
+      "pool": "Pool"
+    }
+  },
+  "ownership": {
+    "default": 0,
+    "k2TkElLx959B0lm5": 3
+  },
+  "_stats": {
+    "systemId": "cyphersystem",
+    "systemVersion": "2.10.3",
+    "coreVersion": "12.328",
+    "createdTime": null,
+    "modifiedTime": 1698391969597,
+    "lastModifiedBy": "8a7UeBuE2Te4Qbf0",
+    "compendiumSource": "Compendium.drsc-es-compendio-foundry.abilities.Q22uje0KevLfL2qb",
+    "duplicateSource": null
+  },
+  "_key": "!items!Q22uje0KevLfL2qb"
+}

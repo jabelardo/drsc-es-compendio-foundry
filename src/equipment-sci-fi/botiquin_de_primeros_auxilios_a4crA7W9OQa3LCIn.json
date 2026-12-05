@@ -1,0 +1,59 @@
+{
+  "name": "Botiquín de primeros auxilios",
+  "type": "equipment",
+  "img": "systems/cyphersystem/icons/items/equipment.svg",
+  "effects": [],
+  "folder": "9DJH3FNH007eXPB5",
+  "sort": 1000000,
+  "flags": {
+    "core": {
+      "sourceId": "Compendium.drsc-es-compendio-foundry.equipment-modern.fHdiS7JT9hjtjeb9"
+    }
+  },
+  "_id": "a4crA7W9OQa3LCIn",
+  "system": {
+    "version": 2,
+    "description": "<p>Kit de vendas, antibióticos y suministros similares; constituye un recurso para las tareas de curación.</p>",
+    "archived": false,
+    "favorite": false,
+    "basic": {
+      "level": 2,
+      "quantity": 1
+    },
+    "settings": {
+      "general": {
+        "sorting": "Equipment"
+      }
+    },
+    "rollButton": {
+      "pool": "Pool",
+      "skill": "Practiced",
+      "assets": 0,
+      "effort1": 0,
+      "effort2": 0,
+      "effort3": 0,
+      "stepModifier": "eased",
+      "additionalSteps": 0,
+      "additionalCost": 0,
+      "damage": 0,
+      "damagePerLOE": 3,
+      "teen": "",
+      "bonus": 0
+    }
+  },
+  "ownership": {
+    "default": 0,
+    "k2TkElLx959B0lm5": 3
+  },
+  "_stats": {
+    "systemId": "cyphersystem",
+    "systemVersion": "2.6.2",
+    "coreVersion": "12.328",
+    "createdTime": 1676536826121,
+    "modifiedTime": 1686394273818,
+    "lastModifiedBy": "ZyqFG5NpQtVrpwj7",
+    "compendiumSource": "Compendium.drsc-es-compendio-foundry.equipment-modern.fHdiS7JT9hjtjeb9",
+    "duplicateSource": null
+  },
+  "_key": "!items!a4crA7W9OQa3LCIn"
+}

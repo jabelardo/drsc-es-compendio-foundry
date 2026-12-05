@@ -1,0 +1,44 @@
+{
+  "name": "Libro sin imágenes",
+  "type": "cypher",
+  "img": "systems/cyphersystem/icons/items/cypher.svg",
+  "system": {
+    "version": 2,
+    "description": "<p><strong>Nivel:</strong> 1d6</p><p><strong>Aspecto:</strong> Libro sin imágenes</p><p><strong>Efecto:</strong> Leer el libro en voz alta durante una ronda provoca que todos los que lo escuchen a corto alcance (excepto el usuario) caigan en un sueño profundo durante una ronda. Mientras duermen, tienen sueños intensos y no pueden realizar ninguna otra acción. Los sueños les afectan de una de las siguientes maneras.</p><p>El libro sin imágenes afecta a la salud de los PNJs en lugar de a sus Reservas, devolviéndoles la salud completa o haciéndoles 5 puntos de daño.</p><table><thead><tr><th>d6</th><th>Efecto</th></tr></thead><tbody><tr><td>1-2</td><td>Dulces sueños. Todos los personajes que sueñan recuperan todas sus Reservas.</td></tr><tr><td>3-4</td><td>Pesadillas. Todos los personajes que sueñan sufren 5 puntos de daño de Intelecto.</td></tr><tr><td>5-6</td><td>Mundo onírico. Todos los personajes que sueñan entran en un mundo onírico, donde tienen una experiencia que les hace aprender temporalmente una habilidad no de combate a su elección durante el resto del día.</td></tr></tbody></table>",
+    "archived": false,
+    "favorite": false,
+    "basic": {
+      "level": "1d6",
+      "type": [
+        2,
+        1
+      ],
+      "identified": true
+    },
+    "settings": {
+      "general": {
+        "nameUnidentified": ""
+      }
+    }
+  },
+  "effects": [],
+  "flags": {},
+  "_stats": {
+    "systemId": "cyphersystem",
+    "systemVersion": "3.0.0",
+    "coreVersion": "12.330",
+    "createdTime": 1685278923111,
+    "modifiedTime": 1723474601321,
+    "lastModifiedBy": "8a7UeBuE2Te4Qbf0",
+    "compendiumSource": null,
+    "duplicateSource": null
+  },
+  "_id": "3niH2LzuiLFmkqPN",
+  "folder": null,
+  "sort": 0,
+  "ownership": {
+    "default": 0,
+    "yThCrv1jSfPXOC2U": 3
+  },
+  "_key": "!items!3niH2LzuiLFmkqPN"
+}

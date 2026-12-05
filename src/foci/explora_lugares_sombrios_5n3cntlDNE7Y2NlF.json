@@ -1,0 +1,41 @@
+{
+  "name": "Explora lugares sombríos",
+  "_id": "5n3cntlDNE7Y2NlF",
+  "folder": null,
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {},
+  "categories": [],
+  "_key": "!journal!5n3cntlDNE7Y2NlF",
+  "pages": [
+    {
+      "name": "Explora lugares sombríos",
+      "type": "text",
+      "_id": "C2KivVxHzsSl69Ln",
+      "sort": 0,
+      "title": {
+        "show": true,
+        "level": 1
+      },
+      "image": {},
+      "text": {
+        "format": 1,
+        "content": "<p>@focus</p><p>@UUID[Compendium.drsc-es-compendio-foundry.cypher-journals.JournalEntry.HU5p27cbP2MeMvJY.JournalEntryPage.VmiJ6vlRajoofbN4]{Explora lugares sombríos}</p><p>Eres el arquetipo de cazador de tesoros, carroñero y buscador de cosas perdidas.</p><p>@ability @Compendium[drsc-es-compendio-foundry.abilities.MwDYD8V1CJv8w9rR] @tier 1</p><p>@ability @Compendium[drsc-es-compendio-foundry.abilities.aJ1T8XqGF38vyzV2] @tier 2</p><p>@ability @Compendium[drsc-es-compendio-foundry.abilities.xskKzxBoGvSrje4e] @tier 2</p><p>Elige uno de:</p><p>@ability @Compendium[drsc-es-compendio-foundry.abilities.LdHCwZcifnRRuPrp] @tier 3</p><p>@ability @Compendium[drsc-es-compendio-foundry.abilities.JhBTTC5ZUTT8NvUA] @tier 3</p><p>@ability @Compendium[drsc-es-compendio-foundry.abilities.5t5EIoGSan3pQ08D] @tier 4</p><p>@ability @Compendium[drsc-es-compendio-foundry.abilities.xRvaY8SG4HVy5WO8] @tier 5</p><p>Elige uno de:</p><p>@ability @Compendium[drsc-es-compendio-foundry.abilities.XRXQwJplJrm7onbN] @tier 6</p><p>@ability @Compendium[drsc-es-compendio-foundry.abilities.2asT0zvk1kw5hC1v] @tier 6</p>",
+        "markdown": ""
+      },
+      "video": {
+        "controls": true,
+        "volume": 0.5
+      },
+      "src": null,
+      "system": {},
+      "ownership": {
+        "default": -1
+      },
+      "flags": {},
+      "_key": "!journal.pages!5n3cntlDNE7Y2NlF.C2KivVxHzsSl69Ln"
+    }
+  ]
+}

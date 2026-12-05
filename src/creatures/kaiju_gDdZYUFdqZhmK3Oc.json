@@ -1,0 +1,172 @@
+{
+  "_id": "gDdZYUFdqZhmK3Oc",
+  "name": "Kaiju",
+  "type": "npc",
+  "img": "modules/drsc-es-compendio-foundry/img/tokens/giant.webp",
+  "items": [],
+  "effects": [],
+  "folder": null,
+  "sort": 13000000,
+  "flags": {},
+  "system": {
+    "version": 4,
+    "basic": {
+      "level": 10
+    },
+    "pools": {
+      "health": {
+        "value": 140,
+        "max": 140
+      }
+    },
+    "combat": {
+      "damage": 18,
+      "armor": 5
+    },
+    "description": "",
+    "notes": "<p>Los kaiju tienen una gran variedad de formas, pero todos comparten una cualidad difícil de ignorar: un tamaño alucinante. Las apariciones de estas colosales criaturas son acontecimientos raros que no suelen durar más de unos días. En ese sentido, son similares a las tormentas centenarias y, como mínimo, igual de destructivas. Cuando emergen, se sienten atraídos por las estructuras artificiales, cuanto más densamente situadas y elaboradas mejor, que se disponen a destrozar con fuerza. Es difícil juzgar el tamaño de cosas tan alejadas de la escala normal, pero las buenas estimaciones sitúan a la mayoría de los kaiju por encima de los 90 m [300 pies] de altura.</p><p>Los Kaiju se basan principalmente en su fuerza y masa, pero muchos tienen algún truco o habilidad adicional que los diferencia de sus congéneres, lo que suele traducirse en una devastación aún mayor.</p><p>La otra cualidad que comparten todos los kaiju es el talento de esconderse después de un ataque sumergiéndose en un mar cercano o escarbando en las profundidades de la tierra. A veces, el mismo kaiju vuelve a aparecer días, meses, años o décadas después, atacando el mismo lugar o un sitio totalmente nuevo.</p><p><strong>Motivación:</strong> Destrucción</p><p><strong>Entorno:</strong> Generalmente cerca de comunidades que contienen muchas estructuras altas</p><p><strong>Salud:</strong> 140</p><p><strong>Daño que inflige:</strong> 18 puntos</p><p><strong>Armadura:</strong> 5</p><p><strong>Movimiento:</strong> Corto</p><p><strong>Ajustes:</strong> Nivel 8 para Defensa por Velocidad debido al tamaño</p><p><strong>Combate:</strong> Un kaiju puede dar un puñetazo, una patada o un latigazo con la cola o los tentáculos a algo que esté a largo alcance. El daño se inflige al objetivo y a todo lo que esté a corto alcance del mismo, e incluso los que tienen éxito en una tirada de Defensa por Velocidad reciben 7 puntos de daño.</p><p>Los Kaiju se curan rápidamente, normalmente a un ritmo de 2 puntos por ronda.</p><p>Los kaiju son lo suficientemente raros y devastadores como para que la mayoría de ellos reciban un identificador único por parte de los supervivientes. En la entrada de cada criatura que aparece a continuación sólo se indican las diferencias con respecto a la criatura base descrita anteriormente.</p><ul><li><p><strong>Rampagion:</strong> Se calcula que este kaiju mide casi 300 m [1000 pies] de altura. Una vez al día, puede realizar un ataque de embestida, infligiendo su daño en una línea de 90 m [300 pies] de ancho y 3 km [2 millas] de largo. Rampagion tiene 10 de Armadura e inflige 20 puntos de daño con un ataque físico (u 8 puntos si la víctima hace una tirada de Defensa por Velocidad con éxito).</p></li><li><p><strong>Suneko:</strong> El cuerpo de este kaiju, que parece un cruce entre un león y un lagarto, es tan caliente que su piel brilla como carbones rojos, su melena como la corona del sol y sus ojos como reflectores. Suneko inflige automáticamente 10 puntos de daño a todos los que se encuentran a su alcance. La criatura puede emitir rayos gemelos de plasma desde sus ojos en un rayo enfocado que puede llegar hasta el horizonte, que desde la altura de Suneko sobre el suelo es de unos 35 km [22 millas]. Cuando realiza su ataque con el rayo ocular, deja de emitir calor mortífero dentro del alcance inmediato durante aproximadamente un minuto.</p></li></ul><p><strong>Interacción:</strong> La mayoría de los PJs no pueden interactuar directamente con un kaiju a menos que tengan algún dispositivo o asociación especial que les permita llamar la atención de una de las enormes criaturas. Hacerlo podría dar a los personajes la oportunidad de engañar o atraer a la bestia, o tal vez incluso persuadir a un kaiju para que luche contra otro.</p><p><strong>Uso:</strong> Después de ver la devastación causada por un kaiju, los PJs pueden decidir (o se les pide) encontrar una manera de detener una futura aparición proyectada de la misma criatura.</p><blockquote><p><strong>Intromisión del DJ:</strong> El personaje obtiene la atención directa del kaiju. Si el kaiju ataca al personaje, se le otorgan 5 PX, de los cuales sólo 1 tiene que dar a un amigo.</p></blockquote>",
+    "settings": {
+      "general": {
+        "initiativeBonus": 0,
+        "hideArchive": false
+      },
+      "equipment": {
+        "ammo": {
+          "active": false
+        },
+        "attacks": {
+          "active": false
+        },
+        "armor": {
+          "active": false
+        },
+        "cyphers": {
+          "active": false,
+          "label": ""
+        },
+        "artifacts": {
+          "active": false,
+          "label": ""
+        },
+        "oddities": {
+          "active": false,
+          "label": ""
+        },
+        "materials": {
+          "active": false,
+          "label": ""
+        }
+      },
+      "skills": {},
+      "abilities": {}
+    },
+    "teen": {
+      "pools": {},
+      "basic": {},
+      "settings": {}
+    }
+  },
+  "ownership": {
+    "default": 0,
+    "N1n5f3sdQOJFmoJe": 3
+  },
+  "prototypeToken": {
+    "name": "Kaiju",
+    "displayName": 50,
+    "actorLink": false,
+    "width": 1,
+    "height": 1,
+    "lockRotation": false,
+    "rotation": 0,
+    "alpha": 1,
+    "light": {
+      "alpha": 0.5,
+      "angle": 360,
+      "bright": 0,
+      "coloration": 1,
+      "dim": 0,
+      "luminosity": 0.5,
+      "saturation": 0,
+      "contrast": 0,
+      "shadows": 0,
+      "animation": {
+        "speed": 5,
+        "intensity": 5,
+        "reverse": false,
+        "type": null
+      },
+      "darkness": {
+        "min": 0,
+        "max": 1
+      },
+      "attenuation": 0.5,
+      "color": null,
+      "negative": false,
+      "priority": 0
+    },
+    "disposition": -1,
+    "displayBars": 20,
+    "bar1": {
+      "attribute": "pools.health"
+    },
+    "bar2": {
+      "attribute": "basic.level"
+    },
+    "flags": {},
+    "randomImg": false,
+    "texture": {
+      "src": "modules/drsc-es-compendio-foundry/img/tokens/giant.webp",
+      "scaleX": 1,
+      "scaleY": 1,
+      "offsetX": 0,
+      "offsetY": 0,
+      "rotation": 0,
+      "tint": "#ffffff",
+      "anchorX": 0.5,
+      "anchorY": 0.5,
+      "fit": "contain",
+      "alphaThreshold": 0.75
+    },
+    "sight": {
+      "angle": 360,
+      "enabled": false,
+      "range": 0,
+      "brightness": 1,
+      "visionMode": "basic",
+      "color": null,
+      "attenuation": 0.1,
+      "saturation": 0,
+      "contrast": 0
+    },
+    "detectionModes": [],
+    "appendNumber": false,
+    "prependAdjective": false,
+    "hexagonalShape": 0,
+    "occludable": {
+      "radius": 0
+    },
+    "ring": {
+      "enabled": false,
+      "colors": {
+        "ring": null,
+        "background": null
+      },
+      "effects": 1,
+      "subject": {
+        "scale": 1,
+        "texture": null
+      }
+    }
+  },
+  "_stats": {
+    "systemId": "cyphersystem",
+    "systemVersion": "2.11.1",
+    "coreVersion": "12.331",
+    "createdTime": null,
+    "modifiedTime": 1744887806169,
+    "lastModifiedBy": "8a7UeBuE2Te4Qbf0",
+    "compendiumSource": null,
+    "duplicateSource": null
+  },
+  "_key": "!actors!gDdZYUFdqZhmK3Oc"
+}

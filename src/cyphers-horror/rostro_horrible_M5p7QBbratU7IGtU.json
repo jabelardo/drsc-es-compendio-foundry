@@ -1,0 +1,44 @@
+{
+  "name": "Rostro horrible",
+  "type": "cypher",
+  "img": "systems/cyphersystem/icons/items/cypher.svg",
+  "system": {
+    "version": 2,
+    "description": "<p><strong>Nivel:</strong> 1d6 + 1</p><p><strong>Aspecto:</strong> Inyección o píldora</p><p><strong>Efecto:</strong> Al usuario le crece rápidamente un rostro monstruoso (o una cabeza entera si el nivel de Cypher es 6 o superior) en alguna parte de su cuerpo. El usuario puede usar los sentidos de este rostro y hablar, respirar y comer con él (por ejemplo, si su rostro normal está bajo el agua o envuelto en plástico). El rostro otorga al usuario un recurso en las tiradas de percepción cuando se pueden utilizar sus sentidos; por ejemplo, podría oír a alguien que se acerca sigilosamente al usuario, pero no podría verle si tiene los ojos tapados, y no puede ayudar a identificar sabores a menos que también se utilice su boca. El daño al rostro no afecta al usuario (el rostro puede recibir 3 puntos de daño dirigidos a él antes de dejar de ser funcional). La mayoría de la gente reacciona con asco ante una criatura con un rostro extra visible, lo que obstaculiza todas las tareas de interacción. El rostro dura un día por nivel de Cypher (dos días si el Cypher es de nivel 6 o superior).</p>",
+    "archived": false,
+    "favorite": false,
+    "basic": {
+      "level": "1d6+1",
+      "type": [
+        2,
+        1
+      ],
+      "identified": true
+    },
+    "settings": {
+      "general": {
+        "nameUnidentified": ""
+      }
+    }
+  },
+  "effects": [],
+  "flags": {},
+  "_stats": {
+    "systemId": "cyphersystem",
+    "systemVersion": "3.0.0",
+    "coreVersion": "12.330",
+    "createdTime": 1683653642269,
+    "modifiedTime": 1723472818921,
+    "lastModifiedBy": "8a7UeBuE2Te4Qbf0",
+    "compendiumSource": null,
+    "duplicateSource": null
+  },
+  "_id": "M5p7QBbratU7IGtU",
+  "folder": null,
+  "sort": 0,
+  "ownership": {
+    "default": 0,
+    "yThCrv1jSfPXOC2U": 3
+  },
+  "_key": "!items!M5p7QBbratU7IGtU"
+}

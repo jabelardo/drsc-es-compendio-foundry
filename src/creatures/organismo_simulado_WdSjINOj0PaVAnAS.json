@@ -1,0 +1,229 @@
+{
+  "name": "Organismo simulado",
+  "type": "npc",
+  "img": "modules/drsc-es-compendio-foundry/img/tokens/aberration.webp",
+  "system": {
+    "version": 4,
+    "basic": {
+      "level": 3
+    },
+    "pools": {
+      "health": {
+        "value": 18,
+        "max": 18
+      }
+    },
+    "combat": {
+      "damage": 5,
+      "armor": 2
+    },
+    "description": "",
+    "notes": "<p>La vida artificial puede crearse mediante la cría selectiva, la ingeniería sintética y genética o por un error de cálculo accidental en algún programa no relacionado de investigación de alta energía o alimentos. Cuando la vida artificial toma un rumbo equivocado, los resultados van de decepcionantes a peligrosos. Si una entidad artificial empieza siendo benigna, es difícil saber si un defecto oculto o de desarrollo lento la llevará al borde de una disfunción peligrosa, o si simplemente actúa de forma extraña porque no conoce las señales sociales. ¿Hay que tratar a los seres sintéticos como personas, mascotas o monstruos que hay que erradicar y destruir? ésa es la eterna pregunta, a la que suelen responder los más temerosos de los peligros potenciales que podría entrañar la creación de algo que nadie pretendía.</p><p><strong>Motivación:</strong> Defensa o destrucción</p><p><strong>Entorno:</strong> Suelen estar solos en lugares apartados, a menos que se escondan en almacenes no utilizados de una gran instalación</p><p><strong>Salud:</strong> 18</p><p><strong>Daño que inflige:</strong> 5 puntos</p><p><strong>Armadura:</strong> 2</p><p><strong>Movimiento:</strong> Corto</p><p><strong>Combate:</strong> Un organismo simulado puede liberar una descarga eléctrica contra un objetivo a corto alcance. En combate melé, las garras envenenadas de un organismo simulado infligen daño y requieren que el objetivo tenga éxito en una tarea de Defensa por Vigor, o el veneno induce un sueño similar al coma en el objetivo. Cada vez que el objetivo no consigue despertarse (tarea de Intelecto), recibe 3 puntos de daño ambiental.</p><p><strong>Interacción:</strong> Un organismo simulado es inteligente y a veces puede dejarse llevar por la razón. Puede ser pasivo, pero si se le molesta en un lugar que creía seguro contra intrusiones, puede volverse beligerante e incluso asesino. Una vez en ese estado, un organismo simulado aún puede ser calmado, pero todos los intentos se ven obstaculizados.</p><p><strong>Uso:</strong> El laboratorio en ruinas de un científico contiene varias sorpresas inesperadas, incluido un organismo simulado que aún se lamenta por la pérdida de su creador.</p><p><strong>Botín:</strong> Un organismo simulado requiere muchas piezas. El rescate de un organismo simulado destruido puede dar como resultado uno o dos Cyphers manifiestos y otro objeto que, con un poco de manipulación, funcione como artefacto.</p><blockquote><p><strong>Intromisión del DJ:</strong> El personaje golpeado por el ataque melé del organismo simulado no recibe el daño normal. En su lugar, el organismo simulado cae sobre el personaje. El PJ queda inmovilizado hasta que pueda tener éxito en una tarea basada en Vigor de dificultad 6 para escapar. Mientras está inmovilizado, la creación susurra locuras al oído del objetivo.</p></blockquote>",
+    "settings": {
+      "general": {
+        "initiativeBonus": 0,
+        "hideArchive": false
+      },
+      "equipment": {
+        "ammo": {
+          "active": false
+        },
+        "attacks": {
+          "active": false
+        },
+        "armor": {
+          "active": false
+        },
+        "cyphers": {
+          "active": false,
+          "label": ""
+        },
+        "artifacts": {
+          "active": false,
+          "label": ""
+        },
+        "oddities": {
+          "active": false,
+          "label": ""
+        },
+        "materials": {
+          "active": false,
+          "label": ""
+        }
+      }
+    }
+  },
+  "prototypeToken": {
+    "name": "Organismo simulado",
+    "displayName": 50,
+    "actorLink": false,
+    "texture": {
+      "src": "modules/drsc-es-compendio-foundry/img/tokens/aberration.webp",
+      "scaleX": 1,
+      "scaleY": 1,
+      "offsetX": 0,
+      "offsetY": 0,
+      "rotation": 0,
+      "tint": "#ffffff",
+      "anchorX": 0.5,
+      "anchorY": 0.5,
+      "fit": "contain",
+      "alphaThreshold": 0.75
+    },
+    "width": 1,
+    "height": 1,
+    "lockRotation": false,
+    "rotation": 0,
+    "alpha": 1,
+    "disposition": -1,
+    "displayBars": 20,
+    "bar1": {
+      "attribute": "pools.health"
+    },
+    "bar2": {
+      "attribute": "basic.level"
+    },
+    "light": {
+      "alpha": 0.5,
+      "angle": 360,
+      "bright": 0,
+      "color": null,
+      "coloration": 1,
+      "dim": 0,
+      "attenuation": 0.5,
+      "luminosity": 0.5,
+      "saturation": 0,
+      "contrast": 0,
+      "shadows": 0,
+      "animation": {
+        "type": null,
+        "speed": 5,
+        "intensity": 5,
+        "reverse": false
+      },
+      "darkness": {
+        "min": 0,
+        "max": 1
+      },
+      "negative": false,
+      "priority": 0
+    },
+    "sight": {
+      "enabled": false,
+      "range": 0,
+      "angle": 360,
+      "visionMode": "basic",
+      "color": null,
+      "attenuation": 0.1,
+      "brightness": 0,
+      "saturation": 0,
+      "contrast": 0
+    },
+    "detectionModes": [],
+    "flags": {
+      "barbrawl": {
+        "resourceBars": {
+          "bar1": {
+            "order": 0,
+            "id": "bar1",
+            "attribute": "pools.health",
+            "mincolor": "#FF0000",
+            "maxcolor": "#80FF00",
+            "position": "bottom-inner",
+            "otherVisibility": 0,
+            "ownerVisibility": 50,
+            "gmVisibility": -1,
+            "hideFull": false,
+            "hideEmpty": false,
+            "hideCombat": false,
+            "hideNoCombat": false,
+            "indentLeft": null,
+            "indentRight": null,
+            "shareHeight": false,
+            "style": "user",
+            "label": "",
+            "invert": false,
+            "invertDirection": false,
+            "subdivisions": null,
+            "subdivisionsOwner": false,
+            "fgImage": "",
+            "bgImage": "",
+            "opacity": null
+          },
+          "bar2": {
+            "order": 1,
+            "id": "bar2",
+            "attribute": "basic.level",
+            "max": null,
+            "mincolor": "#000080",
+            "maxcolor": "#80B3FF",
+            "position": "top-inner",
+            "otherVisibility": 0,
+            "ownerVisibility": 50,
+            "gmVisibility": -1,
+            "hideFull": false,
+            "hideEmpty": false,
+            "hideCombat": false,
+            "hideNoCombat": false,
+            "indentLeft": null,
+            "indentRight": null,
+            "shareHeight": false,
+            "style": "user",
+            "label": "",
+            "invert": false,
+            "invertDirection": false,
+            "subdivisions": null,
+            "subdivisionsOwner": false,
+            "fgImage": "",
+            "bgImage": "",
+            "opacity": null
+          }
+        }
+      }
+    },
+    "randomImg": false,
+    "appendNumber": false,
+    "prependAdjective": false,
+    "hexagonalShape": 0,
+    "occludable": {
+      "radius": 0
+    },
+    "ring": {
+      "enabled": false,
+      "colors": {
+        "ring": null,
+        "background": null
+      },
+      "effects": 1,
+      "subject": {
+        "scale": 1,
+        "texture": null
+      }
+    }
+  },
+  "items": [],
+  "effects": [],
+  "ownership": {
+    "default": 0,
+    "yThCrv1jSfPXOC2U": 3
+  },
+  "flags": {
+    "core": {
+      "sourceId": "Actor.ruX8suZc4K3YE5Gv"
+    }
+  },
+  "_stats": {
+    "systemId": "cyphersystem",
+    "systemVersion": "2.11.1",
+    "coreVersion": "12.331",
+    "createdTime": 1676452617220,
+    "modifiedTime": 1744893098887,
+    "lastModifiedBy": "8a7UeBuE2Te4Qbf0",
+    "compendiumSource": "Actor.ruX8suZc4K3YE5Gv",
+    "duplicateSource": null
+  },
+  "folder": null,
+  "sort": 10900000,
+  "_id": "WdSjINOj0PaVAnAS",
+  "_key": "!actors!WdSjINOj0PaVAnAS"
+}

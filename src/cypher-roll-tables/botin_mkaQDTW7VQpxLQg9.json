@@ -1,0 +1,125 @@
+{
+  "name": "Botín",
+  "img": "icons/svg/d20-grey.svg",
+  "description": "<p>Cosas que la gente consideraba valiosas en los tiempos de antes.</p>",
+  "results": [
+    {
+      "type": "pack",
+      "documentCollection": "drsc-es-compendio-foundry.equipment-post-apocalyptic",
+      "weight": 1,
+      "range": [
+        1,
+        1
+      ],
+      "drawn": false,
+      "text": "Dólar de plata",
+      "documentId": "Lj6KO6KL3yEaCSCz",
+      "img": "systems/cyphersystem/icons/items/equipment.svg",
+      "_id": "goKgW9C4dUGhomlo",
+      "flags": {},
+      "_key": "!tables.results!mkaQDTW7VQpxLQg9.goKgW9C4dUGhomlo"
+    },
+    {
+      "type": "pack",
+      "documentCollection": "drsc-es-compendio-foundry.equipment-post-apocalyptic",
+      "weight": 1,
+      "range": [
+        2,
+        2
+      ],
+      "drawn": false,
+      "text": "Moneda de oro de diez dólares",
+      "documentId": "uL7OI2RULtyrrZ5E",
+      "img": "systems/cyphersystem/icons/items/equipment.svg",
+      "_id": "7Dlu4ftXJ4hCpNds",
+      "flags": {},
+      "_key": "!tables.results!mkaQDTW7VQpxLQg9.7Dlu4ftXJ4hCpNds"
+    },
+    {
+      "type": "pack",
+      "documentCollection": "drsc-es-compendio-foundry.equipment-post-apocalyptic",
+      "weight": 1,
+      "range": [
+        3,
+        3
+      ],
+      "drawn": false,
+      "text": "Álbum de sellos raros",
+      "documentId": "9Nz2wIkWZgaJR9BO",
+      "img": "systems/cyphersystem/icons/items/equipment.svg",
+      "_id": "B5ktOH3TjM9iFkoj",
+      "flags": {},
+      "_key": "!tables.results!mkaQDTW7VQpxLQg9.B5ktOH3TjM9iFkoj"
+    },
+    {
+      "type": "pack",
+      "documentCollection": "drsc-es-compendio-foundry.equipment-post-apocalyptic",
+      "weight": 1,
+      "range": [
+        4,
+        4
+      ],
+      "drawn": false,
+      "text": "Cuadro enmarcado",
+      "documentId": "kSz6JnkWtmv6lFrK",
+      "img": "systems/cyphersystem/icons/items/equipment.svg",
+      "_id": "blrrp6VnE6yfk4wG",
+      "flags": {},
+      "_key": "!tables.results!mkaQDTW7VQpxLQg9.blrrp6VnE6yfk4wG"
+    },
+    {
+      "type": "pack",
+      "documentCollection": "drsc-es-compendio-foundry.equipment-post-apocalyptic",
+      "weight": 1,
+      "range": [
+        5,
+        5
+      ],
+      "drawn": false,
+      "text": "Reloj de pulsera de diseño",
+      "documentId": "iUp6rDKE0HwHvR9P",
+      "img": "systems/cyphersystem/icons/items/equipment.svg",
+      "_id": "CpNtHVLbBXpJ0bPh",
+      "flags": {},
+      "_key": "!tables.results!mkaQDTW7VQpxLQg9.CpNtHVLbBXpJ0bPh"
+    },
+    {
+      "type": "pack",
+      "documentCollection": "drsc-es-compendio-foundry.equipment-post-apocalyptic",
+      "weight": 1,
+      "range": [
+        6,
+        6
+      ],
+      "drawn": false,
+      "text": "Joyas",
+      "documentId": "QVFRo7pBgO1d2ni3",
+      "img": "systems/cyphersystem/icons/items/equipment.svg",
+      "_id": "vVaU0nrukcbGdMws",
+      "flags": {},
+      "_key": "!tables.results!mkaQDTW7VQpxLQg9.vVaU0nrukcbGdMws"
+    }
+  ],
+  "replacement": true,
+  "displayRoll": true,
+  "folder": "the69YD0njIOc7cm",
+  "ownership": {
+    "default": 0,
+    "8a7UeBuE2Te4Qbf0": 3
+  },
+  "flags": {},
+  "_stats": {
+    "compendiumSource": null,
+    "duplicateSource": null,
+    "coreVersion": "12.330",
+    "systemId": "cyphersystem",
+    "systemVersion": "3.0.0",
+    "createdTime": 1723565292461,
+    "modifiedTime": 1723565292461,
+    "lastModifiedBy": "8a7UeBuE2Te4Qbf0"
+  },
+  "formula": "",
+  "_id": "mkaQDTW7VQpxLQg9",
+  "sort": 0,
+  "_key": "!tables!mkaQDTW7VQpxLQg9"
+}

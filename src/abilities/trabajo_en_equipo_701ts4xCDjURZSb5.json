@@ -1,0 +1,63 @@
+{
+  "_id": "701ts4xCDjURZSb5",
+  "name": "Trabajo en equipo",
+  "type": "ability",
+  "img": "systems/cyphersystem/icons/items/ability.svg",
+  "effects": [],
+  "folder": null,
+  "sort": 0,
+  "flags": {
+    "core": {
+      "sourceId": "Compendium.drsc-es-compendio-foundry.abilities.701ts4xCDjURZSb5"
+    }
+  },
+  "system": {
+    "version": 2,
+    "description": "<p>Mediante el ejemplo, actos de camaradería, historias de proezas marciales u otras formas de instrucción, tú y tus aliados trabajan mejor juntos como una unidad cohesionada. Durante cualquier ronda en la que reúnas a tu equipo (gastando 2 puntos de Intelecto como parte de otra acción), tú y tus aliados infligen 1 punto de daño adicional en combate. Este beneficio sólo se aplica a los aliados con los que hayas pasado las últimas 24 horas. Termina si te vas, pero se reanuda si vuelves a la compañía de tus aliados en las siguientes 24 horas. Si te vas durante más de 24 horas, deben pasar otras 24 horas juntos para reactivar el beneficio. Capacitador.</p>",
+    "archived": false,
+    "favorite": false,
+    "settings": {
+      "rollButton": {
+        "pool": "Pool",
+        "skill": "Practiced",
+        "assets": 0,
+        "effort1": 0,
+        "effort2": 0,
+        "effort3": 0,
+        "stepModifier": "eased",
+        "additionalSteps": 0,
+        "additionalCost": 0,
+        "damage": 0,
+        "damagePerLOE": 3,
+        "teen": "",
+        "bonus": 0,
+        "macroUuid": "",
+        "macroExecuteAsGM": false
+      },
+      "general": {
+        "sorting": "Ability",
+        "spellTier": "low",
+        "unmaskedForm": "Mask"
+      }
+    },
+    "basic": {
+      "cost": "0",
+      "pool": "Pool"
+    }
+  },
+  "ownership": {
+    "default": 0,
+    "k2TkElLx959B0lm5": 3
+  },
+  "_stats": {
+    "systemId": "cyphersystem",
+    "systemVersion": "2.0.0-a1",
+    "coreVersion": "12.328",
+    "createdTime": null,
+    "modifiedTime": 1664959725182,
+    "lastModifiedBy": "rLeavHPrdkq6xjNt",
+    "compendiumSource": "Compendium.drsc-es-compendio-foundry.abilities.701ts4xCDjURZSb5",
+    "duplicateSource": null
+  },
+  "_key": "!items!701ts4xCDjURZSb5"
+}

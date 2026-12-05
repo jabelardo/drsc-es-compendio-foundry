@@ -1,0 +1,353 @@
+{
+  "name": "Cyphers de fantasía",
+  "img": "icons/svg/d20-grey.svg",
+  "description": "",
+  "results": [
+    {
+      "type": "pack",
+      "weight": 5,
+      "range": [
+        1,
+        5
+      ],
+      "drawn": false,
+      "text": "Resistencia al ácido",
+      "img": "systems/cyphersystem/icons/items/cypher.svg",
+      "documentCollection": "drsc-es-compendio-foundry.cyphers-fantasy",
+      "documentId": "maBLgVh0syYE86pC",
+      "_id": "6NGHjN3Vdse4onP7",
+      "flags": {},
+      "_key": "!tables.results!a3RrTgxzpJRhBZgA.6NGHjN3Vdse4onP7"
+    },
+    {
+      "type": "pack",
+      "weight": 6,
+      "range": [
+        6,
+        11
+      ],
+      "drawn": false,
+      "text": "Controlar animal",
+      "img": "systems/cyphersystem/icons/items/cypher.svg",
+      "documentCollection": "drsc-es-compendio-foundry.cyphers-fantasy",
+      "documentId": "uaY6Kl7NZONYYxZD",
+      "_id": "r6dP9nQcJknhmDCn",
+      "flags": {},
+      "_key": "!tables.results!a3RrTgxzpJRhBZgA.r6dP9nQcJknhmDCn"
+    },
+    {
+      "type": "pack",
+      "weight": 7,
+      "range": [
+        12,
+        18
+      ],
+      "drawn": false,
+      "text": "Forma de bestia",
+      "img": "systems/cyphersystem/icons/items/cypher.svg",
+      "documentCollection": "drsc-es-compendio-foundry.cyphers-fantasy",
+      "documentId": "7JDsaQfcg5oEt3Xn",
+      "_id": "Yn5EXsblEeuhglUI",
+      "flags": {},
+      "_key": "!tables.results!a3RrTgxzpJRhBZgA.Yn5EXsblEeuhglUI"
+    },
+    {
+      "type": "pack",
+      "weight": 9,
+      "range": [
+        19,
+        27
+      ],
+      "drawn": false,
+      "text": "Resistencia al frío",
+      "img": "systems/cyphersystem/icons/items/cypher.svg",
+      "documentCollection": "drsc-es-compendio-foundry.cyphers-fantasy",
+      "documentId": "xTvbEVqKiRDR7gRL",
+      "_id": "Ekglw3XCaxizrQJ2",
+      "flags": {},
+      "_key": "!tables.results!a3RrTgxzpJRhBZgA.Ekglw3XCaxizrQJ2"
+    },
+    {
+      "type": "pack",
+      "weight": 7,
+      "range": [
+        28,
+        34
+      ],
+      "drawn": false,
+      "text": "Protección contra demonios",
+      "img": "systems/cyphersystem/icons/items/cypher.svg",
+      "documentCollection": "drsc-es-compendio-foundry.cyphers-fantasy",
+      "documentId": "FKdGEYfF4ptFt4l4",
+      "_id": "XRCTYrpUGul6QhoW",
+      "flags": {},
+      "_key": "!tables.results!a3RrTgxzpJRhBZgA.XRCTYrpUGul6QhoW"
+    },
+    {
+      "type": "pack",
+      "weight": 5,
+      "range": [
+        35,
+        39
+      ],
+      "drawn": false,
+      "text": "Protección contra dragones",
+      "img": "systems/cyphersystem/icons/items/cypher.svg",
+      "documentCollection": "drsc-es-compendio-foundry.cyphers-fantasy",
+      "documentId": "N6eTa8ko9FeMOWkF",
+      "_id": "Mj5IKxYLjnRWNGdN",
+      "flags": {},
+      "_key": "!tables.results!a3RrTgxzpJRhBZgA.Mj5IKxYLjnRWNGdN"
+    },
+    {
+      "type": "pack",
+      "weight": 5,
+      "range": [
+        40,
+        44
+      ],
+      "drawn": false,
+      "text": "Resistencia a la electricidad",
+      "img": "systems/cyphersystem/icons/items/cypher.svg",
+      "documentCollection": "drsc-es-compendio-foundry.cyphers-fantasy",
+      "documentId": "Eq9rA5uFLKkwzUyx",
+      "_id": "GRUxYZKDtyDaLjz1",
+      "flags": {},
+      "_key": "!tables.results!a3RrTgxzpJRhBZgA.GRUxYZKDtyDaLjz1"
+    },
+    {
+      "type": "pack",
+      "weight": 4,
+      "range": [
+        45,
+        48
+      ],
+      "drawn": false,
+      "text": "Conjuración elemental",
+      "img": "systems/cyphersystem/icons/items/cypher.svg",
+      "documentCollection": "drsc-es-compendio-foundry.cyphers-fantasy",
+      "documentId": "KRwIsGSjnV769hQz",
+      "_id": "0mPYe4xYRdszekIm",
+      "flags": {},
+      "_key": "!tables.results!a3RrTgxzpJRhBZgA.0mPYe4xYRdszekIm"
+    },
+    {
+      "type": "pack",
+      "weight": 9,
+      "range": [
+        49,
+        57
+      ],
+      "drawn": false,
+      "text": "Resistencia al fuego",
+      "img": "systems/cyphersystem/icons/items/cypher.svg",
+      "documentCollection": "drsc-es-compendio-foundry.cyphers-fantasy",
+      "documentId": "fCTKgJ237V0AOxzN",
+      "_id": "DEcANf5koMmwOQFT",
+      "flags": {},
+      "_key": "!tables.results!a3RrTgxzpJRhBZgA.DEcANf5koMmwOQFT"
+    },
+    {
+      "type": "pack",
+      "weight": 4,
+      "range": [
+        58,
+        61
+      ],
+      "drawn": false,
+      "text": "Tamaño gigante",
+      "img": "systems/cyphersystem/icons/items/cypher.svg",
+      "documentCollection": "drsc-es-compendio-foundry.cyphers-fantasy",
+      "documentId": "dHRnupDap3szMwLc",
+      "_id": "wXiWMgFyZxdzf3Cq",
+      "flags": {},
+      "_key": "!tables.results!a3RrTgxzpJRhBZgA.wXiWMgFyZxdzf3Cq"
+    },
+    {
+      "type": "pack",
+      "weight": 4,
+      "range": [
+        62,
+        65
+      ],
+      "drawn": false,
+      "text": "Barco instantáneo",
+      "img": "systems/cyphersystem/icons/items/cypher.svg",
+      "documentCollection": "drsc-es-compendio-foundry.cyphers-fantasy",
+      "documentId": "qrFpWE49JYEcwfZt",
+      "_id": "0DqjgU5NNmN8xYFl",
+      "flags": {},
+      "_key": "!tables.results!a3RrTgxzpJRhBZgA.0DqjgU5NNmN8xYFl"
+    },
+    {
+      "type": "pack",
+      "weight": 3,
+      "range": [
+        66,
+        68
+      ],
+      "drawn": false,
+      "text": "Torre instantánea",
+      "img": "systems/cyphersystem/icons/items/cypher.svg",
+      "documentCollection": "drsc-es-compendio-foundry.cyphers-fantasy",
+      "documentId": "ZTfOrxw8ft7SDoIO",
+      "_id": "KApHoWMkRCvwwT1T",
+      "flags": {},
+      "_key": "!tables.results!a3RrTgxzpJRhBZgA.KApHoWMkRCvwwT1T"
+    },
+    {
+      "type": "pack",
+      "weight": 4,
+      "range": [
+        69,
+        72
+      ],
+      "drawn": false,
+      "text": "Protección contra licántropos",
+      "img": "systems/cyphersystem/icons/items/cypher.svg",
+      "documentCollection": "drsc-es-compendio-foundry.cyphers-fantasy",
+      "documentId": "dACWPZq7T5kxVY8b",
+      "_id": "v7b1oCntHe2HNy88",
+      "flags": {},
+      "_key": "!tables.results!a3RrTgxzpJRhBZgA.v7b1oCntHe2HNy88"
+    },
+    {
+      "type": "pack",
+      "weight": 4,
+      "range": [
+        73,
+        76
+      ],
+      "drawn": false,
+      "text": "Penúltima llave",
+      "img": "systems/cyphersystem/icons/items/cypher.svg",
+      "documentCollection": "drsc-es-compendio-foundry.cyphers-fantasy",
+      "documentId": "swo9LIRoTZmFELP4",
+      "_id": "GFjYOMyH0SbRYDcU",
+      "flags": {},
+      "_key": "!tables.results!a3RrTgxzpJRhBZgA.GFjYOMyH0SbRYDcU"
+    },
+    {
+      "type": "pack",
+      "weight": 6,
+      "range": [
+        77,
+        82
+      ],
+      "drawn": false,
+      "text": "Resistencia al veneno",
+      "img": "systems/cyphersystem/icons/items/cypher.svg",
+      "documentCollection": "drsc-es-compendio-foundry.cyphers-fantasy",
+      "documentId": "IFvAyIlsuhagHwBy",
+      "_id": "Sr9X7jQKyBZZfiIF",
+      "flags": {},
+      "_key": "!tables.results!a3RrTgxzpJRhBZgA.Sr9X7jQKyBZZfiIF"
+    },
+    {
+      "type": "pack",
+      "weight": 4,
+      "range": [
+        83,
+        86
+      ],
+      "drawn": false,
+      "text": "Aura restauradora",
+      "img": "systems/cyphersystem/icons/items/cypher.svg",
+      "documentCollection": "drsc-es-compendio-foundry.cyphers-fantasy",
+      "documentId": "e3jp48K72AsFVsqf",
+      "_id": "lwjmntqhwQ9kbT46",
+      "flags": {},
+      "_key": "!tables.results!a3RrTgxzpJRhBZgA.lwjmntqhwQ9kbT46"
+    },
+    {
+      "type": "pack",
+      "weight": 3,
+      "range": [
+        87,
+        89
+      ],
+      "drawn": false,
+      "text": "Escuchar pensamientos",
+      "img": "systems/cyphersystem/icons/items/cypher.svg",
+      "documentCollection": "drsc-es-compendio-foundry.cyphers-fantasy",
+      "documentId": "9QTf0U8aDcvM3xgO",
+      "_id": "HJLpOSIcbsgPbnk1",
+      "flags": {},
+      "_key": "!tables.results!a3RrTgxzpJRhBZgA.HJLpOSIcbsgPbnk1"
+    },
+    {
+      "type": "pack",
+      "weight": 4,
+      "range": [
+        90,
+        93
+      ],
+      "drawn": false,
+      "text": "Tamaño diminuto",
+      "img": "systems/cyphersystem/icons/items/cypher.svg",
+      "documentCollection": "drsc-es-compendio-foundry.cyphers-fantasy",
+      "documentId": "lcmPEqEWePkJelKQ",
+      "_id": "JukE65Xea1jh6xY7",
+      "flags": {},
+      "_key": "!tables.results!a3RrTgxzpJRhBZgA.JukE65Xea1jh6xY7"
+    },
+    {
+      "type": "pack",
+      "weight": 5,
+      "range": [
+        94,
+        98
+      ],
+      "drawn": false,
+      "text": "Protección contra no muertos",
+      "img": "systems/cyphersystem/icons/items/cypher.svg",
+      "documentCollection": "drsc-es-compendio-foundry.cyphers-fantasy",
+      "documentId": "hSgWpl8FxwRxGJPy",
+      "_id": "jNCQA4mcOQTxFh4Q",
+      "flags": {},
+      "_key": "!tables.results!a3RrTgxzpJRhBZgA.jNCQA4mcOQTxFh4Q"
+    },
+    {
+      "type": "pack",
+      "weight": 2,
+      "range": [
+        99,
+        100
+      ],
+      "drawn": false,
+      "text": "Cadáver andante",
+      "img": "systems/cyphersystem/icons/items/cypher.svg",
+      "documentCollection": "drsc-es-compendio-foundry.cyphers-fantasy",
+      "documentId": "nFDUuvVkQ6wpTchS",
+      "_id": "3eBhLdwUfRVBegDP",
+      "flags": {},
+      "_key": "!tables.results!a3RrTgxzpJRhBZgA.3eBhLdwUfRVBegDP"
+    }
+  ],
+  "formula": "1d100",
+  "replacement": true,
+  "displayRoll": true,
+  "ownership": {
+    "default": 0,
+    "yThCrv1jSfPXOC2U": 3
+  },
+  "flags": {
+    "core": {
+      "sourceId": "RollTable.ThoX4oYlDAyUkGCe"
+    }
+  },
+  "_stats": {
+    "systemId": "cyphersystem",
+    "systemVersion": "2.6.2",
+    "coreVersion": "12.328",
+    "createdTime": 1676305372112,
+    "modifiedTime": 1685560320088,
+    "lastModifiedBy": "7luxagQiisUFvSQn",
+    "compendiumSource": "RollTable.ThoX4oYlDAyUkGCe",
+    "duplicateSource": null
+  },
+  "folder": "JweOQy0aXtGJREvQ",
+  "sort": 200000,
+  "_id": "a3RrTgxzpJRhBZgA",
+  "_key": "!tables!a3RrTgxzpJRhBZgA"
+}

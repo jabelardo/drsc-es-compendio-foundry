@@ -1,0 +1,63 @@
+{
+  "_id": "fD8yD0pGCMdOJkGb",
+  "name": "Banda de desperados",
+  "type": "ability",
+  "img": "systems/cyphersystem/icons/items/ability.svg",
+  "effects": [],
+  "folder": null,
+  "sort": 0,
+  "flags": {
+    "core": {
+      "sourceId": "Compendium.drsc-es-compendio-foundry.abilities.fD8yD0pGCMdOJkGb"
+    }
+  },
+  "system": {
+    "version": 2,
+    "description": "<p>Tu reputación atrae a una banda de seis seguidores PNJs desperados de nivel 2 que están completamente comprometidos contigo. Tú y el DJ deben resolver los detalles de estos seguidores. Si un seguidor muere, ganas uno nuevo después de al menos dos semanas y un reclutamiento adecuado. Capacitador.</p>",
+    "archived": false,
+    "favorite": false,
+    "settings": {
+      "rollButton": {
+        "pool": "Pool",
+        "skill": "Practiced",
+        "assets": 0,
+        "effort1": 0,
+        "effort2": 0,
+        "effort3": 0,
+        "stepModifier": "eased",
+        "additionalSteps": 0,
+        "additionalCost": 0,
+        "damage": 0,
+        "damagePerLOE": 3,
+        "teen": "",
+        "bonus": 0,
+        "macroUuid": "",
+        "macroExecuteAsGM": false
+      },
+      "general": {
+        "sorting": "Ability",
+        "spellTier": "low",
+        "unmaskedForm": "Mask"
+      }
+    },
+    "basic": {
+      "cost": "0",
+      "pool": "Pool"
+    }
+  },
+  "ownership": {
+    "default": 0,
+    "k2TkElLx959B0lm5": 3
+  },
+  "_stats": {
+    "systemId": "cyphersystem",
+    "systemVersion": "2.0.0-a1",
+    "coreVersion": "12.328",
+    "createdTime": null,
+    "modifiedTime": 1664959713733,
+    "lastModifiedBy": "rLeavHPrdkq6xjNt",
+    "compendiumSource": "Compendium.drsc-es-compendio-foundry.abilities.fD8yD0pGCMdOJkGb",
+    "duplicateSource": null
+  },
+  "_key": "!items!fD8yD0pGCMdOJkGb"
+}

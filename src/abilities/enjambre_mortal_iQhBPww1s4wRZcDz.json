@@ -1,0 +1,63 @@
+{
+  "_id": "iQhBPww1s4wRZcDz",
+  "name": "Enjambre mortal",
+  "type": "ability",
+  "img": "systems/cyphersystem/icons/items/ability.svg",
+  "effects": [],
+  "folder": null,
+  "sort": 0,
+  "flags": {
+    "core": {
+      "sourceId": "Compendium.drsc-es-compendio-foundry.abilities.iQhBPww1s4wRZcDz"
+    }
+  },
+  "system": {
+    "version": 2,
+    "description": "<p>Si estás en un lugar donde es posible que venga el enjambre de criaturas de tu capacidad @UUID[Compendium.drsc-es-compendio-foundry.abilities.Item.ZEcFnsNXgcozJElT]{Influir enjambre}, llamas a un enjambre de ellas durante diez minutos. Durante este tiempo, hacen lo que les ordenas telepáticamente siempre que estén a largo alcance o menos. Pueden formar un enjambre y obstaculizar las tareas de cualquiera o de todos los oponentes, o pueden concentrar el enjambre y atacar a todos los oponentes que se encuentren dentro del alcance inmediato del enjambre (todos a no mas de largo alcance de ti). El enjambre atacante inflige 4 puntos de daño. Mientras las criaturas estén dentro del largo alcance, puedes hablar con ellas telepáticamente y percibir a través de sus sentidos. Acción para iniciar. (Los enjambres no suelen tener atributos de juego, pero si es necesario, un enjambre típico es de nivel 2. Sólo los ataques que afectan a un área grande afectan al enjambre).</p>",
+    "archived": false,
+    "favorite": false,
+    "settings": {
+      "rollButton": {
+        "pool": "Pool",
+        "skill": "Practiced",
+        "assets": 0,
+        "effort1": 0,
+        "effort2": 0,
+        "effort3": 0,
+        "stepModifier": "eased",
+        "additionalSteps": 0,
+        "additionalCost": 0,
+        "damage": 0,
+        "damagePerLOE": 3,
+        "teen": "",
+        "bonus": 0,
+        "macroUuid": "",
+        "macroExecuteAsGM": false
+      },
+      "general": {
+        "sorting": "Ability",
+        "spellTier": "low",
+        "unmaskedForm": "Mask"
+      }
+    },
+    "basic": {
+      "cost": "6",
+      "pool": "Intellect"
+    }
+  },
+  "ownership": {
+    "default": 0,
+    "k2TkElLx959B0lm5": 3
+  },
+  "_stats": {
+    "systemId": "cyphersystem",
+    "systemVersion": "2.0.0-a1",
+    "coreVersion": "12.328",
+    "createdTime": null,
+    "modifiedTime": 1664959715958,
+    "lastModifiedBy": "rLeavHPrdkq6xjNt",
+    "compendiumSource": "Compendium.drsc-es-compendio-foundry.abilities.iQhBPww1s4wRZcDz",
+    "duplicateSource": null
+  },
+  "_key": "!items!iQhBPww1s4wRZcDz"
+}

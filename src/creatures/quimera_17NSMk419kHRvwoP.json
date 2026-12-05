@@ -1,0 +1,173 @@
+{
+  "_id": "17NSMk419kHRvwoP",
+  "name": "Quimera",
+  "type": "npc",
+  "img": "modules/drsc-es-compendio-foundry/img/tokens/magical-beast.webp",
+  "items": [],
+  "effects": [],
+  "folder": null,
+  "sort": 2200000,
+  "flags": {},
+  "system": {
+    "version": 4,
+    "basic": {
+      "level": 6,
+      "biography": ""
+    },
+    "pools": {
+      "health": {
+        "value": 21,
+        "max": 21
+      }
+    },
+    "combat": {
+      "damage": 4,
+      "armor": 0
+    },
+    "description": "",
+    "notes": "<p>Las quimeras son inquietantes híbridos que combinan los rasgos de muchos animales diferentes, a menudo dispuestos en extrañas formaciones. La fusión de las formas de los animales es lo único que unifica a estas criaturas; de lo contrario, las distintas quimeras suelen tener un aspecto muy diferente entre sí. Incluyen combinaciones de cabra y león, lagarto y murciélago, dragón y araña, dinosaurio e insecto gigante. Algunas incluso muestran rasgos humanos, como una cara inverosímil o manos en lugar de garras. Algunas quimeras pueden volar. Otras se deslizan por el suelo.</p><p>Una quimera suele tener una forma dominante a la que se injertan otras partes del animal. La forma base debe ser lo suficientemente grande como para soportar el peso de las cabezas adicionales, por lo que los leones, los osos y los caballos son populares como forma base.</p><p>Las quimeras matan incluso cuando no tienen hambre y lanzan los restos de sus víctimas por una amplia zona con una furia salvaje. Cuando no se alimenta o atormenta a su presa, una quimera que puede volar levanta el vuelo, batiendo sus enormes alas de cuero para buscar nuevas presas en el paisaje.</p><p><strong>Motivación:</strong> Alimentación (carne humana)</p><p><strong>Entorno:</strong> En cualquier lugar, normalmente solo</p><p><strong>Salud:</strong> 21</p><p><strong>Daño que inflige:</strong> 4 puntos</p><p><strong>Movimiento:</strong> Corto mientras está en el suelo; largo mientras vuela (si puede volar)</p><p><strong>Ajustes:</strong> Nivel 5 en Defensa por Velocidad debido al tamaño</p><p><strong>Combate:</strong> Todas las quimeras tienen varias formas de matar. Los métodos exactos varían, pero la mayoría puede morder, picar y corromper (tres ataques) como una sola acción, ya sea atacando al mismo oponente o atacando a diferentes enemigos dentro del alcance inmediato de cada uno. El aguijón de una quimera contiene una potente toxina, y el objetivo picado debe tener éxito en una tirada de Defensa por Vigor o recibir 4 puntos de daño adicional. Las quimeras con aguijones pueden proyectarlos hacia hasta tres objetivos a largo alcance como una sola acción.</p><p><strong>Interacción:</strong> Las quimeras se parecen mucho a los animales salvajes con rabia. Son confusas y violentas, y se comportan de forma errática. Bestias salvajes y feroces, odian a todas las demás criaturas y aprovechan cualquier oportunidad para matar.</p><p><strong>Uso:</strong> Mientras exploran una isla, los PJs encuentran cadáveres que han sido despedazados, los trozos esparcidos en todas direcciones. Una quimera se esconde en las cercanías, y si los personajes llaman la atención, también los persigue.</p><blockquote><p><strong>Intromisión del DJ:</strong> La quimera agarra a un PJ al que muerde y sale volando con la víctima</p></blockquote>",
+    "settings": {
+      "general": {
+        "initiativeBonus": 0,
+        "hideArchive": false
+      },
+      "equipment": {
+        "ammo": {
+          "active": false
+        },
+        "attacks": {
+          "active": false
+        },
+        "armor": {
+          "active": false
+        },
+        "cyphers": {
+          "active": false,
+          "label": ""
+        },
+        "artifacts": {
+          "active": false,
+          "label": ""
+        },
+        "oddities": {
+          "active": false,
+          "label": ""
+        },
+        "materials": {
+          "active": false,
+          "label": ""
+        }
+      },
+      "skills": {},
+      "abilities": {}
+    },
+    "teen": {
+      "pools": {},
+      "basic": {},
+      "settings": {}
+    }
+  },
+  "ownership": {
+    "default": 0,
+    "N1n5f3sdQOJFmoJe": 3
+  },
+  "prototypeToken": {
+    "name": "Quimera",
+    "displayName": 50,
+    "actorLink": false,
+    "width": 1,
+    "height": 1,
+    "lockRotation": false,
+    "rotation": 0,
+    "alpha": 1,
+    "light": {
+      "alpha": 0.5,
+      "angle": 360,
+      "bright": 0,
+      "coloration": 1,
+      "dim": 0,
+      "luminosity": 0.5,
+      "saturation": 0,
+      "contrast": 0,
+      "shadows": 0,
+      "animation": {
+        "speed": 5,
+        "intensity": 5,
+        "reverse": false,
+        "type": null
+      },
+      "darkness": {
+        "min": 0,
+        "max": 1
+      },
+      "attenuation": 0.5,
+      "color": null,
+      "negative": false,
+      "priority": 0
+    },
+    "disposition": -1,
+    "displayBars": 20,
+    "bar1": {
+      "attribute": "pools.health"
+    },
+    "bar2": {
+      "attribute": "basic.level"
+    },
+    "flags": {},
+    "randomImg": false,
+    "texture": {
+      "src": "modules/drsc-es-compendio-foundry/img/tokens/magical-beast.webp",
+      "scaleX": 1,
+      "scaleY": 1,
+      "offsetX": 0,
+      "offsetY": 0,
+      "rotation": 0,
+      "tint": "#ffffff",
+      "anchorX": 0.5,
+      "anchorY": 0.5,
+      "fit": "contain",
+      "alphaThreshold": 0.75
+    },
+    "sight": {
+      "angle": 360,
+      "enabled": false,
+      "range": 0,
+      "brightness": 1,
+      "visionMode": "basic",
+      "color": null,
+      "attenuation": 0.1,
+      "saturation": 0,
+      "contrast": 0
+    },
+    "detectionModes": [],
+    "appendNumber": false,
+    "prependAdjective": false,
+    "hexagonalShape": 0,
+    "occludable": {
+      "radius": 0
+    },
+    "ring": {
+      "enabled": false,
+      "colors": {
+        "ring": null,
+        "background": null
+      },
+      "effects": 1,
+      "subject": {
+        "scale": 1,
+        "texture": null
+      }
+    }
+  },
+  "_stats": {
+    "systemId": "cyphersystem",
+    "systemVersion": "2.11.1",
+    "coreVersion": "12.331",
+    "createdTime": null,
+    "modifiedTime": 1744886701986,
+    "lastModifiedBy": "8a7UeBuE2Te4Qbf0",
+    "compendiumSource": null,
+    "duplicateSource": null
+  },
+  "_key": "!actors!17NSMk419kHRvwoP"
+}

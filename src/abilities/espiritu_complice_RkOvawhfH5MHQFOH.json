@@ -1,0 +1,63 @@
+{
+  "_id": "RkOvawhfH5MHQFOH",
+  "name": "Espíritu cómplice",
+  "type": "ability",
+  "img": "systems/cyphersystem/icons/items/ability.svg",
+  "effects": [],
+  "folder": null,
+  "sort": 0,
+  "flags": {
+    "core": {
+      "sourceId": "Compendium.drsc-es-compendio-foundry.abilities.RkOvawhfH5MHQFOH"
+    }
+  },
+  "system": {
+    "version": 2,
+    "description": "<p>Un espíritu de nivel 3 te acompaña y sigue tus instrucciones. El espíritu debe permanecer en alcance inmediato, si se aleja, se desvanece al final de tu siguiente turno y no puede volver durante un día. Tú y el DJ deben definir los detalles de tu espíritu cómplice, y probablemente harás tiradas por él cuando realice acciones. El espíritu cómplice actúa en tu turno, puede moverse una corta distancia cada ronda y existe parcialmente fuera de fase (lo que le permite moverse a través de las paredes, pero le hace un mal portero). El espíritu se instala en un objeto que designes, y se manifiesta como una presencia invisible o una sombra fantasmal. Tu espíritu cómplice es especialista en una habilidad de conocimiento que el DJ determine.</p><p>El espíritu es normalmente insustancial, pero si usas una acción y gastas 3 puntos de Intelecto, acumula suficiente sustancia para afectar al mundo que le rodea. Como criatura de nivel 3 con sustancia, tiene un número objetivo de 9 y una salud de 9. No ataca a las criaturas, pero mientras sea sustancial, puede usar su acción para servir como recurso para cualquier ataque que hagas en tu turno.</p><p>Mientras es corpóreo, el espíritu no puede moverse a través de los objetos ni volar. Un espíritu permanece corpóreo durante un máximo de diez minutos cada vez, pero se desvanece y vuelve a ser insustancial si no está ocupado de forma activa. Si tu espíritu cómplice es destruido, se reforma en 1d6 días, o puedes atraer un nuevo espíritu en 2d6 días. Capacitador. (Una criatura insustancial no puede afectar o ser afectada por nada a menos que se indique lo contrario, como cuando se hace un ataque con un arma especial. Una criatura insustancial puede atravesar la materia sólida sin impedimentos, pero las barreras de energía sólida, como los campos de fuerza mágicos, la mantienen a raya).</p><blockquote><p><strong>Nota del editor:</strong> El DJ podría considerar que un @UUID[Compendium.drsc-es-compendio-foundry.abilities.Item.RkOvawhfH5MHQFOH]{espíritu cómplice} es un @UUID[Compendium.drsc-es-compendio-foundry.cypher-journals.JournalEntry.3S85Pxr5FiW7wzx7.JournalEntryPage.PUmIe8EzftMq2KRm]{seguidor}.</p></blockquote>",
+    "archived": false,
+    "favorite": false,
+    "settings": {
+      "rollButton": {
+        "pool": "Pool",
+        "skill": "Practiced",
+        "assets": 0,
+        "effort1": 0,
+        "effort2": 0,
+        "effort3": 0,
+        "stepModifier": "eased",
+        "additionalSteps": 0,
+        "additionalCost": 0,
+        "damage": 0,
+        "damagePerLOE": 3,
+        "teen": "",
+        "bonus": 0,
+        "macroUuid": "",
+        "macroExecuteAsGM": false
+      },
+      "general": {
+        "sorting": "Ability",
+        "spellTier": "low",
+        "unmaskedForm": "Mask"
+      }
+    },
+    "basic": {
+      "cost": "0",
+      "pool": "Pool"
+    }
+  },
+  "ownership": {
+    "default": 0,
+    "k2TkElLx959B0lm5": 3
+  },
+  "_stats": {
+    "systemId": "cyphersystem",
+    "systemVersion": "2.0.0-a1",
+    "coreVersion": "12.328",
+    "createdTime": null,
+    "modifiedTime": 1664959724634,
+    "lastModifiedBy": "rLeavHPrdkq6xjNt",
+    "compendiumSource": "Compendium.drsc-es-compendio-foundry.abilities.RkOvawhfH5MHQFOH",
+    "duplicateSource": null
+  },
+  "_key": "!items!RkOvawhfH5MHQFOH"
+}

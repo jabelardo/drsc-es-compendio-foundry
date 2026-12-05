@@ -1,0 +1,65 @@
+{
+  "_id": "NMjccuRLDDnfZtZe",
+  "name": "Liberar energía",
+  "type": "ability",
+  "img": "systems/cyphersystem/icons/items/ability.svg",
+  "effects": [],
+  "folder": null,
+  "sort": 0,
+  "flags": {
+    "core": {
+      "sourceId": "Compendium.drsc-es-compendio-foundry.abilities.NMjccuRLDDnfZtZe"
+    }
+  },
+  "system": {
+    "version": 2,
+    "description": "<p>Liberas 1 punto de energía que has absorbido con tu capacidad @UUID[Compendium.drsc-es-compendio-foundry.abilities.Item.62zBqhQoPk6IV8lF]{Absorción de energía cinética}, ampliándola y concentrándola en una ráfaga de energía que golpea a un solo enemigo a largo alcance propinando 4 puntos de daño. (Si no tienes energía cinética absorbida, aún puedes usar esta capacidad transformando una fracción de ti mismo en la explosión, lo que cuesta 1 punto de Vigor). Acción.</p>",
+    "archived": false,
+    "favorite": false,
+    "settings": {
+      "rollButton": {
+        "pool": "Pool",
+        "skill": "Practiced",
+        "assets": "0",
+        "effort1": "0",
+        "effort2": "0",
+        "effort3": "0",
+        "stepModifier": "eased",
+        "additionalSteps": 0,
+        "additionalCost": 0,
+        "damage": 0,
+        "damagePerLOE": 3,
+        "teen": "",
+        "bonus": 0,
+        "macroUuid": "",
+        "macroExecuteAsGM": false
+      },
+      "general": {
+        "sorting": "Ability",
+        "spellTier": "low",
+        "unmaskedForm": "Mask"
+      }
+    },
+    "basic": {
+      "cost": "0",
+      "pool": "Pool",
+      "damage": 0,
+      "steps": 0
+    }
+  },
+  "ownership": {
+    "default": 0,
+    "k2TkElLx959B0lm5": 3
+  },
+  "_stats": {
+    "systemId": "cyphersystem",
+    "systemVersion": "2.10.3",
+    "coreVersion": "12.328",
+    "createdTime": null,
+    "modifiedTime": 1696676030272,
+    "lastModifiedBy": "8a7UeBuE2Te4Qbf0",
+    "compendiumSource": "Compendium.drsc-es-compendio-foundry.abilities.NMjccuRLDDnfZtZe",
+    "duplicateSource": null
+  },
+  "_key": "!items!NMjccuRLDDnfZtZe"
+}

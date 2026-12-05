@@ -1,0 +1,59 @@
+{
+  "name": "Bomba de gas",
+  "type": "cypher",
+  "img": "systems/cyphersystem/icons/items/cypher.svg",
+  "effects": [],
+  "folder": null,
+  "sort": 0,
+  "flags": {},
+  "_id": "4L0etvDYulpV4ksR",
+  "system": {
+    "version": 2,
+    "description": "<p><strong>Nivel:</strong> 1d6 + 2</p><p><strong>Efecto:</strong> Lanzada a corta distancia, estalla en una nube venenosa dentro de un área inmediata. La nube permanece durante 1d6 rondas a menos que las condiciones dicten lo contrario. Tira un d100 para determinar el efecto.</p><table><thead></thead><tbody><tr><td>01-10</td><td><strong>Humo espeso:</strong> ocluye la vista mientras dura la nube.</td></tr><tr><td>11-20</td><td><strong>Gas asfixiante:</strong> las criaturas vivas que respiran pierden sus acciones por asfixia y tos durante un número de rondas igual al nivel del Cypher.</td></tr><tr><td>21-50</td><td><strong>Gas venenoso:</strong> las criaturas vivas que respiran sufren un daño igual al nivel del Cypher.</td></tr><tr><td>51-60</td><td><strong>Gas corrosivo:</strong> todo sufre un daño igual al nivel del Cypher.</td></tr><tr><td>61-65</td><td><strong>Gas alucinógeno:</strong> las criaturas vivas que lo respiran pierden sus acciones por alucinaciones y visiones durante un número de rondas igual al nivel del Cypher.</td></tr><tr><td>66-70</td><td><strong>Gas nervioso:</strong> las criaturas vivas que respiran sufren un daño de Velocidad igual al nivel del Cypher.</td></tr><tr><td>71-80</td><td><strong>Gas adormecedor:</strong> las criaturas vivas que respiran sufren un daño de Intelecto igual al nivel del Cypher.</td></tr><tr><td>81-83</td><td><strong>Gas del miedo:</strong> las criaturas vivas que respiran y piensan huyen despavoridas en una dirección aleatoria (o quedan paralizadas por el miedo) durante un número de rondas igual al nivel del Cypher.</td></tr><tr><td>84-86</td><td><strong>Gas amnésico:</strong> los seres vivos que respiran y piensan pierden permanentemente toda la memoria del último minuto.</td></tr><tr><td>87-96</td><td><strong>Gas somnífero:</strong> los seres vivos que respiran se quedan dormidos durante un número de rondas igual al nivel del Cypher o hasta que se despierten por una acción violenta o un ruido extremadamente fuerte.</td></tr><tr><td>97-00</td><td><strong>Gas de rabia:</strong> las criaturas vivas que respiran y piensan realizan un ataque melé contra la criatura más cercana y continúan haciéndolo durante un número de rondas igual al nivel del Cypher.</td></tr></tbody></table>",
+    "archived": false,
+    "favorite": false,
+    "basic": {
+      "level": "1d6 + 2",
+      "type": [
+        2,
+        0
+      ],
+      "identified": true
+    },
+    "settings": {
+      "general": {
+        "nameUnidentified": ""
+      }
+    },
+    "rollButton": {
+      "pool": "Pool",
+      "skill": "Practiced",
+      "assets": 0,
+      "effort1": 0,
+      "effort2": 0,
+      "effort3": 0,
+      "stepModifier": "eased",
+      "additionalSteps": 0,
+      "additionalCost": 0,
+      "damage": 0,
+      "damagePerLOE": 3,
+      "teen": "",
+      "bonus": 0
+    }
+  },
+  "ownership": {
+    "default": 0,
+    "k2TkElLx959B0lm5": 3
+  },
+  "_stats": {
+    "systemId": "cyphersystem",
+    "systemVersion": "3.0.0",
+    "coreVersion": "12.330",
+    "createdTime": null,
+    "modifiedTime": 1723472317691,
+    "lastModifiedBy": "8a7UeBuE2Te4Qbf0",
+    "compendiumSource": null,
+    "duplicateSource": null
+  },
+  "_key": "!items!4L0etvDYulpV4ksR"
+}

@@ -1,0 +1,63 @@
+{
+  "_id": "znJCKr6PeEq4a0j5",
+  "name": "Grito demoledor",
+  "type": "ability",
+  "img": "systems/cyphersystem/icons/items/ability.svg",
+  "effects": [],
+  "folder": null,
+  "sort": 0,
+  "flags": {
+    "core": {
+      "sourceId": "Compendium.drsc-es-compendio-foundry.abilities.znJCKr6PeEq4a0j5"
+    }
+  },
+  "system": {
+    "version": 2,
+    "description": "<p>Tu grito concentrado establece una resonancia destructiva en una criatura u objeto a largo alcance. En la ronda en el que golpeas a tu objetivo no ocurre nada más que un siniestro zumbido emitido por el objetivo. Pero en tu siguiente turno, la resonancia destroza objetos inanimados discretos, inflige daños importantes a las estructuras o inflige 4 puntos de daño a una criatura (ignora la Armadura). Si haces añicos un objeto discreto, éste se hace añicos de forma explosiva, infligiendo 1 punto de daño a todas las criaturas y objetos que se encuentren dentro del alcance inmediato de él. Si aplicas Esfuerzo para aumentar el daño en lugar de aliviar la tarea, infliges 2 puntos de daño adicional por nivel de Esfuerzo (en lugar de 3 puntos); los objetivos en el área reciben 1 punto de daño incluso si fallas la tirada de ataque. Acción para iniciar.</p>",
+    "archived": false,
+    "favorite": false,
+    "settings": {
+      "rollButton": {
+        "pool": "Pool",
+        "skill": "Practiced",
+        "assets": 0,
+        "effort1": 0,
+        "effort2": 0,
+        "effort3": 0,
+        "stepModifier": "eased",
+        "additionalSteps": 0,
+        "additionalCost": 0,
+        "damage": 0,
+        "damagePerLOE": 3,
+        "teen": "",
+        "bonus": 0,
+        "macroUuid": "",
+        "macroExecuteAsGM": false
+      },
+      "general": {
+        "sorting": "Ability",
+        "spellTier": "low",
+        "unmaskedForm": "Mask"
+      }
+    },
+    "basic": {
+      "cost": "5+",
+      "pool": "Might"
+    }
+  },
+  "ownership": {
+    "default": 0,
+    "k2TkElLx959B0lm5": 3
+  },
+  "_stats": {
+    "systemId": "cyphersystem",
+    "systemVersion": "2.0.0-a1",
+    "coreVersion": "12.328",
+    "createdTime": null,
+    "modifiedTime": 1664959724124,
+    "lastModifiedBy": "rLeavHPrdkq6xjNt",
+    "compendiumSource": "Compendium.drsc-es-compendio-foundry.abilities.znJCKr6PeEq4a0j5",
+    "duplicateSource": null
+  },
+  "_key": "!items!znJCKr6PeEq4a0j5"
+}

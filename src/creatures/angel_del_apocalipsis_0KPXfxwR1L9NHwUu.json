@@ -1,0 +1,165 @@
+{
+  "folder": null,
+  "name": "Ángel del Apocalipsis",
+  "type": "npc",
+  "img": "modules/drsc-es-compendio-foundry/img/tokens/outsider_celestial.webp",
+  "system": {
+    "version": 3,
+    "basic": {
+      "level": 7
+    },
+    "pools": {
+      "health": {
+        "value": 27,
+        "max": 27
+      }
+    },
+    "combat": {
+      "damage": 8,
+      "armor": 3
+    },
+    "description": "",
+    "notes": "<p>Si el Fin de los Tiempos provoca la caída de la civilización, las amenazas bíblicas se multiplican por la tierra, entre ellas uno o más ángeles del Apocalipsis. Son tan aterradores como los @UUID[Compendium.drsc-es-compendio-foundry.cypher-journals.JournalEntry.HLkrlUR8mVISdZ26.JournalEntryPage.fkTsDysQKE10wrQ7]{Cuatro Jinetes}, porque tienen el cometido de provocar el fin del mundo. Les queda poco espacio para la compasión o los apuros de cada individuo: tienen naciones que derribar y fuerzas del Infierno a las que oponerse.</p><p>Los ángeles del Apocalipsis irradian un halo de luz blanca dorada. Sus formas de 3,5 m [10 pies] de altura, engalanadas para la guerra, son vagamente humanoides, aunque cada uno tiene uno o más pares de alas. Los ángeles del Apocalipsis también empuñan un instrumento que parece a partes iguales trompeta y espada, que pueden hacer sonar para desatar sucesos terribles o blandir para abatir a quienes se les oponen.</p><p><strong>Motivación:</strong> Desencadenar el apocalipsis bíblico; combatir a las fuerzas del Infierno</p><p><strong>Entorno:</strong> Casi en cualquier parte, normalmente solos o combatiendo a los ejércitos del Infierno</p><p><strong>Salud:</strong> 27</p><p><strong>Daño que inflige:</strong> 8 puntos</p><p><strong>Armadura:</strong> 3</p><p><strong>Movimiento:</strong> Corto; largo al volar</p><p><strong>Ajustes:</strong> Nivel 5 para Defensa por Velocidad debido a su tamaño; nivel 8 para percepción y para detectar falsedades</p><p><strong>Combate:</strong> El ángel del Apocalipsis ataca dos veces cada ronda con su mandoble.</p><p>Al empezar el combate, el halo del ángel se intensifica un instante con una energía psíquica insoportable; los enemigos a corto alcance quedan aturdidos durante un minuto si fallan una tirada de Defensa por Intelecto, o hasta que tengan éxito en una tarea de Defensa por Intelecto en su turno para poner fin antes al efecto. Un éxito significa que esa criatura se vuelve inmune al efecto abrumador del halo.</p><p>Como acción, el ángel puede tocar su trompeta y crear una onda de sonido y energía que se extiende en todas direcciones hasta una larga distancia; inflige 8 puntos de daño a todas las criaturas que la oigan y fallen una tirada de Defensa por Vigor, y 2 puntos aunque tengan éxito. Las estructuras de la zona descienden un grado en el @UUID[Compendium.drsc-es-compendio-foundry.cypher-journals.JournalEntry.mgiS3RdzS6b5sIPJ.JournalEntryPage.Bp8D4zn2J0CsrqaP#situacion-especial:-atacar-objetos]{registro de daño de objetos}. Una vez que toca la trompeta, normalmente no puede volver a tocarla durante varias rondas.</p><p><strong>Interacción:</strong> Absorto en su propósito, un ángel del Apocalipsis puede ignorar las súplicas o, si se digna a responder, decir a los suplicantes que se preparen para el juicio. Sin embargo, si alguien consigue que un ángel le preste atención gracias a su habilidad de persuasión o a la importancia de su necesidad, el ángel puede ayudar a ese personaje curándolo o echándole una mano directamente, de inmediato o en alguna fecha futura prometida.</p><p><strong>Uso:</strong> Suena una trompeta aguda y pura. Alrededor de los personajes, las estructuras se derrumban y revelan a un ángel del Apocalipsis sobre sus cabezas.</p>",
+    "settings": {
+      "general": {
+        "initiativeBonus": 0,
+        "hideArchive": false
+      },
+      "equipment": {
+        "ammo": {
+          "active": false
+        },
+        "attacks": {
+          "active": false
+        },
+        "armor": {
+          "active": false
+        },
+        "cyphers": {
+          "active": false,
+          "label": ""
+        },
+        "artifacts": {
+          "active": false,
+          "label": ""
+        },
+        "oddities": {
+          "active": false,
+          "label": ""
+        },
+        "materials": {
+          "active": false,
+          "label": ""
+        }
+      }
+    }
+  },
+  "prototypeToken": {
+    "name": "Ángel del Apocalipsis",
+    "displayName": 0,
+    "actorLink": false,
+    "appendNumber": false,
+    "prependAdjective": false,
+    "width": 1,
+    "height": 1,
+    "texture": {
+      "src": "modules/drsc-es-compendio-foundry/img/tokens/outsider_celestial.webp",
+      "anchorX": 0.5,
+      "anchorY": 0.5,
+      "offsetX": 0,
+      "offsetY": 0,
+      "fit": "contain",
+      "scaleX": 1,
+      "scaleY": 1,
+      "rotation": 0,
+      "tint": "#ffffff",
+      "alphaThreshold": 0.75
+    },
+    "hexagonalShape": 0,
+    "lockRotation": false,
+    "rotation": 0,
+    "alpha": 1,
+    "disposition": -1,
+    "displayBars": 0,
+    "bar1": {
+      "attribute": "pools.health"
+    },
+    "bar2": {
+      "attribute": "basic.level"
+    },
+    "light": {
+      "negative": false,
+      "priority": 0,
+      "alpha": 0.5,
+      "angle": 360,
+      "bright": 0,
+      "color": null,
+      "coloration": 1,
+      "dim": 0,
+      "attenuation": 0.5,
+      "luminosity": 0.5,
+      "saturation": 0,
+      "contrast": 0,
+      "shadows": 0,
+      "animation": {
+        "type": null,
+        "speed": 5,
+        "intensity": 5,
+        "reverse": false
+      },
+      "darkness": {
+        "min": 0,
+        "max": 1
+      }
+    },
+    "sight": {
+      "enabled": false,
+      "range": 0,
+      "angle": 360,
+      "visionMode": "basic",
+      "color": null,
+      "attenuation": 0.1,
+      "brightness": 0,
+      "saturation": 0,
+      "contrast": 0
+    },
+    "detectionModes": [],
+    "occludable": {
+      "radius": 0
+    },
+    "ring": {
+      "enabled": false,
+      "colors": {
+        "ring": null,
+        "background": null
+      },
+      "effects": 1,
+      "subject": {
+        "scale": 1,
+        "texture": null
+      }
+    },
+    "flags": {},
+    "randomImg": false
+  },
+  "items": [],
+  "effects": [],
+  "ownership": {
+    "default": 0,
+    "8a7UeBuE2Te4Qbf0": 3
+  },
+  "flags": {},
+  "_stats": {
+    "compendiumSource": null,
+    "duplicateSource": null,
+    "coreVersion": "12.331",
+    "systemId": "cyphersystem",
+    "systemVersion": "3.0.0",
+    "createdTime": 1725197626596,
+    "modifiedTime": 1744886340517,
+    "lastModifiedBy": "8a7UeBuE2Te4Qbf0"
+  },
+  "_id": "0KPXfxwR1L9NHwUu",
+  "sort": 100000,
+  "_key": "!actors!0KPXfxwR1L9NHwUu"
+}

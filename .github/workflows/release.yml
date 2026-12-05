@@ -12,8 +12,8 @@ jobs:
     steps:
       - uses: actions/checkout@v3
       
-      # Create zip file
-      - run: zip -r ./release.zip *
+      # Create zip file (only the module: build/ and src/ are the sources of packs/)
+      - run: zip -r ./release.zip module.json README.md CHANGELOG.md LICENSE.md packs img icons
       
       # Substitute tag for changelog
       - name: Substitute tag

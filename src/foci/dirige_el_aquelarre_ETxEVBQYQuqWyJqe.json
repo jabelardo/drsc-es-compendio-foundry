@@ -1,0 +1,41 @@
+{
+  "name": "Dirige el aquelarre",
+  "_id": "ETxEVBQYQuqWyJqe",
+  "folder": null,
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {},
+  "categories": [],
+  "_key": "!journal!ETxEVBQYQuqWyJqe",
+  "pages": [
+    {
+      "name": "Dirige el aquelarre",
+      "type": "text",
+      "_id": "cwwYlB3ATnqyu7hL",
+      "sort": 0,
+      "title": {
+        "show": true,
+        "level": 1
+      },
+      "image": {},
+      "text": {
+        "format": 1,
+        "content": "<p>@focus</p><p>@UUID[Compendium.drsc-es-compendio-foundry.cypher-journals.JournalEntry.HU5p27cbP2MeMvJY.JournalEntryPage.bgCOkVOWX7MWapEU]{Dirige el aquelarre}</p><p>La magia es más fuerte cuando la maneja una comunidad. La fuerza de una comunidad procede de la fuerza de quien la lidera, y tú has asumido ese papel. Quizá te eligieron, o quizá te ofreciste voluntario. Quizá tienes un título oficial y responsabilidades, o quizá eres un mentor informal. Quizá diriges un @UUID[Compendium.drsc-es-compendio-foundry.cypher-journals.JournalEntry.3S85Pxr5FiW7wzx7.JournalEntryPage.TKGSXUtuVv4iwHv5]{aquelarre} con estatutos y carta fundacional, o quizá organizas reuniones en las que tus amigos y tu familia pueden realizar rituales juntos. En cualquier caso, eres responsable de una coalición de magos que acuden a ti en busca de orientación, protección y soluciones a sus problemas.</p><p><strong>Conexión:</strong> Elige una de las siguientes, o una de las @UUID[Compendium.drsc-es-compendio-foundry.cypher-journals.JournalEntry.HU5p27cbP2MeMvJY.JournalEntryPage.j3jT3E4N9w3FCeaw]{conexiones del rasgo}.</p><p>1. Elige a otro PJ. Tienes una rivalidad amistosa con esta persona, quizá por diferencias filosóficas o porque pertenece a otro aquelarre con objetivos opuestos.</p><p>2. Elige a otro PJ. Quieres saber más sobre esta persona para decidir si debería unirse a tu aquelarre o si de algún modo es una amenaza para él.</p><p>3. Elige a otro PJ. Hace mucho tiempo estabas muy unido a este personaje, pero se distanciaron. Tendrás que decidir si empiezan de cero o si intentas reavivar la antigua amistad.</p><p>4. Elige a otro PJ. Este personaje, o alguien que le importa, está en tu aquelarre, y te sientes responsable de protegerlo.</p><p>@ability @Compendium[drsc-es-compendio-foundry.abilities.ag3OU8JZuc769034] @tier 1</p><p>@ability @Compendium[drsc-es-compendio-foundry.abilities.op9VSx3NJT28UwTH] @tier 1</p><p>@ability @Compendium[drsc-es-compendio-foundry.abilities.6ZVINuyZm4jowRGt] @tier 2</p><p>Elige uno de:</p><p>@ability @Compendium[drsc-es-compendio-foundry.abilities.FiSwskgQGBjp4IhZ] @tier 3</p><p>@ability @Compendium[drsc-es-compendio-foundry.abilities.GAeUBbQWE3ryv50V] @tier 3</p><p>@ability @Compendium[drsc-es-compendio-foundry.abilities.z5rM7Jnus1Fa2lYl] @tier 4</p><p>@ability @Compendium[drsc-es-compendio-foundry.abilities.qyy6kz5mbjLXDvFQ] @tier 5</p><p>Elige uno de:</p><p>@ability @Compendium[drsc-es-compendio-foundry.abilities.1tkQKo32UKxTUUPn] @tier 6</p><p>@ability @Compendium[drsc-es-compendio-foundry.abilities.wztu6KcpILxwlFTU] @tier 6</p>",
+        "markdown": ""
+      },
+      "video": {
+        "controls": true,
+        "volume": 0.5
+      },
+      "src": null,
+      "system": {},
+      "ownership": {
+        "default": -1
+      },
+      "flags": {},
+      "_key": "!journal.pages!ETxEVBQYQuqWyJqe.cwwYlB3ATnqyu7hL"
+    }
+  ]
+}

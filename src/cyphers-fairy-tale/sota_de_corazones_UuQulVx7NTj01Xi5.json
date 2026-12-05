@@ -1,0 +1,44 @@
+{
+  "name": "Sota de corazones",
+  "type": "cypher",
+  "img": "systems/cyphersystem/icons/items/cypher.svg",
+  "system": {
+    "version": 2,
+    "description": "<p><strong>Nivel:</strong> 1d6 + 2</p><p><strong>Aspecto:</strong> Naipe que representa a un elegante caballero</p><p><strong>Efecto:</strong> Convierte al usuario en el caballero representado en la carta. Adopta la apariencia, voz y modales del caballero. También gana +1 a la Armadura, +1 al daño y un recurso en escabullirse, ocultarse y sigilo. El efecto dura diez minutos por nivel del Cypher.</p>",
+    "archived": false,
+    "favorite": false,
+    "basic": {
+      "level": "1d6+2",
+      "type": [
+        2,
+        1
+      ],
+      "identified": true
+    },
+    "settings": {
+      "general": {
+        "nameUnidentified": ""
+      }
+    }
+  },
+  "effects": [],
+  "flags": {},
+  "_stats": {
+    "systemId": "cyphersystem",
+    "systemVersion": "3.0.0",
+    "coreVersion": "12.330",
+    "createdTime": 1685278352257,
+    "modifiedTime": 1723474151760,
+    "lastModifiedBy": "8a7UeBuE2Te4Qbf0",
+    "compendiumSource": null,
+    "duplicateSource": null
+  },
+  "_id": "UuQulVx7NTj01Xi5",
+  "folder": null,
+  "sort": 0,
+  "ownership": {
+    "default": 0,
+    "yThCrv1jSfPXOC2U": 3
+  },
+  "_key": "!items!UuQulVx7NTj01Xi5"
+}

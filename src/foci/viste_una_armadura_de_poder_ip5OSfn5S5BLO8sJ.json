@@ -1,0 +1,41 @@
+{
+  "name": "Viste una armadura de poder",
+  "_id": "ip5OSfn5S5BLO8sJ",
+  "folder": null,
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {},
+  "categories": [],
+  "_key": "!journal!ip5OSfn5S5BLO8sJ",
+  "pages": [
+    {
+      "name": "Viste una armadura de poder",
+      "type": "text",
+      "_id": "9gZZMfcGhxA6OZoy",
+      "sort": 0,
+      "title": {
+        "show": true,
+        "level": 1
+      },
+      "image": {},
+      "text": {
+        "format": 1,
+        "content": "<p>@focus</p><p>@UUID[Compendium.drsc-es-compendio-foundry.cypher-journals.JournalEntry.HU5p27cbP2MeMvJY.JournalEntryPage.d9Dgliq2YUrBXvTh]{Viste una armadura de poder}</p><p>@ability @Compendium[drsc-es-compendio-foundry.abilities.ClJUFnz8xBmP4a2l] @tier 1</p><p>@ability @Compendium[drsc-es-compendio-foundry.abilities.wHcuP6T7Ti6j5Y8C] @tier 1</p><p>@ability @Compendium[drsc-es-compendio-foundry.abilities.YBMLX3Jm5oN79J6G] @tier 2</p><p>Elige uno de:</p><p>@ability @Compendium[drsc-es-compendio-foundry.abilities.rqC9cEmRkvm29N56] @tier 3</p><p>@ability @Compendium[drsc-es-compendio-foundry.abilities.b776WTF2u1roh3n0] @tier 3</p><p>@ability @Compendium[drsc-es-compendio-foundry.abilities.dCoCGVzWxIL9fIvH] @tier 4</p><p>@ability @Compendium[drsc-es-compendio-foundry.abilities.cTU70NgcebRlD7jI] @tier 5</p><p>Elige uno de:</p><p>@ability @Compendium[drsc-es-compendio-foundry.abilities.yn4OvV9btdMMXOoF] @tier 6</p><p>@ability @Compendium[drsc-es-compendio-foundry.abilities.yn4OvV9btdMMXOoF] @tier 6</p>",
+        "markdown": ""
+      },
+      "video": {
+        "controls": true,
+        "volume": 0.5
+      },
+      "src": null,
+      "system": {},
+      "ownership": {
+        "default": -1
+      },
+      "flags": {},
+      "_key": "!journal.pages!ip5OSfn5S5BLO8sJ.9gZZMfcGhxA6OZoy"
+    }
+  ]
+}

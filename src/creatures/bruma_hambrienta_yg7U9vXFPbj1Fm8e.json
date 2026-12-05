@@ -1,0 +1,169 @@
+{
+  "name": "Bruma hambrienta",
+  "type": "npc",
+  "img": "modules/drsc-es-compendio-foundry/img/tokens/elemental_energy.webp",
+  "system": {
+    "version": 4,
+    "basic": {
+      "level": 4
+    },
+    "pools": {
+      "health": {
+        "value": 12,
+        "max": 12
+      }
+    },
+    "combat": {
+      "damage": 5,
+      "armor": 0
+    },
+    "description": "",
+    "notes": "<p>Las brumas hambrientas se encuentran en regiones donde las leyes fundamentales de la física se han erosionado o son débiles. Su nombre se debe a que aparecen como distorsiones de la vista, como zonas de neblina térmica, que brillan en el aire. Estas brumas incoloras avanzan rápidamente cuando detectan una presa, adquiriendo una tonalidad naranja-rojiza \"hambrienta\" al adherirse a los cuerpos de aquello de lo que intentan alimentarse a continuación.</p><p>Las víctimas alimentadas por una bruma hambrienta a veces alucinan y ven a un monstruo manifestado físicamente en lugar de un vapor informe.</p><p><strong>Motivación:</strong> Alimentación (carne)</p><p><strong>Entorno:</strong> Solo o en grupos de tres a cinco, normalmente en zonas de tensión espacio-temporal. Inmune a los efectos del vacío.</p><p><strong>Salud:</strong> 12</p><p><strong>Daño que inflige:</strong> 5 puntos</p><p><strong>Movimiento:</strong> Vuela una distancia inmediata cada ronda</p><p><strong>Ajustes:</strong> Nivel 5 para tareas de sigilo</p><p><strong>Combate:</strong> Una bruma hambrienta desmenuza la carne de todas las criaturas vivas dentro del alcance inmediato, infligiendo 5 puntos de daño. Como bruma insustancial, sólo los ataques que afectan a un área tienen una oportunidad de infligirles todo el daño; otros ataques con éxito sólo infligen 1 punto de daño, independientemente de la cantidad indicada. Si una bruma hambrienta se alimenta con éxito, gana 1 punto de Salud, aunque el aumento la sitúe por encima de su salud máxima. Si una bruma hambrienta queda reducida a cero de salud, queda un huevo liso del tamaño de un pulgar de material desconocido.</p><p><strong>Interacción:</strong> Una niebla hambrienta no habla ni parece tener lenguaje. Pero no está descerebrada; puede aprender de sus experiencias y encontrar soluciones creativas a los problemas.</p><p><strong>Uso:</strong> Después de que una estación de investigación en Mercurio sea abandonada por problemas no especificados, los recuperadores aparecen en busca de presas fáciles. Pero una extraña neblina parece cernirse sobre la estación.</p><p><strong>Botín:</strong> Las personas (o IA) interesadas en manifestaciones extrañas probablemente pagarían por los restos de una bruma hambrienta una cantidad igual a la categoría de precio caro.</p><blockquote><p><strong>Intromisión del DJ:</strong> El índice de Armadura del personaje se reduce en 1; al parecer, la bruma hambrienta puede comer algo más que carne.</p></blockquote>",
+    "settings": {
+      "general": {
+        "initiativeBonus": 0,
+        "hideArchive": false
+      },
+      "equipment": {
+        "ammo": {
+          "active": false
+        },
+        "attacks": {
+          "active": false
+        },
+        "armor": {
+          "active": false
+        },
+        "cyphers": {
+          "active": false,
+          "label": ""
+        },
+        "artifacts": {
+          "active": false,
+          "label": ""
+        },
+        "oddities": {
+          "active": false,
+          "label": ""
+        },
+        "materials": {
+          "active": false,
+          "label": ""
+        }
+      }
+    }
+  },
+  "prototypeToken": {
+    "name": "Bruma hambrienta",
+    "displayName": 50,
+    "actorLink": false,
+    "texture": {
+      "src": "modules/drsc-es-compendio-foundry/img/tokens/elemental_energy.webp",
+      "scaleX": 1,
+      "scaleY": 1,
+      "offsetX": 0,
+      "offsetY": 0,
+      "rotation": 0,
+      "tint": "#ffffff",
+      "anchorX": 0.5,
+      "anchorY": 0.5,
+      "fit": "contain",
+      "alphaThreshold": 0.75
+    },
+    "width": 1,
+    "height": 1,
+    "lockRotation": false,
+    "rotation": 0,
+    "alpha": 1,
+    "disposition": -1,
+    "displayBars": 20,
+    "bar1": {
+      "attribute": "pools.health"
+    },
+    "bar2": {
+      "attribute": "basic.level"
+    },
+    "light": {
+      "alpha": 0.5,
+      "angle": 360,
+      "bright": 0,
+      "color": null,
+      "coloration": 1,
+      "dim": 0,
+      "attenuation": 0.5,
+      "luminosity": 0.5,
+      "saturation": 0,
+      "contrast": 0,
+      "shadows": 0,
+      "animation": {
+        "type": null,
+        "speed": 5,
+        "intensity": 5,
+        "reverse": false
+      },
+      "darkness": {
+        "min": 0,
+        "max": 1
+      },
+      "negative": false,
+      "priority": 0
+    },
+    "sight": {
+      "enabled": false,
+      "range": 0,
+      "angle": 360,
+      "visionMode": "basic",
+      "color": null,
+      "attenuation": 0.1,
+      "brightness": 0,
+      "saturation": 0,
+      "contrast": 0
+    },
+    "detectionModes": [],
+    "flags": {},
+    "randomImg": false,
+    "appendNumber": false,
+    "prependAdjective": false,
+    "hexagonalShape": 0,
+    "occludable": {
+      "radius": 0
+    },
+    "ring": {
+      "enabled": false,
+      "colors": {
+        "ring": null,
+        "background": null
+      },
+      "effects": 1,
+      "subject": {
+        "scale": 1,
+        "texture": null
+      }
+    }
+  },
+  "items": [],
+  "effects": [],
+  "ownership": {
+    "default": 0,
+    "yThCrv1jSfPXOC2U": 3
+  },
+  "flags": {
+    "core": {
+      "sourceId": "Actor.pRN9Ar3Gzxiiima0"
+    }
+  },
+  "_stats": {
+    "systemId": "cyphersystem",
+    "systemVersion": "2.11.1",
+    "coreVersion": "12.331",
+    "createdTime": 1676451358729,
+    "modifiedTime": 1744887696014,
+    "lastModifiedBy": "8a7UeBuE2Te4Qbf0",
+    "compendiumSource": "Actor.pRN9Ar3Gzxiiima0",
+    "duplicateSource": null
+  },
+  "folder": null,
+  "sort": 16800000,
+  "_id": "yg7U9vXFPbj1Fm8e",
+  "_key": "!actors!yg7U9vXFPbj1Fm8e"
+}

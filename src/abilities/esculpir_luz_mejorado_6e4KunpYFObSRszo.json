@@ -1,0 +1,63 @@
+{
+  "_id": "6e4KunpYFObSRszo",
+  "name": "Esculpir luz mejorado",
+  "type": "ability",
+  "img": "systems/cyphersystem/icons/items/ability.svg",
+  "effects": [],
+  "folder": null,
+  "sort": 0,
+  "flags": {
+    "core": {
+      "sourceId": "Compendium.drsc-es-compendio-foundry.abilities.6e4KunpYFObSRszo"
+    }
+  },
+  "system": {
+    "version": 2,
+    "description": "<p>Creas un objeto de luz sólida con cualquier forma que puedas imaginar y cuya base pueda caber en un cubo de 3 m [10 pies]. El objeto aparece en un área adyacente a ti o flotando libremente en el espacio hasta una larga distancia, y el objeto dura unos días. El objeto es tosco y no puede tener partes móviles, por lo que puedes hacer un segmento de pared, un bloque, una caja, escaleras, etc. El objeto esculpido tiene la masa aproximada del objeto real y es de nivel 6. Si aplicas Esfuerzo para aumentar el tamaño del objeto, cada nivel aplicado aumenta el tamaño en un cubo adicional de 3 m [10 pies]. Acción.</p>",
+    "archived": false,
+    "favorite": false,
+    "settings": {
+      "rollButton": {
+        "pool": "Pool",
+        "skill": "Practiced",
+        "assets": "0",
+        "effort1": "0",
+        "effort2": "0",
+        "effort3": "0",
+        "stepModifier": "eased",
+        "additionalSteps": 0,
+        "additionalCost": 0,
+        "damage": 0,
+        "damagePerLOE": 3,
+        "teen": "",
+        "bonus": 0,
+        "macroUuid": "",
+        "macroExecuteAsGM": false
+      },
+      "general": {
+        "sorting": "Ability",
+        "spellTier": "low",
+        "unmaskedForm": "Mask"
+      }
+    },
+    "basic": {
+      "cost": "7+",
+      "pool": "Intellect"
+    }
+  },
+  "ownership": {
+    "default": 0,
+    "k2TkElLx959B0lm5": 3
+  },
+  "_stats": {
+    "systemId": "cyphersystem",
+    "systemVersion": "2.10.3",
+    "coreVersion": "12.328",
+    "createdTime": null,
+    "modifiedTime": 1698392012978,
+    "lastModifiedBy": "8a7UeBuE2Te4Qbf0",
+    "compendiumSource": "Compendium.drsc-es-compendio-foundry.abilities.6e4KunpYFObSRszo",
+    "duplicateSource": null
+  },
+  "_key": "!items!6e4KunpYFObSRszo"
+}

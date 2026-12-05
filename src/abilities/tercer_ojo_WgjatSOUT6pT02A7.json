@@ -1,0 +1,63 @@
+{
+  "_id": "WgjatSOUT6pT02A7",
+  "name": "Tercer ojo",
+  "type": "ability",
+  "img": "systems/cyphersystem/icons/items/ability.svg",
+  "effects": [],
+  "folder": null,
+  "sort": 0,
+  "flags": {
+    "core": {
+      "sourceId": "Compendium.drsc-es-compendio-foundry.abilities.WgjatSOUT6pT02A7"
+    }
+  },
+  "system": {
+    "version": 2,
+    "description": "<p>Visualizas un lugar a corto alcance y lanzas tu mente a ese lugar, creando un sensor inmóvil e invisible durante un minuto o hasta que decidas terminar esta capacidad. Mientras usas tu tercer ojo, ves a través de tu sensor en lugar de tus ojos usando tus habilidades visuales normales. Puedes percibir el área alrededor de tu cuerpo usando tus otros sentidos de forma normal. Acción.</p>",
+    "archived": false,
+    "favorite": false,
+    "settings": {
+      "rollButton": {
+        "pool": "Pool",
+        "skill": "Practiced",
+        "assets": 0,
+        "effort1": 0,
+        "effort2": 0,
+        "effort3": 0,
+        "stepModifier": "eased",
+        "additionalSteps": 0,
+        "additionalCost": 0,
+        "damage": 0,
+        "damagePerLOE": 3,
+        "teen": "",
+        "bonus": 0,
+        "macroUuid": "",
+        "macroExecuteAsGM": false
+      },
+      "general": {
+        "sorting": "Ability",
+        "spellTier": "low",
+        "unmaskedForm": "Mask"
+      }
+    },
+    "basic": {
+      "cost": "1",
+      "pool": "Intellect"
+    }
+  },
+  "ownership": {
+    "default": 0,
+    "k2TkElLx959B0lm5": 3
+  },
+  "_stats": {
+    "systemId": "cyphersystem",
+    "systemVersion": "2.0.0-a1",
+    "coreVersion": "12.328",
+    "createdTime": null,
+    "modifiedTime": 1664959725358,
+    "lastModifiedBy": "rLeavHPrdkq6xjNt",
+    "compendiumSource": "Compendium.drsc-es-compendio-foundry.abilities.WgjatSOUT6pT02A7",
+    "duplicateSource": null
+  },
+  "_key": "!items!WgjatSOUT6pT02A7"
+}

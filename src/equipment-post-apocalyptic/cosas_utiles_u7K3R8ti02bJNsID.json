@@ -1,0 +1,23 @@
+{
+  "name": "Cosas útiles",
+  "sorting": "a",
+  "folder": null,
+  "type": "Item",
+  "_id": "u7K3R8ti02bJNsID",
+  "description": "",
+  "sort": 0,
+  "color": null,
+  "flags": {},
+  "_stats": {
+    "compendiumSource": null,
+    "duplicateSource": null,
+    "coreVersion": "12.330",
+    "systemId": "cyphersystem",
+    "systemVersion": "3.0.0",
+    "createdTime": 1723542081931,
+    "modifiedTime": 1723542081931,
+    "lastModifiedBy": "8a7UeBuE2Te4Qbf0"
+  },
+  "_key": "!folders!u7K3R8ti02bJNsID",
+  "img": null
+}

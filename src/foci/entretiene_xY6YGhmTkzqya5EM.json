@@ -1,0 +1,41 @@
+{
+  "name": "Entretiene",
+  "_id": "xY6YGhmTkzqya5EM",
+  "folder": null,
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {},
+  "categories": [],
+  "_key": "!journal!xY6YGhmTkzqya5EM",
+  "pages": [
+    {
+      "name": "Entretiene",
+      "type": "text",
+      "_id": "myFvRsjdqit6g1Ek",
+      "sort": 0,
+      "title": {
+        "show": true,
+        "level": 1
+      },
+      "image": {},
+      "text": {
+        "format": 1,
+        "content": "<p>@focus</p><p>@UUID[Compendium.drsc-es-compendio-foundry.cypher-journals.JournalEntry.HU5p27cbP2MeMvJY.JournalEntryPage.AwJ6BLvOV7UI1zfW]{Entretiene}</p><p>Tu actúas, sobre todo, en beneficio de los demás.</p><p>@ability @Compendium[drsc-es-compendio-foundry.abilities.rfsCCpxcsjc8hr60] @tier 1</p><p>@ability @Compendium[drsc-es-compendio-foundry.abilities.DLxDL49VjUEMAjxZ] @tier 2</p><p>Elige uno de:</p><p>@ability @Compendium[drsc-es-compendio-foundry.abilities.eEGFknWQZUBNXn99] @tier 3</p><p>@ability @Compendium[drsc-es-compendio-foundry.abilities.4necR0YTsaij4ojD] @tier 3</p><p>@ability @Compendium[drsc-es-compendio-foundry.abilities.CLObcsu2DKKKhzyK] @tier 4</p><p>@ability @Compendium[drsc-es-compendio-foundry.abilities.Eez3uExkDA20XJg3] @tier 5</p><p>Elige uno de:</p><p>@ability @Compendium[drsc-es-compendio-foundry.abilities.kZ3LhhYZKrcnBplY] @tier 6</p><p>@ability @Compendium[drsc-es-compendio-foundry.abilities.xRIDlrBzTXVYC5rh] @tier 6</p>",
+        "markdown": ""
+      },
+      "video": {
+        "controls": true,
+        "volume": 0.5
+      },
+      "src": null,
+      "system": {},
+      "ownership": {
+        "default": -1
+      },
+      "flags": {},
+      "_key": "!journal.pages!xY6YGhmTkzqya5EM.myFvRsjdqit6g1Ek"
+    }
+  ]
+}

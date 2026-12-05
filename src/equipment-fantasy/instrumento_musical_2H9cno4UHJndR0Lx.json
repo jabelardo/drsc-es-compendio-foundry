@@ -1,0 +1,44 @@
+{
+  "name": "Instrumento musical",
+  "type": "equipment",
+  "img": "systems/cyphersystem/icons/items/equipment.svg",
+  "system": {
+    "version": 2,
+    "description": "",
+    "archived": false,
+    "favorite": false,
+    "basic": {
+      "level": null,
+      "quantity": 1
+    },
+    "settings": {
+      "general": {
+        "sorting": "Equipment"
+      }
+    }
+  },
+  "effects": [],
+  "ownership": {
+    "default": 0,
+    "yThCrv1jSfPXOC2U": 3
+  },
+  "flags": {
+    "core": {
+      "sourceId": "Item.eYOgY2SBWSrTZtSE"
+    }
+  },
+  "_stats": {
+    "systemId": "cyphersystem",
+    "systemVersion": "2.3.0",
+    "coreVersion": "12.328",
+    "createdTime": 1676110538802,
+    "modifiedTime": 1676110551584,
+    "lastModifiedBy": "yThCrv1jSfPXOC2U",
+    "compendiumSource": "Item.eYOgY2SBWSrTZtSE",
+    "duplicateSource": null
+  },
+  "folder": null,
+  "sort": 0,
+  "_id": "2H9cno4UHJndR0Lx",
+  "_key": "!items!2H9cno4UHJndR0Lx"
+}

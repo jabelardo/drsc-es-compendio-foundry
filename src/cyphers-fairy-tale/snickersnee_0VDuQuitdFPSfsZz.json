@@ -1,0 +1,44 @@
+{
+  "name": "Snickersnee",
+  "type": "cypher",
+  "img": "systems/cyphersystem/icons/items/cypher.svg",
+  "system": {
+    "version": 2,
+    "description": "<p><strong>Nivel:</strong> 1d6 + 4</p><p><strong>Aspecto:</strong> Pequeña joya, talismán o abalorio</p><p><strong>Efecto:</strong> Cuando se une a un arma, hace que crezca de dos a cinco veces su tamaño normal. El arma inflige +2 puntos de daño adicionales, pero por lo demás puede usarse como si fuera un arma de su tamaño original.</p>",
+    "archived": false,
+    "favorite": false,
+    "basic": {
+      "level": "1d6+4",
+      "type": [
+        2,
+        1
+      ],
+      "identified": true
+    },
+    "settings": {
+      "general": {
+        "nameUnidentified": ""
+      }
+    }
+  },
+  "effects": [],
+  "flags": {},
+  "_stats": {
+    "systemId": "cyphersystem",
+    "systemVersion": "3.0.0",
+    "coreVersion": "12.330",
+    "createdTime": 1685280437100,
+    "modifiedTime": 1723474150475,
+    "lastModifiedBy": "8a7UeBuE2Te4Qbf0",
+    "compendiumSource": null,
+    "duplicateSource": null
+  },
+  "_id": "0VDuQuitdFPSfsZz",
+  "folder": null,
+  "sort": 0,
+  "ownership": {
+    "default": 0,
+    "yThCrv1jSfPXOC2U": 3
+  },
+  "_key": "!items!0VDuQuitdFPSfsZz"
+}

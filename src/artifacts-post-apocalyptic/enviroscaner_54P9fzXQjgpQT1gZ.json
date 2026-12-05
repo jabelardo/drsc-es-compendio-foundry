@@ -1,0 +1,56 @@
+{
+  "name": "Enviroscáner",
+  "type": "artifact",
+  "img": "systems/cyphersystem/icons/items/artifact.svg",
+  "effects": [],
+  "folder": "gntQbrBVqkOzpLNt",
+  "sort": 1100000,
+  "flags": {},
+  "_id": "54P9fzXQjgpQT1gZ",
+  "system": {
+    "version": 2,
+    "description": "<p><strong>Nivel:</strong> 1d6</p><p><strong>Aspecto:</strong> Tableta de ordenador montada en el antebrazo</p><p><strong>Efecto:</strong> Este dispositivo multifunción puede recibir transmisiones de radio, cartografiar automáticamente los lugares que el usuario ha visitado, reproducir diversas formas de medios de comunicación, mantener registros de voz y escritos, y proporcionar un recurso para cualquier tarea relacionada con la interfaz con otros sistemas informáticos o máquinas. Además, el usuario puede escanear materiales específicos, rastros tóxicos y formas de vida a corto alcance.</p><p><strong>Agotamiento:</strong> 1 en 1d10 (comprobación por uso de la función de exploración)</p>",
+    "archived": false,
+    "favorite": false,
+    "basic": {
+      "level": "1d6",
+      "depletion": "1 en [[/r 1d10]]",
+      "identified": true
+    },
+    "settings": {
+      "general": {
+        "nameUnidentified": ""
+      }
+    },
+    "rollButton": {
+      "pool": "Pool",
+      "skill": "Practiced",
+      "assets": 0,
+      "effort1": 0,
+      "effort2": 0,
+      "effort3": 0,
+      "stepModifier": "eased",
+      "additionalSteps": 0,
+      "additionalCost": 0,
+      "damage": 0,
+      "damagePerLOE": 3,
+      "teen": "",
+      "bonus": 0
+    }
+  },
+  "ownership": {
+    "default": 0,
+    "k2TkElLx959B0lm5": 3
+  },
+  "_stats": {
+    "systemId": "cyphersystem",
+    "systemVersion": "2.0.0-a1",
+    "coreVersion": "12.331",
+    "createdTime": null,
+    "modifiedTime": 1725177691463,
+    "lastModifiedBy": "8a7UeBuE2Te4Qbf0",
+    "compendiumSource": null,
+    "duplicateSource": null
+  },
+  "_key": "!items!54P9fzXQjgpQT1gZ"
+}

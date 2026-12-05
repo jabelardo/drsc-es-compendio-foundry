@@ -1,0 +1,47 @@
+{
+  "name": "Armadura ligera",
+  "type": "armor",
+  "img": "systems/cyphersystem/icons/items/armor.svg",
+  "system": {
+    "version": 2,
+    "description": "",
+    "archived": false,
+    "favorite": false,
+    "basic": {
+      "type": "light armor",
+      "rating": 1,
+      "cost": 1,
+      "notes": ""
+    },
+    "settings": {
+      "general": {
+        "unmaskedForm": "Mask"
+      }
+    },
+    "active": true
+  },
+  "effects": [],
+  "ownership": {
+    "default": 0,
+    "rLeavHPrdkq6xjNt": 3
+  },
+  "flags": {
+    "core": {
+      "sourceId": "Item.oi9qycdROx8TumcK"
+    }
+  },
+  "_stats": {
+    "systemId": "cyphersystem",
+    "systemVersion": "3.0.0",
+    "coreVersion": "12.330",
+    "createdTime": 1667122137451,
+    "modifiedTime": 1723554103341,
+    "lastModifiedBy": "8a7UeBuE2Te4Qbf0",
+    "compendiumSource": "Item.oi9qycdROx8TumcK",
+    "duplicateSource": null
+  },
+  "folder": "2xO5uflxArLRGH3s",
+  "sort": 200000,
+  "_id": "Hv5mU9dKhfQJA76Q",
+  "_key": "!items!Hv5mU9dKhfQJA76Q"
+}

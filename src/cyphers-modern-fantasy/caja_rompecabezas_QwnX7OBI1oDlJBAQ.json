@@ -1,0 +1,45 @@
+{
+  "type": "cypher",
+  "name": "Caja rompecabezas",
+  "img": "systems/cyphersystem/icons/items/cypher.svg",
+  "system": {
+    "version": 2,
+    "description": "<p><strong>Nivel:</strong> 1d6 + 2</p><p><strong>Aspecto:</strong> Pieza de construcción, mechero de tapa, guardapelo</p><p><strong>Efecto:</strong> Permite al usuario meter a una criatura (hasta el nivel del Cypher) dentro de un objeto que toque con el Cypher. La criatura se encoge para caber dentro del objeto. Mientras está dentro, la criatura está en estasis y no puede realizar ninguna acción. No puede sufrir ningún daño y no experimenta el paso del tiempo. La criatura se queda dentro para siempre, a menos que la libere la magia o que el usuario decida dejarla salir.</p>",
+    "archived": false,
+    "favorite": false,
+    "basic": {
+      "level": "1d6 + 2",
+      "type": [
+        2,
+        1
+      ],
+      "identified": true
+    },
+    "settings": {
+      "general": {
+        "nameUnidentified": ""
+      }
+    }
+  },
+  "effects": [],
+  "folder": null,
+  "flags": {},
+  "_stats": {
+    "compendiumSource": null,
+    "duplicateSource": null,
+    "coreVersion": "12.331",
+    "systemId": "cyphersystem",
+    "systemVersion": "3.1.1",
+    "createdTime": 1728664733345,
+    "modifiedTime": 1728665577505,
+    "lastModifiedBy": "8a7UeBuE2Te4Qbf0"
+  },
+  "_id": "QwnX7OBI1oDlJBAQ",
+  "sort": 2000000,
+  "ownership": {
+    "default": 0,
+    "Y5l4os2gH4UB8COB": 3,
+    "8a7UeBuE2Te4Qbf0": 3
+  },
+  "_key": "!items!QwnX7OBI1oDlJBAQ"
+}

@@ -1,0 +1,353 @@
+{
+  "name": "Vínculos de trasfondo del Explorador",
+  "img": "icons/svg/d20-grey.svg",
+  "description": "",
+  "results": [
+    {
+      "type": "text",
+      "weight": 1,
+      "range": [
+        1,
+        1
+      ],
+      "drawn": false,
+      "documentCollection": "",
+      "_id": "tummYWMDMUeSsdCy",
+      "text": "Fuiste un atleta estrella en el instituto. Todavía estás en gran forma, pero esos fueron los días de gloria, hombre.",
+      "img": "icons/svg/d20-black.svg",
+      "documentId": null,
+      "flags": {},
+      "_key": "!tables.results!EPY1EXnGWOBK9kO1.tummYWMDMUeSsdCy"
+    },
+    {
+      "type": "text",
+      "weight": 1,
+      "range": [
+        2,
+        2
+      ],
+      "drawn": false,
+      "documentCollection": "",
+      "_id": "sCGyx0svGcQfgwlf",
+      "text": "Tu hermano es el cantante principal de una banda muy popular.",
+      "img": "icons/svg/d20-black.svg",
+      "documentId": null,
+      "flags": {},
+      "_key": "!tables.results!EPY1EXnGWOBK9kO1.sCGyx0svGcQfgwlf"
+    },
+    {
+      "type": "text",
+      "weight": 1,
+      "range": [
+        3,
+        3
+      ],
+      "drawn": false,
+      "documentCollection": "",
+      "_id": "oxow02NmuwQTJOqj",
+      "text": "Has hecho varios descubrimientos en tus exploraciones, pero no todas las oportunidades de sacar provecho de ellos han dado resultado.",
+      "img": "icons/svg/d20-black.svg",
+      "documentId": null,
+      "flags": {},
+      "_key": "!tables.results!EPY1EXnGWOBK9kO1.oxow02NmuwQTJOqj"
+    },
+    {
+      "type": "text",
+      "weight": 1,
+      "range": [
+        4,
+        4
+      ],
+      "drawn": false,
+      "documentCollection": "",
+      "_id": "RdrsuwCRqjkTLMhv",
+      "text": "Fuiste policía, pero lo dejaste tras encontrarte con la corrupción en la fuerza.",
+      "img": "icons/svg/d20-black.svg",
+      "documentId": null,
+      "flags": {},
+      "_key": "!tables.results!EPY1EXnGWOBK9kO1.RdrsuwCRqjkTLMhv"
+    },
+    {
+      "type": "text",
+      "weight": 1,
+      "range": [
+        5,
+        5
+      ],
+      "drawn": false,
+      "documentCollection": "",
+      "_id": "SsQlsREuhRpkGwyU",
+      "text": "Tus padres eran misioneros, así que pasaste gran parte de tu juventud viajando a lugares exóticos.",
+      "img": "icons/svg/d20-black.svg",
+      "documentId": null,
+      "flags": {},
+      "_key": "!tables.results!EPY1EXnGWOBK9kO1.SsQlsREuhRpkGwyU"
+    },
+    {
+      "type": "text",
+      "weight": 1,
+      "range": [
+        6,
+        6
+      ],
+      "drawn": false,
+      "documentCollection": "",
+      "_id": "srjGIdXH1hTuJckJ",
+      "text": "Serviste con honor en el ejército.",
+      "img": "icons/svg/d20-black.svg",
+      "documentId": null,
+      "flags": {},
+      "_key": "!tables.results!EPY1EXnGWOBK9kO1.srjGIdXH1hTuJckJ"
+    },
+    {
+      "type": "text",
+      "weight": 1,
+      "range": [
+        7,
+        7
+      ],
+      "drawn": false,
+      "documentCollection": "",
+      "_id": "oh0Tpixiy4RiLqk1",
+      "text": "Recibiste ayuda de una organización secreta, que pagó tus estudios. Ahora parece que quieren mucho más de ti.",
+      "img": "icons/svg/d20-black.svg",
+      "documentId": null,
+      "flags": {},
+      "_key": "!tables.results!EPY1EXnGWOBK9kO1.oh0Tpixiy4RiLqk1"
+    },
+    {
+      "type": "text",
+      "weight": 1,
+      "range": [
+        8,
+        8
+      ],
+      "drawn": false,
+      "documentCollection": "",
+      "_id": "oGw2TjDUc70b9Lal",
+      "text": "Fuiste a una prestigiosa universidad con una beca deportiva, pero destacabas tanto en clase como en el campo.",
+      "img": "icons/svg/d20-black.svg",
+      "documentId": null,
+      "flags": {},
+      "_key": "!tables.results!EPY1EXnGWOBK9kO1.oGw2TjDUc70b9Lal"
+    },
+    {
+      "type": "text",
+      "weight": 1,
+      "range": [
+        9,
+        9
+      ],
+      "drawn": false,
+      "documentCollection": "",
+      "_id": "CLYTOMMRH0Ke2Ezy",
+      "text": "Tu mejor amigo de la juventud es ahora un influyente miembro del gobierno.",
+      "img": "icons/svg/d20-black.svg",
+      "documentId": null,
+      "flags": {},
+      "_key": "!tables.results!EPY1EXnGWOBK9kO1.CLYTOMMRH0Ke2Ezy"
+    },
+    {
+      "type": "text",
+      "weight": 1,
+      "range": [
+        10,
+        10
+      ],
+      "drawn": false,
+      "documentCollection": "",
+      "_id": "CeuUOkKUJEhU0KsP",
+      "text": "Antes eras profesor. Tus alumnos te recuerdan con cariño.",
+      "img": "icons/svg/d20-black.svg",
+      "documentId": null,
+      "flags": {},
+      "_key": "!tables.results!EPY1EXnGWOBK9kO1.CeuUOkKUJEhU0KsP"
+    },
+    {
+      "type": "text",
+      "weight": 1,
+      "range": [
+        11,
+        11
+      ],
+      "drawn": false,
+      "documentCollection": "",
+      "_id": "IFarO7ip1s9BAhc1",
+      "text": "Trabajaste como delincuente de poca monta hasta que te atraparon y cumpliste un tiempo en la cárcel, tras lo cual intentaste enderezarte.",
+      "img": "icons/svg/d20-black.svg",
+      "documentId": null,
+      "flags": {},
+      "_key": "!tables.results!EPY1EXnGWOBK9kO1.IFarO7ip1s9BAhc1"
+    },
+    {
+      "type": "text",
+      "weight": 1,
+      "range": [
+        12,
+        12
+      ],
+      "drawn": false,
+      "documentCollection": "",
+      "_id": "Xrq0pVwafX4Wuwyz",
+      "text": "Tu mayor descubrimiento hasta la fecha fue robado por tu archirrival.",
+      "img": "icons/svg/d20-black.svg",
+      "documentId": null,
+      "flags": {},
+      "_key": "!tables.results!EPY1EXnGWOBK9kO1.Xrq0pVwafX4Wuwyz"
+    },
+    {
+      "type": "text",
+      "weight": 1,
+      "range": [
+        13,
+        13
+      ],
+      "drawn": false,
+      "documentCollection": "",
+      "_id": "EIc8wMbst66S2XEw",
+      "text": "Perteneces a una organización exclusiva de Exploradores cuya existencia no es ampliamente conocida.",
+      "img": "icons/svg/d20-black.svg",
+      "documentId": null,
+      "flags": {},
+      "_key": "!tables.results!EPY1EXnGWOBK9kO1.EIc8wMbst66S2XEw"
+    },
+    {
+      "type": "text",
+      "weight": 1,
+      "range": [
+        14,
+        14
+      ],
+      "drawn": false,
+      "documentCollection": "",
+      "_id": "QBn2HMSONFW69Uw9",
+      "text": "Fuiste secuestrado de pequeño en circunstancias misteriosas, aunque fuiste rescatado sano y salvo. El caso sigue teniendo cierta notoriedad.",
+      "img": "icons/svg/d20-black.svg",
+      "documentId": null,
+      "flags": {},
+      "_key": "!tables.results!EPY1EXnGWOBK9kO1.QBn2HMSONFW69Uw9"
+    },
+    {
+      "type": "text",
+      "weight": 1,
+      "range": [
+        15,
+        15
+      ],
+      "drawn": false,
+      "documentCollection": "",
+      "_id": "YKULXbzWhMM14Cnk",
+      "text": "Cuando eras joven, eras adicto a los narcóticos, y ahora eres un adicto en recuperación.",
+      "img": "icons/svg/d20-black.svg",
+      "documentId": null,
+      "flags": {},
+      "_key": "!tables.results!EPY1EXnGWOBK9kO1.YKULXbzWhMM14Cnk"
+    },
+    {
+      "type": "text",
+      "weight": 1,
+      "range": [
+        16,
+        16
+      ],
+      "drawn": false,
+      "documentCollection": "",
+      "_id": "AwuZvpnX760jXQU9",
+      "text": "Mientras explorabas un lugar remoto, viste algo extraño que nunca has podido explicar.",
+      "img": "icons/svg/d20-black.svg",
+      "documentId": null,
+      "flags": {},
+      "_key": "!tables.results!EPY1EXnGWOBK9kO1.AwuZvpnX760jXQU9"
+    },
+    {
+      "type": "text",
+      "weight": 1,
+      "range": [
+        17,
+        17
+      ],
+      "drawn": false,
+      "documentCollection": "",
+      "_id": "iuj4g94XcnLANrhz",
+      "text": "Tienes un pequeño bar o restaurante.",
+      "img": "icons/svg/d20-black.svg",
+      "documentId": null,
+      "flags": {},
+      "_key": "!tables.results!EPY1EXnGWOBK9kO1.iuj4g94XcnLANrhz"
+    },
+    {
+      "type": "text",
+      "weight": 1,
+      "range": [
+        18,
+        18
+      ],
+      "drawn": false,
+      "documentCollection": "",
+      "_id": "wb32dKM31G4Tbug1",
+      "text": "Publicaste un libro sobre algunas de tus hazañas y descubrimientos, el cual ha logrado cierta notoriedad.",
+      "img": "icons/svg/d20-black.svg",
+      "documentId": null,
+      "flags": {},
+      "_key": "!tables.results!EPY1EXnGWOBK9kO1.wb32dKM31G4Tbug1"
+    },
+    {
+      "type": "text",
+      "weight": 1,
+      "range": [
+        19,
+        19
+      ],
+      "drawn": false,
+      "documentCollection": "",
+      "_id": "7iHIUZi8rqzBK0Ps",
+      "text": "Tu hermana tiene una tienda y te hace grandes descuentos.",
+      "img": "icons/svg/d20-black.svg",
+      "documentId": null,
+      "flags": {},
+      "_key": "!tables.results!EPY1EXnGWOBK9kO1.7iHIUZi8rqzBK0Ps"
+    },
+    {
+      "type": "text",
+      "weight": 1,
+      "range": [
+        20,
+        20
+      ],
+      "drawn": false,
+      "documentCollection": "",
+      "_id": "vCcJIEH61aKmNsjq",
+      "text": "Tu padre es un oficial de alto rango en el ejército con muchas conexiones.",
+      "img": "icons/svg/d20-black.svg",
+      "documentId": null,
+      "flags": {},
+      "_key": "!tables.results!EPY1EXnGWOBK9kO1.vCcJIEH61aKmNsjq"
+    }
+  ],
+  "formula": "1d20",
+  "replacement": true,
+  "displayRoll": true,
+  "ownership": {
+    "default": 0,
+    "rLeavHPrdkq6xjNt": 3
+  },
+  "flags": {
+    "core": {
+      "sourceId": "RollTable.wvjP8mz2v7K5UyRn"
+    }
+  },
+  "_stats": {
+    "systemId": "cyphersystem",
+    "systemVersion": "2.6.2",
+    "coreVersion": "12.328",
+    "createdTime": 1666783290329,
+    "modifiedTime": 1685560146786,
+    "lastModifiedBy": "7luxagQiisUFvSQn",
+    "compendiumSource": "RollTable.wvjP8mz2v7K5UyRn",
+    "duplicateSource": null
+  },
+  "folder": "msIaT39hNVlursoR",
+  "sort": 200000,
+  "_id": "EPY1EXnGWOBK9kO1",
+  "_key": "!tables!EPY1EXnGWOBK9kO1"
+}

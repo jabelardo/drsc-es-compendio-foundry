@@ -1,0 +1,63 @@
+{
+  "_id": "DLxDL49VjUEMAjxZ",
+  "name": "Inspirar alivio",
+  "type": "ability",
+  "img": "systems/cyphersystem/icons/items/ability.svg",
+  "effects": [],
+  "folder": null,
+  "sort": 0,
+  "flags": {
+    "core": {
+      "sourceId": "Compendium.drsc-es-compendio-foundry.abilities.DLxDL49VjUEMAjxZ"
+    }
+  },
+  "system": {
+    "version": 2,
+    "description": "<p>A través de historias, canciones, arte u otras formas de entretenimiento, inspiras a tus amigos. Después de pasar 24 horas contigo, una vez al día cada uno de tus amigos puede aliviar una tarea. Este beneficio es continuo mientras permanezcas en la compañía del amigo. Termina si te vas, pero se reanuda si regresas en las siguientes 24 horas. Si dejas la compañía del amigo durante más de 24 horas, deben pasar otras 24 horas juntos para reactivar el beneficio. Capacitador.</p><blockquote><p><strong>Nota del editor:</strong> @UUID[Compendium.drsc-es-compendio-foundry.abilities.Item.DLxDL49VjUEMAjxZ]{Inspirar alivio} sustituye a la capacidad Inspiration del reglamento del Sistema Cypher de 2015. No la confundas con la capacidad @UUID[Compendium.drsc-es-compendio-foundry.abilities.Item.oilgQ4oM02Pa0eNp]{Inspiración} del CSRD.</p></blockquote>",
+    "archived": false,
+    "favorite": false,
+    "settings": {
+      "rollButton": {
+        "pool": "Pool",
+        "skill": "Practiced",
+        "assets": 0,
+        "effort1": 0,
+        "effort2": 0,
+        "effort3": 0,
+        "stepModifier": "eased",
+        "additionalSteps": 0,
+        "additionalCost": 0,
+        "damage": 0,
+        "damagePerLOE": 3,
+        "teen": "",
+        "bonus": 0,
+        "macroUuid": "",
+        "macroExecuteAsGM": false
+      },
+      "general": {
+        "sorting": "Ability",
+        "spellTier": "low",
+        "unmaskedForm": "Mask"
+      }
+    },
+    "basic": {
+      "cost": "0",
+      "pool": "Pool"
+    }
+  },
+  "ownership": {
+    "default": 0,
+    "k2TkElLx959B0lm5": 3
+  },
+  "_stats": {
+    "systemId": "cyphersystem",
+    "systemVersion": "2.0.0-a1",
+    "coreVersion": "12.328",
+    "createdTime": null,
+    "modifiedTime": 1664959720336,
+    "lastModifiedBy": "rLeavHPrdkq6xjNt",
+    "compendiumSource": "Compendium.drsc-es-compendio-foundry.abilities.DLxDL49VjUEMAjxZ",
+    "duplicateSource": null
+  },
+  "_key": "!items!DLxDL49VjUEMAjxZ"
+}

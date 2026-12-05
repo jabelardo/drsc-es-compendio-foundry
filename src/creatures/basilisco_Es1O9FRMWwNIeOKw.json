@@ -1,0 +1,169 @@
+{
+  "name": "Basilisco",
+  "type": "npc",
+  "img": "modules/drsc-es-compendio-foundry/img/tokens/magical-beast.webp",
+  "system": {
+    "version": 4,
+    "basic": {
+      "level": 5
+    },
+    "pools": {
+      "health": {
+        "value": 15,
+        "max": 15
+      }
+    },
+    "combat": {
+      "damage": 5,
+      "armor": 1
+    },
+    "description": "",
+    "notes": "<p>Un basilisco es una especie de serpiente mágica que se parece a una cobra, tiene una serie de escamas en la cabeza a modo de corona y se arrastra erguida en lugar de deslizarse sobre el vientre. Se alimenta de serpientes y otras criaturas más pequeñas que ella y utiliza su aura venenosa para debilitar y matar a sus presas. Se sabe que emite un gruñido inquietante en lugar del típico silbido de serpiente. Un basilisco adulto mide entre 3 y 5,5 m [10 a 18 pies] de largo.</p><p><strong>Motivación:</strong> Alimentación</p><p><strong>Entorno:</strong> Bosques y llanuras</p><p><strong>Salud:</strong> 15</p><p><strong>Daño que inflige:</strong> 5 puntos</p><p><strong>Armadura:</strong> 1</p><p><strong>Movimiento:</strong> Corto</p><p><strong>Ajustes:</strong> Nivel 6 para percepción y sigilo</p><p><strong>Combate:</strong> Un basilisco muerde como una serpiente, infligiendo 5 puntos de daño e inyectando un veneno que hace descender al objetivo un grado en el registro de daño si falla una tirada de Defensa por Vigor.</p><p>El basilisco puede escupir su veneno a corto alcance, infligiendo 1 punto de daño y haciendo descender al objetivo un grado en el registro de daño si falla una tirada de Defensa por Vigor.</p><p>El veneno del basilisco afecta a su respiración y, en su turno, todo lo que se encuentre a su alcance inmediato debe realizar una tirada de Defensa por Vigor o recibir 1 punto de daño por veneno. Debido a esta constante nube invisible de veneno, la guarida de un basilisco está rodeada por un área apestosa de vegetación muerta, tierra marchita y piedra desnuda.</p><p>El veneno del basilisco es tan potente que incluso las criaturas inmunes al veneno pueden resultar dañadas por él, recibiendo 5 puntos de daño de Velocidad en lugar de descender en el registro de daño. (Una criatura inmune al veneno y al ácido es totalmente inmune a su veneno).</p><p>Cualquiera a corto alcance de un basilisco que se encuentre con su mirada y falle una tirada de Defensa por Vigor se convierte en piedra. En combate, cuando un personaje a corta distancia ataca a un basilisco, debe desviar la mirada para atacar con seguridad (lo que obstaculiza su ataque en dos grados) o hacer una tirada de Defensa por Vigor. Con una tirada de Defensa por Vigor fallida, el personaje recibe 5 puntos de daño ambiental al mineralizarse parcialmente su carne; si el personaje muere por este daño, se convierte en piedra.</p><p><strong>Interacción:</strong> Los basiliscos actúan como simples animales y responden amenazadoramente si se les molesta o provoca. Si no tiene hambre, un basilisco evita los conflictos y se esconde en su guarida.</p><p><strong>Uso:</strong> Una zona asolada en un campo, zarzal o bosque sugiere que un basilisco se ha trasladado a la zona. Enjambres de serpientes entran en una aldea, huyendo de un basilisco que se acerca.</p><p><strong>Botín:</strong> El veneno de basilisco es valioso, pero debe guardarse en un recipiente fuerte y sellado o el portador sucumbirá al veneno. Su sangre tiene propiedades alquímicas relacionadas con la transmutación de metales.</p><blockquote><p><strong>Intromisión del DJ:</strong> El basilisco ataca rápidamente, mordiendo a la misma criatura dos veces en su turno.</p></blockquote>",
+    "settings": {
+      "general": {
+        "initiativeBonus": 0,
+        "hideArchive": false
+      },
+      "equipment": {
+        "ammo": {
+          "active": false
+        },
+        "attacks": {
+          "active": false
+        },
+        "armor": {
+          "active": false
+        },
+        "cyphers": {
+          "active": false,
+          "label": ""
+        },
+        "artifacts": {
+          "active": false,
+          "label": ""
+        },
+        "oddities": {
+          "active": false,
+          "label": ""
+        },
+        "materials": {
+          "active": false,
+          "label": ""
+        }
+      }
+    }
+  },
+  "prototypeToken": {
+    "name": "Basilisco",
+    "displayName": 50,
+    "actorLink": false,
+    "texture": {
+      "src": "modules/drsc-es-compendio-foundry/img/tokens/magical-beast.webp",
+      "scaleX": 1,
+      "scaleY": 1,
+      "offsetX": 0,
+      "offsetY": 0,
+      "rotation": 0,
+      "tint": "#ffffff",
+      "anchorX": 0.5,
+      "anchorY": 0.5,
+      "fit": "contain",
+      "alphaThreshold": 0.75
+    },
+    "width": 1,
+    "height": 1,
+    "lockRotation": false,
+    "rotation": 0,
+    "alpha": 1,
+    "disposition": -1,
+    "displayBars": 20,
+    "bar1": {
+      "attribute": "pools.health"
+    },
+    "bar2": {
+      "attribute": "basic.level"
+    },
+    "light": {
+      "alpha": 0.5,
+      "angle": 360,
+      "bright": 0,
+      "color": null,
+      "coloration": 1,
+      "dim": 0,
+      "attenuation": 0.5,
+      "luminosity": 0.5,
+      "saturation": 0,
+      "contrast": 0,
+      "shadows": 0,
+      "animation": {
+        "type": null,
+        "speed": 5,
+        "intensity": 5,
+        "reverse": false
+      },
+      "darkness": {
+        "min": 0,
+        "max": 1
+      },
+      "negative": false,
+      "priority": 0
+    },
+    "sight": {
+      "enabled": false,
+      "range": 0,
+      "angle": 360,
+      "visionMode": "basic",
+      "color": null,
+      "attenuation": 0.1,
+      "brightness": 0,
+      "saturation": 0,
+      "contrast": 0
+    },
+    "detectionModes": [],
+    "flags": {},
+    "randomImg": false,
+    "appendNumber": false,
+    "prependAdjective": false,
+    "hexagonalShape": 0,
+    "occludable": {
+      "radius": 0
+    },
+    "ring": {
+      "enabled": false,
+      "colors": {
+        "ring": null,
+        "background": null
+      },
+      "effects": 1,
+      "subject": {
+        "scale": 1,
+        "texture": null
+      }
+    }
+  },
+  "items": [],
+  "effects": [],
+  "ownership": {
+    "default": 0,
+    "yThCrv1jSfPXOC2U": 3
+  },
+  "flags": {
+    "core": {
+      "sourceId": "Actor.ijt8m9j1A2g9LDN5"
+    }
+  },
+  "_stats": {
+    "systemId": "cyphersystem",
+    "systemVersion": "2.11.1",
+    "coreVersion": "12.331",
+    "createdTime": 1676221511063,
+    "modifiedTime": 1744886448455,
+    "lastModifiedBy": "8a7UeBuE2Te4Qbf0",
+    "compendiumSource": "Actor.ijt8m9j1A2g9LDN5",
+    "duplicateSource": null
+  },
+  "folder": null,
+  "sort": 6800000,
+  "_id": "Es1O9FRMWwNIeOKw",
+  "_key": "!actors!Es1O9FRMWwNIeOKw"
+}

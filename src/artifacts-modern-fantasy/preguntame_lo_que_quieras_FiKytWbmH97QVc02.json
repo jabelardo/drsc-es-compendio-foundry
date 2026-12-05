@@ -1,0 +1,42 @@
+{
+  "type": "artifact",
+  "name": "Pregúntame lo que quieras",
+  "img": "systems/cyphersystem/icons/items/artifact.svg",
+  "system": {
+    "version": 2,
+    "description": "<p><strong>Nivel:</strong> 1d6 + 1</p><p><strong>Aspecto:</strong> Bola de billar mágica llena de líquido, dentro de la cual flota una pequeña gárgola, un cuervo u otra criatura</p><p><strong>Efecto:</strong> El usuario puede agitar la bola mágica para despertar a la criatura de su interior. Puede hacerle dos preguntas sobre el futuro y conocer la respuesta (tres preguntas si el artefacto es de nivel 4 o superior, cuatro si es de nivel 6 o superior). Como el futuro cambia constantemente, puede que las respuestas no coincidan perfectamente con lo que ocurrirá, pero suelen ofrecer al menos una información concreta y útil.</p><p><strong>Agotamiento:</strong> 1 en 1d20</p>",
+    "archived": false,
+    "favorite": false,
+    "basic": {
+      "level": "1d6 + 1",
+      "depletion": "1 en [[/r 1d20 # Depletion roll]]",
+      "identified": true
+    },
+    "settings": {
+      "general": {
+        "nameUnidentified": ""
+      }
+    }
+  },
+  "effects": [],
+  "folder": null,
+  "flags": {},
+  "_stats": {
+    "compendiumSource": null,
+    "duplicateSource": null,
+    "coreVersion": "12.331",
+    "systemId": "cyphersystem",
+    "systemVersion": "3.1.1",
+    "createdTime": 1728664313328,
+    "modifiedTime": 1728664313328,
+    "lastModifiedBy": "8a7UeBuE2Te4Qbf0"
+  },
+  "_id": "FiKytWbmH97QVc02",
+  "sort": 4200000,
+  "ownership": {
+    "default": 0,
+    "Y5l4os2gH4UB8COB": 3,
+    "8a7UeBuE2Te4Qbf0": 3
+  },
+  "_key": "!items!FiKytWbmH97QVc02"
+}

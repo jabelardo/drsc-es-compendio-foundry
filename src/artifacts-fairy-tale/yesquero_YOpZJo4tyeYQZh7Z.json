@@ -1,0 +1,41 @@
+{
+  "name": "Yesquero",
+  "type": "artifact",
+  "img": "systems/cyphersystem/icons/items/artifact.svg",
+  "system": {
+    "version": 2,
+    "description": "<p><strong>Nivel:</strong> 1d6 + 2</p><p><strong>Aspecto:</strong> Pequeño yesquero ornamentado hecho de metal</p><p><strong>Efecto:</strong> Invoca a tres perros para que cumplan las órdenes del usuario. Los perros pueden realizar cualquier tarea que los perros normalmente serían capaces de realizar, incluyendo llevar, traer, atacar, defender, etc. Actúan como una única criatura de nivel 3.</p><p><strong>Agotamiento:</strong> 1 en 1d6</p>",
+    "archived": false,
+    "favorite": false,
+    "basic": {
+      "level": "1d6+2",
+      "depletion": "1 en [[/r d6]]",
+      "identified": true
+    },
+    "settings": {
+      "general": {
+        "nameUnidentified": ""
+      }
+    }
+  },
+  "effects": [],
+  "flags": {},
+  "_stats": {
+    "systemId": "cyphersystem",
+    "systemVersion": "2.6.0",
+    "coreVersion": "12.328",
+    "createdTime": 1685301971497,
+    "modifiedTime": 1685302332337,
+    "lastModifiedBy": "yThCrv1jSfPXOC2U",
+    "compendiumSource": null,
+    "duplicateSource": null
+  },
+  "_id": "YOpZJo4tyeYQZh7Z",
+  "folder": null,
+  "sort": 0,
+  "ownership": {
+    "default": 0,
+    "yThCrv1jSfPXOC2U": 3
+  },
+  "_key": "!items!YOpZJo4tyeYQZh7Z"
+}

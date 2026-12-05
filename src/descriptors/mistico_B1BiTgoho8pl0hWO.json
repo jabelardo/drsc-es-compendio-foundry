@@ -1,0 +1,41 @@
+{
+  "name": "Místico",
+  "_id": "B1BiTgoho8pl0hWO",
+  "folder": null,
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {},
+  "categories": [],
+  "_key": "!journal!B1BiTgoho8pl0hWO",
+  "pages": [
+    {
+      "name": "Místico",
+      "type": "text",
+      "_id": "KiLu8rKzP24j4mDs",
+      "sort": 0,
+      "title": {
+        "show": true,
+        "level": 1
+      },
+      "image": {},
+      "text": {
+        "format": 1,
+        "content": "<p>@descriptor</p><p>@UUID[Compendium.drsc-es-compendio-foundry.cypher-journals.JournalEntry.6Ql7mKUBM7evgCNf.JournalEntryPage.ZJppxCca8jSOH450]{Místico}</p><p>Te consideras místico, en sintonía con lo misterioso y lo paranormal. Tus verdaderos talentos están en lo sobrenatural. Es probable que tengas experiencia con la sabiduría ancestral, y que puedas sentir y manejar lo sobrenatural, aunque si eso significa \"magia\", \"fenómenos psíquicos\" o cualquier otra cosa depende de ti (y probablemente también de los que te rodean). Los personajes místicos suelen llevar joyas, como un anillo o un amuleto, o tienen tatuajes u otras marcas que muestran sus intereses.</p><p>Obtienes las siguientes características:</p><ul><li><p><strong>Inteligente:</strong> +2 a tu Reserva de Intelecto.</p></li><li><p><strong>Habilidad:</strong> Eres competente en todas las acciones que implican identificar o comprender lo sobrenatural.</p></li><li><p><strong>Sentir la magia:</strong> Puedes percibir si lo sobrenatural está activo en situaciones en las que su presencia no es obvia. Debes estudiar un objeto o lugar con detenimiento durante un minuto para poder intuir si hay un toque místico.</p></li><li><p><strong>Hechizo:</strong> Puedes realizar @UUID[Compendium.drsc-es-compendio-foundry.abilities.Item.zArjjFcf9tHQvJTx]{Ardid mágico} como hechizo cuando tengas una mano libre y puedas pagar el coste en puntos de Intelecto.</p></li><li><p><strong>Incapacidad:</strong> Tu porte o tu aura es un poco inquietante para los demás. Las tareas que impliquen encanto, persuasión o engaño se ven obstaculizadas.</p></li><li><p><strong>Vínculo con la aventura inicial:</strong> De la siguiente lista, elige cómo te involucraste en la primera aventura.</p></li></ul><ol><li>Un sueño te ha guiado hasta este punto.</li><li>Necesitas dinero para financiar tus estudios.</li><li>Creíste que la misión sería una gran manera de aprender más sobre lo sobrenatural.</li><li>Varias señales y presagios te trajeron aquí.</li></ol><p>@intellect +2</p>",
+        "markdown": ""
+      },
+      "video": {
+        "controls": true,
+        "volume": 0.5
+      },
+      "src": null,
+      "system": {},
+      "ownership": {
+        "default": -1
+      },
+      "flags": {},
+      "_key": "!journal.pages!B1BiTgoho8pl0hWO.KiLu8rKzP24j4mDs"
+    }
+  ]
+}

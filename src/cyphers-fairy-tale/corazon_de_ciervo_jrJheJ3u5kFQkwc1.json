@@ -1,0 +1,44 @@
+{
+  "name": "Corazón de ciervo",
+  "type": "cypher",
+  "img": "systems/cyphersystem/icons/items/cypher.svg",
+  "system": {
+    "version": 2,
+    "description": "<p><strong>Nivel:</strong> 1d6 + 3</p><p><strong>Aspecto:</strong> Corazón aún latiendo de un ciervo del bosque, guardado en una caja forrada ornamentada.</p><p><strong>Efecto:</strong> Cuando el usuario ofrece el corazón a otro ser vivo, los intentos del usuario de sobornar, engañar, coaccionar o convencer al receptor se alivian en dos grados.</p>",
+    "archived": false,
+    "favorite": false,
+    "basic": {
+      "level": "1d6+3",
+      "type": [
+        2,
+        1
+      ],
+      "identified": true
+    },
+    "settings": {
+      "general": {
+        "nameUnidentified": ""
+      }
+    }
+  },
+  "effects": [],
+  "flags": {},
+  "_stats": {
+    "systemId": "cyphersystem",
+    "systemVersion": "3.0.0",
+    "coreVersion": "12.330",
+    "createdTime": 1685277998793,
+    "modifiedTime": 1723474151977,
+    "lastModifiedBy": "8a7UeBuE2Te4Qbf0",
+    "compendiumSource": null,
+    "duplicateSource": null
+  },
+  "_id": "jrJheJ3u5kFQkwc1",
+  "folder": null,
+  "sort": 0,
+  "ownership": {
+    "default": 0,
+    "yThCrv1jSfPXOC2U": 3
+  },
+  "_key": "!items!jrJheJ3u5kFQkwc1"
+}

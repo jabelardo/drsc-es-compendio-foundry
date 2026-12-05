@@ -1,0 +1,45 @@
+{
+  "name": "Flecha explosiva",
+  "type": "artifact",
+  "img": "systems/cyphersystem/icons/items/artifact.svg",
+  "system": {
+    "version": 2,
+    "description": "<p><strong>Nivel:</strong> 1d6</p><p><strong>Aspecto:</strong> Flecha con runas grabadas en el asta y la cabeza</p><p><strong>Efecto:</strong> La flecha explota cuando golpea algo, infligiendo su nivel de daño a todos los que se encuentren dentro de su alcance inmediato. Tira d100 para determinar el tipo de daño</p><table><thead></thead><tbody><tr><td>01-20</td><td>ácido</td></tr><tr><td>21-40</td><td>Electricidad</td></tr><tr><td>41-60</td><td>Frío</td></tr><tr><td>61-90</td><td>Fuego</td></tr><tr><td>91-00</td><td>Nigromántico (sólo daña la carne)</td></tr></tbody></table><p><strong>Agotamiento:</strong> Automático</p><p>Una de las ventajas de una flecha explosiva frente a una Cypher de detonación es que la flecha no cuenta para tu límite de Cyphers.</p><p>Una flecha explosiva puede ser una saeta de ballesta, una piedra de honda u otra arma arrojadiza o proyectil.</p>",
+    "archived": false,
+    "favorite": false,
+    "basic": {
+      "level": "1d6",
+      "depletion": "automático",
+      "identified": true
+    },
+    "settings": {
+      "general": {
+        "nameUnidentified": ""
+      }
+    }
+  },
+  "effects": [],
+  "flags": {
+    "core": {
+      "sourceId": "Item.2wnU2UVvnGYHYwOO"
+    }
+  },
+  "_stats": {
+    "systemId": "cyphersystem",
+    "systemVersion": "2.3.0",
+    "coreVersion": "12.328",
+    "createdTime": 1676359032515,
+    "modifiedTime": 1676367626174,
+    "lastModifiedBy": "yThCrv1jSfPXOC2U",
+    "compendiumSource": "Item.2wnU2UVvnGYHYwOO",
+    "duplicateSource": null
+  },
+  "folder": null,
+  "sort": 0,
+  "ownership": {
+    "default": 0,
+    "yThCrv1jSfPXOC2U": 3
+  },
+  "_id": "aeN1onGpUxj0hSl4",
+  "_key": "!items!aeN1onGpUxj0hSl4"
+}

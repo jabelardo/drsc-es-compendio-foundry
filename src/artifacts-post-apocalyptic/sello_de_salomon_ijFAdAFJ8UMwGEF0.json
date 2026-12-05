@@ -1,0 +1,41 @@
+{
+  "folder": "gntQbrBVqkOzpLNt",
+  "name": "Sello de Salomón",
+  "type": "artifact",
+  "img": "systems/cyphersystem/icons/items/artifact.svg",
+  "system": {
+    "version": 2,
+    "description": "<p><strong>Nivel:</strong> 1d6 + 2</p><p><strong>Aspecto:</strong> Anillo de sello con el diseño de una estrella</p><p><strong>Efecto:</strong> El portador puede intentar dar órdenes a un demonio, un diablo, un @UUID[Compendium.drsc-es-compendio-foundry.cypher-journals.JournalEntry.HLkrlUR8mVISdZ26.JournalEntryPage.fkTsDysQKE10wrQ7]{Jinete del Apocalipsis}, un ángel o una entidad similar si tiene éxito en una tirada de ataque de Intelecto contra un objetivo a corto alcance. Un objetivo afectado debe hacer lo que se le pide durante un máximo de un minuto (si la criatura es de nivel 5 o inferior) o de una ronda (si es de nivel 6 o superior). El anillo también concede al portador la capacidad de entender a los animales y comunicarse con ellos.</p><p><strong>Agotamiento:</strong> 1 en 1d100</p>",
+    "archived": false,
+    "favorite": false,
+    "basic": {
+      "level": "1d6 + 2",
+      "depletion": "1 en [[/r d100]]",
+      "identified": true
+    },
+    "settings": {
+      "general": {
+        "nameUnidentified": ""
+      }
+    }
+  },
+  "effects": [],
+  "ownership": {
+    "default": 0,
+    "8a7UeBuE2Te4Qbf0": 3
+  },
+  "flags": {},
+  "_stats": {
+    "compendiumSource": null,
+    "duplicateSource": null,
+    "coreVersion": "12.331",
+    "systemId": "cyphersystem",
+    "systemVersion": "3.0.0",
+    "createdTime": 1725177691429,
+    "modifiedTime": 1725177691463,
+    "lastModifiedBy": "8a7UeBuE2Te4Qbf0"
+  },
+  "_id": "ijFAdAFJ8UMwGEF0",
+  "sort": 300000,
+  "_key": "!items!ijFAdAFJ8UMwGEF0"
+}

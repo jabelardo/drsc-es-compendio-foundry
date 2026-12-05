@@ -1,0 +1,44 @@
+{
+  "name": "Lágrimas del Hombre de Hojalata",
+  "type": "cypher",
+  "img": "systems/cyphersystem/icons/items/cypher.svg",
+  "system": {
+    "version": 2,
+    "description": "<p><strong>Nivel:</strong> 1d6 + 2</p><p><strong>Aspecto:</strong> Pequeño frasco lleno de lágrimas</p><p><strong>Efecto:</strong> Cuando se vierte, se extiende hasta cubrir un área de unos 60 cm cuadrados [2 pies por 2 pies], transformando cualquier metal que toque en óxido quebradizo, hasta una profundidad de unos 15 cm [6 pulgadas]. Cuando se usa sobre una criatura metálica (como un soldadito de plomo), el óxido inflige un daño igual al nivel del Cypher y obstaculiza todas las acciones de movimiento durante diez minutos.</p>",
+    "archived": false,
+    "favorite": false,
+    "basic": {
+      "level": "1d6+2",
+      "type": [
+        2,
+        1
+      ],
+      "identified": true
+    },
+    "settings": {
+      "general": {
+        "nameUnidentified": ""
+      }
+    }
+  },
+  "effects": [],
+  "flags": {},
+  "_stats": {
+    "systemId": "cyphersystem",
+    "systemVersion": "3.0.0",
+    "coreVersion": "12.330",
+    "createdTime": 1685280619767,
+    "modifiedTime": 1723474150856,
+    "lastModifiedBy": "8a7UeBuE2Te4Qbf0",
+    "compendiumSource": null,
+    "duplicateSource": null
+  },
+  "_id": "KeHsHdk3nYFePkkZ",
+  "folder": null,
+  "sort": 0,
+  "ownership": {
+    "default": 0,
+    "yThCrv1jSfPXOC2U": 3
+  },
+  "_key": "!items!KeHsHdk3nYFePkkZ"
+}

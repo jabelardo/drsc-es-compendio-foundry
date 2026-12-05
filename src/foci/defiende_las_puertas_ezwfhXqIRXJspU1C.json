@@ -1,0 +1,41 @@
+{
+  "name": "Defiende las puertas",
+  "_id": "ezwfhXqIRXJspU1C",
+  "folder": null,
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {},
+  "categories": [],
+  "_key": "!journal!ezwfhXqIRXJspU1C",
+  "pages": [
+    {
+      "name": "Defiende las puertas",
+      "type": "text",
+      "_id": "PoUfr2gNWIkU3gwB",
+      "sort": 0,
+      "title": {
+        "show": true,
+        "level": 1
+      },
+      "image": {},
+      "text": {
+        "format": 1,
+        "content": "<p>@focus</p><p>@UUID[Compendium.drsc-es-compendio-foundry.cypher-journals.JournalEntry.HU5p27cbP2MeMvJY.JournalEntryPage.Rxo2T38uZLVTSxkX]{Defiende las puertas}</p><p>Todo el mundo te quiere de su lado cuando se trata de una pelea porque nada se te escapa.</p><p>@ability @Compendium[drsc-es-compendio-foundry.abilities.C9x7b1qN4qmm568P] @tier 1</p><p>@ability @Compendium[drsc-es-compendio-foundry.abilities.POaewj2PWMMfCY1i] @tier 1</p><p>@ability @Compendium[drsc-es-compendio-foundry.abilities.VgomhLKFHDDAzW9T] @tier 2</p><p>Elige uno de:</p><p>@ability @Compendium[drsc-es-compendio-foundry.abilities.ZvKFftq7doCxI7T5] @tier 3</p><p>@ability @Compendium[drsc-es-compendio-foundry.abilities.LODZEYtmmBN5D9zZ] @tier 3</p><p>@ability @Compendium[drsc-es-compendio-foundry.abilities.R9KnCCvGoEHvV1p0] @tier 4</p><p>@ability @Compendium[drsc-es-compendio-foundry.abilities.hCAzOVpH0jrYc9qk] @tier 5</p><p>Elige uno de:</p><p>@ability @Compendium[drsc-es-compendio-foundry.abilities.KBykf0P4WQ9Lb6TN] @tier 6</p><p>@ability @Compendium[drsc-es-compendio-foundry.abilities.eQIPJk2xcFGfDr3H] @tier 6</p>",
+        "markdown": ""
+      },
+      "video": {
+        "controls": true,
+        "volume": 0.5
+      },
+      "src": null,
+      "system": {},
+      "ownership": {
+        "default": -1
+      },
+      "flags": {},
+      "_key": "!journal.pages!ezwfhXqIRXJspU1C.PoUfr2gNWIkU3gwB"
+    }
+  ]
+}

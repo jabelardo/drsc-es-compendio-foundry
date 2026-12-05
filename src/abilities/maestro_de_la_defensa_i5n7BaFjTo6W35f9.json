@@ -1,0 +1,63 @@
+{
+  "_id": "i5n7BaFjTo6W35f9",
+  "name": "Maestro de la defensa",
+  "type": "ability",
+  "img": "systems/cyphersystem/icons/items/ability.svg",
+  "effects": [],
+  "folder": null,
+  "sort": 0,
+  "flags": {
+    "core": {
+      "sourceId": "Compendium.drsc-es-compendio-foundry.abilities.i5n7BaFjTo6W35f9"
+    }
+  },
+  "system": {
+    "version": 2,
+    "description": "<p>Cada vez que tengas éxito en una tarea de Defensa por Velocidad, puedes realizar un ataque inmediato contra tu enemigo. (Si tienes @UUID[Compendium.drsc-es-compendio-foundry.abilities.Item.E1YiGcXAYOjHXoAd]{Esquivar y responder}, puedes cambiar esa capacidad por @UUID[Compendium.drsc-es-compendio-foundry.abilities.Item.zLJYM2OiFVIsuz3P]{Esquivar y resistir}). Tu ataque debe ser del mismo tipo (arma melé, arma a distancia o sin armas) que el ataque del que te defiendes. Si no tienes un tipo de arma apropiado preparado, no puedes usar esta capacidad. Capacitador.</p>",
+    "archived": false,
+    "favorite": false,
+    "settings": {
+      "rollButton": {
+        "pool": "Pool",
+        "skill": "Practiced",
+        "assets": 0,
+        "effort1": 0,
+        "effort2": 0,
+        "effort3": 0,
+        "stepModifier": "eased",
+        "additionalSteps": 0,
+        "additionalCost": 0,
+        "damage": 0,
+        "damagePerLOE": 3,
+        "teen": "",
+        "bonus": 0,
+        "macroUuid": "",
+        "macroExecuteAsGM": false
+      },
+      "general": {
+        "sorting": "Ability",
+        "spellTier": "low",
+        "unmaskedForm": "Mask"
+      }
+    },
+    "basic": {
+      "cost": "0",
+      "pool": "Pool"
+    }
+  },
+  "ownership": {
+    "default": 0,
+    "k2TkElLx959B0lm5": 3
+  },
+  "_stats": {
+    "systemId": "cyphersystem",
+    "systemVersion": "2.0.0-a1",
+    "coreVersion": "12.328",
+    "createdTime": null,
+    "modifiedTime": 1664959716082,
+    "lastModifiedBy": "rLeavHPrdkq6xjNt",
+    "compendiumSource": "Compendium.drsc-es-compendio-foundry.abilities.i5n7BaFjTo6W35f9",
+    "duplicateSource": null
+  },
+  "_key": "!items!i5n7BaFjTo6W35f9"
+}

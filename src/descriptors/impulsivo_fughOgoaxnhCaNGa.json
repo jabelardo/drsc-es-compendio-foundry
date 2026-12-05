@@ -1,0 +1,41 @@
+{
+  "name": "Impulsivo",
+  "_id": "fughOgoaxnhCaNGa",
+  "folder": null,
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {},
+  "categories": [],
+  "_key": "!journal!fughOgoaxnhCaNGa",
+  "pages": [
+    {
+      "name": "Impulsivo",
+      "type": "text",
+      "_id": "aIs8z9DZlItyS03X",
+      "sort": 0,
+      "title": {
+        "show": true,
+        "level": 1
+      },
+      "image": {},
+      "text": {
+        "format": 1,
+        "content": "<p>@descriptor</p><p>@UUID[Compendium.drsc-es-compendio-foundry.cypher-journals.JournalEntry.6Ql7mKUBM7evgCNf.JournalEntryPage.fg1A47F4Iz41UtCo]{Impulsivo}</p><p>Te cuesta frenar tu entusiasmo. ¿Por qué esperar cuando puedes hacerlo (sea lo que sea)? Te enfrentas a los problemas cuando surgen en lugar de planificarlos. Apagar los pequeños incendios ahora evita que se conviertan en un gran incendio más adelante. Eres el primero en arriesgarte, en saltar y echar una mano, en adentrarte en pasajes oscuros y en encontrar el peligro.</p><p>Tu impulsividad probablemente te meta en problemas. Mientras que otros se toman su tiempo para estudiar los objetos que descubren, tú los utilizas sin dudarlo. Al fin y al cabo, la mejor manera de aprender lo que puede hacer algo es usarlo. Cuando un explorador cauteloso podría mirar a su alrededor y comprobar si hay algún peligro cerca, tú tienes que detenerte físicamente para no seguir adelante. ¿Por qué dar vueltas cuando lo emocionante está justo delante?</p><blockquote><p>Los personajes impulsivos se meten en problemas. Eso es lo suyo, y está bien. Pero si constantemente arrastran a sus compañeros de PJ a los problemas (o peor aún, a que los hieran gravemente o los maten), eso será, como mínimo, molesto. Una buena regla general es que la impulsividad no siempre significa una predilección por hacer lo malo. A veces es el impulso de hacer lo correcto.</p></blockquote><p>Obtienes las siguientes características:</p><ul><li><p><strong>Imprudente:</strong> +2 a tu Reserva de Velocidad.</p></li><li><p><strong>Habilidad:</strong> Eres competente en acciones de iniciativa (para determinar quién va primero en el combate).</p></li><li><p><strong>Habilidad:</strong> Eres competente en acciones de Defensa por Velocidad.</p></li><li><p><strong>Incapacidad:</strong> Intentarás cualquier cosa una vez, pero rápidamente te aburrirás después. Cualquier tarea que implique paciencia, fuerza de voluntad o disciplina se ve obstaculizada.</p></li><li><p><strong>Vínculo con la aventura inicial:</strong> De la siguiente lista, elige cómo te involucraste en la primera aventura.</p></li></ul><ol><li>Oíste lo que hacían los otros PJs y de repente decidiste unirte a ellos.</li><li>Has reunido a todos después de oír rumores sobre algo interesante que quieres ver o hacer.</li><li>Te has gastado todo tu dinero y ahora te encuentras sin dinero.</li><li>Estás en problemas por actuar de forma imprudente. Te unes a los otros PJs porque te ofrecen una salida a tu problema.</li></ol><p>@speed +2</p>",
+        "markdown": ""
+      },
+      "video": {
+        "controls": true,
+        "volume": 0.5
+      },
+      "src": null,
+      "system": {},
+      "ownership": {
+        "default": -1
+      },
+      "flags": {},
+      "_key": "!journal.pages!fughOgoaxnhCaNGa.aIs8z9DZlItyS03X"
+    }
+  ]
+}

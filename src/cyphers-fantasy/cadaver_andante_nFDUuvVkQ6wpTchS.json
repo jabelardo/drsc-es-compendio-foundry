@@ -1,0 +1,48 @@
+{
+  "name": "Cadáver andante",
+  "type": "cypher",
+  "img": "systems/cyphersystem/icons/items/cypher.svg",
+  "system": {
+    "version": 2,
+    "description": "<p><strong>Nivel:</strong> 1d6</p><p><strong>Efecto:</strong> Anima un cadáver como un esqueleto o zombi no muerto de nivel 1 (o nivel 2 para el nivel 5 de Cypher y superiores), dependiendo del estado del cuerpo. El cadáver no puede ser más grande que un humano normal. El cadáver animado no tiene la inteligencia, los recuerdos ni las habilidades especiales que tenía en vida. La criatura sigue las órdenes verbales del usuario durante una hora, tras la cual se convierte en un cadáver inerte. A menos que la criatura muera por daño, el usuario puede reanimarla de nuevo cuando expire su tiempo, pero cualquier daño que tuviera cuando quedó inerte se aplica a su nuevo estado reanimado.</p>",
+    "archived": false,
+    "favorite": false,
+    "basic": {
+      "level": "1d6",
+      "type": [
+        2,
+        1
+      ],
+      "identified": true
+    },
+    "settings": {
+      "general": {
+        "nameUnidentified": ""
+      }
+    }
+  },
+  "effects": [],
+  "flags": {
+    "core": {
+      "sourceId": "Item.maBLgVh0syYE86pC"
+    }
+  },
+  "_stats": {
+    "systemId": "cyphersystem",
+    "systemVersion": "3.0.0",
+    "coreVersion": "12.330",
+    "createdTime": 1676300184371,
+    "modifiedTime": 1723469585078,
+    "lastModifiedBy": "8a7UeBuE2Te4Qbf0",
+    "compendiumSource": "Item.maBLgVh0syYE86pC",
+    "duplicateSource": null
+  },
+  "_id": "nFDUuvVkQ6wpTchS",
+  "folder": null,
+  "sort": 0,
+  "ownership": {
+    "default": 0,
+    "yThCrv1jSfPXOC2U": 3
+  },
+  "_key": "!items!nFDUuvVkQ6wpTchS"
+}

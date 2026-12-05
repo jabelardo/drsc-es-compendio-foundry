@@ -1,0 +1,63 @@
+{
+  "_id": "Tes6ntXPZR8IHgY4",
+  "name": "Regenerar a otro",
+  "type": "ability",
+  "img": "systems/cyphersystem/icons/items/ability.svg",
+  "effects": [],
+  "folder": null,
+  "sort": 0,
+  "flags": {
+    "core": {
+      "sourceId": "Compendium.drsc-es-compendio-foundry.abilities.Tes6ntXPZR8IHgY4"
+    }
+  },
+  "system": {
+    "version": 2,
+    "description": "<p>Puedes conferir tu capacidad @UUID[Compendium.drsc-es-compendio-foundry.abilities.Item.aS13LBRfyrWXAMMp]{Regenerar} a otra criatura que toques e intentar devolverle la vida, siempre que su cuerpo esté casi intacto. (Si no tienes la capacidad @UUID[Compendium.drsc-es-compendio-foundry.abilities.Item.aS13LBRfyrWXAMMp]{Regenerar}, la obtienes, pero sólo puedes usarla contigo mismo). La dificultad de la tarea es igual a 3 más el número de días que el objetivo ha estado muerto. (Si el cuerpo se ha conservado perfectamente en estasis o mediante algún otro mecanismo de conservación no dañino, no se aplica ningún límite de tiempo). Capacitador.</p>",
+    "archived": false,
+    "favorite": false,
+    "settings": {
+      "rollButton": {
+        "pool": "Pool",
+        "skill": "Practiced",
+        "assets": 0,
+        "effort1": 0,
+        "effort2": 0,
+        "effort3": 0,
+        "stepModifier": "eased",
+        "additionalSteps": 0,
+        "additionalCost": 0,
+        "damage": 0,
+        "damagePerLOE": 3,
+        "teen": "",
+        "bonus": 0,
+        "macroUuid": "",
+        "macroExecuteAsGM": false
+      },
+      "general": {
+        "sorting": "Ability",
+        "spellTier": "low",
+        "unmaskedForm": "Mask"
+      }
+    },
+    "basic": {
+      "cost": "9",
+      "pool": "Might"
+    }
+  },
+  "ownership": {
+    "default": 0,
+    "k2TkElLx959B0lm5": 3
+  },
+  "_stats": {
+    "systemId": "cyphersystem",
+    "systemVersion": "2.0.0-a1",
+    "coreVersion": "12.328",
+    "createdTime": null,
+    "modifiedTime": 1664959723229,
+    "lastModifiedBy": "rLeavHPrdkq6xjNt",
+    "compendiumSource": "Compendium.drsc-es-compendio-foundry.abilities.Tes6ntXPZR8IHgY4",
+    "duplicateSource": null
+  },
+  "_key": "!items!Tes6ntXPZR8IHgY4"
+}

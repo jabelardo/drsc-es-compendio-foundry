@@ -1,0 +1,169 @@
+{
+  "name": "Nigromante",
+  "type": "npc",
+  "img": "modules/drsc-es-compendio-foundry/img/tokens/humanoid_magical.webp",
+  "system": {
+    "version": 4,
+    "basic": {
+      "level": 5
+    },
+    "pools": {
+      "health": {
+        "value": 15,
+        "max": 15
+      }
+    },
+    "combat": {
+      "damage": 5,
+      "armor": 1
+    },
+    "description": "",
+    "notes": "<p>La capacidad de influir, ordenar e invocar a los muertos es un poder impresionante, dado que hay más muertos que vivos. Ya que lo único que separa a una persona viva de una muerta es un cuchillo bien dirigido o un hechizo de muerte, el número de muertos siempre aumenta.</p><p><strong>Motivación:</strong> Poder mágico, dominio sobre la muerte</p><p><strong>Entorno:</strong> En lugares donde se entierra a los muertos, normalmente con algún número de sirvientes no muertos</p><p><strong>Salud:</strong> 15</p><p><strong>Daño que inflige:</strong> 5 puntos</p><p><strong>Armadura:</strong> 1</p><p><strong>Movimiento:</strong> Corto</p><p><strong>Ajustes:</strong> Nivel 6 para Defensa por Velocidad debido al sudario de espíritus protectores no muertos.</p><p><strong>Combate:</strong> Los nigromantes pueden fulminar a un enemigo a largo alcance con el frío de la tumba o magia necrosante.</p><p>Un nigromante puede lanzar un hechizo de muerte sobre un enemigo a corto alcance una vez por minuto; la víctima debe tener éxito en una tirada de Defensa por Vigor o descender un grado en el registro de daño. Esta capacidad puede ser un poder innato o provenir de un artefacto.</p><p>Un nigromante que no esté ya acompañado por espíritus no muertos o cadáveres ambulantes habitados por espíritus bajo su mando puede invocar a un espíritu como acción. Un nigromante puede comandar hasta cinco espíritus (o no muertos recién aliados, como se describe más adelante) a la vez.</p><p>Un nigromante puede intentar tomar el mando de un espíritu o criatura no muerta a corto alcance. Tiene éxito automáticamente contra un objetivo no muerto no alineado de nivel 4 o inferior. Si un espíritu objetivo ya está aliado o al servicio de un PJ, el PJ debe tener éxito en una tirada de Defensa por Intelecto o perder el control del espíritu a la voluntad del nigromante durante un minuto.</p><blockquote><p><strong>Espíritu:</strong> nivel 3; toque necrosante inflige 3 puntos de daño.</p></blockquote><p><strong>Interacción:</strong> Los nigromantes son temidos por su actitud indiferente hacia la vida, especialmente la vida de la gente normal (como los campesinos y la gente de la ciudad). Negociarán, pero normalmente no tienen la capacidad de preocuparse por el bienestar de otra persona; son sociópatas.</p><p><strong>Uso:</strong> Un personaje ha muerto, y sus aliados deben encontrar a un nigromante que les ayude a recuperar su espíritu. Por supuesto, el nigromante quiere algo a cambio de esta ayuda, tal vez un artefacto robado de cualquier inframundo o infierno en el que el personaje muerto esté encarcelado.</p><p><strong>Botín:</strong> Los nigromantes tienen uno o dos objetos caros, un Cypher y posiblemente un artefacto.</p><blockquote><p><strong>Intromisión del DJ:</strong> Una mano huesuda surge del suelo a los pies del personaje. En una tirada fallida de Defensa por Velocidad, es retenido en el lugar hasta que pueda tener éxito en una tarea de Vigor para escapar. Cada ronda que el personaje falla en escapar, la mano le aprieta causándole 3 puntos de daño.</p></blockquote>",
+    "settings": {
+      "general": {
+        "initiativeBonus": 0,
+        "hideArchive": false
+      },
+      "equipment": {
+        "ammo": {
+          "active": false
+        },
+        "attacks": {
+          "active": false
+        },
+        "armor": {
+          "active": false
+        },
+        "cyphers": {
+          "active": false,
+          "label": ""
+        },
+        "artifacts": {
+          "active": false,
+          "label": ""
+        },
+        "oddities": {
+          "active": false,
+          "label": ""
+        },
+        "materials": {
+          "active": false,
+          "label": ""
+        }
+      }
+    }
+  },
+  "prototypeToken": {
+    "name": "Nigromante",
+    "displayName": 50,
+    "actorLink": false,
+    "texture": {
+      "src": "modules/drsc-es-compendio-foundry/img/tokens/humanoid_magical.webp",
+      "scaleX": 1,
+      "scaleY": 1,
+      "offsetX": 0,
+      "offsetY": 0,
+      "rotation": 0,
+      "tint": "#ffffff",
+      "anchorX": 0.5,
+      "anchorY": 0.5,
+      "fit": "contain",
+      "alphaThreshold": 0.75
+    },
+    "width": 1,
+    "height": 1,
+    "lockRotation": false,
+    "rotation": 0,
+    "alpha": 1,
+    "disposition": -1,
+    "displayBars": 20,
+    "bar1": {
+      "attribute": "pools.health"
+    },
+    "bar2": {
+      "attribute": "basic.level"
+    },
+    "light": {
+      "alpha": 0.5,
+      "angle": 360,
+      "bright": 0,
+      "color": null,
+      "coloration": 1,
+      "dim": 0,
+      "attenuation": 0.5,
+      "luminosity": 0.5,
+      "saturation": 0,
+      "contrast": 0,
+      "shadows": 0,
+      "animation": {
+        "type": null,
+        "speed": 5,
+        "intensity": 5,
+        "reverse": false
+      },
+      "darkness": {
+        "min": 0,
+        "max": 1
+      },
+      "negative": false,
+      "priority": 0
+    },
+    "sight": {
+      "enabled": false,
+      "range": 0,
+      "angle": 360,
+      "visionMode": "basic",
+      "color": null,
+      "attenuation": 0.1,
+      "brightness": 0,
+      "saturation": 0,
+      "contrast": 0
+    },
+    "detectionModes": [],
+    "flags": {},
+    "randomImg": false,
+    "appendNumber": false,
+    "prependAdjective": false,
+    "hexagonalShape": 0,
+    "occludable": {
+      "radius": 0
+    },
+    "ring": {
+      "enabled": false,
+      "colors": {
+        "ring": null,
+        "background": null
+      },
+      "effects": 1,
+      "subject": {
+        "scale": 1,
+        "texture": null
+      }
+    }
+  },
+  "items": [],
+  "effects": [],
+  "ownership": {
+    "default": 0,
+    "yThCrv1jSfPXOC2U": 3
+  },
+  "flags": {
+    "core": {
+      "sourceId": "Actor.s8nojUpZzBGImJsj"
+    }
+  },
+  "_stats": {
+    "systemId": "cyphersystem",
+    "systemVersion": "2.11.1",
+    "coreVersion": "12.331",
+    "createdTime": 1676287164449,
+    "modifiedTime": 1744893196773,
+    "lastModifiedBy": "8a7UeBuE2Te4Qbf0",
+    "compendiumSource": "Actor.s8nojUpZzBGImJsj",
+    "duplicateSource": null
+  },
+  "folder": null,
+  "sort": 3400000,
+  "_id": "432kVO8fNjXn9idr",
+  "_key": "!actors!432kVO8fNjXn9idr"
+}

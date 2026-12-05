@@ -1,0 +1,63 @@
+{
+  "_id": "OPvXaxuRIVXLmkWl",
+  "name": "Escanear",
+  "type": "ability",
+  "img": "systems/cyphersystem/icons/items/ability.svg",
+  "effects": [],
+  "folder": null,
+  "sort": 0,
+  "flags": {
+    "core": {
+      "sourceId": "Compendium.drsc-es-compendio-foundry.abilities.OPvXaxuRIVXLmkWl"
+    }
+  },
+  "system": {
+    "version": 2,
+    "description": "<p>Escaneas un área del tamaño de un cubo de 3 m [10 pies], incluyendo todos los objetos o criaturas dentro de esa área. El área debe estar a corto alcance. El escaneo de una criatura u objeto siempre revela su nivel. También aprendes cualquier dato que el DJ considere pertinente sobre la materia y la energía de esa área. Por ejemplo, puedes saber que la caja de madera contiene un dispositivo de metal y plástico. Puedes saber que el cilindro de cristal está lleno de gas venenoso y que su soporte metálico tiene un campo eléctrico que lo atraviesa y que se conecta a una malla metálica en el suelo. Puedes descubrir que la criatura que ves es un mamífero con cerebro pequeño. Mas esta capacidad no te dice qué significa la información. Así, en el primer ejemplo, no sabes qué hace el dispositivo de metal y plástico. En el segundo, no sabes si pisar el suelo hace que el gas se libere. En el tercero, podrías sospechar que la criatura no es muy inteligente, pero los escaneos, como las apariencias, pueden ser engañosos. Muchos materiales y campos de energía dificultan el escaneo. Acción.</p>",
+    "archived": false,
+    "favorite": false,
+    "settings": {
+      "rollButton": {
+        "pool": "Pool",
+        "skill": "Practiced",
+        "assets": 0,
+        "effort1": 0,
+        "effort2": 0,
+        "effort3": 0,
+        "stepModifier": "eased",
+        "additionalSteps": 0,
+        "additionalCost": 0,
+        "damage": 0,
+        "damagePerLOE": 3,
+        "teen": "",
+        "bonus": 0,
+        "macroUuid": "",
+        "macroExecuteAsGM": false
+      },
+      "general": {
+        "sorting": "Ability",
+        "spellTier": "low",
+        "unmaskedForm": "Mask"
+      }
+    },
+    "basic": {
+      "cost": "2",
+      "pool": "Intellect"
+    }
+  },
+  "ownership": {
+    "default": 0,
+    "k2TkElLx959B0lm5": 3
+  },
+  "_stats": {
+    "systemId": "cyphersystem",
+    "systemVersion": "2.0.0-a1",
+    "coreVersion": "12.328",
+    "createdTime": null,
+    "modifiedTime": 1664959723758,
+    "lastModifiedBy": "rLeavHPrdkq6xjNt",
+    "compendiumSource": "Compendium.drsc-es-compendio-foundry.abilities.OPvXaxuRIVXLmkWl",
+    "duplicateSource": null
+  },
+  "_key": "!items!OPvXaxuRIVXLmkWl"
+}

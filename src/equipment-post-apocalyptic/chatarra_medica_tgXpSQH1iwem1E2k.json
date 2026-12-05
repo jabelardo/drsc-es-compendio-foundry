@@ -1,0 +1,35 @@
+{
+  "folder": "wIWJDv983HYSTEwy",
+  "name": "Chatarra médica",
+  "type": "material",
+  "img": "systems/cyphersystem/icons/items/material.svg",
+  "system": {
+    "version": 2,
+    "description": "<p>Jeringuillas, bombas de infusión, desfibriladores, microscopios, centrifugadoras, escáneres de TAC, etc.</p>",
+    "archived": false,
+    "favorite": false,
+    "basic": {
+      "level": null,
+      "quantity": 1
+    }
+  },
+  "effects": [],
+  "flags": {},
+  "_stats": {
+    "compendiumSource": null,
+    "duplicateSource": null,
+    "coreVersion": "12.330",
+    "systemId": "cyphersystem",
+    "systemVersion": "3.0.0",
+    "createdTime": 1723562164107,
+    "modifiedTime": 1723562164107,
+    "lastModifiedBy": "8a7UeBuE2Te4Qbf0"
+  },
+  "_id": "tgXpSQH1iwem1E2k",
+  "sort": 0,
+  "ownership": {
+    "default": 0,
+    "8a7UeBuE2Te4Qbf0": 3
+  },
+  "_key": "!items!tgXpSQH1iwem1E2k"
+}

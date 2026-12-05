@@ -1,0 +1,45 @@
+{
+  "type": "cypher",
+  "name": "Algomancia",
+  "img": "systems/cyphersystem/icons/items/cypher.svg",
+  "system": {
+    "version": 2,
+    "description": "<p><strong>Nivel:</strong> 1d6 + 3</p><p><strong>Aspecto:</strong> App, marcapáginas, carta del tarot</p><p><strong>Efecto:</strong> Permite al usuario tomar cualquier cosa que funcione con un algoritmo (como los servicios de vídeo y música, las redes sociales, los buscadores, etc.) y usarla para adivinar el futuro. Si el usuario pasa una ronda estudiando el algoritmo, durante un número de rondas igual al nivel del Cypher obtiene una precognición limitada y puede predecir lo que va a pasar a continuación. Obtiene un recurso en las tareas de iniciativa y en todas las tiradas de defensa. Además, puede avisar a sus amigos de lo que se avecina y aliviar su siguiente acción.</p>",
+    "archived": false,
+    "favorite": false,
+    "basic": {
+      "level": "1d6 + 3",
+      "type": [
+        2,
+        1
+      ],
+      "identified": true
+    },
+    "settings": {
+      "general": {
+        "nameUnidentified": ""
+      }
+    }
+  },
+  "effects": [],
+  "folder": null,
+  "flags": {},
+  "_stats": {
+    "compendiumSource": null,
+    "duplicateSource": null,
+    "coreVersion": "12.331",
+    "systemId": "cyphersystem",
+    "systemVersion": "3.1.1",
+    "createdTime": 1728664733345,
+    "modifiedTime": 1728665309003,
+    "lastModifiedBy": "8a7UeBuE2Te4Qbf0"
+  },
+  "_id": "ihlD8GhnGbFQeyxp",
+  "sort": 6000000,
+  "ownership": {
+    "default": 0,
+    "Y5l4os2gH4UB8COB": 3,
+    "8a7UeBuE2Te4Qbf0": 3
+  },
+  "_key": "!items!ihlD8GhnGbFQeyxp"
+}

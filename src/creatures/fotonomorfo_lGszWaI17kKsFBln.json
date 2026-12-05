@@ -1,0 +1,169 @@
+{
+  "name": "Fotonomorfo",
+  "type": "npc",
+  "img": "modules/drsc-es-compendio-foundry/img/tokens/construct_technological.webp",
+  "system": {
+    "version": 4,
+    "basic": {
+      "level": 6
+    },
+    "pools": {
+      "health": {
+        "value": 22,
+        "max": 22
+      }
+    },
+    "combat": {
+      "damage": 8,
+      "armor": 3
+    },
+    "description": "",
+    "notes": "<p>La tecnología de la luz dura, que crea pseudomateria a partir de fotones modificados, ha hecho posible todo tipo de estructuras y dispositivos que de otro modo no existirían. Uno de ellos, por desgracia, son las criaturas de materia fotónica autosuficientes. A veces, los fotonomorfos son ejecutores creados por seres mucho más poderosos; otras veces son el resultado del intento de alguna persona o IA de ascender a un nuevo estado del ser. Pero sea cual sea su origen, los fotonomorfos son seres peligrosos que pueden crear materia a partir de la luz, lo que les otorga una amplia gama de habilidades. Eso incluye sus propios cuerpos brillantes, que pueden cambiar con sólo un poco de esfuerzo. Esta variabilidad de formas, unida a su enorme poder, puede ser la razón por la que muchos parecen un poco locos.</p><p><strong>Motivación:</strong> Varía</p><p><strong>Entorno:</strong> En cualquier lugar, solo o acompañado de tres a cinco sirvientes que aparecen como esferas rojas flotantes.</p><p><strong>Sirviente:</strong> nivel 4; vuela una larga distancia cada ronda</p><p><strong>Salud:</strong> 22</p><p><strong>Daño que inflige:</strong> 8 puntos</p><p><strong>Armadura:</strong> 3</p><p><strong>Movimiento:</strong> Se reconstituye en cualquier lugar que la luz pueda alcanzar a largo alcance como parte de otra acción</p><p><strong>Ajustes</strong>: Nivel 8 para tareas de conocimiento</p><p><strong>Combate:</strong> Los fotonomorfos recurren a su propia luz para manifestar efectos iguales a su nivel. Los efectos incluyen la capacidad de atacar a criaturas a largo alcance con ráfagas parecidas a láseres, crear muros (o esferas) resplandecientes de fuerza dentro de un área de hasta 6 m [20 pies] de lado, volverse invisible, cambiar su apariencia y crear objetos y dispositivos sencillos a partir de luz dura que duran aproximadamente un minuto (a menos que el fotonomorfo derrame unos puntos de su salud en el objeto para que dure hasta ser destruido).</p><p>Un fotonomorfo recupera 2 puntos de Salud cada ronda en zonas de luz intensa. Se ve obstaculizado en todas sus acciones si la única fuente de luz es él mismo o los objetos que ha creado.</p><p><strong>Interacción:</strong> Los fotonomorfos son inteligentes y paranoicos, pero no automáticamente hostiles. Tienen sus propias agendas, que a menudo implican elaborados planes.</p><p><strong>Uso:</strong> Un fotonomorfo aparece, afirmando ser un heraldo de una entidad cósmica mucho más poderosa o de una nave alienígena que se aproxima.</p><blockquote><p><strong>Intromisión del DJ:</strong> El fotonomorfo usa su habilidad para crear un objeto o efecto de luz dura que es perfecto para ayudarlo en la situación en cuestión.</p></blockquote>",
+    "settings": {
+      "general": {
+        "initiativeBonus": 0,
+        "hideArchive": false
+      },
+      "equipment": {
+        "ammo": {
+          "active": false
+        },
+        "attacks": {
+          "active": false
+        },
+        "armor": {
+          "active": false
+        },
+        "cyphers": {
+          "active": false,
+          "label": ""
+        },
+        "artifacts": {
+          "active": false,
+          "label": ""
+        },
+        "oddities": {
+          "active": false,
+          "label": ""
+        },
+        "materials": {
+          "active": false,
+          "label": ""
+        }
+      }
+    }
+  },
+  "prototypeToken": {
+    "name": "Fotonomorfo",
+    "displayName": 50,
+    "actorLink": false,
+    "texture": {
+      "src": "modules/drsc-es-compendio-foundry/img/tokens/construct_technological.webp",
+      "scaleX": 1,
+      "scaleY": 1,
+      "offsetX": 0,
+      "offsetY": 0,
+      "rotation": 0,
+      "tint": "#ffffff",
+      "anchorX": 0.5,
+      "anchorY": 0.5,
+      "fit": "contain",
+      "alphaThreshold": 0.75
+    },
+    "width": 1,
+    "height": 1,
+    "lockRotation": false,
+    "rotation": 0,
+    "alpha": 1,
+    "disposition": -1,
+    "displayBars": 20,
+    "bar1": {
+      "attribute": "pools.health"
+    },
+    "bar2": {
+      "attribute": "basic.level"
+    },
+    "light": {
+      "alpha": 0.5,
+      "angle": 360,
+      "bright": 0,
+      "color": null,
+      "coloration": 1,
+      "dim": 0,
+      "attenuation": 0.5,
+      "luminosity": 0.5,
+      "saturation": 0,
+      "contrast": 0,
+      "shadows": 0,
+      "animation": {
+        "type": null,
+        "speed": 5,
+        "intensity": 5,
+        "reverse": false
+      },
+      "darkness": {
+        "min": 0,
+        "max": 1
+      },
+      "negative": false,
+      "priority": 0
+    },
+    "sight": {
+      "enabled": false,
+      "range": 0,
+      "angle": 360,
+      "visionMode": "basic",
+      "color": null,
+      "attenuation": 0.1,
+      "brightness": 0,
+      "saturation": 0,
+      "contrast": 0
+    },
+    "detectionModes": [],
+    "flags": {},
+    "randomImg": false,
+    "appendNumber": false,
+    "prependAdjective": false,
+    "hexagonalShape": 0,
+    "occludable": {
+      "radius": 0
+    },
+    "ring": {
+      "enabled": false,
+      "colors": {
+        "ring": null,
+        "background": null
+      },
+      "effects": 1,
+      "subject": {
+        "scale": 1,
+        "texture": null
+      }
+    }
+  },
+  "items": [],
+  "effects": [],
+  "ownership": {
+    "default": 0,
+    "yThCrv1jSfPXOC2U": 3
+  },
+  "flags": {
+    "core": {
+      "sourceId": "Actor.yjGMbzYDcpMS0YBs"
+    }
+  },
+  "_stats": {
+    "systemId": "cyphersystem",
+    "systemVersion": "2.11.1",
+    "coreVersion": "12.331",
+    "createdTime": 1676453285597,
+    "modifiedTime": 1744893259677,
+    "lastModifiedBy": "8a7UeBuE2Te4Qbf0",
+    "compendiumSource": "Actor.yjGMbzYDcpMS0YBs",
+    "duplicateSource": null
+  },
+  "folder": null,
+  "sort": 14000000,
+  "_id": "lGszWaI17kKsFBln",
+  "_key": "!actors!lGszWaI17kKsFBln"
+}

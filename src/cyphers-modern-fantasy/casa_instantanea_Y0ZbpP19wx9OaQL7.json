@@ -1,0 +1,45 @@
+{
+  "type": "cypher",
+  "name": "Casa instantánea",
+  "img": "systems/cyphersystem/icons/items/cypher.svg",
+  "system": {
+    "version": 2,
+    "description": "<p><strong>Nivel:</strong> 1d6</p><p><strong>Aspecto:</strong> Piedra, madera, caja de construcción</p><p><strong>Efecto:</strong> Se expande y se convierte al instante en una casa diminuta con baño, zona de dormir y cocina. La estructura completa mide unos 6 m por 6 m por 3,5 m [20 por 20 por 10 pies]. Dura 24 horas, tras las cuales se desintegra junto con todo lo que haya dentro que no esté vivo.</p>",
+    "archived": false,
+    "favorite": false,
+    "basic": {
+      "level": "1d6",
+      "type": [
+        2,
+        1
+      ],
+      "identified": true
+    },
+    "settings": {
+      "general": {
+        "nameUnidentified": ""
+      }
+    }
+  },
+  "effects": [],
+  "folder": null,
+  "flags": {},
+  "_stats": {
+    "compendiumSource": null,
+    "duplicateSource": null,
+    "coreVersion": "12.331",
+    "systemId": "cyphersystem",
+    "systemVersion": "3.1.1",
+    "createdTime": 1728664733345,
+    "modifiedTime": 1728665570560,
+    "lastModifiedBy": "8a7UeBuE2Te4Qbf0"
+  },
+  "_id": "Y0ZbpP19wx9OaQL7",
+  "sort": 2400000,
+  "ownership": {
+    "default": 0,
+    "Y5l4os2gH4UB8COB": 3,
+    "8a7UeBuE2Te4Qbf0": 3
+  },
+  "_key": "!items!Y0ZbpP19wx9OaQL7"
+}

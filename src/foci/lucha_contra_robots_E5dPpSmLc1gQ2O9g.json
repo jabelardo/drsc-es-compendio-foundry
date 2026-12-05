@@ -1,0 +1,41 @@
+{
+  "name": "Lucha contra robots",
+  "_id": "E5dPpSmLc1gQ2O9g",
+  "folder": null,
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {},
+  "categories": [],
+  "_key": "!journal!E5dPpSmLc1gQ2O9g",
+  "pages": [
+    {
+      "name": "Lucha contra robots",
+      "type": "text",
+      "_id": "3GNumQtzbQ0cePER",
+      "sort": 0,
+      "title": {
+        "show": true,
+        "level": 1
+      },
+      "image": {},
+      "text": {
+        "format": 1,
+        "content": "<p>@focus</p><p>@UUID[Compendium.drsc-es-compendio-foundry.cypher-journals.JournalEntry.HU5p27cbP2MeMvJY.JournalEntryPage.PgpD6PhBdLKYceqA]{Lucha contra robots}</p><p>Destacas en la lucha contra robots, autómatas y entidades maquinarias.</p><p>@ability @Compendium[drsc-es-compendio-foundry.abilities.atQ5yNq1ZEyy0z5j] @tier 1</p><p>@ability @Compendium[drsc-es-compendio-foundry.abilities.pYsmdnNte7o5Flca] @tier 1</p><p>@ability @Compendium[drsc-es-compendio-foundry.abilities.aNNLomN5nZc52ZT4] @tier 2</p><p>@ability @Compendium[drsc-es-compendio-foundry.abilities.QHSH8fE6l3bKz2xl] @tier 2</p><p>Elige uno de:</p><p>@ability @Compendium[drsc-es-compendio-foundry.abilities.ka5VA9XBi4OTnKVa] @tier 3</p><p>@ability @Compendium[drsc-es-compendio-foundry.abilities.uG2ACHNAPoZirp0b] @tier 3</p><p>@ability @Compendium[drsc-es-compendio-foundry.abilities.NoKdHv0FSytZR4iF] @tier 4</p><p>@ability @Compendium[drsc-es-compendio-foundry.abilities.NJakiz9yvoflzzBD] @tier 5</p><p>Elige uno de:</p><p>@ability @Compendium[drsc-es-compendio-foundry.abilities.jHrQLzIfjKtXBoJL] @tier 6</p><p>@ability @Compendium[drsc-es-compendio-foundry.abilities.58CLKxSLgaT6W6Cj] @tier 6</p>",
+        "markdown": ""
+      },
+      "video": {
+        "controls": true,
+        "volume": 0.5
+      },
+      "src": null,
+      "system": {},
+      "ownership": {
+        "default": -1
+      },
+      "flags": {},
+      "_key": "!journal.pages!E5dPpSmLc1gQ2O9g.3GNumQtzbQ0cePER"
+    }
+  ]
+}

@@ -1,0 +1,59 @@
+{
+  "name": "Sobreponerse a la decepción",
+  "type": "ability",
+  "img": "systems/cyphersystem/icons/items/ability.svg",
+  "system": {
+    "version": 2,
+    "description": "<div><div><p>Cuando fallas una tarea que no es de combate y la vuelves a intentar justo en la ronda siguiente, puedes aplicar un nivel gratuito de Esfuerzo para tener éxito en esa tarea. En la práctica, este beneficio te ahorra tener que aplicar un nivel de Esfuerzo al reintentar las tareas fallidas, al menos la primera vez que reintentas. Capacitador.</p></div></div>",
+    "archived": false,
+    "favorite": false,
+    "settings": {
+      "rollButton": {
+        "pool": "Pool",
+        "skill": "Practiced",
+        "assets": "0",
+        "effort1": "0",
+        "effort2": "0",
+        "effort3": "0",
+        "stepModifier": "eased",
+        "additionalSteps": 0,
+        "additionalCost": 0,
+        "damage": 0,
+        "damagePerLOE": 3,
+        "teen": "",
+        "bonus": 0,
+        "macroUuid": "",
+        "macroExecuteAsGM": false
+      },
+      "general": {
+        "sorting": "Ability",
+        "spellTier": "low",
+        "unmaskedForm": "Mask"
+      }
+    },
+    "basic": {
+      "cost": "0",
+      "pool": "Pool"
+    }
+  },
+  "effects": [],
+  "folder": null,
+  "ownership": {
+    "default": 0,
+    "8a7UeBuE2Te4Qbf0": 3
+  },
+  "flags": {},
+  "_stats": {
+    "compendiumSource": null,
+    "duplicateSource": null,
+    "coreVersion": "12.330",
+    "systemId": "cyphersystem",
+    "systemVersion": "3.0.0",
+    "createdTime": 1721998466488,
+    "modifiedTime": 1721998466488,
+    "lastModifiedBy": "8a7UeBuE2Te4Qbf0"
+  },
+  "_id": "pMLNmfkr6F2KtTOU",
+  "sort": 0,
+  "_key": "!items!pMLNmfkr6F2KtTOU"
+}

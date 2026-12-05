@@ -1,0 +1,169 @@
+{
+  "name": "Hada",
+  "type": "npc",
+  "img": "modules/drsc-es-compendio-foundry/img/tokens/fey_faerie.webp",
+  "system": {
+    "version": 4,
+    "basic": {
+      "level": 3
+    },
+    "pools": {
+      "health": {
+        "value": 12,
+        "max": 12
+      }
+    },
+    "combat": {
+      "damage": 4,
+      "armor": 0
+    },
+    "description": "",
+    "notes": "<p>Las hadas son criaturas mágicas de música, alegría, trucos y burlas. Algunas sólo interpretan una canción tonta o siguen a la gente durante un rato, revoloteando y haciendo preguntas como un niño pequeño molesto. Algunas hadas son más crueles y se deleitan robando ropa, equipo u objetos preciados. Y unas pocas son francamente maliciosas y, bajo la apariencia de un guía útil o una bonita luz en la distancia, atraen a los viajeros perdidos hacia diversos destinos.</p><p><strong>Motivación:</strong> Impredecible</p><p><strong>Entorno:</strong> Solo o en grupo de tres a doce individuos</p><p><strong>Salud:</strong> 12</p><p><strong>Daño que inflige:</strong> 4 puntos</p><p><strong>Movimiento:</strong> Inmediato; largo al volar</p><p><strong>Ajustes:</strong> Nivel 5 para tareas interpretativas y engaño; nivel 5 para defenza por Velocidad debido a su tamaño y rapidez</p><p><strong>Combate:</strong> Un hada puede lanzar polvo mágico dañino a cualquier objetivo a corto alcance, pero a veces empuña armas diminutas como arcos, lanzas o espadas.</p><p>Si un hada es tocada o golpeada por un arma melé, más polvo mágico sale despedido del hada y nubla al atacante, que debe hacer una tirada de Defensa por Velocidad o recibir la misma cantidad de daño que acaba de infligir al hada.</p><p>Un hada puede ver en la oscuridad, pero también puede emitir luz brillante y aparecer como un humanoide resplandeciente o una esfera iluminada.</p><p>Las hadas regeneran 1 punto de salud por ronda mientras su salud esté por encima de 0.</p><p>Algunas hadas pueden intentar utilizar una canción o un despliegue de luz para encantar a otros a corto alcance. El objetivo debe tener éxito en una tirada de Defensa por Intelecto o caer en un estado sugestionable durante una hora. Durante este periodo, el objetivo puede ser guiado por el hada a su velocidad de movimiento normal. El objetivo puede salir pronto del hechizo si recibe daño o es abofeteado y sacudido con fuerza durante uno o dos rondas, lo que hace que el encanto se desvanezca. Un hada puede usar este poder una vez por minuto.</p><p><strong>Interacción:</strong> Las hadas son criaturas volubles, pero a excepción de las maliciosas, se puede negociar con ellas, especialmente si se les ofrecen dulces, vino u otros regalos. Sin embargo, los lapsos de atención de las hadas son limitados, así que incluso una que tenga buenas intenciones podría acabar dejando a los PJs desprotegidos justo en el peor momento.</p><p><strong>Uso:</strong> La luz danzante en la distancia, que conduce a los curiosos PJs más y más adentro en el oscuro bosque, es un hada. Y el destino podría ser una bruja malvada u otro lugar desagradable.</p><p><strong>Botín:</strong> Las pequeñas bolsas que llevan las hadas están llenas de baratijas del bosque, pero algunas de esas bolsas son diez veces más grandes por dentro y pueden contener un puñado de monedas brillantes o un Cypher.</p><blockquote><p><strong>Intromisión del DJ:</strong> Aparece otra hada, y si el personaje falla una tirada de Defensa por Velocidad, sale volando con su arma u otra posesión importante.</p></blockquote><blockquote><p><strong>Nota del editor:</strong> Esta entrada combina dos criaturas con el mismo nombre de <a href=\"https://www.montecookgames.com/store/product/godforsaken/\"><em>Godforsaken</em></a> y <a href=\"https://www.montecookgames.com/store/product/we-are-all-mad-here/\"><em>We Are All Mad Here</em></a>.</p></blockquote>",
+    "settings": {
+      "general": {
+        "initiativeBonus": 0,
+        "hideArchive": false
+      },
+      "equipment": {
+        "ammo": {
+          "active": false
+        },
+        "attacks": {
+          "active": false
+        },
+        "armor": {
+          "active": false
+        },
+        "cyphers": {
+          "active": false,
+          "label": ""
+        },
+        "artifacts": {
+          "active": false,
+          "label": ""
+        },
+        "oddities": {
+          "active": false,
+          "label": ""
+        },
+        "materials": {
+          "active": false,
+          "label": ""
+        }
+      }
+    }
+  },
+  "prototypeToken": {
+    "name": "Hada",
+    "displayName": 50,
+    "actorLink": false,
+    "texture": {
+      "src": "modules/drsc-es-compendio-foundry/img/tokens/fey_faerie.webp",
+      "scaleX": 1,
+      "scaleY": 1,
+      "offsetX": 0,
+      "offsetY": 0,
+      "rotation": 0,
+      "tint": "#ffffff",
+      "anchorX": 0.5,
+      "anchorY": 0.5,
+      "fit": "contain",
+      "alphaThreshold": 0.75
+    },
+    "width": 1,
+    "height": 1,
+    "lockRotation": false,
+    "rotation": 0,
+    "alpha": 1,
+    "disposition": -1,
+    "displayBars": 20,
+    "bar1": {
+      "attribute": "pools.health"
+    },
+    "bar2": {
+      "attribute": "basic.level"
+    },
+    "light": {
+      "alpha": 0.5,
+      "angle": 360,
+      "bright": 0,
+      "color": null,
+      "coloration": 1,
+      "dim": 0,
+      "attenuation": 0.5,
+      "luminosity": 0.5,
+      "saturation": 0,
+      "contrast": 0,
+      "shadows": 0,
+      "animation": {
+        "type": null,
+        "speed": 5,
+        "intensity": 5,
+        "reverse": false
+      },
+      "darkness": {
+        "min": 0,
+        "max": 1
+      },
+      "negative": false,
+      "priority": 0
+    },
+    "sight": {
+      "enabled": false,
+      "range": 0,
+      "angle": 360,
+      "visionMode": "basic",
+      "color": null,
+      "attenuation": 0.1,
+      "brightness": 0,
+      "saturation": 0,
+      "contrast": 0
+    },
+    "detectionModes": [],
+    "flags": {},
+    "randomImg": false,
+    "appendNumber": false,
+    "prependAdjective": false,
+    "hexagonalShape": 0,
+    "occludable": {
+      "radius": 0
+    },
+    "ring": {
+      "enabled": false,
+      "colors": {
+        "ring": null,
+        "background": null
+      },
+      "effects": 1,
+      "subject": {
+        "scale": 1,
+        "texture": null
+      }
+    }
+  },
+  "items": [],
+  "effects": [],
+  "ownership": {
+    "default": 0,
+    "yThCrv1jSfPXOC2U": 3
+  },
+  "flags": {
+    "core": {
+      "sourceId": "Actor.YbqqaHSom0SOcCia"
+    }
+  },
+  "_stats": {
+    "systemId": "cyphersystem",
+    "systemVersion": "2.11.1",
+    "coreVersion": "12.331",
+    "createdTime": 1676279040601,
+    "modifiedTime": 1744887319051,
+    "lastModifiedBy": "8a7UeBuE2Te4Qbf0",
+    "compendiumSource": "Actor.YbqqaHSom0SOcCia",
+    "duplicateSource": null
+  },
+  "folder": null,
+  "sort": 14800000,
+  "_id": "oRuDHZO1VFtSBYCY",
+  "_key": "!actors!oRuDHZO1VFtSBYCY"
+}

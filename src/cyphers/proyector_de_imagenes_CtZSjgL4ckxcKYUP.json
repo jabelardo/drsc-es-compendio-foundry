@@ -1,0 +1,59 @@
+{
+  "name": "Proyector de imágenes",
+  "type": "cypher",
+  "img": "systems/cyphersystem/icons/items/cypher.svg",
+  "effects": [],
+  "folder": null,
+  "sort": 0,
+  "flags": {},
+  "_id": "CtZSjgL4ckxcKYUP",
+  "system": {
+    "version": 2,
+    "description": "<p><strong>Nivel:</strong> 1d6</p><p><strong>Efecto:</strong> Proyecta una de las siguientes imágenes inmóviles en la zona descrita durante una hora. La imagen aparece a distancia inmediata del usuario (larga distancia si el nivel del Cypher es 4 o superior, muy larga distancia si el nivel del Cypher es 6 o superior). Las escenas incluyen movimiento, sonido y olor. Tira un d100 para determinar la imagen.</p><table><thead></thead><tbody><tr><td>01-20</td><td>Criatura aterradora de una especie desconocida, que quizás ya no esté viva en el mundo (cubo de 3 m [10 pies])</td></tr><tr><td>21-40</td><td>Enorme máquina que oscurece la vista (cubo de 9 m [30 pies])</td></tr><tr><td>41-50</td><td>Hermosa escena pastoral (cubo de 15 m [50 pies])</td></tr><tr><td>51-60</td><td>Comida que parece deliciosa pero que puede no ser familiar (cubo de 3 m [10 pies])</td></tr><tr><td>61-80</td><td>Color sólido que oscurece la visión (cubo de 15 m [50 pies])</td></tr><tr><td>81-00</td><td>Escena incomprensible que es desorientadora y extraña (cubo de 6 m [20 pies ])</td></tr></tbody></table>",
+    "archived": false,
+    "favorite": false,
+    "basic": {
+      "level": "1d6",
+      "type": [
+        2,
+        1
+      ],
+      "identified": true
+    },
+    "settings": {
+      "general": {
+        "nameUnidentified": ""
+      }
+    },
+    "rollButton": {
+      "pool": "Pool",
+      "skill": "Practiced",
+      "assets": 0,
+      "effort1": 0,
+      "effort2": 0,
+      "effort3": 0,
+      "stepModifier": "eased",
+      "additionalSteps": 0,
+      "additionalCost": 0,
+      "damage": 0,
+      "damagePerLOE": 3,
+      "teen": "",
+      "bonus": 0
+    }
+  },
+  "ownership": {
+    "default": 0,
+    "k2TkElLx959B0lm5": 3
+  },
+  "_stats": {
+    "systemId": "cyphersystem",
+    "systemVersion": "3.0.0",
+    "coreVersion": "12.330",
+    "createdTime": null,
+    "modifiedTime": 1723472414058,
+    "lastModifiedBy": "8a7UeBuE2Te4Qbf0",
+    "compendiumSource": null,
+    "duplicateSource": null
+  },
+  "_key": "!items!CtZSjgL4ckxcKYUP"
+}

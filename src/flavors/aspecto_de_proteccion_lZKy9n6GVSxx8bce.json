@@ -1,0 +1,41 @@
+{
+  "name": "Aspecto de Protección",
+  "_id": "lZKy9n6GVSxx8bce",
+  "folder": null,
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {},
+  "categories": [],
+  "_key": "!journal!lZKy9n6GVSxx8bce",
+  "pages": [
+    {
+      "name": "Aspecto de Protección",
+      "type": "text",
+      "_id": "mGAmTXa4CrlamgRh",
+      "sort": 0,
+      "title": {
+        "show": true,
+        "level": 1
+      },
+      "image": {},
+      "text": {
+        "format": 1,
+        "content": "<p>@additional</p><p>@UUID[Compendium.drsc-es-compendio-foundry.cypher-journals.JournalEntry.nljou9QFHTRpm5EJ.JournalEntryPage.92Oi5zYBPikJEmxL]{Aspecto de Protección}</p><p>Los personajes con el aspecto de protección usan la magia para defenderse de entornos hostiles, sustancias peligrosas, criaturas peligrosas y poderes mentales intrusivos.</p><h2>Capacidades de protección de primer rango</h2><p>@ability @Compendium[drsc-es-compendio-foundry.abilities.SQ4RTDwdA0yiZ81b] @tier 1</p><p>@ability @Compendium[drsc-es-compendio-foundry.abilities.Q8xKsSOvoFWL1ePP] @tier 1</p><p>@ability @Compendium[drsc-es-compendio-foundry.abilities.59mslpID7ogppzMA] @tier 1</p><h2>Capacidades de protección de segundo rango</h2><p>@ability @Compendium[drsc-es-compendio-foundry.abilities.EmeGKuBt9nryxNDy] @tier 2</p><p>@ability @Compendium[drsc-es-compendio-foundry.abilities.uatcX3o1oB2Stc4u] @tier 2</p><p>@ability @Compendium[drsc-es-compendio-foundry.abilities.3Xoq7NLpshgG3VPY] @tier 2</p><h2>Capacidades de protección de tercer rango</h2><p>@ability @Compendium[drsc-es-compendio-foundry.abilities.yz1w8JR23mtlDX49] @tier 3</p><p>@ability @Compendium[drsc-es-compendio-foundry.abilities.yPVZmXWhUxustVdq] @tier 3</p><p>@ability @Compendium[drsc-es-compendio-foundry.abilities.shmCfe4DKPV15trC] @tier 3</p><h2>Capacidades de protección de cuarto rango</h2><p>@ability @Compendium[drsc-es-compendio-foundry.abilities.BjlHRj3hANsoqhKq] @tier 4</p><p>@ability @Compendium[drsc-es-compendio-foundry.abilities.XR8WeRW3OlbCIjlJ] @tier 4</p><p>@ability @Compendium[drsc-es-compendio-foundry.abilities.VsKeNcF252yKnh2O] @tier 4</p><h2>Capacidades de protección de quinto rango</h2><p>@ability @Compendium[drsc-es-compendio-foundry.abilities.FjXL6iSD1CJKbuGT] @tier 5</p><p>@ability @Compendium[drsc-es-compendio-foundry.abilities.lGbieMmnuoqsl4Jz] @tier 5</p><p>@ability @Compendium[drsc-es-compendio-foundry.abilities.sq2JJtnRtSthJSYL] @tier 5</p><h2>Capacidades de protección de sexto rango</h2><p>@ability @Compendium[drsc-es-compendio-foundry.abilities.cbXNxvPdWEbKF6nA] @tier 6</p><p>@ability @Compendium[drsc-es-compendio-foundry.abilities.QLRztjFH4YetYM6l] @tier 6</p>",
+        "markdown": ""
+      },
+      "video": {
+        "controls": true,
+        "volume": 0.5
+      },
+      "src": null,
+      "system": {},
+      "ownership": {
+        "default": -1
+      },
+      "flags": {},
+      "_key": "!journal.pages!lZKy9n6GVSxx8bce.mGAmTXa4CrlamgRh"
+    }
+  ]
+}

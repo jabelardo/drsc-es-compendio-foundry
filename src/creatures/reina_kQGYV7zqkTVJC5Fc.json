@@ -1,0 +1,173 @@
+{
+  "name": "Reina",
+  "type": "npc",
+  "img": "modules/drsc-es-compendio-foundry/img/dominio-publico/creature_queen.webp",
+  "system": {
+    "version": 4,
+    "basic": {
+      "level": 6
+    },
+    "pools": {
+      "health": {
+        "value": 18,
+        "max": 18
+      }
+    },
+    "combat": {
+      "damage": 4,
+      "armor": 0
+    },
+    "description": "",
+    "notes": "<p>Ah, la Reina Malvada. Gobernante de la tierra, vigilante en el espejo. Llena de magia, despiadada y de lengua afilada. Las reinas malvadas y perversas abundan en los cuentos de hadas, desde las que no tienen nombre y sólo se recuerdan por sus maldades, hasta aquellas cuyos nombres nunca se olvidarán: La Reina Grimilda, Maléfica, la Reina de Corazones y la Bruja Blanca. Estas reinas buscan el poder por el poder, sin importarles la destrucción que dejan a su paso.</p><p>Por supuesto, no todas las reinas son malvadas, sólo las más conocidas. Pero todas son poderosas a su manera, aunque se vean obligadas a ocultarlo por sus circunstancias. Aunque también ansían el poder, lo buscan para proteger sus tierras, a su gente y a sus seres queridos.</p><p><strong>Motivación:</strong> Poder</p><p><strong>Entorno:</strong> En cualquier lugar, pero normalmente en ciudades y pueblos, donde hay gente que les admira y les teme</p><p><strong>Salud:</strong> 18</p><p><strong>Daño que inflige:</strong> 4 puntos</p><p><strong>Movimiento:</strong> Corto</p><p><strong>Combate:</strong> Las reinas casi siempre llevan un artefacto de gran poder, como un báculo, una corona, espejo o espada, que les otorga capacidades y habilidades únicas.</p><p>Las reinas suelen tener familiares, como cuervos, que luchan por ellas o a su lado. La mayoría de los familiares pueden hacer 4 puntos de daño con un ataque.</p><p>Algunas reinas también pueden ser brujas o criaturas feéricas, y por lo tanto tienen la capacidad de utilizar uno o dos hechizos y maldiciones que las brujas y feéricas también utilizan.</p><h6>Reinas por nivel</h6><ul><li>@UUID[Compendium.drsc-es-compendio-foundry.creatures.Actor.4pvPcndScX6LTvg3]{La Reina de las Nieves}</li><li>@UUID[Compendium.drsc-es-compendio-foundry.creatures.Actor.hnsxMLrv2mMtMf6w]{La Reina Roja}</li><li>@UUID[Compendium.drsc-es-compendio-foundry.creatures.Actor.P54H0GZsiQOBe5sp]{Reina Grimilda}</li></ul><h6>Reina Grimilda [Queen Grimhilde]</h6><p>Quizá más conocida por sus intentos de matar a Blancanieves mediante magia y veneno, Grimilda también tiene otras pasiones y talentos. Busca formas de hacer que todos los seres obedezcan sus órdenes, empezando por el cazador que tan estúpida y voluntariamente la engañó hace tanto tiempo.</p><p><strong>Entorno:</strong> Uno de sus muchos castillos, el bosque</p><p><strong>Armadura:</strong> 2</p><p><strong>Salud:</strong> 18</p><p><strong>Daño que inflige:</strong> 4 puntos</p><p><strong>Movimiento:</strong> Corto</p><p><strong>Combate:</strong> Sus buitres familiares se arremolinan en torno a todos los enemigos a corto alcance, derribándolos e infligen 4 puntos de daño. Puede usar las siguientes habilidades de bruja: glamour, encarcelar y seducir.</p><blockquote><p><strong>Buitres familiares:</strong> nivel 4</p></blockquote><p><strong>Interacción:</strong> Grimhilde es astuta y retorcida, siempre urdiendo planes contra aquellos que le hacen daño, que amenazan con opacarla o que han llamado su atención de alguna manera.</p><p><strong>Uso:</strong> Los personajes entran en una zona que está bajo el poder de Grimilda y deben enfrentarse a su ira.</p><p><strong>Botín:</strong> Ella tiene un artefacto espejo espejo, así como 1d6 Cyphers (a menudo veneno).</p><h6>La Reina Roja [The Red Queen]</h6><p>La Reina Roja nunca ha gritado \"¡Que le corten la cabeza!\". De hecho, nunca ha gritado. Son unos modales horribles y, además, cuando sabes cómo manejar el poder, no necesitas todo ese ruido y caos. Basta con susurrar y quedarse quieta, y todo el mundo se callará educadamente y escuchará.</p><p><strong>Entorno:</strong> Cenas educadas y reuniones sociales</p><p><strong>Armadura:</strong> 1</p><p><strong>Combate:</strong> Prefiere el combate verbal al físico e inflige 3 puntos de daño con un solo comentario cortante o una réplica mordaz.</p><p><strong>Interacción:</strong> La Reina Roja es bastante correcta y habladora, la perfecta anfitriona y la perfecta invitada. La única vez que se enfada es cuando sale el tema de su hermana, la Reina de Corazones.</p><p><strong>Uso:</strong> Mientras asisten a una fiesta para robar algo, los personajes son atrapados por la Reina Roja.</p><h6>La Reina de las Nieves [The Snow Queen]</h6><p>La Reina de las Nieves gobierna sobre las \"abejas de nieve\", copos de nieve que parecen abejas. Mantiene un palacio ornamentado rodeado de jardines en las tierras del permafrost, pero se la puede ver en otros lugares del mundo donde se agrupen copos de nieve. Muchos dicen que es fría, y no les falta razón. Lleva tanto tiempo formando parte de la nieve que es posible que ya no recuerde la calidez, la bondad o el amor.</p><p><strong>Entorno:</strong> Cualquier lugar donde haya nieve, hielo o invierno.</p><p><strong>Armadura:</strong> 2 (de muros de hielo personales)</p><p><strong>Combate:</strong> Crea una tormenta de nieve que ciega a todos los enemigos a largo alcance durante tres rondas; llueven fragmentos de hielo sobre todos los enemigos a largo alcance, infligiendo 2 puntos de daño; el reno familiar inflige 5 puntos de daño con sus cuernos.</p><p><strong>Interacción:</strong> La Reina de las Nieves no es malvada, sólo ha olvidado lo que significa ser humano, con necesidades y corazones humanos (no es que alguna vez fuera realmente humana, pero eso es una historia para otro momento). Está dispuesta a negociar si entiende lo que consigue con ello.</p><p><strong>Uso:</strong> La Reina de las Nieves custodia la entrada a un lugar al que los personajes necesitan entrar.</p>",
+    "settings": {
+      "general": {
+        "initiativeBonus": 0,
+        "hideArchive": false
+      },
+      "equipment": {
+        "ammo": {
+          "active": false
+        },
+        "attacks": {
+          "active": false
+        },
+        "armor": {
+          "active": false
+        },
+        "cyphers": {
+          "active": false,
+          "label": ""
+        },
+        "artifacts": {
+          "active": false,
+          "label": ""
+        },
+        "oddities": {
+          "active": false,
+          "label": ""
+        },
+        "materials": {
+          "active": false,
+          "label": ""
+        }
+      }
+    }
+  },
+  "prototypeToken": {
+    "name": "Reina",
+    "displayName": 50,
+    "actorLink": false,
+    "texture": {
+      "src": "modules/drsc-es-compendio-foundry/img/dominio-publico/creature_queen.webp",
+      "scaleX": 1,
+      "scaleY": 1,
+      "offsetX": 0,
+      "offsetY": 0,
+      "rotation": 0,
+      "tint": "#ffffff",
+      "anchorX": 0.5,
+      "anchorY": 0.5,
+      "fit": "contain",
+      "alphaThreshold": 0.75
+    },
+    "width": 1,
+    "height": 1,
+    "lockRotation": false,
+    "rotation": 0,
+    "alpha": 1,
+    "disposition": -1,
+    "displayBars": 20,
+    "bar1": {
+      "attribute": "pools.health"
+    },
+    "bar2": {
+      "attribute": "basic.level"
+    },
+    "light": {
+      "alpha": 0.5,
+      "angle": 360,
+      "bright": 0,
+      "color": null,
+      "coloration": 1,
+      "dim": 0,
+      "attenuation": 0.5,
+      "luminosity": 0.5,
+      "saturation": 0,
+      "contrast": 0,
+      "shadows": 0,
+      "animation": {
+        "type": null,
+        "speed": 5,
+        "intensity": 5,
+        "reverse": false
+      },
+      "darkness": {
+        "min": 0,
+        "max": 1
+      },
+      "negative": false,
+      "priority": 0
+    },
+    "sight": {
+      "enabled": false,
+      "range": 0,
+      "angle": 360,
+      "visionMode": "basic",
+      "color": null,
+      "attenuation": 0.1,
+      "brightness": 0,
+      "saturation": 0,
+      "contrast": 0
+    },
+    "detectionModes": [],
+    "flags": {
+      "barbrawl": {
+        "resourceBars": {}
+      }
+    },
+    "randomImg": false,
+    "appendNumber": false,
+    "prependAdjective": false,
+    "hexagonalShape": 0,
+    "occludable": {
+      "radius": 0
+    },
+    "ring": {
+      "enabled": false,
+      "colors": {
+        "ring": null,
+        "background": null
+      },
+      "effects": 1,
+      "subject": {
+        "scale": 1,
+        "texture": null
+      }
+    }
+  },
+  "items": [],
+  "effects": [],
+  "ownership": {
+    "default": 0,
+    "yThCrv1jSfPXOC2U": 3
+  },
+  "flags": {
+    "core": {
+      "sourceId": "Actor.rNLPwsZXqGolf7N4"
+    }
+  },
+  "_stats": {
+    "systemId": "cyphersystem",
+    "systemVersion": "2.11.1",
+    "coreVersion": "12.331",
+    "createdTime": 1685371961937,
+    "modifiedTime": 1744893427705,
+    "lastModifiedBy": "8a7UeBuE2Te4Qbf0",
+    "compendiumSource": "Actor.rNLPwsZXqGolf7N4",
+    "duplicateSource": null
+  },
+  "folder": null,
+  "sort": 13700000,
+  "_id": "kQGYV7zqkTVJC5Fc",
+  "_key": "!actors!kQGYV7zqkTVJC5Fc"
+}

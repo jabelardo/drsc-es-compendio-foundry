@@ -1,0 +1,41 @@
+{
+  "name": "Domina los hechizos",
+  "_id": "e0qc89qqZMD07TsS",
+  "folder": null,
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {},
+  "categories": [],
+  "_key": "!journal!e0qc89qqZMD07TsS",
+  "pages": [
+    {
+      "name": "Domina los hechizos",
+      "type": "text",
+      "_id": "W0h05H8r4XeATRSU",
+      "sort": 0,
+      "title": {
+        "show": true,
+        "level": 1
+      },
+      "image": {},
+      "text": {
+        "format": 1,
+        "content": "<p>@focus</p><p>@UUID[Compendium.drsc-es-compendio-foundry.cypher-journals.JournalEntry.HU5p27cbP2MeMvJY.JournalEntryPage.p32nC6E8L2E8u5TK]{Domina los hechizos}</p><p>Eres especialista en lanzamiento de hechizos y posees un libro de hechizos, puedes lanzar rápidamente hechizos de relámpagos arqueados, fuegos ondulantes, sombras crepitantes e invocaciones.</p><p>@ability @Compendium[drsc-es-compendio-foundry.abilities.EyAIsiqJGCspQFcu] @tier 1</p><p>@ability @Compendium[drsc-es-compendio-foundry.abilities.Yg6jEM07HAccDcNC] @tier 2</p><p>Elige uno de:</p><p>@ability @Compendium[drsc-es-compendio-foundry.abilities.NgHLZq3tZ3CFJvYv] @tier 3</p><p>@ability @Compendium[drsc-es-compendio-foundry.abilities.wEWyNKnVgVOjsyms] @tier 3</p><p>@ability @Compendium[drsc-es-compendio-foundry.abilities.2t9oGZRuFhLCKjsa] @tier 4</p><p>@ability @Compendium[drsc-es-compendio-foundry.abilities.ZK9Ruc53rKBqU93i] @tier 5</p><p>Elige uno de:</p><p>@ability @Compendium[drsc-es-compendio-foundry.abilities.LnZkUlKUuuD7iW3P] @tier 6</p><p>@ability @Compendium[drsc-es-compendio-foundry.abilities.Gsre3acJaxhGBa0S] @tier 6</p>",
+        "markdown": ""
+      },
+      "video": {
+        "controls": true,
+        "volume": 0.5
+      },
+      "src": null,
+      "system": {},
+      "ownership": {
+        "default": -1
+      },
+      "flags": {},
+      "_key": "!journal.pages!e0qc89qqZMD07TsS.W0h05H8r4XeATRSU"
+    }
+  ]
+}

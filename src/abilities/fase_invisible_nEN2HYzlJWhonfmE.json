@@ -1,0 +1,63 @@
+{
+  "_id": "nEN2HYzlJWhonfmE",
+  "name": "Fase invisible",
+  "type": "ability",
+  "img": "systems/cyphersystem/icons/items/ability.svg",
+  "effects": [],
+  "folder": null,
+  "sort": 0,
+  "flags": {
+    "core": {
+      "sourceId": "Compendium.drsc-es-compendio-foundry.abilities.nEN2HYzlJWhonfmE"
+    }
+  },
+  "system": {
+    "version": 2,
+    "description": "<p>Te vuelves invisible mientras usas @UUID[Compendium.drsc-es-compendio-foundry.abilities.Item.3t1QshyGYnCSo12z]{Esprint en fase} y durante la siguiente ronda. Mientras eres invisible, el sigilo se alivia en dos grados y la Defensa por Velocidad se alivia en dos grados (esto reemplaza el recurso de las tareas de Defensa por Velocidad proporcionada por @UUID[Compendium.drsc-es-compendio-foundry.abilities.Item.3t1QshyGYnCSo12z]{Esprint en fase}). El primer ataque que realices utilizando cualquiera de las capacidades de ataque de @UUID[Compendium.drsc-es-compendio-foundry.cypher-journals.JournalEntry.HU5p27cbP2MeMvJY.JournalEntryPage.zh7JWjoDfbMGmHbR]{Destroza los muros del mundo} también se alivia en dos grados; sin embargo, si atacas a una criatura, @UUID[Compendium.drsc-es-compendio-foundry.abilities.Item.nEN2HYzlJWhonfmE]{Fase invisible} termina inmediatamente en lugar de durar una ronda adicional. Si tienes la capacidad @UUID[Compendium.drsc-es-compendio-foundry.abilities.Item.wvlSlYCJyrJuFqtn]{Invisibilidad}, puedes permanecer invisible durante toda la ronda, lo que significa que si utilizas @UUID[Compendium.drsc-es-compendio-foundry.abilities.Item.n81xGnZHydeXmIRc]{Arañar la existencia} o @UUID[Compendium.drsc-es-compendio-foundry.abilities.Item.P9HlASUtyiOXghBZ]{Destrozar existencia}, el ataque a cada objetivo a lo largo de tu camino se alivia en dos grados. Capacitador.</p>",
+    "archived": false,
+    "favorite": false,
+    "settings": {
+      "rollButton": {
+        "pool": "Pool",
+        "skill": "Practiced",
+        "assets": 0,
+        "effort1": 0,
+        "effort2": 0,
+        "effort3": 0,
+        "stepModifier": "eased",
+        "additionalSteps": 0,
+        "additionalCost": 0,
+        "damage": 0,
+        "damagePerLOE": 3,
+        "teen": "",
+        "bonus": 0,
+        "macroUuid": "",
+        "macroExecuteAsGM": false
+      },
+      "general": {
+        "sorting": "Ability",
+        "spellTier": "low",
+        "unmaskedForm": "Mask"
+      }
+    },
+    "basic": {
+      "cost": "4",
+      "pool": "Might"
+    }
+  },
+  "ownership": {
+    "default": 0,
+    "k2TkElLx959B0lm5": 3
+  },
+  "_stats": {
+    "systemId": "cyphersystem",
+    "systemVersion": "2.0.0-a1",
+    "coreVersion": "12.328",
+    "createdTime": null,
+    "modifiedTime": 1664959720459,
+    "lastModifiedBy": "rLeavHPrdkq6xjNt",
+    "compendiumSource": "Compendium.drsc-es-compendio-foundry.abilities.nEN2HYzlJWhonfmE",
+    "duplicateSource": null
+  },
+  "_key": "!items!nEN2HYzlJWhonfmE"
+}

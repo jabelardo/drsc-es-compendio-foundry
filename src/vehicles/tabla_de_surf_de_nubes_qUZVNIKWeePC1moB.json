@@ -1,0 +1,161 @@
+{
+  "name": "Tabla de surf de nubes",
+  "type": "vehicle",
+  "img": "modules/drsc-es-compendio-foundry/img/tokens/vehicle_aircraft.webp",
+  "system": {
+    "version": 4,
+    "basic": {
+      "level": 1,
+      "crew": 1,
+      "weaponSystems": 0
+    },
+    "description": "",
+    "notes": "<p>Un ala voladora de plástico inteligente de 4 m [12 pies] de largo abierta al entorno sobre la que se sitúa un único piloto; el piloto debe tener éxito en una tirada de Velocidad de dificultad 1 cada ronda. En combate, se desplaza una larga distancia cada ronda, pero en viajes largos, puede moverse hasta 130 km/h [80 mph]. A menudo se utiliza para surfear por las nubes en Venus.</p>",
+    "settings": {
+      "general": {
+        "hideArchive": false,
+        "initiativeBonus": ""
+      },
+      "equipment": {
+        "ammo": {
+          "active": false
+        },
+        "attacks": {
+          "active": false
+        },
+        "armor": {
+          "active": false
+        },
+        "cyphers": {
+          "active": false,
+          "label": ""
+        },
+        "artifacts": {
+          "active": false,
+          "label": ""
+        },
+        "oddities": {
+          "active": false,
+          "label": ""
+        },
+        "materials": {
+          "active": false,
+          "label": ""
+        }
+      }
+    }
+  },
+  "prototypeToken": {
+    "name": "Tabla de surf de nubes",
+    "displayName": 50,
+    "actorLink": false,
+    "texture": {
+      "src": "modules/drsc-es-compendio-foundry/img/tokens/vehicle_aircraft.webp",
+      "scaleX": 1,
+      "scaleY": 1,
+      "offsetX": 0,
+      "offsetY": 0,
+      "rotation": 0,
+      "tint": "#ffffff",
+      "anchorX": 0.5,
+      "anchorY": 0.5,
+      "fit": "contain",
+      "alphaThreshold": 0.75
+    },
+    "width": 1,
+    "height": 1,
+    "lockRotation": false,
+    "rotation": 0,
+    "alpha": 1,
+    "disposition": -1,
+    "displayBars": 0,
+    "bar1": {
+      "attribute": null
+    },
+    "bar2": {
+      "attribute": null
+    },
+    "light": {
+      "alpha": 0.5,
+      "angle": 360,
+      "bright": 0,
+      "color": null,
+      "coloration": 1,
+      "dim": 0,
+      "attenuation": 0.5,
+      "luminosity": 0.5,
+      "saturation": 0,
+      "contrast": 0,
+      "shadows": 0,
+      "animation": {
+        "type": null,
+        "speed": 5,
+        "intensity": 5,
+        "reverse": false
+      },
+      "darkness": {
+        "min": 0,
+        "max": 1
+      },
+      "negative": false,
+      "priority": 0
+    },
+    "sight": {
+      "enabled": false,
+      "range": 0,
+      "angle": 360,
+      "visionMode": "basic",
+      "color": null,
+      "attenuation": 0.1,
+      "brightness": 0,
+      "saturation": 0,
+      "contrast": 0
+    },
+    "detectionModes": [],
+    "flags": {},
+    "randomImg": false,
+    "appendNumber": false,
+    "prependAdjective": false,
+    "hexagonalShape": 0,
+    "occludable": {
+      "radius": 0
+    },
+    "ring": {
+      "enabled": false,
+      "colors": {
+        "ring": null,
+        "background": null
+      },
+      "effects": 1,
+      "subject": {
+        "scale": 1,
+        "texture": null
+      }
+    }
+  },
+  "items": [],
+  "effects": [],
+  "ownership": {
+    "default": 0,
+    "yThCrv1jSfPXOC2U": 3
+  },
+  "flags": {
+    "core": {
+      "sourceId": "Actor.GQC9QVG8dzY4cNux"
+    }
+  },
+  "_stats": {
+    "systemId": "cyphersystem",
+    "systemVersion": "2.11.1",
+    "coreVersion": "12.328",
+    "createdTime": 1676906911586,
+    "modifiedTime": 1701786647340,
+    "lastModifiedBy": "Uisw3qTuRNq96b4I",
+    "compendiumSource": "Actor.GQC9QVG8dzY4cNux",
+    "duplicateSource": null
+  },
+  "folder": "LSU1AIg3cN6L7bwU",
+  "sort": 75000,
+  "_id": "qUZVNIKWeePC1moB",
+  "_key": "!actors!qUZVNIKWeePC1moB"
+}

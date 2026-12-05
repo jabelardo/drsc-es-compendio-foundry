@@ -1,0 +1,44 @@
+{
+  "name": "Diadema de muerte",
+  "type": "cypher",
+  "img": "systems/cyphersystem/icons/items/cypher.svg",
+  "system": {
+    "version": 2,
+    "description": "<p><strong>Nivel:</strong> 1d6 + 4</p><p><strong>Aspecto:</strong> Corona hecha de plumas, trozos de hueso, pelo quemado y dientes viejos.</p><p><strong>Efecto:</strong> Cuando se lleva en la cabeza de alguien, se enlaza sobre una extremidad o se coloca de otro modo sobre su persona, la corona inflige un daño igual a su nivel.</p>",
+    "archived": false,
+    "favorite": false,
+    "basic": {
+      "level": "1d6+4",
+      "type": [
+        2,
+        1
+      ],
+      "identified": true
+    },
+    "settings": {
+      "general": {
+        "nameUnidentified": ""
+      }
+    }
+  },
+  "effects": [],
+  "flags": {},
+  "_stats": {
+    "systemId": "cyphersystem",
+    "systemVersion": "3.0.0",
+    "coreVersion": "12.330",
+    "createdTime": 1685276886675,
+    "modifiedTime": 1723474150797,
+    "lastModifiedBy": "8a7UeBuE2Te4Qbf0",
+    "compendiumSource": null,
+    "duplicateSource": null
+  },
+  "_id": "Ik5lk31LXgGqXOU3",
+  "folder": null,
+  "sort": 0,
+  "ownership": {
+    "default": 0,
+    "yThCrv1jSfPXOC2U": 3
+  },
+  "_key": "!items!Ik5lk31LXgGqXOU3"
+}

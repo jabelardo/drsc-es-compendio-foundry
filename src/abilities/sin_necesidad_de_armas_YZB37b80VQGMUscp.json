@@ -1,0 +1,63 @@
+{
+  "_id": "YZB37b80VQGMUscp",
+  "name": "Sin necesidad de armas",
+  "type": "ability",
+  "img": "systems/cyphersystem/icons/items/ability.svg",
+  "effects": [],
+  "folder": null,
+  "sort": 0,
+  "flags": {
+    "core": {
+      "sourceId": "Compendium.drsc-es-compendio-foundry.abilities.YZB37b80VQGMUscp"
+    }
+  },
+  "system": {
+    "version": 2,
+    "description": "<p>Cuando realizas un ataque sin armas (como un puñetazo o una patada), cuenta como un arma media en lugar de un arma ligera. Capacitador.</p><blockquote><p><strong>Nota del editor:</strong> El DJ podría permitir aun así que un PJ con @UUID[Compendium.drsc-es-compendio-foundry.abilities.Item.YZB37b80VQGMUscp]{Sin necesidad de armas} haga ataques sin armas como si usara un @UUID[Compendium.drsc-es-compendio-foundry.cypher-journals.JournalEntry.7Ihgd5WyQWeu13h3.JournalEntryPage.9Si2uMHchclN4kKG]{arma ligera}: inflige menos daño, pero el @UUID[Compendium.drsc-es-compendio-foundry.cypher-journals.JournalEntry.mgiS3RdzS6b5sIPJ.JournalEntryPage.Bp8D4zn2J0CsrqaP]{ataque} se alivia.</p></blockquote>",
+    "archived": false,
+    "favorite": false,
+    "settings": {
+      "rollButton": {
+        "pool": "Pool",
+        "skill": "Practiced",
+        "assets": 0,
+        "effort1": 0,
+        "effort2": 0,
+        "effort3": 0,
+        "stepModifier": "eased",
+        "additionalSteps": 0,
+        "additionalCost": 0,
+        "damage": 0,
+        "damagePerLOE": 3,
+        "teen": "",
+        "bonus": 0,
+        "macroUuid": "",
+        "macroExecuteAsGM": false
+      },
+      "general": {
+        "sorting": "Ability",
+        "spellTier": "low",
+        "unmaskedForm": "Mask"
+      }
+    },
+    "basic": {
+      "cost": "0",
+      "pool": "Pool"
+    }
+  },
+  "ownership": {
+    "default": 0,
+    "k2TkElLx959B0lm5": 3
+  },
+  "_stats": {
+    "systemId": "cyphersystem",
+    "systemVersion": "2.0.0-a1",
+    "coreVersion": "12.328",
+    "createdTime": null,
+    "modifiedTime": 1664959721943,
+    "lastModifiedBy": "rLeavHPrdkq6xjNt",
+    "compendiumSource": "Compendium.drsc-es-compendio-foundry.abilities.YZB37b80VQGMUscp",
+    "duplicateSource": null
+  },
+  "_key": "!items!YZB37b80VQGMUscp"
+}

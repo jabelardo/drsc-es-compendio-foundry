@@ -1,0 +1,41 @@
+{
+  "name": "Vuela más rápido que una bala",
+  "_id": "sDIxGKo6xQvxhC0P",
+  "folder": null,
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {},
+  "categories": [],
+  "_key": "!journal!sDIxGKo6xQvxhC0P",
+  "pages": [
+    {
+      "name": "Vuela más rápido que una bala",
+      "type": "text",
+      "_id": "cBECgj8lplR76Ksy",
+      "sort": 0,
+      "title": {
+        "show": true,
+        "level": 1
+      },
+      "image": {},
+      "text": {
+        "format": 1,
+        "content": "<p>@focus</p><p>@UUID[Compendium.drsc-es-compendio-foundry.cypher-journals.JournalEntry.HU5p27cbP2MeMvJY.JournalEntryPage.htI7XqvQc5nOpSv2]{Vuela más rápido que una bala}</p><p>Puedes volar y eres super fuerte, difícil de herir y también rápido. ¿Hay algo que no puedas hacer?</p><p>@ability @Compendium[drsc-es-compendio-foundry.abilities.UCR0rx32kEsTcgnF] @tier 1</p><p>@ability @Compendium[drsc-es-compendio-foundry.abilities.4necR0YTsaij4ojD] @tier 2</p><p>Elige uno de:</p><p>@ability @Compendium[drsc-es-compendio-foundry.abilities.sPheWt9emoY3PCA8] @tier 3</p><p>@ability @Compendium[drsc-es-compendio-foundry.abilities.rYyymKUc0QKWdNsy] @tier 3</p><p>@ability @Compendium[drsc-es-compendio-foundry.abilities.Zps9ZUc9RD1mRDEK] @tier 4</p><p>@ability @Compendium[drsc-es-compendio-foundry.abilities.s68x7VxwueUkCkOg] @tier 4</p><p>@ability @Compendium[drsc-es-compendio-foundry.abilities.sbGo2i4oqy1aUeQ6] @tier 5</p><p>Elige uno de:</p><p>@ability @Compendium[drsc-es-compendio-foundry.abilities.IUlsD8Zxp8AYbO4h] @tier 6</p><p>@ability @Compendium[drsc-es-compendio-foundry.abilities.NMgopYfoagESHtea] @tier 6</p>",
+        "markdown": ""
+      },
+      "video": {
+        "controls": true,
+        "volume": 0.5
+      },
+      "src": null,
+      "system": {},
+      "ownership": {
+        "default": -1
+      },
+      "flags": {},
+      "_key": "!journal.pages!sDIxGKo6xQvxhC0P.cBECgj8lplR76Ksy"
+    }
+  ]
+}

@@ -1,0 +1,45 @@
+{
+  "name": "Libro negro",
+  "type": "artifact",
+  "img": "systems/cyphersystem/icons/items/artifact.svg",
+  "system": {
+    "version": 2,
+    "description": "<p>Nivel 6; permite al usuario lanzar animar, sangre en piedra, encantar o paso interminable. Lanzar un hechizo del libro negro cuesta 2 puntos de Intelecto y es una acción.</p>",
+    "archived": false,
+    "favorite": false,
+    "basic": {
+      "level": "6",
+      "depletion": "1 en [[/r d6]]",
+      "identified": true
+    },
+    "settings": {
+      "general": {
+        "nameUnidentified": ""
+      }
+    }
+  },
+  "effects": [],
+  "ownership": {
+    "default": 0,
+    "yThCrv1jSfPXOC2U": 3
+  },
+  "flags": {
+    "core": {
+      "sourceId": "Item.IAVYM2AcA4uwJRDK"
+    }
+  },
+  "_stats": {
+    "systemId": "cyphersystem",
+    "systemVersion": "2.6.0",
+    "coreVersion": "12.328",
+    "createdTime": 1685358924347,
+    "modifiedTime": 1685359045430,
+    "lastModifiedBy": "yThCrv1jSfPXOC2U",
+    "compendiumSource": "Item.IAVYM2AcA4uwJRDK",
+    "duplicateSource": null
+  },
+  "folder": null,
+  "sort": 0,
+  "_id": "8pQDZ9uV9pUCYDu7",
+  "_key": "!items!8pQDZ9uV9pUCYDu7"
+}

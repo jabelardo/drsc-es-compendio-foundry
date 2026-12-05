@@ -1,0 +1,609 @@
+{
+  "name": "Artefactos mayores de fantasía",
+  "img": "icons/svg/d20-grey.svg",
+  "description": "",
+  "results": [
+    {
+      "type": "pack",
+      "weight": 3,
+      "range": [
+        1,
+        3
+      ],
+      "drawn": false,
+      "text": "Ángel guardián",
+      "img": "systems/cyphersystem/icons/items/artifact.svg",
+      "documentCollection": "drsc-es-compendio-foundry.artifacts-fantasy",
+      "documentId": "Hanw3m7cRoN6XrsV",
+      "_id": "Elw9UUKZ7H8kooxE",
+      "flags": {},
+      "_key": "!tables.results!ULWiGyuqZMMVeTVP.Elw9UUKZ7H8kooxE"
+    },
+    {
+      "type": "pack",
+      "weight": 1,
+      "range": [
+        4,
+        4
+      ],
+      "drawn": false,
+      "text": "Libro de todos los hechizos",
+      "img": "systems/cyphersystem/icons/items/artifact.svg",
+      "documentCollection": "drsc-es-compendio-foundry.artifacts-fantasy",
+      "documentId": "zj9w31ZJ4atMxA1H",
+      "_id": "imlieLQc0SPFS34g",
+      "flags": {},
+      "_key": "!tables.results!ULWiGyuqZMMVeTVP.imlieLQc0SPFS34g"
+    },
+    {
+      "type": "pack",
+      "weight": 1,
+      "range": [
+        5,
+        5
+      ],
+      "drawn": false,
+      "text": "Capa de Balakar",
+      "img": "systems/cyphersystem/icons/items/artifact.svg",
+      "documentCollection": "drsc-es-compendio-foundry.artifacts-fantasy",
+      "documentId": "04OKw1i6SZShGMck",
+      "_id": "Z64thSFwq3hp5tNs",
+      "flags": {},
+      "_key": "!tables.results!ULWiGyuqZMMVeTVP.Z64thSFwq3hp5tNs"
+    },
+    {
+      "type": "pack",
+      "weight": 2,
+      "range": [
+        6,
+        7
+      ],
+      "drawn": false,
+      "text": "Corona de ojos",
+      "img": "systems/cyphersystem/icons/items/artifact.svg",
+      "documentCollection": "drsc-es-compendio-foundry.artifacts-fantasy",
+      "documentId": "ZOb1WsbQqL21l9yf",
+      "_id": "5WTkhVGD9skPHQQv",
+      "flags": {},
+      "_key": "!tables.results!ULWiGyuqZMMVeTVP.5WTkhVGD9skPHQQv"
+    },
+    {
+      "type": "pack",
+      "weight": 1,
+      "range": [
+        8,
+        8
+      ],
+      "drawn": false,
+      "text": "Guadaña de la muerte",
+      "img": "systems/cyphersystem/icons/items/artifact.svg",
+      "documentCollection": "drsc-es-compendio-foundry.artifacts-fantasy",
+      "documentId": "FJztB0enBQZvHIrI",
+      "_id": "Tz6Z91ZNnwEq0sUg",
+      "flags": {},
+      "_key": "!tables.results!ULWiGyuqZMMVeTVP.Tz6Z91ZNnwEq0sUg"
+    },
+    {
+      "type": "pack",
+      "weight": 2,
+      "range": [
+        9,
+        10
+      ],
+      "drawn": false,
+      "text": "Pieldemonio",
+      "img": "systems/cyphersystem/icons/items/artifact.svg",
+      "documentCollection": "drsc-es-compendio-foundry.artifacts-fantasy",
+      "documentId": "xKbC8Jio17hRAIMr",
+      "_id": "6QmSvaAsEdZI0j1L",
+      "flags": {},
+      "_key": "!tables.results!ULWiGyuqZMMVeTVP.6QmSvaAsEdZI0j1L"
+    },
+    {
+      "type": "pack",
+      "weight": 1,
+      "range": [
+        11,
+        11
+      ],
+      "drawn": false,
+      "text": "Hoja rúnica demoníaca",
+      "img": "systems/cyphersystem/icons/items/artifact.svg",
+      "documentCollection": "drsc-es-compendio-foundry.artifacts-fantasy",
+      "documentId": "9ePVXWxTpO2eEVpr",
+      "_id": "aAXhQcsJDnzI8CGL",
+      "flags": {},
+      "_key": "!tables.results!ULWiGyuqZMMVeTVP.aAXhQcsJDnzI8CGL"
+    },
+    {
+      "type": "pack",
+      "weight": 4,
+      "range": [
+        12,
+        15
+      ],
+      "drawn": false,
+      "text": "Arma Linguodracónica",
+      "img": "systems/cyphersystem/icons/items/artifact.svg",
+      "documentCollection": "drsc-es-compendio-foundry.artifacts-fantasy",
+      "documentId": "zyG6DRzLMhA5B9uW",
+      "_id": "qNhzIO8C3LylECm2",
+      "flags": {},
+      "_key": "!tables.results!ULWiGyuqZMMVeTVP.qNhzIO8C3LylECm2"
+    },
+    {
+      "type": "pack",
+      "weight": 3,
+      "range": [
+        16,
+        18
+      ],
+      "drawn": false,
+      "text": "Soldados Dentodracónicos",
+      "img": "systems/cyphersystem/icons/items/artifact.svg",
+      "documentCollection": "drsc-es-compendio-foundry.artifacts-fantasy",
+      "documentId": "bEtpuJqeoUEAslSS",
+      "_id": "iqbTeRvz8qdY6kt5",
+      "flags": {},
+      "_key": "!tables.results!ULWiGyuqZMMVeTVP.iqbTeRvz8qdY6kt5"
+    },
+    {
+      "type": "pack",
+      "weight": 2,
+      "range": [
+        19,
+        20
+      ],
+      "drawn": false,
+      "text": "Guantes de explorador",
+      "img": "systems/cyphersystem/icons/items/artifact.svg",
+      "documentCollection": "drsc-es-compendio-foundry.artifacts-fantasy",
+      "documentId": "s4YrC7OLgL45kOQs",
+      "_id": "hPWHvCS9iLROhgZB",
+      "flags": {},
+      "_key": "!tables.results!ULWiGyuqZMMVeTVP.hPWHvCS9iLROhgZB"
+    },
+    {
+      "type": "pack",
+      "weight": 3,
+      "range": [
+        21,
+        23
+      ],
+      "drawn": false,
+      "text": "Capa de halcón",
+      "img": "systems/cyphersystem/icons/items/artifact.svg",
+      "documentCollection": "drsc-es-compendio-foundry.artifacts-fantasy",
+      "documentId": "Pa5LBygiQvxTtwTT",
+      "_id": "GZUwVn89IgTvwc86",
+      "flags": {},
+      "_key": "!tables.results!ULWiGyuqZMMVeTVP.GZUwVn89IgTvwc86"
+    },
+    {
+      "type": "pack",
+      "weight": 2,
+      "range": [
+        24,
+        25
+      ],
+      "drawn": false,
+      "text": "Alfombra voladora",
+      "img": "systems/cyphersystem/icons/items/artifact.svg",
+      "documentCollection": "drsc-es-compendio-foundry.artifacts-fantasy",
+      "documentId": "J8W0tKf4eZR7V7Ek",
+      "_id": "Rc7AuLpUocKMawqg",
+      "flags": {},
+      "_key": "!tables.results!ULWiGyuqZMMVeTVP.Rc7AuLpUocKMawqg"
+    },
+    {
+      "type": "pack",
+      "weight": 2,
+      "range": [
+        26,
+        27
+      ],
+      "drawn": false,
+      "text": "Armadura fantasmal",
+      "img": "systems/cyphersystem/icons/items/artifact.svg",
+      "documentCollection": "drsc-es-compendio-foundry.artifacts-fantasy",
+      "documentId": "ET3xyPetsqLloWL9",
+      "_id": "aIENMnAaW66y951B",
+      "flags": {},
+      "_key": "!tables.results!ULWiGyuqZMMVeTVP.aIENMnAaW66y951B"
+    },
+    {
+      "type": "pack",
+      "weight": 3,
+      "range": [
+        28,
+        30
+      ],
+      "drawn": false,
+      "text": "Ídolo guardián",
+      "img": "systems/cyphersystem/icons/items/artifact.svg",
+      "documentCollection": "drsc-es-compendio-foundry.artifacts-fantasy",
+      "documentId": "SqzWqw8ahXSYGZDg",
+      "_id": "FZvnl1gU0xA4J43b",
+      "flags": {},
+      "_key": "!tables.results!ULWiGyuqZMMVeTVP.FZvnl1gU0xA4J43b"
+    },
+    {
+      "type": "pack",
+      "weight": 3,
+      "range": [
+        31,
+        33
+      ],
+      "drawn": false,
+      "text": "Mano de gloria",
+      "img": "systems/cyphersystem/icons/items/artifact.svg",
+      "documentCollection": "drsc-es-compendio-foundry.artifacts-fantasy",
+      "documentId": "iaXyv8KYBLRjK1Ea",
+      "_id": "r5SMOkipvYhOyI7r",
+      "flags": {},
+      "_key": "!tables.results!ULWiGyuqZMMVeTVP.r5SMOkipvYhOyI7r"
+    },
+    {
+      "type": "pack",
+      "weight": 3,
+      "range": [
+        34,
+        36
+      ],
+      "drawn": false,
+      "text": "Cuerno de trueno",
+      "img": "systems/cyphersystem/icons/items/artifact.svg",
+      "documentCollection": "drsc-es-compendio-foundry.artifacts-fantasy",
+      "documentId": "Phm793z28n7TSrMU",
+      "_id": "WtJmgVJXJaytbtfI",
+      "flags": {},
+      "_key": "!tables.results!ULWiGyuqZMMVeTVP.WtJmgVJXJaytbtfI"
+    },
+    {
+      "type": "pack",
+      "weight": 3,
+      "range": [
+        37,
+        39
+      ],
+      "drawn": false,
+      "text": "Escalera instantánea",
+      "img": "systems/cyphersystem/icons/items/artifact.svg",
+      "documentCollection": "drsc-es-compendio-foundry.artifacts-fantasy",
+      "documentId": "QOqrYhoalaUnRgIa",
+      "_id": "iM8prNZ2wrIewFER",
+      "flags": {},
+      "_key": "!tables.results!ULWiGyuqZMMVeTVP.iM8prNZ2wrIewFER"
+    },
+    {
+      "type": "pack",
+      "weight": 4,
+      "range": [
+        40,
+        43
+      ],
+      "drawn": false,
+      "text": "Martillo de relámpagos",
+      "img": "systems/cyphersystem/icons/items/artifact.svg",
+      "documentCollection": "drsc-es-compendio-foundry.artifacts-fantasy",
+      "documentId": "RvY8TRb1xZjy2qPo",
+      "_id": "BZcGWpkOqojXqumd",
+      "flags": {},
+      "_key": "!tables.results!ULWiGyuqZMMVeTVP.BZcGWpkOqojXqumd"
+    },
+    {
+      "type": "pack",
+      "weight": 4,
+      "range": [
+        44,
+        47
+      ],
+      "drawn": false,
+      "text": "Varita nigromántica",
+      "img": "systems/cyphersystem/icons/items/artifact.svg",
+      "documentCollection": "drsc-es-compendio-foundry.artifacts-fantasy",
+      "documentId": "Kxljq2zfbuz2Pff8",
+      "_id": "7SaYHspqRfUVUEw2",
+      "flags": {},
+      "_key": "!tables.results!ULWiGyuqZMMVeTVP.7SaYHspqRfUVUEw2"
+    },
+    {
+      "type": "pack",
+      "weight": 3,
+      "range": [
+        48,
+        50
+      ],
+      "drawn": false,
+      "text": "Anillo del vuelo del dragón",
+      "img": "systems/cyphersystem/icons/items/artifact.svg",
+      "documentCollection": "drsc-es-compendio-foundry.artifacts-fantasy",
+      "documentId": "I8TAffkn2YfPdIlf",
+      "_id": "c1KgXYHtvfgIt1hr",
+      "flags": {},
+      "_key": "!tables.results!ULWiGyuqZMMVeTVP.c1KgXYHtvfgIt1hr"
+    },
+    {
+      "type": "pack",
+      "weight": 3,
+      "range": [
+        51,
+        53
+      ],
+      "drawn": false,
+      "text": "Anillo de caída venturosa",
+      "img": "systems/cyphersystem/icons/items/artifact.svg",
+      "documentCollection": "drsc-es-compendio-foundry.artifacts-fantasy",
+      "documentId": "VPuxL6t9L4P3nFgq",
+      "_id": "PKyQ8yCoWduu65OD",
+      "flags": {},
+      "_key": "!tables.results!ULWiGyuqZMMVeTVP.PKyQ8yCoWduu65OD"
+    },
+    {
+      "type": "pack",
+      "weight": 3,
+      "range": [
+        54,
+        56
+      ],
+      "drawn": false,
+      "text": "Anillo de invisibilidad",
+      "img": "systems/cyphersystem/icons/items/artifact.svg",
+      "documentCollection": "drsc-es-compendio-foundry.artifacts-fantasy",
+      "documentId": "kwTV8umvq3wBivyM",
+      "_id": "W1Y0ehBavqHzW6Md",
+      "flags": {},
+      "_key": "!tables.results!ULWiGyuqZMMVeTVP.W1Y0ehBavqHzW6Md"
+    },
+    {
+      "type": "pack",
+      "weight": 1,
+      "range": [
+        57,
+        57
+      ],
+      "drawn": false,
+      "text": "Anillo de deseos",
+      "img": "systems/cyphersystem/icons/items/artifact.svg",
+      "documentCollection": "drsc-es-compendio-foundry.artifacts-fantasy",
+      "documentId": "OP5YD57hIfr5DtOg",
+      "_id": "ebfMTmOr985GZGZw",
+      "flags": {},
+      "_key": "!tables.results!ULWiGyuqZMMVeTVP.ebfMTmOr985GZGZw"
+    },
+    {
+      "type": "pack",
+      "weight": 3,
+      "range": [
+        58,
+        60
+      ],
+      "drawn": false,
+      "text": "Botas de pisar suave",
+      "img": "systems/cyphersystem/icons/items/artifact.svg",
+      "documentCollection": "drsc-es-compendio-foundry.artifacts-fantasy",
+      "documentId": "ajdxZHtUzXFNccdk",
+      "_id": "vaxQ5Hvgo8OOwkGZ",
+      "flags": {},
+      "_key": "!tables.results!ULWiGyuqZMMVeTVP.vaxQ5Hvgo8OOwkGZ"
+    },
+    {
+      "type": "pack",
+      "weight": 2,
+      "range": [
+        61,
+        62
+      ],
+      "drawn": false,
+      "text": "Cuchillo roba almas",
+      "img": "systems/cyphersystem/icons/items/artifact.svg",
+      "documentCollection": "drsc-es-compendio-foundry.artifacts-fantasy",
+      "documentId": "z0ajeds5MQ93cUVH",
+      "_id": "cSx9QIBhqwp8IksA",
+      "flags": {},
+      "_key": "!tables.results!ULWiGyuqZMMVeTVP.cSx9QIBhqwp8IksA"
+    },
+    {
+      "type": "pack",
+      "weight": 3,
+      "range": [
+        63,
+        65
+      ],
+      "drawn": false,
+      "text": "Libro de hechizos de invocación elemental",
+      "img": "systems/cyphersystem/icons/items/artifact.svg",
+      "documentCollection": "drsc-es-compendio-foundry.artifacts-fantasy",
+      "documentId": "xwhdcUHIKt8HfkbT",
+      "_id": "4u3itBxD8qpJbsZP",
+      "flags": {},
+      "_key": "!tables.results!ULWiGyuqZMMVeTVP.4u3itBxD8qpJbsZP"
+    },
+    {
+      "type": "pack",
+      "weight": 1,
+      "range": [
+        66,
+        66
+      ],
+      "drawn": false,
+      "text": "Libro de hechizos del mago del ámbar",
+      "img": "systems/cyphersystem/icons/items/artifact.svg",
+      "documentCollection": "drsc-es-compendio-foundry.artifacts-fantasy",
+      "documentId": "2q4omUFxtUBr4WFP",
+      "_id": "0ikpacftBxLyrjG0",
+      "flags": {},
+      "_key": "!tables.results!ULWiGyuqZMMVeTVP.0ikpacftBxLyrjG0"
+    },
+    {
+      "type": "pack",
+      "weight": 3,
+      "range": [
+        67,
+        69
+      ],
+      "drawn": false,
+      "text": "Báculo de hierro negro",
+      "img": "systems/cyphersystem/icons/items/artifact.svg",
+      "documentCollection": "drsc-es-compendio-foundry.artifacts-fantasy",
+      "documentId": "6SkVC7u5F90MnCc5",
+      "_id": "P8APQW3DE7BZloe4",
+      "flags": {},
+      "_key": "!tables.results!ULWiGyuqZMMVeTVP.P8APQW3DE7BZloe4"
+    },
+    {
+      "type": "pack",
+      "weight": 5,
+      "range": [
+        70,
+        74
+      ],
+      "drawn": false,
+      "text": "Báculo de curación",
+      "img": "systems/cyphersystem/icons/items/artifact.svg",
+      "documentCollection": "drsc-es-compendio-foundry.artifacts-fantasy",
+      "documentId": "89vnETxuz3iftrTg",
+      "_id": "MH0Mg0ae3JiqlQRr",
+      "flags": {},
+      "_key": "!tables.results!ULWiGyuqZMMVeTVP.MH0Mg0ae3JiqlQRr"
+    },
+    {
+      "type": "pack",
+      "weight": 3,
+      "range": [
+        75,
+        77
+      ],
+      "drawn": false,
+      "text": "Báculo del profeta",
+      "img": "systems/cyphersystem/icons/items/artifact.svg",
+      "documentCollection": "drsc-es-compendio-foundry.artifacts-fantasy",
+      "documentId": "joy8yjRTwJCr5qzZ",
+      "_id": "cSTIM2J81qzGHsia",
+      "flags": {},
+      "_key": "!tables.results!ULWiGyuqZMMVeTVP.cSTIM2J81qzGHsia"
+    },
+    {
+      "type": "pack",
+      "weight": 2,
+      "range": [
+        78,
+        79
+      ],
+      "drawn": false,
+      "text": "Choza de tormenta",
+      "img": "systems/cyphersystem/icons/items/artifact.svg",
+      "documentCollection": "drsc-es-compendio-foundry.artifacts-fantasy",
+      "documentId": "5PZMgZEQ203J8ndJ",
+      "_id": "MSumMq1PX1AcSDdS",
+      "flags": {},
+      "_key": "!tables.results!ULWiGyuqZMMVeTVP.MSumMq1PX1AcSDdS"
+    },
+    {
+      "type": "pack",
+      "weight": 4,
+      "range": [
+        80,
+        83
+      ],
+      "drawn": false,
+      "text": "Trampa de piedra rúnica",
+      "img": "systems/cyphersystem/icons/items/artifact.svg",
+      "documentCollection": "drsc-es-compendio-foundry.artifacts-fantasy",
+      "documentId": "k1fdbCVSxY3RgX34",
+      "_id": "Bdajb4qn3KbiXsvZ",
+      "flags": {},
+      "_key": "!tables.results!ULWiGyuqZMMVeTVP.Bdajb4qn3KbiXsvZ"
+    },
+    {
+      "type": "pack",
+      "weight": 5,
+      "range": [
+        84,
+        88
+      ],
+      "drawn": false,
+      "text": "Varita de rayos flamígeros",
+      "img": "systems/cyphersystem/icons/items/artifact.svg",
+      "documentCollection": "drsc-es-compendio-foundry.artifacts-fantasy",
+      "documentId": "BNT94UfgkXdmcErV",
+      "_id": "4lYZQ7hRV0CbO8uv",
+      "flags": {},
+      "_key": "!tables.results!ULWiGyuqZMMVeTVP.4lYZQ7hRV0CbO8uv"
+    },
+    {
+      "type": "pack",
+      "weight": 5,
+      "range": [
+        89,
+        93
+      ],
+      "drawn": false,
+      "text": "Varita de telaraña",
+      "img": "systems/cyphersystem/icons/items/artifact.svg",
+      "documentCollection": "drsc-es-compendio-foundry.artifacts-fantasy",
+      "documentId": "rCSLy8wddYOssv5W",
+      "_id": "NDYb3kExAng3aoKn",
+      "flags": {},
+      "_key": "!tables.results!ULWiGyuqZMMVeTVP.NDYb3kExAng3aoKn"
+    },
+    {
+      "type": "pack",
+      "weight": 4,
+      "range": [
+        94,
+        97
+      ],
+      "drawn": false,
+      "text": "Escoba de bruja",
+      "img": "systems/cyphersystem/icons/items/artifact.svg",
+      "documentCollection": "drsc-es-compendio-foundry.artifacts-fantasy",
+      "documentId": "AeMwNovRcaDqYLNf",
+      "_id": "G1urrIrco6SwprHp",
+      "flags": {},
+      "_key": "!tables.results!ULWiGyuqZMMVeTVP.G1urrIrco6SwprHp"
+    },
+    {
+      "type": "text",
+      "weight": 3,
+      "range": [
+        98,
+        100
+      ],
+      "drawn": false,
+      "text": "Tira dos veces en la tabla de artefactos menores de fantasía",
+      "img": "icons/svg/d20-grey.svg",
+      "documentCollection": "",
+      "documentId": null,
+      "_id": "UEMAfYUb9k9j5vkb",
+      "flags": {},
+      "_key": "!tables.results!ULWiGyuqZMMVeTVP.UEMAfYUb9k9j5vkb"
+    }
+  ],
+  "formula": "1d100",
+  "replacement": true,
+  "displayRoll": true,
+  "ownership": {
+    "default": 0,
+    "yThCrv1jSfPXOC2U": 3
+  },
+  "flags": {
+    "core": {
+      "sourceId": "RollTable.lSiQygnfQG095KjW"
+    }
+  },
+  "_stats": {
+    "systemId": "cyphersystem",
+    "systemVersion": "2.6.2",
+    "coreVersion": "12.328",
+    "createdTime": 1676368292182,
+    "modifiedTime": 1685560321669,
+    "lastModifiedBy": "7luxagQiisUFvSQn",
+    "compendiumSource": "RollTable.lSiQygnfQG095KjW",
+    "duplicateSource": null
+  },
+  "folder": "JweOQy0aXtGJREvQ",
+  "sort": 150000,
+  "_id": "ULWiGyuqZMMVeTVP",
+  "_key": "!tables!ULWiGyuqZMMVeTVP"
+}

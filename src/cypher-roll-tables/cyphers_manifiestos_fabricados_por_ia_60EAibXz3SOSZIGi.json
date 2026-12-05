@@ -1,0 +1,189 @@
+{
+  "name": "Cyphers manifiestos fabricados por IA",
+  "img": "icons/svg/d20-grey.svg",
+  "description": "<p><span style=\"font-family:Signika, sans-serif\">Al activar un Cypher fabricado por IA, este se desmaterializa y se dispersa en una nube de diminutas máquinas flotantes que crean el efecto del Cypher mediante manipulación directa antes de consumirse o dispersarse.</span></p>",
+  "results": [
+    {
+      "type": "pack",
+      "documentCollection": "drsc-es-compendio-foundry.cyphers-post-apocalyptic",
+      "weight": 1,
+      "range": [
+        1,
+        1
+      ],
+      "drawn": false,
+      "text": "Instancia de IA",
+      "documentId": "vixfBgGBJ0icmqIl",
+      "img": "systems/cyphersystem/icons/items/cypher.svg",
+      "_id": "aVxm3PDSRdHb2WCK",
+      "flags": {},
+      "_key": "!tables.results!60EAibXz3SOSZIGi.aVxm3PDSRdHb2WCK"
+    },
+    {
+      "type": "pack",
+      "documentCollection": "drsc-es-compendio-foundry.cyphers-post-apocalyptic",
+      "weight": 1,
+      "range": [
+        2,
+        2
+      ],
+      "drawn": false,
+      "text": "Brecha de armadura",
+      "documentId": "Rudavkz2TrCvd77d",
+      "img": "systems/cyphersystem/icons/items/cypher.svg",
+      "_id": "OxYmyMd6g3w2w6vn",
+      "flags": {},
+      "_key": "!tables.results!60EAibXz3SOSZIGi.OxYmyMd6g3w2w6vn"
+    },
+    {
+      "type": "pack",
+      "documentCollection": "drsc-es-compendio-foundry.cyphers-post-apocalyptic",
+      "weight": 1,
+      "range": [
+        3,
+        3
+      ],
+      "drawn": false,
+      "text": "Borrado de datos",
+      "documentId": "cz29hnSDJbrswKcV",
+      "img": "systems/cyphersystem/icons/items/cypher.svg",
+      "_id": "iaht9wzGTWcxi5tH",
+      "flags": {},
+      "_key": "!tables.results!60EAibXz3SOSZIGi.iaht9wzGTWcxi5tH"
+    },
+    {
+      "type": "pack",
+      "documentCollection": "drsc-es-compendio-foundry.cyphers-post-apocalyptic",
+      "weight": 1,
+      "range": [
+        4,
+        4
+      ],
+      "drawn": false,
+      "text": "Desnaturalizar nanotecnología",
+      "documentId": "suvUdQPNCwIJTaRS",
+      "img": "systems/cyphersystem/icons/items/cypher.svg",
+      "_id": "Xwzc38H7e6OBE0A3",
+      "flags": {},
+      "_key": "!tables.results!60EAibXz3SOSZIGi.Xwzc38H7e6OBE0A3"
+    },
+    {
+      "type": "pack",
+      "documentCollection": "drsc-es-compendio-foundry.cyphers-post-apocalyptic",
+      "weight": 1,
+      "range": [
+        5,
+        5
+      ],
+      "drawn": false,
+      "text": "Detonación (priónica)",
+      "documentId": "Xbwy0KlpvX8wUxTD",
+      "img": "systems/cyphersystem/icons/items/cypher.svg",
+      "_id": "o2z2B62lmg4pWVjK",
+      "flags": {},
+      "_key": "!tables.results!60EAibXz3SOSZIGi.o2z2B62lmg4pWVjK"
+    },
+    {
+      "type": "pack",
+      "documentCollection": "drsc-es-compendio-foundry.cyphers-post-apocalyptic",
+      "weight": 1,
+      "range": [
+        6,
+        6
+      ],
+      "drawn": false,
+      "text": "Desensamblador",
+      "documentId": "nfr8t1NIHQtZqYi5",
+      "img": "systems/cyphersystem/icons/items/cypher.svg",
+      "_id": "0Umz9QMvEzLX67AE",
+      "flags": {},
+      "_key": "!tables.results!60EAibXz3SOSZIGi.0Umz9QMvEzLX67AE"
+    },
+    {
+      "type": "pack",
+      "documentCollection": "drsc-es-compendio-foundry.cyphers-post-apocalyptic",
+      "weight": 1,
+      "range": [
+        7,
+        7
+      ],
+      "drawn": false,
+      "text": "Desensamblador efímero",
+      "documentId": "JK20KLpTiBIOHjZ7",
+      "img": "systems/cyphersystem/icons/items/cypher.svg",
+      "_id": "h8tNjXazUeSThEs4",
+      "flags": {},
+      "_key": "!tables.results!60EAibXz3SOSZIGi.h8tNjXazUeSThEs4"
+    },
+    {
+      "type": "pack",
+      "documentCollection": "drsc-es-compendio-foundry.cyphers-post-apocalyptic",
+      "weight": 1,
+      "range": [
+        8,
+        8
+      ],
+      "drawn": false,
+      "text": "Fabricador civil",
+      "documentId": "YMIv5caSOMiTWkpe",
+      "img": "systems/cyphersystem/icons/items/cypher.svg",
+      "_id": "hJmUqXKGPCdSjCyZ",
+      "flags": {},
+      "_key": "!tables.results!60EAibXz3SOSZIGi.hJmUqXKGPCdSjCyZ"
+    },
+    {
+      "type": "pack",
+      "documentCollection": "drsc-es-compendio-foundry.cyphers-post-apocalyptic",
+      "weight": 1,
+      "range": [
+        9,
+        9
+      ],
+      "drawn": false,
+      "text": "Fabricador militar",
+      "documentId": "1c09r5dIrzMRAdDP",
+      "img": "systems/cyphersystem/icons/items/cypher.svg",
+      "_id": "aYvoKES4fbcRn5v5",
+      "flags": {},
+      "_key": "!tables.results!60EAibXz3SOSZIGi.aYvoKES4fbcRn5v5"
+    },
+    {
+      "type": "pack",
+      "documentCollection": "drsc-es-compendio-foundry.cyphers-post-apocalyptic",
+      "weight": 1,
+      "range": [
+        10,
+        10
+      ],
+      "drawn": false,
+      "text": "Polvo inteligente",
+      "documentId": "BMA8xlbVqLkQvyLp",
+      "img": "systems/cyphersystem/icons/items/cypher.svg",
+      "_id": "SouB3GIYHqQKT06N",
+      "flags": {},
+      "_key": "!tables.results!60EAibXz3SOSZIGi.SouB3GIYHqQKT06N"
+    }
+  ],
+  "replacement": true,
+  "displayRoll": true,
+  "folder": "NV5YGw19yfPB1kTD",
+  "ownership": {
+    "default": 0,
+    "8a7UeBuE2Te4Qbf0": 3
+  },
+  "flags": {},
+  "_stats": {
+    "compendiumSource": null,
+    "duplicateSource": null,
+    "coreVersion": "12.331",
+    "systemId": "cyphersystem",
+    "systemVersion": "3.0.0",
+    "createdTime": 1725174192794,
+    "modifiedTime": 1725174200563,
+    "lastModifiedBy": "8a7UeBuE2Te4Qbf0"
+  },
+  "formula": "1d10",
+  "_id": "60EAibXz3SOSZIGi",
+  "sort": 100000,
+  "_key": "!tables!60EAibXz3SOSZIGi"
+}

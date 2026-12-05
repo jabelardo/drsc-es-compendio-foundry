@@ -1,0 +1,44 @@
+{
+  "name": "Poema sinsentido",
+  "type": "cypher",
+  "img": "systems/cyphersystem/icons/items/cypher.svg",
+  "system": {
+    "version": 2,
+    "description": "<p><strong>Nivel:</strong> 1d6 + 4</p><p><strong>Aspecto:</strong> Poema sin sentido escrito con letra de espejo</p><p><strong>Efecto:</strong> Leer el poema en voz alta permite al usuario revertir una cosa de su situación actual durante un máximo de diez minutos. Arriba se convierte en abajo. La gravedad funciona al revés. Un río fluye hacia atrás. El sol brilla por la noche. (El jugador debe colaborar con el DJ para idear un cambio apropiado y aceptable).</p>",
+    "archived": false,
+    "favorite": false,
+    "basic": {
+      "level": "1d6+4",
+      "type": [
+        2,
+        1
+      ],
+      "identified": true
+    },
+    "settings": {
+      "general": {
+        "nameUnidentified": ""
+      }
+    }
+  },
+  "effects": [],
+  "flags": {},
+  "_stats": {
+    "systemId": "cyphersystem",
+    "systemVersion": "3.0.0",
+    "coreVersion": "12.330",
+    "createdTime": 1685278791510,
+    "modifiedTime": 1723474150974,
+    "lastModifiedBy": "8a7UeBuE2Te4Qbf0",
+    "compendiumSource": null,
+    "duplicateSource": null
+  },
+  "_id": "NNXpxlir8F6SQDvJ",
+  "folder": null,
+  "sort": 0,
+  "ownership": {
+    "default": 0,
+    "yThCrv1jSfPXOC2U": 3
+  },
+  "_key": "!items!NNXpxlir8F6SQDvJ"
+}

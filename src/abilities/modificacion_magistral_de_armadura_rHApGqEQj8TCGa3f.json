@@ -1,0 +1,68 @@
+{
+  "_id": "rHApGqEQj8TCGa3f",
+  "name": "Modificación magistral de armadura",
+  "type": "ability",
+  "img": "systems/cyphersystem/icons/items/ability.svg",
+  "effects": [],
+  "folder": null,
+  "sort": 0,
+  "flags": {
+    "core": {
+      "sourceId": "Compendium.drsc-es-compendio-foundry.abilities.rHApGqEQj8TCGa3f"
+    }
+  },
+  "system": {
+    "version": 2,
+    "description": "<p>Elige una de las siguientes modificaciones para hacer a la armadura de tu capacidad @UUID[Compendium.drsc-es-compendio-foundry.abilities.Item.ClJUFnz8xBmP4a2l]{Armadura de poder}. Si eliges hacer una modificación diferente más tarde, puedes hacerlo, pero debes gastar 2 PX cada vez y sustituir la modificación anterior por la modificación actualizada.</p><ul><li><p><em><strong>Cápsula de Cypher:</strong></em> La armadura de poder proporciona una cápsula aislada en la que puedes llevar un Cypher manifiesto adicional más allá de lo que tu límite de Cyphers permite normalmente. Capacitador.</p></li><li><p><em><strong>Dron (3 puntos de Intelecto):</strong></em> Un dron de nivel 4 de no más de 30 cm [1 pie] de lado se lanza desde tu armadura durante una hora, volando hasta una larga distancia cada ronda. El dron te acompaña y sigue tus instrucciones. Tiene brazos manipuladores, lo que le permite intentar realizar tareas físicas. Probablemente harás tiradas por tu dron cuando realice acciones. Un dron en combate no suele hacer ataques por separado, pero ayuda con los tuyos. En tu acción, si el dron está junto a ti, sirve como recurso para un ataque que hagas en tu turno. Si el dron es destruido, debes gastar otros 2 PX para reconstruirlo o elegir otra Modificación magistral de armadura. Acción para iniciar.</p></li><li><p><em><strong>Refuerzo de campo mejorado:</strong></em> Ganas +1 a la Armadura mientras llevas tu armadura de poder. Capacitador.</p></li><li><p><em><strong>Vuelo asistido por jet (3+ puntos de Vigor):</strong></em> Modificas tu armadura de poder para permitirte despegar del suelo y volar durante un minuto cada vez. Por cada nivel de Esfuerzo aplicado, puedes aumentar la duración en un minuto adicional. Acción.</p></li></ul>",
+    "archived": false,
+    "favorite": false,
+    "settings": {
+      "rollButton": {
+        "pool": "Pool",
+        "skill": "Practiced",
+        "assets": "0",
+        "effort1": "0",
+        "effort2": "0",
+        "effort3": "0",
+        "stepModifier": "eased",
+        "additionalSteps": 0,
+        "additionalCost": 0,
+        "damage": 0,
+        "damagePerLOE": 3,
+        "teen": "",
+        "bonus": 0,
+        "macroUuid": "",
+        "macroExecuteAsGM": false
+      },
+      "general": {
+        "sorting": "Ability",
+        "spellTier": "low",
+        "unmaskedForm": "Mask"
+      },
+      "linkedItems": {
+        "ability": "",
+        "attack": "",
+        "skill": ""
+      }
+    },
+    "basic": {
+      "cost": "0",
+      "pool": "Pool"
+    }
+  },
+  "ownership": {
+    "default": 0,
+    "k2TkElLx959B0lm5": 3
+  },
+  "_stats": {
+    "systemId": "cyphersystem",
+    "systemVersion": "2.5.0",
+    "coreVersion": "12.328",
+    "createdTime": null,
+    "modifiedTime": 1682359100585,
+    "lastModifiedBy": "yThCrv1jSfPXOC2U",
+    "compendiumSource": "Compendium.drsc-es-compendio-foundry.abilities.rHApGqEQj8TCGa3f",
+    "duplicateSource": null
+  },
+  "_key": "!items!rHApGqEQj8TCGa3f"
+}

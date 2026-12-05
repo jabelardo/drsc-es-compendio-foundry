@@ -1,0 +1,172 @@
+{
+  "_id": "huhkLDlDaru359Bf",
+  "name": "Dragón",
+  "type": "npc",
+  "img": "modules/drsc-es-compendio-foundry/img/tokens/dragon.webp",
+  "items": [],
+  "effects": [],
+  "folder": null,
+  "sort": 13400000,
+  "flags": {},
+  "system": {
+    "version": 4,
+    "basic": {
+      "level": 7
+    },
+    "pools": {
+      "health": {
+        "value": 45,
+        "max": 45
+      }
+    },
+    "combat": {
+      "damage": 10,
+      "armor": 3
+    },
+    "description": "",
+    "notes": "<p>Los dragones son excepcionalmente territoriales, vanidosos y codiciosos. Son depredadores de primer orden y deben comer regularmente grandes cantidades. Prefieren vírgenes, aunque se conforman con quien sea, o con lo que sea -como caballos o cerdos salvajes- en caso de necesidad. Les encantan los juegos de todo tipo, especialmente cuando pueden consumir al perdedor. Atraídos por la riqueza y la magia, los dragones acumulan tesoros. El tesoro de un dragón no sólo es un fin en sí mismo, sino que forma parte de una competencia interminable entre dragones de cierta edad para ver cuál puede acumular el mayor tesoro.</p><p><strong>Motivación:</strong> Engrandecimiento propio, alimentación (carne), recolección de tesoros</p><p><strong>Entorno:</strong> Los dragones prosperan donde la naturaleza se encuentra con la frontera civilizada.</p><p><strong>Salud:</strong> 45</p><p><strong>Daño que inflige:</strong> 10 puntos</p><p><strong>Armadura:</strong> 3</p><p><strong>Movimiento:</strong> Corto; largo durante el vuelo</p><p><strong>Ajustes:</strong> Nivel 8 para percepción y acertijos; nivel 6 para Defensa por Velocidad debido al tamaño</p><p><strong>Combate:</strong> Un dragón puede morder a un objetivo o arañar a dos oponentes dentro del alcance inmediato como una sola acción. Al morder, los objetivos también quedan inmovilizados hasta que tengan éxito en una tirada de Defensa por Vigor para liberarse (o el dragón los deje caer). La mayoría de los dragones tienen una o más habilidades mágicas adicionales que pueden utilizar en el combate, incluyendo las siguientes.</p><ul><li><p><strong>Cautivar:</strong> Un dragón con esta habilidad puede hipnotizar psíquicamente a un objetivo que no sea un dragón y que esté a su alcance inmediato y falle una tirada de Defensa por Intelecto. El objetivo cautivado cumple las órdenes verbales del dragón durante una o más horas. Cada vez que el objetivo es confrontado por un tercero sobre su condición mental, se le permite otra tirada de Defensa por Intelecto para romper el efecto.</p></li><li><p><strong>Cambiar de forma:</strong> Un dragón con esta habilidad puede adoptar la forma de un humano o humanoide similar como su acción, o volver a su forma habitual. Cuando cambia así, el disfraz del dragón es casi impenetrable sin conocimientos especiales. Como humano, el dragón es una criatura de nivel 5.</p></li><li><p><strong>Aliento de fuego:</strong> Un dragón puede exhalar un chorro de fuego hasta una larga distancia, haciendo 7 puntos de daño a todos los objetivos dentro del alcance inmediato. Los objetivos que tengan éxito en una tirada de Defensa por Velocidad para evitar el efecto completo del fuego siguen recibiendo 3 puntos de daño. Esta habilidad no puede utilizarse en rondas consecutivas.</p></li></ul><p><strong>Interacción:</strong> Al igual que los muchos matices de las escamas de los dragones, las personalidades de los dragones abarcan toda la gama, desde el matón bestial hasta el conocedor refinado. Algunos dragones mienten con cada aliento humeante, otros consideran que la menor deshonestidad es un defecto personal, y la mayoría se encuentra en algún punto intermedio. Todos ellos pueden ser halagados e incluso encantados por alguien con modales cortesanos y gracia.</p><p><strong>Uso:</strong> Un dragón se enfrenta a los PJs y los desafiá a un juego de adivinanzas. Si los PJs ganan obtienen un Cypher. Si pierden le deben al dragón un favor que cobrará luego... o puede que el dragón esté hambriento.</p><p><strong>Botín:</strong> El tesoro de un dragón puede contener 2d6 Cyphers, dinero duro equivalente a 1d6 objetos exorbitantes y posiblemente algunos artefactos (pero un tesoro suele estar bien custodiado).</p><blockquote><p><strong>Intromisión del DJ:</strong> El dragón respira fuego mientras el personaje está atrapado en su boca, lo que automáticamente le inflige el máximo daño por fuego.</p></blockquote>",
+    "settings": {
+      "general": {
+        "initiativeBonus": 0,
+        "hideArchive": false
+      },
+      "equipment": {
+        "ammo": {
+          "active": false
+        },
+        "attacks": {
+          "active": false
+        },
+        "armor": {
+          "active": false
+        },
+        "cyphers": {
+          "active": false,
+          "label": ""
+        },
+        "artifacts": {
+          "active": false,
+          "label": ""
+        },
+        "oddities": {
+          "active": false,
+          "label": ""
+        },
+        "materials": {
+          "active": false,
+          "label": ""
+        }
+      },
+      "skills": {},
+      "abilities": {}
+    },
+    "teen": {
+      "pools": {},
+      "basic": {},
+      "settings": {}
+    }
+  },
+  "ownership": {
+    "default": 0,
+    "N1n5f3sdQOJFmoJe": 3
+  },
+  "prototypeToken": {
+    "name": "Dragón",
+    "displayName": 50,
+    "actorLink": false,
+    "width": 1,
+    "height": 1,
+    "lockRotation": false,
+    "rotation": 0,
+    "alpha": 1,
+    "light": {
+      "alpha": 0.5,
+      "angle": 360,
+      "bright": 0,
+      "coloration": 1,
+      "dim": 0,
+      "luminosity": 0.5,
+      "saturation": 0,
+      "contrast": 0,
+      "shadows": 0,
+      "animation": {
+        "speed": 5,
+        "intensity": 5,
+        "reverse": false,
+        "type": null
+      },
+      "darkness": {
+        "min": 0,
+        "max": 1
+      },
+      "attenuation": 0.5,
+      "color": null,
+      "negative": false,
+      "priority": 0
+    },
+    "disposition": -1,
+    "displayBars": 20,
+    "bar1": {
+      "attribute": "pools.health"
+    },
+    "bar2": {
+      "attribute": "basic.level"
+    },
+    "flags": {},
+    "randomImg": false,
+    "texture": {
+      "src": "modules/drsc-es-compendio-foundry/img/tokens/dragon.webp",
+      "scaleX": 1,
+      "scaleY": 1,
+      "offsetX": 0,
+      "offsetY": 0,
+      "rotation": 0,
+      "tint": "#ffffff",
+      "anchorX": 0.5,
+      "anchorY": 0.5,
+      "fit": "contain",
+      "alphaThreshold": 0.75
+    },
+    "sight": {
+      "angle": 360,
+      "enabled": false,
+      "range": 0,
+      "brightness": 1,
+      "visionMode": "basic",
+      "color": null,
+      "attenuation": 0.1,
+      "saturation": 0,
+      "contrast": 0
+    },
+    "detectionModes": [],
+    "appendNumber": false,
+    "prependAdjective": false,
+    "hexagonalShape": 0,
+    "occludable": {
+      "radius": 0
+    },
+    "ring": {
+      "enabled": false,
+      "colors": {
+        "ring": null,
+        "background": null
+      },
+      "effects": 1,
+      "subject": {
+        "scale": 1,
+        "texture": null
+      }
+    }
+  },
+  "_stats": {
+    "systemId": "cyphersystem",
+    "systemVersion": "2.11.1",
+    "coreVersion": "12.331",
+    "createdTime": null,
+    "modifiedTime": 1744887159148,
+    "lastModifiedBy": "8a7UeBuE2Te4Qbf0",
+    "compendiumSource": null,
+    "duplicateSource": null
+  },
+  "_key": "!actors!huhkLDlDaru359Bf"
+}

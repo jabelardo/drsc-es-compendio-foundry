@@ -1,0 +1,45 @@
+{
+  "type": "cypher",
+  "name": "Chica musgo",
+  "img": "systems/cyphersystem/icons/items/cypher.svg",
+  "system": {
+    "version": 2,
+    "description": "<p><strong>Nivel:</strong> 1d6</p><p><strong>Aspecto:</strong> Seta, tiza, sobre de semillas</p><p><strong>Efecto:</strong> El usuario se funde con cualquier cosa blanda que tenga cerca, como musgo, tierra o una manta, y se vuelve casi imposible de distinguir de ella. Durante un número de rondas igual al nivel del Cypher, obtiene un recurso para esconderse, moverse a hurtadillas y pasar desapercibido (incluso para la magia). Entrar en combate o interactuar de cualquier forma con otra criatura rompe el efecto.</p>",
+    "archived": false,
+    "favorite": false,
+    "basic": {
+      "level": "1d6",
+      "type": [
+        2,
+        1
+      ],
+      "identified": true
+    },
+    "settings": {
+      "general": {
+        "nameUnidentified": ""
+      }
+    }
+  },
+  "effects": [],
+  "folder": null,
+  "flags": {},
+  "_stats": {
+    "compendiumSource": null,
+    "duplicateSource": null,
+    "coreVersion": "12.331",
+    "systemId": "cyphersystem",
+    "systemVersion": "3.1.1",
+    "createdTime": 1728664733345,
+    "modifiedTime": 1728665472101,
+    "lastModifiedBy": "8a7UeBuE2Te4Qbf0"
+  },
+  "_id": "zs9wVdgHwCGJLGc0",
+  "sort": 4900000,
+  "ownership": {
+    "default": 0,
+    "Y5l4os2gH4UB8COB": 3,
+    "8a7UeBuE2Te4Qbf0": 3
+  },
+  "_key": "!items!zs9wVdgHwCGJLGc0"
+}

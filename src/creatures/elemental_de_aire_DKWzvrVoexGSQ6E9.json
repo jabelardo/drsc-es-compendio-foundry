@@ -1,0 +1,169 @@
+{
+  "name": "Elemental de aire",
+  "type": "npc",
+  "img": "modules/drsc-es-compendio-foundry/img/tokens/elemental_air.webp",
+  "system": {
+    "version": 4,
+    "basic": {
+      "level": 4
+    },
+    "pools": {
+      "health": {
+        "value": 24,
+        "max": 24
+      }
+    },
+    "combat": {
+      "damage": 4,
+      "armor": 0
+    },
+    "description": "",
+    "notes": "<p>Los elementales de aire son cúmulos de aire caprichosos con mentes simples. Aparecen espontáneamente en nubes y montañas altas, y a menudo se asemejan a una zona de niebla o a una forma humanoide parecida a una nube.</p><p><strong>Motivación:</strong> Travesura y destrucción</p><p><strong>Entorno:</strong> Donde sople el viento</p><p><strong>Salud:</strong> 24</p><p><strong>Daño que inflige:</strong> 4 puntos</p><p><strong>Movimiento:</strong> Largo al volar</p><p><strong>Ajustes:</strong> Nivel 6 para sigilo</p><p><strong>Combate:</strong> Los elementales de aire rebanan a los enemigos hasta una corta distancia con cuchillas de viento feroz, o utilizan ráfagas de aire para lanzar objetos pequeños. Una vez cada dos rondas, un elemental de aire puede transformarse en un vórtice en forma de tornado que inflige 4 puntos de daño a todas las criaturas dentro de su alcance inmediato. En esta forma, el elemental gana +1 a Armadura y un +2 adicional a Armadura contra armas de proyectiles físicos como flechas y jabalinas. El elemental vuelve a su forma normal al inicio de su siguiente turno.</p><p>Un elemental de aire puede dispersarse en un área corta como acción. En esta forma es invisible, incapaz de atacar y no puede ser atacado excepto con ataques de área. El elemental puede permanecer en esta forma indefinidamente, pero debe utilizar una acción para volver a su forma normal.</p><p>Los elementales de aire son oponentes escurridizos y difíciles de destruir. Si un elemental de aire queda reducido a 0 puntos de salud, hay un 50% de chance de que se recupere unas rondas más tarde con 6 puntos de salud. Entonces, el elemental sigue luchando o huye para causar problemas en otra parte.</p><p><strong>Interacción:</strong> Los elementales de aire ven y oyen muchas cosas, pero son huidizos y lo que recuerdan no suele ser importante o relevante. Pueden ser invocados con magia, pero no les gusta ser controlados, y hay un 10% de posibilidades de que se liberen y ataquen por su cuenta.</p><p><strong>Uso:</strong> Un sendero de montaña seguro se ha vuelto peligroso debido a vientos intempestivos que amenazan con empujar a los viajeros por un precipicio. Un viejo árbol está rodeado de susurros de conversaciones que tuvieron lugar recientemente y ha empezado a lanzar palos y fruta a cualquiera que se acerque demasiado.</p><blockquote><p><strong>Intromisión del DJ:</strong> Una violenta ráfaga de viento desarma a un personaje y lanza lo que estaba sosteniendo a una larga distancia (dependiendo del tamaño y peso del objeto).</p></blockquote>",
+    "settings": {
+      "general": {
+        "initiativeBonus": 0,
+        "hideArchive": false
+      },
+      "equipment": {
+        "ammo": {
+          "active": false
+        },
+        "attacks": {
+          "active": false
+        },
+        "armor": {
+          "active": false
+        },
+        "cyphers": {
+          "active": false,
+          "label": ""
+        },
+        "artifacts": {
+          "active": false,
+          "label": ""
+        },
+        "oddities": {
+          "active": false,
+          "label": ""
+        },
+        "materials": {
+          "active": false,
+          "label": ""
+        }
+      }
+    }
+  },
+  "prototypeToken": {
+    "name": "Elemental de aire",
+    "displayName": 50,
+    "actorLink": false,
+    "texture": {
+      "src": "modules/drsc-es-compendio-foundry/img/tokens/elemental_air.webp",
+      "scaleX": 1,
+      "scaleY": 1,
+      "offsetX": 0,
+      "offsetY": 0,
+      "rotation": 0,
+      "tint": "#ffffff",
+      "anchorX": 0.5,
+      "anchorY": 0.5,
+      "fit": "contain",
+      "alphaThreshold": 0.75
+    },
+    "width": 1,
+    "height": 1,
+    "lockRotation": false,
+    "rotation": 0,
+    "alpha": 1,
+    "disposition": -1,
+    "displayBars": 20,
+    "bar1": {
+      "attribute": "pools.health"
+    },
+    "bar2": {
+      "attribute": "basic.level"
+    },
+    "light": {
+      "alpha": 0.5,
+      "angle": 360,
+      "bright": 0,
+      "color": null,
+      "coloration": 1,
+      "dim": 0,
+      "attenuation": 0.5,
+      "luminosity": 0.5,
+      "saturation": 0,
+      "contrast": 0,
+      "shadows": 0,
+      "animation": {
+        "type": null,
+        "speed": 5,
+        "intensity": 5,
+        "reverse": false
+      },
+      "darkness": {
+        "min": 0,
+        "max": 1
+      },
+      "negative": false,
+      "priority": 0
+    },
+    "sight": {
+      "enabled": false,
+      "range": 0,
+      "angle": 360,
+      "visionMode": "basic",
+      "color": null,
+      "attenuation": 0.1,
+      "brightness": 0,
+      "saturation": 0,
+      "contrast": 0
+    },
+    "detectionModes": [],
+    "flags": {},
+    "randomImg": false,
+    "appendNumber": false,
+    "prependAdjective": false,
+    "hexagonalShape": 0,
+    "occludable": {
+      "radius": 0
+    },
+    "ring": {
+      "enabled": false,
+      "colors": {
+        "ring": null,
+        "background": null
+      },
+      "effects": 1,
+      "subject": {
+        "scale": 1,
+        "texture": null
+      }
+    }
+  },
+  "items": [],
+  "effects": [],
+  "ownership": {
+    "default": 0,
+    "yThCrv1jSfPXOC2U": 3
+  },
+  "flags": {
+    "core": {
+      "sourceId": "Actor.tF2tRhBpdupd0uUL"
+    }
+  },
+  "_stats": {
+    "systemId": "cyphersystem",
+    "systemVersion": "2.11.1",
+    "coreVersion": "12.331",
+    "createdTime": 1676278215795,
+    "modifiedTime": 1744887186935,
+    "lastModifiedBy": "8a7UeBuE2Te4Qbf0",
+    "compendiumSource": "Actor.tF2tRhBpdupd0uUL",
+    "duplicateSource": null
+  },
+  "folder": null,
+  "sort": 6200000,
+  "_id": "DKWzvrVoexGSQ6E9",
+  "_key": "!actors!DKWzvrVoexGSQ6E9"
+}

@@ -1,0 +1,44 @@
+{
+  "name": "Madera animada",
+  "type": "cypher",
+  "img": "systems/cyphersystem/icons/items/cypher.svg",
+  "system": {
+    "version": 2,
+    "description": "<p><strong>Nivel:</strong> 1d6</p><p><strong>Aspecto:</strong> Trozo de pino, aliso u otra madera imbuido con propiedades mágicas</p><p><strong>Efecto:</strong> Escribir una palabra, como \"niño\", \"caballo\" o \"espada\", en la madera hace que se convierta en una versión viva de esa palabra. La versión viviente no mide más de 3 m por 3 m por 6 m [10 pies por 10 pies por 20 pies] y su nivel es igual al nivel del Cypher. Puede realizar ataques o acciones según se le ordene lo mejor que pueda y dura una hora por nivel del Cypher. Darle órdenes no es una acción.</p><blockquote><p>Una vez activada, la madera animada no es un ser irreflexivo y dócil. De hecho, puede resistirse a las órdenes del usuario e intentar realizar sus propias acciones. Cualquier acción que realice no puede ser perjudicial para el usuario o sus aliados. El usuario puede intentar detener una acción no deseada mediante la persuasión, la intimidación, etc. (cualquier tarea de este tipo contra la madera animada se alivia en dos grados).</p></blockquote>",
+    "archived": false,
+    "favorite": false,
+    "basic": {
+      "level": "1d6",
+      "type": [
+        2,
+        1
+      ],
+      "identified": true
+    },
+    "settings": {
+      "general": {
+        "nameUnidentified": ""
+      }
+    }
+  },
+  "effects": [],
+  "flags": {},
+  "_stats": {
+    "systemId": "cyphersystem",
+    "systemVersion": "3.0.0",
+    "coreVersion": "12.330",
+    "createdTime": 1685275715370,
+    "modifiedTime": 1723474152129,
+    "lastModifiedBy": "8a7UeBuE2Te4Qbf0",
+    "compendiumSource": null,
+    "duplicateSource": null
+  },
+  "_id": "s2Ap1xnxNgZ1hnoC",
+  "folder": null,
+  "sort": 0,
+  "ownership": {
+    "default": 0,
+    "yThCrv1jSfPXOC2U": 3
+  },
+  "_key": "!items!s2Ap1xnxNgZ1hnoC"
+}

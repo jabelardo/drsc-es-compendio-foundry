@@ -1,0 +1,42 @@
+{
+  "type": "artifact",
+  "name": "La chupa de motera de tu madre",
+  "img": "systems/cyphersystem/icons/items/artifact.svg",
+  "system": {
+    "version": 2,
+    "description": "<p><strong>Nivel:</strong> 1d6 + 4</p><p><strong>Aspecto:</strong> Chaqueta de cuero muy querida y muy gastada con el parche de una gran criatura alada en la espalda</p><p><strong>Efecto:</strong> Al ponérsela, hace que el usuario parezca duro y peligroso, lo que da un recurso en todas las interacciones que impliquen coacción, persuasión, miedo e intimidación. Tira un d6 para determinar la capacidad secundaria de la chaqueta.</p><p><strong>Agotamiento:</strong> — para el efecto principal; 1 en 1d10 para la capacidad secundaria (comprueba en cada uso)</p><table><thead><tr><th>d6</th><th>Capacidad</th></tr></thead><tbody><tr><td>1–2</td><td>Aparecen pinchos metálicos a lo largo de las mangas, los hombros y la espalda, que dan +1 a la Armadura y +1 al daño de los ataques desarmados durante un número de rondas igual al nivel del artefacto.</td></tr><tr><td>3–4</td><td>Las alas de la criatura salen de la espalda de la chaqueta, lo que permite al portador volar durante un número de rondas igual al nivel del artefacto.</td></tr><tr><td>5–6</td><td>La chaqueta provoca durante un minuto a un enemigo a corto alcance elegido por el portador. Si el portador tiene éxito en un ataque de Intelecto, el enemigo ataca preferentemente al portador antes que a otros enemigos mientras dura el efecto. El portador obtiene un recurso en las tareas de combate, como atacar y defenderse, durante un número de rondas igual al nivel del artefacto.</td></tr></tbody></table>",
+    "archived": false,
+    "favorite": false,
+    "basic": {
+      "level": "1d6 + 4",
+      "depletion": "1 en [[/r 1d10 # Depletion roll]]",
+      "identified": true
+    },
+    "settings": {
+      "general": {
+        "nameUnidentified": ""
+      }
+    }
+  },
+  "effects": [],
+  "folder": null,
+  "flags": {},
+  "_stats": {
+    "compendiumSource": null,
+    "duplicateSource": null,
+    "coreVersion": "12.331",
+    "systemId": "cyphersystem",
+    "systemVersion": "3.1.1",
+    "createdTime": 1728664313328,
+    "modifiedTime": 1728664606563,
+    "lastModifiedBy": "8a7UeBuE2Te4Qbf0"
+  },
+  "_id": "ItBtzhcvoBBvmVmJ",
+  "sort": 0,
+  "ownership": {
+    "default": 0,
+    "Y5l4os2gH4UB8COB": 3,
+    "8a7UeBuE2Te4Qbf0": 3
+  },
+  "_key": "!items!ItBtzhcvoBBvmVmJ"
+}

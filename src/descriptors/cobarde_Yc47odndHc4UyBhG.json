@@ -1,0 +1,41 @@
+{
+  "name": "Cobarde",
+  "_id": "Yc47odndHc4UyBhG",
+  "folder": null,
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {},
+  "categories": [],
+  "_key": "!journal!Yc47odndHc4UyBhG",
+  "pages": [
+    {
+      "name": "Cobarde",
+      "type": "text",
+      "_id": "2HMufAVpckfbjjTT",
+      "sort": 0,
+      "title": {
+        "show": true,
+        "level": 1
+      },
+      "image": {},
+      "text": {
+        "format": 1,
+        "content": "<p>@descriptor</p><p>@UUID[Compendium.drsc-es-compendio-foundry.cypher-journals.JournalEntry.6Ql7mKUBM7evgCNf.JournalEntryPage.dErKwdTPIVTLLQeB]{Cobarde}</p><p>El valor te falla a cada momento. Te falta la fuerza de voluntad y la determinación para mantenerte firme ante el peligro. El miedo te roe el corazón, mastica tu mente, te distrae hasta que no puedes soportarlo. La mayoría de las veces, retrocedes ante las confrontaciones. Huyes de las amenazas y vacilas cuando te enfrentas a decisiones difíciles.</p><p>Pero, a pesar de que el miedo te persigue y tal vez te avergüence, tu naturaleza cobarde resulta ser un aliado útil de vez en cuando. Escuchar tus miedos te ha ayudado a escapar del peligro y a evitar correr riesgos innecesarios. Puede que otros hayan sufrido en tu lugar, y puede que seas el primero en admitir este hecho, pero secretamente sientes un intenso alivio por haber evitado un destino impensable y terrible.</p><blockquote><p>Descriptores como @UUID[Compendium.drsc-es-compendio-foundry.cypher-journals.JournalEntry.6Ql7mKUBM7evgCNf.JournalEntryPage.dErKwdTPIVTLLQeB]{Cobarde}, @UUID[Compendium.drsc-es-compendio-foundry.cypher-journals.JournalEntry.6Ql7mKUBM7evgCNf.JournalEntryPage.lurOP5wCH0tIKmUT]{Cruel} y @UUID[Compendium.drsc-es-compendio-foundry.cypher-journals.JournalEntry.6Ql7mKUBM7evgCNf.JournalEntryPage.mlcWRDzAOYbRjSAy]{Deshonroso} pueden no ser apropiados para todos los grupos. Estos son rasgos de villano y algunas personas quieren que sus PJs sean completamente heroicos. Pero a otros no les importa un poco de moral gris en la mezcla. Y otros ven cosas como @UUID[Compendium.drsc-es-compendio-foundry.cypher-journals.JournalEntry.6Ql7mKUBM7evgCNf.JournalEntryPage.dErKwdTPIVTLLQeB]{Cobarde} y @UUID[Compendium.drsc-es-compendio-foundry.cypher-journals.JournalEntry.6Ql7mKUBM7evgCNf.JournalEntryPage.lurOP5wCH0tIKmUT]{Cruel} como rasgos a superar a medida que sus personajes se desarrollan (probablemente ganando diferentes descriptores).</p></blockquote><blockquote><p><strong>Nota del editor:</strong> Completar un @UUID[Compendium.drsc-es-compendio-foundry.cypher-journals.JournalEntry.guwvftrVMakrOS1v.JournalEntryPage.U2Q4xLvPTANuc5hN]{arco de personaje} podría hacer que un PJ @UUID[Compendium.drsc-es-compendio-foundry.cypher-journals.JournalEntry.Dm0BRkeX6cIWXlAH.JournalEntryPage.gnxI0gvD1kz4YMl5#regla-opcional:-cambiar-las-opciones-de-personaje]{cambie de descriptor}.</p></blockquote><p>Obtienes las siguientes características:</p><ul><li><p><strong>Furtivo:</strong> +2 a tu Reserva de Velocidad.</p></li><li><p><strong>Habilidad:</strong> Eres competente en las tareas basadas en el sigilo.</p></li><li><p><strong>Habilidad:</strong> Eres competente en acciones de correr.</p></li><li><p><strong>Habilidad:</strong> Eres competente en cualquier acción que se realice para escapar del peligro, huir de una situación peligrosa o escabullirte de un problema.</p></li><li><p><strong>Incapacidad:</strong> No entras voluntariamente en situaciones peligrosas. Cualquier acción de iniciativa (para determinar quién va primero en el combate) se ve obstaculizada.</p></li><li><p><strong>Incapacidad:</strong> Te desmoronas cuando tienes que emprender una tarea potencialmente peligrosa en solitario. Cualquier tarea de este tipo (como atacar a una criatura en solitario) se ve obstaculizada.</p></li><li><p><strong>Equipo adicional:</strong> Tienes un amuleto de buena suerte o un dispositivo de protección para mantenerte fuera de peligro.</p></li><li><p><strong>Vínculo con la aventura inicial:</strong> De la siguiente lista, elige cómo te involucraste en la primera aventura.</p></li></ul><ol><li>Crees que te persiguen y has contratado a uno de los otros PJs como tu protector.</li><li>Buscas escapar de tu vergüenza y te juntas con personas capaces esperanzado en reparar tu reputación.</li><li>Uno de los otros PJs te intimidó para que vinieras.</li><li>El grupo respondió a tus gritos de ayuda cuando estabas en problemas.</li></ol><p>@speed +2</p>",
+        "markdown": ""
+      },
+      "video": {
+        "controls": true,
+        "volume": 0.5
+      },
+      "src": null,
+      "system": {},
+      "ownership": {
+        "default": -1
+      },
+      "flags": {},
+      "_key": "!journal.pages!Yc47odndHc4UyBhG.2HMufAVpckfbjjTT"
+    }
+  ]
+}

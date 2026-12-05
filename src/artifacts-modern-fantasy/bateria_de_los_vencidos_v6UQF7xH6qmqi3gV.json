@@ -1,0 +1,42 @@
+{
+  "type": "artifact",
+  "name": "Batería de los vencidos",
+  "img": "systems/cyphersystem/icons/items/artifact.svg",
+  "system": {
+    "version": 2,
+    "description": "<p><strong>Nivel:</strong> 1d6 + 4</p><p><strong>Aspecto:</strong> Pequeño tubo metálico grabado con símbolos elaborados</p><p><strong>Efecto:</strong> Tras matar a una criatura mágica, el usuario puede colocar el tubo contra el cuerpo y absorber la magia de la criatura en su propio cuerpo. El usuario tiene que haber matado a la criatura, esta debe ser mágica de alguna manera y debe haber muerto en la última hora. El usuario restaura en su Reserva de Intelecto un número de puntos igual al nivel del artefacto (aunque esto lo sitúe temporalmente por encima de su Reserva máxima).</p><p><strong>Agotamiento:</strong> 1 en 1d6</p>",
+    "archived": false,
+    "favorite": false,
+    "basic": {
+      "level": "1d6 + 4",
+      "depletion": "1 en [[/r 1d6 # Depletion roll]]",
+      "identified": true
+    },
+    "settings": {
+      "general": {
+        "nameUnidentified": ""
+      }
+    }
+  },
+  "effects": [],
+  "folder": null,
+  "flags": {},
+  "_stats": {
+    "compendiumSource": null,
+    "duplicateSource": null,
+    "coreVersion": "12.331",
+    "systemId": "cyphersystem",
+    "systemVersion": "3.1.1",
+    "createdTime": 1728664313328,
+    "modifiedTime": 1728664313328,
+    "lastModifiedBy": "8a7UeBuE2Te4Qbf0"
+  },
+  "_id": "v6UQF7xH6qmqi3gV",
+  "sort": 3900000,
+  "ownership": {
+    "default": 0,
+    "Y5l4os2gH4UB8COB": 3,
+    "8a7UeBuE2Te4Qbf0": 3
+  },
+  "_key": "!items!v6UQF7xH6qmqi3gV"
+}

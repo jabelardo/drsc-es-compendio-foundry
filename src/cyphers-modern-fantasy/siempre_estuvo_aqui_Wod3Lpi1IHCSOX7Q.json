@@ -1,0 +1,45 @@
+{
+  "type": "cypher",
+  "name": "Siempre estuvo aquí",
+  "img": "systems/cyphersystem/icons/items/cypher.svg",
+  "system": {
+    "version": 2,
+    "description": "<p><strong>Nivel:</strong> 1d6 + 4</p><p><strong>Aspecto:</strong> App, aguja e hilo, documento de identidad</p><p><strong>Efecto:</strong> Permite al usuario crear al instante un largo historial en internet para alguien que se acaba de inventar. Esto incluye cuentas en redes sociales, una página web personal o de empresa, fotos y vídeos, amigos, etc. La información se queda en internet para siempre.</p>",
+    "archived": false,
+    "favorite": false,
+    "basic": {
+      "level": "1d6 + 2",
+      "type": [
+        2,
+        1
+      ],
+      "identified": true
+    },
+    "settings": {
+      "general": {
+        "nameUnidentified": ""
+      }
+    }
+  },
+  "effects": [],
+  "folder": null,
+  "flags": {},
+  "_stats": {
+    "compendiumSource": null,
+    "duplicateSource": null,
+    "coreVersion": "12.331",
+    "systemId": "cyphersystem",
+    "systemVersion": "3.1.1",
+    "createdTime": 1728664733345,
+    "modifiedTime": 1728665512845,
+    "lastModifiedBy": "8a7UeBuE2Te4Qbf0"
+  },
+  "_id": "Wod3Lpi1IHCSOX7Q",
+  "sort": 3800000,
+  "ownership": {
+    "default": 0,
+    "Y5l4os2gH4UB8COB": 3,
+    "8a7UeBuE2Te4Qbf0": 3
+  },
+  "_key": "!items!Wod3Lpi1IHCSOX7Q"
+}

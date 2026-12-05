@@ -1,0 +1,41 @@
+{
+  "name": "Varita de cambiaformas",
+  "type": "artifact",
+  "img": "systems/cyphersystem/icons/items/artifact.svg",
+  "system": {
+    "version": 2,
+    "description": "<p><strong>Nivel:</strong> 1d6</p><p><strong>Aspecto:</strong> Varita de madera, cristal, metal o piedra</p><p><strong>Efecto:</strong> Permite al usuario convertir a un ser vivo (incluido él mismo) en uno de los siguientes: flor, lago, pato, cisne, cabaña, rosal o pez. Mientras se encuentra en su nueva forma, el ser transformado conserva toda su salud y otras características, pero no puede realizar ninguna acción más allá de las que el objeto o criatura no mágica podría realizar normalmente. Así, una flor puede ser movida por el viento, florecer, atraer insectos, ser cortada y oler bien. Cualquier intento de detectar al ser metamorfoseado mediante los sentidos físicos o la magia se ve obstaculizado en dos grados. Mientras está transformado, el ser no puede morir; sin embargo, puede ser herido, maldecido o descender en el registro de daño. El efecto dura diez minutos o hasta que el usuario decida terminarlo antes.</p><p><strong>Agotamiento:</strong> 1 en 1d10</p>",
+    "archived": false,
+    "favorite": false,
+    "basic": {
+      "level": "1d6",
+      "depletion": "1 en [[/r d10]]",
+      "identified": true
+    },
+    "settings": {
+      "general": {
+        "nameUnidentified": ""
+      }
+    }
+  },
+  "effects": [],
+  "flags": {},
+  "_stats": {
+    "systemId": "cyphersystem",
+    "systemVersion": "2.6.0",
+    "coreVersion": "12.328",
+    "createdTime": 1685301110996,
+    "modifiedTime": 1685302332335,
+    "lastModifiedBy": "yThCrv1jSfPXOC2U",
+    "compendiumSource": null,
+    "duplicateSource": null
+  },
+  "_id": "yaI2tilNHtddHwtP",
+  "folder": null,
+  "sort": 0,
+  "ownership": {
+    "default": 0,
+    "yThCrv1jSfPXOC2U": 3
+  },
+  "_key": "!items!yaI2tilNHtddHwtP"
+}

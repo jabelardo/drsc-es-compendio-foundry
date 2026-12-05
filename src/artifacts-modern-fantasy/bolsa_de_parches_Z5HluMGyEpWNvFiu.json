@@ -1,0 +1,42 @@
+{
+  "type": "artifact",
+  "name": "Bolsa de parches",
+  "img": "systems/cyphersystem/icons/items/artifact.svg",
+  "system": {
+    "version": 2,
+    "description": "<p><strong>Nivel:</strong> 1d6 + 4</p><p><strong>Aspecto:</strong> Mochila, bolso o bolsa de viaje cubierta de parches</p><p><strong>Efecto:</strong> Esta bolsa puede contener un número de objetos mágicos (incluidos Cyphers y artefactos) igual al nivel del artefacto. Cada objeto que el usuario mete en la bolsa se convierte al instante en un parche en su superficie. Sólo el usuario puede reconocer estos parches como los objetos que fueron, y sólo él puede devolverlos a su forma original (hacerlo requiere una acción). La bolsa también puede usarse como una bolsa normal para llevar objetos corrientes, lo que no afecta a cuántos objetos mágicos puede contener. Los Cyphers que haya en la bolsa no cuentan para el @UUID[Compendium.drsc-es-compendio-foundry.cypher-journals.JournalEntry.J1P18snvzJb8lmwH.JournalEntryPage.WY3TmoJsd7x3lrfv]{límite de Cyphers} del usuario.</p><p><strong>Agotamiento:</strong> 1 en 1d20 (tira cada vez que se añade un objeto mágico)</p>",
+    "archived": false,
+    "favorite": false,
+    "basic": {
+      "level": "1d6 + 4",
+      "depletion": "1 en [[/r 1d20 # Depletion roll]]",
+      "identified": true
+    },
+    "settings": {
+      "general": {
+        "nameUnidentified": ""
+      }
+    }
+  },
+  "effects": [],
+  "folder": null,
+  "flags": {},
+  "_stats": {
+    "compendiumSource": null,
+    "duplicateSource": null,
+    "coreVersion": "12.331",
+    "systemId": "cyphersystem",
+    "systemVersion": "3.1.1",
+    "createdTime": 1728664313328,
+    "modifiedTime": 1728664313328,
+    "lastModifiedBy": "8a7UeBuE2Te4Qbf0"
+  },
+  "_id": "Z5HluMGyEpWNvFiu",
+  "sort": 3300000,
+  "ownership": {
+    "default": 0,
+    "Y5l4os2gH4UB8COB": 3,
+    "8a7UeBuE2Te4Qbf0": 3
+  },
+  "_key": "!items!Z5HluMGyEpWNvFiu"
+}

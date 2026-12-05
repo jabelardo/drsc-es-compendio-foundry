@@ -1,0 +1,229 @@
+{
+  "name": "Áine, Hada Reina de la Luz y el Amor",
+  "type": "npc",
+  "img": "modules/drsc-es-compendio-foundry/img/tokens/fey_humanoid.webp",
+  "system": {
+    "version": 4,
+    "basic": {
+      "level": 9
+    },
+    "pools": {
+      "health": {
+        "value": 99,
+        "max": 99
+      }
+    },
+    "combat": {
+      "damage": 12,
+      "armor": 5
+    },
+    "description": "",
+    "notes": "<p>Áine es la reina de las hadas del verano y del sol, y se la conoce por muchos nombres: Hada Reina de la Luz y el Amor, Brillante, Diosa del Sol y Novia de las Hadas. Es una soberana bondadosa, sincera y benévola, y es querida por casi todo el mundo. Conocida por hacer tratos justos y equitativos con los humanos, a menudo se la busca para obtener bendiciones y favores.</p><p><strong>Motivación:</strong> Ser justa y verdadera, proteger su reino.</p><p><strong>Entorno:</strong> Comparte un reino de hadas con su hermana, Gráinne, donde gobierna durante los meses de verano.</p><p><strong>Salud:</strong> 99</p><p><strong>Daño que inflige:</strong> 12 puntos</p><p><strong>Armadura:</strong> 5</p><p><strong>Movimiento:</strong> Corto; muy largo cuando cambia de forma</p><p><strong>Combate:</strong> áine rara vez entra en combate, ya que prefiere dejar ese papel a su hijo Geroid y su ejército. Sin embargo, si es atacada o siente la necesidad de defender su reino o a alguien en él, no dudará en intervenir. Ataca utilizando el poder del sol, concentrando la luz en un haz estrecho que inflige 12 puntos de daño al objetivo.</p><p>Además, áine tiene el poder de la cloroquinesis: puede manipular plantas y flores a muy largo alcance, haciéndolas crecer hasta alcanzar enormes proporciones. Puede utilizarlas como armas que agarran y sujetan a varias víctimas (tarea de Vigor de nivel 7 para liberarse) o que infligen daño mediante estrangulamiento o espinas (7 puntos de daño). Todas las abejas de la zona actúan para ayudar a la reina.</p><blockquote><p><strong>Abejas de la reina:</strong> nivel 3; pican a las víctimas para causarles 3 puntos de daño y paralizarlas durante una ronda.</p></blockquote><p>También puede transformarse en una yegua roja si lo desea. Como yegua, inflige 6 puntos de daño con sus pezuñas o mordiscos, puede volverse inmaterial como acción (hace que sea imposible atacarla con éxito, pero no puede atacar en esta forma), y puede moverse a un punto a largo alcance instantáneamente (no requiere una acción).</p><p><strong>Interacción:</strong> Justa, sincera y bondadosa, áine es una poderosa aliada, siempre que no se sienta amenazada ni ella ni su reino. Aquellos que desean dañar a otros o que ella ve como malévolos en acción o pensamiento son más propensos a la ira de la Brillante.</p><p><strong>Uso:</strong> Los personajes que desean que algo importante cambie en sus vidas pueden pedir a áine que les conceda una bendición. A veces ayuda a los necesitados sin que se lo pidan (pero, por supuesto, sólo a cambio de un precio). Si los personajes asisten a un baile o fiesta de hadas, pueden encontrarse con áine como invitada de honor.</p><p><strong>Botín:</strong> áine lleva una corona de cristal, pero no es visible a menos que ella lo decida (rara vez lo hace) o muera. No lleva mucho más, ya que es una persona de hechos, no de objetos.</p><blockquote><p><strong>Intromisión del DJ:</strong> Uno de los fervientes seguidores de áine cree que un personaje está amenazando a su amada reina.</p></blockquote>",
+    "settings": {
+      "general": {
+        "initiativeBonus": 0,
+        "hideArchive": false
+      },
+      "equipment": {
+        "ammo": {
+          "active": false
+        },
+        "attacks": {
+          "active": false
+        },
+        "armor": {
+          "active": false
+        },
+        "cyphers": {
+          "active": false,
+          "label": ""
+        },
+        "artifacts": {
+          "active": false,
+          "label": ""
+        },
+        "oddities": {
+          "active": false,
+          "label": ""
+        },
+        "materials": {
+          "active": false,
+          "label": ""
+        }
+      }
+    }
+  },
+  "prototypeToken": {
+    "name": "Áine, Hada Reina de la Luz y el Amor",
+    "displayName": 50,
+    "actorLink": true,
+    "texture": {
+      "src": "modules/drsc-es-compendio-foundry/img/tokens/fey_humanoid.webp",
+      "scaleX": 1,
+      "scaleY": 1,
+      "offsetX": 0,
+      "offsetY": 0,
+      "rotation": 0,
+      "tint": "#ffffff",
+      "anchorX": 0.5,
+      "anchorY": 0.5,
+      "fit": "contain",
+      "alphaThreshold": 0.75
+    },
+    "width": 1,
+    "height": 1,
+    "lockRotation": false,
+    "rotation": 0,
+    "alpha": 1,
+    "disposition": -1,
+    "displayBars": 20,
+    "bar1": {
+      "attribute": "pools.health"
+    },
+    "bar2": {
+      "attribute": "basic.level"
+    },
+    "light": {
+      "alpha": 0.5,
+      "angle": 360,
+      "bright": 0,
+      "color": null,
+      "coloration": 1,
+      "dim": 0,
+      "attenuation": 0.5,
+      "luminosity": 0.5,
+      "saturation": 0,
+      "contrast": 0,
+      "shadows": 0,
+      "animation": {
+        "type": null,
+        "speed": 5,
+        "intensity": 5,
+        "reverse": false
+      },
+      "darkness": {
+        "min": 0,
+        "max": 1
+      },
+      "negative": false,
+      "priority": 0
+    },
+    "sight": {
+      "enabled": false,
+      "range": 0,
+      "angle": 360,
+      "visionMode": "basic",
+      "color": null,
+      "attenuation": 0.1,
+      "brightness": 0,
+      "saturation": 0,
+      "contrast": 0
+    },
+    "detectionModes": [],
+    "flags": {
+      "barbrawl": {
+        "resourceBars": {
+          "bar1": {
+            "order": 0,
+            "id": "bar1",
+            "attribute": "pools.health",
+            "mincolor": "#FF0000",
+            "maxcolor": "#80FF00",
+            "position": "bottom-inner",
+            "otherVisibility": 0,
+            "ownerVisibility": 50,
+            "gmVisibility": -1,
+            "hideFull": false,
+            "hideEmpty": false,
+            "hideCombat": false,
+            "hideNoCombat": false,
+            "indentLeft": null,
+            "indentRight": null,
+            "shareHeight": false,
+            "style": "user",
+            "label": "",
+            "invert": false,
+            "invertDirection": false,
+            "subdivisions": null,
+            "subdivisionsOwner": false,
+            "fgImage": "",
+            "bgImage": "",
+            "opacity": null
+          },
+          "bar2": {
+            "order": 1,
+            "id": "bar2",
+            "attribute": "basic.level",
+            "max": null,
+            "mincolor": "#000080",
+            "maxcolor": "#80B3FF",
+            "position": "top-inner",
+            "otherVisibility": 0,
+            "ownerVisibility": 50,
+            "gmVisibility": -1,
+            "hideFull": false,
+            "hideEmpty": false,
+            "hideCombat": false,
+            "hideNoCombat": false,
+            "indentLeft": null,
+            "indentRight": null,
+            "shareHeight": false,
+            "style": "user",
+            "label": "",
+            "invert": false,
+            "invertDirection": false,
+            "subdivisions": null,
+            "subdivisionsOwner": false,
+            "fgImage": "",
+            "bgImage": "",
+            "opacity": null
+          }
+        }
+      }
+    },
+    "randomImg": false,
+    "appendNumber": false,
+    "prependAdjective": false,
+    "hexagonalShape": 0,
+    "occludable": {
+      "radius": 0
+    },
+    "ring": {
+      "enabled": false,
+      "colors": {
+        "ring": null,
+        "background": null
+      },
+      "effects": 1,
+      "subject": {
+        "scale": 1,
+        "texture": null
+      }
+    }
+  },
+  "items": [],
+  "effects": [],
+  "ownership": {
+    "default": 0,
+    "yThCrv1jSfPXOC2U": 3
+  },
+  "flags": {
+    "core": {
+      "sourceId": "Actor.6UPHNcRS4ZT7e250"
+    }
+  },
+  "_stats": {
+    "systemId": "cyphersystem",
+    "systemVersion": "2.11.1",
+    "coreVersion": "12.331",
+    "createdTime": 1685371215115,
+    "modifiedTime": 1744886326761,
+    "lastModifiedBy": "8a7UeBuE2Te4Qbf0",
+    "compendiumSource": "Actor.6UPHNcRS4ZT7e250",
+    "duplicateSource": null
+  },
+  "folder": null,
+  "sort": 9300000,
+  "_id": "OwHciEIZNpcjocEu",
+  "_key": "!actors!OwHciEIZNpcjocEu"
+}

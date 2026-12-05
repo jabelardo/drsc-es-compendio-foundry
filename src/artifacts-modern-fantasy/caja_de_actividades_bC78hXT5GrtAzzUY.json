@@ -1,0 +1,42 @@
+{
+  "type": "artifact",
+  "name": "Caja de actividades",
+  "img": "systems/cyphersystem/icons/items/artifact.svg",
+  "system": {
+    "version": 2,
+    "description": "<p><strong>Nivel:</strong> 1d6</p><p><strong>Aspecto:</strong> Cajita de madera con un mando a distancia para abrirla</p><p><strong>Efecto:</strong> Al abrir la caja aparece un despliegue deslumbrante de cosas tentadoras que hacer, ver, oír y experimentar. Estas tentaciones se adaptan mágicamente a quienes las experimentan. Todos los que estén a corto alcance de la caja y fallen una tirada de Defensa por Intelecto quedan tan distraídos que todas sus acciones se ven obstaculizadas durante un número de rondas igual al nivel del artefacto. (Los PNJs de nivel inferior al del artefacto se ven afectados automáticamente.) El mando abre y cierra la caja hasta a largo alcance.</p><p><strong>Agotamiento:</strong> 1 en 1d20</p>",
+    "archived": false,
+    "favorite": false,
+    "basic": {
+      "level": "1d6",
+      "depletion": "1 en [[/r 1d20 # Depletion roll]]",
+      "identified": true
+    },
+    "settings": {
+      "general": {
+        "nameUnidentified": ""
+      }
+    }
+  },
+  "effects": [],
+  "folder": null,
+  "flags": {},
+  "_stats": {
+    "compendiumSource": null,
+    "duplicateSource": null,
+    "coreVersion": "12.331",
+    "systemId": "cyphersystem",
+    "systemVersion": "3.1.1",
+    "createdTime": 1728664313328,
+    "modifiedTime": 1728664313328,
+    "lastModifiedBy": "8a7UeBuE2Te4Qbf0"
+  },
+  "_id": "bC78hXT5GrtAzzUY",
+  "sort": 3500000,
+  "ownership": {
+    "default": 0,
+    "Y5l4os2gH4UB8COB": 3,
+    "8a7UeBuE2Te4Qbf0": 3
+  },
+  "_key": "!items!bC78hXT5GrtAzzUY"
+}

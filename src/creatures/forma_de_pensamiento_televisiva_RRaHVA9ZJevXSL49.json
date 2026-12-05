@@ -1,0 +1,166 @@
+{
+  "name": "Forma de pensamiento televisiva",
+  "type": "npc",
+  "img": "modules/drsc-es-compendio-foundry/img/tokens/aberration.webp",
+  "system": {
+    "version": 3,
+    "basic": {
+      "level": 3
+    },
+    "pools": {
+      "health": {
+        "value": 9,
+        "max": 9
+      }
+    },
+    "combat": {
+      "damage": 3,
+      "armor": 1
+    },
+    "description": "",
+    "notes": "<p>Una forma de pensamiento televisiva es un nexo de imágenes y vídeos de la programación televisiva al que se ha dado vida (normalmente por accidente) mediante magia inconsciente o deliberada. Por lo general, la forma de pensamiento se parece a un personaje concreto de la televisión del mundo real, aunque se sabe de objetos e incluso lugares que se han manifestado como formas de pensamiento. Al principio, la forma de pensamiento no sabe que es la manifestación de un programa de televisión de ficción, pero con el tiempo suele darse cuenta de su origen artificial y de que el \"mundo\" en el que vivía y las personas que conocía allí no eran reales. La mayoría de las formas de pensamiento se adaptan a su nueva situación, pero algunas reaccionan de forma traumática a su nueva realidad y se vuelven peligrosas.</p><blockquote><p>Una forma de pensamiento es un pensamiento o una idea hecha realidad, normalmente mediante una creencia intensa, la concentración o la magia. La filosofía budista tiene un concepto parecido llamado \"tulpa\".</p><p>Es posible crear una forma de pensamiento de una persona real a partir de imágenes documentales, noticiarios, entrevistas u otros medios en los que la persona que aparece en pantalla se interpreta a sí misma. A estas formas de pensamiento suele costarles adaptarse a una realidad en la que son una copia artificial de una persona real, rechazada por sus amigos y seres queridos.</p></blockquote><p><strong>Motivación:</strong> Aceptación; adaptación al mundo real</p><p><strong>Entorno:</strong> Cualquier lugar en el que su yo de ficción se sentiría a gusto</p><p><strong>Salud:</strong> 9</p><p><strong>Daño que inflige:</strong> 3 o 6 puntos (ver más abajo)</p><p><strong>Armadura:</strong> 1</p><p><strong>Movimiento:</strong> Corto</p><p><strong>Ajustes:</strong> Nivel 4 para Defensa por Intelecto; nivel 5 para asumir su papel de ficción</p><p><strong>Combate:</strong> Las formas de pensamiento televisivas atacan con los métodos que sean apropiados para su personaje. Para la mayoría de la gente, esto significa armas improvisadas como sillas y bates de béisbol, que infligen 3 puntos de daño. Los personajes con capacidad de combate, como policías, soldados de ciencia ficción y héroes de fantasía, suelen usar armas letales como pistolas y espadas, que infligen 6 puntos de daño.</p><p>Las formas de pensamiento pueden alterar de pasada su propia realidad de pequeñas maneras relacionadas con su yo de ficción, como cambiar de repente de ropa para adaptarse a la situación, sacar de la nada un equipo útil (como un arma o un teléfono móvil) o recuperar al instante 3 puntos de salud. La forma de pensamiento no suele dar explicaciones sobre cómo ha podido hacerlo; presionarla sobre estas capacidades acaba llevándola a descubrir que es una forma de pensamiento. Estas capacidades pueden producirse automáticamente como parte de la acción de la forma de pensamiento, o esta puede usar una acción para desaparecer de la vista y volver después de que se haya producido el cambio.</p><p><strong>Interacción:</strong> Una forma de pensamiento que ignora su verdadera naturaleza actúa exactamente como lo haría su yo de ficción. Una forma de pensamiento consciente desarrolla su propia personalidad con el tiempo, que puede parecerse a su personaje de ficción o ser radicalmente distinta, como rebelión contra la forma en que la \"obligaban\" a actuar.</p><p><strong>Uso:</strong> Las formas de pensamiento crean encuentros peculiares, interesantes y engañosos en los que los PJs y los PNJs las confunden con cosplayers, actores famosos, personas que sufren delirios (sobre una ciudad de ficción o un \"programa holográfico\") o vecinos excéntricos (como un detective duro, o un héroe deportivo o un abusón del instituto). A veces conocen información secreta sobre la obra de la que proceden.</p><p><strong>Botín:</strong> Aunque una forma de pensamiento muerta y su equipo se desvanecen lentamente en la nada, a veces dejan tras de sí un Cypher interesante.</p>",
+    "settings": {
+      "general": {
+        "initiativeBonus": 0,
+        "hideArchive": false
+      },
+      "equipment": {
+        "ammo": {
+          "active": false
+        },
+        "attacks": {
+          "active": false
+        },
+        "armor": {
+          "active": false
+        },
+        "cyphers": {
+          "active": false,
+          "label": ""
+        },
+        "artifacts": {
+          "active": false,
+          "label": ""
+        },
+        "oddities": {
+          "active": false,
+          "label": ""
+        },
+        "materials": {
+          "active": false,
+          "label": ""
+        }
+      }
+    }
+  },
+  "prototypeToken": {
+    "name": "Forma de pensamiento televisiva",
+    "displayName": 50,
+    "actorLink": false,
+    "appendNumber": false,
+    "prependAdjective": false,
+    "width": 1,
+    "height": 1,
+    "texture": {
+      "src": "modules/drsc-es-compendio-foundry/img/tokens/aberration.webp",
+      "anchorX": 0.5,
+      "anchorY": 0.5,
+      "offsetX": 0,
+      "offsetY": 0,
+      "fit": "contain",
+      "scaleX": 1,
+      "scaleY": 1,
+      "rotation": 0,
+      "tint": "#ffffff",
+      "alphaThreshold": 0.75
+    },
+    "hexagonalShape": 0,
+    "lockRotation": false,
+    "rotation": 0,
+    "alpha": 1,
+    "disposition": -1,
+    "displayBars": 20,
+    "bar1": {
+      "attribute": "pools.health"
+    },
+    "bar2": {
+      "attribute": "basic.level"
+    },
+    "light": {
+      "negative": false,
+      "priority": 0,
+      "alpha": 0.5,
+      "angle": 360,
+      "bright": 0,
+      "color": null,
+      "coloration": 1,
+      "dim": 0,
+      "attenuation": 0.5,
+      "luminosity": 0.5,
+      "saturation": 0,
+      "contrast": 0,
+      "shadows": 0,
+      "animation": {
+        "type": null,
+        "speed": 5,
+        "intensity": 5,
+        "reverse": false
+      },
+      "darkness": {
+        "min": 0,
+        "max": 1
+      }
+    },
+    "sight": {
+      "enabled": false,
+      "range": 0,
+      "angle": 360,
+      "visionMode": "basic",
+      "color": null,
+      "attenuation": 0.1,
+      "brightness": 0,
+      "saturation": 0,
+      "contrast": 0
+    },
+    "detectionModes": [],
+    "occludable": {
+      "radius": 0
+    },
+    "ring": {
+      "enabled": false,
+      "colors": {
+        "ring": null,
+        "background": null
+      },
+      "effects": 0,
+      "subject": {
+        "scale": 1,
+        "texture": null
+      }
+    },
+    "flags": {},
+    "randomImg": false
+  },
+  "items": [],
+  "effects": [],
+  "folder": null,
+  "ownership": {
+    "default": 0,
+    "Y5l4os2gH4UB8COB": 3,
+    "8a7UeBuE2Te4Qbf0": 3
+  },
+  "flags": {},
+  "_stats": {
+    "compendiumSource": null,
+    "duplicateSource": null,
+    "coreVersion": "12.331",
+    "systemId": "cyphersystem",
+    "systemVersion": "3.1.1",
+    "createdTime": 1728666648286,
+    "modifiedTime": 1744893836954,
+    "lastModifiedBy": "8a7UeBuE2Te4Qbf0"
+  },
+  "_id": "RRaHVA9ZJevXSL49",
+  "sort": 0,
+  "_key": "!actors!RRaHVA9ZJevXSL49"
+}

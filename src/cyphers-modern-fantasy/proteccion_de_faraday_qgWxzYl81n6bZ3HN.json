@@ -1,0 +1,45 @@
+{
+  "type": "cypher",
+  "name": "Protección de Faraday",
+  "img": "systems/cyphersystem/icons/items/cypher.svg",
+  "system": {
+    "version": 2,
+    "description": "<p><strong>Nivel:</strong> 1d6 + 3</p><p><strong>Aspecto:</strong> App, pañuelo de bolsillo, pin de solapa</p><p><strong>Efecto:</strong> Al activarse, la protección resguarda al usuario, sus objetos y sus dispositivos de cualquier intento de escrutinio, vigilancia electromagnética y observación similar cuyo nivel sea igual o inferior al del Cypher, durante diez minutos por nivel del Cypher.</p>",
+    "archived": false,
+    "favorite": false,
+    "basic": {
+      "level": "1d6 + 3",
+      "type": [
+        2,
+        1
+      ],
+      "identified": true
+    },
+    "settings": {
+      "general": {
+        "nameUnidentified": ""
+      }
+    }
+  },
+  "effects": [],
+  "folder": null,
+  "flags": {},
+  "_stats": {
+    "compendiumSource": null,
+    "duplicateSource": null,
+    "coreVersion": "12.331",
+    "systemId": "cyphersystem",
+    "systemVersion": "3.1.1",
+    "createdTime": 1728664733345,
+    "modifiedTime": 1728665453482,
+    "lastModifiedBy": "8a7UeBuE2Te4Qbf0"
+  },
+  "_id": "qgWxzYl81n6bZ3HN",
+  "sort": 4600000,
+  "ownership": {
+    "default": 0,
+    "Y5l4os2gH4UB8COB": 3,
+    "8a7UeBuE2Te4Qbf0": 3
+  },
+  "_key": "!items!qgWxzYl81n6bZ3HN"
+}

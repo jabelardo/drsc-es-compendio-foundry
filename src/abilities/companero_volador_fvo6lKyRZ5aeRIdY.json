@@ -1,0 +1,68 @@
+{
+  "name": "Compañero volador",
+  "type": "ability",
+  "img": "systems/cyphersystem/icons/items/ability.svg",
+  "system": {
+    "version": 2,
+    "description": "<p>Ganas una criatura de compañía de nivel 3 que puede volar a la misma velocidad que tú; dependiendo de otros aspectos de tu personaje, podría ser un pájaro entrenado, una máquina dron o una criatura extraña útil como un familiar. Esta criatura te acompaña y actúa como tú le indiques. Como acompañante de nivel 3, tiene un número objetivo de 9 y 9 puntos de salud, e inflige 3 puntos de daño. Si muere o es destruido, tardas un mes en encontrar o crear un sustituto adecuado. Capacitador.</p><blockquote><p><strong>Nota del editor:</strong> El DJ podría considerar que un @UUID[Compendium.drsc-es-compendio-foundry.abilities.Item.fvo6lKyRZ5aeRIdY]{compañero volador} es un @UUID[Compendium.drsc-es-compendio-foundry.cypher-journals.JournalEntry.3S85Pxr5FiW7wzx7.JournalEntryPage.PUmIe8EzftMq2KRm]{seguidor}.</p></blockquote>",
+    "archived": false,
+    "favorite": false,
+    "settings": {
+      "rollButton": {
+        "pool": "Pool",
+        "skill": "Practiced",
+        "assets": "0",
+        "effort1": "0",
+        "effort2": "0",
+        "effort3": "0",
+        "stepModifier": "eased",
+        "additionalSteps": 0,
+        "additionalCost": 0,
+        "damage": 0,
+        "damagePerLOE": 3,
+        "teen": "",
+        "bonus": 0,
+        "macroUuid": "",
+        "macroExecuteAsGM": false
+      },
+      "general": {
+        "sorting": "Ability",
+        "spellTier": "low",
+        "unmaskedForm": "Mask"
+      },
+      "linkedItems": {
+        "ability": "",
+        "attack": "",
+        "skill": ""
+      }
+    },
+    "basic": {
+      "cost": "0",
+      "pool": "Pool"
+    }
+  },
+  "effects": [],
+  "ownership": {
+    "default": 0,
+    "yThCrv1jSfPXOC2U": 3
+  },
+  "flags": {
+    "core": {
+      "sourceId": "Item.j3myeDp5czuWYLhW"
+    }
+  },
+  "_stats": {
+    "systemId": "cyphersystem",
+    "systemVersion": "2.5.0",
+    "coreVersion": "12.328",
+    "createdTime": 1681932057172,
+    "modifiedTime": 1681934131419,
+    "lastModifiedBy": "yThCrv1jSfPXOC2U",
+    "compendiumSource": "Item.j3myeDp5czuWYLhW",
+    "duplicateSource": null
+  },
+  "folder": null,
+  "sort": 0,
+  "_id": "fvo6lKyRZ5aeRIdY",
+  "_key": "!items!fvo6lKyRZ5aeRIdY"
+}

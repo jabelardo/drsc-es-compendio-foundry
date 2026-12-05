@@ -1,0 +1,41 @@
+{
+  "name": "Viste una capa de hielo",
+  "_id": "8eT3ydl0P14YJN8s",
+  "folder": null,
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {},
+  "categories": [],
+  "_key": "!journal!8eT3ydl0P14YJN8s",
+  "pages": [
+    {
+      "name": "Viste una capa de hielo",
+      "type": "text",
+      "_id": "UCtKKuMhEmlJTKp2",
+      "sort": 0,
+      "title": {
+        "show": true,
+        "level": 1
+      },
+      "image": {},
+      "text": {
+        "format": 1,
+        "content": "<p>@focus</p><p>@UUID[Compendium.drsc-es-compendio-foundry.cypher-journals.JournalEntry.HU5p27cbP2MeMvJY.JournalEntryPage.wk49QwO84atEmfBb]{Viste una capa de hielo}</p><p>Tú dominas el poder invernal del frío y el hielo.</p><p>@ability @Compendium[drsc-es-compendio-foundry.abilities.czVqoPjH98xaNY1d] @tier 1</p><p>@ability @Compendium[drsc-es-compendio-foundry.abilities.nHqTzLHJrUWSAATM] @tier 2</p><p>Elige uno de:</p><p>@ability @Compendium[drsc-es-compendio-foundry.abilities.BGMXK6VKNmp8M4A3] @tier 3</p><p>@ability @Compendium[drsc-es-compendio-foundry.abilities.7G8B9lfoVXkuxvKB] @tier 3</p><p>@ability @Compendium[drsc-es-compendio-foundry.abilities.FuufiUyoLFbgBH5J] @tier 4</p><p>@ability @Compendium[drsc-es-compendio-foundry.abilities.yEfkqXxmuQqlA6Fi] @tier 5</p><p>Elige uno de:</p><p>@ability @Compendium[drsc-es-compendio-foundry.abilities.mvC2vboULutesBDu] @tier 6</p><p>@ability @Compendium[drsc-es-compendio-foundry.abilities.EXrZLa3M8BK43qoi] @tier 6</p>",
+        "markdown": ""
+      },
+      "video": {
+        "controls": true,
+        "volume": 0.5
+      },
+      "src": null,
+      "system": {},
+      "ownership": {
+        "default": -1
+      },
+      "flags": {},
+      "_key": "!journal.pages!8eT3ydl0P14YJN8s.UCtKKuMhEmlJTKp2"
+    }
+  ]
+}

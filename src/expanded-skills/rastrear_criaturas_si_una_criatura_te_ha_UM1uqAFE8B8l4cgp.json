@@ -1,0 +1,62 @@
+{
+  "name": "Rastrear criaturas (si una criatura te ha hecho daño, la tarea de rastrearla se alivia)",
+  "type": "skill",
+  "img": "systems/cyphersystem/icons/items/skill.svg",
+  "system": {
+    "version": 2,
+    "description": "",
+    "archived": false,
+    "favorite": false,
+    "settings": {
+      "rollButton": {
+        "pool": "Intellect",
+        "skill": "Practiced",
+        "assets": "0",
+        "effort1": "0",
+        "effort2": "0",
+        "effort3": "0",
+        "stepModifier": "eased",
+        "additionalSteps": 0,
+        "additionalCost": 0,
+        "damage": 0,
+        "damagePerLOE": 3,
+        "teen": "",
+        "bonus": 0,
+        "macroUuid": "",
+        "macroExecuteAsGM": false
+      },
+      "general": {
+        "sorting": "Skill",
+        "initiative": false,
+        "unmaskedForm": "Mask"
+      }
+    },
+    "basic": {
+      "rating": "Trained"
+    }
+  },
+  "effects": [],
+  "ownership": {
+    "default": 0,
+    "8a7UeBuE2Te4Qbf0": 3
+  },
+  "flags": {
+    "core": {
+      "sourceId": "Item.2eLptohjSl8sjebF"
+    }
+  },
+  "_stats": {
+    "compendiumSource": "Item.2eLptohjSl8sjebF",
+    "duplicateSource": null,
+    "coreVersion": "12.330",
+    "systemId": "cyphersystem",
+    "systemVersion": "3.0.0",
+    "createdTime": 1721998052679,
+    "modifiedTime": 1721998052679,
+    "lastModifiedBy": "8a7UeBuE2Te4Qbf0"
+  },
+  "folder": null,
+  "_id": "UM1uqAFE8B8l4cgp",
+  "sort": 0,
+  "_key": "!items!UM1uqAFE8B8l4cgp"
+}

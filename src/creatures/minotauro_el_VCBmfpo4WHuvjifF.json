@@ -1,0 +1,169 @@
+{
+  "name": "Minotauro, el",
+  "type": "npc",
+  "img": "modules/drsc-es-compendio-foundry/img/tokens/monstrous-humanoid.webp",
+  "system": {
+    "version": 4,
+    "basic": {
+      "level": 1
+    },
+    "pools": {
+      "health": {
+        "value": 3,
+        "max": 3
+      }
+    },
+    "combat": {
+      "damage": 1,
+      "armor": 0
+    },
+    "description": "",
+    "notes": "<p>El minotauro más famoso es el Minotauro, la bestia singular de la que descienden todos los mitos de minotauros menores. Producto de una unión maldita entre un humano y un toro, el Minotauro es monstruoso, y sólo la carne de las personas puede alimentarlo. Suele estar perdido en un laberinto creado para contenerlo. Pero de vez en cuando se libera para cazar en el resto del mundo antes de que el laberinto lo atrape de nuevo. Algunos semidioses afirman haber matado al Minotauro, pero éste siempre regresa.</p><p><strong>Motivación:</strong> Alimentación (carne)</p><p><strong>Entorno:</strong> Normalmente en laberintos mitológicos, pero a veces metafóricos</p><p><strong>Salud:</strong> 33</p><p><strong>Daño que inflige:</strong> 10 puntos</p><p><strong>Armadura:</strong> 3</p><p><strong>Movimiento:</strong> Corto</p><p><strong>Ajustes:</strong> Romper barreras a nivel 9</p><p><strong>Combate:</strong> El Minotauro ataca corneando a los enemigos con sus cuernos, infligiendo 10 puntos de daño con un ataque exitoso. Si el Minotauro carga a corta distancia, puede atacar como parte de la misma acción e infligir 5 puntos de daño adicional.</p><p>El Minotauro está atrapado por el laberinto, pero también forma parte de él. Cuando un personaje ataca Cuando un personaje ataca al Minotauro, debe tener éxito en una tarea de Defensa por Intelecto o ser reclamado por el propio laberinto hasta que pueda escapar con una tarea de Intelecto de dificultad 7 con éxito. Aquellos que son reclamados por el laberinto parecen desaparecer y se encuentran vagando por un oscuro laberinto. Una vez que un personaje escapa con éxito, deja de ser reclamado por el laberinto durante varios días.</p><p>Si muere, el cuerpo del Minotauro es reclamado por el laberinto. Treinta y tres días después, el Minotauro resucita.</p><p><strong>Interacción:</strong> El Minotauro puede hablar, pero normalmente decide no hacerlo. Es beligerante y cruel, y siempre está hambriento.</p><p><strong>Uso:</strong> El Minotauro ha escapado del laberinto y ahora vaga por las estrechas calles de una metrópolis, tratando los sinuosos callejones y retorcidas carreteras como su nuevo laberinto.</p><blockquote><p><strong>Intromisión del DJ:</strong> El Minotauro choca contra la pared, haciendo que una sección del túnel o pasillo se derrumbe sobre el personaje(s), infligiendo 10 puntos de daño y atrapándolos hasta que puedan escapar de los escombros.</p></blockquote>",
+    "settings": {
+      "general": {
+        "initiativeBonus": 0,
+        "hideArchive": false
+      },
+      "equipment": {
+        "ammo": {
+          "active": false
+        },
+        "attacks": {
+          "active": false
+        },
+        "armor": {
+          "active": false
+        },
+        "cyphers": {
+          "active": false,
+          "label": ""
+        },
+        "artifacts": {
+          "active": false,
+          "label": ""
+        },
+        "oddities": {
+          "active": false,
+          "label": ""
+        },
+        "materials": {
+          "active": false,
+          "label": ""
+        }
+      }
+    }
+  },
+  "prototypeToken": {
+    "name": "Minotauro, el",
+    "displayName": 50,
+    "actorLink": false,
+    "texture": {
+      "src": "modules/drsc-es-compendio-foundry/img/tokens/monstrous-humanoid.webp",
+      "scaleX": 1,
+      "scaleY": 1,
+      "offsetX": 0,
+      "offsetY": 0,
+      "rotation": 0,
+      "tint": "#ffffff",
+      "anchorX": 0.5,
+      "anchorY": 0.5,
+      "fit": "contain",
+      "alphaThreshold": 0.75
+    },
+    "width": 1,
+    "height": 1,
+    "lockRotation": false,
+    "rotation": 0,
+    "alpha": 1,
+    "disposition": -1,
+    "displayBars": 20,
+    "bar1": {
+      "attribute": "pools.health"
+    },
+    "bar2": {
+      "attribute": "basic.level"
+    },
+    "light": {
+      "alpha": 0.5,
+      "angle": 360,
+      "bright": 0,
+      "color": null,
+      "coloration": 1,
+      "dim": 0,
+      "attenuation": 0.5,
+      "luminosity": 0.5,
+      "saturation": 0,
+      "contrast": 0,
+      "shadows": 0,
+      "animation": {
+        "type": null,
+        "speed": 5,
+        "intensity": 5,
+        "reverse": false
+      },
+      "darkness": {
+        "min": 0,
+        "max": 1
+      },
+      "negative": false,
+      "priority": 0
+    },
+    "sight": {
+      "enabled": false,
+      "range": 0,
+      "angle": 360,
+      "visionMode": "basic",
+      "color": null,
+      "attenuation": 0.1,
+      "brightness": 0,
+      "saturation": 0,
+      "contrast": 0
+    },
+    "detectionModes": [],
+    "flags": {
+      "barbrawl": {
+        "resourceBars": {}
+      }
+    },
+    "randomImg": false,
+    "appendNumber": false,
+    "prependAdjective": false,
+    "hexagonalShape": 0,
+    "occludable": {
+      "radius": 0
+    },
+    "ring": {
+      "enabled": false,
+      "colors": {
+        "ring": null,
+        "background": null
+      },
+      "effects": 1,
+      "subject": {
+        "scale": 1,
+        "texture": null
+      }
+    }
+  },
+  "items": [],
+  "effects": [],
+  "flags": {},
+  "_stats": {
+    "systemId": "cyphersystem",
+    "systemVersion": "2.11.1",
+    "coreVersion": "12.331",
+    "createdTime": 1685355705409,
+    "modifiedTime": 1744893087676,
+    "lastModifiedBy": "8a7UeBuE2Te4Qbf0",
+    "compendiumSource": null,
+    "duplicateSource": null
+  },
+  "_id": "VCBmfpo4WHuvjifF",
+  "folder": null,
+  "sort": 10600000,
+  "ownership": {
+    "default": 0,
+    "yThCrv1jSfPXOC2U": 3
+  },
+  "_key": "!actors!VCBmfpo4WHuvjifF"
+}

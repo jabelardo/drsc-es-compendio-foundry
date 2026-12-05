@@ -1,0 +1,23 @@
+{
+  "name": "Ingredientes de fabricación",
+  "sorting": "a",
+  "folder": null,
+  "type": "Item",
+  "_id": "gRGfwO5l3ZgDNuSu",
+  "description": "",
+  "sort": 0,
+  "color": null,
+  "flags": {},
+  "_stats": {
+    "compendiumSource": null,
+    "duplicateSource": null,
+    "coreVersion": "12.331",
+    "systemId": "cyphersystem",
+    "systemVersion": "3.2.1",
+    "createdTime": 1744816507206,
+    "modifiedTime": 1744816507206,
+    "lastModifiedBy": "8a7UeBuE2Te4Qbf0"
+  },
+  "_key": "!folders!gRGfwO5l3ZgDNuSu",
+  "img": null
+}

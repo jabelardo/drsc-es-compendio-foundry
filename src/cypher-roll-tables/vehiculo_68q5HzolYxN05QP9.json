@@ -1,0 +1,349 @@
+{
+  "name": "Vehículo",
+  "img": "icons/svg/d20-grey.svg",
+  "description": "",
+  "results": [
+    {
+      "type": "pack",
+      "documentCollection": "drsc-es-compendio-foundry.vehicles",
+      "weight": 1,
+      "range": [
+        1,
+        1
+      ],
+      "drawn": false,
+      "text": "Avioneta de hélice",
+      "documentId": "3D7H0SQs5EFYohIR",
+      "img": "modules/drsc-es-compendio-foundry/img/tokens/vehicle_aircraft.webp",
+      "_id": "y6JQeG0rYB5yQ5cL",
+      "flags": {},
+      "_key": "!tables.results!68q5HzolYxN05QP9.y6JQeG0rYB5yQ5cL"
+    },
+    {
+      "type": "pack",
+      "documentCollection": "drsc-es-compendio-foundry.vehicles",
+      "weight": 1,
+      "range": [
+        2,
+        2
+      ],
+      "drawn": false,
+      "text": "Ambulancia",
+      "documentId": "ogdNDjkHGdY1LRHl",
+      "img": "modules/drsc-es-compendio-foundry/img/tokens/vehicle_car.webp",
+      "_id": "43A1Q8nVZgwapaSS",
+      "flags": {},
+      "_key": "!tables.results!68q5HzolYxN05QP9.43A1Q8nVZgwapaSS"
+    },
+    {
+      "type": "pack",
+      "documentCollection": "drsc-es-compendio-foundry.vehicles",
+      "weight": 1,
+      "range": [
+        3,
+        3
+      ],
+      "drawn": false,
+      "text": "Globo",
+      "documentId": "qQhPIa2Six9IMNjk",
+      "img": "modules/drsc-es-compendio-foundry/img/tokens/vehicle_aircraft.webp",
+      "_id": "Drmzg1ROqnzd6LVr",
+      "flags": {},
+      "_key": "!tables.results!68q5HzolYxN05QP9.Drmzg1ROqnzd6LVr"
+    },
+    {
+      "type": "pack",
+      "documentCollection": "drsc-es-compendio-foundry.vehicles",
+      "weight": 1,
+      "range": [
+        4,
+        4
+      ],
+      "drawn": false,
+      "text": "Barco",
+      "documentId": "NzXbdN0SgmwIFKFm",
+      "img": "modules/drsc-es-compendio-foundry/img/tokens/vehicle_seacraft.webp",
+      "_id": "uskaIgzezcjShXKe",
+      "flags": {},
+      "_key": "!tables.results!68q5HzolYxN05QP9.uskaIgzezcjShXKe"
+    },
+    {
+      "type": "pack",
+      "documentCollection": "drsc-es-compendio-foundry.vehicles",
+      "weight": 1,
+      "range": [
+        5,
+        5
+      ],
+      "drawn": false,
+      "text": "Autobús",
+      "documentId": "cksMFwi6mZKdwiUs",
+      "img": "modules/drsc-es-compendio-foundry/img/tokens/vehicle_car.webp",
+      "_id": "WneB5Is8heD49Ze3",
+      "flags": {},
+      "_key": "!tables.results!68q5HzolYxN05QP9.WneB5Is8heD49Ze3"
+    },
+    {
+      "type": "pack",
+      "documentCollection": "drsc-es-compendio-foundry.vehicles",
+      "weight": 1,
+      "range": [
+        6,
+        6
+      ],
+      "drawn": false,
+      "text": "Coche particular (de gasolina o eléctrico)",
+      "documentId": "5AUS8AshVaDCK0q7",
+      "img": "modules/drsc-es-compendio-foundry/img/tokens/vehicle_car.webp",
+      "_id": "kc7cyeFVUUxXMIiS",
+      "flags": {},
+      "_key": "!tables.results!68q5HzolYxN05QP9.kc7cyeFVUUxXMIiS"
+    },
+    {
+      "type": "pack",
+      "documentCollection": "drsc-es-compendio-foundry.vehicles",
+      "weight": 1,
+      "range": [
+        7,
+        7
+      ],
+      "drawn": false,
+      "text": "Camioneta particular (de gasolina o eléctrica)",
+      "documentId": "sAIAr2NRxqZslvWj",
+      "img": "modules/drsc-es-compendio-foundry/img/tokens/vehicle_car.webp",
+      "_id": "dGnBqs5AHhuyCWpZ",
+      "flags": {},
+      "_key": "!tables.results!68q5HzolYxN05QP9.dGnBqs5AHhuyCWpZ"
+    },
+    {
+      "type": "pack",
+      "documentCollection": "drsc-es-compendio-foundry.vehicles",
+      "weight": 1,
+      "range": [
+        8,
+        8
+      ],
+      "drawn": false,
+      "text": "Camión de bomberos",
+      "documentId": "WLvu6shEAVcDs8KD",
+      "img": "modules/drsc-es-compendio-foundry/img/tokens/vehicle_car.webp",
+      "_id": "Uyvkw0RaxPolt937",
+      "flags": {},
+      "_key": "!tables.results!68q5HzolYxN05QP9.Uyvkw0RaxPolt937"
+    },
+    {
+      "type": "pack",
+      "documentCollection": "drsc-es-compendio-foundry.vehicles",
+      "weight": 1,
+      "range": [
+        9,
+        9
+      ],
+      "drawn": false,
+      "text": "Carretilla elevadora",
+      "documentId": "zYKtkpZ1UwTfw0xM",
+      "img": "modules/drsc-es-compendio-foundry/img/tokens/vehicle_car.webp",
+      "_id": "y8Dfv0CtKDKztG0S",
+      "flags": {},
+      "_key": "!tables.results!68q5HzolYxN05QP9.y8Dfv0CtKDKztG0S"
+    },
+    {
+      "type": "pack",
+      "documentCollection": "drsc-es-compendio-foundry.vehicles",
+      "weight": 1,
+      "range": [
+        10,
+        10
+      ],
+      "drawn": false,
+      "text": "Camión de la basura",
+      "documentId": "2sP7vlpoS3xiu8MC",
+      "img": "modules/drsc-es-compendio-foundry/img/tokens/vehicle_car.webp",
+      "_id": "YaXbQ9AZG9msTsYg",
+      "flags": {},
+      "_key": "!tables.results!68q5HzolYxN05QP9.YaXbQ9AZG9msTsYg"
+    },
+    {
+      "type": "pack",
+      "documentCollection": "drsc-es-compendio-foundry.vehicles",
+      "weight": 1,
+      "range": [
+        11,
+        11
+      ],
+      "drawn": false,
+      "text": "Helicóptero",
+      "documentId": "1KkzzZbpRVDbGgcX",
+      "img": "modules/drsc-es-compendio-foundry/img/tokens/vehicle_aircraft.webp",
+      "_id": "YTDwr4piZ3atpmd8",
+      "flags": {},
+      "_key": "!tables.results!68q5HzolYxN05QP9.YTDwr4piZ3atpmd8"
+    },
+    {
+      "type": "pack",
+      "documentCollection": "drsc-es-compendio-foundry.vehicles",
+      "weight": 1,
+      "range": [
+        12,
+        12
+      ],
+      "drawn": false,
+      "text": "Jet de combate",
+      "documentId": "5suxNCzQOYv6GSXJ",
+      "img": "modules/drsc-es-compendio-foundry/img/tokens/vehicle_aircraft.webp",
+      "_id": "VGpNKvH1xGVMRuCo",
+      "flags": {},
+      "_key": "!tables.results!68q5HzolYxN05QP9.VGpNKvH1xGVMRuCo"
+    },
+    {
+      "type": "pack",
+      "documentCollection": "drsc-es-compendio-foundry.vehicles",
+      "weight": 1,
+      "range": [
+        13,
+        13
+      ],
+      "drawn": false,
+      "text": "Cortacésped con asiento (de gasolina o eléctrico)",
+      "documentId": "HW8yauynGJ88nFkT",
+      "img": "modules/drsc-es-compendio-foundry/img/tokens/vehicle_car.webp",
+      "_id": "Tn2ign4G9Smvs4Cy",
+      "flags": {},
+      "_key": "!tables.results!68q5HzolYxN05QP9.Tn2ign4G9Smvs4Cy"
+    },
+    {
+      "type": "pack",
+      "documentCollection": "drsc-es-compendio-foundry.vehicles",
+      "weight": 1,
+      "range": [
+        14,
+        14
+      ],
+      "drawn": false,
+      "text": "Moto (de gasolina o eléctrica)",
+      "documentId": "F3FzivpXXBwkQoBF",
+      "img": "modules/drsc-es-compendio-foundry/img/tokens/vehicle_cycle.webp",
+      "_id": "Ocya6jRJ7Ea4ygXu",
+      "flags": {},
+      "_key": "!tables.results!68q5HzolYxN05QP9.Ocya6jRJ7Ea4ygXu"
+    },
+    {
+      "type": "pack",
+      "documentCollection": "drsc-es-compendio-foundry.vehicles",
+      "weight": 1,
+      "range": [
+        15,
+        15
+      ],
+      "drawn": false,
+      "text": "Bicicleta (de pedales o eléctrica)",
+      "documentId": "A7TswAqLjeD6BAlb",
+      "img": "modules/drsc-es-compendio-foundry/img/tokens/vehicle_cycle.webp",
+      "_id": "HLH8EuySPvyORWY9",
+      "flags": {},
+      "_key": "!tables.results!68q5HzolYxN05QP9.HLH8EuySPvyORWY9"
+    },
+    {
+      "type": "pack",
+      "documentCollection": "drsc-es-compendio-foundry.vehicles",
+      "weight": 1,
+      "range": [
+        16,
+        16
+      ],
+      "drawn": false,
+      "text": "Coche de policía",
+      "documentId": "VD0LnveFRllU51T1",
+      "img": "modules/drsc-es-compendio-foundry/img/tokens/vehicle_car.webp",
+      "_id": "ZOvfk2qpF6xCXO7W",
+      "flags": {},
+      "_key": "!tables.results!68q5HzolYxN05QP9.ZOvfk2qpF6xCXO7W"
+    },
+    {
+      "type": "pack",
+      "documentCollection": "drsc-es-compendio-foundry.vehicles",
+      "weight": 1,
+      "range": [
+        17,
+        17
+      ],
+      "drawn": false,
+      "text": "Escúter",
+      "documentId": "kEDHU4CYGWxnFtDd",
+      "img": "modules/drsc-es-compendio-foundry/img/tokens/vehicle_cycle.webp",
+      "_id": "CRuyer9X3WGx0LQj",
+      "flags": {},
+      "_key": "!tables.results!68q5HzolYxN05QP9.CRuyer9X3WGx0LQj"
+    },
+    {
+      "type": "pack",
+      "documentCollection": "drsc-es-compendio-foundry.vehicles",
+      "weight": 1,
+      "range": [
+        18,
+        18
+      ],
+      "drawn": false,
+      "text": "Tractor (de gasolina o eléctrico)",
+      "documentId": "BzD5XZOGzwzCcWGE",
+      "img": "modules/drsc-es-compendio-foundry/img/tokens/vehicle_car.webp",
+      "_id": "Q7JPq1Ww0SwviEQ6",
+      "flags": {},
+      "_key": "!tables.results!68q5HzolYxN05QP9.Q7JPq1Ww0SwviEQ6"
+    },
+    {
+      "type": "pack",
+      "documentCollection": "drsc-es-compendio-foundry.vehicles",
+      "weight": 1,
+      "range": [
+        19,
+        19
+      ],
+      "drawn": false,
+      "text": "Locomotora",
+      "documentId": "MpgP1lYrNSD86Jrq",
+      "img": "modules/drsc-es-compendio-foundry/img/tokens/vehicle_car.webp",
+      "_id": "9Jyc9A27zSEP4ema",
+      "flags": {},
+      "_key": "!tables.results!68q5HzolYxN05QP9.9Jyc9A27zSEP4ema"
+    },
+    {
+      "type": "pack",
+      "documentCollection": "drsc-es-compendio-foundry.vehicles",
+      "weight": 1,
+      "range": [
+        20,
+        20
+      ],
+      "drawn": false,
+      "text": "Furgoneta",
+      "documentId": "IafpzD7sZ4BEZjHl",
+      "img": "modules/drsc-es-compendio-foundry/img/tokens/vehicle_car.webp",
+      "_id": "XRyMjOOkkHCj0pIr",
+      "flags": {},
+      "_key": "!tables.results!68q5HzolYxN05QP9.XRyMjOOkkHCj0pIr"
+    }
+  ],
+  "replacement": true,
+  "displayRoll": true,
+  "folder": "the69YD0njIOc7cm",
+  "ownership": {
+    "default": 0,
+    "8a7UeBuE2Te4Qbf0": 3
+  },
+  "flags": {},
+  "_stats": {
+    "compendiumSource": null,
+    "duplicateSource": null,
+    "coreVersion": "12.330",
+    "systemId": "cyphersystem",
+    "systemVersion": "3.0.0",
+    "createdTime": 1723564950163,
+    "modifiedTime": 1723565249268,
+    "lastModifiedBy": "8a7UeBuE2Te4Qbf0"
+  },
+  "formula": "1d20",
+  "_id": "68q5HzolYxN05QP9",
+  "sort": 100000,
+  "_key": "!tables!68q5HzolYxN05QP9"
+}

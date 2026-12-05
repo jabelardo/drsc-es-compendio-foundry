@@ -1,0 +1,45 @@
+{
+  "type": "cypher",
+  "name": "Salvaalmas",
+  "img": "systems/cyphersystem/icons/items/cypher.svg",
+  "system": {
+    "version": 2,
+    "description": "<p><strong>Nivel:</strong> 1d6 + 1</p><p><strong>Aspecto:</strong> Huevo, batería, cuadrado de punto de cruz</p><p><strong>Efecto:</strong> Devuelve a la vida durante diez minutos por nivel del Cypher a una criatura muerta cuyo nivel sea igual o inferior al del Cypher. Los PJs vuelven automáticamente durante ese tiempo. La criatura es exactamente como era en vida, con las mismas estadísticas, personalidad, conocimientos, etc., pero sólo tiene 2 puntos de salud o de Vigor. Si de algún modo se cura por completo su salud o su Reserva de Vigor durante ese tiempo, vuelve a la vida para siempre, pero con una reducción de 3 puntos en su salud máxima o en su Reserva de Vigor máxima.</p>",
+    "archived": false,
+    "favorite": false,
+    "basic": {
+      "level": "1d6 + 1",
+      "type": [
+        2,
+        1
+      ],
+      "identified": true
+    },
+    "settings": {
+      "general": {
+        "nameUnidentified": ""
+      }
+    }
+  },
+  "effects": [],
+  "folder": null,
+  "flags": {},
+  "_stats": {
+    "compendiumSource": null,
+    "duplicateSource": null,
+    "coreVersion": "12.331",
+    "systemId": "cyphersystem",
+    "systemVersion": "3.1.1",
+    "createdTime": 1728664733345,
+    "modifiedTime": 1728665602634,
+    "lastModifiedBy": "8a7UeBuE2Te4Qbf0"
+  },
+  "_id": "MgDfFJHPkTTeoB2n",
+  "sort": 1200000,
+  "ownership": {
+    "default": 0,
+    "Y5l4os2gH4UB8COB": 3,
+    "8a7UeBuE2Te4Qbf0": 3
+  },
+  "_key": "!items!MgDfFJHPkTTeoB2n"
+}

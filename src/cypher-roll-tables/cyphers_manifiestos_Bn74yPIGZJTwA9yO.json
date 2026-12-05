@@ -1,0 +1,657 @@
+{
+  "name": "Cyphers manifiestos",
+  "img": "icons/svg/d20-grey.svg",
+  "results": [
+    {
+      "_id": "vGn7Y7oLnPl5EwPN",
+      "type": "pack",
+      "text": "Adhesión",
+      "img": "systems/cyphersystem/icons/items/cypher.svg",
+      "weight": 3,
+      "range": [
+        1,
+        3
+      ],
+      "drawn": false,
+      "flags": {},
+      "documentCollection": "drsc-es-compendio-foundry.cyphers",
+      "documentId": "nB8zfVWuIB1VvHGl",
+      "_key": "!tables.results!Bn74yPIGZJTwA9yO.vGn7Y7oLnPl5EwPN"
+    },
+    {
+      "_id": "KDaurcQUV7yqUCVd",
+      "type": "pack",
+      "text": "Antiveneno",
+      "img": "systems/cyphersystem/icons/items/cypher.svg",
+      "weight": 2,
+      "range": [
+        4,
+        5
+      ],
+      "drawn": false,
+      "flags": {},
+      "documentCollection": "drsc-es-compendio-foundry.cyphers",
+      "documentId": "kgft4WfHxO9r06wb",
+      "_key": "!tables.results!Bn74yPIGZJTwA9yO.KDaurcQUV7yqUCVd"
+    },
+    {
+      "_id": "7E5REXs7np3oOEiS",
+      "type": "pack",
+      "text": "Refuerzo de armadura",
+      "img": "systems/cyphersystem/icons/items/cypher.svg",
+      "weight": 3,
+      "range": [
+        6,
+        8
+      ],
+      "drawn": false,
+      "flags": {},
+      "documentCollection": "drsc-es-compendio-foundry.cyphers",
+      "documentId": "KZ2X27pebWbEvQXQ",
+      "_key": "!tables.results!Bn74yPIGZJTwA9yO.7E5REXs7np3oOEiS"
+    },
+    {
+      "_id": "h4KcKgxLgxGx8z9D",
+      "type": "pack",
+      "text": "Atractor",
+      "img": "systems/cyphersystem/icons/items/cypher.svg",
+      "weight": 2,
+      "range": [
+        9,
+        10
+      ],
+      "drawn": false,
+      "flags": {},
+      "documentCollection": "drsc-es-compendio-foundry.cyphers",
+      "documentId": "uqL6JmysWKztajSP",
+      "_key": "!tables.results!Bn74yPIGZJTwA9yO.h4KcKgxLgxGx8z9D"
+    },
+    {
+      "_id": "iWeuPQ9xG5F86lw9",
+      "type": "pack",
+      "text": "Censura",
+      "img": "systems/cyphersystem/icons/items/cypher.svg",
+      "weight": 2,
+      "range": [
+        11,
+        12
+      ],
+      "drawn": false,
+      "flags": {},
+      "documentCollection": "drsc-es-compendio-foundry.cyphers",
+      "documentId": "dymzqQ69RJGT8TEs",
+      "_key": "!tables.results!Bn74yPIGZJTwA9yO.iWeuPQ9xG5F86lw9"
+    },
+    {
+      "_id": "Pmj85PoZNLKYHyIa",
+      "type": "pack",
+      "text": "Elixir",
+      "img": "systems/cyphersystem/icons/items/cypher.svg",
+      "weight": 2,
+      "range": [
+        13,
+        14
+      ],
+      "drawn": false,
+      "flags": {},
+      "documentCollection": "drsc-es-compendio-foundry.cyphers",
+      "documentId": "WIDPRS1tIpL3pa5F",
+      "_key": "!tables.results!Bn74yPIGZJTwA9yO.Pmj85PoZNLKYHyIa"
+    },
+    {
+      "_id": "4NtUh8XwGSWndrQ1",
+      "type": "pack",
+      "text": "Portador de maldiciones",
+      "img": "systems/cyphersystem/icons/items/cypher.svg",
+      "weight": 2,
+      "range": [
+        15,
+        16
+      ],
+      "drawn": false,
+      "flags": {},
+      "documentCollection": "drsc-es-compendio-foundry.cyphers",
+      "documentId": "J2uXPzk3Q3o9Fwpe",
+      "_key": "!tables.results!Bn74yPIGZJTwA9yO.4NtUh8XwGSWndrQ1"
+    },
+    {
+      "_id": "z2ZZtpAJ2B6LgRIh",
+      "type": "pack",
+      "text": "Portador de muerte",
+      "img": "systems/cyphersystem/icons/items/cypher.svg",
+      "weight": 2,
+      "range": [
+        17,
+        18
+      ],
+      "drawn": false,
+      "flags": {},
+      "documentCollection": "drsc-es-compendio-foundry.cyphers",
+      "documentId": "7ZAyXJ8gyV4ao0wO",
+      "_key": "!tables.results!Bn74yPIGZJTwA9yO.z2ZZtpAJ2B6LgRIh"
+    },
+    {
+      "_id": "PJofzbLyxIFuUtkX",
+      "type": "pack",
+      "text": "Densidad",
+      "img": "systems/cyphersystem/icons/items/cypher.svg",
+      "weight": 3,
+      "range": [
+        19,
+        21
+      ],
+      "drawn": false,
+      "flags": {},
+      "documentCollection": "drsc-es-compendio-foundry.cyphers",
+      "documentId": "DRkKlxg4WKwUgl7T",
+      "_key": "!tables.results!Bn74yPIGZJTwA9yO.PJofzbLyxIFuUtkX"
+    },
+    {
+      "_id": "7JkjpnKOcPZDrc4f",
+      "type": "pack",
+      "text": "Detonación",
+      "img": "systems/cyphersystem/icons/items/cypher.svg",
+      "weight": 4,
+      "range": [
+        22,
+        25
+      ],
+      "drawn": false,
+      "flags": {},
+      "documentCollection": "drsc-es-compendio-foundry.cyphers",
+      "documentId": "GxcYZVXI0R3cMeMp",
+      "_key": "!tables.results!Bn74yPIGZJTwA9yO.7JkjpnKOcPZDrc4f"
+    },
+    {
+      "_id": "0PEXdQF2AqUcWrBV",
+      "type": "pack",
+      "text": "Detonación (destello)",
+      "img": "systems/cyphersystem/icons/items/cypher.svg",
+      "weight": 3,
+      "range": [
+        26,
+        28
+      ],
+      "drawn": false,
+      "flags": {},
+      "documentCollection": "drsc-es-compendio-foundry.cyphers",
+      "documentId": "RkOFWVFfuWHSGBVf",
+      "_key": "!tables.results!Bn74yPIGZJTwA9yO.0PEXdQF2AqUcWrBV"
+    },
+    {
+      "_id": "gtHqdWyKikhS9jI5",
+      "type": "pack",
+      "text": "Detonación (masiva)",
+      "img": "systems/cyphersystem/icons/items/cypher.svg",
+      "weight": 3,
+      "range": [
+        29,
+        31
+      ],
+      "drawn": false,
+      "flags": {},
+      "documentCollection": "drsc-es-compendio-foundry.cyphers",
+      "documentId": "VhbqMkTUgBS24ZV8",
+      "_key": "!tables.results!Bn74yPIGZJTwA9yO.gtHqdWyKikhS9jI5"
+    },
+    {
+      "_id": "9GoLeuHr9Yoz2mWh",
+      "type": "pack",
+      "text": "Detonación (presión)",
+      "img": "systems/cyphersystem/icons/items/cypher.svg",
+      "weight": 3,
+      "range": [
+        32,
+        34
+      ],
+      "drawn": false,
+      "flags": {},
+      "documentCollection": "drsc-es-compendio-foundry.cyphers",
+      "documentId": "54PPya95rv4yA3O5",
+      "_key": "!tables.results!Bn74yPIGZJTwA9yO.9GoLeuHr9Yoz2mWh"
+    },
+    {
+      "_id": "CFrS9rud7UdGk62T",
+      "type": "pack",
+      "text": "Detonación (sónica)",
+      "img": "systems/cyphersystem/icons/items/cypher.svg",
+      "weight": 2,
+      "range": [
+        35,
+        36
+      ],
+      "drawn": false,
+      "flags": {},
+      "documentCollection": "drsc-es-compendio-foundry.cyphers",
+      "documentId": "hIxIA4943U1u3a9M",
+      "_key": "!tables.results!Bn74yPIGZJTwA9yO.CFrS9rud7UdGk62T"
+    },
+    {
+      "_id": "B2c2EjFc9IPwizWY",
+      "type": "pack",
+      "text": "Detonación (proliferante)",
+      "img": "systems/cyphersystem/icons/items/cypher.svg",
+      "weight": 2,
+      "range": [
+        37,
+        38
+      ],
+      "drawn": false,
+      "flags": {},
+      "documentCollection": "drsc-es-compendio-foundry.cyphers",
+      "documentId": "PIuFZaZUI84aZvSj",
+      "_key": "!tables.results!Bn74yPIGZJTwA9yO.B2c2EjFc9IPwizWY"
+    },
+    {
+      "_id": "MKD7vSoQFp8E55gd",
+      "type": "pack",
+      "text": "Detonación (red)",
+      "img": "systems/cyphersystem/icons/items/cypher.svg",
+      "weight": 3,
+      "range": [
+        39,
+        41
+      ],
+      "drawn": false,
+      "flags": {},
+      "documentCollection": "drsc-es-compendio-foundry.cyphers",
+      "documentId": "bIcebdBZfthtc7gn",
+      "_key": "!tables.results!Bn74yPIGZJTwA9yO.MKD7vSoQFp8E55gd"
+    },
+    {
+      "_id": "K1zWS3LULQLm11Gz",
+      "type": "pack",
+      "text": "Almacén de equipo",
+      "img": "systems/cyphersystem/icons/items/cypher.svg",
+      "weight": 3,
+      "range": [
+        42,
+        44
+      ],
+      "drawn": false,
+      "flags": {},
+      "documentCollection": "drsc-es-compendio-foundry.cyphers",
+      "documentId": "40DQrFLuDX017odb",
+      "_key": "!tables.results!Bn74yPIGZJTwA9yO.K1zWS3LULQLm11Gz"
+    },
+    {
+      "_id": "4t1z8k599fWrIjxg",
+      "type": "pack",
+      "text": "Ignifugación",
+      "img": "systems/cyphersystem/icons/items/cypher.svg",
+      "weight": 2,
+      "range": [
+        45,
+        46
+      ],
+      "drawn": false,
+      "flags": {},
+      "documentCollection": "drsc-es-compendio-foundry.cyphers",
+      "documentId": "oNuUwELrZDJY1mIf",
+      "_key": "!tables.results!Bn74yPIGZJTwA9yO.4t1z8k599fWrIjxg"
+    },
+    {
+      "_id": "VXB9k8o078nRBOpu",
+      "type": "pack",
+      "text": "Reductor de fricción",
+      "img": "systems/cyphersystem/icons/items/cypher.svg",
+      "weight": 3,
+      "range": [
+        47,
+        49
+      ],
+      "drawn": false,
+      "flags": {},
+      "documentCollection": "drsc-es-compendio-foundry.cyphers",
+      "documentId": "w96EvfwEri9x5Mct",
+      "_key": "!tables.results!Bn74yPIGZJTwA9yO.VXB9k8o078nRBOpu"
+    },
+    {
+      "_id": "dyFn5lSSoFiemZwe",
+      "type": "pack",
+      "text": "Bomba de gas",
+      "img": "systems/cyphersystem/icons/items/cypher.svg",
+      "weight": 3,
+      "range": [
+        50,
+        52
+      ],
+      "drawn": false,
+      "flags": {},
+      "documentCollection": "drsc-es-compendio-foundry.cyphers",
+      "documentId": "4L0etvDYulpV4ksR",
+      "_key": "!tables.results!Bn74yPIGZJTwA9yO.dyFn5lSSoFiemZwe"
+    },
+    {
+      "_id": "2kjaVYmWsiLEdY1s",
+      "type": "pack",
+      "text": "Cazador/buscador",
+      "img": "systems/cyphersystem/icons/items/cypher.svg",
+      "weight": 3,
+      "range": [
+        53,
+        55
+      ],
+      "drawn": false,
+      "flags": {},
+      "documentCollection": "drsc-es-compendio-foundry.cyphers",
+      "documentId": "7zM8O87dW3jbTnU6",
+      "_key": "!tables.results!Bn74yPIGZJTwA9yO.2kjaVYmWsiLEdY1s"
+    },
+    {
+      "_id": "foeEYMBCPtfStJwz",
+      "type": "pack",
+      "text": "Infiltrador",
+      "img": "systems/cyphersystem/icons/items/cypher.svg",
+      "weight": 2,
+      "range": [
+        56,
+        57
+      ],
+      "drawn": false,
+      "flags": {},
+      "documentCollection": "drsc-es-compendio-foundry.cyphers",
+      "documentId": "XX53GbhoCBiHS6ks",
+      "_key": "!tables.results!Bn74yPIGZJTwA9yO.foeEYMBCPtfStJwz"
+    },
+    {
+      "_id": "U6uCTBb3nuqU9Mu3",
+      "type": "pack",
+      "text": "Sensor de información",
+      "img": "systems/cyphersystem/icons/items/cypher.svg",
+      "weight": 3,
+      "range": [
+        58,
+        60
+      ],
+      "drawn": false,
+      "flags": {},
+      "documentCollection": "drsc-es-compendio-foundry.cyphers",
+      "documentId": "AitEjkvspLX688ye",
+      "_key": "!tables.results!Bn74yPIGZJTwA9yO.U6uCTBb3nuqU9Mu3"
+    },
+    {
+      "_id": "DKwtkJvpSivEVBWm",
+      "type": "pack",
+      "text": "Muerte al metal",
+      "img": "systems/cyphersystem/icons/items/cypher.svg",
+      "weight": 3,
+      "range": [
+        61,
+        63
+      ],
+      "drawn": false,
+      "flags": {},
+      "documentCollection": "drsc-es-compendio-foundry.cyphers",
+      "documentId": "y710ojHG9JfbAHXq",
+      "_key": "!tables.results!Bn74yPIGZJTwA9yO.DKwtkJvpSivEVBWm"
+    },
+    {
+      "_id": "DKGZGNIBXD9nriQi",
+      "type": "pack",
+      "text": "Rayo de anulación",
+      "img": "systems/cyphersystem/icons/items/cypher.svg",
+      "weight": 2,
+      "range": [
+        64,
+        65
+      ],
+      "drawn": false,
+      "flags": {},
+      "documentCollection": "drsc-es-compendio-foundry.cyphers",
+      "documentId": "yjjqWOig22fCfvyg",
+      "_key": "!tables.results!Bn74yPIGZJTwA9yO.DKGZGNIBXD9nriQi"
+    },
+    {
+      "_id": "FdtADvIlfXVAKz8R",
+      "type": "pack",
+      "text": "Veneno (emoción)",
+      "img": "systems/cyphersystem/icons/items/cypher.svg",
+      "weight": 3,
+      "range": [
+        66,
+        68
+      ],
+      "drawn": false,
+      "flags": {},
+      "documentCollection": "drsc-es-compendio-foundry.cyphers",
+      "documentId": "I1UIJPrkDAtfdvkn",
+      "_key": "!tables.results!Bn74yPIGZJTwA9yO.FdtADvIlfXVAKz8R"
+    },
+    {
+      "_id": "vbD6zRCqpu37jQd6",
+      "type": "pack",
+      "text": "Veneno (disrupción mental)",
+      "img": "systems/cyphersystem/icons/items/cypher.svg",
+      "weight": 2,
+      "range": [
+        69,
+        70
+      ],
+      "drawn": false,
+      "flags": {},
+      "documentCollection": "drsc-es-compendio-foundry.cyphers",
+      "documentId": "LT8pmimmThAbwOL7",
+      "_key": "!tables.results!Bn74yPIGZJTwA9yO.vbD6zRCqpu37jQd6"
+    },
+    {
+      "_id": "RPGZzuVtLDsFCUDn",
+      "type": "pack",
+      "text": "Aguijón radiactivo",
+      "img": "systems/cyphersystem/icons/items/cypher.svg",
+      "weight": 3,
+      "range": [
+        71,
+        73
+      ],
+      "drawn": false,
+      "flags": {},
+      "documentCollection": "drsc-es-compendio-foundry.cyphers",
+      "documentId": "NGMhAxHPKXqxyarE",
+      "_key": "!tables.results!Bn74yPIGZJTwA9yO.RPGZzuVtLDsFCUDn"
+    },
+    {
+      "_id": "TLYosI3JCckNJbvo",
+      "type": "pack",
+      "text": "Visor remoto",
+      "img": "systems/cyphersystem/icons/items/cypher.svg",
+      "weight": 3,
+      "range": [
+        74,
+        76
+      ],
+      "drawn": false,
+      "flags": {},
+      "documentCollection": "drsc-es-compendio-foundry.cyphers",
+      "documentId": "waaI5OVVCpZC7NLT",
+      "_key": "!tables.results!Bn74yPIGZJTwA9yO.TLYosI3JCckNJbvo"
+    },
+    {
+      "_id": "qvXyFXy591N24JDK",
+      "type": "pack",
+      "text": "Sacudidor",
+      "img": "systems/cyphersystem/icons/items/cypher.svg",
+      "weight": 3,
+      "range": [
+        77,
+        79
+      ],
+      "drawn": false,
+      "flags": {},
+      "documentCollection": "drsc-es-compendio-foundry.cyphers",
+      "documentId": "EMaQ9DgLEL4DkPKD",
+      "_key": "!tables.results!Bn74yPIGZJTwA9yO.qvXyFXy591N24JDK"
+    },
+    {
+      "_id": "2mBqN6ShiIh44Zpg",
+      "type": "pack",
+      "text": "Somnífero",
+      "img": "systems/cyphersystem/icons/items/cypher.svg",
+      "weight": 3,
+      "range": [
+        80,
+        82
+      ],
+      "drawn": false,
+      "flags": {},
+      "documentCollection": "drsc-es-compendio-foundry.cyphers",
+      "documentId": "yqc7dFfKI5CTH81u",
+      "_key": "!tables.results!Bn74yPIGZJTwA9yO.2mBqN6ShiIh44Zpg"
+    },
+    {
+      "_id": "2mMSrsIsM3t5gVJj",
+      "type": "pack",
+      "text": "Módulo francotirador",
+      "img": "systems/cyphersystem/icons/items/cypher.svg",
+      "weight": 3,
+      "range": [
+        83,
+        85
+      ],
+      "drawn": false,
+      "flags": {},
+      "documentCollection": "drsc-es-compendio-foundry.cyphers",
+      "documentId": "k2hOy8OzSxgmhlIc",
+      "_key": "!tables.results!Bn74yPIGZJTwA9yO.2mMSrsIsM3t5gVJj"
+    },
+    {
+      "_id": "1Dymwo8sixPBrTFN",
+      "type": "pack",
+      "text": "Solvente",
+      "img": "systems/cyphersystem/icons/items/cypher.svg",
+      "weight": 3,
+      "range": [
+        86,
+        88
+      ],
+      "drawn": false,
+      "flags": {},
+      "documentCollection": "drsc-es-compendio-foundry.cyphers",
+      "documentId": "9iFJZJ2Plks6CY7g",
+      "_key": "!tables.results!Bn74yPIGZJTwA9yO.1Dymwo8sixPBrTFN"
+    },
+    {
+      "_id": "HehSbp6tb01CkRnD",
+      "type": "pack",
+      "text": "Espía",
+      "img": "systems/cyphersystem/icons/items/cypher.svg",
+      "weight": 2,
+      "range": [
+        89,
+        90
+      ],
+      "drawn": false,
+      "flags": {},
+      "documentCollection": "drsc-es-compendio-foundry.cyphers",
+      "documentId": "O3yE0thccVVxTIiR",
+      "_key": "!tables.results!Bn74yPIGZJTwA9yO.HehSbp6tb01CkRnD"
+    },
+    {
+      "_id": "zufG6P9LI2OfhyrU",
+      "type": "pack",
+      "text": "Trazador",
+      "img": "systems/cyphersystem/icons/items/cypher.svg",
+      "weight": 2,
+      "range": [
+        91,
+        92
+      ],
+      "drawn": false,
+      "flags": {},
+      "documentCollection": "drsc-es-compendio-foundry.cyphers",
+      "documentId": "t2QXZKVmfQViAo4T",
+      "_key": "!tables.results!Bn74yPIGZJTwA9yO.zufG6P9LI2OfhyrU"
+    },
+    {
+      "_id": "mkIhJ2Gz1koZ78gE",
+      "type": "pack",
+      "text": "Fuente de energía ininterrumpida",
+      "img": "systems/cyphersystem/icons/items/cypher.svg",
+      "weight": 2,
+      "range": [
+        93,
+        94
+      ],
+      "drawn": false,
+      "flags": {},
+      "documentCollection": "drsc-es-compendio-foundry.cyphers",
+      "documentId": "sgBfROg7iUCCezZ8",
+      "_key": "!tables.results!Bn74yPIGZJTwA9yO.mkIhJ2Gz1koZ78gE"
+    },
+    {
+      "_id": "h5HOyhK6Px4LGhRg",
+      "type": "pack",
+      "text": "Calor",
+      "img": "systems/cyphersystem/icons/items/cypher.svg",
+      "weight": 2,
+      "range": [
+        95,
+        96
+      ],
+      "drawn": false,
+      "flags": {},
+      "documentCollection": "drsc-es-compendio-foundry.cyphers",
+      "documentId": "SXrPkUbwR5IO6305",
+      "_key": "!tables.results!Bn74yPIGZJTwA9yO.h5HOyhK6Px4LGhRg"
+    },
+    {
+      "_id": "fdRgM2xzaUQhPh1W",
+      "type": "pack",
+      "text": "Adaptador acuático",
+      "img": "systems/cyphersystem/icons/items/cypher.svg",
+      "weight": 2,
+      "range": [
+        97,
+        98
+      ],
+      "drawn": false,
+      "flags": {},
+      "documentCollection": "drsc-es-compendio-foundry.cyphers",
+      "documentId": "dHgtyDuK0uFBorWI",
+      "_key": "!tables.results!Bn74yPIGZJTwA9yO.fdRgM2xzaUQhPh1W"
+    },
+    {
+      "_id": "OF25EfIxbUDLpheB",
+      "type": "pack",
+      "text": "Visor de rayos X",
+      "img": "systems/cyphersystem/icons/items/cypher.svg",
+      "weight": 2,
+      "range": [
+        99,
+        100
+      ],
+      "drawn": false,
+      "flags": {},
+      "documentCollection": "drsc-es-compendio-foundry.cyphers",
+      "documentId": "ULHBUzdVa1eFiON2",
+      "_key": "!tables.results!Bn74yPIGZJTwA9yO.OF25EfIxbUDLpheB"
+    }
+  ],
+  "formula": "1d100",
+  "replacement": true,
+  "displayRoll": true,
+  "folder": "bqY48XViS9p7gsoe",
+  "sort": 200000,
+  "flags": {
+    "core": {
+      "sourceId": "RollTable.jJhEWQ5V8fMbkh2h"
+    }
+  },
+  "_id": "Bn74yPIGZJTwA9yO",
+  "ownership": {
+    "default": 0,
+    "N1n5f3sdQOJFmoJe": 3
+  },
+  "description": "",
+  "_stats": {
+    "systemId": "cyphersystem",
+    "systemVersion": "2.3.0",
+    "coreVersion": "12.331",
+    "createdTime": null,
+    "modifiedTime": 1740231941623,
+    "lastModifiedBy": "8a7UeBuE2Te4Qbf0",
+    "compendiumSource": "RollTable.jJhEWQ5V8fMbkh2h",
+    "duplicateSource": null
+  },
+  "_key": "!tables!Bn74yPIGZJTwA9yO"
+}

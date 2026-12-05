@@ -1,0 +1,169 @@
+{
+  "name": "Exolimo",
+  "type": "npc",
+  "img": "modules/drsc-es-compendio-foundry/img/tokens/ooze.webp",
+  "system": {
+    "version": 4,
+    "basic": {
+      "level": 6
+    },
+    "pools": {
+      "health": {
+        "value": 33,
+        "max": 33
+      }
+    },
+    "combat": {
+      "damage": 6,
+      "armor": 0
+    },
+    "description": "",
+    "notes": "<p>La vida ameboide predomina en algunos entornos. A veces, se encuentra en las grietas de los asteroides o en las naves espaciales abandonadas. En algunos casos, grandes extensiones de mundos enteros están cubiertas de mares vivientes de protoplasma translúcido. Los volúmenes individuales de exolimos son manchas en forma de moho de 5 m [15 pies] de diámetro. Los exolimos poseen mentes independientes, pero en algunos entornos pueden ser entidades manufacturadas diseñadas para explorar nuevos lugares, interactuar con alienígenas o subyugarlos. Los exolimos pueden aprender a respetar la autonomía de otras criaturas, aunque su instinto natural es absorber los objetos y criaturas nuevos que descubren para aprender sobre ellos. Los exolimos también pueden replicar cualquier cosa que absorban, incluso un ser inteligente vivo previamente devorado.</p><p><strong>Motivación:</strong> Alimentación (información)</p><p><strong>Entorno:</strong> Zonas húmedas y cálidas</p><p><strong>Salud:</strong> 33</p><p><strong>Daño que inflige:</strong> 6 puntos</p><p><strong>Movimiento:</strong> Inmediato; inmediato al trepar o excavar</p><p><strong>Ajustes</strong>: Nivel 5 para Defensa por Velocidad debido al tamaño</p><p><strong>Combate:</strong> Aunque lento, un exolimo es peligroso. Cuando se despierta, todos los personajes dentro del alcance inmediato de un exolimo deben tener éxito en una tirada de Defensa por Vigor cada ronda o ser tocados por la masa agitada. Una víctima se adhiere a la superficie del limo y recibe 6 puntos de daño por ácido cada ronda. La víctima debe tener éxito en una tirada de Defensa por Vigor para liberarse. Una víctima que muere por este daño es consumida por el exolimo. Posteriormente, el exolimo puede crear un duplicado de cualquier criatura de carne devorada previamente, un proceso que requiere unas tres rondas para completarse. Los duplicados tienen plena autonomía y pueden comunicarse con el exolimo.</p><p><strong>Interacción:</strong> Un exolimo prefiere comerse a una criatura recién encontrada y luego crear un duplicado de ella para que actúe como traductor. Por supuesto, un extraño podría no entender por qué el exolimo intenta comérselo.</p><p><strong>Uso:</strong> La muestra traída del exterior tiene un extraño crecimiento mucoso que parece capaz de comerse lentamente la mayoría de los materiales.</p><blockquote><p><strong>Intromisión del DJ:</strong> El personaje escapa a un ataque del exolimo, pero un trozo de protoplasma tembloroso permanece pegado a su carne, carcomiéndola con 1 punto de daño de Velocidad (ignora Armadura) cada ronda hasta que el personaje tenga éxito en una tirada de Vigor como acción.</p></blockquote>",
+    "settings": {
+      "general": {
+        "initiativeBonus": 0,
+        "hideArchive": false
+      },
+      "equipment": {
+        "ammo": {
+          "active": false
+        },
+        "attacks": {
+          "active": false
+        },
+        "armor": {
+          "active": false
+        },
+        "cyphers": {
+          "active": false,
+          "label": ""
+        },
+        "artifacts": {
+          "active": false,
+          "label": ""
+        },
+        "oddities": {
+          "active": false,
+          "label": ""
+        },
+        "materials": {
+          "active": false,
+          "label": ""
+        }
+      }
+    }
+  },
+  "prototypeToken": {
+    "name": "Exolimo",
+    "displayName": 50,
+    "actorLink": false,
+    "texture": {
+      "src": "modules/drsc-es-compendio-foundry/img/tokens/ooze.webp",
+      "scaleX": 1,
+      "scaleY": 1,
+      "offsetX": 0,
+      "offsetY": 0,
+      "rotation": 0,
+      "tint": "#ffffff",
+      "anchorX": 0.5,
+      "anchorY": 0.5,
+      "fit": "contain",
+      "alphaThreshold": 0.75
+    },
+    "width": 1,
+    "height": 1,
+    "lockRotation": false,
+    "rotation": 0,
+    "alpha": 1,
+    "disposition": -1,
+    "displayBars": 20,
+    "bar1": {
+      "attribute": "pools.health"
+    },
+    "bar2": {
+      "attribute": "basic.level"
+    },
+    "light": {
+      "alpha": 0.5,
+      "angle": 360,
+      "bright": 0,
+      "color": null,
+      "coloration": 1,
+      "dim": 0,
+      "attenuation": 0.5,
+      "luminosity": 0.5,
+      "saturation": 0,
+      "contrast": 0,
+      "shadows": 0,
+      "animation": {
+        "type": null,
+        "speed": 5,
+        "intensity": 5,
+        "reverse": false
+      },
+      "darkness": {
+        "min": 0,
+        "max": 1
+      },
+      "negative": false,
+      "priority": 0
+    },
+    "sight": {
+      "enabled": false,
+      "range": 0,
+      "angle": 360,
+      "visionMode": "basic",
+      "color": null,
+      "attenuation": 0.1,
+      "brightness": 0,
+      "saturation": 0,
+      "contrast": 0
+    },
+    "detectionModes": [],
+    "flags": {},
+    "randomImg": false,
+    "appendNumber": false,
+    "prependAdjective": false,
+    "hexagonalShape": 0,
+    "occludable": {
+      "radius": 0
+    },
+    "ring": {
+      "enabled": false,
+      "colors": {
+        "ring": null,
+        "background": null
+      },
+      "effects": 1,
+      "subject": {
+        "scale": 1,
+        "texture": null
+      }
+    }
+  },
+  "items": [],
+  "effects": [],
+  "ownership": {
+    "default": 0,
+    "yThCrv1jSfPXOC2U": 3
+  },
+  "flags": {
+    "core": {
+      "sourceId": "Actor.tTEhnWmjFJIBtOW3"
+    }
+  },
+  "_stats": {
+    "systemId": "cyphersystem",
+    "systemVersion": "2.11.1",
+    "coreVersion": "12.331",
+    "createdTime": 1676451107421,
+    "modifiedTime": 1744887309981,
+    "lastModifiedBy": "8a7UeBuE2Te4Qbf0",
+    "compendiumSource": "Actor.tTEhnWmjFJIBtOW3",
+    "duplicateSource": null
+  },
+  "folder": null,
+  "sort": 10100000,
+  "_id": "RUhxecjxbA7xL8hC",
+  "_key": "!actors!RUhxecjxbA7xL8hC"
+}

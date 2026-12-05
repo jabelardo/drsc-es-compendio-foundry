@@ -1,0 +1,63 @@
+{
+  "_id": "di7QfASecjKU8BPN",
+  "name": "Desincentivar",
+  "type": "ability",
+  "img": "systems/cyphersystem/icons/items/ability.svg",
+  "effects": [],
+  "folder": null,
+  "sort": 0,
+  "flags": {
+    "core": {
+      "sourceId": "Compendium.drsc-es-compendio-foundry.abilities.di7QfASecjKU8BPN"
+    }
+  },
+  "system": {
+    "version": 2,
+    "description": "<p>Obstaculizas todas las acciones que intenten cualquier número de objetivos a corto alcance que puedan entenderte. Tú eliges qué objetivos se ven afectados. Las acciones de los objetivos afectados se ven obstaculizadas durante una ronda. Capacitador.</p><blockquote><p><strong>Nota del editor:</strong> No está claro qué tipo de acción permite @UUID[Compendium.drsc-es-compendio-foundry.abilities.Item.di7QfASecjKU8BPN]{Desincentivar}, ni si puede aplicarse a cualquier acción del PJ. La capacidad parece bastante poderosa en comparación con otras similares, como @UUID[Compendium.drsc-es-compendio-foundry.abilities.Item.7BS6IEcYlEp5v3OC]{Golpe} y @UUID[Compendium.drsc-es-compendio-foundry.abilities.Item.8hiUfUNY3u2IpVDa]{Barrido}. Si el DJ está de acuerdo, la capacidad es una acción en lugar de un capacitador, y se trata como un @UUID[Compendium.drsc-es-compendio-foundry.cypher-journals.JournalEntry.mgiS3RdzS6b5sIPJ.JournalEntryPage.Bp8D4zn2J0CsrqaP#situacion-especial:-ataques-de-area]{ataque de área}.</p></blockquote>",
+    "archived": false,
+    "favorite": false,
+    "settings": {
+      "rollButton": {
+        "pool": "Pool",
+        "skill": "Practiced",
+        "assets": 0,
+        "effort1": 0,
+        "effort2": 0,
+        "effort3": 0,
+        "stepModifier": "eased",
+        "additionalSteps": 0,
+        "additionalCost": 0,
+        "damage": 0,
+        "damagePerLOE": 3,
+        "teen": "",
+        "bonus": 0,
+        "macroUuid": "",
+        "macroExecuteAsGM": false
+      },
+      "general": {
+        "sorting": "Ability",
+        "spellTier": "low",
+        "unmaskedForm": "Mask"
+      }
+    },
+    "basic": {
+      "cost": "1",
+      "pool": "Intellect"
+    }
+  },
+  "ownership": {
+    "default": 0,
+    "k2TkElLx959B0lm5": 3
+  },
+  "_stats": {
+    "systemId": "cyphersystem",
+    "systemVersion": "2.0.0-a1",
+    "coreVersion": "12.328",
+    "createdTime": null,
+    "modifiedTime": 1664959716433,
+    "lastModifiedBy": "rLeavHPrdkq6xjNt",
+    "compendiumSource": "Compendium.drsc-es-compendio-foundry.abilities.di7QfASecjKU8BPN",
+    "duplicateSource": null
+  },
+  "_key": "!items!di7QfASecjKU8BPN"
+}

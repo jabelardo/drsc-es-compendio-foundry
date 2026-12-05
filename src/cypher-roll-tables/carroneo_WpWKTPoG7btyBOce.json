@@ -1,0 +1,23 @@
+{
+  "name": "Carroñeo",
+  "sorting": "a",
+  "folder": "NV5YGw19yfPB1kTD",
+  "type": "RollTable",
+  "_id": "WpWKTPoG7btyBOce",
+  "description": "",
+  "sort": 200000,
+  "color": null,
+  "flags": {},
+  "_stats": {
+    "compendiumSource": null,
+    "duplicateSource": null,
+    "coreVersion": "12.330",
+    "systemId": "cyphersystem",
+    "systemVersion": "3.0.0",
+    "createdTime": 1723562407891,
+    "modifiedTime": 1725028659559,
+    "lastModifiedBy": "8a7UeBuE2Te4Qbf0"
+  },
+  "_key": "!folders!WpWKTPoG7btyBOce",
+  "img": null
+}

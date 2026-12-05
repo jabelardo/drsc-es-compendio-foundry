@@ -1,0 +1,109 @@
+{
+  "name": "Suministro de construcción o reparación",
+  "img": "icons/svg/d20-grey.svg",
+  "description": "<p>El material adecuado proporciona un recurso en una tarea que se beneficie de su uso; cuenta como una carga de chatarra de construcción.</p>",
+  "results": [
+    {
+      "type": "pack",
+      "documentCollection": "drsc-es-compendio-foundry.equipment-post-apocalyptic",
+      "weight": 1,
+      "range": [
+        1,
+        1
+      ],
+      "drawn": false,
+      "text": "Cola para madera, para cerámica o pegamento instantáneo",
+      "documentId": "AjtApQNrp8xLTx66",
+      "img": "systems/cyphersystem/icons/items/equipment.svg",
+      "_id": "EENoP6yuIesb05Lx",
+      "flags": {},
+      "_key": "!tables.results!r21VgRvdobEBjvn8.EENoP6yuIesb05Lx"
+    },
+    {
+      "type": "pack",
+      "documentCollection": "drsc-es-compendio-foundry.equipment-post-apocalyptic",
+      "weight": 1,
+      "range": [
+        2,
+        2
+      ],
+      "drawn": false,
+      "text": "Resina epoxi para soldar metal",
+      "documentId": "jwSAfjOsii8Qcyem",
+      "img": "systems/cyphersystem/icons/items/equipment.svg",
+      "_id": "jEshB1Ku0C0KfZG9",
+      "flags": {},
+      "_key": "!tables.results!r21VgRvdobEBjvn8.jEshB1Ku0C0KfZG9"
+    },
+    {
+      "type": "pack",
+      "documentCollection": "drsc-es-compendio-foundry.equipment-post-apocalyptic",
+      "weight": 1,
+      "range": [
+        3,
+        3
+      ],
+      "drawn": false,
+      "text": "Clavos, tornillos, fijaciones",
+      "documentId": "wcgHw6F7YWojFouo",
+      "img": "systems/cyphersystem/icons/items/equipment.svg",
+      "_id": "T5YfyAVvcFlynsNW",
+      "flags": {},
+      "_key": "!tables.results!r21VgRvdobEBjvn8.T5YfyAVvcFlynsNW"
+    },
+    {
+      "type": "pack",
+      "documentCollection": "drsc-es-compendio-foundry.equipment-post-apocalyptic",
+      "weight": 1,
+      "range": [
+        4,
+        4
+      ],
+      "drawn": false,
+      "text": "Cinta aislante",
+      "documentId": "Hi1DKs5YVipSpa6K",
+      "img": "systems/cyphersystem/icons/items/equipment.svg",
+      "_id": "Eabe7wcLhTvhl2mF",
+      "flags": {},
+      "_key": "!tables.results!r21VgRvdobEBjvn8.Eabe7wcLhTvhl2mF"
+    },
+    {
+      "type": "pack",
+      "documentCollection": "drsc-es-compendio-foundry.equipment-post-apocalyptic",
+      "weight": 2,
+      "range": [
+        5,
+        6
+      ],
+      "drawn": false,
+      "text": "Cinta americana",
+      "documentId": "GtPGWLJgZII11uDE",
+      "img": "systems/cyphersystem/icons/items/equipment.svg",
+      "_id": "S66Nc9WYR8FQiLPZ",
+      "flags": {},
+      "_key": "!tables.results!r21VgRvdobEBjvn8.S66Nc9WYR8FQiLPZ"
+    }
+  ],
+  "replacement": true,
+  "displayRoll": true,
+  "folder": "the69YD0njIOc7cm",
+  "ownership": {
+    "default": 0,
+    "8a7UeBuE2Te4Qbf0": 3
+  },
+  "flags": {},
+  "_stats": {
+    "compendiumSource": null,
+    "duplicateSource": null,
+    "coreVersion": "12.330",
+    "systemId": "cyphersystem",
+    "systemVersion": "3.0.0",
+    "createdTime": 1723562768835,
+    "modifiedTime": 1723565249268,
+    "lastModifiedBy": "8a7UeBuE2Te4Qbf0"
+  },
+  "formula": "1d6",
+  "_id": "r21VgRvdobEBjvn8",
+  "sort": 1200000,
+  "_key": "!tables!r21VgRvdobEBjvn8"
+}

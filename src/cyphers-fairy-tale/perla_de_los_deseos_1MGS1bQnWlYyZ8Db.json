@@ -1,0 +1,44 @@
+{
+  "name": "Perla de los deseos",
+  "type": "cypher",
+  "img": "systems/cyphersystem/icons/items/cypher.svg",
+  "system": {
+    "version": 2,
+    "description": "<p><strong>Nivel:</strong> 1d6 + 1</p><p><strong>Aspecto:</strong> Perla llameante</p><p><strong>Efecto:</strong> El usuario puede pedir un único deseo y hacer que se cumpla total o parcialmente. El DJ asigna un nivel al deseo, de modo que cuanto mayor y más difícil sea el deseo, más difícil será que se cumpla. Generalmente, un deseo como ganar un recurso o un objeto barato es de nivel 1, y un deseo de un objeto caro o de que un enemigo desaparezca es de nivel 7. El Cypher no puede conceder un deseo por encima de su nivel.</p>",
+    "archived": false,
+    "favorite": false,
+    "basic": {
+      "level": "1d6+1",
+      "type": [
+        2,
+        1
+      ],
+      "identified": true
+    },
+    "settings": {
+      "general": {
+        "nameUnidentified": ""
+      }
+    }
+  },
+  "effects": [],
+  "flags": {},
+  "_stats": {
+    "systemId": "cyphersystem",
+    "systemVersion": "3.0.0",
+    "coreVersion": "12.330",
+    "createdTime": 1685280772900,
+    "modifiedTime": 1723474150494,
+    "lastModifiedBy": "8a7UeBuE2Te4Qbf0",
+    "compendiumSource": null,
+    "duplicateSource": null
+  },
+  "_id": "1MGS1bQnWlYyZ8Db",
+  "folder": null,
+  "sort": 0,
+  "ownership": {
+    "default": 0,
+    "yThCrv1jSfPXOC2U": 3
+  },
+  "_key": "!items!1MGS1bQnWlYyZ8Db"
+}

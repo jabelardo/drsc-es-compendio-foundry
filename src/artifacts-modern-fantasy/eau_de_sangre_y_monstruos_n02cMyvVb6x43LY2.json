@@ -1,0 +1,42 @@
+{
+  "type": "artifact",
+  "name": "Eau de sangre y monstruos",
+  "img": "systems/cyphersystem/icons/items/artifact.svg",
+  "system": {
+    "version": 2,
+    "description": "<p><strong>Nivel:</strong> 1d6 + 4</p><p><strong>Aspecto:</strong> Frasco de cristal rojo lleno de perfume ambarino</p><p><strong>Efecto:</strong> Este perfume está creado especialmente para que lo use una sola persona. Para activarlo por primera vez, el usuario debe echar una gota de su sangre en el frasco, incorporando su propio olor al del perfume. El resultado le huele de maravilla, pero nadie más lo percibe.</p><p>A partir de entonces, cada vez que el usuario se aplica el perfume, este le da +2 a la Armadura (+3 si el artefacto es de nivel 9 o superior). Cada aplicación dura diez minutos por nivel del artefacto, y volver a aplicarse el perfume requiere una acción.</p><p>Cualquier otra persona que intente usar el perfume se da cuenta enseguida de que huele fatal en su piel, y recibe 1 punto de daño.</p><p><strong>Agotamiento:</strong> 1 en 1d20</p>",
+    "archived": false,
+    "favorite": false,
+    "basic": {
+      "level": "1d6 + 4",
+      "depletion": "1 en [[/r 1d20 # Depletion roll]]",
+      "identified": true
+    },
+    "settings": {
+      "general": {
+        "nameUnidentified": ""
+      }
+    }
+  },
+  "effects": [],
+  "folder": null,
+  "flags": {},
+  "_stats": {
+    "compendiumSource": null,
+    "duplicateSource": null,
+    "coreVersion": "12.331",
+    "systemId": "cyphersystem",
+    "systemVersion": "3.1.1",
+    "createdTime": 1728664313328,
+    "modifiedTime": 1728664313328,
+    "lastModifiedBy": "8a7UeBuE2Te4Qbf0"
+  },
+  "_id": "n02cMyvVb6x43LY2",
+  "sort": 3100000,
+  "ownership": {
+    "default": 0,
+    "Y5l4os2gH4UB8COB": 3,
+    "8a7UeBuE2Te4Qbf0": 3
+  },
+  "_key": "!items!n02cMyvVb6x43LY2"
+}

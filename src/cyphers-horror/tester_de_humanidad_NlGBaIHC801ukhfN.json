@@ -1,0 +1,44 @@
+{
+  "name": "Tester de humanidad",
+  "type": "cypher",
+  "img": "systems/cyphersystem/icons/items/cypher.svg",
+  "system": {
+    "version": 2,
+    "description": "<p><strong>Nivel:</strong> 1d6 + 4</p><p><strong>Forma:</strong> Dispositivo, inyección o píldora</p><p><strong>Efecto:</strong> Revela si una criatura objetivo es humana o algún tipo de impostor inhumano (como un alienígena, demonio, doppelganger, simulacro o vampiro) si el nivel del Cypher es mayor que el nivel de disfraz de la criatura. Si el nivel del Cypher supera el nivel del impostor en 4 o más, también marca al impostor durante las siguientes horas para que la gente pueda reconocerlo por esta marca.</p><p>La naturaleza específica de un tester de humanidad depende de la ambientación y del tipo de criaturas que sean comunes. En un mundo con múltiples tipos de criaturas que pretenden ser humanas, el tester podría reconocer a todos los impostores o detectar sólo un tipo específico de impostor</p>",
+    "archived": false,
+    "favorite": false,
+    "basic": {
+      "level": "1d6+4",
+      "type": [
+        2,
+        1
+      ],
+      "identified": true
+    },
+    "settings": {
+      "general": {
+        "nameUnidentified": ""
+      }
+    }
+  },
+  "effects": [],
+  "flags": {},
+  "_stats": {
+    "systemId": "cyphersystem",
+    "systemVersion": "3.0.0",
+    "coreVersion": "12.330",
+    "createdTime": 1683654184497,
+    "modifiedTime": 1723472886687,
+    "lastModifiedBy": "8a7UeBuE2Te4Qbf0",
+    "compendiumSource": null,
+    "duplicateSource": null
+  },
+  "_id": "NlGBaIHC801ukhfN",
+  "folder": null,
+  "sort": 0,
+  "ownership": {
+    "default": 0,
+    "yThCrv1jSfPXOC2U": 3
+  },
+  "_key": "!items!NlGBaIHC801ukhfN"
+}

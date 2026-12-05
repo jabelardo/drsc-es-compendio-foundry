@@ -1,0 +1,23 @@
+{
+  "name": "Avanzado",
+  "sorting": "m",
+  "folder": null,
+  "type": "Item",
+  "_id": "od0jeOhznWFwhfgI",
+  "sort": -100000,
+  "color": null,
+  "flags": {},
+  "_stats": {
+    "systemId": "cyphersystem",
+    "systemVersion": "2.6.2",
+    "coreVersion": "12.330",
+    "createdTime": null,
+    "modifiedTime": 1723455228003,
+    "lastModifiedBy": "yQ04FTMpPtlSIXuw",
+    "compendiumSource": null,
+    "duplicateSource": null
+  },
+  "description": "",
+  "_key": "!folders!od0jeOhznWFwhfgI",
+  "img": null
+}

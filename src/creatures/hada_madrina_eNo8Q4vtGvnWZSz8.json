@@ -1,0 +1,229 @@
+{
+  "name": "Hada madrina",
+  "type": "npc",
+  "img": "modules/drsc-es-compendio-foundry/img/tokens/fey_humanoid.webp",
+  "system": {
+    "version": 4,
+    "basic": {
+      "level": 6
+    },
+    "pools": {
+      "health": {
+        "value": 24,
+        "max": 24
+      }
+    },
+    "combat": {
+      "damage": 6,
+      "armor": 2
+    },
+    "description": "",
+    "notes": "<p>Las hadas madrinas son casi siempre seres benéficos, que suelen actuar como mentores, padres o protectores, al igual que los padrinos humanos. La diferencia, por supuesto, es que las hadas madrinas disponen de mucha más magia.</p><p>En general, las hadas madrinas son amables, gentiles y cariñosas con casi todo el mundo, no sólo con sus ahijados. Por supuesto, no todas las hadas madrinas son buenas en su papel: algunas pueden actuar por interés propio y, sin querer (o a propósito), hacer daño a aquellos a los que deben proteger. Esto es especialmente cierto si sienten que no se les ha dado el respeto que merecen o se les ha ofendido de alguna manera.</p><p>¿Y si hacen daño a alguien a quien se han comprometido a proteger? Cuidado, cuidado, porque no hay ira como la de un hada madrina.</p><p><strong>Motivación:</strong> Proteger a sus protegidos, hacerse respetar</p><p><strong>Entorno:</strong> Ciudades, pueblos y cualquier lugar donde alguien necesite ayuda</p><p><strong>Salud:</strong> 24</p><p><strong>Daño que inflige:</strong> 6 puntos</p><p><strong>Armadura:</strong> 2 (mágica)</p><p><strong>Movimiento:</strong> Corto; largo al volar</p><p><strong>Combate:</strong> Las hadas madrinas atacan disparando un chorro de purpurina afilada hasta una larga distancia desde sus varitas mágicas (la purpurina llega a todos los rincones, por lo que ignora la Armadura). Las hadas madrinas pueden bendecir a sus amigos y aliados, y maldecir a sus enemigos.</p><p>Las hadas madrinas pueden lanzar cualquiera de las habilidades y capacidades que pueden lanzar las hadas, así como algunas que les son específicas, entre las que se incluyen las siguientes:</p><p><strong>Un poco de suerte:</strong> El hada madrina bendice a un personaje con suerte, concediéndole la oportunidad de volver a tirar una vez en el día siguiente sin gastar PX.</p><p><strong>Un poco de infortunio:</strong> A pesar de su nombre, suele ser un hechizo beneficioso. Está diseñado para dar a un personaje cercano algo que superar para que pueda crecer más fuerte en temperamento o estatura. Cuando se lanza este hechizo, el personaje recibe una intromisión del DJ en su próxima acción (sin importar cuál sea su tirada) y recibe 1 PX para regalar (pero no uno para conservar).</p><p><strong>Alteración:</strong> Puede convertir cualquier criatura dentro de un corto alcance en una criatura diferente (como un ratón en un caballo) y cualquier objeto en un objeto de forma similar (como una calabaza en un carruaje, o una bata en un vestido de baile). El efecto dura un día.</p><p><strong>Profecía:</strong> Crea una predicción para el futuro de una sola persona. La predicción tiene una alta probabilidad de hacerse realidad, pero no es segura. (Las Profecías funcionan como intromisiones del DJ que tendrán lugar en el futuro; el jugador puede rechazar la profecía gastando una PX). No todas las profecías son negativas.</p><p><strong>Interacción:</strong> La interacción con las hadas madrinas suele ser un poco desenfrenada, frenética y llena de \"¡Bibbidi-bobbidi-boo!\". Si les caes bien, es probable que resulten ser unas aliadas leales, firmes y útiles. Si no, bueno, esperemos que te guste que te conviertan en caballo, o algo peor.</p><p><strong>Uso:</strong> Las hadas madrinas son un complemento divertido para los encuentros, sobre todo cuando los personajes se preparan para un baile, una pelea o una gran aventura.</p><blockquote><p><strong>Intromisión del DJ:</strong> La magia del hada madrina sale mal y un personaje se convierte accidentalmente en un caballo.</p></blockquote>",
+    "settings": {
+      "general": {
+        "initiativeBonus": 0,
+        "hideArchive": false
+      },
+      "equipment": {
+        "ammo": {
+          "active": false
+        },
+        "attacks": {
+          "active": false
+        },
+        "armor": {
+          "active": false
+        },
+        "cyphers": {
+          "active": false,
+          "label": ""
+        },
+        "artifacts": {
+          "active": false,
+          "label": ""
+        },
+        "oddities": {
+          "active": false,
+          "label": ""
+        },
+        "materials": {
+          "active": false,
+          "label": ""
+        }
+      }
+    }
+  },
+  "prototypeToken": {
+    "name": "Hada madrina",
+    "displayName": 50,
+    "actorLink": false,
+    "texture": {
+      "src": "modules/drsc-es-compendio-foundry/img/tokens/fey_humanoid.webp",
+      "scaleX": 1,
+      "scaleY": 1,
+      "offsetX": 0,
+      "offsetY": 0,
+      "rotation": 0,
+      "tint": "#ffffff",
+      "anchorX": 0.5,
+      "anchorY": 0.5,
+      "fit": "contain",
+      "alphaThreshold": 0.75
+    },
+    "width": 1,
+    "height": 1,
+    "lockRotation": false,
+    "rotation": 0,
+    "alpha": 1,
+    "disposition": -1,
+    "displayBars": 20,
+    "bar1": {
+      "attribute": "pools.health"
+    },
+    "bar2": {
+      "attribute": "basic.level"
+    },
+    "light": {
+      "alpha": 0.5,
+      "angle": 360,
+      "bright": 0,
+      "color": null,
+      "coloration": 1,
+      "dim": 0,
+      "attenuation": 0.5,
+      "luminosity": 0.5,
+      "saturation": 0,
+      "contrast": 0,
+      "shadows": 0,
+      "animation": {
+        "type": null,
+        "speed": 5,
+        "intensity": 5,
+        "reverse": false
+      },
+      "darkness": {
+        "min": 0,
+        "max": 1
+      },
+      "negative": false,
+      "priority": 0
+    },
+    "sight": {
+      "enabled": false,
+      "range": 0,
+      "angle": 360,
+      "visionMode": "basic",
+      "color": null,
+      "attenuation": 0.1,
+      "brightness": 0,
+      "saturation": 0,
+      "contrast": 0
+    },
+    "detectionModes": [],
+    "flags": {
+      "barbrawl": {
+        "resourceBars": {
+          "bar1": {
+            "order": 0,
+            "id": "bar1",
+            "attribute": "pools.health",
+            "mincolor": "#FF0000",
+            "maxcolor": "#80FF00",
+            "position": "bottom-inner",
+            "otherVisibility": 0,
+            "ownerVisibility": 50,
+            "gmVisibility": -1,
+            "hideFull": false,
+            "hideEmpty": false,
+            "hideCombat": false,
+            "hideNoCombat": false,
+            "indentLeft": null,
+            "indentRight": null,
+            "shareHeight": false,
+            "style": "user",
+            "label": "",
+            "invert": false,
+            "invertDirection": false,
+            "subdivisions": null,
+            "subdivisionsOwner": false,
+            "fgImage": "",
+            "bgImage": "",
+            "opacity": null
+          },
+          "bar2": {
+            "order": 1,
+            "id": "bar2",
+            "attribute": "basic.level",
+            "max": null,
+            "mincolor": "#000080",
+            "maxcolor": "#80B3FF",
+            "position": "top-inner",
+            "otherVisibility": 0,
+            "ownerVisibility": 50,
+            "gmVisibility": -1,
+            "hideFull": false,
+            "hideEmpty": false,
+            "hideCombat": false,
+            "hideNoCombat": false,
+            "indentLeft": null,
+            "indentRight": null,
+            "shareHeight": false,
+            "style": "user",
+            "label": "",
+            "invert": false,
+            "invertDirection": false,
+            "subdivisions": null,
+            "subdivisionsOwner": false,
+            "fgImage": "",
+            "bgImage": "",
+            "opacity": null
+          }
+        }
+      }
+    },
+    "randomImg": false,
+    "appendNumber": false,
+    "prependAdjective": false,
+    "hexagonalShape": 0,
+    "occludable": {
+      "radius": 0
+    },
+    "ring": {
+      "enabled": false,
+      "colors": {
+        "ring": null,
+        "background": null
+      },
+      "effects": 1,
+      "subject": {
+        "scale": 1,
+        "texture": null
+      }
+    }
+  },
+  "items": [],
+  "effects": [],
+  "ownership": {
+    "default": 0,
+    "yThCrv1jSfPXOC2U": 3
+  },
+  "flags": {
+    "core": {
+      "sourceId": "Actor.r55Iqte6IhZeGCty"
+    }
+  },
+  "_stats": {
+    "systemId": "cyphersystem",
+    "systemVersion": "2.11.1",
+    "coreVersion": "12.331",
+    "createdTime": 1685370673398,
+    "modifiedTime": 1744887335234,
+    "lastModifiedBy": "8a7UeBuE2Te4Qbf0",
+    "compendiumSource": "Actor.r55Iqte6IhZeGCty",
+    "duplicateSource": null
+  },
+  "folder": null,
+  "sort": 12900000,
+  "_id": "eNo8Q4vtGvnWZSz8",
+  "_key": "!actors!eNo8Q4vtGvnWZSz8"
+}

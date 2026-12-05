@@ -1,0 +1,63 @@
+{
+  "name": "Magia salvaje acelerada",
+  "type": "ability",
+  "img": "systems/cyphersystem/icons/items/ability.svg",
+  "system": {
+    "version": 2,
+    "description": "<p>Si dedicas diez minutos a preparar tu magia, puedes rellenar cualquiera de tus espacios de Cypher abiertos con Cyphers sutiles elegidos al azar por el DJ (este tiempo puede formar parte de una acción de recuperación de diez minutos, una hora o diez horas si estás despierto durante todo ese tiempo). No puedes volver a utilizar esta capacidad hasta después de haber realizado una acción de recuperación de diez horas. Puedes seguir utilizando @UUID[Compendium.drsc-es-compendio-foundry.abilities.Item.Ub8NGsmH8NZcKguG]{Repertorio mágico} para rellenar tus espacios de Cypher. Acción para iniciar, diez minutos para completar.</p>",
+    "archived": false,
+    "favorite": false,
+    "settings": {
+      "rollButton": {
+        "pool": "Pool",
+        "skill": "Practiced",
+        "assets": "0",
+        "effort1": "0",
+        "effort2": "0",
+        "effort3": "0",
+        "stepModifier": "eased",
+        "additionalSteps": 0,
+        "additionalCost": 0,
+        "damage": 0,
+        "damagePerLOE": 3,
+        "teen": "",
+        "bonus": 0,
+        "macroUuid": "",
+        "macroExecuteAsGM": false
+      },
+      "general": {
+        "sorting": "Ability",
+        "spellTier": "low",
+        "unmaskedForm": "Mask"
+      }
+    },
+    "basic": {
+      "cost": "0",
+      "pool": "Pool"
+    }
+  },
+  "effects": [],
+  "ownership": {
+    "default": 0,
+    "yThCrv1jSfPXOC2U": 3
+  },
+  "flags": {
+    "core": {
+      "sourceId": "Item.6HicNu1aAKTfxPGt"
+    }
+  },
+  "_stats": {
+    "systemId": "cyphersystem",
+    "systemVersion": "2.3.0",
+    "coreVersion": "12.328",
+    "createdTime": 1676106102036,
+    "modifiedTime": 1676106518020,
+    "lastModifiedBy": "yThCrv1jSfPXOC2U",
+    "compendiumSource": "Item.6HicNu1aAKTfxPGt",
+    "duplicateSource": null
+  },
+  "folder": null,
+  "sort": 0,
+  "_id": "Ax9HryNcPDei0g7t",
+  "_key": "!items!Ax9HryNcPDei0g7t"
+}

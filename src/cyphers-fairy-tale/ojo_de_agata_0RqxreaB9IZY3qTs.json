@@ -1,0 +1,44 @@
+{
+  "name": "Ojo de ágata",
+  "type": "cypher",
+  "img": "systems/cyphersystem/icons/items/cypher.svg",
+  "system": {
+    "version": 2,
+    "description": "<p><strong>Nivel:</strong> 1d6 + 2</p><p><strong>Aspecto:</strong> Piedra rayada que parece el ojo de un dragón</p><p><strong>Efecto:</strong> Cuando se tritura y se añade a la comida o la bebida, o se aplica a la piel, hace que el usuario sea inmune a los venenos del nivel del Cyphers o inferior durante una hora por nivel de Cyphers (y acaba con cualquiera de esos efectos en curso, si los hay, que estén ya en el sistema del usuario).</p>",
+    "archived": false,
+    "favorite": false,
+    "basic": {
+      "level": "1d6+2",
+      "type": [
+        2,
+        1
+      ],
+      "identified": true
+    },
+    "settings": {
+      "general": {
+        "nameUnidentified": ""
+      }
+    }
+  },
+  "effects": [],
+  "flags": {},
+  "_stats": {
+    "systemId": "cyphersystem",
+    "systemVersion": "3.0.0",
+    "coreVersion": "12.330",
+    "createdTime": 1685274832569,
+    "modifiedTime": 1723474150465,
+    "lastModifiedBy": "8a7UeBuE2Te4Qbf0",
+    "compendiumSource": null,
+    "duplicateSource": null
+  },
+  "_id": "0RqxreaB9IZY3qTs",
+  "folder": null,
+  "sort": 0,
+  "ownership": {
+    "default": 0,
+    "yThCrv1jSfPXOC2U": 3
+  },
+  "_key": "!items!0RqxreaB9IZY3qTs"
+}

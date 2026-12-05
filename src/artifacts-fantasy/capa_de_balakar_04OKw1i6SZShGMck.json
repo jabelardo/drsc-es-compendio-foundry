@@ -1,0 +1,60 @@
+{
+  "name": "Capa de Balakar",
+  "type": "artifact",
+  "img": "systems/cyphersystem/icons/items/artifact.svg",
+  "effects": [],
+  "flags": {
+    "core": {
+      "sourceId": "Compendium.drsc-es-compendio-foundry.artifacts-fantasy.XlZ70fbgLdJFFmC2"
+    }
+  },
+  "system": {
+    "version": 2,
+    "description": "<p><strong>Nivel:</strong> 1d6 + 3</p><p><strong>Aspecto:</strong> Capa azul con elaborados diseños que sugieren el viento que sopla</p><p><strong>Efecto:</strong> El portador puede calmar vientos del nivel del artefacto o inferiores en un radio de 1,5 km [1 milla]. Hasta una vez al día, el portador puede crear una tormenta de viento destructiva de hasta ese tamaño, que dura un minuto; el nivel de esta tormenta es igual a la mitad del nivel del artefacto.</p><p><strong>Agotamiento:</strong> 1 en 1d6 (al agotarse, la capa desaparece y reaparece en otro lugar del mundo)</p>",
+    "archived": false,
+    "favorite": false,
+    "basic": {
+      "level": "1d6+3",
+      "depletion": "1 en [[/r 1d6 # Depletion roll]]",
+      "identified": true
+    },
+    "settings": {
+      "general": {
+        "nameUnidentified": ""
+      }
+    },
+    "rollButton": {
+      "pool": "Pool",
+      "skill": "Practiced",
+      "assets": 0,
+      "effort1": 0,
+      "effort2": 0,
+      "effort3": 0,
+      "stepModifier": "eased",
+      "additionalSteps": 0,
+      "additionalCost": 0,
+      "damage": 0,
+      "damagePerLOE": 3,
+      "teen": "",
+      "bonus": 0
+    }
+  },
+  "_stats": {
+    "systemId": "cyphersystem",
+    "systemVersion": "2.3.0",
+    "coreVersion": "12.328",
+    "createdTime": 1676367597896,
+    "modifiedTime": 1676451418836,
+    "lastModifiedBy": "yThCrv1jSfPXOC2U",
+    "compendiumSource": "Compendium.drsc-es-compendio-foundry.artifacts-fantasy.XlZ70fbgLdJFFmC2",
+    "duplicateSource": null
+  },
+  "folder": null,
+  "sort": 0,
+  "ownership": {
+    "default": 0,
+    "yThCrv1jSfPXOC2U": 3
+  },
+  "_id": "04OKw1i6SZShGMck",
+  "_key": "!items!04OKw1i6SZShGMck"
+}

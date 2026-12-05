@@ -1,0 +1,41 @@
+{
+  "name": "Finge no tener miedo",
+  "_id": "QAxBG9xpzbiuJTDx",
+  "folder": null,
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {},
+  "categories": [],
+  "_key": "!journal!QAxBG9xpzbiuJTDx",
+  "pages": [
+    {
+      "name": "Finge no tener miedo",
+      "type": "text",
+      "_id": "6HPV8ozexVWnsmD6",
+      "sort": 0,
+      "title": {
+        "show": true,
+        "level": 1
+      },
+      "image": {},
+      "text": {
+        "format": 1,
+        "content": "<p>@focus</p><p>@UUID[Compendium.drsc-es-compendio-foundry.cypher-journals.JournalEntry.HU5p27cbP2MeMvJY.JournalEntryPage.jzjf1XtIP1qCpGf3]{Finge no tener miedo}</p><p>Todos creen que eres valiente e intrépido, incluso que no conoces el miedo. Cuentan historias sobre ti, la persona que nunca ha sentido miedo, que salió en busca de lo que considera una emoción esquiva y nunca la encontró. Pero tú sabes la verdad. Puede que te presentes como alguien intrépido y valeroso, pero en el fondo todo te aterra. El miedo te impulsa, y frente a él te mantienes erguido y gritas más fuerte que nadie. Porque también te da miedo que te vean como realmente eres.</p><p>@ability @Compendium[drsc-es-compendio-foundry.abilities.s2PLo9FsWBi2C1VY] @tier 1</p><p>@ability @Compendium[drsc-es-compendio-foundry.abilities.HBHjx10W5BQW101w] @tier 2</p><p>Elige uno de:</p><p>@ability @Compendium[drsc-es-compendio-foundry.abilities.tmrSKjGmjbxfIqPI] @tier 3</p><p>@ability @Compendium[drsc-es-compendio-foundry.abilities.DMBJEypEWuAS2lai] @tier 3</p><p>@ability @Compendium[drsc-es-compendio-foundry.abilities.lb5Bo8BpNXdVMkmt] @tier 4</p><p>@ability @Compendium[drsc-es-compendio-foundry.abilities.fD8yD0pGCMdOJkGb] @tier 5</p><p>Elige uno de:</p><p>@ability @Compendium[drsc-es-compendio-foundry.abilities.syJ3mkT2hHR2MY3o] @tier 6</p><p>@ability @Compendium[drsc-es-compendio-foundry.abilities.VupBbHOJAX45Yazb] @tier 6</p>",
+        "markdown": ""
+      },
+      "video": {
+        "controls": true,
+        "volume": 0.5
+      },
+      "src": null,
+      "system": {},
+      "ownership": {
+        "default": -1
+      },
+      "flags": {},
+      "_key": "!journal.pages!QAxBG9xpzbiuJTDx.6HPV8ozexVWnsmD6"
+    }
+  ]
+}

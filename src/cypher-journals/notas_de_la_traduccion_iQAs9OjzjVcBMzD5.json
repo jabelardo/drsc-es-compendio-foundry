@@ -1,0 +1,68 @@
+{
+  "folder": "WWiPWReQfqLo6qSW",
+  "name": "Notas de la traducción",
+  "_id": "iQAs9OjzjVcBMzD5",
+  "sort": 100000,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {},
+  "pages": [
+    {
+      "sort": 100000,
+      "name": "Notas de la traducción",
+      "type": "text",
+      "_id": "xNrQybwy0SAIZJxz",
+      "title": {
+        "show": true,
+        "level": 1
+      },
+      "image": {},
+      "text": {
+        "format": 1,
+        "content": "<ul><li><strong>Incluye reglas expandidas de fantasía, magia moderna, ciberpunk, ciencia ficción, hadas, superhéroes, horror, post-apocalíptico, Oeste extraño y Cypher Cortos</strong></li><li><strong>Incluye contenido de Godforsaken, The Stars Are Fire, We Are All Mad Here, Claim The Sky, Stay Alive!, Cypher Shorts, It's Only Magic, Neon Rain, Rust and Redemption y High Noon at Midnight</strong></li></ul><p>Traducir un documento tan extenso como éste es una labor muy ardua, que sin duda es un arte en sí mismo. En particular traté de ser lo más neutral posible en el lenguaje que empleé sin utilizar muchos localismos, pero no soy traductor profesional. Para la traducción tomé en cuenta la traducción de Numenera hecha por <a href=\"https://www.holocubierta.com/catalog/rpgs-cat/35-catalogo-numenera\">Holocubierta Ediciones, S.L</a> como sugiere Monte Cook Games en sus <a href=\"https://csol.montecookgames.com/faq/\">preguntas frecuentes</a>. Sin embargo decidí no ser cien por ciento fiel a todos los términos empleados en dicha traducción, primero debido a que la traducción de Holocubierta de Numenera esta basada en la primera edición del juego y el Sistema Cypher ha tenido algunos cambios desde esa edición, ademas que Numenera es entorno de campaña especifico para el cual el Sistema Cypher ha sido ajustado y eso lo diferencia del sistema genérico encontrado en el CSRD. Por otro lado en algunos casos preferí algunas alternativas a las traducciones de algunos términos del juego por razones de claridad, consistencia. Sin embargo, en general traté de ceñirme a los términos de juego de la traducción de Numenera de Holocubierta. A continuación puedes ver una tabla con las diferencias y similitudes mas importantes de términos de juego junto a su versión original en ingles.</p><table><thead><tr><th>Original en Ingles</th><th>Esta Traducción</th><th>Traducción de Ediciones Holocubierta</th></tr></thead><tbody><tr><td>Cypher</td><td>Cypher</td><td>dispositivo</td></tr><tr><td>ease</td><td>aliviar</td><td>reducir la dificultad, modificar a favor</td></tr><tr><td>hinder</td><td>obstaculizar</td><td>modificar en contra</td></tr><tr><td>round</td><td>ronda</td><td>asalto</td></tr><tr><td>specialized</td><td>especialista</td><td>especializado</td></tr><tr><td>trained</td><td>competente</td><td>competente</td></tr></tbody></table><p>Por otra parte en cuanto los nombres de elementos del juego en sí (como rasgos, habilidades, capacidades, Cyphers, etc), esta traducción es mucho mas libre y algunas veces coincide con la traducción de Holocubierta pero otras no. Otro aspecto importante es que este documento proporciona los nombres originales en ingles de la mayoría de nombres de elementos del juego, puestos entre corchetes, para facilitar poder hacer referencias cruzadas entre esta traducción y los materiales del Cypher System en ingles.</p><p>Espero disfruten la traducción y por favor reporten cualquier error que encuentren.</p>",
+        "markdown": ""
+      },
+      "video": {
+        "controls": true,
+        "volume": 0.5
+      },
+      "src": null,
+      "system": {},
+      "ownership": {
+        "default": -1
+      },
+      "flags": {},
+      "_key": "!journal.pages!iQAs9OjzjVcBMzD5.xNrQybwy0SAIZJxz"
+    },
+    {
+      "sort": 200000,
+      "name": "Acerca de esta edición",
+      "type": "text",
+      "_id": "e5I5AVUAGwerjTmA",
+      "title": {
+        "show": true,
+        "level": 1
+      },
+      "image": {},
+      "text": {
+        "format": 1,
+        "content": "<p>Esta edición sigue el texto de la versión del 22 de agosto de 2025 del <a href=\"https://csol.montecookgames.com/\">Cypher System Reference Document (CSRD)</a> y la estructura de capítulos del <a href=\"https://callmepartario.github.io/og-csrd\">Old Gus' Cypher System Reference Document (OG-CSRD)</a>, la edición en hipertexto del CSRD preparada por Old Gus. Del OG-CSRD proceden también la organización por capítulos, sus reglas opcionales adicionales y sus notas del editor.</p><p>Aunque este documento ofrece todo lo necesario para jugar salvo unos cuantos dados, el CSRD no incluye todo el contenido de esos libros, ni mucho menos. Además de unas ilustraciones espectaculares y del seductor olor a pegamento de encuadernación, cada producto incluye reglas útiles adicionales, consejos, información de ambientación y material de aventuras que bien valen lo que cuestan.</p><p>Los cambios en el texto del CSRD se reducen al mínimo, pero se hacen para:</p><ul><li>Seguir la estructura de capítulos del <em>Cypher System Rulebook</em>.</li><li>Corregir erratas probables.</li><li>Aclarar la presentación de las mecánicas clave.</li><li>Mejorar los enlaces y la facilidad de uso.</li></ul><p>Los recuadros como este incluyen definiciones, reglas opcionales, ejemplos de juego u otra información útil.</p><blockquote><p>Las barras laterales como esta incluyen aclaraciones oficiales, contexto o referencias a las reglas.</p></blockquote><blockquote><p><strong>Nota del editor:</strong> Erratas, aclaraciones, ideas para reflexionar o referencias cruzadas. No confundas estas notas al margen con \"las reglas\": ¡juega a tu manera!</p></blockquote><p>Las referencias rápidas que aparecen a lo largo del documento resumen cada capítulo o los temas importantes. Al final del Capítulo 4: Creación de personajes hay además algunas herramientas: un @UUID[Compendium.drsc-es-compendio-foundry.cypher-journals.JournalEntry.Dm0BRkeX6cIWXlAH.JournalEntryPage.aeEG6stgOgEvtLzt]{generador de frases de personaje} y varios @UUID[Compendium.drsc-es-compendio-foundry.cypher-journals.JournalEntry.Dm0BRkeX6cIWXlAH.JournalEntryPage.aeEG6stgOgEvtLzt#pdfs]{PDFs} útiles.</p><p>Gracias a Old Gus por el <a href=\"https://callmepartario.github.io/og-csrd/\">OG-CSRD</a>, en el que se basa la estructura de esta edición, y a Monte Cook Games por este recurso extraordinario.</p>",
+        "markdown": ""
+      },
+      "video": {
+        "controls": true,
+        "volume": 0.5
+      },
+      "src": null,
+      "system": {},
+      "ownership": {
+        "default": -1
+      },
+      "flags": {},
+      "_key": "!journal.pages!iQAs9OjzjVcBMzD5.e5I5AVUAGwerjTmA"
+    }
+  ],
+  "categories": [],
+  "_key": "!journal!iQAs9OjzjVcBMzD5"
+}

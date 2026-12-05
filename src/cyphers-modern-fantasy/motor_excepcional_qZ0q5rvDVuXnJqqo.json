@@ -1,0 +1,45 @@
+{
+  "type": "cypher",
+  "name": "Motor excepcional",
+  "img": "systems/cyphersystem/icons/items/cypher.svg",
+  "system": {
+    "version": 2,
+    "description": "<p><strong>Nivel:</strong> 1d6 + 2</p><p><strong>Aspecto:</strong> Hierbas, batería, mechero de tapa</p><p><strong>Efecto:</strong> Al activarse cerca de un motor, un ordenador, un dispositivo, un programa o una máquina, el objetivo afectado funciona excepcionalmente bien durante los diez minutos siguientes por nivel del Cypher, lo que alivia todas las tareas para manejarlo. Por ejemplo, un automóvil responde mejor, un programa de hacking funciona más rápido, la puerta de un ascensor se cierra antes de que pueda subir un perseguidor, etc.</p>",
+    "archived": false,
+    "favorite": false,
+    "basic": {
+      "level": "1d6 + 2",
+      "type": [
+        2,
+        1
+      ],
+      "identified": true
+    },
+    "settings": {
+      "general": {
+        "nameUnidentified": ""
+      }
+    }
+  },
+  "effects": [],
+  "folder": null,
+  "flags": {},
+  "_stats": {
+    "compendiumSource": null,
+    "duplicateSource": null,
+    "coreVersion": "12.331",
+    "systemId": "cyphersystem",
+    "systemVersion": "3.1.1",
+    "createdTime": 1728664733345,
+    "modifiedTime": 1728665439333,
+    "lastModifiedBy": "8a7UeBuE2Te4Qbf0"
+  },
+  "_id": "qZ0q5rvDVuXnJqqo",
+  "sort": 4500000,
+  "ownership": {
+    "default": 0,
+    "Y5l4os2gH4UB8COB": 3,
+    "8a7UeBuE2Te4Qbf0": 3
+  },
+  "_key": "!items!qZ0q5rvDVuXnJqqo"
+}

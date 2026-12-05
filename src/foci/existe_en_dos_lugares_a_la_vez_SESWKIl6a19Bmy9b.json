@@ -1,0 +1,41 @@
+{
+  "name": "Existe en dos lugares a la vez",
+  "_id": "SESWKIl6a19Bmy9b",
+  "folder": null,
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {},
+  "categories": [],
+  "_key": "!journal!SESWKIl6a19Bmy9b",
+  "pages": [
+    {
+      "name": "Existe en dos lugares a la vez",
+      "type": "text",
+      "_id": "ZQQ9LBAlmrskZjH9",
+      "sort": 0,
+      "title": {
+        "show": true,
+        "level": 1
+      },
+      "image": {},
+      "text": {
+        "format": 1,
+        "content": "<p>@focus</p><p>@UUID[Compendium.drsc-es-compendio-foundry.cypher-journals.JournalEntry.HU5p27cbP2MeMvJY.JournalEntryPage.5HlfvHOkpqa4Ut2z]{Existe en dos lugares a la vez}</p><p>Existes en dos lugares a la vez.</p><p>@ability @Compendium[drsc-es-compendio-foundry.abilities.P1jQZdPIrxo4wNlr] @tier 1</p><p>@ability @Compendium[drsc-es-compendio-foundry.abilities.PRh7n2VLXyRa4il9] @tier 2</p><p>Elige uno de:</p><p>@ability @Compendium[drsc-es-compendio-foundry.abilities.FwEUY43Q8EMVCCsL] @tier 3</p><p>@ability @Compendium[drsc-es-compendio-foundry.abilities.oEubmS7pZ3zFK8uJ] @tier 3</p><p>@ability @Compendium[drsc-es-compendio-foundry.abilities.nVFRDMhuWDrdve4F] @tier 4</p><p>@ability @Compendium[drsc-es-compendio-foundry.abilities.jmjxGRJTwztzBtLc] @tier 5</p><p>Elige uno de:</p><p>@ability @Compendium[drsc-es-compendio-foundry.abilities.rsYzxCchklPSFAp7] @tier 6</p><p>@ability @Compendium[drsc-es-compendio-foundry.abilities.oEubmS7pZ3zFK8uJ] @tier 6</p>",
+        "markdown": ""
+      },
+      "video": {
+        "controls": true,
+        "volume": 0.5
+      },
+      "src": null,
+      "system": {},
+      "ownership": {
+        "default": -1
+      },
+      "flags": {},
+      "_key": "!journal.pages!SESWKIl6a19Bmy9b.ZQQ9LBAlmrskZjH9"
+    }
+  ]
+}

@@ -1,0 +1,63 @@
+{
+  "_id": "apQwshUTjCQPym8A",
+  "name": "Abrazar la noche",
+  "type": "ability",
+  "img": "systems/cyphersystem/icons/items/ability.svg",
+  "effects": [],
+  "folder": null,
+  "sort": 0,
+  "flags": {
+    "core": {
+      "sourceId": "Compendium.drsc-es-compendio-foundry.abilities.apQwshUTjCQPym8A"
+    }
+  },
+  "system": {
+    "version": 2,
+    "description": "<p>Creas una apariencia realmente espeluznante de una criatura a partir de cintas arremolinadas de materia oscura y la lanzas contra tus enemigos a largo alcance. Cada ronda, puedes atacar a un objetivo a largo alcance utilizandola como arma. Cuando atacas, la criatura inserta finos tentáculos de sombra en los ojos y el cerebro del objetivo. El objetivo recibe 3 puntos de daño de Intelecto (ignora la Armadura) y queda aturdido durante una ronda, por lo que pierde su siguiente turno. Alternativamente, puedes hacer que la criatura realice otras acciones, siempre que seas capaz de verla y controlarla mentalmente como tu acción. La criatura se dispersa luego de un minuto. Acción para iniciar.</p><blockquote><p><strong>Nota del editor:</strong> No está claro a qué se refiere el @UUID[Compendium.drsc-es-compendio-foundry.cypher-journals.JournalEntry.Dm0BRkeX6cIWXlAH.JournalEntryPage.IzNYDwYxAlHWhKXi]{\"+\" del coste en puntos} de @UUID[Compendium.drsc-es-compendio-foundry.abilities.Item.apQwshUTjCQPym8A]{Abrazar la noche}.</p></blockquote>",
+    "archived": false,
+    "favorite": false,
+    "settings": {
+      "rollButton": {
+        "pool": "Pool",
+        "skill": "Practiced",
+        "assets": 0,
+        "effort1": 0,
+        "effort2": 0,
+        "effort3": 0,
+        "stepModifier": "eased",
+        "additionalSteps": 0,
+        "additionalCost": 0,
+        "damage": 0,
+        "damagePerLOE": 3,
+        "teen": "",
+        "bonus": 0,
+        "macroUuid": "",
+        "macroExecuteAsGM": false
+      },
+      "general": {
+        "sorting": "Ability",
+        "spellTier": "low",
+        "unmaskedForm": "Mask"
+      }
+    },
+    "basic": {
+      "cost": "7+",
+      "pool": "Intellect"
+    }
+  },
+  "ownership": {
+    "default": 0,
+    "k2TkElLx959B0lm5": 3
+  },
+  "_stats": {
+    "systemId": "cyphersystem",
+    "systemVersion": "2.0.0-a1",
+    "coreVersion": "12.328",
+    "createdTime": null,
+    "modifiedTime": 1664959717052,
+    "lastModifiedBy": "rLeavHPrdkq6xjNt",
+    "compendiumSource": "Compendium.drsc-es-compendio-foundry.abilities.apQwshUTjCQPym8A",
+    "duplicateSource": null
+  },
+  "_key": "!items!apQwshUTjCQPym8A"
+}

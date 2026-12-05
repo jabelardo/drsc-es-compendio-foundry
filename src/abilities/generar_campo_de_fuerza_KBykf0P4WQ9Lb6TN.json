@@ -1,0 +1,63 @@
+{
+  "_id": "KBykf0P4WQ9Lb6TN",
+  "name": "Generar campo de fuerza",
+  "type": "ability",
+  "img": "systems/cyphersystem/icons/items/ability.svg",
+  "effects": [],
+  "folder": null,
+  "sort": 0,
+  "flags": {
+    "core": {
+      "sourceId": "Compendium.drsc-es-compendio-foundry.abilities.KBykf0P4WQ9Lb6TN"
+    }
+  },
+  "system": {
+    "version": 2,
+    "description": "<p>Creas seis planos de fuerza sólida (nivel 8), cada uno de 9 m [30 pies] a un lado, que persisten durante una hora. Los planos deben ser contiguos, y conservan la posición que elijas al iniciar esta capacidad. Por ejemplo, puedes disponer los planos linealmente, creando un muro de 55 m [180 pies] de largo, o puedes crear un cubo cerrado. Los planos se ajustan al espacio disponible. Cada nivel adicional de Esfuerzo que aplicas aumenta el nivel de la barrera en uno (hasta un máximo de nivel 10) o aumenta el número de horas que permanece en uno. Acción para iniciar.</p>",
+    "archived": false,
+    "favorite": false,
+    "settings": {
+      "rollButton": {
+        "pool": "Pool",
+        "skill": "Practiced",
+        "assets": 0,
+        "effort1": 0,
+        "effort2": 0,
+        "effort3": 0,
+        "stepModifier": "eased",
+        "additionalSteps": 0,
+        "additionalCost": 0,
+        "damage": 0,
+        "damagePerLOE": 3,
+        "teen": "",
+        "bonus": 0,
+        "macroUuid": "",
+        "macroExecuteAsGM": false
+      },
+      "general": {
+        "sorting": "Ability",
+        "spellTier": "low",
+        "unmaskedForm": "Mask"
+      }
+    },
+    "basic": {
+      "cost": "9+",
+      "pool": "Intellect"
+    }
+  },
+  "ownership": {
+    "default": 0,
+    "k2TkElLx959B0lm5": 3
+  },
+  "_stats": {
+    "systemId": "cyphersystem",
+    "systemVersion": "2.0.0-a1",
+    "coreVersion": "12.328",
+    "createdTime": null,
+    "modifiedTime": 1664959718900,
+    "lastModifiedBy": "rLeavHPrdkq6xjNt",
+    "compendiumSource": "Compendium.drsc-es-compendio-foundry.abilities.KBykf0P4WQ9Lb6TN",
+    "duplicateSource": null
+  },
+  "_key": "!items!KBykf0P4WQ9Lb6TN"
+}

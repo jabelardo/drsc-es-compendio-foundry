@@ -1,0 +1,41 @@
+{
+  "name": "Nunca dice morir",
+  "_id": "8iHlvDlnzteiMpmi",
+  "folder": null,
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {},
+  "categories": [],
+  "_key": "!journal!8iHlvDlnzteiMpmi",
+  "pages": [
+    {
+      "name": "Nunca dice morir",
+      "type": "text",
+      "_id": "2bMgiT5E6SX8tsTw",
+      "sort": 0,
+      "title": {
+        "show": true,
+        "level": 1
+      },
+      "image": {},
+      "text": {
+        "format": 1,
+        "content": "<p>@focus</p><p>@UUID[Compendium.drsc-es-compendio-foundry.cypher-journals.JournalEntry.HU5p27cbP2MeMvJY.JournalEntryPage.I36rInRgHexs0eSt]{Nunca dice morir}</p><p>Nunca te rindes, puedes encogerte de hombros ante una paliza y siempre vuelves a por más.</p><p>@ability @Compendium[drsc-es-compendio-foundry.abilities.UtFc3e4grYyCQneH] @tier 1</p><p>@ability @Compendium[drsc-es-compendio-foundry.abilities.wXV7JxEmZDlBvRKO] @tier 1</p><p>@ability @Compendium[drsc-es-compendio-foundry.abilities.JuOmZXMt1T3tQUZ8] @tier 2</p><p>Elige uno de:</p><p>@ability @Compendium[drsc-es-compendio-foundry.abilities.R0UuZ32vmmeFbSMV] @tier 3</p><p>@ability @Compendium[drsc-es-compendio-foundry.abilities.sPheWt9emoY3PCA8] @tier 3</p><p>Elige uno de:</p><p>@ability @Compendium[drsc-es-compendio-foundry.abilities.iyM2N9G0RLlj6BZ7] @tier 4</p><p>@ability @Compendium[drsc-es-compendio-foundry.abilities.3VJyYtECl0wKQj2p] @tier 4</p><p>@ability @Compendium[drsc-es-compendio-foundry.abilities.sbGo2i4oqy1aUeQ6] @tier 5</p><p>Elige uno de:</p><p>@ability @Compendium[drsc-es-compendio-foundry.abilities.5HNZcrij9mgEmvAR] @tier 6</p><p>@ability @Compendium[drsc-es-compendio-foundry.abilities.NMgopYfoagESHtea] @tier 6</p>",
+        "markdown": ""
+      },
+      "video": {
+        "controls": true,
+        "volume": 0.5
+      },
+      "src": null,
+      "system": {},
+      "ownership": {
+        "default": -1
+      },
+      "flags": {},
+      "_key": "!journal.pages!8iHlvDlnzteiMpmi.2bMgiT5E6SX8tsTw"
+    }
+  ]
+}

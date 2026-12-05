@@ -1,0 +1,125 @@
+{
+  "name": "Armadura",
+  "img": "icons/svg/d20-grey.svg",
+  "description": "",
+  "results": [
+    {
+      "type": "pack",
+      "documentCollection": "drsc-es-compendio-foundry.armor-post-apocalyptic",
+      "weight": 1,
+      "range": [
+        1,
+        1
+      ],
+      "drawn": false,
+      "text": "Chaqueta de cuero",
+      "documentId": "Ss7iUflpl93hJVKf",
+      "img": "systems/cyphersystem/icons/items/armor.svg",
+      "_id": "sYkXy5oVEUB2JD4V",
+      "flags": {},
+      "_key": "!tables.results!xEM5fXJgqX1MOIM1.sYkXy5oVEUB2JD4V"
+    },
+    {
+      "type": "pack",
+      "documentCollection": "drsc-es-compendio-foundry.armor-post-apocalyptic",
+      "weight": 1,
+      "range": [
+        2,
+        2
+      ],
+      "drawn": false,
+      "text": "Chaleco de kevlar",
+      "documentId": "Go0eH9QoAQa9W9Al",
+      "img": "systems/cyphersystem/icons/items/armor.svg",
+      "_id": "xGV2hR5fqwBas29O",
+      "flags": {},
+      "_key": "!tables.results!xEM5fXJgqX1MOIM1.xGV2hR5fqwBas29O"
+    },
+    {
+      "type": "pack",
+      "documentCollection": "drsc-es-compendio-foundry.armor-post-apocalyptic",
+      "weight": 1,
+      "range": [
+        3,
+        3
+      ],
+      "drawn": false,
+      "text": "Armadura corporal ligera",
+      "documentId": "PitTTZRv9HfVh6Ta",
+      "img": "systems/cyphersystem/icons/items/armor.svg",
+      "_id": "HMycFi6PJoAjc7vD",
+      "flags": {},
+      "_key": "!tables.results!xEM5fXJgqX1MOIM1.HMycFi6PJoAjc7vD"
+    },
+    {
+      "type": "pack",
+      "documentCollection": "drsc-es-compendio-foundry.armor-post-apocalyptic",
+      "weight": 1,
+      "range": [
+        4,
+        4
+      ],
+      "drawn": false,
+      "text": "Equipo antidisturbios",
+      "documentId": "usZn2af5YPSvnsvk",
+      "img": "systems/cyphersystem/icons/items/armor.svg",
+      "_id": "wLY7xB5B1Bam8lQi",
+      "flags": {},
+      "_key": "!tables.results!xEM5fXJgqX1MOIM1.wLY7xB5B1Bam8lQi"
+    },
+    {
+      "type": "pack",
+      "documentCollection": "drsc-es-compendio-foundry.armor-post-apocalyptic",
+      "weight": 1,
+      "range": [
+        5,
+        5
+      ],
+      "drawn": false,
+      "text": "Armadura corporal militar",
+      "documentId": "F4AAES5vxKyIbtmg",
+      "img": "systems/cyphersystem/icons/items/armor.svg",
+      "_id": "X28fF6PXp5PZaIly",
+      "flags": {},
+      "_key": "!tables.results!xEM5fXJgqX1MOIM1.X28fF6PXp5PZaIly"
+    },
+    {
+      "type": "pack",
+      "documentCollection": "drsc-es-compendio-foundry.armor-post-apocalyptic",
+      "weight": 1,
+      "range": [
+        6,
+        6
+      ],
+      "drawn": false,
+      "text": "Hecha con cubos de basura",
+      "documentId": "RNZA5zFaUFW9oAzz",
+      "img": "systems/cyphersystem/icons/items/armor.svg",
+      "_id": "Jwvki0EtWBp2QoCC",
+      "flags": {},
+      "_key": "!tables.results!xEM5fXJgqX1MOIM1.Jwvki0EtWBp2QoCC"
+    }
+  ],
+  "replacement": true,
+  "displayRoll": true,
+  "folder": "the69YD0njIOc7cm",
+  "ownership": {
+    "default": 0,
+    "8a7UeBuE2Te4Qbf0": 3
+  },
+  "flags": {},
+  "_stats": {
+    "compendiumSource": null,
+    "duplicateSource": null,
+    "coreVersion": "12.330",
+    "systemId": "cyphersystem",
+    "systemVersion": "3.0.0",
+    "createdTime": 1723564813674,
+    "modifiedTime": 1723565249268,
+    "lastModifiedBy": "8a7UeBuE2Te4Qbf0"
+  },
+  "formula": "1d6",
+  "_id": "xEM5fXJgqX1MOIM1",
+  "sort": 600000,
+  "_key": "!tables!xEM5fXJgqX1MOIM1"
+}

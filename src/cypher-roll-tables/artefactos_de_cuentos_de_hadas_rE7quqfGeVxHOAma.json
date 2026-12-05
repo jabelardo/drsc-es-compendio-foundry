@@ -1,0 +1,593 @@
+{
+  "name": "Artefactos de cuentos de hadas",
+  "img": "icons/svg/d20-grey.svg",
+  "description": "",
+  "results": [
+    {
+      "type": "pack",
+      "weight": 3,
+      "range": [
+        1,
+        3
+      ],
+      "drawn": false,
+      "text": "A Tisket a Tasket",
+      "img": "systems/cyphersystem/icons/items/artifact.svg",
+      "documentCollection": "drsc-es-compendio-foundry.artifacts-fairy-tale",
+      "documentId": "XyGxP6aD9N7lH9kp",
+      "_id": "aM1SJpty0IEuWMF9",
+      "flags": {},
+      "_key": "!tables.results!rE7quqfGeVxHOAma.aM1SJpty0IEuWMF9"
+    },
+    {
+      "type": "pack",
+      "weight": 3,
+      "range": [
+        4,
+        6
+      ],
+      "drawn": false,
+      "text": "Botas de saltar",
+      "img": "systems/cyphersystem/icons/items/artifact.svg",
+      "documentCollection": "drsc-es-compendio-foundry.artifacts-fairy-tale",
+      "documentId": "BF8iP11mlVxiz508",
+      "_id": "g41NO7cM7KvOFvPo",
+      "flags": {},
+      "_key": "!tables.results!rE7quqfGeVxHOAma.g41NO7cM7KvOFvPo"
+    },
+    {
+      "type": "pack",
+      "weight": 3,
+      "range": [
+        7,
+        9
+      ],
+      "drawn": false,
+      "text": "Bolsa ilimitada",
+      "img": "systems/cyphersystem/icons/items/artifact.svg",
+      "documentCollection": "drsc-es-compendio-foundry.artifacts-fairy-tale",
+      "documentId": "KLLPYR6SPwb6Xx9K",
+      "_id": "D0fTf5LKuZS2bGxe",
+      "flags": {},
+      "_key": "!tables.results!rE7quqfGeVxHOAma.D0fTf5LKuZS2bGxe"
+    },
+    {
+      "type": "pack",
+      "weight": 3,
+      "range": [
+        10,
+        12
+      ],
+      "drawn": false,
+      "text": "Cuerno de azul de chico",
+      "img": "systems/cyphersystem/icons/items/artifact.svg",
+      "documentCollection": "drsc-es-compendio-foundry.artifacts-fairy-tale",
+      "documentId": "gUzlYVOTAd2Gtfyz",
+      "_id": "Fn9S5DTAkwTol2Sf",
+      "flags": {},
+      "_key": "!tables.results!rE7quqfGeVxHOAma.Fn9S5DTAkwTol2Sf"
+    },
+    {
+      "type": "pack",
+      "weight": 3,
+      "range": [
+        13,
+        15
+      ],
+      "drawn": false,
+      "text": "Cuchillo tallador de gran filo",
+      "img": "systems/cyphersystem/icons/items/artifact.svg",
+      "documentCollection": "drsc-es-compendio-foundry.artifacts-fairy-tale",
+      "documentId": "ASnp21a7QcDdJICp",
+      "_id": "WJY6VWXXAhfnN7m5",
+      "flags": {},
+      "_key": "!tables.results!rE7quqfGeVxHOAma.WJY6VWXXAhfnN7m5"
+    },
+    {
+      "type": "pack",
+      "weight": 2,
+      "range": [
+        16,
+        17
+      ],
+      "drawn": false,
+      "text": "Diablos y sastres",
+      "img": "systems/cyphersystem/icons/items/artifact.svg",
+      "documentCollection": "drsc-es-compendio-foundry.artifacts-fairy-tale",
+      "documentId": "Z7ETBDyENvBVWOHE",
+      "_id": "5gtCOz0AFKumvhyh",
+      "flags": {},
+      "_key": "!tables.results!rE7quqfGeVxHOAma.5gtCOz0AFKumvhyh"
+    },
+    {
+      "type": "pack",
+      "weight": 3,
+      "range": [
+        18,
+        20
+      ],
+      "drawn": false,
+      "text": "Violín del Fossegrim",
+      "img": "systems/cyphersystem/icons/items/artifact.svg",
+      "documentCollection": "drsc-es-compendio-foundry.artifacts-fairy-tale",
+      "documentId": "eXccrn31sLgt3jqw",
+      "_id": "AURGVXbZwGrd7iKs",
+      "flags": {},
+      "_key": "!tables.results!rE7quqfGeVxHOAma.AURGVXbZwGrd7iKs"
+    },
+    {
+      "type": "pack",
+      "weight": 3,
+      "range": [
+        21,
+        23
+      ],
+      "drawn": false,
+      "text": "Bolso del afortunado",
+      "img": "systems/cyphersystem/icons/items/artifact.svg",
+      "documentCollection": "drsc-es-compendio-foundry.artifacts-fairy-tale",
+      "documentId": "0nv9G0YN2MyvwZ8H",
+      "_id": "8dwfSy1DWu4VeIit",
+      "flags": {},
+      "_key": "!tables.results!rE7quqfGeVxHOAma.8dwfSy1DWu4VeIit"
+    },
+    {
+      "type": "pack",
+      "weight": 2,
+      "range": [
+        24,
+        25
+      ],
+      "drawn": false,
+      "text": "Galochas de la fortuna",
+      "img": "systems/cyphersystem/icons/items/artifact.svg",
+      "documentCollection": "drsc-es-compendio-foundry.artifacts-fairy-tale",
+      "documentId": "OFT45KvvSXb2UG1p",
+      "_id": "fPrWfodaAHrMbHEn",
+      "flags": {},
+      "_key": "!tables.results!rE7quqfGeVxHOAma.fPrWfodaAHrMbHEn"
+    },
+    {
+      "type": "pack",
+      "weight": 2,
+      "range": [
+        26,
+        27
+      ],
+      "drawn": false,
+      "text": "Lámpara de genio",
+      "img": "systems/cyphersystem/icons/items/artifact.svg",
+      "documentCollection": "drsc-es-compendio-foundry.artifacts-fairy-tale",
+      "documentId": "JE8jcs7VB0TJNPab",
+      "_id": "Xx1ZdGOldJHDOHHA",
+      "flags": {},
+      "_key": "!tables.results!rE7quqfGeVxHOAma.Xx1ZdGOldJHDOHHA"
+    },
+    {
+      "type": "pack",
+      "weight": 3,
+      "range": [
+        28,
+        30
+      ],
+      "drawn": false,
+      "text": "Brida dorada",
+      "img": "systems/cyphersystem/icons/items/artifact.svg",
+      "documentCollection": "drsc-es-compendio-foundry.artifacts-fairy-tale",
+      "documentId": "28AaK12Wd8Jn62tD",
+      "_id": "kXlHMpim23n5XiRj",
+      "flags": {},
+      "_key": "!tables.results!rE7quqfGeVxHOAma.kXlHMpim23n5XiRj"
+    },
+    {
+      "type": "pack",
+      "weight": 3,
+      "range": [
+        31,
+        33
+      ],
+      "drawn": false,
+      "text": "Hacha del leñador",
+      "img": "systems/cyphersystem/icons/items/artifact.svg",
+      "documentCollection": "drsc-es-compendio-foundry.artifacts-fairy-tale",
+      "documentId": "YGo8VZ05JpBn3ht1",
+      "_id": "aBWzMKPFFqDkD543",
+      "flags": {},
+      "_key": "!tables.results!rE7quqfGeVxHOAma.aBWzMKPFFqDkD543"
+    },
+    {
+      "type": "pack",
+      "weight": 3,
+      "range": [
+        34,
+        36
+      ],
+      "drawn": false,
+      "text": "Garfio de Garfio",
+      "img": "systems/cyphersystem/icons/items/artifact.svg",
+      "documentCollection": "drsc-es-compendio-foundry.artifacts-fairy-tale",
+      "documentId": "0IdrBhP1kaNpHZwh",
+      "_id": "kx90NgC99e1sq7vI",
+      "flags": {},
+      "_key": "!tables.results!rE7quqfGeVxHOAma.kx90NgC99e1sq7vI"
+    },
+    {
+      "type": "pack",
+      "weight": 3,
+      "range": [
+        37,
+        39
+      ],
+      "drawn": false,
+      "text": "Cuerno de destrucción",
+      "img": "systems/cyphersystem/icons/items/artifact.svg",
+      "documentCollection": "drsc-es-compendio-foundry.artifacts-fairy-tale",
+      "documentId": "NQfQzmwOoday9kpX",
+      "_id": "dv0JCSyQyGy2x9iE",
+      "flags": {},
+      "_key": "!tables.results!rE7quqfGeVxHOAma.dv0JCSyQyGy2x9iE"
+    },
+    {
+      "type": "pack",
+      "weight": 3,
+      "range": [
+        40,
+        42
+      ],
+      "drawn": false,
+      "text": "Estufa de hierro",
+      "img": "systems/cyphersystem/icons/items/artifact.svg",
+      "documentCollection": "drsc-es-compendio-foundry.artifacts-fairy-tale",
+      "documentId": "2X2vWITFWAmH98O2",
+      "_id": "Hy3HdXH0nwW5K7qL",
+      "flags": {},
+      "_key": "!tables.results!rE7quqfGeVxHOAma.Hy3HdXH0nwW5K7qL"
+    },
+    {
+      "type": "pack",
+      "weight": 3,
+      "range": [
+        43,
+        45
+      ],
+      "drawn": false,
+      "text": "Mochila de sietes",
+      "img": "systems/cyphersystem/icons/items/artifact.svg",
+      "documentCollection": "drsc-es-compendio-foundry.artifacts-fairy-tale",
+      "documentId": "VgRFEioLMVOC4g6A",
+      "_id": "iCcGXmGmdLRQQJhk",
+      "flags": {},
+      "_key": "!tables.results!rE7quqfGeVxHOAma.iCcGXmGmdLRQQJhk"
+    },
+    {
+      "type": "pack",
+      "weight": 5,
+      "range": [
+        46,
+        50
+      ],
+      "drawn": false,
+      "text": "Espejo espejo",
+      "img": "systems/cyphersystem/icons/items/artifact.svg",
+      "documentCollection": "drsc-es-compendio-foundry.artifacts-fairy-tale",
+      "documentId": "kV1QX3EuPpKobxWL",
+      "_id": "4PeUivMTv5BYanNM",
+      "flags": {},
+      "_key": "!tables.results!rE7quqfGeVxHOAma.4PeUivMTv5BYanNM"
+    },
+    {
+      "type": "pack",
+      "weight": 3,
+      "range": [
+        51,
+        53
+      ],
+      "drawn": false,
+      "text": "Caja de Pandora",
+      "img": "systems/cyphersystem/icons/items/artifact.svg",
+      "documentCollection": "drsc-es-compendio-foundry.artifacts-fairy-tale",
+      "documentId": "zwM0MHgRtW02MXT3",
+      "_id": "BDCt9mPL5a6wWWNz",
+      "flags": {},
+      "_key": "!tables.results!rE7quqfGeVxHOAma.BDCt9mPL5a6wWWNz"
+    },
+    {
+      "type": "pack",
+      "weight": 3,
+      "range": [
+        54,
+        56
+      ],
+      "drawn": false,
+      "text": "Polvo de pixie",
+      "img": "systems/cyphersystem/icons/items/artifact.svg",
+      "documentCollection": "drsc-es-compendio-foundry.artifacts-fairy-tale",
+      "documentId": "mrKARCxZtkRRf5hy",
+      "_id": "xReMcoUqku5wjFxW",
+      "flags": {},
+      "_key": "!tables.results!rE7quqfGeVxHOAma.xReMcoUqku5wjFxW"
+    },
+    {
+      "type": "pack",
+      "weight": 3,
+      "range": [
+        57,
+        59
+      ],
+      "drawn": false,
+      "text": "Gorro rojo",
+      "img": "systems/cyphersystem/icons/items/artifact.svg",
+      "documentCollection": "drsc-es-compendio-foundry.artifacts-fairy-tale",
+      "documentId": "BgJ0bSaH7lAYyHlI",
+      "_id": "jt93BJJe0qFD7SWW",
+      "flags": {},
+      "_key": "!tables.results!rE7quqfGeVxHOAma.jt93BJJe0qFD7SWW"
+    },
+    {
+      "type": "pack",
+      "weight": 3,
+      "range": [
+        60,
+        62
+      ],
+      "drawn": false,
+      "text": "Caperuza roja",
+      "img": "systems/cyphersystem/icons/items/artifact.svg",
+      "documentCollection": "drsc-es-compendio-foundry.artifacts-fairy-tale",
+      "documentId": "Ovbuf6QyllCJAN3p",
+      "_id": "DLGQiQfsuqymcwAT",
+      "flags": {},
+      "_key": "!tables.results!rE7quqfGeVxHOAma.DLGQiQfsuqymcwAT"
+    },
+    {
+      "type": "pack",
+      "weight": 3,
+      "range": [
+        63,
+        65
+      ],
+      "drawn": false,
+      "text": "Espada autogolpeante",
+      "img": "systems/cyphersystem/icons/items/artifact.svg",
+      "documentCollection": "drsc-es-compendio-foundry.artifacts-fairy-tale",
+      "documentId": "J7sRMNiB34J4gQNr",
+      "_id": "leWAGJm2ZAJ4vc5I",
+      "flags": {},
+      "_key": "!tables.results!rE7quqfGeVxHOAma.leWAGJm2ZAJ4vc5I"
+    },
+    {
+      "type": "pack",
+      "weight": 3,
+      "range": [
+        66,
+        68
+      ],
+      "drawn": false,
+      "text": "Botas de siete leguas",
+      "img": "systems/cyphersystem/icons/items/artifact.svg",
+      "documentCollection": "drsc-es-compendio-foundry.artifacts-fairy-tale",
+      "documentId": "HESuzqFlfu1dB2fF",
+      "_id": "14vOa0MzAWWfqXFV",
+      "flags": {},
+      "_key": "!tables.results!rE7quqfGeVxHOAma.14vOa0MzAWWfqXFV"
+    },
+    {
+      "type": "pack",
+      "weight": 3,
+      "range": [
+        69,
+        71
+      ],
+      "drawn": false,
+      "text": "Varita de cambiaformas",
+      "img": "systems/cyphersystem/icons/items/artifact.svg",
+      "documentCollection": "drsc-es-compendio-foundry.artifacts-fairy-tale",
+      "documentId": "yaI2tilNHtddHwtP",
+      "_id": "fk7lvathH6H4cYjr",
+      "flags": {},
+      "_key": "!tables.results!rE7quqfGeVxHOAma.fk7lvathH6H4cYjr"
+    },
+    {
+      "type": "pack",
+      "weight": 3,
+      "range": [
+        72,
+        74
+      ],
+      "drawn": false,
+      "text": "Osa",
+      "img": "systems/cyphersystem/icons/items/artifact.svg",
+      "documentCollection": "drsc-es-compendio-foundry.artifacts-fairy-tale",
+      "documentId": "n6he3GNmrQZ0Qbbx",
+      "_id": "dM32IptVBybfkDSh",
+      "flags": {},
+      "_key": "!tables.results!rE7quqfGeVxHOAma.dM32IptVBybfkDSh"
+    },
+    {
+      "type": "pack",
+      "weight": 3,
+      "range": [
+        75,
+        77
+      ],
+      "drawn": false,
+      "text": "Camisa de ortigas",
+      "img": "systems/cyphersystem/icons/items/artifact.svg",
+      "documentCollection": "drsc-es-compendio-foundry.artifacts-fairy-tale",
+      "documentId": "TqILfxafMtfb8jho",
+      "_id": "KBB3DUeXZpDO7skh",
+      "flags": {},
+      "_key": "!tables.results!rE7quqfGeVxHOAma.KBB3DUeXZpDO7skh"
+    },
+    {
+      "type": "pack",
+      "weight": 2,
+      "range": [
+        78,
+        79
+      ],
+      "drawn": false,
+      "text": "Capa de Invisibilidad de soldado",
+      "img": "systems/cyphersystem/icons/items/artifact.svg",
+      "documentCollection": "drsc-es-compendio-foundry.artifacts-fairy-tale",
+      "documentId": "P0K9HkGjWB3ZCMrN",
+      "_id": "vR6MvN6r8vjGNtYg",
+      "flags": {},
+      "_key": "!tables.results!rE7quqfGeVxHOAma.vR6MvN6r8vjGNtYg"
+    },
+    {
+      "type": "pack",
+      "weight": 3,
+      "range": [
+        80,
+        82
+      ],
+      "drawn": false,
+      "text": "Violín conmovedor",
+      "img": "systems/cyphersystem/icons/items/artifact.svg",
+      "documentCollection": "drsc-es-compendio-foundry.artifacts-fairy-tale",
+      "documentId": "UZA1PRnDRodhvzLV",
+      "_id": "vbXfYXwUIqpJKBzH",
+      "flags": {},
+      "_key": "!tables.results!rE7quqfGeVxHOAma.vbXfYXwUIqpJKBzH"
+    },
+    {
+      "type": "pack",
+      "weight": 2,
+      "range": [
+        83,
+        84
+      ],
+      "drawn": false,
+      "text": "Soldadito de plomo tenaz",
+      "img": "systems/cyphersystem/icons/items/artifact.svg",
+      "documentCollection": "drsc-es-compendio-foundry.artifacts-fairy-tale",
+      "documentId": "2QZv5SQz2SldQEmz",
+      "_id": "8HvKo6XbNQDPa2fo",
+      "flags": {},
+      "_key": "!tables.results!rE7quqfGeVxHOAma.8HvKo6XbNQDPa2fo"
+    },
+    {
+      "type": "pack",
+      "weight": 3,
+      "range": [
+        85,
+        87
+      ],
+      "drawn": false,
+      "text": "Canoa de piedra",
+      "img": "systems/cyphersystem/icons/items/artifact.svg",
+      "documentCollection": "drsc-es-compendio-foundry.artifacts-fairy-tale",
+      "documentId": "GRED3fIiELUeMaA5",
+      "_id": "IWBvkBXe7z4JTFW8",
+      "flags": {},
+      "_key": "!tables.results!rE7quqfGeVxHOAma.IWBvkBXe7z4JTFW8"
+    },
+    {
+      "type": "pack",
+      "weight": 3,
+      "range": [
+        88,
+        90
+      ],
+      "drawn": false,
+      "text": "Cuchillo de cuentos",
+      "img": "systems/cyphersystem/icons/items/artifact.svg",
+      "documentCollection": "drsc-es-compendio-foundry.artifacts-fairy-tale",
+      "documentId": "E99ChSmc3Xyq67z6",
+      "_id": "dnLcAQxeRwuxji5I",
+      "flags": {},
+      "_key": "!tables.results!rE7quqfGeVxHOAma.dnLcAQxeRwuxji5I"
+    },
+    {
+      "type": "pack",
+      "weight": 3,
+      "range": [
+        91,
+        93
+      ],
+      "drawn": false,
+      "text": "Mesa servida",
+      "img": "systems/cyphersystem/icons/items/artifact.svg",
+      "documentCollection": "drsc-es-compendio-foundry.artifacts-fairy-tale",
+      "documentId": "xADmbThIKodd6GzO",
+      "_id": "UXlViRZkwuzvNTmb",
+      "flags": {},
+      "_key": "!tables.results!rE7quqfGeVxHOAma.UXlViRZkwuzvNTmb"
+    },
+    {
+      "type": "pack",
+      "weight": 3,
+      "range": [
+        94,
+        96
+      ],
+      "drawn": false,
+      "text": "Yesquero",
+      "img": "systems/cyphersystem/icons/items/artifact.svg",
+      "documentCollection": "drsc-es-compendio-foundry.artifacts-fairy-tale",
+      "documentId": "YOpZJo4tyeYQZh7Z",
+      "_id": "bgh8LnBDtvvzkhUS",
+      "flags": {},
+      "_key": "!tables.results!rE7quqfGeVxHOAma.bgh8LnBDtvvzkhUS"
+    },
+    {
+      "type": "pack",
+      "weight": 2,
+      "range": [
+        97,
+        98
+      ],
+      "drawn": false,
+      "text": "Paraguas de Tweedledee",
+      "img": "systems/cyphersystem/icons/items/artifact.svg",
+      "documentCollection": "drsc-es-compendio-foundry.artifacts-fairy-tale",
+      "documentId": "NcziqYofCBfF0cw7",
+      "_id": "nuWkVCrPGbTvAvV2",
+      "flags": {},
+      "_key": "!tables.results!rE7quqfGeVxHOAma.nuWkVCrPGbTvAvV2"
+    },
+    {
+      "type": "pack",
+      "weight": 2,
+      "range": [
+        99,
+        100
+      ],
+      "drawn": false,
+      "text": "Jarra sañosa",
+      "img": "systems/cyphersystem/icons/items/artifact.svg",
+      "documentCollection": "drsc-es-compendio-foundry.artifacts-fairy-tale",
+      "documentId": "9SKXq2N1JClJPV6n",
+      "_id": "6PiC2IQrA8RcDdsm",
+      "flags": {},
+      "_key": "!tables.results!rE7quqfGeVxHOAma.6PiC2IQrA8RcDdsm"
+    }
+  ],
+  "formula": "1d100",
+  "replacement": true,
+  "displayRoll": true,
+  "ownership": {
+    "default": 0,
+    "yThCrv1jSfPXOC2U": 3
+  },
+  "flags": {
+    "core": {
+      "sourceId": "RollTable.9U0rwioTV1ajEP8c"
+    }
+  },
+  "_stats": {
+    "systemId": "cyphersystem",
+    "systemVersion": "2.6.2",
+    "coreVersion": "12.328",
+    "createdTime": 1685302289997,
+    "modifiedTime": 1685560305775,
+    "lastModifiedBy": "7luxagQiisUFvSQn",
+    "compendiumSource": "RollTable.9U0rwioTV1ajEP8c",
+    "duplicateSource": null
+  },
+  "folder": "0RS7WhapO2MR1n3V",
+  "sort": 200000,
+  "_id": "rE7quqfGeVxHOAma",
+  "_key": "!tables!rE7quqfGeVxHOAma"
+}

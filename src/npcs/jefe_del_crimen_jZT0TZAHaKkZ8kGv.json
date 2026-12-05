@@ -1,0 +1,172 @@
+{
+  "_id": "jZT0TZAHaKkZ8kGv",
+  "name": "Jefe del crimen",
+  "type": "npc",
+  "img": "modules/drsc-es-compendio-foundry/img/tokens/humanoid_mundane.webp",
+  "items": [],
+  "effects": [],
+  "folder": null,
+  "sort": 1900000,
+  "flags": {},
+  "system": {
+    "version": 4,
+    "basic": {
+      "level": 3
+    },
+    "pools": {
+      "health": {
+        "value": 12,
+        "max": 12
+      }
+    },
+    "combat": {
+      "damage": 5,
+      "armor": 1
+    },
+    "description": "",
+    "notes": "<p>Un jefe del crimen no suele ser físicamente poderoso, sino que ejerce el poder mediante la mentira, el soborno y el control. Rara vez se encuentran solos, sino que dependen de guardias, matones y otras medidas para proporcionar seguridad física. Un jefe del crimen puede ser un noble de poca monta, un rey de la mafia o el capitán de un barco pirata que surca los mares o se desliza por las rutas espaciales.</p><p><strong>Motivación:</strong> Dinero y poder</p><p><strong>Salud:</strong> 12</p><p><strong>Daño que inflige:</strong> 5 puntos</p><p><strong>Armadura:</strong> 1</p><p><strong>Movimiento:</strong> Corto</p><p><strong>Ajustes:</strong> Nivel 7 para engaño, persuasión, intimidación y tareas relacionadas con la interacción amistosa</p><p><strong>Combate:</strong> Los guardias, matones y otros seguidores infligen 1 punto de daño adicional cuando el jefe del crimen puede verlos y darles órdenes. Si es posible, los jefes del crimen luchan montados o en un vehículo, dirigiendo a sus seguidores desde la retaguardia de cualquier conflicto, concentrándose primero en dar órdenes.</p><p><strong>Interacción:</strong> Los jefes del crimen están comprometidos con sus planes, sean cuales sean. La mayoría de los jefes dependen de un lugarteniente o matón de confianza para interactuar con la gente en su lugar.</p><p><strong>Uso:</strong> Un jefe del crimen y sus seguidores ejecutan un atraco en un lugar seguro y toman rehenes cuando las cosas se tuercen. Alguien debe entrar y hablar con el jefe del crimen para calmar la situación.</p><p><strong>Botín:</strong> Un jefe del crimen tiene una moneda equivalente a un objeto muy caro, además de armas, armaduras medias y equipo diverso.</p><blockquote><p><strong>Intromisión del DJ:</strong> El jefe del crimen utiliza un ingenioso truco o Cypher para bloquear todos los ataques entrantes en una determinada ronda de combate.</p></blockquote>",
+    "settings": {
+      "general": {
+        "initiativeBonus": 0,
+        "hideArchive": false
+      },
+      "equipment": {
+        "ammo": {
+          "active": false
+        },
+        "attacks": {
+          "active": false
+        },
+        "armor": {
+          "active": false
+        },
+        "cyphers": {
+          "active": false,
+          "label": ""
+        },
+        "artifacts": {
+          "active": false,
+          "label": ""
+        },
+        "oddities": {
+          "active": false,
+          "label": ""
+        },
+        "materials": {
+          "active": false,
+          "label": ""
+        }
+      },
+      "skills": {},
+      "abilities": {}
+    },
+    "teen": {
+      "pools": {},
+      "basic": {},
+      "settings": {}
+    }
+  },
+  "ownership": {
+    "default": 0,
+    "N1n5f3sdQOJFmoJe": 3
+  },
+  "prototypeToken": {
+    "name": "Jefe del crimen",
+    "displayName": 50,
+    "actorLink": false,
+    "width": 1,
+    "height": 1,
+    "lockRotation": false,
+    "rotation": 0,
+    "alpha": 1,
+    "light": {
+      "alpha": 0.5,
+      "angle": 360,
+      "bright": 0,
+      "coloration": 1,
+      "dim": 0,
+      "luminosity": 0.5,
+      "saturation": 0,
+      "contrast": 0,
+      "shadows": 0,
+      "animation": {
+        "speed": 5,
+        "intensity": 5,
+        "reverse": false,
+        "type": null
+      },
+      "darkness": {
+        "min": 0,
+        "max": 1
+      },
+      "attenuation": 0.5,
+      "color": null,
+      "negative": false,
+      "priority": 0
+    },
+    "disposition": -1,
+    "displayBars": 40,
+    "bar1": {
+      "attribute": "pools.health"
+    },
+    "bar2": {
+      "attribute": "basic.level"
+    },
+    "flags": {},
+    "randomImg": false,
+    "texture": {
+      "src": "modules/drsc-es-compendio-foundry/img/tokens/humanoid_mundane.webp",
+      "scaleX": 1,
+      "scaleY": 1,
+      "offsetX": 0,
+      "offsetY": 0,
+      "rotation": 0,
+      "tint": "#ffffff",
+      "anchorX": 0.5,
+      "anchorY": 0.5,
+      "fit": "contain",
+      "alphaThreshold": 0.75
+    },
+    "sight": {
+      "angle": 360,
+      "enabled": false,
+      "range": 0,
+      "brightness": 1,
+      "visionMode": "basic",
+      "color": null,
+      "attenuation": 0.1,
+      "saturation": 0,
+      "contrast": 0
+    },
+    "detectionModes": [],
+    "appendNumber": false,
+    "prependAdjective": false,
+    "hexagonalShape": 0,
+    "occludable": {
+      "radius": 0
+    },
+    "ring": {
+      "enabled": false,
+      "colors": {
+        "ring": null,
+        "background": null
+      },
+      "effects": 1,
+      "subject": {
+        "scale": 1,
+        "texture": null
+      }
+    }
+  },
+  "_stats": {
+    "systemId": "cyphersystem",
+    "systemVersion": "2.11.1",
+    "coreVersion": "12.331",
+    "createdTime": null,
+    "modifiedTime": 1744894544769,
+    "lastModifiedBy": "8a7UeBuE2Te4Qbf0",
+    "compendiumSource": null,
+    "duplicateSource": null
+  },
+  "_key": "!actors!jZT0TZAHaKkZ8kGv"
+}

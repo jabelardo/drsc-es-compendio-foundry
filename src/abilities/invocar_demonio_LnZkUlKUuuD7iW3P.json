@@ -1,0 +1,63 @@
+{
+  "_id": "LnZkUlKUuuD7iW3P",
+  "name": "Invocar demonio",
+  "type": "ability",
+  "img": "systems/cyphersystem/icons/items/ability.svg",
+  "effects": [],
+  "folder": null,
+  "sort": 0,
+  "flags": {
+    "core": {
+      "sourceId": "Compendium.drsc-es-compendio-foundry.abilities.LnZkUlKUuuD7iW3P"
+    }
+  },
+  "system": {
+    "version": 2,
+    "description": "<p>Un demonio aparece dentro del alcance inmediato. Si has aplicado un nivel de Esfuerzo como parte de la invocación, el demonio se somete a tus instrucciones; de lo contrario, actúa según su naturaleza. En cualquier caso, el demonio persiste hasta un minuto antes de desvanecerse -esperas-. Acción para iniciar.</p><h5>Demonio</h5><ul><li><p><strong>Salud:</strong> 25</p></li><li><p><strong>Movimiento:</strong> Corto; puede volar una distancia inmediata mientras está en forma inmaterial</p></li><li><p><strong>Ajustes:</strong> Nivel 7 para sigilo en forma inmaterial; nivel 6 para engaño</p></li><li><p><strong>Combate:</strong></p><ul><li><em>Forma inmaterial.</em> El demonio puede atravesar objetos sólidos (de hasta nivel 4). Los ataques mundanos solo le infligen 1 punto de daño, pero los ataques mágicos, de energía y psíquicos le infligen el daño normal.</li><li><em>Toque inmaterial.</em> 5 puntos de daño, y el objetivo debe tener éxito en una tirada de Defensa por Intelecto o quedar poseído. Mientras posee a un huésped, el demonio es inmune a la mayoría de los ataques y solo puede controlar a su huésped o abandonarlo.</li><li><em>Posesión.</em> Tras una ronda (y cada dos rondas a partir de entonces), el huésped debe hacer una tirada de Defensa por Intelecto. Si tiene éxito, el huésped pierde su acción. Si falla, el demonio controla las acciones del huésped. Cada día, el huésped puede hacer una tirada de Defensa por Intelecto para expulsar al demonio. Después de siete días, estos intentos se ven obstaculizados un grado adicional cada día.</li><li><em>Expulsión.</em> Cada día, el huésped puede hacer una tirada de Defensa por Intelecto para expulsar al demonio. Después de siete días, estos intentos se ven obstaculizados un grado adicional cada día. Se pueden usar exorcismos, rituales u otros métodos para expulsar a un demonio. Matar al huésped también lo expulsa. Los demonios expulsados suelen quedarse sin poder… durante un tiempo.</li></ul></li></ul>",
+    "archived": false,
+    "favorite": false,
+    "settings": {
+      "rollButton": {
+        "pool": "Pool",
+        "skill": "Practiced",
+        "assets": 0,
+        "effort1": 0,
+        "effort2": 0,
+        "effort3": 0,
+        "stepModifier": "eased",
+        "additionalSteps": 0,
+        "additionalCost": 0,
+        "damage": 0,
+        "damagePerLOE": 3,
+        "teen": "",
+        "bonus": 0,
+        "macroUuid": "",
+        "macroExecuteAsGM": false
+      },
+      "general": {
+        "sorting": "Ability",
+        "spellTier": "low",
+        "unmaskedForm": "Mask"
+      }
+    },
+    "basic": {
+      "cost": "7+",
+      "pool": "Intellect"
+    }
+  },
+  "ownership": {
+    "default": 0,
+    "k2TkElLx959B0lm5": 3
+  },
+  "_stats": {
+    "systemId": "cyphersystem",
+    "systemVersion": "2.0.0-a1",
+    "coreVersion": "12.328",
+    "createdTime": null,
+    "modifiedTime": 1664959724969,
+    "lastModifiedBy": "rLeavHPrdkq6xjNt",
+    "compendiumSource": "Compendium.drsc-es-compendio-foundry.abilities.LnZkUlKUuuD7iW3P",
+    "duplicateSource": null
+  },
+  "_key": "!items!LnZkUlKUuuD7iW3P"
+}

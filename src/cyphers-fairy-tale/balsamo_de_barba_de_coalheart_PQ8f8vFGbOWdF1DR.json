@@ -1,0 +1,44 @@
+{
+  "name": "Bálsamo de barba de Coalheart",
+  "type": "cypher",
+  "img": "systems/cyphersystem/icons/items/cypher.svg",
+  "system": {
+    "version": 2,
+    "description": "<p><strong>Nivel:</strong> 1d6</p><p><strong>Aspecto:</strong> Tarro de bálsamo</p><p><strong>Efecto:</strong> Cuando se frota en la cara, el bálsamo se convierte en una larga barba dorada en unos diez minutos. Cuando el usuario se tira de la barba, ésta le señala la dirección de un valioso tesoro, cuya ubicación desconocía hasta entonces. Si alguien corta la barba antes de encontrar el tesoro, pierde su poder. Una vez encontrado el tesoro, la barba permanece. Pero una vez afeitada o cortada, no vuelve a crecer.</p><blockquote><p>Muchos enanos tienen barbas con poderes mágicos. Es posible encontrar otros Cyphers de barbas en el mundo.</p></blockquote>",
+    "archived": false,
+    "favorite": false,
+    "basic": {
+      "level": "1d6",
+      "type": [
+        2,
+        1
+      ],
+      "identified": true
+    },
+    "settings": {
+      "general": {
+        "nameUnidentified": ""
+      }
+    }
+  },
+  "effects": [],
+  "flags": {},
+  "_stats": {
+    "systemId": "cyphersystem",
+    "systemVersion": "3.0.0",
+    "coreVersion": "12.330",
+    "createdTime": 1685276486588,
+    "modifiedTime": 1723474150993,
+    "lastModifiedBy": "8a7UeBuE2Te4Qbf0",
+    "compendiumSource": null,
+    "duplicateSource": null
+  },
+  "_id": "PQ8f8vFGbOWdF1DR",
+  "folder": null,
+  "sort": 0,
+  "ownership": {
+    "default": 0,
+    "yThCrv1jSfPXOC2U": 3
+  },
+  "_key": "!items!PQ8f8vFGbOWdF1DR"
+}

@@ -1,0 +1,349 @@
+{
+  "name": "Medicamento con receta",
+  "img": "icons/svg/d20-grey.svg",
+  "description": "<p>Cura o trata los síntomas de una enfermedad o dolencia adecuada, si se encuentra suficiente medicamento.</p>",
+  "results": [
+    {
+      "type": "pack",
+      "documentCollection": "drsc-es-compendio-foundry.equipment-post-apocalyptic",
+      "weight": 1,
+      "range": [
+        1,
+        1
+      ],
+      "drawn": false,
+      "text": "Medicamento con receta para los coágulos",
+      "documentId": "NsTonhwkL5C7tKJY",
+      "img": "systems/cyphersystem/icons/items/equipment.svg",
+      "_id": "6mljPhivAm4mYiPj",
+      "flags": {},
+      "_key": "!tables.results!4pjJrht1UpEyK62x.6mljPhivAm4mYiPj"
+    },
+    {
+      "type": "pack",
+      "documentCollection": "drsc-es-compendio-foundry.equipment-post-apocalyptic",
+      "weight": 1,
+      "range": [
+        2,
+        2
+      ],
+      "drawn": false,
+      "text": "Medicamento con receta para el hipotiroidismo",
+      "documentId": "rbZkou93aT7Yamum",
+      "img": "systems/cyphersystem/icons/items/equipment.svg",
+      "_id": "nvqxi15Qqcf9iO0T",
+      "flags": {},
+      "_key": "!tables.results!4pjJrht1UpEyK62x.nvqxi15Qqcf9iO0T"
+    },
+    {
+      "type": "pack",
+      "documentCollection": "drsc-es-compendio-foundry.equipment-post-apocalyptic",
+      "weight": 1,
+      "range": [
+        3,
+        3
+      ],
+      "drawn": false,
+      "text": "Medicamento con receta para la diabetes",
+      "documentId": "ghHZrHvk6gPN2l6o",
+      "img": "systems/cyphersystem/icons/items/equipment.svg",
+      "_id": "cRqenPXrSW9QXt8I",
+      "flags": {},
+      "_key": "!tables.results!4pjJrht1UpEyK62x.cRqenPXrSW9QXt8I"
+    },
+    {
+      "type": "pack",
+      "documentCollection": "drsc-es-compendio-foundry.equipment-post-apocalyptic",
+      "weight": 1,
+      "range": [
+        4,
+        4
+      ],
+      "drawn": false,
+      "text": "Medicamento con receta para la hipertensión",
+      "documentId": "M1EBikrBuPGnZqxA",
+      "img": "systems/cyphersystem/icons/items/equipment.svg",
+      "_id": "dZW0h2XjTnCB453M",
+      "flags": {},
+      "_key": "!tables.results!4pjJrht1UpEyK62x.dZW0h2XjTnCB453M"
+    },
+    {
+      "type": "pack",
+      "documentCollection": "drsc-es-compendio-foundry.equipment-post-apocalyptic",
+      "weight": 1,
+      "range": [
+        5,
+        5
+      ],
+      "drawn": false,
+      "text": "Medicamento con receta para la depresión y la ansiedad",
+      "documentId": "HsYilB7OJHsnDAJX",
+      "img": "systems/cyphersystem/icons/items/equipment.svg",
+      "_id": "wXxHw9yfbiNuSe8h",
+      "flags": {},
+      "_key": "!tables.results!4pjJrht1UpEyK62x.wXxHw9yfbiNuSe8h"
+    },
+    {
+      "type": "pack",
+      "documentCollection": "drsc-es-compendio-foundry.equipment-post-apocalyptic",
+      "weight": 1,
+      "range": [
+        6,
+        6
+      ],
+      "drawn": false,
+      "text": "Medicamento con receta para las afecciones del corazón y las arterias",
+      "documentId": "z7XIMBK02YyyrYl0",
+      "img": "systems/cyphersystem/icons/items/equipment.svg",
+      "_id": "hGt0fcxGAgpFO9gg",
+      "flags": {},
+      "_key": "!tables.results!4pjJrht1UpEyK62x.hGt0fcxGAgpFO9gg"
+    },
+    {
+      "type": "pack",
+      "documentCollection": "drsc-es-compendio-foundry.equipment-post-apocalyptic",
+      "weight": 1,
+      "range": [
+        7,
+        7
+      ],
+      "drawn": false,
+      "text": "Medicamento con receta para el colesterol alto",
+      "documentId": "P7GFM9LTQJ9HqZbp",
+      "img": "systems/cyphersystem/icons/items/equipment.svg",
+      "_id": "LixUdjSR7scRyC6a",
+      "flags": {},
+      "_key": "!tables.results!4pjJrht1UpEyK62x.LixUdjSR7scRyC6a"
+    },
+    {
+      "type": "pack",
+      "documentCollection": "drsc-es-compendio-foundry.equipment-post-apocalyptic",
+      "weight": 1,
+      "range": [
+        8,
+        8
+      ],
+      "drawn": false,
+      "text": "Medicamento con receta para la infección bacteriana",
+      "documentId": "ndwohy1jYSJNLeDI",
+      "img": "systems/cyphersystem/icons/items/equipment.svg",
+      "_id": "QYgJdAnSITgD0uVU",
+      "flags": {},
+      "_key": "!tables.results!4pjJrht1UpEyK62x.QYgJdAnSITgD0uVU"
+    },
+    {
+      "type": "pack",
+      "documentCollection": "drsc-es-compendio-foundry.equipment-post-apocalyptic",
+      "weight": 1,
+      "range": [
+        9,
+        9
+      ],
+      "drawn": false,
+      "text": "Medicamento con receta para los problemas pulmonares",
+      "documentId": "x07oJpUAMXG3HOeP",
+      "img": "systems/cyphersystem/icons/items/equipment.svg",
+      "_id": "VOVJLou87lJHMSIb",
+      "flags": {},
+      "_key": "!tables.results!4pjJrht1UpEyK62x.VOVJLou87lJHMSIb"
+    },
+    {
+      "type": "pack",
+      "documentCollection": "drsc-es-compendio-foundry.equipment-post-apocalyptic",
+      "weight": 1,
+      "range": [
+        10,
+        10
+      ],
+      "drawn": false,
+      "text": "Medicamento con receta para las convulsiones y la epilepsia",
+      "documentId": "9TTQuqiftAlsthCo",
+      "img": "systems/cyphersystem/icons/items/equipment.svg",
+      "_id": "yFKffBHrG40dgC90",
+      "flags": {},
+      "_key": "!tables.results!4pjJrht1UpEyK62x.yFKffBHrG40dgC90"
+    },
+    {
+      "type": "pack",
+      "documentCollection": "drsc-es-compendio-foundry.equipment-post-apocalyptic",
+      "weight": 1,
+      "range": [
+        11,
+        11
+      ],
+      "drawn": false,
+      "text": "Medicamento con receta para el asma",
+      "documentId": "lTVKsgFIafJDatcf",
+      "img": "systems/cyphersystem/icons/items/equipment.svg",
+      "_id": "OH4Y451oOVw8IUEn",
+      "flags": {},
+      "_key": "!tables.results!4pjJrht1UpEyK62x.OH4Y451oOVw8IUEn"
+    },
+    {
+      "type": "pack",
+      "documentCollection": "drsc-es-compendio-foundry.equipment-post-apocalyptic",
+      "weight": 1,
+      "range": [
+        12,
+        12
+      ],
+      "drawn": false,
+      "text": "Medicamento con receta para la artritis",
+      "documentId": "MhcurzYWTr84B6sc",
+      "img": "systems/cyphersystem/icons/items/equipment.svg",
+      "_id": "kOJ3j8N5B8T8LUnO",
+      "flags": {},
+      "_key": "!tables.results!4pjJrht1UpEyK62x.kOJ3j8N5B8T8LUnO"
+    },
+    {
+      "type": "pack",
+      "documentCollection": "drsc-es-compendio-foundry.equipment-post-apocalyptic",
+      "weight": 1,
+      "range": [
+        13,
+        13
+      ],
+      "drawn": false,
+      "text": "Medicamento con receta para las enfermedades nerviosas degenerativas",
+      "documentId": "dUQXAvbkKzwzNVCr",
+      "img": "systems/cyphersystem/icons/items/equipment.svg",
+      "_id": "d7XtyyMBf6vejOpl",
+      "flags": {},
+      "_key": "!tables.results!4pjJrht1UpEyK62x.d7XtyyMBf6vejOpl"
+    },
+    {
+      "type": "pack",
+      "documentCollection": "drsc-es-compendio-foundry.equipment-post-apocalyptic",
+      "weight": 1,
+      "range": [
+        14,
+        14
+      ],
+      "drawn": false,
+      "text": "Medicamento con receta para el cáncer",
+      "documentId": "NkFyml2oVZNRtr90",
+      "img": "systems/cyphersystem/icons/items/equipment.svg",
+      "_id": "28EOuR3pXrVWifXQ",
+      "flags": {},
+      "_key": "!tables.results!4pjJrht1UpEyK62x.28EOuR3pXrVWifXQ"
+    },
+    {
+      "type": "pack",
+      "documentCollection": "drsc-es-compendio-foundry.equipment-post-apocalyptic",
+      "weight": 1,
+      "range": [
+        15,
+        15
+      ],
+      "drawn": false,
+      "text": "Medicamento con receta para la anticoncepción y la interrupción del embarazo",
+      "documentId": "fWafeHK8rsPsCHNv",
+      "img": "systems/cyphersystem/icons/items/equipment.svg",
+      "_id": "iU7R84ju6edBuhf1",
+      "flags": {},
+      "_key": "!tables.results!4pjJrht1UpEyK62x.iU7R84ju6edBuhf1"
+    },
+    {
+      "type": "pack",
+      "documentCollection": "drsc-es-compendio-foundry.equipment-post-apocalyptic",
+      "weight": 1,
+      "range": [
+        16,
+        16
+      ],
+      "drawn": false,
+      "text": "Medicamento con receta para la disforia de género",
+      "documentId": "Fi8uwSZiMKAvuljS",
+      "img": "systems/cyphersystem/icons/items/equipment.svg",
+      "_id": "z7T1TS80flaNifYW",
+      "flags": {},
+      "_key": "!tables.results!4pjJrht1UpEyK62x.z7T1TS80flaNifYW"
+    },
+    {
+      "type": "pack",
+      "documentCollection": "drsc-es-compendio-foundry.equipment-post-apocalyptic",
+      "weight": 1,
+      "range": [
+        17,
+        17
+      ],
+      "drawn": false,
+      "text": "Medicamento con receta para la próstata agrandada",
+      "documentId": "pWz9GLtL38L40zDm",
+      "img": "systems/cyphersystem/icons/items/equipment.svg",
+      "_id": "PySH9E2KinAoNPAG",
+      "flags": {},
+      "_key": "!tables.results!4pjJrht1UpEyK62x.PySH9E2KinAoNPAG"
+    },
+    {
+      "type": "pack",
+      "documentCollection": "drsc-es-compendio-foundry.equipment-post-apocalyptic",
+      "weight": 1,
+      "range": [
+        18,
+        18
+      ],
+      "drawn": false,
+      "text": "Medicamento con receta para las úlceras",
+      "documentId": "PNgkfcnEUyDEtHwD",
+      "img": "systems/cyphersystem/icons/items/equipment.svg",
+      "_id": "AWnsAgl4gv7g4zkj",
+      "flags": {},
+      "_key": "!tables.results!4pjJrht1UpEyK62x.AWnsAgl4gv7g4zkj"
+    },
+    {
+      "type": "pack",
+      "documentCollection": "drsc-es-compendio-foundry.equipment-post-apocalyptic",
+      "weight": 1,
+      "range": [
+        19,
+        19
+      ],
+      "drawn": false,
+      "text": "Medicamento con receta para el reflujo ácido",
+      "documentId": "zK5WD2hhbxwpBv33",
+      "img": "systems/cyphersystem/icons/items/equipment.svg",
+      "_id": "x7MuqoWvocGxD32z",
+      "flags": {},
+      "_key": "!tables.results!4pjJrht1UpEyK62x.x7MuqoWvocGxD32z"
+    },
+    {
+      "type": "pack",
+      "documentCollection": "drsc-es-compendio-foundry.equipment-post-apocalyptic",
+      "weight": 1,
+      "range": [
+        20,
+        20
+      ],
+      "drawn": false,
+      "text": "Medicamento con receta para la enfermedad por radiación",
+      "documentId": "3HdaYJOP6MKd3ScH",
+      "img": "systems/cyphersystem/icons/items/equipment.svg",
+      "_id": "awlifxFOJryHDiFg",
+      "flags": {},
+      "_key": "!tables.results!4pjJrht1UpEyK62x.awlifxFOJryHDiFg"
+    }
+  ],
+  "replacement": true,
+  "displayRoll": true,
+  "folder": "the69YD0njIOc7cm",
+  "ownership": {
+    "default": 0,
+    "8a7UeBuE2Te4Qbf0": 3
+  },
+  "flags": {},
+  "_stats": {
+    "compendiumSource": null,
+    "duplicateSource": null,
+    "coreVersion": "12.330",
+    "systemId": "cyphersystem",
+    "systemVersion": "3.0.0",
+    "createdTime": 1723562988726,
+    "modifiedTime": 1723565249268,
+    "lastModifiedBy": "8a7UeBuE2Te4Qbf0"
+  },
+  "formula": "1d20",
+  "_id": "4pjJrht1UpEyK62x",
+  "sort": 1000000,
+  "_key": "!tables!4pjJrht1UpEyK62x"
+}

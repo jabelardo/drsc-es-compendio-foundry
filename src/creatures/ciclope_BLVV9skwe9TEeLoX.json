@@ -1,0 +1,169 @@
+{
+  "name": "Cíclope",
+  "type": "npc",
+  "img": "modules/drsc-es-compendio-foundry/img/tokens/giant.webp",
+  "system": {
+    "version": 4,
+    "basic": {
+      "level": 7
+    },
+    "pools": {
+      "health": {
+        "value": 32,
+        "max": 32
+      }
+    },
+    "combat": {
+      "damage": 8,
+      "armor": 1
+    },
+    "description": "",
+    "notes": "<p>Los cíclopes se asemejan a enormes humanos que miden entre 15 y 18 m [50 y 60 pies] de altura y pesan unos 4.500 kg [10.000 libras]. Todo en estos gigantes es exagerado, desde los rasgos gruesos de sus rostros hasta sus manos sobredimensionadas y sus cuerpos abultados y corpulentos. Se visten con pieles de animales, retazos de tela o lonas robadas durante sus viajes. El rasgo más distintivo de un cíclope es su único ojo, situado en el centro de la frente. Los cíclopes viven en los límites de las zonas civilizadas o en islas remotas. A pesar de su poder y estatura, no son especialmente valientes, y la mayoría tiene la vaga idea de que los enclenques humanos tienen ventaja si los superan en número.</p><p><strong>Motivación:</strong> Alimentación (carne)</p><p><strong>Entorno:</strong> Casi cualquier lugar</p><p><strong>Salud:</strong> 32</p><p><strong>Daño que inflige:</strong> 8 puntos</p><p><strong>Armadura:</strong> 1</p><p><strong>Movimiento:</strong> Corto</p><p><strong>Ajustes:</strong> Nivel 5 para atacar objetivos dentro del alcance inmediato debido a su escasa visión; nivel 5 para Defensa por Velocidad debido a su tamaño; nivel 4 para Defensa por Intelecto</p><p><strong>Combate:</strong> Un cíclope siempre puede recurrir al uso de sus puños en melé, golpeando a sus oponentes con nudillos del tamaño de grandes cerdos. Sin embargo, la mayoría de los cíclopes llevan un tronco de árbol y lo utilizan para barrer a los enemigos de su camino. Debido a su enorme altura, un cíclope puede atacar melé a criaturas que se encuentren a una corta distancia.</p><p>Los cíclopes pueden levantar rocas del suelo y lanzarlas contra objetivos a largo alcance. Una roca lanzada inflige 8 puntos de daño a todos los objetivos dentro de un área inmediata.</p><p>Matar a un cíclope puede ser peligroso. Cuando muere, cae alejándose del atacante que le asestó el golpe mortal. Cualquier criatura que se encuentre bajo él al caer debe realizar una tirada de Defensa por Velocidad con éxito o quedar inmovilizada bajo su cadáver y recibir 7 puntos de daño. Escapar de un cíclope muerto requiere una tirada de Vigor con éxito.</p><p><strong>Interacción:</strong> Los cíclopes conocen el lenguaje de las tierras en las que habitan, pero son notoriamente poco brillantes y fáciles de engañar. Un cíclope piensa ante todo en su barriga y no presta mucha atención a lo que se mete en la boca.</p><p><strong>Uso:</strong> Un cíclope ha estado arrasando el campo, y los guerreros enviados para enfrentarse a él han sido derrotados. Los PJs que investigan se enteran de que el cíclope ha sido víctima de un robo y está intentando encontrar el objeto robado.</p><p><strong>Botín:</strong> La mayoría de los cíclopes llevan sacos llenos de cosas que les parecen interesantes o que piensan comerse. Aparte de la basura, un saco típico contiene 1d100 monedas del reino y un par de Cyphers.</p><blockquote><p><strong>Intromisión del DJ:</strong> El cíclope golpea a un personaje con tanta fuerza que éste vuela una corta distancia y cae tendido. Un personaje impactado por el puño del cíclope es agarrado y metido en el saco por la criatura.</p></blockquote>",
+    "settings": {
+      "general": {
+        "initiativeBonus": 0,
+        "hideArchive": false
+      },
+      "equipment": {
+        "ammo": {
+          "active": false
+        },
+        "attacks": {
+          "active": false
+        },
+        "armor": {
+          "active": false
+        },
+        "cyphers": {
+          "active": false,
+          "label": ""
+        },
+        "artifacts": {
+          "active": false,
+          "label": ""
+        },
+        "oddities": {
+          "active": false,
+          "label": ""
+        },
+        "materials": {
+          "active": false,
+          "label": ""
+        }
+      }
+    }
+  },
+  "prototypeToken": {
+    "name": "Cíclope",
+    "displayName": 50,
+    "actorLink": false,
+    "texture": {
+      "src": "modules/drsc-es-compendio-foundry/img/tokens/giant.webp",
+      "scaleX": 1,
+      "scaleY": 1,
+      "offsetX": 0,
+      "offsetY": 0,
+      "rotation": 0,
+      "tint": "#ffffff",
+      "anchorX": 0.5,
+      "anchorY": 0.5,
+      "fit": "contain",
+      "alphaThreshold": 0.75
+    },
+    "width": 1,
+    "height": 1,
+    "lockRotation": false,
+    "rotation": 0,
+    "alpha": 1,
+    "disposition": -1,
+    "displayBars": 20,
+    "bar1": {
+      "attribute": "pools.health"
+    },
+    "bar2": {
+      "attribute": "basic.level"
+    },
+    "light": {
+      "alpha": 0.5,
+      "angle": 360,
+      "bright": 0,
+      "color": null,
+      "coloration": 1,
+      "dim": 0,
+      "attenuation": 0.5,
+      "luminosity": 0.5,
+      "saturation": 0,
+      "contrast": 0,
+      "shadows": 0,
+      "animation": {
+        "type": null,
+        "speed": 5,
+        "intensity": 5,
+        "reverse": false
+      },
+      "darkness": {
+        "min": 0,
+        "max": 1
+      },
+      "negative": false,
+      "priority": 0
+    },
+    "sight": {
+      "enabled": false,
+      "range": 0,
+      "angle": 360,
+      "visionMode": "basic",
+      "color": null,
+      "attenuation": 0.1,
+      "brightness": 0,
+      "saturation": 0,
+      "contrast": 0
+    },
+    "detectionModes": [],
+    "flags": {},
+    "randomImg": false,
+    "appendNumber": false,
+    "prependAdjective": false,
+    "hexagonalShape": 0,
+    "occludable": {
+      "radius": 0
+    },
+    "ring": {
+      "enabled": false,
+      "colors": {
+        "ring": null,
+        "background": null
+      },
+      "effects": 1,
+      "subject": {
+        "scale": 1,
+        "texture": null
+      }
+    }
+  },
+  "items": [],
+  "effects": [],
+  "ownership": {
+    "default": 0,
+    "yThCrv1jSfPXOC2U": 3
+  },
+  "flags": {
+    "core": {
+      "sourceId": "Actor.4q3tcfsVmVFqiRl3"
+    }
+  },
+  "_stats": {
+    "systemId": "cyphersystem",
+    "systemVersion": "2.11.1",
+    "coreVersion": "12.331",
+    "createdTime": 1676273512775,
+    "modifiedTime": 1744886764329,
+    "lastModifiedBy": "8a7UeBuE2Te4Qbf0",
+    "compendiumSource": "Actor.4q3tcfsVmVFqiRl3",
+    "duplicateSource": null
+  },
+  "folder": null,
+  "sort": 5500000,
+  "_id": "BLVV9skwe9TEeLoX",
+  "_key": "!actors!BLVV9skwe9TEeLoX"
+}

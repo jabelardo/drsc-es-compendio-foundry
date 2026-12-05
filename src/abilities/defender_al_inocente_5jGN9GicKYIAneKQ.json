@@ -1,0 +1,63 @@
+{
+  "_id": "5jGN9GicKYIAneKQ",
+  "name": "Defender al inocente",
+  "type": "ability",
+  "img": "systems/cyphersystem/icons/items/ability.svg",
+  "effects": [],
+  "folder": null,
+  "sort": 0,
+  "flags": {
+    "core": {
+      "sourceId": "Compendium.drsc-es-compendio-foundry.abilities.5jGN9GicKYIAneKQ"
+    }
+  },
+  "system": {
+    "version": 2,
+    "description": "<p>Por los próximos diez minutos, si alguien que has designado como inocente con la capacidad @UUID[Compendium.drsc-es-compendio-foundry.abilities.Item.tjxKTFdA8gqZDP90]{Designación} se pone a tu lado, esa criatura comparte cualquier beneficio defensivo que tengas que no sea de una armadura mundana. Esto incluye la Defensa por Velocidad de tu escudo, la Armadura ofrecida por un campo de fuerza, etc. Además, las tiradas de Defensa por Velocidad hechas por la criatura inocente ganan un recurso. Sólo puedes proteger a una criatura inocente a la vez. Acción para iniciar.</p>",
+    "archived": false,
+    "favorite": false,
+    "settings": {
+      "rollButton": {
+        "pool": "Pool",
+        "skill": "Practiced",
+        "assets": 0,
+        "effort1": 0,
+        "effort2": 0,
+        "effort3": 0,
+        "stepModifier": "eased",
+        "additionalSteps": 0,
+        "additionalCost": 0,
+        "damage": 0,
+        "damagePerLOE": 3,
+        "teen": "",
+        "bonus": 0,
+        "macroUuid": "",
+        "macroExecuteAsGM": false
+      },
+      "general": {
+        "sorting": "Ability",
+        "spellTier": "low",
+        "unmaskedForm": "Mask"
+      }
+    },
+    "basic": {
+      "cost": "2",
+      "pool": "Speed"
+    }
+  },
+  "ownership": {
+    "default": 0,
+    "k2TkElLx959B0lm5": 3
+  },
+  "_stats": {
+    "systemId": "cyphersystem",
+    "systemVersion": "2.0.0-a1",
+    "coreVersion": "12.328",
+    "createdTime": null,
+    "modifiedTime": 1664959716065,
+    "lastModifiedBy": "rLeavHPrdkq6xjNt",
+    "compendiumSource": "Compendium.drsc-es-compendio-foundry.abilities.5jGN9GicKYIAneKQ",
+    "duplicateSource": null
+  },
+  "_key": "!items!5jGN9GicKYIAneKQ"
+}

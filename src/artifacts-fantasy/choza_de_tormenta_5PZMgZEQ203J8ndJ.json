@@ -1,0 +1,60 @@
+{
+  "name": "Choza de tormenta",
+  "type": "artifact",
+  "img": "systems/cyphersystem/icons/items/artifact.svg",
+  "effects": [],
+  "flags": {
+    "core": {
+      "sourceId": "Compendium.drsc-es-compendio-foundry.artifacts-fantasy.bb0BdUSILkZzpDP8"
+    }
+  },
+  "system": {
+    "version": 2,
+    "description": "<p><strong>Nivel:</strong> 1d6 + 3</p><p><strong>Aspecto:</strong> Maqueta en miniatura de una sencilla choza de madera</p><p><strong>Efecto:</strong> Activar el artefacto lo transforma durante las siguientes rondas en una sencilla choza de madera de 3 m por 3 m [10 pies por 10 pies] con una delgada puerta. Todo lo que se encuentre dentro del área de la choza de tamaño normal está protegido de la mayoría de las inclemencias del tiempo durante una hora (o diez horas para artefactos de nivel 6 o superior). Salir o entrar en la choza antes de que termine la duración hace que se derrumbe inofensivamente sobre sí misma, a menos que el personaje tenga éxito en una tirada de Velocidad contra el nivel del artefacto. Si se derrumba antes de tiempo o se agota la duración, la choza se derrumba en palos, polvo y el modelo en miniatura, que puede cogerse y reutilizarse.</p><p><strong>Agotamiento:</strong> 1 en 1d100</p>",
+    "archived": false,
+    "favorite": false,
+    "basic": {
+      "level": "1d6+3",
+      "depletion": "1 en [[/r 1d100 # Depletion roll]]",
+      "identified": true
+    },
+    "settings": {
+      "general": {
+        "nameUnidentified": ""
+      }
+    },
+    "rollButton": {
+      "pool": "Pool",
+      "skill": "Practiced",
+      "assets": 0,
+      "effort1": 0,
+      "effort2": 0,
+      "effort3": 0,
+      "stepModifier": "eased",
+      "additionalSteps": 0,
+      "additionalCost": 0,
+      "damage": 0,
+      "damagePerLOE": 3,
+      "teen": "",
+      "bonus": 0
+    }
+  },
+  "_stats": {
+    "systemId": "cyphersystem",
+    "systemVersion": "2.3.0",
+    "coreVersion": "12.328",
+    "createdTime": 1676367597896,
+    "modifiedTime": 1676451419136,
+    "lastModifiedBy": "yThCrv1jSfPXOC2U",
+    "compendiumSource": "Compendium.drsc-es-compendio-foundry.artifacts-fantasy.bb0BdUSILkZzpDP8",
+    "duplicateSource": null
+  },
+  "folder": null,
+  "sort": 0,
+  "ownership": {
+    "default": 0,
+    "yThCrv1jSfPXOC2U": 3
+  },
+  "_id": "5PZMgZEQ203J8ndJ",
+  "_key": "!items!5PZMgZEQ203J8ndJ"
+}

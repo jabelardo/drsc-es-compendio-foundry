@@ -1,0 +1,63 @@
+{
+  "_id": "djqbPin4qsUauJmD",
+  "name": "Táctico de campo de batalla",
+  "type": "ability",
+  "img": "systems/cyphersystem/icons/items/ability.svg",
+  "effects": [],
+  "folder": null,
+  "sort": 0,
+  "flags": {
+    "core": {
+      "sourceId": "Compendium.drsc-es-compendio-foundry.abilities.djqbPin4qsUauJmD"
+    }
+  },
+  "system": {
+    "version": 2,
+    "description": "<p>Escudriñas tu entorno, obteniendo cualquier información que el DJ considere pertinente sobre el ataque, la defensa, las maniobras y los peligros del entorno en una corta distancia. Por ejemplo, puedes notar una pila de escombros sobre la que puedes pararte para obtener una ventaja en el combate melé, un rincón protegido para ayudar a protegerte de los ataques enemigos, una parte menos resbaladiza de un lago congelado, o un lugar donde el gas venenoso es más tenue que en otros lugares. Si tú (o alguien a quien se lo comuniques) te mueves a ese lugar, tú (o ellos) ganan un recurso en las tareas relacionadas con esa posición óptima (como las tiradas de ataque desde el terreno elevado, las tiradas de Defensa por Velocidad desde el rincón protegido, las tiradas de equilibrio en el lago helado o las tiradas de Defensa por Vigor contra la nube venenosa). En lugar de obtener una ubicación ventajosa, podrías obtener información sobre una ubicación desventajosa que podrías utilizar en contra de tus enemigos, como maniobrar para llevarlos a una esquina incómoda que dificulte sus ataques melé o un punto débil en el lago helado que se romperá si se paran sobre él. Puedes aplicar Esfuerzo para obtener información sobre una ubicación buena o mala adicional dentro del alcance (una ubicación por nivel de Esfuerzo), aumentar el alcance de esta capacidad (otra corta distancia por nivel de Esfuerzo), o ambas cosas. Capacitador.</p>",
+    "archived": false,
+    "favorite": false,
+    "settings": {
+      "rollButton": {
+        "pool": "Pool",
+        "skill": "Practiced",
+        "assets": 0,
+        "effort1": 0,
+        "effort2": 0,
+        "effort3": 0,
+        "stepModifier": "eased",
+        "additionalSteps": 0,
+        "additionalCost": 0,
+        "damage": 0,
+        "damagePerLOE": 3,
+        "teen": "",
+        "bonus": 0,
+        "macroUuid": "",
+        "macroExecuteAsGM": false
+      },
+      "general": {
+        "sorting": "Ability",
+        "spellTier": "low",
+        "unmaskedForm": "Mask"
+      }
+    },
+    "basic": {
+      "cost": "2+",
+      "pool": "Intellect"
+    }
+  },
+  "ownership": {
+    "default": 0,
+    "k2TkElLx959B0lm5": 3
+  },
+  "_stats": {
+    "systemId": "cyphersystem",
+    "systemVersion": "2.0.0-a1",
+    "coreVersion": "12.328",
+    "createdTime": null,
+    "modifiedTime": 1664959713789,
+    "lastModifiedBy": "rLeavHPrdkq6xjNt",
+    "compendiumSource": "Compendium.drsc-es-compendio-foundry.abilities.djqbPin4qsUauJmD",
+    "duplicateSource": null
+  },
+  "_key": "!items!djqbPin4qsUauJmD"
+}

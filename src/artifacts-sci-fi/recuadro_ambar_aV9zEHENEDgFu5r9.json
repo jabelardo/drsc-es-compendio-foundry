@@ -1,0 +1,56 @@
+{
+  "name": "Recuadro ámbar",
+  "type": "artifact",
+  "img": "systems/cyphersystem/icons/items/artifact.svg",
+  "effects": [],
+  "folder": null,
+  "sort": 0,
+  "flags": {},
+  "_id": "aV9zEHENEDgFu5r9",
+  "system": {
+    "version": 2,
+    "description": "<p><strong>Nivel:</strong> 1d6 + 4</p><p><strong>Aspecto:</strong> Serie de tubos y mangueras cortas y redondeadas de unos 30 cm [12 pulgadas] de largo</p><p><strong>Efecto:</strong> El dispositivo solidifica el aire en un cubo de 3 m [10 pies] de espacio, cuyo centro debe estar a corto alcance. El aire se convierte en una sustancia parecida al ámbar, y los atrapados en él probablemente se asfixiarán o morirán de hambre.</p><p><strong>Agotamiento:</strong> 1-4 en 1d6</p>",
+    "archived": false,
+    "favorite": false,
+    "basic": {
+      "level": "1d6+4",
+      "depletion": "1–4 en [[/r 1d6]]",
+      "identified": true
+    },
+    "settings": {
+      "general": {
+        "nameUnidentified": ""
+      }
+    },
+    "rollButton": {
+      "pool": "Pool",
+      "skill": "Practiced",
+      "assets": 0,
+      "effort1": 0,
+      "effort2": 0,
+      "effort3": 0,
+      "stepModifier": "eased",
+      "additionalSteps": 0,
+      "additionalCost": 0,
+      "damage": 0,
+      "damagePerLOE": 3,
+      "teen": "",
+      "bonus": 0
+    }
+  },
+  "ownership": {
+    "default": 0,
+    "k2TkElLx959B0lm5": 3
+  },
+  "_stats": {
+    "systemId": "cyphersystem",
+    "systemVersion": "2.3.0",
+    "coreVersion": "12.328",
+    "createdTime": null,
+    "modifiedTime": 1676818705059,
+    "lastModifiedBy": "yThCrv1jSfPXOC2U",
+    "compendiumSource": null,
+    "duplicateSource": null
+  },
+  "_key": "!items!aV9zEHENEDgFu5r9"
+}

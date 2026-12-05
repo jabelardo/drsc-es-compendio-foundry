@@ -1,0 +1,59 @@
+{
+  "name": "Regeneración de tejido",
+  "type": "cypher",
+  "img": "systems/cyphersystem/icons/items/cypher.svg",
+  "effects": [],
+  "folder": null,
+  "sort": 0,
+  "flags": {},
+  "_id": "ad7NVyxLv9YECCem",
+  "system": {
+    "version": 2,
+    "description": "<p><strong>Nivel:</strong> 1d6 + 4</p><p><strong>Efecto:</strong> Durante la siguiente hora, el usuario recupera 1 punto de daño por ronda, hasta un número total de puntos igual al doble del nivel del Cypher. Para cada punto que se recupera se elige a qué Reserva se añade. Si todas las Reservas están al máximo, la regeneración se detiene hasta que recibas más daño, momento en el que comienza de nuevo (si queda algo de tiempo en la hora) hasta que la duración expire.</p><blockquote><p>Un Cypher de regeneración de tejido puede usarse para regenerar un apéndice perdido (brazo, pie, pierna, etc.) o para reparar tejido cicatrizado de quemaduras y otras desfiguraciones relacionadas con los tejidos. Si se usa de este modo, sólo restaura 1d6 puntos en la hora de duración.</p></blockquote>",
+    "archived": false,
+    "favorite": false,
+    "basic": {
+      "level": "1d6 + 4",
+      "type": [
+        1,
+        0
+      ],
+      "identified": true
+    },
+    "settings": {
+      "general": {
+        "nameUnidentified": ""
+      }
+    },
+    "rollButton": {
+      "pool": "Pool",
+      "skill": "Practiced",
+      "assets": 0,
+      "effort1": 0,
+      "effort2": 0,
+      "effort3": 0,
+      "stepModifier": "eased",
+      "additionalSteps": 0,
+      "additionalCost": 0,
+      "damage": 0,
+      "damagePerLOE": 3,
+      "teen": "",
+      "bonus": 0
+    }
+  },
+  "ownership": {
+    "default": 0,
+    "k2TkElLx959B0lm5": 3
+  },
+  "_stats": {
+    "systemId": "cyphersystem",
+    "systemVersion": "3.0.0",
+    "coreVersion": "12.330",
+    "createdTime": null,
+    "modifiedTime": 1723463489792,
+    "lastModifiedBy": "8a7UeBuE2Te4Qbf0",
+    "compendiumSource": null,
+    "duplicateSource": null
+  },
+  "_key": "!items!ad7NVyxLv9YECCem"
+}

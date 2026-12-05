@@ -1,0 +1,44 @@
+{
+  "name": "Reloj de cocodrilo",
+  "type": "cypher",
+  "img": "systems/cyphersystem/icons/items/cypher.svg",
+  "system": {
+    "version": 2,
+    "description": "<p><strong>Nivel:</strong> 1d6</p><p><strong>Aspecto:</strong> Pequeño reloj de tictac, no más grande que la uña de un pulgar.</p><p><strong>Efecto:</strong> Cuando se adhiere a (o es tragado por) una criatura viva o un objeto, el reloj hace tictac ruidosamente, alertando de su presencia a todo el que se encuentre a largo alcance durante un día.</p>",
+    "archived": false,
+    "favorite": false,
+    "basic": {
+      "level": "1d6",
+      "type": [
+        2,
+        1
+      ],
+      "identified": true
+    },
+    "settings": {
+      "general": {
+        "nameUnidentified": ""
+      }
+    }
+  },
+  "effects": [],
+  "flags": {},
+  "_stats": {
+    "systemId": "cyphersystem",
+    "systemVersion": "3.0.0",
+    "coreVersion": "12.330",
+    "createdTime": 1685276544676,
+    "modifiedTime": 1723474151253,
+    "lastModifiedBy": "8a7UeBuE2Te4Qbf0",
+    "compendiumSource": null,
+    "duplicateSource": null
+  },
+  "_id": "QChHlhiJabJfvz5K",
+  "folder": null,
+  "sort": 0,
+  "ownership": {
+    "default": 0,
+    "yThCrv1jSfPXOC2U": 3
+  },
+  "_key": "!items!QChHlhiJabJfvz5K"
+}

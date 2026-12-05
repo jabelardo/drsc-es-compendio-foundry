@@ -1,0 +1,172 @@
+{
+  "_id": "qT2StUmJ4FDfS2Ji",
+  "name": "Oso de rapiña",
+  "type": "npc",
+  "img": "modules/drsc-es-compendio-foundry/img/tokens/magical-beast.webp",
+  "items": [],
+  "effects": [],
+  "folder": null,
+  "sort": 15300000,
+  "flags": {},
+  "system": {
+    "version": 4,
+    "basic": {
+      "level": 4
+    },
+    "pools": {
+      "health": {
+        "value": 20,
+        "max": 20
+      }
+    },
+    "combat": {
+      "damage": 7,
+      "armor": 1
+    },
+    "description": "",
+    "notes": "<p>Un oso de rapiña es un depredador espantoso que caza exclusivamente por el sentido del olfato. Es ciego y casi sordo, pero sigue rastreando y percibiendo a sus presas con facilidad. Es muy protector con sus crías y, si tiene hambre, es extremadamente peligroso. Por lo demás, se aleja de la mayoría de las criaturas.</p><p><strong>Motivación:</strong> Alimentación (carne)</p><p><strong>Entorno:</strong> Solo o en parejas (normalmente con algunas crías) en zonas boscosas, rocosas o montañosas, normalmente en climas fríos o templados</p><p><strong>Salud:</strong> 20</p><p><strong>Daño que inflige:</strong> 7 puntos</p><p><strong>Armadura:</strong> 1</p><p><strong>Movimiento:</strong> Largo</p><p><strong>Ajustes:</strong> Nivel 6 para Defensa por Vigor; nivel 7 para correr, trepar y saltar</p><p><strong>Combate:</strong> Un oso devastador agarra a los enemigos con sus poderosos brazos, los sujeta y luego los aprieta y desgarra hasta que mueren. Sólo puede sujetar a una criatura a la vez. Mientras un oso devastador sujeta a una criatura, sólo puede atacar a la criatura sujeta. Cada vez que una criatura retenida no escapa, sufre 4 puntos de daño, además del daño de los ataques realizados contra ella. Un oso devastador puede moverse muy rápidamente en cortos sprints. En combate, puede entrar en una furia demencial y luchar hasta la muerte. Si recibe 10 o más puntos de daño, sus defensas se ven obstaculizadas, pero sus ataques se ven aliviadas.</p><p>Los osos de rapiña son inmunes a los efectos visuales, como las ilusiones. Sin embargo, los efectos olfativos pueden confundirlos y \"cegarlos\" temporalmente.</p><p><strong>Interacción:</strong> Los osos de rapiña son animales y actúan como tales.</p><p><strong>Uso:</strong> Los osos de rapiña son probables encuentros fortuitos en la naturaleza para los viajeros desafortunados.</p><blockquote><p><strong>Intromisión del DJ:</strong> En su furia, el oso asolador realiza un ataque extra que hace 2 puntos de daño adicional.</p></blockquote>",
+    "settings": {
+      "general": {
+        "initiativeBonus": 0,
+        "hideArchive": false
+      },
+      "equipment": {
+        "ammo": {
+          "active": false
+        },
+        "attacks": {
+          "active": false
+        },
+        "armor": {
+          "active": false
+        },
+        "cyphers": {
+          "active": false,
+          "label": ""
+        },
+        "artifacts": {
+          "active": false,
+          "label": ""
+        },
+        "oddities": {
+          "active": false,
+          "label": ""
+        },
+        "materials": {
+          "active": false,
+          "label": ""
+        }
+      },
+      "skills": {},
+      "abilities": {}
+    },
+    "teen": {
+      "pools": {},
+      "basic": {},
+      "settings": {}
+    }
+  },
+  "ownership": {
+    "default": 0,
+    "N1n5f3sdQOJFmoJe": 3
+  },
+  "prototypeToken": {
+    "name": "Oso de rapiña",
+    "displayName": 50,
+    "actorLink": false,
+    "width": 1,
+    "height": 1,
+    "lockRotation": false,
+    "rotation": 0,
+    "alpha": 1,
+    "light": {
+      "alpha": 0.5,
+      "angle": 360,
+      "bright": 0,
+      "coloration": 1,
+      "dim": 0,
+      "luminosity": 0.5,
+      "saturation": 0,
+      "contrast": 0,
+      "shadows": 0,
+      "animation": {
+        "speed": 5,
+        "intensity": 5,
+        "reverse": false,
+        "type": null
+      },
+      "darkness": {
+        "min": 0,
+        "max": 1
+      },
+      "attenuation": 0.5,
+      "color": null,
+      "negative": false,
+      "priority": 0
+    },
+    "disposition": -1,
+    "displayBars": 20,
+    "bar1": {
+      "attribute": "pools.health"
+    },
+    "bar2": {
+      "attribute": "basic.level"
+    },
+    "flags": {},
+    "randomImg": false,
+    "texture": {
+      "src": "modules/drsc-es-compendio-foundry/img/tokens/magical-beast.webp",
+      "scaleX": 1,
+      "scaleY": 1,
+      "offsetX": 0,
+      "offsetY": 0,
+      "rotation": 0,
+      "tint": "#ffffff",
+      "anchorX": 0.5,
+      "anchorY": 0.5,
+      "fit": "contain",
+      "alphaThreshold": 0.75
+    },
+    "sight": {
+      "angle": 360,
+      "enabled": false,
+      "range": 0,
+      "brightness": 1,
+      "visionMode": "basic",
+      "color": null,
+      "attenuation": 0.1,
+      "saturation": 0,
+      "contrast": 0
+    },
+    "detectionModes": [],
+    "appendNumber": false,
+    "prependAdjective": false,
+    "hexagonalShape": 0,
+    "occludable": {
+      "radius": 0
+    },
+    "ring": {
+      "enabled": false,
+      "colors": {
+        "ring": null,
+        "background": null
+      },
+      "effects": 1,
+      "subject": {
+        "scale": 1,
+        "texture": null
+      }
+    }
+  },
+  "_stats": {
+    "systemId": "cyphersystem",
+    "systemVersion": "2.11.1",
+    "coreVersion": "12.331",
+    "createdTime": null,
+    "modifiedTime": 1744893451766,
+    "lastModifiedBy": "8a7UeBuE2Te4Qbf0",
+    "compendiumSource": null,
+    "duplicateSource": null
+  },
+  "_key": "!actors!qT2StUmJ4FDfS2Ji"
+}

@@ -1,0 +1,63 @@
+{
+  "_id": "KNElOxbWobS1ygLv",
+  "name": "Asesino",
+  "type": "ability",
+  "img": "systems/cyphersystem/icons/items/ability.svg",
+  "effects": [],
+  "folder": null,
+  "sort": 0,
+  "flags": {
+    "core": {
+      "sourceId": "Compendium.drsc-es-compendio-foundry.abilities.KNElOxbWobS1ygLv"
+    }
+  },
+  "system": {
+    "version": 2,
+    "description": "<p>Con un ataque rápido y repentino, golpeas a un enemigo en un punto vital. Si el objetivo es de nivel 4 o inferior, lo matas directamente. Por cada nivel adicional de Esfuerzo que apliques, puedes aumentar el nivel del objetivo en 1. Acción.</p><blockquote><p><strong>Nota del editor:</strong> @UUID[Compendium.drsc-es-compendio-foundry.abilities.Item.KNElOxbWobS1ygLv]{Asesino} sustituye a la capacidad Matador del reglamento del Sistema Cypher de 2015.</p></blockquote>",
+    "archived": false,
+    "favorite": false,
+    "settings": {
+      "rollButton": {
+        "pool": "Pool",
+        "skill": "Practiced",
+        "assets": 0,
+        "effort1": 0,
+        "effort2": 0,
+        "effort3": 0,
+        "stepModifier": "eased",
+        "additionalSteps": 0,
+        "additionalCost": 0,
+        "damage": 0,
+        "damagePerLOE": 3,
+        "teen": "",
+        "bonus": 0,
+        "macroUuid": "",
+        "macroExecuteAsGM": false
+      },
+      "general": {
+        "sorting": "Ability",
+        "spellTier": "low",
+        "unmaskedForm": "Mask"
+      }
+    },
+    "basic": {
+      "cost": "8+",
+      "pool": "Speed"
+    }
+  },
+  "ownership": {
+    "default": 0,
+    "k2TkElLx959B0lm5": 3
+  },
+  "_stats": {
+    "systemId": "cyphersystem",
+    "systemVersion": "2.0.0-a1",
+    "coreVersion": "12.328",
+    "createdTime": null,
+    "modifiedTime": 1664959721792,
+    "lastModifiedBy": "rLeavHPrdkq6xjNt",
+    "compendiumSource": "Compendium.drsc-es-compendio-foundry.abilities.KNElOxbWobS1ygLv",
+    "duplicateSource": null
+  },
+  "_key": "!items!KNElOxbWobS1ygLv"
+}

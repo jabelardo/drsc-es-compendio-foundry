@@ -1,0 +1,44 @@
+{
+  "name": "Agua viva",
+  "type": "cypher",
+  "img": "systems/cyphersystem/icons/items/cypher.svg",
+  "system": {
+    "version": 2,
+    "description": "<p><strong>Nivel:</strong> 1d6 + 3</p><p><strong>Aspecto:</strong> Frasco, olla o jarra de líquido</p><p><strong>Efecto:</strong> Elimina cualquier daño en curso, daño duradero o daño permanente que tenga el personaje. Sin embargo, el personaje tiene una reducción permanente de 3 puntos en su Reserva de Vigor máxima.</p><p>Cuando los Cyphers de agua muerta y agua viva se usan juntos, un personaje muerto puede ser devuelto a la vida sin ninguna reducción permanente de su Reserva de Vigor.</p>",
+    "archived": false,
+    "favorite": false,
+    "basic": {
+      "level": "1d6+3",
+      "type": [
+        2,
+        1
+      ],
+      "identified": true
+    },
+    "settings": {
+      "general": {
+        "nameUnidentified": ""
+      }
+    }
+  },
+  "effects": [],
+  "flags": {},
+  "_stats": {
+    "systemId": "cyphersystem",
+    "systemVersion": "3.0.0",
+    "coreVersion": "12.330",
+    "createdTime": 1685278552867,
+    "modifiedTime": 1723474150546,
+    "lastModifiedBy": "8a7UeBuE2Te4Qbf0",
+    "compendiumSource": null,
+    "duplicateSource": null
+  },
+  "_id": "5a8n7n00CsY5e7mc",
+  "folder": null,
+  "sort": 0,
+  "ownership": {
+    "default": 0,
+    "yThCrv1jSfPXOC2U": 3
+  },
+  "_key": "!items!5a8n7n00CsY5e7mc"
+}

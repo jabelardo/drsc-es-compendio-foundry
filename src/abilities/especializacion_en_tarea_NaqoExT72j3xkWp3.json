@@ -1,0 +1,63 @@
+{
+  "_id": "NaqoExT72j3xkWp3",
+  "name": "Especialización en tarea",
+  "type": "ability",
+  "img": "systems/cyphersystem/icons/items/ability.svg",
+  "effects": [],
+  "folder": null,
+  "sort": 0,
+  "flags": {
+    "core": {
+      "sourceId": "Compendium.drsc-es-compendio-foundry.abilities.NaqoExT72j3xkWp3"
+    }
+  },
+  "system": {
+    "version": 2,
+    "description": "<p>Elige una tarea (que no sea de ataque o defensa) en la que seas competente. Te especializas en esa tarea. (En lugar de eso, puedes usar esta capacidad como si fuese @UUID[Compendium.drsc-es-compendio-foundry.abilities.Item.1ZV6jp2IuXFgXEjn]{Competencia en tarea} para convertirte en competente en una tarea en la que no lo eres). Capacitador.</p><blockquote><p><strong>Nota del editor:</strong> @UUID[Compendium.drsc-es-compendio-foundry.abilities.Item.NaqoExT72j3xkWp3]{Especialización en tarea} no parece una capacidad especialmente impresionante, pero aplicada a una habilidad concreta importante en la ambientación, o a un conocimiento especializado (algo en lo que se supone que los demás PJs tienen incapacidad), como se describe en @UUID[Compendium.drsc-es-compendio-foundry.cypher-journals.JournalEntry.sWp8BUHcw33uPDiM.JournalEntryPage.ewOVOWa4d3q5LFH5#categorias-de-habilidades]{Categorías de habilidades}, puede ser una elección importante para el PJ adecuado.</p><p>Esta capacidad es un sustituto más restrictivo de la capacidad Especialización del reglamento del Sistema Cypher de 2015.</p></blockquote>",
+    "archived": false,
+    "favorite": false,
+    "settings": {
+      "rollButton": {
+        "pool": "Pool",
+        "skill": "Practiced",
+        "assets": 0,
+        "effort1": 0,
+        "effort2": 0,
+        "effort3": 0,
+        "stepModifier": "eased",
+        "additionalSteps": 0,
+        "additionalCost": 0,
+        "damage": 0,
+        "damagePerLOE": 3,
+        "teen": "",
+        "bonus": 0,
+        "macroUuid": "",
+        "macroExecuteAsGM": false
+      },
+      "general": {
+        "sorting": "Ability",
+        "spellTier": "low",
+        "unmaskedForm": "Mask"
+      }
+    },
+    "basic": {
+      "cost": "0",
+      "pool": "Pool"
+    }
+  },
+  "ownership": {
+    "default": 0,
+    "k2TkElLx959B0lm5": 3
+  },
+  "_stats": {
+    "systemId": "cyphersystem",
+    "systemVersion": "2.0.0-a1",
+    "coreVersion": "12.328",
+    "createdTime": null,
+    "modifiedTime": 1664959725147,
+    "lastModifiedBy": "rLeavHPrdkq6xjNt",
+    "compendiumSource": "Compendium.drsc-es-compendio-foundry.abilities.NaqoExT72j3xkWp3",
+    "duplicateSource": null
+  },
+  "_key": "!items!NaqoExT72j3xkWp3"
+}

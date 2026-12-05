@@ -1,0 +1,44 @@
+{
+  "name": "Detector de radiación de mano",
+  "type": "equipment",
+  "img": "systems/cyphersystem/icons/items/equipment.svg",
+  "system": {
+    "version": 2,
+    "description": "<p>Alcance inmediato.</p>",
+    "archived": false,
+    "favorite": false,
+    "basic": {
+      "level": null,
+      "quantity": 1
+    },
+    "settings": {
+      "general": {
+        "sorting": "Equipment"
+      }
+    }
+  },
+  "effects": [],
+  "ownership": {
+    "default": 0,
+    "rLeavHPrdkq6xjNt": 3
+  },
+  "flags": {
+    "core": {
+      "sourceId": "Item.HNfvyoDg2z9qambJ"
+    }
+  },
+  "_stats": {
+    "systemId": "cyphersystem",
+    "systemVersion": "3.0.0",
+    "coreVersion": "12.330",
+    "createdTime": 1667122493779,
+    "modifiedTime": 1723565351197,
+    "lastModifiedBy": "8a7UeBuE2Te4Qbf0",
+    "compendiumSource": "Item.HNfvyoDg2z9qambJ",
+    "duplicateSource": null
+  },
+  "folder": null,
+  "sort": 3200000,
+  "_id": "1j2c4v8TaLTVzmcZ",
+  "_key": "!items!1j2c4v8TaLTVzmcZ"
+}

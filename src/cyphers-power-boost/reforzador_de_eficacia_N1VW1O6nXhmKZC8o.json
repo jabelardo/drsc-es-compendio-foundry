@@ -1,0 +1,44 @@
+{
+  "name": "Reforzador de eficacia",
+  "type": "cypher",
+  "img": "systems/cyphersystem/icons/items/cypher.svg",
+  "system": {
+    "version": 2,
+    "description": "<p><strong>Nivel:</strong> 1d6 + 1</p><p><strong>Efecto:</strong> Este Cypher potencia a una capacidad que requiere una tirada de habilidad. El uso de la capacidad se ve aliviado (aliviado en dos grados si el Cypher es de nivel 5 o superior).</p>",
+    "archived": false,
+    "favorite": false,
+    "basic": {
+      "level": "1d6+1",
+      "identified": true
+    },
+    "settings": {
+      "general": {
+        "nameUnidentified": ""
+      }
+    }
+  },
+  "effects": [],
+  "ownership": {
+    "default": 0,
+    "yThCrv1jSfPXOC2U": 3
+  },
+  "flags": {
+    "core": {
+      "sourceId": "Item.8gzZR252dtGa1kvA"
+    }
+  },
+  "_stats": {
+    "systemId": "cyphersystem",
+    "systemVersion": "2.5.0",
+    "coreVersion": "12.328",
+    "createdTime": 1682098090265,
+    "modifiedTime": 1682098367329,
+    "lastModifiedBy": "yThCrv1jSfPXOC2U",
+    "compendiumSource": "Item.8gzZR252dtGa1kvA",
+    "duplicateSource": null
+  },
+  "folder": null,
+  "sort": 0,
+  "_id": "N1VW1O6nXhmKZC8o",
+  "_key": "!items!N1VW1O6nXhmKZC8o"
+}

@@ -1,0 +1,44 @@
+{
+  "name": "Miembro afantasmizado",
+  "type": "cypher",
+  "img": "systems/cyphersystem/icons/items/cypher.svg",
+  "system": {
+    "version": 2,
+    "description": "<p><strong>Nivel:</strong> 1d6</p><p><strong>Aspecto:</strong> Dispositivo, inyección o píldora</p><p><strong>Efecto:</strong> Otorga a un usuario al que le falte un miembro la capacidad de crear una construcción psíquica en forma de miembro (dos miembros si el nivel del Cypher es 5 o superior) que ocupa el lugar de su miembro (o miembros) perdido y funciona como tal. El miembro afantasmizado parece y actúa como un ejemplar sano típico de su tipo, incluidas las huellas dactilares. Sin embargo, su movimiento está controlado por la voluntad del usuario en lugar de por los músculos y los nervios, por lo que cualquier acción física que el miembro realice es una tarea de Intelecto en lugar de una tarea de Vigor o Velocidad; por ejemplo, un ataque cuerpo a cuerpo con el miembro afantasmizado es una tarea de Intelecto, y para aplicar Esfuerzo, el usuario debe gastar puntos de su Reserva de Intelecto. El daño al miembro afecta al usuario como si el ataque fuera al cuerpo del usuario. El miembro dura un día por nivel de Cypher.</p>",
+    "archived": false,
+    "favorite": false,
+    "basic": {
+      "level": "1d6",
+      "type": [
+        2,
+        1
+      ],
+      "identified": true
+    },
+    "settings": {
+      "general": {
+        "nameUnidentified": ""
+      }
+    }
+  },
+  "effects": [],
+  "flags": {},
+  "_stats": {
+    "systemId": "cyphersystem",
+    "systemVersion": "3.0.0",
+    "coreVersion": "12.330",
+    "createdTime": 1683654876175,
+    "modifiedTime": 1723472924020,
+    "lastModifiedBy": "8a7UeBuE2Te4Qbf0",
+    "compendiumSource": null,
+    "duplicateSource": null
+  },
+  "_id": "TatHl9OP8JBFNkvY",
+  "folder": null,
+  "sort": 0,
+  "ownership": {
+    "default": 0,
+    "yThCrv1jSfPXOC2U": 3
+  },
+  "_key": "!items!TatHl9OP8JBFNkvY"
+}

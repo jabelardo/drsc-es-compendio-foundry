@@ -1,0 +1,41 @@
+{
+  "name": "Usa magia salvaje",
+  "_id": "pujuD1ojoy7Nv4ES",
+  "folder": null,
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {},
+  "categories": [],
+  "_key": "!journal!pujuD1ojoy7Nv4ES",
+  "pages": [
+    {
+      "name": "Usa magia salvaje",
+      "type": "text",
+      "_id": "9w46wK90nC9GApoO",
+      "sort": 0,
+      "title": {
+        "show": true,
+        "level": 1
+      },
+      "image": {},
+      "text": {
+        "format": 1,
+        "content": "<p>@focus</p><p>@UUID[Compendium.drsc-es-compendio-foundry.cypher-journals.JournalEntry.HU5p27cbP2MeMvJY.JournalEntryPage.7c3Wss4GTVktkHuB]{Usa magia salvaje}</p><p>Lanzador de conjuros que aprende una variedad de conjuros en lugar de centrarse en un solo tipo de magia.</p><p>@ability @Compendium[drsc-es-compendio-foundry.abilities.Ub8NGsmH8NZcKguG] @tier 1</p><p>@ability @Compendium[drsc-es-compendio-foundry.abilities.WvBcuYiFRM3KaTFj] @tier 1</p><p>@ability @Compendium[drsc-es-compendio-foundry.abilities.BPFjvh6nBN8bxk8T] @tier 2</p><p>Elige uno de:</p><p>@ability @Compendium[drsc-es-compendio-foundry.abilities.fQ3O3G7rFmv194uI] @tier 3</p><p>@ability @Compendium[drsc-es-compendio-foundry.abilities.Ax9HryNcPDei0g7t] @tier 3</p><p>@ability @Compendium[drsc-es-compendio-foundry.abilities.BPFjvh6nBN8bxk8T] @tier 4</p><p>@ability @Compendium[drsc-es-compendio-foundry.abilities.nfmwpxvs3RvednVI] @tier 5</p><p>Elige uno de:</p><p>@ability @Compendium[drsc-es-compendio-foundry.abilities.UNCbO4WGTB8ZubpZ] @tier 6</p><p>@ability @Compendium[drsc-es-compendio-foundry.abilities.mz4KXXoQoHXyOBKI] @tier 6</p>",
+        "markdown": ""
+      },
+      "video": {
+        "controls": true,
+        "volume": 0.5
+      },
+      "src": null,
+      "system": {},
+      "ownership": {
+        "default": -1
+      },
+      "flags": {},
+      "_key": "!journal.pages!pujuD1ojoy7Nv4ES.9w46wK90nC9GApoO"
+    }
+  ]
+}

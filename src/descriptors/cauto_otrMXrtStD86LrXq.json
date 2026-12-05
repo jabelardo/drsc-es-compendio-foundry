@@ -1,0 +1,41 @@
+{
+  "name": "Cauto",
+  "_id": "otrMXrtStD86LrXq",
+  "folder": null,
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {},
+  "categories": [],
+  "_key": "!journal!otrMXrtStD86LrXq",
+  "pages": [
+    {
+      "name": "Cauto",
+      "type": "text",
+      "_id": "JWV8gY416fhqYVrX",
+      "sort": 0,
+      "title": {
+        "show": true,
+        "level": 1
+      },
+      "image": {},
+      "text": {
+        "format": 1,
+        "content": "<p>@descriptor</p><p>@UUID[Compendium.drsc-es-compendio-foundry.cypher-journals.JournalEntry.6Ql7mKUBM7evgCNf.JournalEntryPage.yVgLTjMNnHZHlaVO]{Cauto}</p><p>Ocultas tu verdadera naturaleza tras una máscara y te resistes a dejar que nadie vea quién eres realmente. Lo que más te importa es protegerte a ti mismo, física y emocionalmente, y prefieres mantener a los demás a una distancia segura. Es posible que sospeches de todos los que conoces, esperando lo peor de la gente para no sorprenderte cuando te den la razón por desconfiar. O puede que seas un poco reservado, y que te cuides de dejar que la gente traspase tu exterior áspero para conocer a la persona que realmente eres.</p><p>Nadie puede ser tan reservado como tu y hacer muchos amigos. Lo más probable es que tengas una personalidad abrasiva y tiendas a ser pesimista en tu visión. Es probable que alimentes una vieja herida y que encuentres que la única forma de sobrellevarla es mantenerla y tu personalidad encerrada.</p><p>Obtienes las siguientes características:</p><ul><li><p><strong>Sospechoso:</strong> +2 a tu Reserva de Intelecto.</p></li><li><p><strong>Habilidad:</strong> Eres competente en todas las tareas de Defensa por Intelecto.</p></li><li><p><strong>Habilidad:</strong> Eres competente en todas las tareas que implican discernir la verdad, atravesar los disfraces y detectar falsedades y otros engaños.</p></li><li><p><strong>Incapacidad:</strong> Tu naturaleza desconfiada te hace antipático. Cualquier tarea que implique engaño o persuasión se ve obstaculizada.</p></li><li><p><strong>Vínculo con la aventura inicial:</strong> De la siguiente lista, elige cómo te involucraste en la primera aventura.</p></li></ul><ol><li>Uno de los PJs ha conseguido superar tus defensas y hacerse amigo tuyo.</li><li>Quieres ver en qué andan los PJs, así que los acompañas para pillarlos en el acto de alguna fechoría.</li><li>Has hecho unos cuantos enemigos y te has puesto en manos de los PJs para protegerte.</li><li>Los PJs son los únicos que te aguantan.</li></ol><p>@intellect +2</p>",
+        "markdown": ""
+      },
+      "video": {
+        "controls": true,
+        "volume": 0.5
+      },
+      "src": null,
+      "system": {},
+      "ownership": {
+        "default": -1
+      },
+      "flags": {},
+      "_key": "!journal.pages!otrMXrtStD86LrXq.JWV8gY416fhqYVrX"
+    }
+  ]
+}

@@ -1,0 +1,189 @@
+{
+  "name": "Arma cuerpo a cuerpo",
+  "img": "icons/svg/d20-grey.svg",
+  "description": "",
+  "results": [
+    {
+      "type": "pack",
+      "documentCollection": "drsc-es-compendio-foundry.weapons-post-apocalyptic",
+      "weight": 1,
+      "range": [
+        1,
+        1
+      ],
+      "drawn": false,
+      "text": "Porra flexible",
+      "documentId": "rD0Qx9rOjAsDHNH4",
+      "img": "systems/cyphersystem/icons/items/attack.svg",
+      "_id": "hCRLhnDvO2SzDyPu",
+      "flags": {},
+      "_key": "!tables.results!znTnvSnou0ycYcvt.hCRLhnDvO2SzDyPu"
+    },
+    {
+      "type": "pack",
+      "documentCollection": "drsc-es-compendio-foundry.weapons-post-apocalyptic",
+      "weight": 1,
+      "range": [
+        2,
+        2
+      ],
+      "drawn": false,
+      "text": "Hacha de mano",
+      "documentId": "PasipD1tIBSjGd9h",
+      "img": "systems/cyphersystem/icons/items/attack.svg",
+      "_id": "qKVRgf8UMsVMFsqr",
+      "flags": {},
+      "_key": "!tables.results!znTnvSnou0ycYcvt.qKVRgf8UMsVMFsqr"
+    },
+    {
+      "type": "pack",
+      "documentCollection": "drsc-es-compendio-foundry.weapons-post-apocalyptic",
+      "weight": 1,
+      "range": [
+        3,
+        3
+      ],
+      "drawn": false,
+      "text": "Cuchillo de caza",
+      "documentId": "HgA8ywBjtu9s658p",
+      "img": "systems/cyphersystem/icons/items/attack.svg",
+      "_id": "uUxWz4kB7Mpy8WxG",
+      "flags": {},
+      "_key": "!tables.results!znTnvSnou0ycYcvt.uUxWz4kB7Mpy8WxG"
+    },
+    {
+      "type": "pack",
+      "documentCollection": "drsc-es-compendio-foundry.weapons-post-apocalyptic",
+      "weight": 1,
+      "range": [
+        4,
+        4
+      ],
+      "drawn": false,
+      "text": "Puño americano",
+      "documentId": "3vFUEiHWlsPdhnPZ",
+      "img": "systems/cyphersystem/icons/items/attack.svg",
+      "_id": "51BSmtzFKxYQVwFV",
+      "flags": {},
+      "_key": "!tables.results!znTnvSnou0ycYcvt.51BSmtzFKxYQVwFV"
+    },
+    {
+      "type": "pack",
+      "documentCollection": "drsc-es-compendio-foundry.weapons-post-apocalyptic",
+      "weight": 1,
+      "range": [
+        5,
+        5
+      ],
+      "drawn": false,
+      "text": "Hacha",
+      "documentId": "NWx7yOXYRI7omq27",
+      "img": "systems/cyphersystem/icons/items/attack.svg",
+      "_id": "qRhrFqZOCkfTkWW9",
+      "flags": {},
+      "_key": "!tables.results!znTnvSnou0ycYcvt.qRhrFqZOCkfTkWW9"
+    },
+    {
+      "type": "pack",
+      "documentCollection": "drsc-es-compendio-foundry.weapons-post-apocalyptic",
+      "weight": 1,
+      "range": [
+        6,
+        6
+      ],
+      "drawn": false,
+      "text": "Bate de béisbol",
+      "documentId": "tWuriOk8UMjUxGfN",
+      "img": "systems/cyphersystem/icons/items/attack.svg",
+      "_id": "vjwDa3G58mMDS46S",
+      "flags": {},
+      "_key": "!tables.results!znTnvSnou0ycYcvt.vjwDa3G58mMDS46S"
+    },
+    {
+      "type": "pack",
+      "documentCollection": "drsc-es-compendio-foundry.weapons-post-apocalyptic",
+      "weight": 1,
+      "range": [
+        7,
+        7
+      ],
+      "drawn": false,
+      "text": "Porra",
+      "documentId": "7KVzYLIjtfss0cOk",
+      "img": "systems/cyphersystem/icons/items/attack.svg",
+      "_id": "1W5spwLONprnjl2s",
+      "flags": {},
+      "_key": "!tables.results!znTnvSnou0ycYcvt.1W5spwLONprnjl2s"
+    },
+    {
+      "type": "pack",
+      "documentCollection": "drsc-es-compendio-foundry.weapons-post-apocalyptic",
+      "weight": 1,
+      "range": [
+        8,
+        8
+      ],
+      "drawn": false,
+      "text": "Sable o machete",
+      "documentId": "VyxZgU7wTZRSA3cU",
+      "img": "systems/cyphersystem/icons/items/attack.svg",
+      "_id": "T9W5f6BJQXeDbAJ7",
+      "flags": {},
+      "_key": "!tables.results!znTnvSnou0ycYcvt.T9W5f6BJQXeDbAJ7"
+    },
+    {
+      "type": "pack",
+      "documentCollection": "drsc-es-compendio-foundry.weapons-post-apocalyptic",
+      "weight": 1,
+      "range": [
+        9,
+        9
+      ],
+      "drawn": false,
+      "text": "Arco",
+      "documentId": "6zmGj0p8Jwvh5kJl",
+      "img": "systems/cyphersystem/icons/items/attack.svg",
+      "_id": "cDdcPDHbgUG5PhhZ",
+      "flags": {},
+      "_key": "!tables.results!znTnvSnou0ycYcvt.cDdcPDHbgUG5PhhZ"
+    },
+    {
+      "type": "pack",
+      "documentCollection": "drsc-es-compendio-foundry.weapons-post-apocalyptic",
+      "weight": 1,
+      "range": [
+        10,
+        10
+      ],
+      "drawn": false,
+      "text": "Pico",
+      "documentId": "SlJ4jdEUCFpjAJyt",
+      "img": "systems/cyphersystem/icons/items/attack.svg",
+      "_id": "s2RsNqJN9mOqqh5j",
+      "flags": {},
+      "_key": "!tables.results!znTnvSnou0ycYcvt.s2RsNqJN9mOqqh5j"
+    }
+  ],
+  "replacement": true,
+  "displayRoll": true,
+  "folder": "the69YD0njIOc7cm",
+  "ownership": {
+    "default": 0,
+    "8a7UeBuE2Te4Qbf0": 3
+  },
+  "flags": {},
+  "_stats": {
+    "compendiumSource": null,
+    "duplicateSource": null,
+    "coreVersion": "12.330",
+    "systemId": "cyphersystem",
+    "systemVersion": "3.0.0",
+    "createdTime": 1723564739416,
+    "modifiedTime": 1723565249268,
+    "lastModifiedBy": "8a7UeBuE2Te4Qbf0"
+  },
+  "formula": "",
+  "_id": "znTnvSnou0ycYcvt",
+  "sort": 700000,
+  "_key": "!tables!znTnvSnou0ycYcvt"
+}

@@ -1,0 +1,169 @@
+{
+  "name": "Gorgona",
+  "type": "npc",
+  "img": "modules/drsc-es-compendio-foundry/img/tokens/magical-beast.webp",
+  "system": {
+    "version": 4,
+    "basic": {
+      "level": 5
+    },
+    "pools": {
+      "health": {
+        "value": 12,
+        "max": 12
+      }
+    },
+    "combat": {
+      "damage": 5,
+      "armor": 0
+    },
+    "description": "",
+    "notes": "<p>Las estatuas que pueblan el exterior de una ruina pretenden disuadir a los ladrones y exploradores. Las estatuas, que varían en tamaño desde pájaros a guerreros a cabalcando corceles, representan criaturas en estado de espanto y dolor, la imagen final de la muerte. Estas piezas no son obra de una mente febril, sino el destino de quienes se enfrentaron a la guarida de una gorgona. Las gorgonas fueron humanas una vez. Tras ofender a los dioses con su vanidad, se transformaron en monstruos horribles. Una gorgona tiene la parte superior del cuerpo de un humano de forma y físico perfectos, pero la parte inferior de una serpiente gigante, con su cola con cascabel. Quien se atreve a mirar el rostro de una gorgona puede ver rastros de la antigua belleza bajo un barniz cansado, oscurecido por el odio. En lugar de pelo, la cabeza de la gorgona está coronada por serpientes que chasquean y sisean a cualquiera que se acerque. Sin embargo, el aspecto más terrible de una gorgona es su mirada, que puede convertir en piedra a cualquier criatura.</p><p><strong>Motivación:</strong> Aislamiento, defensa</p><p><strong>Entorno:</strong> Solitario, aislado en las ruinas de antiguas ciudades y castillos</p><p><strong>Salud:</strong> 12</p><p><strong>Daño que inflige:</strong> 5 puntos</p><p><strong>Movimiento:</strong> Corto</p><p><strong>Combate:</strong> Una gorgona tiene un ataque de arco de largo alcance. Dado que las criaturas que ven a la gorgona a menudo se convierten en piedra, debe abatir a sus presas a largo alcance para poder conseguir carne fresca. En combate melé, una gorgona arremete con una larga daga o, en raras ocasiones, con una espada. Como parte de la acción que la gorgona utiliza para atacar, las serpientes de su cabeza también pueden atacar a un objetivo que se encuentre a una distancia inmediata. Un objetivo que falle su tirada de Defensa por Velocidad recibe 2 puntos de daño de la mordedura y debe realizar inmediatamente una tirada de Defensa por Vigor para resistir el veneno (que inflige 4 puntos adicionales de daño de Velocidad que ignoran Armadura).</p><p>Cualquiera a corto alcance de una gorgona que se encuentre con su mirada y falle una tirada de Defensa por Vigor se convierte en piedra. En combate, cuando un personaje a corta distancia ataca a la gorgona, debe desviar la mirada (lo que obstaculiza el ataque en dos grado) o hacer una tirada de Defensa por Vigor. En caso de fallo, reciben 5 puntos de daño ambiental mientras su carne se mineraliza parcialmente. Si el personaje muere por este daño, se convierte en piedra.</p><p>Algunas gorgonas llevan un par de Cyphers y quizás un artefacto que pueden usar en combate.</p><p><strong>Interacción:</strong> La amargura consume a las gorgonas. Llevan vidas solitarias, alejadas de todos sus seres queridos. Negociar con una de ellas sería toda una hazaña.</p><p><strong>Uso:</strong> La cabeza de una gorgona conserva su poder de petrificar durante varios días después de ser cortada de la criatura. Los PJs podrían desafiar a la gorgona para poder usar su cabeza para derrotar a un enemigo aún más poderoso.</p><p><strong>Botín:</strong> Una gorgona suele tener algunos Cyphers y puede tener también un artefacto.</p><blockquote><p><strong>Intromisión del DJ:</strong> Un personaje vislumbra los ojos de una gorgona, y un brillo de piedra cubre su cuerpo durante un minuto, durante el cual gana +1 a Armadura pero no puede moverse más allá de una distancia inmediata en una ronda.</p></blockquote>",
+    "settings": {
+      "general": {
+        "initiativeBonus": 0,
+        "hideArchive": false
+      },
+      "equipment": {
+        "ammo": {
+          "active": false
+        },
+        "attacks": {
+          "active": false
+        },
+        "armor": {
+          "active": false
+        },
+        "cyphers": {
+          "active": false,
+          "label": ""
+        },
+        "artifacts": {
+          "active": false,
+          "label": ""
+        },
+        "oddities": {
+          "active": false,
+          "label": ""
+        },
+        "materials": {
+          "active": false,
+          "label": ""
+        }
+      }
+    }
+  },
+  "prototypeToken": {
+    "name": "Gorgona",
+    "displayName": 50,
+    "actorLink": false,
+    "texture": {
+      "src": "modules/drsc-es-compendio-foundry/img/tokens/magical-beast.webp",
+      "scaleX": 1,
+      "scaleY": 1,
+      "offsetX": 0,
+      "offsetY": 0,
+      "rotation": 0,
+      "tint": "#ffffff",
+      "anchorX": 0.5,
+      "anchorY": 0.5,
+      "fit": "contain",
+      "alphaThreshold": 0.75
+    },
+    "width": 1,
+    "height": 1,
+    "lockRotation": false,
+    "rotation": 0,
+    "alpha": 1,
+    "disposition": -1,
+    "displayBars": 20,
+    "bar1": {
+      "attribute": "pools.health"
+    },
+    "bar2": {
+      "attribute": "basic.level"
+    },
+    "light": {
+      "alpha": 0.5,
+      "angle": 360,
+      "bright": 0,
+      "color": null,
+      "coloration": 1,
+      "dim": 0,
+      "attenuation": 0.5,
+      "luminosity": 0.5,
+      "saturation": 0,
+      "contrast": 0,
+      "shadows": 0,
+      "animation": {
+        "type": null,
+        "speed": 5,
+        "intensity": 5,
+        "reverse": false
+      },
+      "darkness": {
+        "min": 0,
+        "max": 1
+      },
+      "negative": false,
+      "priority": 0
+    },
+    "sight": {
+      "enabled": false,
+      "range": 0,
+      "angle": 360,
+      "visionMode": "basic",
+      "color": null,
+      "attenuation": 0.1,
+      "brightness": 0,
+      "saturation": 0,
+      "contrast": 0
+    },
+    "detectionModes": [],
+    "flags": {},
+    "randomImg": false,
+    "appendNumber": false,
+    "prependAdjective": false,
+    "hexagonalShape": 0,
+    "occludable": {
+      "radius": 0
+    },
+    "ring": {
+      "enabled": false,
+      "colors": {
+        "ring": null,
+        "background": null
+      },
+      "effects": 1,
+      "subject": {
+        "scale": 1,
+        "texture": null
+      }
+    }
+  },
+  "items": [],
+  "effects": [],
+  "ownership": {
+    "default": 0,
+    "yThCrv1jSfPXOC2U": 3
+  },
+  "flags": {
+    "core": {
+      "sourceId": "Actor.s6dgHHNuqZTo4a12"
+    }
+  },
+  "_stats": {
+    "systemId": "cyphersystem",
+    "systemVersion": "2.11.1",
+    "coreVersion": "12.331",
+    "createdTime": 1676279228547,
+    "modifiedTime": 1744887523352,
+    "lastModifiedBy": "8a7UeBuE2Te4Qbf0",
+    "compendiumSource": "Actor.s6dgHHNuqZTo4a12",
+    "duplicateSource": null
+  },
+  "folder": null,
+  "sort": 13200000,
+  "_id": "hW6Sn6NsGdd2KyhK",
+  "_key": "!actors!hW6Sn6NsGdd2KyhK"
+}

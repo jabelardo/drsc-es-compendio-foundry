@@ -1,0 +1,41 @@
+{
+  "name": "Escéptico",
+  "_id": "iDUGs8jaUFtQW9JR",
+  "folder": null,
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {},
+  "categories": [],
+  "_key": "!journal!iDUGs8jaUFtQW9JR",
+  "pages": [
+    {
+      "name": "Escéptico",
+      "type": "text",
+      "_id": "MpoRle0rfCq8qd8Z",
+      "sort": 0,
+      "title": {
+        "show": true,
+        "level": 1
+      },
+      "image": {},
+      "text": {
+        "format": 1,
+        "content": "<p>@descriptor</p><p>@UUID[Compendium.drsc-es-compendio-foundry.cypher-journals.JournalEntry.6Ql7mKUBM7evgCNf.JournalEntryPage.MYbBmJoJWFjSctQK]{Escéptico}</p><p>Tienes una actitud cuestionadora respecto a las afirmaciones que los demás suelen dar por sentadas. No eres necesariamente un \"Tomás escéptico\" (un escéptico que se niega a creer nada sin experiencia personal directa), pero a menudo te has beneficiado de cuestionar las afirmaciones, opiniones y conocimientos recibidos que te presentan los demás.</p><p>Obtienes las siguientes características:</p><ul><li><p><strong>Perspicaz:</strong> +2 a tu Reserva de Intelecto.</p></li><li><p><strong>Habilidad:</strong> Eres competente en identificar.</p></li><li><p><strong>Habilidad:</strong> Eres competente en todas las acciones que implican ver a través de trucos, ilusiones, artimañas retóricas diseñadas para evadir el tema o mentiras. Por ejemplo, eres mejor para mantener la vista en la copa que contiene la bola oculta, percibir una ilusión o darte cuenta de si alguien te está mintiendo (pero solo si te concentras específicamente y utilizas esta habilidad).</p></li><li><p><strong>Vínculo con la aventura inicial:</strong> De la siguiente lista, elige cómo te involucraste en la primera aventura.</p></li></ul><ol><li>Escuchaste a otros PJs debatiendo sobre un tema con una opinión que te resultaba bastante escéptica, así que decidiste acercarte al grupo y pedirles pruebas.</li><li>Estabas siguiendo a uno de los otros PJs porque sospechabas de él, lo que te llevó a la acción.</li><li>Su teoría sobre la inexistencia de lo sobrenatural sólo puede ser invalidada por sus propios sentidos, por lo que se presentó.</li><li>Necesita dinero para financiar su investigación.</li></ol><p>@intellect +2</p>",
+        "markdown": ""
+      },
+      "video": {
+        "controls": true,
+        "volume": 0.5
+      },
+      "src": null,
+      "system": {},
+      "ownership": {
+        "default": -1
+      },
+      "flags": {},
+      "_key": "!journal.pages!iDUGs8jaUFtQW9JR.MpoRle0rfCq8qd8Z"
+    }
+  ]
+}

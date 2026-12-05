@@ -1,0 +1,41 @@
+{
+  "name": "Vuela con alas increíbles",
+  "_id": "el7BxNoAvZ0Ztb66",
+  "folder": null,
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {},
+  "categories": [],
+  "_key": "!journal!el7BxNoAvZ0Ztb66",
+  "pages": [
+    {
+      "name": "Vuela con alas increíbles",
+      "type": "text",
+      "_id": "8mD09NLcZbnNwpoT",
+      "sort": 0,
+      "title": {
+        "show": true,
+        "level": 1
+      },
+      "image": {},
+      "text": {
+        "format": 1,
+        "content": "<p>@focus</p><p>@UUID[Compendium.drsc-es-compendio-foundry.cypher-journals.JournalEntry.HU5p27cbP2MeMvJY.JournalEntryPage.Z7tDmu5gdjKOj7IG]{Vuela con alas increíbles}</p><p>Muchos superhéroes pueden volar, y algunos incluso tienen alas. Puedes usar tus alas para moverte, atacar y defenderte.</p><p>@ability @Compendium[drsc-es-compendio-foundry.abilities.UCR0rx32kEsTcgnF] @tier 1</p><p>@ability @Compendium[drsc-es-compendio-foundry.abilities.QudqIZhbdnaevyhw] @tier 2</p><p>@ability @Compendium[drsc-es-compendio-foundry.abilities.wRibKJmb6AtVQtfM] @tier 2</p><p>Elige uno de:</p><p>@ability @Compendium[drsc-es-compendio-foundry.abilities.ra0A8MtQjZEYhJPr] @tier 3</p><p>@ability @Compendium[drsc-es-compendio-foundry.abilities.fvo6lKyRZ5aeRIdY] @tier 3</p><p>@ability @Compendium[drsc-es-compendio-foundry.abilities.leUaFf4AxYJwwOHt] @tier 4</p><p>@ability @Compendium[drsc-es-compendio-foundry.abilities.s68x7VxwueUkCkOg] @tier 5</p><p>Elige uno de:</p><p>@ability @Compendium[drsc-es-compendio-foundry.abilities.S9QxUr8u2gtwY7ya] @tier 6</p><p>@ability @Compendium[drsc-es-compendio-foundry.abilities.i5n7BaFjTo6W35f9] @tier 6</p>",
+        "markdown": ""
+      },
+      "video": {
+        "controls": true,
+        "volume": 0.5
+      },
+      "src": null,
+      "system": {},
+      "ownership": {
+        "default": -1
+      },
+      "flags": {},
+      "_key": "!journal.pages!el7BxNoAvZ0Ztb66.8mD09NLcZbnNwpoT"
+    }
+  ]
+}

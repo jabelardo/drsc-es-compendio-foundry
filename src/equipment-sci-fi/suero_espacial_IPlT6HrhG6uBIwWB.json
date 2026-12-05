@@ -1,0 +1,40 @@
+{
+  "name": "Suero espacial",
+  "type": "equipment",
+  "img": "systems/cyphersystem/icons/items/equipment.svg",
+  "system": {
+    "version": 2,
+    "description": "<p>Como el @UUID[Compendium.drsc-es-compendio-foundry.equipment-sci-fi.UKCYgXD5jZbYcJ6g]{suero curativo}, pero protege contra los dos peligros más comunes para la fisiología humana de los viajes prolongados al espacio y la exposición a largo plazo a gravedad cero y radiación, entre los que destacan la rotura del ADN por los rayos cósmicos y el deterioro óseo y muscular por la microgravedad. Una ampolla de suero espacial dura aproximadamente un mes.</p>",
+    "archived": false,
+    "favorite": false,
+    "basic": {
+      "level": 4,
+      "quantity": 1
+    },
+    "settings": {
+      "general": {
+        "sorting": "Equipment"
+      }
+    }
+  },
+  "effects": [],
+  "flags": {},
+  "_stats": {
+    "systemId": "cyphersystem",
+    "systemVersion": "2.6.2",
+    "coreVersion": "12.328",
+    "createdTime": 1676551721646,
+    "modifiedTime": 1686394020142,
+    "lastModifiedBy": "ZyqFG5NpQtVrpwj7",
+    "compendiumSource": null,
+    "duplicateSource": null
+  },
+  "_id": "IPlT6HrhG6uBIwWB",
+  "folder": "40FMwVrL57gMPm5j",
+  "sort": 3900000,
+  "ownership": {
+    "default": 0,
+    "yThCrv1jSfPXOC2U": 3
+  },
+  "_key": "!items!IPlT6HrhG6uBIwWB"
+}

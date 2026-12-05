@@ -1,0 +1,41 @@
+{
+  "name": "Conjura balas",
+  "_id": "OMUeE6Mg4VF1UVsg",
+  "folder": null,
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {},
+  "categories": [],
+  "_key": "!journal!OMUeE6Mg4VF1UVsg",
+  "pages": [
+    {
+      "name": "Conjura balas",
+      "type": "text",
+      "_id": "M70bOS3WTiF0pESS",
+      "sort": 0,
+      "title": {
+        "show": true,
+        "level": 1
+      },
+      "image": {},
+      "text": {
+        "format": 1,
+        "content": "<p>@focus</p><p>@UUID[Compendium.drsc-es-compendio-foundry.cypher-journals.JournalEntry.HU5p27cbP2MeMvJY.JournalEntryPage.xYpj3OAwoCNBx9HW]{Conjura balas}</p><p>Mezclas hechicería y armas de fuego en una asombrosa combinación de magia y tecnología. Para ti, balas y hechizos son casi intercambiables: tu magia tiene un estilo de arma de fuego y lanzas tus hechizos con tu pistola. Puede que seas un hechicero de disparos de fantasía, un miembro mágico de las fuerzas armadas o un forajido con talento para el poder arcano. Los fanáticos de las armas y los magos puristas quizá miren con desdén tu técnica mixta, pero puedes hacer cosas que nadie más puede. Puede que te llames a ti mismo pistolero arcano, tirador de hechizos o mago del gatillo. Llevas ropa que te deja los brazos y las manos libres para usar tu arma y lanzar hechizos, y prefieres algo más llamativo que el guardapolvo de un pistolero y más intimidante que la ropa típica de un mago o una bruja.</p><p><strong>Equipo adicional:</strong> Una pistola media o pesada.</p><p><strong>Conexión:</strong> Elige una de las siguientes, o una de las @UUID[Compendium.drsc-es-compendio-foundry.cypher-journals.JournalEntry.HU5p27cbP2MeMvJY.JournalEntryPage.j3jT3E4N9w3FCeaw]{conexiones del rasgo}.</p><p>1. Elige a otro PJ. Una vez rozaste a este personaje con una de tus balas hechizadas; depende de él si te ha perdonado o todavía te guarda rencor.</p><p>2. Elige a otro PJ. Has descubierto por accidente que puedes disparar sus hechizos con tu pistola igual que haces con los tuyos, pero el PJ debe estar tocando tu pistola mientras disparas.</p><p>3. Elige a otro PJ. Por cómo se han tratado, crees que a este personaje le molesta que uses armas de fuego, magia o ambas cosas.</p><p>4. Elige a otro PJ. Este personaje apenas oye tus disparos (mágicos o no), que para él no suenan más fuerte que un susurro.</p><p>@ability @Compendium[drsc-es-compendio-foundry.abilities.wAbsUj5mHZatr3JG] @tier 1</p><p>@ability @Compendium[drsc-es-compendio-foundry.abilities.K8JPGr4JDbtOrHxh] @tier 1</p><p>@ability @Compendium[drsc-es-compendio-foundry.abilities.kJRugxKhpvspkoQh] @tier 2</p><p>Elige uno de:</p><p>@ability @Compendium[drsc-es-compendio-foundry.abilities.8mMaBDozE8cYJOkr] @tier 3</p><p>@ability @Compendium[drsc-es-compendio-foundry.abilities.GhjqwzhG5USwQ9NL] @tier 3</p><p>@ability @Compendium[drsc-es-compendio-foundry.abilities.B1G5ur5XXWYyhFHL] @tier 4</p><p>@ability @Compendium[drsc-es-compendio-foundry.abilities.ZzmXKTAhKeImmK8x] @tier 5</p><p>Elige uno de:</p><p>@ability @Compendium[drsc-es-compendio-foundry.abilities.zWrMx6rjVxs6pgwG] @tier 6</p><p>@ability @Compendium[drsc-es-compendio-foundry.abilities.BM6YnBez7sVnrGUh] @tier 6</p>",
+        "markdown": ""
+      },
+      "video": {
+        "controls": true,
+        "volume": 0.5
+      },
+      "src": null,
+      "system": {},
+      "ownership": {
+        "default": -1
+      },
+      "flags": {},
+      "_key": "!journal.pages!OMUeE6Mg4VF1UVsg.M70bOS3WTiF0pESS"
+    }
+  ]
+}

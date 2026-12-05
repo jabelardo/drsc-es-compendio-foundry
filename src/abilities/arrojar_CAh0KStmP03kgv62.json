@@ -1,0 +1,63 @@
+{
+  "_id": "CAh0KStmP03kgv62",
+  "name": "Arrojar",
+  "type": "ability",
+  "img": "systems/cyphersystem/icons/items/ability.svg",
+  "effects": [],
+  "folder": null,
+  "sort": 0,
+  "flags": {
+    "core": {
+      "sourceId": "Compendium.drsc-es-compendio-foundry.abilities.CAh0KStmP03kgv62"
+    }
+  },
+  "system": {
+    "version": 2,
+    "description": "<p>Lanzas violentamente una criatura u objeto de tu tamaño o más pequeño que se encuentre a corto alcance y lo envías volando una corta distancia en cualquier dirección. Este es un ataque de Intelecto que inflige 4 puntos de daño al objeto lanzado cuando cae o golpea una barrera. Si apuntas el objetivo principal a otra criatura u objeto (y tienes éxito en un segundo ataque), el objetivo secundario también recibe 4 puntos de daño. Acción.</p><blockquote><p><strong>Nota del editor:</strong> La capacidad @UUID[Compendium.drsc-es-compendio-foundry.abilities.Item.CAh0KStmP03kgv62]{Arrojar} apareció por primera vez en <em>In Translation: The Strange Character Options</em>. Esa ambientación usa la regla opcional de @UUID[Compendium.drsc-es-compendio-foundry.cypher-journals.JournalEntry.mgiS3RdzS6b5sIPJ.JournalEntryPage.Bp8D4zn2J0CsrqaP#regla-opcional:-nivel,-salud-y-armadura-de-los-objetos]{nivel, salud y Armadura de los objetos} en lugar de las reglas habituales para @UUID[Compendium.drsc-es-compendio-foundry.cypher-journals.JournalEntry.mgiS3RdzS6b5sIPJ.JournalEntryPage.Bp8D4zn2J0CsrqaP#situacion-especial:-atacar-objetos]{atacar objetos}.</p></blockquote>",
+    "archived": false,
+    "favorite": false,
+    "settings": {
+      "rollButton": {
+        "pool": "Pool",
+        "skill": "Practiced",
+        "assets": "0",
+        "effort1": "0",
+        "effort2": "0",
+        "effort3": "0",
+        "stepModifier": "eased",
+        "additionalSteps": 0,
+        "additionalCost": 0,
+        "damage": 0,
+        "damagePerLOE": 3,
+        "teen": "",
+        "bonus": 0,
+        "macroUuid": "",
+        "macroExecuteAsGM": false
+      },
+      "general": {
+        "sorting": "Ability",
+        "spellTier": "low",
+        "unmaskedForm": "Mask"
+      }
+    },
+    "basic": {
+      "cost": "4",
+      "pool": "Intellect"
+    }
+  },
+  "ownership": {
+    "default": 0,
+    "k2TkElLx959B0lm5": 3
+  },
+  "_stats": {
+    "systemId": "cyphersystem",
+    "systemVersion": "3.2.1",
+    "coreVersion": "12.331",
+    "createdTime": null,
+    "modifiedTime": 1744895216259,
+    "lastModifiedBy": "8a7UeBuE2Te4Qbf0",
+    "compendiumSource": "Compendium.drsc-es-compendio-foundry.abilities.CAh0KStmP03kgv62",
+    "duplicateSource": null
+  },
+  "_key": "!items!CAh0KStmP03kgv62"
+}

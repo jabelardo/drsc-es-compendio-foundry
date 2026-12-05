@@ -1,0 +1,63 @@
+{
+  "_id": "wEWyNKnVgVOjsyms",
+  "name": "Invocar araña gigante",
+  "type": "ability",
+  "img": "systems/cyphersystem/icons/items/ability.svg",
+  "effects": [],
+  "folder": null,
+  "sort": 0,
+  "flags": {
+    "core": {
+      "sourceId": "Compendium.drsc-es-compendio-foundry.abilities.wEWyNKnVgVOjsyms"
+    }
+  },
+  "system": {
+    "version": 2,
+    "description": "<p>Una araña gigante aparece dentro del alcance inmediato. Si has aplicado un nivel de Esfuerzo como parte de la invocación, la araña se somete a tus instrucciones; de lo contrario, actúa según su naturaleza. En cualquier caso, la criatura persiste hasta un minuto antes de desvanecerse. Acción para iniciar.</p><h5>Araña gigante</h5><ul><li><p><strong>Salud:</strong> 12</p></li><li><p><strong>Movimiento:</strong> Corto; largo al desplazarse por su telaraña</p></li><li><p><strong>Ajustes:</strong> Nivel 5 para percepción; nivel 4 para Defensa por Velocidad debido a su rapidez; pierde ambos ajustes con luz intensa</p></li><li><p><strong>Combate:</strong></p><ul><li><em>Colmillos venenosos.</em> 3 puntos de daño y, si el objetivo falla una tirada de Defensa por Vigor, 3 puntos de daño de Velocidad adicionales (ignora la Armadura).</li><li><em>Telarañas.</em> Las telarañas de la araña gigante (nivel 4) pueden inmovilizar a sus víctimas, que no pueden actuar hasta que se liberen.</li></ul></li></ul>",
+    "archived": false,
+    "favorite": false,
+    "settings": {
+      "rollButton": {
+        "pool": "Pool",
+        "skill": "Practiced",
+        "assets": 0,
+        "effort1": 0,
+        "effort2": 0,
+        "effort3": 0,
+        "stepModifier": "eased",
+        "additionalSteps": 0,
+        "additionalCost": 0,
+        "damage": 0,
+        "damagePerLOE": 3,
+        "teen": "",
+        "bonus": 0,
+        "macroUuid": "",
+        "macroExecuteAsGM": false
+      },
+      "general": {
+        "sorting": "Ability",
+        "spellTier": "low",
+        "unmaskedForm": "Mask"
+      }
+    },
+    "basic": {
+      "cost": "4+",
+      "pool": "Intellect"
+    }
+  },
+  "ownership": {
+    "default": 0,
+    "k2TkElLx959B0lm5": 3
+  },
+  "_stats": {
+    "systemId": "cyphersystem",
+    "systemVersion": "2.0.0-a1",
+    "coreVersion": "12.328",
+    "createdTime": null,
+    "modifiedTime": 1664959724978,
+    "lastModifiedBy": "rLeavHPrdkq6xjNt",
+    "compendiumSource": "Compendium.drsc-es-compendio-foundry.abilities.wEWyNKnVgVOjsyms",
+    "duplicateSource": null
+  },
+  "_key": "!items!wEWyNKnVgVOjsyms"
+}

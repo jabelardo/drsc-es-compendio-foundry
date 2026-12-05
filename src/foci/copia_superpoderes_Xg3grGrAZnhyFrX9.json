@@ -1,0 +1,41 @@
+{
+  "name": "Copia superpoderes",
+  "_id": "Xg3grGrAZnhyFrX9",
+  "folder": null,
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {},
+  "categories": [],
+  "_key": "!journal!Xg3grGrAZnhyFrX9",
+  "pages": [
+    {
+      "name": "Copia superpoderes",
+      "type": "text",
+      "_id": "D56cPQlLH6jqXpv2",
+      "sort": 0,
+      "title": {
+        "show": true,
+        "level": 1
+      },
+      "image": {},
+      "text": {
+        "format": 1,
+        "content": "<p>@focus</p><p>@UUID[Compendium.drsc-es-compendio-foundry.cypher-journals.JournalEntry.HU5p27cbP2MeMvJY.JournalEntryPage.u40cxe5938Mzl2xN]{Copia superpoderes}</p><p>Puedes copiar las habilidades, capacidades y superpoderes de otros.</p><p>@ability @Compendium[drsc-es-compendio-foundry.abilities.dVh39nh5ARUxreUc] @tier 1</p><p>@ability @Compendium[drsc-es-compendio-foundry.abilities.dVh39nh5ARUxreUc] @tier 1</p><p>@ability @Compendium[drsc-es-compendio-foundry.abilities.M0iEwKINCGPXPGZV] @tier 2</p><p>Elige uno de:</p><p>@ability @Compendium[drsc-es-compendio-foundry.abilities.lscDqx2Wr01LQYYS] @tier 3</p><p>@ability @Compendium[drsc-es-compendio-foundry.abilities.Y7ygaiwtWFKoXtVq] @tier 3</p><p>@ability @Compendium[drsc-es-compendio-foundry.abilities.k0mbb8xIW7Qk32cu] @tier 4</p><p>@ability @Compendium[drsc-es-compendio-foundry.abilities.blgdh4MwCM6lWInr] @tier 5</p><p>Elige uno de:</p><p>@ability @Compendium[drsc-es-compendio-foundry.abilities.UISaVyuVTEBtZqF3] @tier 6</p><p>@ability @Compendium[drsc-es-compendio-foundry.abilities.S3YLrEhhbxLCWAYy] @tier 6</p>",
+        "markdown": ""
+      },
+      "video": {
+        "controls": true,
+        "volume": 0.5
+      },
+      "src": null,
+      "system": {},
+      "ownership": {
+        "default": -1
+      },
+      "flags": {},
+      "_key": "!journal.pages!Xg3grGrAZnhyFrX9.D56cPQlLH6jqXpv2"
+    }
+  ]
+}

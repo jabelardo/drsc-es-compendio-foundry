@@ -1,0 +1,44 @@
+{
+  "name": "Bandas de hierro de tres",
+  "type": "cypher",
+  "img": "systems/cyphersystem/icons/items/cypher.svg",
+  "system": {
+    "version": 2,
+    "description": "<p><strong>Nivel:</strong> 1d6 + 3</p><p><strong>Aspecto:</strong> Tres bandas de hierro flexibles</p><p><strong>Efecto:</strong> Envolver el corazón del usuario con las bandas de hierro evita que se rompa por los problemas y la ansiedad. Mientras lleva las bandas, el usuario tiene éxito automáticamente en sus tres siguientes tiradas de Defensa por Intelecto contra cualquier cosa que le haga sentirse triste, temeroso, intimidado, etc. Cada vez que el Cypher se activa para proteger al usuario, una de las bandas se rompe. Cuando las tres bandas se rompen, el Cypher se agota.</p>",
+    "archived": false,
+    "favorite": false,
+    "basic": {
+      "level": "1d6+3",
+      "type": [
+        2,
+        1
+      ],
+      "identified": true
+    },
+    "settings": {
+      "general": {
+        "nameUnidentified": ""
+      }
+    }
+  },
+  "effects": [],
+  "flags": {},
+  "_stats": {
+    "systemId": "cyphersystem",
+    "systemVersion": "3.0.0",
+    "coreVersion": "12.330",
+    "createdTime": 1685278118309,
+    "modifiedTime": 1723474152077,
+    "lastModifiedBy": "8a7UeBuE2Te4Qbf0",
+    "compendiumSource": null,
+    "duplicateSource": null
+  },
+  "_id": "oXWFmnhmSQjoLiil",
+  "folder": null,
+  "sort": 0,
+  "ownership": {
+    "default": 0,
+    "yThCrv1jSfPXOC2U": 3
+  },
+  "_key": "!items!oXWFmnhmSQjoLiil"
+}

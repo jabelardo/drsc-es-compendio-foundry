@@ -1,0 +1,42 @@
+{
+  "type": "artifact",
+  "name": "Fiambrera del mago pobre",
+  "img": "systems/cyphersystem/icons/items/artifact.svg",
+  "system": {
+    "version": 2,
+    "description": "<p><strong>Nivel:</strong> 1d6</p><p><strong>Aspecto:</strong> Pequeña fiambrera metálica con la ilustración de una persona disfrutando de un almuerzo campestre</p><p><strong>Efecto:</strong> La fiambrera crea un juego de cubiertos compostables resistentes y un cuenco compostable lleno hasta el borde de unas gachas insípidas que proporcionan alimento suficiente para una persona durante un día (para dos personas si el artefacto es de nivel 5 o superior). Las gachas son hipoalergénicas, sin gluten, sin lácteos, sin carne y libres de crueldad animal.</p><p><strong>Agotamiento:</strong> 1 en 1d10</p>",
+    "archived": false,
+    "favorite": false,
+    "basic": {
+      "level": "1d6",
+      "depletion": "1 en [[/r 1d10 # Depletion roll]]",
+      "identified": true
+    },
+    "settings": {
+      "general": {
+        "nameUnidentified": ""
+      }
+    }
+  },
+  "effects": [],
+  "folder": null,
+  "flags": {},
+  "_stats": {
+    "compendiumSource": null,
+    "duplicateSource": null,
+    "coreVersion": "12.331",
+    "systemId": "cyphersystem",
+    "systemVersion": "3.1.1",
+    "createdTime": 1728664313328,
+    "modifiedTime": 1728664419602,
+    "lastModifiedBy": "8a7UeBuE2Te4Qbf0"
+  },
+  "_id": "IrfJODbNz1ba55cf",
+  "sort": 1100000,
+  "ownership": {
+    "default": 0,
+    "Y5l4os2gH4UB8COB": 3,
+    "8a7UeBuE2Te4Qbf0": 3
+  },
+  "_key": "!items!IrfJODbNz1ba55cf"
+}

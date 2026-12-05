@@ -1,0 +1,44 @@
+{
+  "name": "Vaso canopo corrupto",
+  "type": "cypher",
+  "img": "systems/cyphersystem/icons/items/cypher.svg",
+  "system": {
+    "version": 2,
+    "description": "<p><strong>Nivel:</strong> 1d6 + 1</p><p><strong>Aspecto:</strong> Tarro de arcilla o piedra tallada</p><p><strong>Efecto:</strong> Romper el tarro (que destruye los órganos conservados en su interior) otorga permanentemente al usuario un recurso (dos recursos si el nivel de Cypher es 6 o superior) en todos los ataques y defensas contra momias a corto alcance.</p>",
+    "archived": false,
+    "favorite": false,
+    "basic": {
+      "level": "1d6+1",
+      "type": [
+        2,
+        1
+      ],
+      "identified": true
+    },
+    "settings": {
+      "general": {
+        "nameUnidentified": ""
+      }
+    }
+  },
+  "effects": [],
+  "flags": {},
+  "_stats": {
+    "systemId": "cyphersystem",
+    "systemVersion": "3.0.0",
+    "coreVersion": "12.330",
+    "createdTime": 1683651103005,
+    "modifiedTime": 1723472788503,
+    "lastModifiedBy": "8a7UeBuE2Te4Qbf0",
+    "compendiumSource": null,
+    "duplicateSource": null
+  },
+  "_id": "sNTD3ATn9TzL3iKk",
+  "folder": null,
+  "sort": 0,
+  "ownership": {
+    "default": 0,
+    "yThCrv1jSfPXOC2U": 3
+  },
+  "_key": "!items!sNTD3ATn9TzL3iKk"
+}

@@ -1,0 +1,42 @@
+{
+  "type": "artifact",
+  "name": "Amigo cuervo",
+  "img": "systems/cyphersystem/icons/items/artifact.svg",
+  "system": {
+    "version": 2,
+    "description": "<p><strong>Nivel:</strong> 1d6 + 4</p><p><strong>Aspecto:</strong> Figurilla de bolsillo de un cuervo, con las plumas desgastadas de tanto acariciarla con cariño</p><p><strong>Efecto:</strong> Mientras el usuario lleve encima la figurilla y no haga daño, asuste ni ofenda de otro modo a ningún córvido vivo, una bandada de cuervos puede aparecer al azar una vez al día para ayudarle. Los cuervos llegan cuando les parece y actúan como cuervos, intentando ayudar al usuario de la forma que consideren más útil, como dejar caer piedras sobre la cabeza de un enemigo, avisarle de peligros que se acercan, traerle algo de comer, etc.</p><p><strong>Agotamiento:</strong> 1 en 1d100 (tira cada vez que llegan los cuervos)</p>",
+    "archived": false,
+    "favorite": false,
+    "basic": {
+      "level": "1d6 + 4",
+      "depletion": "1 en [[/r 1d100 # Depletion roll]]",
+      "identified": true
+    },
+    "settings": {
+      "general": {
+        "nameUnidentified": ""
+      }
+    }
+  },
+  "effects": [],
+  "folder": null,
+  "flags": {},
+  "_stats": {
+    "compendiumSource": null,
+    "duplicateSource": null,
+    "coreVersion": "12.331",
+    "systemId": "cyphersystem",
+    "systemVersion": "3.1.1",
+    "createdTime": 1728664313328,
+    "modifiedTime": 1728664313328,
+    "lastModifiedBy": "8a7UeBuE2Te4Qbf0"
+  },
+  "_id": "NUP2pfmN1HuCM6rC",
+  "sort": 2800000,
+  "ownership": {
+    "default": 0,
+    "Y5l4os2gH4UB8COB": 3,
+    "8a7UeBuE2Te4Qbf0": 3
+  },
+  "_key": "!items!NUP2pfmN1HuCM6rC"
+}

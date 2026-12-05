@@ -1,0 +1,41 @@
+{
+  "name": "Violín del Fossegrim",
+  "type": "artifact",
+  "img": "systems/cyphersystem/icons/items/artifact.svg",
+  "system": {
+    "version": 2,
+    "description": "<p><strong>Nivel:</strong> 1d6 + 2</p><p><strong>Aspecto:</strong> Violín desgastado por el agua</p><p><strong>Efecto:</strong> Tocar el violín hace que todos los que estén a una larga distancia se sientan atraídos por la música y se acerquen al jugador. Tras una ronda, todas las criaturas a corto alcance comienzan a bailar descontroladamente durante un número de rondas igual al nivel del artefacto. La única acción que pueden realizar mientras bailan es intentar liberarse del efecto (una acción de Intelecto igual al nivel del artefacto).</p><p><strong>Agotamiento:</strong> 1 en 1d20</p>",
+    "archived": false,
+    "favorite": false,
+    "basic": {
+      "level": "1d6+2",
+      "depletion": "1 en [[/r d20]]",
+      "identified": true
+    },
+    "settings": {
+      "general": {
+        "nameUnidentified": ""
+      }
+    }
+  },
+  "effects": [],
+  "flags": {},
+  "_stats": {
+    "systemId": "cyphersystem",
+    "systemVersion": "2.6.0",
+    "coreVersion": "12.328",
+    "createdTime": 1685299248415,
+    "modifiedTime": 1685302332334,
+    "lastModifiedBy": "yThCrv1jSfPXOC2U",
+    "compendiumSource": null,
+    "duplicateSource": null
+  },
+  "_id": "eXccrn31sLgt3jqw",
+  "folder": null,
+  "sort": 0,
+  "ownership": {
+    "default": 0,
+    "yThCrv1jSfPXOC2U": 3
+  },
+  "_key": "!items!eXccrn31sLgt3jqw"
+}

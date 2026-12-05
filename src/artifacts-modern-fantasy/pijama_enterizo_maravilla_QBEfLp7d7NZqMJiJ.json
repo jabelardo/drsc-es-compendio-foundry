@@ -1,0 +1,42 @@
+{
+  "type": "artifact",
+  "name": "Pijama enterizo maravilla",
+  "img": "systems/cyphersystem/icons/items/artifact.svg",
+  "system": {
+    "version": 2,
+    "description": "<p><strong>Nivel:</strong> 1d6 + 4</p><p><strong>Aspecto:</strong> Pijama enterizo para adultos con forma de animal, criatura imaginaria u otra entidad, que se ajusta perfectamente a quien lo lleva.</p><p><strong>Efecto:</strong> Cuando se lleva puesto, el pijama enterizo funciona como armadura ligera, pero da +1 adicional a la Armadura (+2 si el artefacto es de nivel 9 o superior) además del 1 de Armadura que suele dar la armadura ligera. Además, el usuario tiene un recurso en todas las tiradas de Defensa por Intelecto.</p><p><strong>Agotamiento:</strong> — (en cualquier momento, el DJ puede decidir que el pijama ha resistido suficientes ataques de Intelecto como para agotar esa capacidad, tras lo cual sigue funcionando como armadura)</p>",
+    "archived": false,
+    "favorite": false,
+    "basic": {
+      "level": "1d6 + 4",
+      "depletion": "1 en [[/r 1d20 # Depletion roll]]",
+      "identified": true
+    },
+    "settings": {
+      "general": {
+        "nameUnidentified": ""
+      }
+    }
+  },
+  "effects": [],
+  "folder": null,
+  "flags": {},
+  "_stats": {
+    "compendiumSource": null,
+    "duplicateSource": null,
+    "coreVersion": "12.331",
+    "systemId": "cyphersystem",
+    "systemVersion": "3.1.1",
+    "createdTime": 1728664313328,
+    "modifiedTime": 1728664313328,
+    "lastModifiedBy": "8a7UeBuE2Te4Qbf0"
+  },
+  "_id": "QBEfLp7d7NZqMJiJ",
+  "sort": 0,
+  "ownership": {
+    "default": 0,
+    "Y5l4os2gH4UB8COB": 3,
+    "8a7UeBuE2Te4Qbf0": 3
+  },
+  "_key": "!items!QBEfLp7d7NZqMJiJ"
+}

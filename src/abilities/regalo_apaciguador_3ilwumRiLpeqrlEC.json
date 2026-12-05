@@ -1,0 +1,60 @@
+{
+  "type": "ability",
+  "name": "Regalo apaciguador",
+  "img": "systems/cyphersystem/icons/items/ability.svg",
+  "system": {
+    "version": 2,
+    "description": "<p>Conjuras una chuchería que cabe en una mano y que agradará a una criatura dentro del alcance inmediato. El objeto es poco práctico y barato, pero encantador para la criatura. Algunos ejemplos son su tipo de galleta favorito, una pequeña bebida de café de autor o una figura de papiroflexia de su animal favorito. No sabes qué creará el hechizo, pero sabes que le agradará si se lo das como regalo. Si la criatura pasa un minuto disfrutando del objeto (por ejemplo, comiéndose la galleta, bebiéndose el café o examinando la figura), obtiene un recurso en una tarea de su elección durante la hora siguiente. Además de las opciones normales para usar Esfuerzo, puedes usar Esfuerzo para afectar a más criaturas: cada nivel de Esfuerzo afecta a una criatura más. Acción por objetivo para iniciar.</p>",
+    "archived": false,
+    "favorite": false,
+    "settings": {
+      "rollButton": {
+        "pool": "Pool",
+        "skill": "Practiced",
+        "assets": "0",
+        "effort1": "0",
+        "effort2": "0",
+        "effort3": "0",
+        "stepModifier": "eased",
+        "additionalSteps": 0,
+        "additionalCost": 0,
+        "damage": 0,
+        "damagePerLOE": 3,
+        "teen": "",
+        "bonus": 0,
+        "macroUuid": "",
+        "macroExecuteAsGM": false
+      },
+      "general": {
+        "sorting": "Ability",
+        "spellTier": "low",
+        "unmaskedForm": "Mask"
+      }
+    },
+    "basic": {
+      "cost": "2+",
+      "pool": "Intellect"
+    }
+  },
+  "effects": [],
+  "folder": null,
+  "flags": {},
+  "_stats": {
+    "compendiumSource": null,
+    "duplicateSource": null,
+    "coreVersion": "12.331",
+    "systemId": "cyphersystem",
+    "systemVersion": "3.2.1",
+    "createdTime": 1728663366998,
+    "modifiedTime": 1739971486831,
+    "lastModifiedBy": "8a7UeBuE2Te4Qbf0"
+  },
+  "_id": "3ilwumRiLpeqrlEC",
+  "sort": 4400000,
+  "ownership": {
+    "default": 0,
+    "Y5l4os2gH4UB8COB": 3,
+    "8a7UeBuE2Te4Qbf0": 3
+  },
+  "_key": "!items!3ilwumRiLpeqrlEC"
+}

@@ -1,0 +1,169 @@
+{
+  "name": "Fantasma de punto cero",
+  "type": "npc",
+  "img": "modules/drsc-es-compendio-foundry/img/tokens/aberration.webp",
+  "system": {
+    "version": 4,
+    "basic": {
+      "level": 3
+    },
+    "pools": {
+      "health": {
+        "value": 15,
+        "max": 15
+      }
+    },
+    "combat": {
+      "damage": 4,
+      "armor": 0
+    },
+    "description": "",
+    "notes": "<p>Las violaciones temporales de la conservación de la energía hacen que las \"partículas virtuales\" surjan de la nada de forma constante y aparentemente aleatoria, interactúen brevemente con la materia normal y luego desaparezcan. Los fantasmas de punto cero son colecciones de estas partículas que adoptan la forma de una entidad muy grande, casi como una araña, con muchas patas, tallos y brazos. Se desconoce qué hacen cuando no se manifiestan: ¿están enterradas en sólidos cercanos, en fase en otra dimensión, o simplemente no existen hasta que son llamadas a la existencia por algún acontecimiento cósmico aleatorio? Sea como fuere, los fantasmas de punto cero parecen preferir las zonas no iluminadas o escasamente iluminadas de las naves espaciales y estaciones alejadas de cualquier planeta, cuando parecen salir con dificultad de las superficies sólidas, levantando una nube de sombra.</p><p><strong>Motivación:</strong> Alimentación (carne)</p><p><strong>Entorno:</strong> Cualquier lugar oscuro</p><p><strong>Salud:</strong> 15</p><p><strong>Daño que inflige:</strong> 4 puntos</p><p><strong>Movimiento:</strong> Corto; corto al trepar</p><p><strong>Ajustes</strong>: Nivel 4 para Defensa por Velocidad por a una nube de sombras que rodea al fantasma de punto cero.</p><p><strong>Combate:</strong> Un fantasma de punto cero ataca con las puntas de sus patas y tentáculos en forma de aguja. Una víctima que recibe daño debe tener éxito en una tarea de Defensa por Vigor, o envenenarse, el efecto de lo cual es descender un grado en el registro de daño. La víctima debe seguir luchando contra el veneno hasta que tenga éxito o descienda tres grados en el registro de daño; sin embargo, los que descienden al tercer grado en el registro de daño por el veneno de un fantasma no están muertos. Están paralizados y no pueden moverse durante aproximadamente un minuto. Si un fantasma no está ocupado en otra cosa, puede agarrar a una víctima paralizada y volver a desaparecer. La mayoría de las víctimas que desaparecen así no vuelven a ser vistas.</p><p>Los fantasmas de punto cero pueden aparecer y desaparecer en su turno una vez cada pocos minutos. Cuando lo hacen, vuelven con toda su salud.</p><p><strong>Interacción:</strong> Los fantasmas de punto cero son tan inteligentes y depredadores como los lobos.</p><p><strong>Uso:</strong> La nave espacial abandonada está extrañamente vacía de cuerpos. Es como si todos hubieran desaparecido. Hay signos de lucha, aunque no está claro con qué</p><blockquote><p><strong>Intromisión del DJ (grupo):</strong> Las fuentes de luz cercanas fallan. Los ataques y defensas contra los fantasmas de punto cero se ven obstaculizados en dos grados para los personajes incapaces de ver en la oscuridad.</p></blockquote>",
+    "settings": {
+      "general": {
+        "initiativeBonus": 0,
+        "hideArchive": false
+      },
+      "equipment": {
+        "ammo": {
+          "active": false
+        },
+        "attacks": {
+          "active": false
+        },
+        "armor": {
+          "active": false
+        },
+        "cyphers": {
+          "active": false,
+          "label": ""
+        },
+        "artifacts": {
+          "active": false,
+          "label": ""
+        },
+        "oddities": {
+          "active": false,
+          "label": ""
+        },
+        "materials": {
+          "active": false,
+          "label": ""
+        }
+      }
+    }
+  },
+  "prototypeToken": {
+    "name": "Fantasma de punto cero",
+    "displayName": 50,
+    "actorLink": false,
+    "texture": {
+      "src": "modules/drsc-es-compendio-foundry/img/tokens/aberration.webp",
+      "scaleX": 1,
+      "scaleY": 1,
+      "offsetX": 0,
+      "offsetY": 0,
+      "rotation": 0,
+      "tint": "#ffffff",
+      "anchorX": 0.5,
+      "anchorY": 0.5,
+      "fit": "contain",
+      "alphaThreshold": 0.75
+    },
+    "width": 1,
+    "height": 1,
+    "lockRotation": false,
+    "rotation": 0,
+    "alpha": 1,
+    "disposition": -1,
+    "displayBars": 20,
+    "bar1": {
+      "attribute": "pools.health"
+    },
+    "bar2": {
+      "attribute": "basic.level"
+    },
+    "light": {
+      "alpha": 0.5,
+      "angle": 360,
+      "bright": 0,
+      "color": null,
+      "coloration": 1,
+      "dim": 0,
+      "attenuation": 0.5,
+      "luminosity": 0.5,
+      "saturation": 0,
+      "contrast": 0,
+      "shadows": 0,
+      "animation": {
+        "type": null,
+        "speed": 5,
+        "intensity": 5,
+        "reverse": false
+      },
+      "darkness": {
+        "min": 0,
+        "max": 1
+      },
+      "negative": false,
+      "priority": 0
+    },
+    "sight": {
+      "enabled": false,
+      "range": 0,
+      "angle": 360,
+      "visionMode": "basic",
+      "color": null,
+      "attenuation": 0.1,
+      "brightness": 0,
+      "saturation": 0,
+      "contrast": 0
+    },
+    "detectionModes": [],
+    "flags": {},
+    "randomImg": false,
+    "appendNumber": false,
+    "prependAdjective": false,
+    "hexagonalShape": 0,
+    "occludable": {
+      "radius": 0
+    },
+    "ring": {
+      "enabled": false,
+      "colors": {
+        "ring": null,
+        "background": null
+      },
+      "effects": 1,
+      "subject": {
+        "scale": 1,
+        "texture": null
+      }
+    }
+  },
+  "items": [],
+  "effects": [],
+  "ownership": {
+    "default": 0,
+    "yThCrv1jSfPXOC2U": 3
+  },
+  "flags": {
+    "core": {
+      "sourceId": "Actor.WQKyliMXHJFDZbe7"
+    }
+  },
+  "_stats": {
+    "systemId": "cyphersystem",
+    "systemVersion": "2.11.1",
+    "coreVersion": "12.331",
+    "createdTime": 1676462600747,
+    "modifiedTime": 1744894349015,
+    "lastModifiedBy": "8a7UeBuE2Te4Qbf0",
+    "compendiumSource": "Actor.WQKyliMXHJFDZbe7",
+    "duplicateSource": null
+  },
+  "folder": null,
+  "sort": 5700000,
+  "_id": "C57bV51t7djChzdT",
+  "_key": "!actors!C57bV51t7djChzdT"
+}

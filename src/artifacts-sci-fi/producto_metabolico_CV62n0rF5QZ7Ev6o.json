@@ -1,0 +1,41 @@
+{
+  "name": "Producto Metabólico",
+  "type": "artifact",
+  "img": "systems/cyphersystem/icons/items/artifact.svg",
+  "system": {
+    "version": 2,
+    "description": "<p><strong>Nivel:</strong> 1d6 + 1</p><p><strong>Aspecto:</strong> Varilla metálica de 1 m [4 pies] de material desconocido</p><p><strong>Efecto:</strong> Cuando se toca a un objetivo vivo (posiblemente como ataque), la vara inyecta un potente cóctel de biomoléculas artificiales, paralizando al objetivo durante un minuto. El portador de la vara también puede elegir uno de los siguientes efectos adicionales, si se establece antes de atacar.</p><ul><li><p><strong>Agresión:</strong> Las tendencias agresivas del objetivo aumentan durante una hora, durante la cual el objetivo ataca a casi todo lo que encuentra.</p></li><li><p><strong>Calma:</strong> Las tendencias agresivas del objetivo se atenúan durante una hora, durante la cual el objetivo responde a los ataques pero nunca los inicia.</p></li><li><p><strong>Hibernación:</strong> El objetivo entra en hibernación, un sueño similar al coma en el que su metabolismo se ralentiza. Puede pasar meses sin comer ni beber y con una fracción del aire que necesitaría normalmente. Los sonidos fuertes, el daño, los pinchazos persistentes y similares despiertan a alguien en hibernación.</p></li></ul><p><strong>Agotamiento:</strong> 1 en 1d20</p>",
+    "archived": false,
+    "favorite": false,
+    "basic": {
+      "level": "1d6+1",
+      "depletion": "1 en [[/r d20]]",
+      "identified": true
+    },
+    "settings": {
+      "general": {
+        "nameUnidentified": ""
+      }
+    }
+  },
+  "effects": [],
+  "flags": {},
+  "_stats": {
+    "systemId": "cyphersystem",
+    "systemVersion": "2.3.0",
+    "coreVersion": "12.328",
+    "createdTime": 1676817955486,
+    "modifiedTime": 1676818571515,
+    "lastModifiedBy": "yThCrv1jSfPXOC2U",
+    "compendiumSource": null,
+    "duplicateSource": null
+  },
+  "_id": "CV62n0rF5QZ7Ev6o",
+  "folder": null,
+  "sort": 0,
+  "ownership": {
+    "default": 0,
+    "yThCrv1jSfPXOC2U": 3
+  },
+  "_key": "!items!CV62n0rF5QZ7Ev6o"
+}

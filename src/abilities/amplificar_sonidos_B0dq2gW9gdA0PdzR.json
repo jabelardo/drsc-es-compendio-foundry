@@ -1,0 +1,63 @@
+{
+  "_id": "B0dq2gW9gdA0PdzR",
+  "name": "Amplificar sonidos",
+  "type": "ability",
+  "img": "systems/cyphersystem/icons/items/ability.svg",
+  "effects": [],
+  "folder": null,
+  "sort": 0,
+  "flags": {
+    "core": {
+      "sourceId": "Compendium.drsc-es-compendio-foundry.abilities.B0dq2gW9gdA0PdzR"
+    }
+  },
+  "system": {
+    "version": 2,
+    "description": "<p>Durante un minuto, puedes amplificar sonidos lejanos o pequeños para poder escucharlos con claridad, incluso si se trata de una conversación o del sonido de un pequeño animal moviéndose por una madriguera subterránea hasta una muy larga distancia. Puedes intentar percibir el sonido incluso si hay barreras intermedias que lo bloquean o el sonido es muy leve, aunque esto requiere unas cuantas rondas adicionales de concentración. Discriminar el sonido que deseas en un entorno ruidoso también podría requerir unas cuantas rondas adicionales de concentración mientras exploras auditivamente el paisaje sonoro circundante. Con el tiempo suficiente, podrías localizar todas las conversaciones, todas las criaturas que respiran y todos los aparatos que crean ruido dentro de tu alcance. Acción para iniciar, hasta varias rondas a completar, dependiendo de la dificultad de la tarea.</p>",
+    "archived": false,
+    "favorite": false,
+    "settings": {
+      "rollButton": {
+        "pool": "Pool",
+        "skill": "Practiced",
+        "assets": 0,
+        "effort1": 0,
+        "effort2": 0,
+        "effort3": 0,
+        "stepModifier": "eased",
+        "additionalSteps": 0,
+        "additionalCost": 0,
+        "damage": 0,
+        "damagePerLOE": 3,
+        "teen": "",
+        "bonus": 0,
+        "macroUuid": "",
+        "macroExecuteAsGM": false
+      },
+      "general": {
+        "sorting": "Ability",
+        "spellTier": "low",
+        "unmaskedForm": "Mask"
+      }
+    },
+    "basic": {
+      "cost": "2",
+      "pool": "Might"
+    }
+  },
+  "ownership": {
+    "default": 0,
+    "k2TkElLx959B0lm5": 3
+  },
+  "_stats": {
+    "systemId": "cyphersystem",
+    "systemVersion": "2.0.0-a1",
+    "coreVersion": "12.328",
+    "createdTime": null,
+    "modifiedTime": 1664959713215,
+    "lastModifiedBy": "rLeavHPrdkq6xjNt",
+    "compendiumSource": "Compendium.drsc-es-compendio-foundry.abilities.B0dq2gW9gdA0PdzR",
+    "duplicateSource": null
+  },
+  "_key": "!items!B0dq2gW9gdA0PdzR"
+}

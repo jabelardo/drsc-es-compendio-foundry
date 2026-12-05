@@ -1,0 +1,23 @@
+{
+  "name": "Fantástico",
+  "sorting": "m",
+  "folder": null,
+  "type": "Item",
+  "_id": "gkYo5X2yW7MnnBGx",
+  "sort": 100000,
+  "color": null,
+  "flags": {},
+  "_stats": {
+    "systemId": "cyphersystem",
+    "systemVersion": "2.6.2",
+    "coreVersion": "12.330",
+    "createdTime": null,
+    "modifiedTime": 1723455244587,
+    "lastModifiedBy": "yQ04FTMpPtlSIXuw",
+    "compendiumSource": null,
+    "duplicateSource": null
+  },
+  "description": "",
+  "_key": "!folders!gkYo5X2yW7MnnBGx",
+  "img": null
+}

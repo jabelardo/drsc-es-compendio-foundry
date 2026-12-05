@@ -1,0 +1,41 @@
+{
+  "name": "Soldadito de plomo tenaz",
+  "type": "artifact",
+  "img": "systems/cyphersystem/icons/items/artifact.svg",
+  "system": {
+    "version": 2,
+    "description": "<p><strong>Nivel:</strong> 1d6 + 2</p><p><strong>Aspecto:</strong> Pequeño soldadito de plomo con una pierna</p><p><strong>Efecto:</strong> Otorga al usuario que le falte una miembro, la capacidad de transformar el soldadito de plomo en una prótesis con la apariencia que elija. La extremidad aumenta de forma permanente la Reserva de Velocidad o la Reserva de Vigor máximas del usuario (a elección del usuario) en 5 puntos (o 7 puntos si el artefacto es de nivel 6 o superior).</p><p><strong>Agotamiento:</strong> -</p><blockquote><p>Se rumorea que hay varios artefactos que crean partes del cuerpo protésicas o restauran miembros perdidos, como Bailarina de papel, Doncella sin manos y Serpiente de Bianca.</p></blockquote>",
+    "archived": false,
+    "favorite": false,
+    "basic": {
+      "level": "1d6+2",
+      "depletion": "—",
+      "identified": true
+    },
+    "settings": {
+      "general": {
+        "nameUnidentified": ""
+      }
+    }
+  },
+  "effects": [],
+  "flags": {},
+  "_stats": {
+    "systemId": "cyphersystem",
+    "systemVersion": "2.6.0",
+    "coreVersion": "12.328",
+    "createdTime": 1685301453111,
+    "modifiedTime": 1685302332336,
+    "lastModifiedBy": "yThCrv1jSfPXOC2U",
+    "compendiumSource": null,
+    "duplicateSource": null
+  },
+  "_id": "2QZv5SQz2SldQEmz",
+  "folder": null,
+  "sort": 0,
+  "ownership": {
+    "default": 0,
+    "yThCrv1jSfPXOC2U": 3
+  },
+  "_key": "!items!2QZv5SQz2SldQEmz"
+}

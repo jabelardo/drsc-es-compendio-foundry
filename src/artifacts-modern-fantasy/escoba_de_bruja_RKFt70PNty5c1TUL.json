@@ -1,0 +1,42 @@
+{
+  "type": "artifact",
+  "name": "Escoba de bruja",
+  "img": "systems/cyphersystem/icons/items/artifact.svg",
+  "system": {
+    "version": 2,
+    "description": "<p><strong>Nivel:</strong> 1d6 + 2</p><p><strong>Aspecto:</strong> Escoba de madera larga</p><p><strong>Efecto:</strong> Como vehículo volador, la escoba puede ser conducida una larga distancia cada ronda. En viajes prolongados, puede moverse hasta 160 km [100 millas] por hora.</p><p>El portador puede invocar a la escoba para que le conceda un potente estado alucinógeno que dura cuatro horas, durante las cuales todas las tareas se ven obstaculizadas. Una vez finalizadas las alucinaciones, las tareas de Intelecto del portador se ven aliviadas durante los diez minutos siguientes.</p><p><strong>Agotamiento:</strong> 1 en 1d20</p>",
+    "archived": false,
+    "favorite": false,
+    "basic": {
+      "level": "1d6 + 2",
+      "depletion": "1 en [[/r 1d20 # Depletion roll]]",
+      "identified": true
+    },
+    "settings": {
+      "general": {
+        "nameUnidentified": ""
+      }
+    }
+  },
+  "effects": [],
+  "folder": null,
+  "flags": {},
+  "_stats": {
+    "compendiumSource": null,
+    "duplicateSource": null,
+    "coreVersion": "12.331",
+    "systemId": "cyphersystem",
+    "systemVersion": "3.1.1",
+    "createdTime": 1728664313328,
+    "modifiedTime": 1728664436071,
+    "lastModifiedBy": "8a7UeBuE2Te4Qbf0"
+  },
+  "_id": "RKFt70PNty5c1TUL",
+  "sort": 0,
+  "ownership": {
+    "default": 0,
+    "Y5l4os2gH4UB8COB": 3,
+    "8a7UeBuE2Te4Qbf0": 3
+  },
+  "_key": "!items!RKFt70PNty5c1TUL"
+}

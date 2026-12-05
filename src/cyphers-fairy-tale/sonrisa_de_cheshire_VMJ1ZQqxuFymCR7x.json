@@ -1,0 +1,44 @@
+{
+  "name": "Sonrisa de Cheshire",
+  "type": "cypher",
+  "img": "systems/cyphersystem/icons/items/cypher.svg",
+  "system": {
+    "version": 2,
+    "description": "<p><strong>Nivel:</strong> 1d6</p><p><strong>Aspecto:</strong> Sonrisa traviesa</p><p><strong>Efecto:</strong> Cuando se cuelga en el aire, la sonrisa se transforma lentamente en un Gato de Cheshire gris que parece estar hecho principalmente de humo y sombra. Tiene unos enormes ojos azules y una enorme sonrisa. El gato actúa como una criatura (nivel igual al nivel del Cypher) con mente propia, aunque probablemente ayude a la persona que activó el Cypher. Permanece durante diez minutos y luego se desvanece lentamente, hasta que incluso la sonrisa original ha desaparecido.</p>",
+    "archived": false,
+    "favorite": false,
+    "basic": {
+      "level": "1d6",
+      "type": [
+        2,
+        1
+      ],
+      "identified": true
+    },
+    "settings": {
+      "general": {
+        "nameUnidentified": ""
+      }
+    }
+  },
+  "effects": [],
+  "flags": {},
+  "_stats": {
+    "systemId": "cyphersystem",
+    "systemVersion": "3.0.0",
+    "coreVersion": "12.330",
+    "createdTime": 1685276449921,
+    "modifiedTime": 1723474151786,
+    "lastModifiedBy": "8a7UeBuE2Te4Qbf0",
+    "compendiumSource": null,
+    "duplicateSource": null
+  },
+  "_id": "VMJ1ZQqxuFymCR7x",
+  "folder": null,
+  "sort": 0,
+  "ownership": {
+    "default": 0,
+    "yThCrv1jSfPXOC2U": 3
+  },
+  "_key": "!items!VMJ1ZQqxuFymCR7x"
+}

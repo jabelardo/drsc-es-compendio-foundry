@@ -1,0 +1,60 @@
+{
+  "name": "Libro de todos los hechizos",
+  "type": "artifact",
+  "img": "systems/cyphersystem/icons/items/artifact.svg",
+  "effects": [],
+  "flags": {
+    "core": {
+      "sourceId": "Compendium.drsc-es-compendio-foundry.artifacts-fantasy.6yLLScnavFZBbToW"
+    }
+  },
+  "system": {
+    "version": 2,
+    "description": "<p><strong>Nivel:</strong> 1d6 + 2</p><p><strong>Aspecto:</strong> Tomo pesado lleno de páginas de runas de hechizos</p><p><strong>Efecto:</strong> Se dice que este misterioso libro de hechizos contiene el conocimiento de cientos de hechizos, tal vez incluso todos los hechizos. Cada conjunto de páginas opuestas incluye las runas mágicas para un hechizo y una descripción del hechizo y cómo usarlo.</p><p>Cuando un personaje abre el libro por primera vez, el DJ determina al azar qué tipo de hechizo se muestra tirando en la siguiente tabla, y luego tirando en la tabla indicada en el Documento de Referencia del Sistema Cypher:</p><table><thead><tr><th>d6</th><th>Tipo de Cypher</th></tr></thead><tbody><tr><td>1–2</td><td>Tira en la @UUID[Compendium.drsc-es-compendio-foundry.cypher-journals.JournalEntry.J1P18snvzJb8lmwH.JournalEntryPage.Tq2ProzXf0sTt0wK]{Tabla de Cyphers manifiestos}</td></tr><tr><td>3-5</td><td>Tira en la @UUID[Compendium.drsc-es-compendio-foundry.cypher-journals.JournalEntry.J1P18snvzJb8lmwH.JournalEntryPage.siMoMQEoibOPRUrl]{Tabla de Cyphers fantásticos}</td></tr><tr><td>6</td><td>Tira en la @UUID[Compendium.drsc-es-compendio-foundry.cypher-journals.JournalEntry.J1P18snvzJb8lmwH.JournalEntryPage.bt0bHkeiPy28E8AM]{Tabla de Cyphers sutiles}</td></tr></tbody></table><p>El portador puede lanzar el hechizo de la página como si se tratara de un Cypher con un nivel igual al nivel del libro. Esto no elimina el hechizo de la página (puede lanzarse una y otra vez), pero requiere una tirada de agotamiento.</p><p>Como parte de otra acción, el portador puede pasar la página para encontrar un nuevo hechizo, pero sólo hacia delante, nunca hacia atrás. Se dice que pasar a la última página hace que el libro desaparezca y aparezca en otro lugar del mundo.</p><p>El artefacto siempre recuerda la última página por la que pasó. Al abrir el libro, siempre aparece esa página. Intentar copiar, eliminar o destruir una página sólo hace que el libro vuelva por sí solo a una página posterior.</p><p><strong>Agotamiento:</strong> 1 en 1d100 (Se comprueba cada vez que se utiliza el libro o el portador pasa una página. La probabilidad de agotamiento aumenta en 1 cada vez que se usa [1 en 1d100, 2 en 1d100, 3 en 1d100, etc.]. En lugar de agotarse, el libro podría pasar a una página posterior, o desaparecer y reaparecer en otro lugar del mundo).</p>",
+    "archived": false,
+    "favorite": false,
+    "basic": {
+      "level": "1d6+2",
+      "depletion": "1 en [[/r 1d100 # Depletion roll]]",
+      "identified": true
+    },
+    "settings": {
+      "general": {
+        "nameUnidentified": ""
+      }
+    },
+    "rollButton": {
+      "pool": "Pool",
+      "skill": "Practiced",
+      "assets": 0,
+      "effort1": 0,
+      "effort2": 0,
+      "effort3": 0,
+      "stepModifier": "eased",
+      "additionalSteps": 0,
+      "additionalCost": 0,
+      "damage": 0,
+      "damagePerLOE": 3,
+      "teen": "",
+      "bonus": 0
+    }
+  },
+  "_stats": {
+    "systemId": "cyphersystem",
+    "systemVersion": "2.3.0",
+    "coreVersion": "12.328",
+    "createdTime": 1676367597885,
+    "modifiedTime": 1676451418814,
+    "lastModifiedBy": "yThCrv1jSfPXOC2U",
+    "compendiumSource": "Compendium.drsc-es-compendio-foundry.artifacts-fantasy.6yLLScnavFZBbToW",
+    "duplicateSource": null
+  },
+  "folder": null,
+  "sort": 0,
+  "ownership": {
+    "default": 0,
+    "yThCrv1jSfPXOC2U": 3
+  },
+  "_id": "zj9w31ZJ4atMxA1H",
+  "_key": "!items!zj9w31ZJ4atMxA1H"
+}

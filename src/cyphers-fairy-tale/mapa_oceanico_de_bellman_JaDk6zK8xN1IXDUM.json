@@ -1,0 +1,44 @@
+{
+  "name": "Mapa oceánico de Bellman",
+  "type": "cypher",
+  "img": "systems/cyphersystem/icons/items/cypher.svg",
+  "system": {
+    "version": 2,
+    "description": "<p><strong>Nivel:</strong> 1d6 + 2</p><p><strong>Aspecto:</strong> Hoja de papel en blanco enrollada y atada con un lazo para el cabello</p><p><strong>Efecto:</strong> Cuando se desenrolla, convence a todos los que se encuentran a corto alcance de que el personaje que sostiene el mapa sabe mucho más que ellos. Durante los siguientes diez minutos, los seres afectados ven al portador del mapa como su líder o guía, no le atacarán y, en general, harán lo que les pida (todas las interacciones sociales con los afectados se alivian dos grados).</p>",
+    "archived": false,
+    "favorite": false,
+    "basic": {
+      "level": "1d6+2",
+      "type": [
+        2,
+        1
+      ],
+      "identified": true
+    },
+    "settings": {
+      "general": {
+        "nameUnidentified": ""
+      }
+    }
+  },
+  "effects": [],
+  "flags": {},
+  "_stats": {
+    "systemId": "cyphersystem",
+    "systemVersion": "3.0.0",
+    "coreVersion": "12.330",
+    "createdTime": 1685275944154,
+    "modifiedTime": 1723474150830,
+    "lastModifiedBy": "8a7UeBuE2Te4Qbf0",
+    "compendiumSource": null,
+    "duplicateSource": null
+  },
+  "_id": "JaDk6zK8xN1IXDUM",
+  "folder": null,
+  "sort": 0,
+  "ownership": {
+    "default": 0,
+    "yThCrv1jSfPXOC2U": 3
+  },
+  "_key": "!items!JaDk6zK8xN1IXDUM"
+}

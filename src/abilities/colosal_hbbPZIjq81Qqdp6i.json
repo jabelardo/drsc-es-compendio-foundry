@@ -1,0 +1,63 @@
+{
+  "_id": "hbbPZIjq81Qqdp6i",
+  "name": "Colosal",
+  "type": "ability",
+  "img": "systems/cyphersystem/icons/items/ability.svg",
+  "effects": [],
+  "folder": null,
+  "sort": 0,
+  "flags": {
+    "core": {
+      "sourceId": "Compendium.drsc-es-compendio-foundry.abilities.hbbPZIjq81Qqdp6i"
+    }
+  },
+  "system": {
+    "version": 2,
+    "description": "<p>Cuando usas @UUID[Compendium.drsc-es-compendio-foundry.abilities.Item.HDYOv1V10xpFbFI7]{Agrandar}, puedes elegir crecer hasta una altura base de 18 m [60 pies]. Cuando lo haces, añades 5 puntos temporales más a tu Reserva de Vigor (más los de @UUID[Compendium.drsc-es-compendio-foundry.abilities.Item.0XYaYNoQzrYYKR4p]{Gigantesco} y @UUID[Compendium.drsc-es-compendio-foundry.abilities.Item.GmMePJHTRl6PshR6]{Más grande}), e infliges 2 puntos de daño adicional con ataques melé (más los de tu capacidad @UUID[Compendium.drsc-es-compendio-foundry.abilities.Item.uNzF1oQKJ6T1yqL4]{Enorme}). Por cada nivel de Esfuerzo que apliques para aumentar más tu altura, tu altura total aumenta en 3 m [10 pies], y añades 1 punto más a tu Reserva de Vigor. Así, la primera vez que usas @UUID[Compendium.drsc-es-compendio-foundry.abilities.Item.HDYOv1V10xpFbFI7]{Agrandar} después de una Tirada de Recuperación de diez horas, si aplicas dos niveles de Esfuerzo, tu altura base es de 24 m [80 pies], y añades un total de 17 puntos temporales a tu Reserva de Vigor. Capacitador.</p>",
+    "archived": false,
+    "favorite": false,
+    "settings": {
+      "rollButton": {
+        "pool": "Pool",
+        "skill": "Practiced",
+        "assets": 0,
+        "effort1": 0,
+        "effort2": 0,
+        "effort3": 0,
+        "stepModifier": "eased",
+        "additionalSteps": 0,
+        "additionalCost": 0,
+        "damage": 0,
+        "damagePerLOE": 3,
+        "teen": "",
+        "bonus": 0,
+        "macroUuid": "",
+        "macroExecuteAsGM": false
+      },
+      "general": {
+        "sorting": "Ability",
+        "spellTier": "low",
+        "unmaskedForm": "Mask"
+      }
+    },
+    "basic": {
+      "cost": "0",
+      "pool": "Pool"
+    }
+  },
+  "ownership": {
+    "default": 0,
+    "k2TkElLx959B0lm5": 3
+  },
+  "_stats": {
+    "systemId": "cyphersystem",
+    "systemVersion": "2.0.0-a1",
+    "coreVersion": "12.328",
+    "createdTime": null,
+    "modifiedTime": 1664959715151,
+    "lastModifiedBy": "rLeavHPrdkq6xjNt",
+    "compendiumSource": "Compendium.drsc-es-compendio-foundry.abilities.hbbPZIjq81Qqdp6i",
+    "duplicateSource": null
+  },
+  "_key": "!items!hbbPZIjq81Qqdp6i"
+}

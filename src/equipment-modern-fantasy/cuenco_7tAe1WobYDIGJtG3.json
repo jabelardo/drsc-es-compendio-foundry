@@ -1,0 +1,44 @@
+{
+  "folder": "7H0QngjCwUdX5Ro7",
+  "name": "Cuenco",
+  "type": "equipment",
+  "img": "systems/cyphersystem/icons/items/equipment.svg",
+  "system": {
+    "version": 2,
+    "description": "",
+    "archived": false,
+    "favorite": false,
+    "basic": {
+      "level": null,
+      "quantity": 1
+    },
+    "settings": {
+      "general": {
+        "sorting": "Equipment"
+      }
+    },
+    "price": {
+      "category": "inexpensive",
+      "priceTag": ""
+    }
+  },
+  "effects": [],
+  "sort": 0,
+  "ownership": {
+    "default": 0,
+    "8a7UeBuE2Te4Qbf0": 3
+  },
+  "flags": {},
+  "_stats": {
+    "compendiumSource": null,
+    "duplicateSource": "Item.4PcJd7qVauNKzmJV",
+    "coreVersion": "12.331",
+    "systemId": "cyphersystem",
+    "systemVersion": "3.2.1",
+    "createdTime": 1744834146087,
+    "modifiedTime": 1744834146087,
+    "lastModifiedBy": "8a7UeBuE2Te4Qbf0"
+  },
+  "_id": "7tAe1WobYDIGJtG3",
+  "_key": "!items!7tAe1WobYDIGJtG3"
+}

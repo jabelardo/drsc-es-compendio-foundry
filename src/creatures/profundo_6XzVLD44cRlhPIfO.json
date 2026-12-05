@@ -1,0 +1,173 @@
+{
+  "_id": "6XzVLD44cRlhPIfO",
+  "name": "Profundo",
+  "type": "npc",
+  "img": "modules/drsc-es-compendio-foundry/img/tokens/monstrous-humanoid.webp",
+  "items": [],
+  "effects": [],
+  "folder": null,
+  "sort": 4300000,
+  "flags": {},
+  "system": {
+    "version": 4,
+    "basic": {
+      "level": 4,
+      "biography": ""
+    },
+    "pools": {
+      "health": {
+        "value": 15,
+        "max": 15
+      }
+    },
+    "combat": {
+      "damage": 5,
+      "armor": 2
+    },
+    "description": "",
+    "notes": "<p>Algunos profundos habitan en regiones costeras en tierra, normalmente en pueblos aislados donde pueden intentar pasar por humanos. Son capaces de respirar tanto aire como agua. La mayoría, sin embargo, prosperan en las profundidades del océano, en antiguas ciudades submarinas como la \"ciclópea y multicolor Y'ha-nthlei\". Los profundos a veces se reproducen con humanos dementes para producir crías escamosas que acaban convirtiéndose plenamente en profundos mucho después de la madurez (o incluso de la mediana edad).</p><p><strong>Motivación:</strong> Alimentación (carne)</p><p><strong>Entorno:</strong> Cualquier lugar cerca de una gran masa de agua salada</p><p><strong>Salud:</strong> 15</p><p><strong>Daño que inflige:</strong> 5 puntos</p><p><strong>Armadura:</strong> 2</p><p><strong>Movimiento:</strong> Corto en tierra; largo en el agua</p><p><strong>Ajustes:</strong> Nivel 6 para nadar; nivel 3 para percepción</p><p><strong>Combate:</strong> Los profundos atacan con dientes y garras la mayoría de las veces, aunque ocasionalmente uno puede usar un arma. No suelen dar cuartel, ni pedirlo. Su piel está sujeta a la desecación, y reciben 1 punto de daño adicional (ignora la Armadura) de cualquier ataque que inflija daño por fuego o calor. Debido a esta debilidad, los profundos a veces retroceden ante los ataques de fuego y fuego.</p><p><strong>Interacción:</strong> Los profundos son una extraña mezcla de alienación total y vestigios de humanidad perdida. Sin embargo, son criaturas asquerosas y degeneradas para los estándares humanos. Muchos aún conservan la capacidad de hablar idiomas humanos, pero todos hablan su propia lengua arrastrada y sobrenatural.</p><p>Los Profundos pasan mucho tiempo en la adoración sincera de sus dioses, la Madre Hidra, el Padre Dagon y Cthulhu. Su religión exige frecuentes sacrificios de sangre.</p><p><strong>Uso:</strong> Los PJs entran a un pequeño pueblo costero donde todos parecen distantes y extraños. Algunos aldeanos parecen estar enfermas y malformadas, tal vez por mutaciones o defectos de nacimiento. Otros aldeanos tienen la piel escamosa porque se están transformando en profundos. Y, por supuesto, los verdaderos profundos también se esconden dentro de la comunidad.</p><p><strong>Botín:</strong> Algunos profundos tendrán un Cypher.</p><blockquote><p><strong>Intromisión del DJ:</strong> El profundo produce una red y la lanza sobre el personaje. La única acción física que puede realizar la víctima es intentar liberarse, como acción basada en el Vigor o en la Velocidad.</p></blockquote>",
+    "settings": {
+      "general": {
+        "initiativeBonus": 0,
+        "hideArchive": false
+      },
+      "equipment": {
+        "ammo": {
+          "active": false
+        },
+        "attacks": {
+          "active": false
+        },
+        "armor": {
+          "active": false
+        },
+        "cyphers": {
+          "active": false,
+          "label": ""
+        },
+        "artifacts": {
+          "active": false,
+          "label": ""
+        },
+        "oddities": {
+          "active": false,
+          "label": ""
+        },
+        "materials": {
+          "active": false,
+          "label": ""
+        }
+      },
+      "skills": {},
+      "abilities": {}
+    },
+    "teen": {
+      "pools": {},
+      "basic": {},
+      "settings": {}
+    }
+  },
+  "ownership": {
+    "default": 0,
+    "N1n5f3sdQOJFmoJe": 3
+  },
+  "prototypeToken": {
+    "name": "Profundo",
+    "displayName": 50,
+    "actorLink": false,
+    "width": 1,
+    "height": 1,
+    "lockRotation": false,
+    "rotation": 0,
+    "alpha": 1,
+    "light": {
+      "alpha": 0.5,
+      "angle": 360,
+      "bright": 0,
+      "coloration": 1,
+      "dim": 0,
+      "luminosity": 0.5,
+      "saturation": 0,
+      "contrast": 0,
+      "shadows": 0,
+      "animation": {
+        "speed": 5,
+        "intensity": 5,
+        "reverse": false,
+        "type": null
+      },
+      "darkness": {
+        "min": 0,
+        "max": 1
+      },
+      "attenuation": 0.5,
+      "color": null,
+      "negative": false,
+      "priority": 0
+    },
+    "disposition": -1,
+    "displayBars": 20,
+    "bar1": {
+      "attribute": "pools.health"
+    },
+    "bar2": {
+      "attribute": "basic.level"
+    },
+    "flags": {},
+    "randomImg": false,
+    "texture": {
+      "src": "modules/drsc-es-compendio-foundry/img/tokens/monstrous-humanoid.webp",
+      "scaleX": 1,
+      "scaleY": 1,
+      "offsetX": 0,
+      "offsetY": 0,
+      "rotation": 0,
+      "tint": "#ffffff",
+      "anchorX": 0.5,
+      "anchorY": 0.5,
+      "fit": "contain",
+      "alphaThreshold": 0.75
+    },
+    "sight": {
+      "angle": 360,
+      "enabled": false,
+      "range": 0,
+      "brightness": 1,
+      "visionMode": "basic",
+      "color": null,
+      "attenuation": 0.1,
+      "saturation": 0,
+      "contrast": 0
+    },
+    "detectionModes": [],
+    "appendNumber": false,
+    "prependAdjective": false,
+    "hexagonalShape": 0,
+    "occludable": {
+      "radius": 0
+    },
+    "ring": {
+      "enabled": false,
+      "colors": {
+        "ring": null,
+        "background": null
+      },
+      "effects": 1,
+      "subject": {
+        "scale": 1,
+        "texture": null
+      }
+    }
+  },
+  "_stats": {
+    "systemId": "cyphersystem",
+    "systemVersion": "3.2.1",
+    "coreVersion": "12.331",
+    "createdTime": null,
+    "modifiedTime": 1744887045496,
+    "lastModifiedBy": "8a7UeBuE2Te4Qbf0",
+    "compendiumSource": null,
+    "duplicateSource": null
+  },
+  "_key": "!actors!6XzVLD44cRlhPIfO"
+}

@@ -1,0 +1,44 @@
+{
+  "name": "Joya de la Corona",
+  "type": "cypher",
+  "img": "systems/cyphersystem/icons/items/cypher.svg",
+  "system": {
+    "version": 2,
+    "description": "<p><strong>Nivel:</strong> 1d6 + 2</p><p><strong>Aspecto:</strong> Joya brillante de una corona real</p><p><strong>Efecto:</strong> Cuando se une a un objeto como un arma, escudo, armadura, Cypher o artefacto, crea un duplicado exacto del objeto. El duplicado funciona igual que el original y dura diez minutos o hasta que se agota de forma natural (lo que ocurra primero).</p>",
+    "archived": false,
+    "favorite": false,
+    "basic": {
+      "level": "1d6+2",
+      "type": [
+        2,
+        1
+      ],
+      "identified": true
+    },
+    "settings": {
+      "general": {
+        "nameUnidentified": ""
+      }
+    }
+  },
+  "effects": [],
+  "flags": {},
+  "_stats": {
+    "systemId": "cyphersystem",
+    "systemVersion": "3.0.0",
+    "coreVersion": "12.330",
+    "createdTime": 1685276573077,
+    "modifiedTime": 1723474151802,
+    "lastModifiedBy": "8a7UeBuE2Te4Qbf0",
+    "compendiumSource": null,
+    "duplicateSource": null
+  },
+  "_id": "WrOLVcQuFlHepPGq",
+  "folder": null,
+  "sort": 0,
+  "ownership": {
+    "default": 0,
+    "yThCrv1jSfPXOC2U": 3
+  },
+  "_key": "!items!WrOLVcQuFlHepPGq"
+}

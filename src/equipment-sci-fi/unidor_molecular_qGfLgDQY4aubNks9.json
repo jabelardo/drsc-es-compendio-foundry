@@ -1,0 +1,40 @@
+{
+  "name": "Unidor molecular",
+  "type": "equipment",
+  "img": "systems/cyphersystem/icons/items/equipment.svg",
+  "system": {
+    "version": 2,
+    "description": "<p>Dispositivo portátil que hace que las moléculas de dos superficies físicas en contacto de hasta nivel 8 se mezclen de verdad, formando una unión sin costuras más fuerte incluso que el pegamento más avanzado.</p>",
+    "archived": false,
+    "favorite": false,
+    "basic": {
+      "level": 5,
+      "quantity": 1
+    },
+    "settings": {
+      "general": {
+        "sorting": "Equipment"
+      }
+    }
+  },
+  "effects": [],
+  "flags": {},
+  "_stats": {
+    "systemId": "cyphersystem",
+    "systemVersion": "2.6.2",
+    "coreVersion": "12.328",
+    "createdTime": 1676539648426,
+    "modifiedTime": 1686394187191,
+    "lastModifiedBy": "ZyqFG5NpQtVrpwj7",
+    "compendiumSource": null,
+    "duplicateSource": null
+  },
+  "_id": "qGfLgDQY4aubNks9",
+  "folder": "7rmYjOb7uxsMhqw2",
+  "sort": 1100000,
+  "ownership": {
+    "default": 0,
+    "yThCrv1jSfPXOC2U": 3
+  },
+  "_key": "!items!qGfLgDQY4aubNks9"
+}

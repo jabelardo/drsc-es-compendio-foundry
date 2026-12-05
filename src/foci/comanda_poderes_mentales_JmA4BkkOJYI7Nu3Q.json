@@ -1,0 +1,41 @@
+{
+  "name": "Comanda poderes mentales",
+  "_id": "JmA4BkkOJYI7Nu3Q",
+  "folder": null,
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {},
+  "categories": [],
+  "_key": "!journal!JmA4BkkOJYI7Nu3Q",
+  "pages": [
+    {
+      "name": "Comanda poderes mentales",
+      "type": "text",
+      "_id": "pbnmNpzqfi9aSzYH",
+      "sort": 0,
+      "title": {
+        "show": true,
+        "level": 1
+      },
+      "image": {},
+      "text": {
+        "format": 1,
+        "content": "<p>@focus</p><p>@UUID[Compendium.drsc-es-compendio-foundry.cypher-journals.JournalEntry.HU5p27cbP2MeMvJY.JournalEntryPage.szVp8I7yDDx3DS31]{Comanda poderes mentales}</p><p>Has perfeccionado el poder de tu mente para realizar asombrosas hazañas psíquicas.</p><p>@ability @Compendium[drsc-es-compendio-foundry.abilities.L2NOLfflU6HNleuT] @tier 1</p><p>@ability @Compendium[drsc-es-compendio-foundry.abilities.W5Zt9qDKCtNr49BC] @tier 2</p><p>Elige uno de:</p><p>@ability @Compendium[drsc-es-compendio-foundry.abilities.Mc8L07dpf605FDo9] @tier 3</p><p>@ability @Compendium[drsc-es-compendio-foundry.abilities.iRqXVpngq6vfgtEn] @tier 3</p><p>@ability @Compendium[drsc-es-compendio-foundry.abilities.FktE2hQhSKXbWcQU] @tier 4</p><p>@ability @Compendium[drsc-es-compendio-foundry.abilities.N0wzhZ676UrCR8M4] @tier 5</p><p>Elige uno de:</p><p>@ability @Compendium[drsc-es-compendio-foundry.abilities.Vcfc6yjbqX6WSzCf] @tier 6</p><p>@ability @Compendium[drsc-es-compendio-foundry.abilities.K0C60k7wHBSpMQX4] @tier 6</p>",
+        "markdown": ""
+      },
+      "video": {
+        "controls": true,
+        "volume": 0.5
+      },
+      "src": null,
+      "system": {},
+      "ownership": {
+        "default": -1
+      },
+      "flags": {},
+      "_key": "!journal.pages!JmA4BkkOJYI7Nu3Q.pbnmNpzqfi9aSzYH"
+    }
+  ]
+}

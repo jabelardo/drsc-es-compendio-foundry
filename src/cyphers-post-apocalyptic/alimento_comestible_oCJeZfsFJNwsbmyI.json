@@ -1,0 +1,44 @@
+{
+  "folder": "9KhWeMCONc74aWu5",
+  "name": "Alimento comestible",
+  "type": "cypher",
+  "img": "systems/cyphersystem/icons/items/cypher.svg",
+  "system": {
+    "version": 2,
+    "description": "<p><strong>Nivel:</strong> 1d6 + 1</p><p><strong>Efecto:</strong> Se obtiene uno de los siguientes objetos; tira al azar. Si el nivel del Cypher es 6 o superior, el personaje puede elegir qué objeto obtiene. La comida obtenida basta para alimentar a un adulto durante un día o, si se descubre café, unos 4 l [1 galón].</p><table><thead><tr><th>d100</th><th>Comida</th></tr></thead><tbody><tr><td>01–03</td><td>Potitos</td></tr><tr><td>04–06</td><td>Legumbres en lata</td></tr><tr><td>07–08</td><td>Legumbres secas</td></tr><tr><td>09–12</td><td>Pastillas de caldo</td></tr><tr><td>13–14</td><td>Pasta en lata</td></tr><tr><td>15–16</td><td>Cereales de desayuno</td></tr><tr><td>17–18</td><td>Queso en cera</td></tr><tr><td>19–20</td><td>Chocolate negro</td></tr><tr><td>21–22</td><td>Café soluble</td></tr><tr><td>23</td><td>Huevos frescos</td></tr><tr><td>24</td><td>Huevo en polvo</td></tr><tr><td>25–26</td><td>Barrita energética</td></tr><tr><td>27–28</td><td>Fruta en lata</td></tr><tr><td>29–30</td><td>Fruta seca</td></tr><tr><td>31–34</td><td>Fruta fresca</td></tr><tr><td>35–40</td><td>Miel</td></tr><tr><td>41–42</td><td>Mayonesa</td></tr><tr><td>43–44</td><td>Carne en lata</td></tr><tr><td>45–47</td><td>Leche en polvo</td></tr><tr><td>48–50</td><td>Frutos secos</td></tr><tr><td>51–53</td><td>Copos de avena</td></tr><tr><td>54–56</td><td>Pasta seca</td></tr><tr><td>57–58</td><td>Comida para mascotas en lata</td></tr><tr><td>59–62</td><td>Arroz</td></tr><tr><td>63–72</td><td>Bolsa de aperitivos, patatas fritas, golosinas, etc.</td></tr><tr><td>73–83</td><td>Azúcar a granel</td></tr><tr><td>84–97</td><td>Verduras en lata</td></tr><tr><td>98–00</td><td>Verduras frescas</td></tr></tbody></table>",
+    "archived": false,
+    "favorite": false,
+    "basic": {
+      "level": "1d6 + 1",
+      "type": [
+        1,
+        0
+      ],
+      "identified": true
+    },
+    "settings": {
+      "general": {
+        "nameUnidentified": ""
+      }
+    }
+  },
+  "effects": [],
+  "flags": {},
+  "_stats": {
+    "compendiumSource": null,
+    "duplicateSource": null,
+    "coreVersion": "12.331",
+    "systemId": "cyphersystem",
+    "systemVersion": "3.0.0",
+    "createdTime": 1725121493727,
+    "modifiedTime": 1725121493727,
+    "lastModifiedBy": "8a7UeBuE2Te4Qbf0"
+  },
+  "_id": "oCJeZfsFJNwsbmyI",
+  "sort": 0,
+  "ownership": {
+    "default": 0,
+    "8a7UeBuE2Te4Qbf0": 3
+  },
+  "_key": "!items!oCJeZfsFJNwsbmyI"
+}

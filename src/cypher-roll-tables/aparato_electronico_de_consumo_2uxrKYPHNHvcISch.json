@@ -1,0 +1,189 @@
+{
+  "name": "Aparato electrónico de consumo",
+  "img": "icons/svg/d20-grey.svg",
+  "description": "<p>Funciona, pero sin energía ni conexión a la red normalmente se considera chatarra.</p>",
+  "results": [
+    {
+      "type": "pack",
+      "documentCollection": "drsc-es-compendio-foundry.equipment-post-apocalyptic",
+      "weight": 1,
+      "range": [
+        1,
+        1
+      ],
+      "drawn": false,
+      "text": "Teléfono inteligente",
+      "documentId": "rbcjXPhQpseuWj8i",
+      "img": "systems/cyphersystem/icons/items/equipment.svg",
+      "_id": "G20XlOz166UA4kWl",
+      "flags": {},
+      "_key": "!tables.results!2uxrKYPHNHvcISch.G20XlOz166UA4kWl"
+    },
+    {
+      "type": "pack",
+      "documentCollection": "drsc-es-compendio-foundry.equipment-post-apocalyptic",
+      "weight": 1,
+      "range": [
+        2,
+        2
+      ],
+      "drawn": false,
+      "text": "Portátil",
+      "documentId": "hPK7KRjbnbfYiUly",
+      "img": "systems/cyphersystem/icons/items/equipment.svg",
+      "_id": "ClFywEoGmrRFMWvz",
+      "flags": {},
+      "_key": "!tables.results!2uxrKYPHNHvcISch.ClFywEoGmrRFMWvz"
+    },
+    {
+      "type": "pack",
+      "documentCollection": "drsc-es-compendio-foundry.equipment-post-apocalyptic",
+      "weight": 1,
+      "range": [
+        3,
+        3
+      ],
+      "drawn": false,
+      "text": "Televisor",
+      "documentId": "Ar3k1rVMK0PcRYls",
+      "img": "systems/cyphersystem/icons/items/equipment.svg",
+      "_id": "BAv3EHBNJP3ACwRw",
+      "flags": {},
+      "_key": "!tables.results!2uxrKYPHNHvcISch.BAv3EHBNJP3ACwRw"
+    },
+    {
+      "type": "pack",
+      "documentCollection": "drsc-es-compendio-foundry.equipment-post-apocalyptic",
+      "weight": 1,
+      "range": [
+        4,
+        4
+      ],
+      "drawn": false,
+      "text": "Auriculares, inalámbricos o con cable",
+      "documentId": "NTaTSsTFW6doXRza",
+      "img": "systems/cyphersystem/icons/items/equipment.svg",
+      "_id": "CVihhy4i6ANdAln3",
+      "flags": {},
+      "_key": "!tables.results!2uxrKYPHNHvcISch.CVihhy4i6ANdAln3"
+    },
+    {
+      "type": "pack",
+      "documentCollection": "drsc-es-compendio-foundry.equipment-post-apocalyptic",
+      "weight": 1,
+      "range": [
+        5,
+        5
+      ],
+      "drawn": false,
+      "text": "Pulsera de actividad",
+      "documentId": "Q992tC6r3Ihtg0AT",
+      "img": "systems/cyphersystem/icons/items/equipment.svg",
+      "_id": "rG6ZbaxMhNwux1op",
+      "flags": {},
+      "_key": "!tables.results!2uxrKYPHNHvcISch.rG6ZbaxMhNwux1op"
+    },
+    {
+      "type": "pack",
+      "documentCollection": "drsc-es-compendio-foundry.equipment-post-apocalyptic",
+      "weight": 1,
+      "range": [
+        6,
+        6
+      ],
+      "drawn": false,
+      "text": "Altavoz inteligente",
+      "documentId": "OEtmlU8s1yeMvflC",
+      "img": "systems/cyphersystem/icons/items/equipment.svg",
+      "_id": "3v8AOEwE9C4fgfsv",
+      "flags": {},
+      "_key": "!tables.results!2uxrKYPHNHvcISch.3v8AOEwE9C4fgfsv"
+    },
+    {
+      "type": "pack",
+      "documentCollection": "drsc-es-compendio-foundry.equipment-post-apocalyptic",
+      "weight": 1,
+      "range": [
+        7,
+        7
+      ],
+      "drawn": false,
+      "text": "Videoconsola",
+      "documentId": "fJzKUqMYyQHpIeUx",
+      "img": "systems/cyphersystem/icons/items/equipment.svg",
+      "_id": "vAYEsUmvzngAbxaC",
+      "flags": {},
+      "_key": "!tables.results!2uxrKYPHNHvcISch.vAYEsUmvzngAbxaC"
+    },
+    {
+      "type": "pack",
+      "documentCollection": "drsc-es-compendio-foundry.equipment-post-apocalyptic",
+      "weight": 1,
+      "range": [
+        8,
+        8
+      ],
+      "drawn": false,
+      "text": "Cámara digital",
+      "documentId": "28ujC8tmEmQdviii",
+      "img": "systems/cyphersystem/icons/items/equipment.svg",
+      "_id": "M9mAYL37vdbK1VBe",
+      "flags": {},
+      "_key": "!tables.results!2uxrKYPHNHvcISch.M9mAYL37vdbK1VBe"
+    },
+    {
+      "type": "pack",
+      "documentCollection": "drsc-es-compendio-foundry.equipment-post-apocalyptic",
+      "weight": 1,
+      "range": [
+        9,
+        9
+      ],
+      "drawn": false,
+      "text": "Tableta",
+      "documentId": "cqCYa2BQIEbT2b5g",
+      "img": "systems/cyphersystem/icons/items/equipment.svg",
+      "_id": "kCdISRv0pPhUc1cd",
+      "flags": {},
+      "_key": "!tables.results!2uxrKYPHNHvcISch.kCdISRv0pPhUc1cd"
+    },
+    {
+      "type": "pack",
+      "documentCollection": "drsc-es-compendio-foundry.equipment-post-apocalyptic",
+      "weight": 1,
+      "range": [
+        10,
+        10
+      ],
+      "drawn": false,
+      "text": "Reloj inteligente",
+      "documentId": "8l5EoZqWYLhSLsfJ",
+      "img": "systems/cyphersystem/icons/items/equipment.svg",
+      "_id": "E27MLnTEclG2BhHC",
+      "flags": {},
+      "_key": "!tables.results!2uxrKYPHNHvcISch.E27MLnTEclG2BhHC"
+    }
+  ],
+  "replacement": true,
+  "displayRoll": true,
+  "folder": "the69YD0njIOc7cm",
+  "ownership": {
+    "default": 0,
+    "8a7UeBuE2Te4Qbf0": 3
+  },
+  "flags": {},
+  "_stats": {
+    "compendiumSource": null,
+    "duplicateSource": null,
+    "coreVersion": "12.330",
+    "systemId": "cyphersystem",
+    "systemVersion": "3.0.0",
+    "createdTime": 1723565249226,
+    "modifiedTime": 1723565249268,
+    "lastModifiedBy": "8a7UeBuE2Te4Qbf0"
+  },
+  "formula": "1d10",
+  "_id": "2uxrKYPHNHvcISch",
+  "sort": 300000,
+  "_key": "!tables!2uxrKYPHNHvcISch"
+}

@@ -1,0 +1,63 @@
+{
+  "_id": "SHMGbt30RfePtyNE",
+  "name": "Definir el abajo",
+  "type": "ability",
+  "img": "systems/cyphersystem/icons/items/ability.svg",
+  "effects": [],
+  "folder": null,
+  "sort": 0,
+  "flags": {
+    "core": {
+      "sourceId": "Compendium.drsc-es-compendio-foundry.abilities.SHMGbt30RfePtyNE"
+    }
+  },
+  "system": {
+    "version": 2,
+    "description": "<p>La gravedad natural dentro de un área de corta distancia a la que estés dentro de un alcance inmediato cambia de dirección para que fluya en la dirección que determines (hacia arriba, hacia el sur, hacia el oeste, etc.) durante unos segundos, y luego vuelve a su cauce. Los objetivos afectados pueden ser lanzados hasta 6 m [20 pies] y recibir unos puntos de daño. Acción.</p>",
+    "archived": false,
+    "favorite": false,
+    "settings": {
+      "rollButton": {
+        "pool": "Pool",
+        "skill": "Practiced",
+        "assets": 0,
+        "effort1": 0,
+        "effort2": 0,
+        "effort3": 0,
+        "stepModifier": "eased",
+        "additionalSteps": 0,
+        "additionalCost": 0,
+        "damage": 0,
+        "damagePerLOE": 3,
+        "teen": "",
+        "bonus": 0,
+        "macroUuid": "",
+        "macroExecuteAsGM": false
+      },
+      "general": {
+        "sorting": "Ability",
+        "spellTier": "low",
+        "unmaskedForm": "Mask"
+      }
+    },
+    "basic": {
+      "cost": "4",
+      "pool": "Intellect"
+    }
+  },
+  "ownership": {
+    "default": 0,
+    "k2TkElLx959B0lm5": 3
+  },
+  "_stats": {
+    "systemId": "cyphersystem",
+    "systemVersion": "2.0.0-a1",
+    "coreVersion": "12.328",
+    "createdTime": null,
+    "modifiedTime": 1664959716122,
+    "lastModifiedBy": "rLeavHPrdkq6xjNt",
+    "compendiumSource": "Compendium.drsc-es-compendio-foundry.abilities.SHMGbt30RfePtyNE",
+    "duplicateSource": null
+  },
+  "_key": "!items!SHMGbt30RfePtyNE"
+}

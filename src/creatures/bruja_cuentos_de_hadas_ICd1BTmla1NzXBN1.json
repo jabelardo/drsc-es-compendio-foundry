@@ -1,0 +1,225 @@
+{
+  "name": "Bruja (Cuentos de hadas)",
+  "type": "npc",
+  "img": "modules/drsc-es-compendio-foundry/img/tokens/humanoid_magical.webp",
+  "system": {
+    "version": 4,
+    "basic": {
+      "level": 5
+    },
+    "pools": {
+      "health": {
+        "value": 21,
+        "max": 21
+      }
+    },
+    "combat": {
+      "damage": 5,
+      "armor": 0
+    },
+    "description": "",
+    "notes": "<p>Las brujas son seres complejos con múltiples personalidades, deseos y capacidades. A veces son objeto de pesadillas, y las historias de sus hazañas mantienen a los niños a salvo en sus camas durante las horas más oscuras. Otras veces son sabias ayudantes, al menos durante un tiempo, o posiblemente a cambio de un precio. A menudo, son un poco de todo, asumiendo un sinfín de papeles a lo largo de su vida. Pueden aislarse en lo más profundo de los bosques oscuros, falsificar su entrada en una familia real o residir en medio de la ciudad, ocultando su identidad.</p><p>Pero siempre son peligrosas, porque llevan en su corazón y en su cabeza conocimientos, poder y magia, y están dispuestas a utilizarlos cuando sea necesario.</p><p><strong>Motivación:</strong> Dominación de los demás, poder, conocimiento, vida o belleza eternas, hambre, venganza.</p><p><strong>Entorno:</strong> Casi en cualquier lugar, aunque más a menudo solos en moradas únicas en el bosque, en la civilización como sanadores, o habiéndose infiltrado en familias reales</p><p><strong>Salud:</strong> 21</p><p><strong>Daño que inflige:</strong> 5 puntos</p><p><strong>Movimiento:</strong> Corto; largo si vuela</p><p><strong>Combate:</strong> Además de infligir daño con el arma que elijan (a menudo un bastón o una hoja larga y curvada), las brujas pueden maldecir a sus enemigos.</p><p>También disponen de una serie de hechizos y capacidades. Entre ellas se incluyen Las siguientes:</p><p><strong>Familiar:</strong> Cuando es atacada, una bruja cuenta con la ayuda de su familiar para mejorar su Defensa por Velocidad. El familiar puede ser un gran gato negro, un búho, una gran serpiente o cualquier otra criatura. Matar al familiar de una bruja es tan impactante para ella que sus ataques y su Defensa por Velocidad se ven obstaculizados durante unos días. También es una manera de asegurarse de que la bruja nunca perdona a su enemigo o concede misericordia.</p><p><strong>Glamour:</strong> Glamour es una ilusión que la bruja crea. Puede hacer que parezca otra persona, que parezca un árbol o un pájaro, o incluso que se vuelva invisible. Ver a través del glamour es una tarea de nivel 8 de Intelecto. Un intento fallido inflige 2 puntos de daño de Intelecto. Una vez que un personaje logra ver a través del glamour, no puede dejar de ver lo que ha visto.</p><p><strong>Curar:</strong> La bruja toca a otra criatura y la cura por 6 puntos de daño. Algunas brujas deben extraer salud de otro ser vivo a largo alcance para poder utilizar esta habilidad. Extraer salud de un ser vivo inflige 2 puntos de daño a ese ser.</p><p><strong>Aprisionar:</strong> La bruja crea una prisión a largo alcance y captura a un enemigo dentro de ella como una sola acción. La prisión puede ser física (una torre, una jaula, una trampa, una atadura alrededor del cuerpo) o mental (no pueden moverse, sus músculos ya no están bajo su control, tienen miedo de moverse). Resistirse a ser capturado es una tarea de Defensa de nivel 5 (Vigor, Velocidad o Intelecto, dependiendo del tipo de aprisionamiento). Si un personaje es capturado, liberarse es una tarea de nivel 5 ( del atributo apropiado).</p><p><strong>Proteger:</strong> Coloca un hechizo de confinamiento para evitar que alguien entre o salga de un lugar, edificio o habitación. Aquellos que intentan atravesar el hechizo pero fallan reciben 3 puntos de daño de Intelecto y son derribados. Una vez que el hechizo se activa, desaparece.</p><p><strong>Revivir:</strong> Esta rara y costosa capacidad permite a una bruja devolver la vida a alguien, siempre que no lleve muerto más de un año. Para lograrlo, la bruja necesita todo o parte del cuerpo del muerto, un objeto querido del muerto y la voluntad de otra persona de asumir una maldición resultante del trabajo mágico (tira en la tabla de Maldición para determinar la maldición resultante). Revivir tarda diez minutos en lanzarse, y el personaje vuelve a la vida con 1 punto en todas sus Reservas.</p><p><strong>Seducir:</strong> Las criaturas a corto alcance que fallen una tirada de Defensa por Intelecto se enamoran de la bruja. Resistirse a los intentos de persuasión de la bruja se ve obstaculizado en dos grados hasta que la víctima tiene éxito en una tirada de Defensa por Intelecto; cada vez que fallan en resistirse al intento de persuasión, el siguiente intento de persuasión de la bruja se ve aliviado en un grado adicional.</p><p><strong>Capacidades adicionales:</strong> Las brujas también pueden tener acceso a las capacidades de bruja del Documento de Referencia del Sistema Cypher. éstas son encanto, rayo de embrujo, marchitar y vitalidad. Algunas brujas pueden tener otras capacidades mágicas similares a las de los encantadores.</p><blockquote><p><strong>Intromisión del DJ:</strong> El familiar de la bruja se une a la refriega, haciendo tropezar a los personajes y entorpeciendo sus acciones. Algo sobresalta a la bruja y ésta lanza una maldición o hechizo como respuesta automática. La bruja saca un artefacto o Cypher y se prepara para usarlo.</p></blockquote><h6>Brujas por nivel</h6><ul><li>@UUID[Compendium.drsc-es-compendio-foundry.creatures.Actor.95q9jd0FsNJiP2ky]{Dame Gothel}</li><li>@UUID[Compendium.drsc-es-compendio-foundry.creatures.Actor.i0naXLGgW6PIEorI]{La Bruja Ciega}</li><li>@UUID[Compendium.drsc-es-compendio-foundry.creatures.Actor.DGbLC366nmv8XZp7]{La Malvada Bruja del Oeste}</li><li>@UUID[Compendium.drsc-es-compendio-foundry.creatures.Actor.0eOv6NsQKyJ7t6Cb]{La bruja del mar}</li><li>@UUID[Compendium.drsc-es-compendio-foundry.creatures.Actor.5Eqn95RjL4n99VmM]{Baba Yaga}</li></ul><h6>Baba Yaga [Baba Yaga]</h6><p>Baba Yaga (a veces llamada Frau Trude) vive muchas vidas y tiene muchas personalidades. Es a la vez una bruja y muchas. Utiliza su magia para crear una nueva versión de sí misma cada vez que su vida toma una nueva rama, siguiéndolas todas a la vez, convirtiéndose en cada versión de sí misma que podría haber sido.</p><p>Algunas versiones de Baba Yaga son benéficas. Otras, dañinas. Algunas Baba Yagas viven en el bosque en una cabaña de madera que camina sobre patas de pollo gigantes, otras vuelan por el cielo en un mortero gigante y otras vigilan los espacios silvestres que han considerado importantes. Algunas capturan y cocinan a niños pequeños en un hornillo especial. Algunas hacen todo lo anterior.</p><p><strong>Combate:</strong> Baba Yaga puede usar las siguientes habilidades: curar, rayo de embrujo, aprisionar, proteger, revivir, marchitar y vitalidad.</p><p><strong>Interacción:</strong> Es casi imposible saber a qué Baba Yaga has conocido hasta que la mires profundamente a los ojos (tarea de nivel 7 de Intelecto). Allí, puede que veas una pequeña llama, y en esa llama, aprender un poco sobre su vida.</p><p><strong>Uso:</strong> Baba Yaga tiene sus largos y huesudos dedos metidos en casi todo lo que ocurre. Puede estar detrás del mostrador de la tienda de hierbas y pociones, vigilando la entrada a una cueva llena de tesoros u ofreciendo sus servicios para romper (o lanzar) maldiciones.</p><p><strong>Botín:</strong> 1d6 Cyphers, un artefacto y otros objetos diversos.</p><h6>La Bruja Ciega [The Blind Witch]</h6><p>La Bruja Ciega es flaca y siempre tiene hambre. Vive en lo profundo del bosque en una casa hecha de confitería, lo que le permite atrapar, engordar y finalmente comerse a cualquier niño que tenga la mala suerte de caer en su trampa.</p><p><strong>Ajustes:</strong> Nivel 6 para cocinar; nivel 7 para engaño y superchería; nivel 4 para ver a través del engaño y la superchería.</p><p><strong>Combate:</strong> Puede utilizar las siguientes habilidades: encantar, proteger y vitalidad. Es inmune a los efectos visuales, incluidas las alucinaciones.</p><p><strong>Interacción:</strong> La Bruja Ciega puede parecer dulce y encantadora, y puede jugar con su ceguera y aparente fragilidad para conseguir simpatía.</p><p><strong>Uso:</strong> Los personajes que deambulan por el bosque pueden toparse con una casa de caramelos, y ay de ellos si le dan un mordisco. Una misión de rescate podría conducir hasta aquí.</p><p><strong>Botín:</strong> Suele tener al menos un animal mágico en una jaula, junto con varios niños e incluso adultos. Dos o tres Cyphers se pueden encontrar en su cocina, junto con su horno mágico, que hornea a los niños en pan de jengibre.</p><h6>Dame Gothel [Dame Gothel]</h6><p>A veces tomando la forma de una mujer joven y a veces de una anciana, Dame Gothel se preocupa por una cosa por encima de todo: su hermoso jardín amurallado, las flores y verduras que crecen en su interior son la envidia de todos los demás. A diferencia de muchas otras brujas, no hace daño a los niños y, de hecho, se sabe que los protege, al menos mientras sean inocentes de todo mal.</p><p><strong>Ajustes:</strong> Nivel 6 para jardinería y pociones</p><p><strong>Combate:</strong> Puede usar las siguientes habilidades: curar, aprisionar, proteger y marchitar.</p><p><strong>Interacción:</strong> Dame Gothel es una persona introvertida que desea que la dejen en paz, y pobre de aquellos que invadan su espacio de alguna manera, ya que tiene un profundo sentido del bien y del mal y una inclinación por la venganza contra aquellos que se cruzan en su camino. Sin embargo, es conocida por ayudar a los que lo necesitan, y es particularmente hábil en el uso de lo que cultiva en su jardín para ayudar a su magia.</p><p><strong>Uso:</strong> Los personajes necesitan un brebaje para curar a alguien, eliminar una maldición o ayudarles a quedarse embarazados. Los personajes invaden accidentalmente el espacio de Dame Gothel.</p><p><strong>Botín:</strong> Varias plantas, pociones y Cyphers.</p><h6>La bruja del mar [The Sea Witch]</h6><p>Vive en las profundidades del mar y es peligrosa, astuta, persuasiva e intrigante. Se la conoce sobre todo por preparar opciones de vida por un precio. Si quieres lo que ella tiene (y lo tiene todo), le das lo que quiere. Puede que sea tu voz, tu pelo o tu primogénito. O las tres cosas. Seguro que no los echarás de menos...</p><p><strong>Ajustes:</strong> Persuasión, intimidación, coerción y nadar a nivel 8.</p><p><strong>Combate:</strong> Puede utilizar las siguientes capacidades: encantar, familiar (serpientes de agua), glamour, aprisionar, proteger, seducir y marchitar.</p><p><strong>Interacción:</strong> La Bruja del Mar siempre hará un trato, aceptará una apuesta, apostará todo lo que tiene en los oprimidos y desdichados. No porque su corazón sea grande, sino porque se asegura de que la casa -es decir, ella- siempre gane.</p><p><strong>Uso:</strong> Los personajes necesitan una poción, un hechizo, una maldición o cualquier otro tipo de magia, grande o pequeño, y la Bruja del Mar encontrará la forma de ponérselo en sus manos y dejarles marchar pensando que han salido ganando. Al menos hasta que ella venga a cobrar.</p><p><strong>Botín:</strong> Un cofre lleno de regalos y ganancias de amantes, aduladores y aquellos que deberían haberlo sabido mejor, incluyendo 1d6 Cyphers y dos artefactos.</p><h6>La Malvada Bruja del Oeste [The Wicked Witch of the West]</h6><p>Con sus tres coletas y su diminuta estatura, sería fácil tachar a la Malvada Bruja del Oeste de don nadie -y muchos lo han hecho-, pero su poder reside en las criaturas que trabajan para ella y en su vasta y creciente colección de calzado mágico.</p><p>Puede ver hasta a 3 km [2 millas] de distancia con su único ojo, y lleva unas botas de agua que le proporcionan +2 de Armadura contra agua y líquidos de todo tipo.</p><p><strong>Ajustes:</strong> Nivel 3 para tareas relacionadas con el agua y la oscuridad</p><p><strong>Combate:</strong> Lleva un paraguas que actúa como arma pesada, y puede utilizar las siguientes capacidades: familiar (manada de lobos, enjambre de abejas, bandada de cuervos, y un ejército de monos voladores), rayo de embrujo, aprisionar, proteger y marchitar.</p><p><strong>Interacción:</strong> Es de naturaleza volátil e irascible. Sin embargo, también puede ser un poco cobarde, y es probable que se eche atrás en una confrontación (sólo para enviar a sus hordas de animales mágicos a hacer el trabajo sucio).</p><p><strong>Uso:</strong> Los personajes necesitan encontrar unas botas de la fortuna y deciden robarle un par a la Malvada Bruja del Oeste. Tal vez necesiten atravesar las tierras que ella preside y deban encontrar la forma de obtener su aprobación.</p><p><strong>Botín:</strong> Los zapatos que lleve (que muy probablemente sean un artefacto).</p>",
+    "settings": {
+      "general": {
+        "initiativeBonus": 0,
+        "hideArchive": false
+      },
+      "equipment": {
+        "ammo": {
+          "active": false
+        },
+        "attacks": {
+          "active": false
+        },
+        "armor": {
+          "active": false
+        },
+        "cyphers": {
+          "active": false,
+          "label": ""
+        },
+        "artifacts": {
+          "active": false,
+          "label": ""
+        },
+        "oddities": {
+          "active": false,
+          "label": ""
+        },
+        "materials": {
+          "active": false,
+          "label": ""
+        }
+      }
+    }
+  },
+  "prototypeToken": {
+    "name": "Bruja (Cuentos de hadas)",
+    "displayName": 50,
+    "actorLink": false,
+    "texture": {
+      "src": "modules/drsc-es-compendio-foundry/img/tokens/humanoid_magical.webp",
+      "scaleX": 1,
+      "scaleY": 1,
+      "offsetX": 0,
+      "offsetY": 0,
+      "rotation": 0,
+      "tint": "#ffffff",
+      "anchorX": 0.5,
+      "anchorY": 0.5,
+      "fit": "contain",
+      "alphaThreshold": 0.75
+    },
+    "width": 1,
+    "height": 1,
+    "lockRotation": false,
+    "rotation": 0,
+    "alpha": 1,
+    "disposition": -1,
+    "displayBars": 20,
+    "bar1": {
+      "attribute": "pools.health"
+    },
+    "bar2": {
+      "attribute": "basic.level"
+    },
+    "light": {
+      "alpha": 0.5,
+      "angle": 360,
+      "bright": 0,
+      "color": null,
+      "coloration": 1,
+      "dim": 0,
+      "attenuation": 0.5,
+      "luminosity": 0.5,
+      "saturation": 0,
+      "contrast": 0,
+      "shadows": 0,
+      "animation": {
+        "type": null,
+        "speed": 5,
+        "intensity": 5,
+        "reverse": false
+      },
+      "darkness": {
+        "min": 0,
+        "max": 1
+      },
+      "negative": false,
+      "priority": 0
+    },
+    "sight": {
+      "enabled": false,
+      "range": 0,
+      "angle": 360,
+      "visionMode": "basic",
+      "color": null,
+      "attenuation": 0.1,
+      "brightness": 0,
+      "saturation": 0,
+      "contrast": 0
+    },
+    "detectionModes": [],
+    "flags": {
+      "barbrawl": {
+        "resourceBars": {
+          "bar1": {
+            "order": 0,
+            "id": "bar1",
+            "attribute": "pools.health",
+            "mincolor": "#FF0000",
+            "maxcolor": "#80FF00",
+            "position": "bottom-inner",
+            "otherVisibility": 0,
+            "ownerVisibility": 50,
+            "gmVisibility": -1,
+            "hideFull": false,
+            "hideEmpty": false,
+            "hideCombat": false,
+            "hideNoCombat": false,
+            "indentLeft": null,
+            "indentRight": null,
+            "shareHeight": false,
+            "style": "user",
+            "label": "",
+            "invert": false,
+            "invertDirection": false,
+            "subdivisions": null,
+            "subdivisionsOwner": false,
+            "fgImage": "",
+            "bgImage": "",
+            "opacity": null
+          },
+          "bar2": {
+            "order": 1,
+            "id": "bar2",
+            "attribute": "basic.level",
+            "max": null,
+            "mincolor": "#000080",
+            "maxcolor": "#80B3FF",
+            "position": "top-inner",
+            "otherVisibility": 0,
+            "ownerVisibility": 50,
+            "gmVisibility": -1,
+            "hideFull": false,
+            "hideEmpty": false,
+            "hideCombat": false,
+            "hideNoCombat": false,
+            "indentLeft": null,
+            "indentRight": null,
+            "shareHeight": false,
+            "style": "user",
+            "label": "",
+            "invert": false,
+            "invertDirection": false,
+            "subdivisions": null,
+            "subdivisionsOwner": false,
+            "fgImage": "",
+            "bgImage": "",
+            "opacity": null
+          }
+        }
+      }
+    },
+    "randomImg": false,
+    "appendNumber": false,
+    "prependAdjective": false,
+    "hexagonalShape": 0,
+    "occludable": {
+      "radius": 0
+    },
+    "ring": {
+      "enabled": false,
+      "colors": {
+        "ring": null,
+        "background": null
+      },
+      "effects": 1,
+      "subject": {
+        "scale": 1,
+        "texture": null
+      }
+    }
+  },
+  "items": [],
+  "effects": [],
+  "flags": {},
+  "_stats": {
+    "systemId": "cyphersystem",
+    "systemVersion": "2.11.1",
+    "coreVersion": "12.331",
+    "createdTime": 1685356284610,
+    "modifiedTime": 1744894269541,
+    "lastModifiedBy": "8a7UeBuE2Te4Qbf0",
+    "compendiumSource": null,
+    "duplicateSource": null
+  },
+  "_id": "ICd1BTmla1NzXBN1",
+  "folder": null,
+  "sort": 7700000,
+  "ownership": {
+    "default": 0,
+    "yThCrv1jSfPXOC2U": 3
+  },
+  "_key": "!actors!ICd1BTmla1NzXBN1"
+}

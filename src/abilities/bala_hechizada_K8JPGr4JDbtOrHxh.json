@@ -1,0 +1,60 @@
+{
+  "type": "ability",
+  "name": "Bala hechizada",
+  "img": "systems/cyphersystem/icons/items/ability.svg",
+  "system": {
+    "version": 2,
+    "description": "<p>En tus manos, una pistola o un rifle normales nunca necesitan cargarse, porque puedes conjurar automáticamente una bala normal para el arma como parte de tu acción de ataque con ella.</p><p>Como alternativa, en lugar de lanzar un hechizo de la forma normal, puedes canalizarlo a través de tu pistola y dispararlo como una bala. Esto hace tanto ruido como disparar una bala normal y usa el alcance de la pistola (normalmente largo) si es mayor que el alcance normal del hechizo. Si es un hechizo de ataque, en lugar de hacer un ataque basado en el Intelecto haces un ataque basado en la Velocidad: los recursos y la habilidad con armas de fuego se aplican al ataque, y usas tu Reserva de Velocidad si aplicas Esfuerzo para aliviar el ataque. Esto significa que usas el Intelecto para lanzar el hechizo (y para aplicar Esfuerzo a efectos adicionales o daño adicional) y la Velocidad para la tirada de ataque (usando tu Ventaja de Intelecto y tu Ventaja de Velocidad para sus respectivas Reservas).</p><p>Capacitador.</p><blockquote><p>Puedes usar Bala hechizada para lanzar un hechizo que afecte a varios objetivos. Puede parecer que disparas varias veces, o que el único disparo atraviesa a cada objetivo o rebota en ellos.</p></blockquote>",
+    "archived": false,
+    "favorite": false,
+    "settings": {
+      "rollButton": {
+        "pool": "Pool",
+        "skill": "Practiced",
+        "assets": "0",
+        "effort1": "0",
+        "effort2": "0",
+        "effort3": "0",
+        "stepModifier": "eased",
+        "additionalSteps": 0,
+        "additionalCost": 0,
+        "damage": 0,
+        "damagePerLOE": 3,
+        "teen": "",
+        "bonus": 0,
+        "macroUuid": "",
+        "macroExecuteAsGM": false
+      },
+      "general": {
+        "sorting": "Ability",
+        "spellTier": "low",
+        "unmaskedForm": "Mask"
+      }
+    },
+    "basic": {
+      "cost": "0",
+      "pool": "Pool"
+    }
+  },
+  "effects": [],
+  "folder": null,
+  "flags": {},
+  "_stats": {
+    "compendiumSource": null,
+    "duplicateSource": null,
+    "coreVersion": "12.331",
+    "systemId": "cyphersystem",
+    "systemVersion": "3.1.1",
+    "createdTime": 1728663366998,
+    "modifiedTime": 1728663366998,
+    "lastModifiedBy": "8a7UeBuE2Te4Qbf0"
+  },
+  "_id": "K8JPGr4JDbtOrHxh",
+  "sort": 1100000,
+  "ownership": {
+    "default": 0,
+    "Y5l4os2gH4UB8COB": 3,
+    "8a7UeBuE2Te4Qbf0": 3
+  },
+  "_key": "!items!K8JPGr4JDbtOrHxh"
+}

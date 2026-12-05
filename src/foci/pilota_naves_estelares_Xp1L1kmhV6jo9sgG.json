@@ -1,0 +1,41 @@
+{
+  "name": "Pilota naves estelares",
+  "_id": "Xp1L1kmhV6jo9sgG",
+  "folder": null,
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {},
+  "categories": [],
+  "_key": "!journal!Xp1L1kmhV6jo9sgG",
+  "pages": [
+    {
+      "name": "Pilota naves estelares",
+      "type": "text",
+      "_id": "mxoTzjGAjqyI1wkY",
+      "sort": 0,
+      "title": {
+        "show": true,
+        "level": 1
+      },
+      "image": {},
+      "text": {
+        "format": 1,
+        "content": "<p>@focus</p><p>@UUID[Compendium.drsc-es-compendio-foundry.cypher-journals.JournalEntry.HU5p27cbP2MeMvJY.JournalEntryPage.pr31vdWPaAw2XQxU]{Pilota naves estelares}</p><p>Eres un piloto de naves estelares de primera.</p><p>@ability @Compendium[drsc-es-compendio-foundry.abilities.Kk5nnC1EcYtqc3Fu] @tier 1</p><p>@ability @Compendium[drsc-es-compendio-foundry.abilities.QgCWZia7gFicmEJr] @tier 1</p><p>@ability @Compendium[drsc-es-compendio-foundry.abilities.h3G0Ven2SoaPCbk4] @tier 2</p><p>@ability @Compendium[drsc-es-compendio-foundry.abilities.hGbNYgkuIiZHomcJ] @tier 2</p><p>@ability @Compendium[drsc-es-compendio-foundry.abilities.12xO8QaEsTvEFUvY] @tier 3</p><p>Elige uno de:</p><p>@ability @Compendium[drsc-es-compendio-foundry.abilities.hIy0GMeL8WALvhEb] @tier 3</p><p>@ability @Compendium[drsc-es-compendio-foundry.abilities.XkFsMa9e9IY2FRcN] @tier 3</p><p>@ability @Compendium[drsc-es-compendio-foundry.abilities.x7YnN02GiwDQ09km] @tier 4</p><p>@ability @Compendium[drsc-es-compendio-foundry.abilities.tuofJSTVjOEwRUem] @tier 4</p><p>@ability @Compendium[drsc-es-compendio-foundry.abilities.YWMUeaNzao8n8pAc] @tier 5</p><p>@ability @Compendium[drsc-es-compendio-foundry.abilities.0q9alvmsQKKViN0r] @tier 6</p><p>Elige uno de:</p><p>@ability @Compendium[drsc-es-compendio-foundry.abilities.Yo2Z3EdYjx88jYnp] @tier 6</p><p>@ability @Compendium[drsc-es-compendio-foundry.abilities.HHQzosgWahaIYPwk] @tier 6</p>",
+        "markdown": ""
+      },
+      "video": {
+        "controls": true,
+        "volume": 0.5
+      },
+      "src": null,
+      "system": {},
+      "ownership": {
+        "default": -1
+      },
+      "flags": {},
+      "_key": "!journal.pages!Xp1L1kmhV6jo9sgG.mxoTzjGAjqyI1wkY"
+    }
+  ]
+}

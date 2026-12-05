@@ -1,0 +1,63 @@
+{
+  "_id": "BM6YnBez7sVnrGUh",
+  "name": "Tiro especial",
+  "type": "ability",
+  "img": "systems/cyphersystem/icons/items/ability.svg",
+  "effects": [],
+  "folder": null,
+  "sort": 0,
+  "flags": {
+    "core": {
+      "sourceId": "Compendium.drsc-es-compendio-foundry.abilities.BM6YnBez7sVnrGUh"
+    }
+  },
+  "system": {
+    "version": 2,
+    "description": "<p>Cuando golpeas a un objetivo con un ataque de arma de fuego, puedes elegir reducir el daño en 1 punto, pero golpear al objetivo en un punto preciso. Algunos de los posibles efectos incluyen (pero no se limitan a) los siguientes:</p><ul><li><p>Puedes disparar a un objeto derribándolo de la mano de alguien.</p></li><li><p>Puedes disparar a la pata, el ala u otra extremidad que utilice para moverse, reduciendo su velocidad máxima de movimiento a inmediata durante unos días o hasta que reciba atención médica especializada.</p></li><li><p>Puedes disparar a una correa que sujeta una mochila, una armadura o un objeto similar atado para que se caiga.</p></li></ul><p>Capacitador.</p>",
+    "archived": false,
+    "favorite": false,
+    "settings": {
+      "rollButton": {
+        "pool": "Pool",
+        "skill": "Practiced",
+        "assets": 0,
+        "effort1": 0,
+        "effort2": 0,
+        "effort3": 0,
+        "stepModifier": "eased",
+        "additionalSteps": 0,
+        "additionalCost": 0,
+        "damage": 0,
+        "damagePerLOE": 3,
+        "teen": "",
+        "bonus": 0,
+        "macroUuid": "",
+        "macroExecuteAsGM": false
+      },
+      "general": {
+        "sorting": "Ability",
+        "spellTier": "low",
+        "unmaskedForm": "Mask"
+      }
+    },
+    "basic": {
+      "cost": "0",
+      "pool": "Pool"
+    }
+  },
+  "ownership": {
+    "default": 0,
+    "k2TkElLx959B0lm5": 3
+  },
+  "_stats": {
+    "systemId": "cyphersystem",
+    "systemVersion": "2.0.0-a1",
+    "coreVersion": "12.328",
+    "createdTime": null,
+    "modifiedTime": 1664959724466,
+    "lastModifiedBy": "rLeavHPrdkq6xjNt",
+    "compendiumSource": "Compendium.drsc-es-compendio-foundry.abilities.BM6YnBez7sVnrGUh",
+    "duplicateSource": null
+  },
+  "_key": "!items!BM6YnBez7sVnrGUh"
+}

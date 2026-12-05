@@ -1,0 +1,41 @@
+{
+  "name": "Fue predicho",
+  "_id": "jNahbVoWRlw72EQs",
+  "folder": null,
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {},
+  "categories": [],
+  "_key": "!journal!jNahbVoWRlw72EQs",
+  "pages": [
+    {
+      "name": "Fue predicho",
+      "type": "text",
+      "_id": "t2ypVBYdXx0NIkcn",
+      "sort": 0,
+      "title": {
+        "show": true,
+        "level": 1
+      },
+      "image": {},
+      "text": {
+        "format": 1,
+        "content": "<p>@focus</p><p>@UUID[Compendium.drsc-es-compendio-foundry.cypher-journals.JournalEntry.HU5p27cbP2MeMvJY.JournalEntryPage.FcpHW1iB1f77QbwK]{Fue predicho}</p><p>Eres el \"elegido\", y la profecía, la predicción, el pronóstico o algún otro método de determinación espera grandes cosas de ti algún día.</p><p>@ability @Compendium[drsc-es-compendio-foundry.abilities.V765JZKDKQ00Buyn] @tier 1</p><p>@ability @Compendium[drsc-es-compendio-foundry.abilities.4p95GsynORh0Xd7X] @tier 1</p><p>@ability @Compendium[drsc-es-compendio-foundry.abilities.Z7CKGOQWnfdNO885] @tier 2</p><p>Elige uno de:</p><p>@ability @Compendium[drsc-es-compendio-foundry.abilities.zIYdniz9sjvAHsnX] @tier 3</p><p>@ability @Compendium[drsc-es-compendio-foundry.abilities.5t5EIoGSan3pQ08D] @tier 3</p><p>@ability @Compendium[drsc-es-compendio-foundry.abilities.WeMTxJElozl7OWdJ] @tier 4</p><p>@ability @Compendium[drsc-es-compendio-foundry.abilities.cfR2uFYjteKAqsYw] @tier 5</p><p>Elige uno de:</p><p>@ability @Compendium[drsc-es-compendio-foundry.abilities.2uSx4ErQ9f2QLX5M] @tier 6</p><p>@ability @Compendium[drsc-es-compendio-foundry.abilities.4necR0YTsaij4ojD] @tier 6</p>",
+        "markdown": ""
+      },
+      "video": {
+        "controls": true,
+        "volume": 0.5
+      },
+      "src": null,
+      "system": {},
+      "ownership": {
+        "default": -1
+      },
+      "flags": {},
+      "_key": "!journal.pages!jNahbVoWRlw72EQs.t2ypVBYdXx0NIkcn"
+    }
+  ]
+}

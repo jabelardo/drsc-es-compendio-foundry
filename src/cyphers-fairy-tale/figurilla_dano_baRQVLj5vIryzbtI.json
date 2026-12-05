@@ -1,0 +1,44 @@
+{
+  "name": "Figurilla (Daño)",
+  "type": "cypher",
+  "img": "systems/cyphersystem/icons/items/cypher.svg",
+  "system": {
+    "version": 2,
+    "description": "<p><strong>Nivel:</strong> 1d6 + 4</p><p><strong>Aspecto:</strong> Pequeña figura hecha de tela, rellena de pelo y hueso</p><p><strong>Efecto:</strong> Escribir el nombre de un objeto o ser vivo en la figura conecta la figura con ese objeto o ser. Destruir la figura inflige daño al objeto o ser conectado igual al nivel del Cypher, sin importar lo lejos que esté. Escribir el nombre y destruir la figura son acciones separadas.</p>",
+    "archived": false,
+    "favorite": false,
+    "basic": {
+      "level": "1d6+4",
+      "type": [
+        2,
+        1
+      ],
+      "identified": true
+    },
+    "settings": {
+      "general": {
+        "nameUnidentified": ""
+      }
+    }
+  },
+  "effects": [],
+  "flags": {},
+  "_stats": {
+    "systemId": "cyphersystem",
+    "systemVersion": "3.0.0",
+    "coreVersion": "12.330",
+    "createdTime": 1685279254848,
+    "modifiedTime": 1723474151860,
+    "lastModifiedBy": "8a7UeBuE2Te4Qbf0",
+    "compendiumSource": null,
+    "duplicateSource": null
+  },
+  "_id": "baRQVLj5vIryzbtI",
+  "folder": null,
+  "sort": 0,
+  "ownership": {
+    "default": 0,
+    "yThCrv1jSfPXOC2U": 3
+  },
+  "_key": "!items!baRQVLj5vIryzbtI"
+}

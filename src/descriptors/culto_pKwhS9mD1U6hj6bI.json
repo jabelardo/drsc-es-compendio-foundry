@@ -1,0 +1,41 @@
+{
+  "name": "Culto",
+  "_id": "pKwhS9mD1U6hj6bI",
+  "folder": null,
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {},
+  "categories": [],
+  "_key": "!journal!pKwhS9mD1U6hj6bI",
+  "pages": [
+    {
+      "name": "Culto",
+      "type": "text",
+      "_id": "ZUna7y3N8DEZCRaF",
+      "sort": 0,
+      "title": {
+        "show": true,
+        "level": 1
+      },
+      "image": {},
+      "text": {
+        "format": 1,
+        "content": "<p>@descriptor</p><p>@UUID[Compendium.drsc-es-compendio-foundry.cypher-journals.JournalEntry.6Ql7mKUBM7evgCNf.JournalEntryPage.YhkDNF0MOTr6xBM1]{Culto}</p><p>Has estudiado, ya sea por tu cuenta o con un instructor. Sabes muchas cosas y eres un experto en algunos temas, como historia, biología, geografía, mitología, naturaleza u otra área de estudio. Los personajes cultos suelen llevar consigo unos cuantos libros y pasan su tiempo libre leyendo.</p><p>Obtienes las siguientes características:</p><ul><li><p><strong>Inteligente:</strong> +2 a tu Reserva de Intelecto.</p></li><li><p><strong>Habilidad:</strong> Eres competente en tres áreas de conocimiento a tu elección.</p></li><li><p><strong>Incapacidad:</strong> Tienes pocas gracias sociales. Cualquier tarea que implique encanto, persuasión o etiqueta se ve obstaculizada.</p></li><li><p><strong>Equipo adicional:</strong> Tienes dos libros adicionales sobre temas de tu elección.</p></li><li><p><strong>Vínculo con la aventura inicial:</strong> De la siguiente lista, elige cómo te involucraste en la primera aventura.</p></li></ul><ol><li>Uno de los otros PJs te pidió que vinieras por tus conocimientos.</li><li>Necesitas dinero para financiar tus estudios.</li><li>Crees que la tarea podría conducir a descubrimientos importantes e interesantes.</li><li>Un colega le pidió que participara en la misión como un favor.</li></ol><p>@intellect +2</p>",
+        "markdown": ""
+      },
+      "video": {
+        "controls": true,
+        "volume": 0.5
+      },
+      "src": null,
+      "system": {},
+      "ownership": {
+        "default": -1
+      },
+      "flags": {},
+      "_key": "!journal.pages!pKwhS9mD1U6hj6bI.ZUna7y3N8DEZCRaF"
+    }
+  ]
+}

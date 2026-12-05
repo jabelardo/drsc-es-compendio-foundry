@@ -1,0 +1,44 @@
+{
+  "name": "Anuda recuerdo",
+  "type": "cypher",
+  "img": "systems/cyphersystem/icons/items/cypher.svg",
+  "system": {
+    "version": 2,
+    "description": "<p><strong>Nivel:</strong> 1d6 + 3</p><p><strong>Aspecto:</strong> Cuerda mágica</p><p><strong>Efecto:</strong> Al anudar la cuerda para formar un lazo, el usuario puede capturar un recuerdo de su pasado. No pierde el recuerdo al capturarlo con el anuda recuerdo. Cuando el usuario desata el lazo, todos los que estén a alcance inmediato pasan una ronda sin hacer nada más que experimentar el recuerdo como si fuera propio. Si el recuerdo es especialmente triste, amoroso, aterrador, etc., es probable que todos los seres afectados pasen una ronda adicional lidiando con los impactos emocionales de ese recuerdo. Capturar el recuerdo es una acción, al igual que desatar el lazo.</p>",
+    "archived": false,
+    "favorite": false,
+    "basic": {
+      "level": "1d6+3",
+      "type": [
+        2,
+        1
+      ],
+      "identified": true
+    },
+    "settings": {
+      "general": {
+        "nameUnidentified": ""
+      }
+    }
+  },
+  "effects": [],
+  "flags": {},
+  "_stats": {
+    "systemId": "cyphersystem",
+    "systemVersion": "3.0.0",
+    "coreVersion": "12.330",
+    "createdTime": 1685277678973,
+    "modifiedTime": 1723474152051,
+    "lastModifiedBy": "8a7UeBuE2Te4Qbf0",
+    "compendiumSource": null,
+    "duplicateSource": null
+  },
+  "_id": "nEiOEFXDGBUoFk5u",
+  "folder": null,
+  "sort": 0,
+  "ownership": {
+    "default": 0,
+    "yThCrv1jSfPXOC2U": 3
+  },
+  "_key": "!items!nEiOEFXDGBUoFk5u"
+}

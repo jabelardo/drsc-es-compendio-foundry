@@ -1,0 +1,44 @@
+{
+  "name": "Espejo de adivinación de mano",
+  "type": "equipment",
+  "img": "systems/cyphersystem/icons/items/equipment.svg",
+  "system": {
+    "version": 2,
+    "description": "<p>Recurso para tareas de iniciativa cuando se lleva en la mano o puesto.</p>",
+    "archived": false,
+    "favorite": false,
+    "basic": {
+      "level": null,
+      "quantity": 1
+    },
+    "settings": {
+      "general": {
+        "sorting": "Equipment"
+      }
+    }
+  },
+  "effects": [],
+  "ownership": {
+    "default": 0,
+    "yThCrv1jSfPXOC2U": 3
+  },
+  "flags": {
+    "core": {
+      "sourceId": "Item.BQCQgG77MZp5Sn2H"
+    }
+  },
+  "_stats": {
+    "systemId": "cyphersystem",
+    "systemVersion": "2.6.0",
+    "coreVersion": "12.328",
+    "createdTime": 1685270056071,
+    "modifiedTime": 1685270068499,
+    "lastModifiedBy": "yThCrv1jSfPXOC2U",
+    "compendiumSource": "Item.BQCQgG77MZp5Sn2H",
+    "duplicateSource": null
+  },
+  "folder": null,
+  "sort": 0,
+  "_id": "BvWqdCreqJthssbM",
+  "_key": "!items!BvWqdCreqJthssbM"
+}

@@ -1,0 +1,172 @@
+{
+  "_id": "JkNy4pCjZpJFaxsQ",
+  "name": "Doctor Dread",
+  "type": "npc",
+  "img": "modules/drsc-es-compendio-foundry/img/tokens/humanoid_super.webp",
+  "items": [],
+  "effects": [],
+  "folder": null,
+  "sort": 0,
+  "flags": {},
+  "system": {
+    "version": 4,
+    "basic": {
+      "level": 7
+    },
+    "pools": {
+      "health": {
+        "value": 40,
+        "max": 40
+      }
+    },
+    "combat": {
+      "damage": 7,
+      "armor": 4
+    },
+    "description": "",
+    "notes": "<p>Doctor Dread es grandiosa debido a su mente brillante, su conocimiento de los medios de comunicación y la armadura robótica que utiliza para mejorar sus habilidades, que de otro modo serían normales. De hecho se ha convertido en la terrorista más temida del planeta. Utiliza sus habilidades para extorsionar dinero, influencia y tecnología de ricos y poderosos, ya sean sus víctimas individuos, gobiernos, corporaciones o superhéroes.</p><p>Alicia Coleridge es la identidad secreta de Doctor Dread. Nacida en relativa oscuridad, recibió una beca completa en el Instituto Tecnológico Russell, donde estudió los efectos de las sustancias radiactivas en los tejidos vivos. En un extraño accidente de laboratorio, el prometido de Alicia murió, y Alicia quedó desfigurada y ligeramente loca, hasta el punto de construir la armadura de Doctor Dread. Invierte la enorme riqueza que acumula gracias al terrorismo para la investigar sobre el rejuvenecimiento de la carne muerta. Espera poder recuperar algún día a su amor muerto, cuyo cuerpo mantiene en animación suspendida.</p><p>Doctor Dread suele ir acompañada de un puñado de secuaces robóticos.</p><blockquote><p><strong>Súbdito robot de Dread:</strong> nivel 3; Armadura 1; láser de largo alcance inflige 4 puntos de daño</p></blockquote><blockquote><p>Asume que Doctor Dread tiene tres @UUID[Compendium.drsc-es-compendio-foundry.cypher-journals.JournalEntry.nxXGu7lt6zRZ4ERd.JournalEntryPage.NdiYklSbC0qWcsbf]{mejoras de poder} en inteligencia y dos en resiliencia. Estos cambios ya están incluidos en sus ajustes y otros atributos.</p></blockquote><p><strong>Motivación:</strong> Acumular riqueza; reanimar carne muerta</p><p><strong>Entorno:</strong> Donde haya dinero pueda ser extorsionado</p><p><strong>Salud:</strong> 40</p><p><strong>Daño que inflige:</strong> 7 puntos</p><p><strong>Armadura:</strong> 4</p><p><strong>Movimiento:</strong> Corto; largo cuando vuela</p><p><strong>Ajustes:</strong> Nivel 8 para resistir ataques mentales y engaño; nivel 10 para entender, reparar y fabricar tecnología avanzada</p><p><strong>Combate:</strong> La armadura de Doctor Dread le permite existir sin aire exterior (o presión de aire), comida o agua hasta diez días seguidos. Puede recurrir a su armadura robótica para llevar a cabo diversas tareas, como las siguientes:</p><ul><li><p><strong>Barricada:</strong> Establece un campo bidimensional inmóvil de fuerza transparente de 3 m por 3 m [10 pies por 10 pies] durante diez minutos</p></li><li><p><strong>Capa de energía:</strong> Crea un campo de energía que le da +5 a la Armadura contra el calor, el frío o el magnetismo (uno a la vez, elegido cuando usa el poder) durante diez minutos</p></li><li><p><strong>Desaparecer:</strong> Se vuelve invisible durante un minuto, o hasta que realice un ataque</p></li><li><p><strong>Ráfaga de plasma:</strong> Ráfaga de calor y electricidad de largo alcance que inflige 7 puntos de daño</p></li></ul><p><strong>Interacción:</strong> Doctor Dread está un poco loca, pero normalmente lo disimula con su asombrosa brillantez. Es una ególatra, pero negociará a cambio de una promesa de riqueza o de conocimientos biomédicos que aún no conozca.</p><p><strong>Uso:</strong> Los PJs son llamados para manejar una situación de rehenes en una fiesta en la que muchos de la élite rica de la ciudad están siendo cautivos de Doctor Dread. Ella promete dejarlos ir una vez que se pague suficiente dinero en sus cuentas en el extranjero.</p><p><strong>Botín:</strong> La mayor parte de la considerable riqueza de Doctor Dread está atada a cuentas en línea, dos o tres fortalezas secretas y equipos de investigación biológica de vanguardia.</p><blockquote><p><strong>Intromisión del DJ:</strong> Doctor Dread utiliza una función integrada en su armadura robótica que es la solución perfecta para su situación actual: curarse a sí misma, teletransportarse, desintegrar una barrera o lo que sea necesario.</p></blockquote>",
+    "settings": {
+      "general": {
+        "initiativeBonus": 0,
+        "hideArchive": false
+      },
+      "equipment": {
+        "ammo": {
+          "active": false
+        },
+        "attacks": {
+          "active": false
+        },
+        "armor": {
+          "active": false
+        },
+        "cyphers": {
+          "active": false,
+          "label": ""
+        },
+        "artifacts": {
+          "active": false,
+          "label": ""
+        },
+        "oddities": {
+          "active": false,
+          "label": ""
+        },
+        "materials": {
+          "active": false,
+          "label": ""
+        }
+      },
+      "skills": {},
+      "abilities": {}
+    },
+    "teen": {
+      "pools": {},
+      "basic": {},
+      "settings": {}
+    }
+  },
+  "ownership": {
+    "default": 0,
+    "N1n5f3sdQOJFmoJe": 3
+  },
+  "prototypeToken": {
+    "name": "Doctor Dread",
+    "displayName": 20,
+    "actorLink": false,
+    "width": 1,
+    "height": 1,
+    "lockRotation": false,
+    "rotation": 0,
+    "alpha": 1,
+    "light": {
+      "alpha": 0.5,
+      "angle": 360,
+      "bright": 0,
+      "coloration": 1,
+      "dim": 0,
+      "luminosity": 0.5,
+      "saturation": 0,
+      "contrast": 0,
+      "shadows": 0,
+      "animation": {
+        "speed": 5,
+        "intensity": 5,
+        "reverse": false,
+        "type": null
+      },
+      "darkness": {
+        "min": 0,
+        "max": 1
+      },
+      "attenuation": 0.5,
+      "color": null,
+      "negative": false,
+      "priority": 0
+    },
+    "disposition": 0,
+    "displayBars": 40,
+    "bar1": {
+      "attribute": "pools.health"
+    },
+    "bar2": {
+      "attribute": "basic.level"
+    },
+    "flags": {},
+    "randomImg": false,
+    "texture": {
+      "src": "modules/drsc-es-compendio-foundry/img/tokens/humanoid_super.webp",
+      "scaleX": 1,
+      "scaleY": 1,
+      "offsetX": 0,
+      "offsetY": 0,
+      "rotation": 0,
+      "tint": "#ffffff",
+      "anchorX": 0.5,
+      "anchorY": 0.5,
+      "fit": "contain",
+      "alphaThreshold": 0.75
+    },
+    "sight": {
+      "angle": 360,
+      "enabled": false,
+      "range": 0,
+      "brightness": 1,
+      "visionMode": "basic",
+      "color": null,
+      "attenuation": 0.1,
+      "saturation": 0,
+      "contrast": 0
+    },
+    "detectionModes": [],
+    "appendNumber": false,
+    "prependAdjective": false,
+    "hexagonalShape": 0,
+    "occludable": {
+      "radius": 0
+    },
+    "ring": {
+      "enabled": false,
+      "colors": {
+        "ring": null,
+        "background": null
+      },
+      "effects": 1,
+      "subject": {
+        "scale": 1,
+        "texture": null
+      }
+    }
+  },
+  "_stats": {
+    "systemId": "cyphersystem",
+    "systemVersion": "2.11.1",
+    "coreVersion": "12.331",
+    "createdTime": null,
+    "modifiedTime": 1744894842398,
+    "lastModifiedBy": "8a7UeBuE2Te4Qbf0",
+    "compendiumSource": null,
+    "duplicateSource": null
+  },
+  "_key": "!actors!JkNy4pCjZpJFaxsQ"
+}

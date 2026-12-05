@@ -1,0 +1,189 @@
+{
+  "name": "Cyphers de horror corporal",
+  "img": "icons/svg/d20-grey.svg",
+  "description": "",
+  "results": [
+    {
+      "type": "pack",
+      "weight": 2,
+      "range": [
+        1,
+        2
+      ],
+      "drawn": false,
+      "text": "Vivisector de carne ascendente",
+      "img": "systems/cyphersystem/icons/items/cypher.svg",
+      "documentCollection": "drsc-es-compendio-foundry.cyphers-horror",
+      "documentId": "ohfJFNFl46EuNd7i",
+      "_id": "zQABqeffc5g0h04y",
+      "flags": {},
+      "_key": "!tables.results!A6O7opDO77GKNI4Q.zQABqeffc5g0h04y"
+    },
+    {
+      "type": "pack",
+      "weight": 2,
+      "range": [
+        3,
+        4
+      ],
+      "drawn": false,
+      "text": "Longevidad decapitativa",
+      "img": "systems/cyphersystem/icons/items/cypher.svg",
+      "documentCollection": "drsc-es-compendio-foundry.cyphers-horror",
+      "documentId": "IyXc8FqOHE3robtW",
+      "_id": "1GS22OJ50EvINnj6",
+      "flags": {},
+      "_key": "!tables.results!A6O7opDO77GKNI4Q.1GS22OJ50EvINnj6"
+    },
+    {
+      "type": "pack",
+      "weight": 2,
+      "range": [
+        5,
+        6
+      ],
+      "drawn": false,
+      "text": "Brazo horrible",
+      "img": "systems/cyphersystem/icons/items/cypher.svg",
+      "documentCollection": "drsc-es-compendio-foundry.cyphers-horror",
+      "documentId": "u4m0eQYRcBAtNF4Z",
+      "_id": "mZi3ImR05c402Xzh",
+      "flags": {},
+      "_key": "!tables.results!A6O7opDO77GKNI4Q.mZi3ImR05c402Xzh"
+    },
+    {
+      "type": "pack",
+      "weight": 2,
+      "range": [
+        7,
+        8
+      ],
+      "drawn": false,
+      "text": "Ojo horrible",
+      "img": "systems/cyphersystem/icons/items/cypher.svg",
+      "documentCollection": "drsc-es-compendio-foundry.cyphers-horror",
+      "documentId": "WHqwXgm1nOjb6Mve",
+      "_id": "1OBTqgCT01MhaSur",
+      "flags": {},
+      "_key": "!tables.results!A6O7opDO77GKNI4Q.1OBTqgCT01MhaSur"
+    },
+    {
+      "type": "pack",
+      "weight": 2,
+      "range": [
+        9,
+        10
+      ],
+      "drawn": false,
+      "text": "Rostro horrible",
+      "img": "systems/cyphersystem/icons/items/cypher.svg",
+      "documentCollection": "drsc-es-compendio-foundry.cyphers-horror",
+      "documentId": "M5p7QBbratU7IGtU",
+      "_id": "pnIoPDgUMLPn1OHo",
+      "flags": {},
+      "_key": "!tables.results!A6O7opDO77GKNI4Q.pnIoPDgUMLPn1OHo"
+    },
+    {
+      "type": "pack",
+      "weight": 2,
+      "range": [
+        11,
+        12
+      ],
+      "drawn": false,
+      "text": "Arma integrada horrible",
+      "img": "systems/cyphersystem/icons/items/cypher.svg",
+      "documentCollection": "drsc-es-compendio-foundry.cyphers-horror",
+      "documentId": "uKEOYKOxp5stDhm5",
+      "_id": "04YQ4hdjY3R6sgTy",
+      "flags": {},
+      "_key": "!tables.results!A6O7opDO77GKNI4Q.04YQ4hdjY3R6sgTy"
+    },
+    {
+      "type": "pack",
+      "weight": 2,
+      "range": [
+        13,
+        14
+      ],
+      "drawn": false,
+      "text": "Orificio horrible",
+      "img": "systems/cyphersystem/icons/items/cypher.svg",
+      "documentCollection": "drsc-es-compendio-foundry.cyphers-horror",
+      "documentId": "yWn1TZGLEGMqkCI4",
+      "_id": "nb67Vtl2ILAsTK4G",
+      "flags": {},
+      "_key": "!tables.results!A6O7opDO77GKNI4Q.nb67Vtl2ILAsTK4G"
+    },
+    {
+      "type": "pack",
+      "weight": 2,
+      "range": [
+        15,
+        16
+      ],
+      "drawn": false,
+      "text": "Supresor de locura",
+      "img": "systems/cyphersystem/icons/items/cypher.svg",
+      "documentCollection": "drsc-es-compendio-foundry.cyphers-horror",
+      "documentId": "jaFwZlPOzU2WjIO8",
+      "_id": "kiDU7E1WclsG1wrY",
+      "flags": {},
+      "_key": "!tables.results!A6O7opDO77GKNI4Q.kiDU7E1WclsG1wrY"
+    },
+    {
+      "type": "pack",
+      "weight": 2,
+      "range": [
+        17,
+        18
+      ],
+      "drawn": false,
+      "text": "Doppelganger primitivo",
+      "img": "systems/cyphersystem/icons/items/cypher.svg",
+      "documentCollection": "drsc-es-compendio-foundry.cyphers-horror",
+      "documentId": "ttkuz5U0T9fcgpTQ",
+      "_id": "ECP3LPLJ2cxAm7r9",
+      "flags": {},
+      "_key": "!tables.results!A6O7opDO77GKNI4Q.ECP3LPLJ2cxAm7r9"
+    },
+    {
+      "type": "pack",
+      "weight": 2,
+      "range": [
+        19,
+        20
+      ],
+      "drawn": false,
+      "text": "Reanimador",
+      "img": "systems/cyphersystem/icons/items/cypher.svg",
+      "documentCollection": "drsc-es-compendio-foundry.cyphers-horror",
+      "documentId": "4cJZ5BwpbnA2t6Pc",
+      "_id": "tmASifupeWeknJTg",
+      "flags": {},
+      "_key": "!tables.results!A6O7opDO77GKNI4Q.tmASifupeWeknJTg"
+    }
+  ],
+  "formula": "1d20",
+  "replacement": true,
+  "displayRoll": true,
+  "flags": {},
+  "_stats": {
+    "systemId": "cyphersystem",
+    "systemVersion": "2.6.2",
+    "coreVersion": "12.328",
+    "createdTime": 1683655528824,
+    "modifiedTime": 1685560201074,
+    "lastModifiedBy": "7luxagQiisUFvSQn",
+    "compendiumSource": null,
+    "duplicateSource": null
+  },
+  "_id": "A6O7opDO77GKNI4Q",
+  "folder": "Y2TN81x3OW1ojdbn",
+  "sort": 200000,
+  "ownership": {
+    "default": 0,
+    "yThCrv1jSfPXOC2U": 3
+  },
+  "_key": "!tables!A6O7opDO77GKNI4Q"
+}

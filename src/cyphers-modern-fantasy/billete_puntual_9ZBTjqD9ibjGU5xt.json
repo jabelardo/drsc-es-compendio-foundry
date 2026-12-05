@@ -1,0 +1,45 @@
+{
+  "type": "cypher",
+  "name": "Billete puntual",
+  "img": "systems/cyphersystem/icons/items/cypher.svg",
+  "system": {
+    "version": 2,
+    "description": "<p><strong>Nivel:</strong> 1d6 + 3</p><p><strong>Aspecto:</strong> Billete de autobús, musgo, mando a distancia</p><p><strong>Efecto:</strong> Durante el día siguiente, a cualquier hora que salga el usuario y cualesquiera que sean los obstáculos que encuentre, llegará exactamente a tiempo al evento, al viaje o a la actividad. Los autobuses y los aviones no saldrán sin él, la obra o la película no empezará hasta que llegue, y se encontrará con la gente exactamente cuando dijo que lo haría. (Ten en cuenta que esto no cambia cómo llega: puede que se pase una eternidad en un atasco o que se quede atrapado en la cola del control de seguridad.) Sus compañeros de viaje, si los tiene, disfrutan del mismo beneficio siempre que no se separen del usuario.</p>",
+    "archived": false,
+    "favorite": false,
+    "basic": {
+      "level": "1d6 + 3",
+      "type": [
+        2,
+        1
+      ],
+      "identified": true
+    },
+    "settings": {
+      "general": {
+        "nameUnidentified": ""
+      }
+    }
+  },
+  "effects": [],
+  "folder": null,
+  "flags": {},
+  "_stats": {
+    "compendiumSource": null,
+    "duplicateSource": null,
+    "coreVersion": "12.331",
+    "systemId": "cyphersystem",
+    "systemVersion": "3.1.1",
+    "createdTime": 1728664733345,
+    "modifiedTime": 1728665622226,
+    "lastModifiedBy": "8a7UeBuE2Te4Qbf0"
+  },
+  "_id": "9ZBTjqD9ibjGU5xt",
+  "sort": 700000,
+  "ownership": {
+    "default": 0,
+    "Y5l4os2gH4UB8COB": 3,
+    "8a7UeBuE2Te4Qbf0": 3
+  },
+  "_key": "!items!9ZBTjqD9ibjGU5xt"
+}

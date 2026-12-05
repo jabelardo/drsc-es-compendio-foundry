@@ -1,0 +1,60 @@
+{
+  "type": "ability",
+  "name": "Arcanófono",
+  "img": "systems/cyphersystem/icons/items/ability.svg",
+  "system": {
+    "version": 2,
+    "description": "<p>Usas tu servicio de telefonía móvil para iniciar una llamada o enviar mensajes de texto durante un máximo de diez minutos. Para quien te mire, parece que estás usando el modo \"manos libres\". A todos los efectos, funciona como si llevaras tu dispositivo encima y lo usaras directamente (lo que significa que la red registra tu ubicación actual como si llevaras el teléfono, y que puede que no tengas cobertura en algunas zonas). La primera vez que usas esta capacidad con tu servicio móvil, debes llamar al servicio de atención al cliente para autorizar la magia (lo que lleva entre diez y sesenta minutos), como si fuera un dispositivo nuevo. No puedes usar esta capacidad si no tienes una cuenta de telefonía móvil. Acción para iniciar.</p><blockquote><p>En los escenarios de fantasía moderna en los que la mayoría de la gente no sabe nada de la magia, vincular tu hechizo a tu servicio de telefonía móvil probablemente exige muchas respuestas extrañas y mentiras sobre el \"dispositivo\" que intentas añadir a tu cuenta.</p></blockquote>",
+    "archived": false,
+    "favorite": false,
+    "settings": {
+      "rollButton": {
+        "pool": "Pool",
+        "skill": "Practiced",
+        "assets": "0",
+        "effort1": "0",
+        "effort2": "0",
+        "effort3": "0",
+        "stepModifier": "eased",
+        "additionalSteps": 0,
+        "additionalCost": 0,
+        "damage": 0,
+        "damagePerLOE": 3,
+        "teen": "",
+        "bonus": 0,
+        "macroUuid": "",
+        "macroExecuteAsGM": false
+      },
+      "general": {
+        "sorting": "Ability",
+        "spellTier": "low",
+        "unmaskedForm": "Mask"
+      }
+    },
+    "basic": {
+      "cost": "2",
+      "pool": "Intellect"
+    }
+  },
+  "effects": [],
+  "folder": null,
+  "flags": {},
+  "_stats": {
+    "compendiumSource": null,
+    "duplicateSource": null,
+    "coreVersion": "12.331",
+    "systemId": "cyphersystem",
+    "systemVersion": "3.1.1",
+    "createdTime": 1728663366998,
+    "modifiedTime": 1728663366998,
+    "lastModifiedBy": "8a7UeBuE2Te4Qbf0"
+  },
+  "_id": "SjKuHnd82FNYD4Nq",
+  "sort": 6100000,
+  "ownership": {
+    "default": 0,
+    "Y5l4os2gH4UB8COB": 3,
+    "8a7UeBuE2Te4Qbf0": 3
+  },
+  "_key": "!items!SjKuHnd82FNYD4Nq"
+}

@@ -1,0 +1,41 @@
+{
+  "name": "No hace mucho",
+  "_id": "xSLYeQqYOeUnJKPB",
+  "folder": null,
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {},
+  "categories": [],
+  "_key": "!journal!xSLYeQqYOeUnJKPB",
+  "pages": [
+    {
+      "name": "No hace mucho",
+      "type": "text",
+      "_id": "pGkPJ9hPmTjJCmuC",
+      "sort": 0,
+      "title": {
+        "show": true,
+        "level": 1
+      },
+      "image": {},
+      "text": {
+        "format": 1,
+        "content": "<p>@focus</p><p>@UUID[Compendium.drsc-es-compendio-foundry.cypher-journals.JournalEntry.HU5p27cbP2MeMvJY.JournalEntryPage.ZPqnuQoz0IxtapvZ]{No hace mucho}</p><p>Eres un vago, pero sabes un poco de muchas cosas.</p><p>@ability @Compendium[drsc-es-compendio-foundry.abilities.aOzkoVf0mNSkZBtn] @tier 1</p><p>@ability @Compendium[drsc-es-compendio-foundry.abilities.2fU3nI68oi5ScziC] @tier 2</p><p>Elige uno de:</p><p>@ability @Compendium[drsc-es-compendio-foundry.abilities.HHQzosgWahaIYPwk] @tier 3</p><p>@ability @Compendium[drsc-es-compendio-foundry.abilities.uhC4ubTGfhkNvIMX] @tier 3</p><p>@ability @Compendium[drsc-es-compendio-foundry.abilities.aOzkoVf0mNSkZBtn] @tier 4</p><p>@ability @Compendium[drsc-es-compendio-foundry.abilities.nOuOE3EkrNr81pSq] @tier 4</p><p>@ability @Compendium[drsc-es-compendio-foundry.abilities.4necR0YTsaij4ojD] @tier 5</p><p>Elige uno de:</p><p>@ability @Compendium[drsc-es-compendio-foundry.abilities.wztu6KcpILxwlFTU] @tier 6</p><p>@ability @Compendium[drsc-es-compendio-foundry.abilities.Mac5S0sQe9Muf4Mv] @tier 6</p>",
+        "markdown": ""
+      },
+      "video": {
+        "controls": true,
+        "volume": 0.5
+      },
+      "src": null,
+      "system": {},
+      "ownership": {
+        "default": -1
+      },
+      "flags": {},
+      "_key": "!journal.pages!xSLYeQqYOeUnJKPB.pGkPJ9hPmTjJCmuC"
+    }
+  ]
+}

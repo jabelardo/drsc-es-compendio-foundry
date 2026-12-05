@@ -1,0 +1,63 @@
+{
+  "_id": "oilgQ4oM02Pa0eNp",
+  "name": "Inspiración",
+  "type": "ability",
+  "img": "systems/cyphersystem/icons/items/ability.svg",
+  "effects": [],
+  "folder": null,
+  "sort": 0,
+  "flags": {
+    "core": {
+      "sourceId": "Compendium.drsc-es-compendio-foundry.abilities.oilgQ4oM02Pa0eNp"
+    }
+  },
+  "system": {
+    "version": 2,
+    "description": "<p>Pronuncias palabras de ánimo e inspiración. Todos los aliados a corto alcance que puedan oírte obtienen inmediatamente una Tirada de Recuperación, obtienen una acción gratuita inmediata y tienen un recurso para esa acción gratuita. La Tirada de Recuperación no cuenta como una de sus tiradas normales de recuperación. Acción.</p><blockquote><p><strong>Nota del editor:</strong> @UUID[Compendium.drsc-es-compendio-foundry.abilities.Item.oilgQ4oM02Pa0eNp]{Inspiración} apareció por primera vez como capacidad de rango 6 del Arkus en <em>Numenera Destiny</em>, lo que podría convertirla en una opción adecuada para un @UUID[Compendium.drsc-es-compendio-foundry.cypher-journals.JournalEntry.kAW8N0FzrRiXZmDB.JournalEntryPage.4r9aMsczHW2GBgoB]{Orador} de rango 6 en la ambientación apropiada. En el reglamento del Sistema Cypher de 2019 figuraba por error en el rango 2 del rasgo @UUID[Compendium.drsc-es-compendio-foundry.cypher-journals.JournalEntry.HU5p27cbP2MeMvJY.JournalEntryPage.AwJ6BLvOV7UI1zfW]{Entretiene}, en lugar de la capacidad @UUID[Compendium.drsc-es-compendio-foundry.abilities.Item.DLxDL49VjUEMAjxZ]{Inspirar alivio}. El CSRD y las ediciones de lujo del reglamento del Sistema Cypher corrigen esta errata.</p><p>@UUID[Compendium.drsc-es-compendio-foundry.abilities.Item.oilgQ4oM02Pa0eNp]{Inspiración} podría ser tan poderosa que el DJ decida añadirle un @UUID[Compendium.drsc-es-compendio-foundry.cypher-journals.JournalEntry.sWp8BUHcw33uPDiM.JournalEntryPage.kKWM8cUNoKZcBhF3#limites-de-uso-de-las-capacidades-y-los-artefactos]{límite de uso}.</p></blockquote>",
+    "archived": false,
+    "favorite": false,
+    "settings": {
+      "rollButton": {
+        "pool": "Pool",
+        "skill": "Practiced",
+        "assets": 0,
+        "effort1": 0,
+        "effort2": 0,
+        "effort3": 0,
+        "stepModifier": "eased",
+        "additionalSteps": 0,
+        "additionalCost": 0,
+        "damage": 0,
+        "damagePerLOE": 3,
+        "teen": "",
+        "bonus": 0,
+        "macroUuid": "",
+        "macroExecuteAsGM": false
+      },
+      "general": {
+        "sorting": "Ability",
+        "spellTier": "low",
+        "unmaskedForm": "Mask"
+      }
+    },
+    "basic": {
+      "cost": "6",
+      "pool": "Intellect"
+    }
+  },
+  "ownership": {
+    "default": 0,
+    "k2TkElLx959B0lm5": 3
+  },
+  "_stats": {
+    "systemId": "cyphersystem",
+    "systemVersion": "2.0.0-a1",
+    "coreVersion": "12.328",
+    "createdTime": null,
+    "modifiedTime": 1664959720269,
+    "lastModifiedBy": "rLeavHPrdkq6xjNt",
+    "compendiumSource": "Compendium.drsc-es-compendio-foundry.abilities.oilgQ4oM02Pa0eNp",
+    "duplicateSource": null
+  },
+  "_key": "!items!oilgQ4oM02Pa0eNp"
+}

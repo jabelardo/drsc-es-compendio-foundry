@@ -1,0 +1,59 @@
+{
+  "folder": "lc9AiMnd0mIhsHEL",
+  "name": "Telepatía (mutación)",
+  "type": "ability",
+  "_id": "4nX7NWNlBnblzc9I",
+  "img": "systems/cyphersystem/icons/items/ability.svg",
+  "system": {
+    "version": 2,
+    "description": "<p>Puedes hablar telepáticamente con otros que estén a corto alcance. La comunicación es bidireccional, pero la otra parte debe estar dispuesta a comunicarse y ser capaz de hacerlo. No tienes que ver al objetivo, pero debes saber que está dentro del alcance. Puedes tener más de un contacto activo a la vez, pero debes establecer el contacto con cada objetivo por separado. Cada contacto dura hasta diez minutos. Además de las opciones normales para usar Esfuerzo, puedes usar un nivel de Esfuerzo para aumentar la duración del contacto a un día entero. Acción para establecer el contacto.</p>",
+    "archived": false,
+    "favorite": false,
+    "settings": {
+      "rollButton": {
+        "pool": "Pool",
+        "skill": "Practiced",
+        "assets": "0",
+        "effort1": "0",
+        "effort2": "0",
+        "effort3": "0",
+        "stepModifier": "eased",
+        "additionalSteps": 0,
+        "additionalCost": 0,
+        "damage": 0,
+        "damagePerLOE": 3,
+        "teen": "",
+        "bonus": 0,
+        "macroUuid": "",
+        "macroExecuteAsGM": false
+      },
+      "general": {
+        "sorting": "Ability",
+        "spellTier": "low",
+        "unmaskedForm": "Mask"
+      }
+    },
+    "basic": {
+      "cost": "2",
+      "pool": "Intellect"
+    }
+  },
+  "effects": [],
+  "flags": {},
+  "_stats": {
+    "compendiumSource": null,
+    "duplicateSource": null,
+    "coreVersion": "12.330",
+    "systemId": "cyphersystem",
+    "systemVersion": "3.0.0",
+    "createdTime": 1722179841029,
+    "modifiedTime": 1722179841029,
+    "lastModifiedBy": "8a7UeBuE2Te4Qbf0"
+  },
+  "sort": 0,
+  "ownership": {
+    "default": 0,
+    "8a7UeBuE2Te4Qbf0": 3
+  },
+  "_key": "!items!4nX7NWNlBnblzc9I"
+}

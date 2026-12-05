@@ -1,0 +1,161 @@
+{
+  "name": "Automóvil deportivo",
+  "type": "vehicle",
+  "img": "modules/drsc-es-compendio-foundry/img/tokens/vehicle_car.webp",
+  "system": {
+    "version": 4,
+    "basic": {
+      "level": 6,
+      "crew": 1,
+      "weaponSystems": 0
+    },
+    "description": "",
+    "notes": "<p>Vehículo de cuatro ruedas con un chasis que es una \"obra de arte rodante\" centrado en la ostentación y la presunción, a veces a expensas de la practicidad y la eficiencia. Asientos para el conductor y, por lo general, para un solo pasajero; ventanillas de cristal operables/fácilmente rompibles (o techo rígido retráctil) para abrirse al exterior. La estabilización automática alivia todas las tareas relacionadas a la conducción. Recorre una larga distancia cada ronda sobre superficies pavimentadas o una media de 144 km/h [90 mph] durante viajes prolongados.</p>",
+    "settings": {
+      "general": {
+        "hideArchive": false,
+        "initiativeBonus": ""
+      },
+      "equipment": {
+        "ammo": {
+          "active": false
+        },
+        "attacks": {
+          "active": false
+        },
+        "armor": {
+          "active": false
+        },
+        "cyphers": {
+          "active": false,
+          "label": ""
+        },
+        "artifacts": {
+          "active": false,
+          "label": ""
+        },
+        "oddities": {
+          "active": false,
+          "label": ""
+        },
+        "materials": {
+          "active": false,
+          "label": ""
+        }
+      }
+    }
+  },
+  "prototypeToken": {
+    "name": "Automóvil deportivo",
+    "displayName": 50,
+    "actorLink": false,
+    "texture": {
+      "src": "modules/drsc-es-compendio-foundry/img/tokens/vehicle_car.webp",
+      "scaleX": 1,
+      "scaleY": 1,
+      "offsetX": 0,
+      "offsetY": 0,
+      "rotation": 0,
+      "tint": "#ffffff",
+      "anchorX": 0.5,
+      "anchorY": 0.5,
+      "fit": "contain",
+      "alphaThreshold": 0.75
+    },
+    "width": 1,
+    "height": 1,
+    "lockRotation": false,
+    "rotation": 0,
+    "alpha": 1,
+    "disposition": -1,
+    "displayBars": 0,
+    "bar1": {
+      "attribute": null
+    },
+    "bar2": {
+      "attribute": null
+    },
+    "light": {
+      "alpha": 0.5,
+      "angle": 360,
+      "bright": 0,
+      "color": null,
+      "coloration": 1,
+      "dim": 0,
+      "attenuation": 0.5,
+      "luminosity": 0.5,
+      "saturation": 0,
+      "contrast": 0,
+      "shadows": 0,
+      "animation": {
+        "type": null,
+        "speed": 5,
+        "intensity": 5,
+        "reverse": false
+      },
+      "darkness": {
+        "min": 0,
+        "max": 1
+      },
+      "negative": false,
+      "priority": 0
+    },
+    "sight": {
+      "enabled": false,
+      "range": 0,
+      "angle": 360,
+      "visionMode": "basic",
+      "color": null,
+      "attenuation": 0.1,
+      "brightness": 0,
+      "saturation": 0,
+      "contrast": 0
+    },
+    "detectionModes": [],
+    "flags": {},
+    "randomImg": false,
+    "appendNumber": false,
+    "prependAdjective": false,
+    "hexagonalShape": 0,
+    "occludable": {
+      "radius": 0
+    },
+    "ring": {
+      "enabled": false,
+      "colors": {
+        "ring": null,
+        "background": null
+      },
+      "effects": 1,
+      "subject": {
+        "scale": 1,
+        "texture": null
+      }
+    }
+  },
+  "items": [],
+  "effects": [],
+  "ownership": {
+    "default": 0,
+    "rLeavHPrdkq6xjNt": 3
+  },
+  "flags": {
+    "core": {
+      "sourceId": "Actor.pknEskM35NlKr89z"
+    }
+  },
+  "_stats": {
+    "systemId": "cyphersystem",
+    "systemVersion": "2.11.1",
+    "coreVersion": "12.328",
+    "createdTime": 1666974283475,
+    "modifiedTime": 1701786647192,
+    "lastModifiedBy": "Uisw3qTuRNq96b4I",
+    "compendiumSource": "Actor.pknEskM35NlKr89z",
+    "duplicateSource": null
+  },
+  "folder": "RTyT8zilF5sSXGqF",
+  "sort": 112500,
+  "_id": "d5xp1l8px98GQIbQ",
+  "_key": "!actors!d5xp1l8px98GQIbQ"
+}

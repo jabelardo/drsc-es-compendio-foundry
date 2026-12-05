@@ -1,0 +1,125 @@
+{
+  "name": "Cyphers de magia negra y ocultismo",
+  "img": "icons/svg/d20-grey.svg",
+  "description": "",
+  "results": [
+    {
+      "type": "pack",
+      "weight": 4,
+      "range": [
+        1,
+        4
+      ],
+      "drawn": false,
+      "text": "Sirena anatema (demonios)",
+      "img": "systems/cyphersystem/icons/items/cypher.svg",
+      "documentCollection": "drsc-es-compendio-foundry.cyphers-horror",
+      "documentId": "epb1U7y6EZrrGYj2",
+      "_id": "KItRpTpXrn1VvvVi",
+      "flags": {},
+      "_key": "!tables.results!7ir7UQlZ9eQe4cfd.KItRpTpXrn1VvvVi"
+    },
+    {
+      "type": "pack",
+      "weight": 3,
+      "range": [
+        5,
+        7
+      ],
+      "drawn": false,
+      "text": "Longevidad decapitativa",
+      "img": "systems/cyphersystem/icons/items/cypher.svg",
+      "documentCollection": "drsc-es-compendio-foundry.cyphers-horror",
+      "documentId": "IyXc8FqOHE3robtW",
+      "_id": "Ce6AZoA0lVPwyTMn",
+      "flags": {},
+      "_key": "!tables.results!7ir7UQlZ9eQe4cfd.Ce6AZoA0lVPwyTMn"
+    },
+    {
+      "type": "pack",
+      "weight": 4,
+      "range": [
+        8,
+        11
+      ],
+      "drawn": false,
+      "text": "Frasco de homúnculo",
+      "img": "systems/cyphersystem/icons/items/cypher.svg",
+      "documentCollection": "drsc-es-compendio-foundry.cyphers-horror",
+      "documentId": "n3lGX0s2rEAJmzDR",
+      "_id": "MYZepZiBWDSf5Fky",
+      "flags": {},
+      "_key": "!tables.results!7ir7UQlZ9eQe4cfd.MYZepZiBWDSf5Fky"
+    },
+    {
+      "type": "pack",
+      "weight": 3,
+      "range": [
+        12,
+        14
+      ],
+      "drawn": false,
+      "text": "Intercambiador de mentes",
+      "img": "systems/cyphersystem/icons/items/cypher.svg",
+      "documentCollection": "drsc-es-compendio-foundry.cyphers-horror",
+      "documentId": "ovaXKbgWjfNaP71X",
+      "_id": "ZCRNiG9xruIcNPyo",
+      "flags": {},
+      "_key": "!tables.results!7ir7UQlZ9eQe4cfd.ZCRNiG9xruIcNPyo"
+    },
+    {
+      "type": "pack",
+      "weight": 3,
+      "range": [
+        15,
+        17
+      ],
+      "drawn": false,
+      "text": "Reanimador",
+      "img": "systems/cyphersystem/icons/items/cypher.svg",
+      "documentCollection": "drsc-es-compendio-foundry.cyphers-horror",
+      "documentId": "4cJZ5BwpbnA2t6Pc",
+      "_id": "PsIaYfYmpJMsvKDn",
+      "flags": {},
+      "_key": "!tables.results!7ir7UQlZ9eQe4cfd.PsIaYfYmpJMsvKDn"
+    },
+    {
+      "type": "pack",
+      "weight": 3,
+      "range": [
+        18,
+        20
+      ],
+      "drawn": false,
+      "text": "Suero de retornado",
+      "img": "systems/cyphersystem/icons/items/cypher.svg",
+      "documentCollection": "drsc-es-compendio-foundry.cyphers-horror",
+      "documentId": "gzzJlqAN8mgrMFk5",
+      "_id": "M2i0lcbponh0mi51",
+      "flags": {},
+      "_key": "!tables.results!7ir7UQlZ9eQe4cfd.M2i0lcbponh0mi51"
+    }
+  ],
+  "formula": "1d20",
+  "replacement": true,
+  "displayRoll": true,
+  "flags": {},
+  "_stats": {
+    "systemId": "cyphersystem",
+    "systemVersion": "2.6.2",
+    "coreVersion": "12.328",
+    "createdTime": 1683656483348,
+    "modifiedTime": 1685560203414,
+    "lastModifiedBy": "7luxagQiisUFvSQn",
+    "compendiumSource": null,
+    "duplicateSource": null
+  },
+  "_id": "7ir7UQlZ9eQe4cfd",
+  "folder": "Y2TN81x3OW1ojdbn",
+  "sort": 125000,
+  "ownership": {
+    "default": 0,
+    "yThCrv1jSfPXOC2U": 3
+  },
+  "_key": "!tables!7ir7UQlZ9eQe4cfd"
+}

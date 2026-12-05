@@ -1,0 +1,41 @@
+{
+  "name": "Es buscado por la ley",
+  "_id": "lJaTQCkpFRfllcKl",
+  "folder": null,
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {},
+  "categories": [],
+  "_key": "!journal!lJaTQCkpFRfllcKl",
+  "pages": [
+    {
+      "name": "Es buscado por la ley",
+      "type": "text",
+      "_id": "DKRmn3vG4zP5obZ2",
+      "sort": 0,
+      "title": {
+        "show": true,
+        "level": 1
+      },
+      "image": {},
+      "text": {
+        "format": 1,
+        "content": "<p>@focus</p><p>@UUID[Compendium.drsc-es-compendio-foundry.cypher-journals.JournalEntry.HU5p27cbP2MeMvJY.JournalEntryPage.mxVtVaA7Sgi45LmA]{Es buscado por la ley}</p><p>Han aparecido carteles de \"SE BUSCA, VIVO O MUERTO\" (o su equivalente) con tu cara. Depende de ti si se trata de un error que se ha descontrolado o si realmente matarías a alguien sólo por mirarte.</p><p>@ability @Compendium[drsc-es-compendio-foundry.abilities.tuofJSTVjOEwRUem] @tier 1</p><p>@ability @Compendium[drsc-es-compendio-foundry.abilities.UyQTRi5ZwWU5tMO0] @tier 1</p><p>@ability @Compendium[drsc-es-compendio-foundry.abilities.uG2ACHNAPoZirp0b] @tier 2</p><p>Elige uno de:</p><p>@ability @Compendium[drsc-es-compendio-foundry.abilities.DMBJEypEWuAS2lai] @tier 3</p><p>@ability @Compendium[drsc-es-compendio-foundry.abilities.36nlDXhOP5e5dfns] @tier 3</p><p>@ability @Compendium[drsc-es-compendio-foundry.abilities.jaGs9nmLaywdRMUN] @tier 4</p><p>@ability @Compendium[drsc-es-compendio-foundry.abilities.fD8yD0pGCMdOJkGb] @tier 5</p><p>Elige uno de:</p><p>@ability @Compendium[drsc-es-compendio-foundry.abilities.sbGo2i4oqy1aUeQ6] @tier 6</p><p>@ability @Compendium[drsc-es-compendio-foundry.abilities.58CLKxSLgaT6W6Cj] @tier 6</p>",
+        "markdown": ""
+      },
+      "video": {
+        "controls": true,
+        "volume": 0.5
+      },
+      "src": null,
+      "system": {},
+      "ownership": {
+        "default": -1
+      },
+      "flags": {},
+      "_key": "!journal.pages!lJaTQCkpFRfllcKl.DKRmn3vG4zP5obZ2"
+    }
+  ]
+}

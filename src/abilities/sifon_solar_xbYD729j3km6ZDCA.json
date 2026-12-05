@@ -1,0 +1,63 @@
+{
+  "_id": "xbYD729j3km6ZDCA",
+  "name": "Sifón solar",
+  "type": "ability",
+  "img": "systems/cyphersystem/icons/items/ability.svg",
+  "effects": [],
+  "folder": null,
+  "sort": 0,
+  "flags": {
+    "core": {
+      "sourceId": "Compendium.drsc-es-compendio-foundry.abilities.xbYD729j3km6ZDCA"
+    }
+  },
+  "system": {
+    "version": 2,
+    "description": "<p>El límite seguro de tu Reserva de Energía de la capacidad @UUID[Compendium.drsc-es-compendio-foundry.abilities.Item.gn1jtMLhp6qPNXUL]{Almacenar energía} aumenta en 3 puntos. Si pasas una hora bajo la luz del sol (o una hora en contacto con una fuente de energía potente adecuada), llenas automáticamente tu Reserva de Energía hasta su límite seguro. No puedes volver a rellenar tu Reserva de Energía de esta forma hasta después de tu siguiente Tirada de Recuperación de diez horas. Capacitador.</p>",
+    "archived": false,
+    "favorite": false,
+    "settings": {
+      "rollButton": {
+        "pool": "Pool",
+        "skill": "Practiced",
+        "assets": 0,
+        "effort1": 0,
+        "effort2": 0,
+        "effort3": 0,
+        "stepModifier": "eased",
+        "additionalSteps": 0,
+        "additionalCost": 0,
+        "damage": 0,
+        "damagePerLOE": 3,
+        "teen": "",
+        "bonus": 0,
+        "macroUuid": "",
+        "macroExecuteAsGM": false
+      },
+      "general": {
+        "sorting": "Ability",
+        "spellTier": "low",
+        "unmaskedForm": "Mask"
+      }
+    },
+    "basic": {
+      "cost": "0",
+      "pool": "Pool"
+    }
+  },
+  "ownership": {
+    "default": 0,
+    "k2TkElLx959B0lm5": 3
+  },
+  "_stats": {
+    "systemId": "cyphersystem",
+    "systemVersion": "2.0.0-a1",
+    "coreVersion": "12.328",
+    "createdTime": null,
+    "modifiedTime": 1664959724988,
+    "lastModifiedBy": "rLeavHPrdkq6xjNt",
+    "compendiumSource": "Compendium.drsc-es-compendio-foundry.abilities.xbYD729j3km6ZDCA",
+    "duplicateSource": null
+  },
+  "_key": "!items!xbYD729j3km6ZDCA"
+}

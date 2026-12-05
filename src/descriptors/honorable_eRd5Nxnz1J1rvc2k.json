@@ -1,0 +1,41 @@
+{
+  "name": "Honorable",
+  "_id": "eRd5Nxnz1J1rvc2k",
+  "folder": null,
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {},
+  "categories": [],
+  "_key": "!journal!eRd5Nxnz1J1rvc2k",
+  "pages": [
+    {
+      "name": "Honorable",
+      "type": "text",
+      "_id": "lom9RK2vVX9fzqmR",
+      "sort": 0,
+      "title": {
+        "show": true,
+        "level": 1
+      },
+      "image": {},
+      "text": {
+        "format": 1,
+        "content": "<p>@descriptor</p><p>@UUID[Compendium.drsc-es-compendio-foundry.cypher-journals.JournalEntry.6Ql7mKUBM7evgCNf.JournalEntryPage.rTv4t6Rd5VSqvWSf]{Honorable}</p><p>Eres digno de confianza, justo y directo. Intentas hacer lo correcto, ayudar a los demás y tratarlos bien. La mentira y el engaño no son formas de salir adelante; esas cosas son para los débiles, los perezosos o los despreciables. Probablemente pases mucho tiempo pensando en tu honor personal, en la mejor manera de mantenerlo y en cómo defenderlo si se pone en duda. En el combate, eres directo y ofreces cuartel a cualquier enemigo.</p><p>Es probable que un padre o un mentor te haya inculcado este sentido del honor. A veces la distinción entre lo que es y lo que no es honorable varía según las distintas escuelas de pensamiento, pero a grandes rasgos, las personas honorables pueden estar de acuerdo en la mayoría de los aspectos de lo que significa el honor.</p><p>Obtienes las siguientes características:</p><ul><li><p><strong>Incondicional:</strong> +2 a tu Reserva de Vigor.</p></li><li><p><strong>Habilidad:</strong> Eres competente en interacciones sociales agradables.</p></li><li><p><strong>Habilidad:</strong> Eres competente en discernir los verdaderos motivos de las personas o ver a través de las mentiras.</p></li><li><p><strong>Vínculo con la aventura inicial:</strong> De la siguiente lista, elige cómo te involucraste en la primera aventura.</p></li></ul><ol><li>Los objetivos de los PJs parecen ser honorables y encomiables.</li><li>Ves que lo que los otros PJs están a punto de hacer es peligroso, y quieres ayudar a protegerlos.</li><li>Uno de los otros PJs te invitó, oyendo hablar de tu ética.</li><li>Has preguntado amablemente si puedes unirte a los otros PJs en su misión.</li></ol><p>@might +2</p>",
+        "markdown": ""
+      },
+      "video": {
+        "controls": true,
+        "volume": 0.5
+      },
+      "src": null,
+      "system": {},
+      "ownership": {
+        "default": -1
+      },
+      "flags": {},
+      "_key": "!journal.pages!eRd5Nxnz1J1rvc2k.lom9RK2vVX9fzqmR"
+    }
+  ]
+}

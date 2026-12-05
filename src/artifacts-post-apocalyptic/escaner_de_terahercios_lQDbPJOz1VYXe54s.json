@@ -1,0 +1,56 @@
+{
+  "name": "Escáner de terahercios",
+  "type": "artifact",
+  "img": "systems/cyphersystem/icons/items/artifact.svg",
+  "effects": [],
+  "folder": "gntQbrBVqkOzpLNt",
+  "sort": 700000,
+  "flags": {},
+  "_id": "lQDbPJOz1VYXe54s",
+  "system": {
+    "version": 2,
+    "description": "<p><strong>Nivel:</strong> 1d6 + 1</p><p><strong>Aspecto:</strong> Visor equipado con un voluminoso sistema electrónico</p><p><strong>Efecto:</strong> Al emitir terahercios y luz infrarroja de largo alcance, este dispositivo permite al usuario ver a corta distancia a través de la mayoría de las paredes interiores de estructuras estándar, a través de la ropa normal y dentro de bolsos y maletines normales. Sólo la piedra o el hormigón de más de 15 cm [6 pulgadas] de grosor impiden el escaneo. En cualquier caso, las imágenes son en blanco y negro y borrosas, y carecen de detalles finos.</p><p><strong>Agotamiento:</strong> 1 en 1d20</p>",
+    "archived": false,
+    "favorite": false,
+    "basic": {
+      "level": "1d6 + 1",
+      "depletion": "1 en [[/r 1d20]]",
+      "identified": true
+    },
+    "settings": {
+      "general": {
+        "nameUnidentified": ""
+      }
+    },
+    "rollButton": {
+      "pool": "Pool",
+      "skill": "Practiced",
+      "assets": 0,
+      "effort1": 0,
+      "effort2": 0,
+      "effort3": 0,
+      "stepModifier": "eased",
+      "additionalSteps": 0,
+      "additionalCost": 0,
+      "damage": 0,
+      "damagePerLOE": 3,
+      "teen": "",
+      "bonus": 0
+    }
+  },
+  "ownership": {
+    "default": 0,
+    "k2TkElLx959B0lm5": 3
+  },
+  "_stats": {
+    "systemId": "cyphersystem",
+    "systemVersion": "2.0.0-a1",
+    "coreVersion": "12.331",
+    "createdTime": null,
+    "modifiedTime": 1725177691463,
+    "lastModifiedBy": "8a7UeBuE2Te4Qbf0",
+    "compendiumSource": null,
+    "duplicateSource": null
+  },
+  "_key": "!items!lQDbPJOz1VYXe54s"
+}

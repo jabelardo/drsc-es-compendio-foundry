@@ -1,0 +1,44 @@
+{
+  "name": "Sombrero teletransportador",
+  "type": "cypher",
+  "img": "systems/cyphersystem/icons/items/cypher.svg",
+  "system": {
+    "version": 2,
+    "description": "<p><strong>Nivel:</strong> 1d6 + 3</p><p><strong>Aspecto:</strong> Sombrero tonto que siempre es demasiado grande para el portador sin importar el tamaño de su cabeza</p><p><strong>Efecto:</strong> Permite al portador desear que una criatura que conoce aparezca a su lado. La criatura debe aceptar ser teletransportada (o ser convencida mediante algún tipo de interacción, como la persuasión o la intimidación). La criatura teletransportada permanece el tiempo que ambas partes acuerden, pero no más de un día. En ese momento, la criatura es devuelta a su lugar de origen.</p>",
+    "archived": false,
+    "favorite": false,
+    "basic": {
+      "level": "1d6+3",
+      "type": [
+        2,
+        1
+      ],
+      "identified": true
+    },
+    "settings": {
+      "general": {
+        "nameUnidentified": ""
+      }
+    }
+  },
+  "effects": [],
+  "flags": {},
+  "_stats": {
+    "systemId": "cyphersystem",
+    "systemVersion": "3.0.0",
+    "coreVersion": "12.330",
+    "createdTime": 1685280562897,
+    "modifiedTime": 1723474152189,
+    "lastModifiedBy": "8a7UeBuE2Te4Qbf0",
+    "compendiumSource": null,
+    "duplicateSource": null
+  },
+  "_id": "y8EJPwSZ1KzEvY5W",
+  "folder": null,
+  "sort": 0,
+  "ownership": {
+    "default": 0,
+    "yThCrv1jSfPXOC2U": 3
+  },
+  "_key": "!items!y8EJPwSZ1KzEvY5W"
+}

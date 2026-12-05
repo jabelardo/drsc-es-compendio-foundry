@@ -1,0 +1,172 @@
+{
+  "_id": "E7LZFxUVnPeXLIgX",
+  "name": "Tyrannosaurus Rex",
+  "type": "npc",
+  "img": "modules/drsc-es-compendio-foundry/img/tokens/animal_dinosaur.webp",
+  "items": [],
+  "effects": [],
+  "folder": null,
+  "sort": 6600000,
+  "flags": {},
+  "system": {
+    "version": 4,
+    "basic": {
+      "level": 7
+    },
+    "pools": {
+      "health": {
+        "value": 50,
+        "max": 50
+      }
+    },
+    "combat": {
+      "damage": 10,
+      "armor": 0
+    },
+    "description": "",
+    "notes": "<p>Los cortos brazos de un tyrannosaurus han sido muy parodiados en los círculos de las redes sociales de la Tierra, pero los brazos no son realmente importantes cuando un tyrannosaurus cazador te persigue. Lo más importante es el rugido que hace temblar el alma, diseñado para congelar a la presa, y un cráneo y una boca tan enormes que toda la criatura se apoya en una enorme cola que puede utilizarse como una poderosa arma.</p><p>Por muy feroces que fueran los tyrannosauruses hace 66 millones de años, las versiones que siguen cazando hoy podrían ser aún más peligrosas. Esto se debe a que los que tienen gusto por los humanos han aprendido a adaptarse a las defensas humanas y a utilizar su rugido para aterrorizar a las presas mientras cazan.</p><p><strong>Motivación:</strong> Alimentación (carne)</p><p><strong>Entorno:</strong> Los tyrannosauruses cazan solos o en pareja; les atraen los ruidos fuertes y desconocidos (como los motores).</p><p><strong>Salud:</strong> 50</p><p><strong>Daño que inflige:</strong> 10 puntos</p><p><strong>Movimiento:</strong> Corto</p><p><strong>Ajustes:</strong> Nivel 5 para percepción; nivel 5 para Defensa por Velocidad debido al tamaño</p><p><strong>Combate:</strong> El tyrannosaurus ataca con su enorme mordisco. No sólo inflige daño, sino que el objetivo también debe hacer una tirada de Defensa por Vigor para liberarse o ser sacudido como una rata en la boca de un pit bull por 3 puntos adicionales de daño de Velocidad (ignora la Armadura). La sacudida se repite cada ronda posterior en la que el objetivo falle una tarea basada en el Vigor para liberarse.</p><p>Un tyrannosaurus también puede realizar un ataque de pisoteo si puede cargar desde fuera del corto alcance. Cuando lo hace, se desplaza 15 m [50 pies] en una ronda y ataca a todo lo que se ponga a su alcance. Incluso aquellos que realicen una tirada de Defensa por Velocidad con éxito reciben 2 puntos de daño.</p><p>Por último, un tyrannosaurus puede rugir. La primera vez que las criaturas a corto alcance oyen el rugido en un día cualquiera, deben tener éxito en una tirada de Defensa por Intelecto de dificultad 2 o quedarse congeladas de miedo durante una ronda. Los ataques contra ellos se reducen en dos grados a favor del atacante e infligen 2 puntos de daño adicional.</p><p>A pesar de su poder, los tyrannosauruses no están por encima de la autopreservación. Nunca luchan a muerte si son superados, y suelen separarse si reciben más de 30 puntos de daño en un conflicto.</p><p><strong>Interacción:</strong> Los tyrannosauruses son animales, pero también son cazadores inteligentes. Cuando cazan en pareja, se esfuerzan por mantener la presa acorralada entre ellos.</p><p><strong>Uso:</strong> Algo está matando a la caza mayor en un coto forestal. Al principio se sospecha de los cazadores furtivos, pero cuando también se encuentran muertos, está claro que la culpa es de otra cosa.</p><blockquote><p><strong>Intromisión del DJ:</strong> La cola del tyrannosaurus se balancea y hace caer al personaje fuera de corto alcance y posiblemente a un terreno peligroso.</p></blockquote>",
+    "settings": {
+      "general": {
+        "initiativeBonus": 0,
+        "hideArchive": false
+      },
+      "equipment": {
+        "ammo": {
+          "active": false
+        },
+        "attacks": {
+          "active": false
+        },
+        "armor": {
+          "active": false
+        },
+        "cyphers": {
+          "active": false,
+          "label": ""
+        },
+        "artifacts": {
+          "active": false,
+          "label": ""
+        },
+        "oddities": {
+          "active": false,
+          "label": ""
+        },
+        "materials": {
+          "active": false,
+          "label": ""
+        }
+      },
+      "skills": {},
+      "abilities": {}
+    },
+    "teen": {
+      "pools": {},
+      "basic": {},
+      "settings": {}
+    }
+  },
+  "ownership": {
+    "default": 0,
+    "N1n5f3sdQOJFmoJe": 3
+  },
+  "prototypeToken": {
+    "name": "Tyrannosaurus Rex",
+    "displayName": 50,
+    "actorLink": false,
+    "width": 1,
+    "height": 1,
+    "lockRotation": false,
+    "rotation": 0,
+    "alpha": 1,
+    "light": {
+      "alpha": 0.5,
+      "angle": 360,
+      "bright": 0,
+      "coloration": 1,
+      "dim": 0,
+      "luminosity": 0.5,
+      "saturation": 0,
+      "contrast": 0,
+      "shadows": 0,
+      "animation": {
+        "speed": 5,
+        "intensity": 5,
+        "reverse": false,
+        "type": null
+      },
+      "darkness": {
+        "min": 0,
+        "max": 1
+      },
+      "attenuation": 0.5,
+      "color": null,
+      "negative": false,
+      "priority": 0
+    },
+    "disposition": -1,
+    "displayBars": 20,
+    "bar1": {
+      "attribute": "pools.health"
+    },
+    "bar2": {
+      "attribute": "basic.level"
+    },
+    "flags": {},
+    "randomImg": false,
+    "texture": {
+      "src": "modules/drsc-es-compendio-foundry/img/tokens/animal_dinosaur.webp",
+      "scaleX": 1,
+      "scaleY": 1,
+      "offsetX": 0,
+      "offsetY": 0,
+      "rotation": 0,
+      "tint": "#ffffff",
+      "anchorX": 0.5,
+      "anchorY": 0.5,
+      "fit": "contain",
+      "alphaThreshold": 0.75
+    },
+    "sight": {
+      "angle": 360,
+      "enabled": false,
+      "range": 0,
+      "brightness": 1,
+      "visionMode": "basic",
+      "color": null,
+      "attenuation": 0.1,
+      "saturation": 0,
+      "contrast": 0
+    },
+    "detectionModes": [],
+    "appendNumber": false,
+    "prependAdjective": false,
+    "hexagonalShape": 0,
+    "occludable": {
+      "radius": 0
+    },
+    "ring": {
+      "enabled": false,
+      "colors": {
+        "ring": null,
+        "background": null
+      },
+      "effects": 1,
+      "subject": {
+        "scale": 1,
+        "texture": null
+      }
+    }
+  },
+  "_stats": {
+    "systemId": "cyphersystem",
+    "systemVersion": "2.11.1",
+    "coreVersion": "12.331",
+    "createdTime": null,
+    "modifiedTime": 1744893940013,
+    "lastModifiedBy": "8a7UeBuE2Te4Qbf0",
+    "compendiumSource": null,
+    "duplicateSource": null
+  },
+  "_key": "!actors!E7LZFxUVnPeXLIgX"
+}

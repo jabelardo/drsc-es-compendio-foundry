@@ -1,0 +1,44 @@
+{
+  "name": "Flor de perla sangre",
+  "type": "cypher",
+  "img": "systems/cyphersystem/icons/items/cypher.svg",
+  "system": {
+    "version": 2,
+    "description": "<p><strong>Nivel:</strong> 1d6 + 4</p><p><strong>Aspecto:</strong> Flor rara de color rojo sangre con una hermosa perla en su centro.</p><p><strong>Efecto:</strong> Cuando se ingiere, elimina una maldición (del nivel Cypher o inferior) del usuario. El proceso de eliminación de la maldición puede durar entre un ronda y un día, dependiendo del nivel, la gravedad y el tipo de maldición.</p>",
+    "archived": false,
+    "favorite": false,
+    "basic": {
+      "level": "1d6+4",
+      "type": [
+        2,
+        1
+      ],
+      "identified": true
+    },
+    "settings": {
+      "general": {
+        "nameUnidentified": ""
+      }
+    }
+  },
+  "effects": [],
+  "flags": {},
+  "_stats": {
+    "systemId": "cyphersystem",
+    "systemVersion": "3.0.0",
+    "coreVersion": "12.330",
+    "createdTime": 1685276233136,
+    "modifiedTime": 1723474150913,
+    "lastModifiedBy": "8a7UeBuE2Te4Qbf0",
+    "compendiumSource": null,
+    "duplicateSource": null
+  },
+  "_id": "MZVgVKZMzUEYQijh",
+  "folder": null,
+  "sort": 0,
+  "ownership": {
+    "default": 0,
+    "yThCrv1jSfPXOC2U": 3
+  },
+  "_key": "!items!MZVgVKZMzUEYQijh"
+}

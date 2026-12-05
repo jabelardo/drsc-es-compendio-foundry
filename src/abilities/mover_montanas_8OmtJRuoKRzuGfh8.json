@@ -1,0 +1,63 @@
+{
+  "_id": "8OmtJRuoKRzuGfh8",
+  "name": "Mover montañas",
+  "type": "ability",
+  "img": "systems/cyphersystem/icons/items/ability.svg",
+  "effects": [],
+  "folder": null,
+  "sort": 0,
+  "flags": {
+    "core": {
+      "sourceId": "Compendium.drsc-es-compendio-foundry.abilities.8OmtJRuoKRzuGfh8"
+    }
+  },
+  "system": {
+    "version": 2,
+    "description": "<p>Ejerces una enorme cantidad de fuerza física en un radio de 75 m [250 pies]. Puedes empujar hasta 10 toneladas [9 t] de material hasta 15 m [50 pies]. Esta fuerza puede derrumbar edificios, redirigir pequeños ríos o realizar otros efectos dramáticos. Acción.</p>",
+    "archived": false,
+    "favorite": false,
+    "settings": {
+      "rollButton": {
+        "pool": "Pool",
+        "skill": "Practiced",
+        "assets": 0,
+        "effort1": 0,
+        "effort2": 0,
+        "effort3": 0,
+        "stepModifier": "eased",
+        "additionalSteps": 0,
+        "additionalCost": 0,
+        "damage": 0,
+        "damagePerLOE": 3,
+        "teen": "",
+        "bonus": 0,
+        "macroUuid": "",
+        "macroExecuteAsGM": false
+      },
+      "general": {
+        "sorting": "Ability",
+        "spellTier": "low",
+        "unmaskedForm": "Mask"
+      }
+    },
+    "basic": {
+      "cost": "9",
+      "pool": "Intellect"
+    }
+  },
+  "ownership": {
+    "default": 0,
+    "k2TkElLx959B0lm5": 3
+  },
+  "_stats": {
+    "systemId": "cyphersystem",
+    "systemVersion": "2.0.0-a1",
+    "coreVersion": "12.328",
+    "createdTime": null,
+    "modifiedTime": 1664959721732,
+    "lastModifiedBy": "rLeavHPrdkq6xjNt",
+    "compendiumSource": "Compendium.drsc-es-compendio-foundry.abilities.8OmtJRuoKRzuGfh8",
+    "duplicateSource": null
+  },
+  "_key": "!items!8OmtJRuoKRzuGfh8"
+}

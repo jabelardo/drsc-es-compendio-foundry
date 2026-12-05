@@ -1,0 +1,44 @@
+{
+  "name": "Cómeme",
+  "type": "cypher",
+  "img": "systems/cyphersystem/icons/items/cypher.svg",
+  "system": {
+    "version": 2,
+    "description": "<p><strong>Nivel:</strong> 1d6</p><p><strong>Aspecto:</strong> Pastel muy pequeño con las palabras \"CóMEME\" escritas en grosellas.</p><p><strong>Efecto:</strong> Hace que el usuario crezca hasta el doble de su tamaño. El efecto dura una hora o hasta que el usuario pueda encontrar otra forma de cambiar su tamaño (como por ejemplo con un Bébeme).</p>",
+    "archived": false,
+    "favorite": false,
+    "basic": {
+      "level": "1d6",
+      "type": [
+        2,
+        1
+      ],
+      "identified": true
+    },
+    "settings": {
+      "general": {
+        "nameUnidentified": ""
+      }
+    }
+  },
+  "effects": [],
+  "flags": {},
+  "_stats": {
+    "systemId": "cyphersystem",
+    "systemVersion": "3.0.0",
+    "coreVersion": "12.330",
+    "createdTime": 1685277306960,
+    "modifiedTime": 1723474151845,
+    "lastModifiedBy": "8a7UeBuE2Te4Qbf0",
+    "compendiumSource": null,
+    "duplicateSource": null
+  },
+  "_id": "ZsdLXmwFmPuEKA9X",
+  "folder": null,
+  "sort": 0,
+  "ownership": {
+    "default": 0,
+    "yThCrv1jSfPXOC2U": 3
+  },
+  "_key": "!items!ZsdLXmwFmPuEKA9X"
+}

@@ -1,0 +1,45 @@
+{
+  "type": "cypher",
+  "name": "Hashtag",
+  "img": "systems/cyphersystem/icons/items/cypher.svg",
+  "system": {
+    "version": 2,
+    "description": "<p><strong>Nivel:</strong> 1d6</p><p><strong>Aspecto:</strong> App, folleto, lápiz digital</p><p><strong>Efecto:</strong> El usuario elige una palabra o una frase corta al activar este Cypher. Durante una hora por nivel del Cypher, esa palabra brillará cuando la encuentre en su entorno, de una forma que sólo él puede percibir, lo que le permite distinguirla fácilmente de lo que la rodea. Este brillo aparece alrededor de la propia palabra, así como de símbolos y objetos. Por ejemplo, si elige \"manzana\", percibirá un brillo alrededor de la palabra impresa, alrededor de una manzana de verdad y alrededor del símbolo de una manzana en el logotipo de un ordenador. Esto no amplía su campo de visión más allá de lo que puede ver normalmente.</p><p>Este Cypher se ajusta para resultar beneficioso para el usuario. Por ejemplo, si lo usa un personaje sin vista, el Cypher podría crear un sonido o una sensación alrededor de la palabra elegida en lugar de un brillo, o el brillo podría ser visible en su mente.</p>",
+    "archived": false,
+    "favorite": false,
+    "basic": {
+      "level": "1d6",
+      "type": [
+        2,
+        1
+      ],
+      "identified": true
+    },
+    "settings": {
+      "general": {
+        "nameUnidentified": ""
+      }
+    }
+  },
+  "effects": [],
+  "folder": null,
+  "flags": {},
+  "_stats": {
+    "compendiumSource": null,
+    "duplicateSource": null,
+    "coreVersion": "12.331",
+    "systemId": "cyphersystem",
+    "systemVersion": "3.1.1",
+    "createdTime": 1728664733345,
+    "modifiedTime": 1728665501899,
+    "lastModifiedBy": "8a7UeBuE2Te4Qbf0"
+  },
+  "_id": "HKVZIKNLJyz2VHra",
+  "sort": 3700000,
+  "ownership": {
+    "default": 0,
+    "Y5l4os2gH4UB8COB": 3,
+    "8a7UeBuE2Te4Qbf0": 3
+  },
+  "_key": "!items!HKVZIKNLJyz2VHra"
+}

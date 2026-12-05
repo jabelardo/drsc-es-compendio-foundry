@@ -1,0 +1,45 @@
+{
+  "type": "cypher",
+  "name": "Bolas de demolición",
+  "img": "systems/cyphersystem/icons/items/cypher.svg",
+  "system": {
+    "version": 2,
+    "description": "<p><strong>Nivel:</strong> 1d6 + 2</p><p><strong>Aspecto:</strong> Pelota de béisbol, pelota saltarina, canica</p><p><strong>Efecto:</strong> Al lanzarla, la pelota se multiplica en un número de pelotas igual al nivel del Cypher. Cada pelota rebota una vez y después choca contra objetivos a largo alcance que elija el usuario. El impacto de cada pelota inflige 2 puntos de @UUID[Compendium.drsc-es-compendio-foundry.cypher-journals.JournalEntry.mgiS3RdzS6b5sIPJ.JournalEntryPage.Bp8D4zn2J0CsrqaP#dano-ambiental]{daño ambiental} (ignora la Armadura). Si dos o más pelotas alcanzan al mismo enemigo, además queda derribado durante una ronda.</p>",
+    "archived": false,
+    "favorite": false,
+    "basic": {
+      "level": "1d6 + 2",
+      "type": [
+        2,
+        1
+      ],
+      "identified": true
+    },
+    "settings": {
+      "general": {
+        "nameUnidentified": ""
+      }
+    }
+  },
+  "effects": [],
+  "folder": null,
+  "flags": {},
+  "_stats": {
+    "compendiumSource": null,
+    "duplicateSource": null,
+    "coreVersion": "12.331",
+    "systemId": "cyphersystem",
+    "systemVersion": "3.1.1",
+    "createdTime": 1728664733345,
+    "modifiedTime": 1728665637846,
+    "lastModifiedBy": "8a7UeBuE2Te4Qbf0"
+  },
+  "_id": "a1OXiUE0C2CdJ3Cq",
+  "sort": 0,
+  "ownership": {
+    "default": 0,
+    "Y5l4os2gH4UB8COB": 3,
+    "8a7UeBuE2Te4Qbf0": 3
+  },
+  "_key": "!items!a1OXiUE0C2CdJ3Cq"
+}

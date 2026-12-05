@@ -1,0 +1,63 @@
+{
+  "_id": "BjWI1UVg9kpY7FKO",
+  "name": "Duplicado ilusorio",
+  "type": "ability",
+  "img": "systems/cyphersystem/icons/items/ability.svg",
+  "effects": [],
+  "folder": null,
+  "sort": 0,
+  "flags": {
+    "core": {
+      "sourceId": "Compendium.drsc-es-compendio-foundry.abilities.BjWI1UVg9kpY7FKO"
+    }
+  },
+  "system": {
+    "version": 2,
+    "description": "<p>Creas una única imagen de ti mismo dentro del alcance inmediato. La imagen se parece a ti tal y como eres ahora (incluyendo tu forma de vestir). La imagen puede moverse (por ejemplo, puedes hacer que camine o ataque), pero no puede moverse más de una distancia inmediata desde donde la creaste. La ilusión incluye sonido y olor. Dura diez minutos y cambia según tus indicaciones (no es necesario concentrarse). Si te mueves más allá del corto alcance de la ilusión, ésta se desvanece. Acción de creación.</p>",
+    "archived": false,
+    "favorite": false,
+    "settings": {
+      "rollButton": {
+        "pool": "Pool",
+        "skill": "Practiced",
+        "assets": 0,
+        "effort1": 0,
+        "effort2": 0,
+        "effort3": 0,
+        "stepModifier": "eased",
+        "additionalSteps": 0,
+        "additionalCost": 0,
+        "damage": 0,
+        "damagePerLOE": 3,
+        "teen": "",
+        "bonus": 0,
+        "macroUuid": "",
+        "macroExecuteAsGM": false
+      },
+      "general": {
+        "sorting": "Ability",
+        "spellTier": "low",
+        "unmaskedForm": "Mask"
+      }
+    },
+    "basic": {
+      "cost": "2",
+      "pool": "Intellect"
+    }
+  },
+  "ownership": {
+    "default": 0,
+    "k2TkElLx959B0lm5": 3
+  },
+  "_stats": {
+    "systemId": "cyphersystem",
+    "systemVersion": "2.0.0-a1",
+    "coreVersion": "12.328",
+    "createdTime": null,
+    "modifiedTime": 1664959719726,
+    "lastModifiedBy": "rLeavHPrdkq6xjNt",
+    "compendiumSource": "Compendium.drsc-es-compendio-foundry.abilities.BjWI1UVg9kpY7FKO",
+    "duplicateSource": null
+  },
+  "_key": "!items!BjWI1UVg9kpY7FKO"
+}
