@@ -108,6 +108,8 @@ class Drsc:
                 self._encabezado(n, capitulo)
             elif n.tag == 'li':
                 self._item(n, capitulo)
+            elif n.tag == 'p' and (n.parent is None or n.parent.tag != 'li'):
+                self._item(n, capitulo, parrafo=True)
 
     def _contenedor(self, n):
         p = n.parent
@@ -142,40 +144,114 @@ class Drsc:
         self.entradas.append(Entrada(tipo, m.group(1), m.group(2), m.group(3), ids[0] if ids else '', ids,
                                      cuerpo, capitulo, self._contenedor(h), h))
 
-    def _item(self, li, capitulo):
-        p = next((c for c in li.nodes() if c.tag == 'p'), None)
-        base = p if p is not None else li
-        hijos = base.children
+    def _item(self, n, capitulo, parrafo=False):
+        """List items (every paragraph of the item that starts with a bold name) and bold-name paragraphs."""
+        if parrafo:
+            self._parrafo(n, n, [], capitulo, 'parrafo')
+            return
+        ps = [c for c in n.nodes() if c.tag == 'p']
+        base = ps or [n]
+        marcados = [p for p in base if self._nombre_en(p)]
+        for p in marcados:
+            if p is n:
+                resto = []
+            else:
+                hijos = n.children
+                k = hijos.index(p) + 1
+                resto = []
+                for c in hijos[k:]:
+                    if isinstance(c, Node) and c in marcados:
+                        break
+                    resto.append(c)
+            self._parrafo(p, n, resto, capitulo, None)
+
+    def _nombre_en(self, p):
+        """(index of the bold element, its name match, text after it) if `p` starts with "Nombre [English]:"."""
+        hijos = p.children
         k = 0
         while k < len(hijos) and (isinstance(hijos[k], str) and not hijos[k].strip()
                                   or isinstance(hijos[k], Node) and hijos[k].tag == 'span' and not hijos[k].text().strip()):
             k += 1
         if k >= len(hijos) or not isinstance(hijos[k], Node) or hijos[k].tag != 'strong':
-            return
+            return None
         fuerte = limpio(hijos[k].text())
-        if not fuerte.endswith(':'):
+        despues = hijos[k + 1] if k + 1 < len(hijos) else ''
+        if fuerte.endswith(':'):
+            fuerte = fuerte[:-1]
+        elif not (isinstance(despues, str) and despues.lstrip().startswith(':')):
+            return None
+        m = NOMBRE.match(fuerte)
+        return (k, m) if m and m.group(1) else None
+
+    def _parrafo(self, p, item, resto, capitulo, tipo):
+        r = self._nombre_en(p)
+        if not r:
             return
-        m = NOMBRE.match(fuerte[:-1])
-        if not m or not m.group(1):
-            return
-        cont = self._contenedor(li)
-        tipo = {'trucos-list': 'truco', 'mutaciones-list': 'mutacion'}.get(cont, 'capacidad')
-        if m.group(2).strip().endswith('Cantrip'):
-            tipo = 'truco'              # the cantrip list is split in several lists; only the first has an id
-        resto_p = hijos[k + 1:]
-        # the body: the rest of the first paragraph, as a paragraph, then the item's other blocks
+        k, m = r
+        cont = self._contenedor(item)
+        if tipo is None:
+            tipo = {'trucos-list': 'truco', 'mutaciones-list': 'mutacion'}.get(cont, 'capacidad')
+            if m.group(2).strip().endswith('Cantrip'):
+                tipo = 'truco'          # the cantrip list is split in several lists; only the first has an id
         primero = Node('p')
-        primero.children = list(resto_p)
-        cuerpo = [primero] + (li.children[li.children.index(p) + 1:] if p is not None else [])
-        ids = anclas(base) + ([li.attrs['id']] if li.attrs.get('id') else [])
+        sigue = list(p.children[k + 1:])
+        if sigue and isinstance(sigue[0], str):
+            sigue[0] = re.sub(r'^\s*:', '', sigue[0])
+        primero.children = sigue
+        ids = anclas(p) + ([item.attrs['id']] if item is not p and item.attrs.get('id') else [])
         self.entradas.append(Entrada(tipo, m.group(1), m.group(2), m.group(3), ids[0] if ids else '', ids,
-                                     cuerpo, capitulo, cont, li))
+                                     [primero] + list(resto), capitulo, cont, item))
 
     def buscar(self, en, tipos, preferir=None):
-        """The entry for an English name among the given kinds; `preferir(e)` breaks ties."""
-        cands = [e for e in self.por_en.get(fold(en), []) if e.tipo in tipos]
-        if not cands:
+        """The entry for an English name. `tipos` is a list of kind sets, tried in order; `preferir(e)`
+        breaks ties. Name variants are tried after the exact name: without a trailing "(...)", the part
+        before a comma ("Famine, Horseman of the Apocalypse"), and "Elemental, earth" as "earth Elemental"."""
+        nombres = [en]
+        base = re.sub(r'\s*\([^()]*\)\s*$', '', en)
+        if base != en:
+            nombres.append(base)
+        for n in list(nombres):
+            if ',' in n:
+                a, b = [x.strip() for x in n.split(',', 1)]
+                nombres += [f'{b} {a}', a]
+        for grupo in tipos:
+            for n in nombres:
+                cands = [e for e in self.por_en.get(fold(n), []) if e.tipo in grupo]
+                if cands:
+                    if len(cands) > 1 and preferir:
+                        cands.sort(key=lambda e: -preferir(e))
+                    variante = en[len(base):].strip()[1:-1] if n == base and base != en else None
+                    return cands[0], variante
+        return None, None
+
+    def por_ancla(self, ancla):
+        """The entry at an anchor; a heading without "[English]" (proper names) becomes an entry too."""
+        if ancla in self.entrada_de_id:
+            return self.entrada_de_id[ancla]
+        h = self.por_id.get(ancla)
+        if h is None or h.tag not in NIVEL:
             return None
-        if len(cands) > 1 and preferir:
-            cands.sort(key=lambda e: -preferir(e))
-        return cands[0]
+        nivel = NIVEL[h.tag]
+        hermanos = h.parent.children
+        cuerpo = []
+        for c in hermanos[hermanos.index(h) + 1:]:
+            if isinstance(c, Node) and contiene_encabezado(c, nivel):
+                break
+            cuerpo.append(c)
+        nombre = texto_encabezado(h)
+        return Entrada('ficha', nombre, nombre, '', ancla, anclas(h), cuerpo, self.capitulo_de.get(ancla, ''), '', h)
+
+    def por_etiqueta(self, etiqueta):
+        """A paragraph that starts with the bold label `etiqueta` (no English name), as an entry."""
+        for p in self.raiz.walk():
+            if p.tag != 'p':
+                continue
+            f = next((c for c in p.children if isinstance(c, Node) or c.strip()), None)
+            if isinstance(f, Node) and f.tag == 'strong' and limpio(f.text()).rstrip(':').strip() == etiqueta:
+                resto = Node('p')
+                resto.children = p.children[p.children.index(f) + 1:]
+                if resto.children and isinstance(resto.children[0], str):
+                    resto.children[0] = re.sub(r'^\s*:', '', resto.children[0])
+                return Entrada('parrafo', etiqueta, etiqueta, '', '', anclas(p), [resto], '', '', p)
+        return None
+

@@ -16,17 +16,22 @@ OMITIR = {'script', 'style', 'svg', 'button', 'input', 'select', 'label', 'form'
           'iframe', 'video', 'audio'}
 CLASES_OMITIDAS = {'drsc-es-header-anchor', 'float-end', 'drsc-es-gen-out', 'd-print-none'}
 CLASES_LATERAL = {'drsc-es-sidebar', 'og-sidebar', 'drsc-es-callout'}
+NIVELES = {'h1', 'h2', 'h3', 'h4', 'h5', 'h6'}
 BLOQUES = {'p', 'ul', 'ol', 'li', 'table', 'thead', 'tbody', 'tfoot', 'tr', 'th', 'td', 'blockquote', 'h1', 'h2', 'h3',
            'h4', 'h5', 'h6', 'dl', 'dt', 'dd', 'hr', 'caption'}
 
 
 class Render:
-    def __init__(self, enlace=None, nivel_base=None):
-        """enlace(id, texto) -> '@UUID[...]{texto}' or None. nivel_base: shift headings so the first is h2."""
+    def __init__(self, enlace=None):
+        """enlace(id, texto) -> '@UUID[...]{texto}' or None."""
         self.enlace = enlace or (lambda i, t: None)
+        self.desplazar = 0
 
-    def nodos(self, nodos):
+    def nodos(self, nodos, desplazar=0):
+        """HTML of a list of nodes; headings move up `desplazar` levels (h5 -> h2 with 3)."""
+        self.desplazar = desplazar
         out = ''.join(self.nodo(n) for n in nodos)
+        self.desplazar = 0
         return arreglar(out)
 
     def nodo(self, n):
@@ -48,6 +53,9 @@ class Render:
         if n.tag in ('hr', 'br'):
             return f'<{n.tag}>'
         if n.tag in CONSERVAR:
+            if n.tag in NIVELES and self.desplazar:
+                t = f'h{min(6, max(2, int(n.tag[1]) - self.desplazar))}'
+                return f'<{t}>{dentro}</{t}>'
             attrs = ''
             if n.tag in ('td', 'th'):
                 for k in ('colspan', 'rowspan'):

@@ -8,3 +8,4 @@ packs/**/_source_old/
 packs\ -\ with older souce folders/*
 build/cache/
 build/node_modules/
+__pycache__/
